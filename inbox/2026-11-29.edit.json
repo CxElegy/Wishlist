@@ -59,7 +59,16 @@
   "漫威电影": 19,
   "ILLIT": 18,
   "dota2": 13,
-  "周杰伦": 10
+  "周杰伦": 10,
+  "绝区零": 8,
+  "MMORPG 新作": 5,
+  "チェーンソーマン": 4,
+  "滑雪": 4,
+  "Astrae Oratio": 3,
+  "ぐでたま": 3,
+  "哈利波特剧集": 3,
+  "A2O LITE": 2,
+  "FROM": 1
  },
  "三星手机": [
   {
@@ -317,5 +326,238 @@
     1
    ]
   }
- ]
+ ],
+ "绝区零": [
+  {
+   "headline": "『ゼンゼロ』完全新規キャラ「ユージー」公開！挑発的で口癖はザコ、容姿も幼い推定“メスガキ”",
+   "highlight": "完全新規キャラ「ユージー」公開",
+   "blurb": "新規キャラクター「ユージー」が公開された。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000028-isd-000-1-view.jpg?exp=10800"
+  },
+  {
+   "headline": "『ゼンゼロ』元NPC「セシリア」がプレイアブル化！伝説の歌姫にして妄想エンジェルの先生、初登場か",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero’s Hugie Agent Record Roasts Clickbait Journalism",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    6
+   ]
+  },
+  {
+   "headline": "鯊魚女僕換上街頭潮流穿搭！《絕區零》艾蓮・喬「家政日常Ver.」1/8比例模型登場",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "卡考游戏新游MMO奥丁Q，明年1月26日正式上线",
+   "highlight": "明年1月26日正式上线",
+   "blurb": "カカオゲームズの新作MMO「奥丁Q」が2027年1月26日に正式サービス開始。",
+   "weight": "hero",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2027-01-26",
+    "label": "正式サービス開始"
+   },
+   "image": "https://cdn.gamemeca.com/gmdata/0001/784/068/gm452334_thumb___.webp"
+  },
+  {
+   "headline": "'리니지2 레볼루션', 서비스 10주년 앞두고 업데이트 사전예약…신규 서버 '아덴'·클래스 '소울 하베스터'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "headline": "출시 100일 앞둔 ‘제우스: 오만의 신’… 전장 문턱 낮추자 참여 지표 껑충",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "《鏈鋸人 蕾潔篇》PLAZA快閃店12/25西門町開幕！部分限定商品搶先日本開賣",
+   "highlight": "12/25西門町開幕",
+   "blurb": "西門町のPLAZAで12月25日にポップアップストアが開幕。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "ポップアップ開幕",
+    "place": "台北・西門町"
+   },
+   "image": "https://moonvoke.com/images/news/chainsaw-man-reze-arc-plaza-ximen-pop-up-2026.webp?v=fc09aa20"
+  },
+  {
+   "headline": "Chainsaw Man Episode 3 review: Some predictable but fun action",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Fans Relive Makima Moments After Part 2 Finale",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "“初滑り”におすすめのスキー場10選｜12月上旬までに営業開始！",
+   "highlight": "12月上旬までに営業開始",
+   "blurb": "12月上旬までに営業を開始するスキー場10か所を紹介。",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "image": "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32848/3/large.jpg"
+  },
+  {
+   "headline": "地元で愛された村営スキー場、45年の歴史に幕、雪不足と慢性赤字 [岩手県]",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "【2026-27冬旅】Booking.comおすすめ！国内スキー・スノーリゾートの宿5選を紹介",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Ridden and Reviewed: The Best Snowboard Bindings of 2027",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "[컨콜] 엔씨, ‘아스트라에 오라티오’ 내년 1분기 출시…신작 10종 대기",
+   "highlight": "내년 1분기 출시",
+   "blurb": "NCが決算カンファレンスコールで『アストラエ・オラティオ』を来年第1四半期に発売すると説明。",
+   "weight": "hero",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "엔씨 서브컬처 승부수 아스오라, AGF 2026서 국내 팬심 첫 시험대",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "マックフルーリー史上初となるヒミツ味！「マックフルーリーぐでたま」発売",
+   "highlight": "マックフルーリーぐでたま",
+   "blurb": "マックフルーリー史上初のヒミツ味「マックフルーリーぐでたま」が発売。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.walkerplus.com/article/149014/847170_615.jpg"
+  },
+  {
+   "headline": "不二家洋菓子店でイースター仕様のぐでたまスイーツ販売",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO Reveals Harry Potter Series Details Ahead of Premiere",
+   "highlight": "",
+   "blurb": "HBO revealed new series designs and details ahead of the premiere.",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Makes First-Ever Macy's Thanksgiving Day Parade Appearance With Hogwarts-Themed Float",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "📸抖音公开A2O LITE新的抽卡图组",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "把艾敬写成i-jing，盛艾敬档案里藏着只猎豹",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "FROM": []
 }
