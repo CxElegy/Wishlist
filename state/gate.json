@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-28T15:25:45+00:00",
+ "checked": "2026-11-28T16:18:01+00:00",
  "fired": {
   "at": "2026-11-28T04:35:20+00:00",
   "results": {
@@ -88,15 +88,6 @@
     "sig": "b907e0daa902"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
     "lib:SPY×FAMILY",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
@@ -104,16 +95,7 @@
     "lib:原神",
     "lib:呪術廻戦",
     "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "lib:鬼滅の刃"
    ],
    "last_batch": "2026-11-28T05:42:25+00:00",
    "last_error": {
@@ -121,17 +103,9 @@
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 301,
-   "prog_day": "2026-11-28",
+   "prog": 0,
+   "prog_day": "2026-11-29",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "gelato pique",
     "lib:SPY×FAMILY",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
@@ -139,19 +113,12 @@
     "lib:原神",
     "lib:呪術廻戦",
     "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "lib:鬼滅の刃"
    ],
-   "sig": "bf34ad540df2",
+   "sig": "20b7abe60995",
    "token_cap": 1000000,
-   "tokens_today": 1095718,
-   "why": "整理待ちの記事 274 件（26 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
