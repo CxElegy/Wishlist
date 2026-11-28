@@ -609,108 +609,6 @@
   "k": null,
   "p": null
  },
- "http://wx2.sinaimg.cn/middle/008EsxBagy1iji9sz7czgj32wm1y9npd.jpg": {
-  "w": 2000,
-  "h": 1343,
-  "target": 720,
-  "v": 3,
-  "local": "pics/e90482463087bce7.webp",
-  "out": [
-   1280,
-   860
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    4,
-    4,
-    3,
-    4,
-    4,
-    14,
-    45,
-    4,
-    3,
-    6,
-    5,
-    3
-   ],
-   [
-    1,
-    2,
-    4,
-    33,
-    32,
-    4,
-    3,
-    4,
-    5,
-    3,
-    4,
-    5
-   ]
-  ],
-  "c": "#896a57",
-  "k": null,
-  "p": [
-   0.115,
-   0.243,
-   0.902,
-   0.517
-  ]
- },
- "http://wx2.sinaimg.cn/middle/008kvqgEgy1ijhnu5rxwnj31401ft1ky.jpg": {
-  "w": 1440,
-  "h": 1865,
-  "target": 720,
-  "v": 3,
-  "local": "pics/14dc9b6438547486.webp",
-  "out": [
-   988,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    8,
-    8,
-    7,
-    8,
-    10,
-    10,
-    11,
-    7,
-    10,
-    8,
-    7,
-    5
-   ],
-   [
-    11,
-    14,
-    18,
-    11,
-    23,
-    7,
-    1,
-    3,
-    10,
-    2,
-    0,
-    0
-   ]
-  ],
-  "c": "#524b57",
-  "k": [
-   0.028,
-   0.022,
-   0.971,
-   0.37
-  ],
-  "p": null
- },
  "http://wx2.sinaimg.cn/middle/008qwiEkgy1ijagqacux5j310o2tu1cy.jpg": {
   "w": 1320,
   "h": 3666,
@@ -912,6 +810,57 @@
    0.007,
    0.827,
    0.989
+  ],
+  "p": null
+ },
+ "http://wx4.sinaimg.cn/middle/008kvqgEgy1ijhr87bg4kj30u01d57wh.jpg": {
+  "w": 1080,
+  "h": 1769,
+  "target": 720,
+  "v": 3,
+  "local": "pics/6e8705b91e4fbac5.webp",
+  "out": [
+   781,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    8,
+    11,
+    10,
+    7,
+    6,
+    9,
+    9,
+    7,
+    7,
+    8,
+    9,
+    8
+   ],
+   [
+    8,
+    6,
+    10,
+    7,
+    10,
+    9,
+    11,
+    6,
+    7,
+    10,
+    7,
+    7
+   ]
+  ],
+  "c": "#908085",
+  "k": [
+   0.005,
+   0.004,
+   0.962,
+   0.936
   ],
   "p": null
  },
@@ -1321,12 +1270,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg?&format=jpg&auto=webp&quality=80": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://assets.hldycdn.com/b203cda0-1eab-4304-8df8-85af6e1e8abc.jpeg": {
   "w": 1800,
   "h": 1350,
@@ -1352,12 +1295,6 @@
   "v": 3
  },
  "https://assets.st-note.com/production/uploads/images/339718870/rectangle_large_type_2_c83a5a36a9d6bf2a52203ab65b406b5b.png?fit=bounds&quality=85&width=1280": {
-  "w": 1280,
-  "h": 670,
-  "target": 720,
-  "v": 3
- },
- "https://assets.st-note.com/production/uploads/images/341548595/rectangle_large_type_2_b1b6d8b00b995b76d50095c9754a8684.png?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
   "target": 720,
@@ -1418,12 +1355,6 @@
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
-  "target": 720,
-  "v": 3
- },
- "https://attach.setn.com/newsimages/2026/11/28/5807011-PH.jpg": {
-  "w": 800,
-  "h": 450,
   "target": 720,
   "v": 3
  },
@@ -1613,6 +1544,12 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://cdn.bsinews.id/media/images/2026/11/2SsKUcerTv.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
+  "w": 1200,
+  "h": 674,
+  "target": 720,
   "v": 3
  },
  "https://cdn.cwibc.co.id/media/images/2026/11/5LBLltnCIZ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
@@ -2225,12 +2162,6 @@
   "target": 720,
   "v": 3
  },
- "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38769/headline/ss01.jpg": {
-  "w": 1280,
-  "h": 960,
-  "target": 720,
-  "v": 3
- },
  "https://daebak.tokyo/wp-content/uploads/2026/11/thumb_2_thumb_2_2026-11-24-221855_20261124_20261124.webp": {
   "w": 332,
   "h": 200,
@@ -2489,6 +2420,12 @@
  "https://games.app-liv.jp/images/articles/2026/08/gd_589689_-22-e1785911491805.jpg": {
   "w": 700,
   "h": 370,
+  "target": 720,
+  "v": 3
+ },
+ "https://games.gg/api/og/content/?kind=news&key=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E4%BC%91%E4%BC%8A%E7%89%B9%E5%B7%A5%E8%AE%B0%E5%BD%95%E6%88%8F%E4%BB%BF%E6%A0%87%E9%A2%98%E5%85%9A&lang=zh-CN&u=tp8d4i&v=3": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -3139,6 +3076,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-cdn.hltv.org/gallerypicture/tcrpj4frNW4xEUlCvl_p0n.jpg?ixlib=java-2.1.0&w=1200&s=2b246935b87b10d225623132ebc7f775": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://img-cdn.publive.online/fit-in/1200x675/pcq/media/media_files/2026/11/25/will-samsung-galaxy-s27-become-more-expensive-in-india-2026-11-25-12-05-21.jpeg": {
   "w": 1200,
   "h": 675,
@@ -3427,6 +3370,12 @@
    0.883,
    0.527
   ]
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2irirN.img": {
+  "w": 1200,
+  "h": 843,
+  "target": 720,
+  "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2hU8TF.img": {
   "w": 1920,
@@ -3952,6 +3901,12 @@
  "https://inews.gtimg.com/news_ls/O-W9SvRzLrl0AWkOU22nFjHs7dtycvo9N88WR5zHL3OQUAA/0": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://inews.gtimg.com/news_ls/OC4RZaDj1rxd226VRj8xm0oP6IAZnIjDMkoKtPqDLd2dMAA/0": {
+  "w": 1080,
+  "h": 1440,
   "target": 1280,
   "v": 3
  },
@@ -6176,6 +6131,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://ogre.natalie.mu/media/news/music/2026/0411/Vaundy_yama_jkt20260412.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/14/4529a8f0337e0c4e2f115aeb2c219qq5.PNG": {
   "w": 579,
   "h": 326,
@@ -6204,6 +6165,12 @@
   "w": 1200,
   "h": 679,
   "target": 1280,
+  "v": 3
+ },
+ "https://pbs.twimg.com/media/HYNdAB8b0AA9Zt9?format=webp&name=large": {
+  "w": 2048,
+  "h": 1863,
+  "target": 720,
   "v": 3
  },
  "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35558448.jpg&M=1&x=&y=&sw=&sh=&sl=W&fw=800&exp=3600": {
@@ -7172,6 +7139,12 @@
   "target": 720,
   "v": 3
  },
+ "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {
+  "w": 1200,
+  "h": 832,
+  "target": 720,
+  "v": 3
+ },
  "https://unofficialnetworks.com/wp-content/uploads/2026/11/niseko-grand-hirafu-lift-ticket-line-16x9-1.jpg": {
   "w": 1920,
   "h": 1080,
@@ -7794,6 +7767,12 @@
    0.607
   ]
  },
+ "https://www.bing.com/th?id=ONUT.JIu3sEP5WgS0UFtfZCSMeg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Ju6WKrVQcyGqGdNScF8VLQ&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -8094,18 +8073,6 @@
    0.644
   ]
  },
- "https://www.bing.com/th?id=ONUT.d3BmJJkvTBtX746T15WOIw&pid=News&w=820": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.drGUqk4N0HopVUAFKJzX0A&pid=News&w=654": {
-  "w": 654,
-  "h": 405,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.hSK1x_UwmELq3M2x6HEyvg&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8212,6 +8179,12 @@
  "https://www.bing.com/th?id=ONUT.mQTF22h3eLcfoF73YskTwg&pid=News&w=960": {
   "w": 700,
   "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.nq9Ulw10i2tG03yGTn0VVQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 525,
   "target": 720,
   "v": 3
  },
@@ -8729,6 +8702,12 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {
