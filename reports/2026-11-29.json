@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "edit_sig": "94186e4cb204",
+ "edit_sig": "770b2d603ff5",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -417,33 +417,6 @@
    }
   },
   {
-   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
-   "facts": [],
-   "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-11-28",
-     "n": 1,
-     "source": "LINE TODAY",
-     "title": "討論牆| 《勇者鬥惡龍》首次與GELATO PIQUE CAFE 合作！雲朵主題甜點與周邊商品將於8 月 7 日開賣",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iRDFWdmYybWsxd3hfaU5CQjVyRnBrS1Q2LUd1VURYNjF2X01pMWVOelJfWVBjMy1UMnc0ZGZRYk5RRFJrRmVIRjFLNTJVb3FsZC1STkdQcDYwMWk0d1NfcEhDWVY?oc=5"
-    }
-   ],
-   "section": "好物",
-   "stories": [],
-   "subtitle": "ジェラート ピケ · ルームウェア",
-   "theme": {
-    "accent": "#EE8FA7",
-    "alt_accent": "#F4B6C6",
-    "alt_bg": "#BFE3DA",
-    "alt_fg": "#3F4F4B",
-    "bg": "#FFF6F3",
-    "fg": "#5A4049",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
@@ -546,17 +519,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Red Five recaps Din Djarin's journey, Grogu's likely future, the returning villains and how The Mandalorian fits in.",
      "date": "2026-11-28",
-     "n": 1,
-     "source": "Red Five on MSN",
-     "title": "The Mandalorian returns March 1: Din Djarin and Grogu",
-     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-returns-march-1-din-djarin-and-grogu/vi-AA2dXOMg"
+     "headline": "The Mandalorian returns March 1: Din Djarin and Grogu",
+     "highlight": "returns March 1",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hrlrr.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-returns-march-1-din-djarin-and-grogu/vi-AA2dXOMg",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -573,17 +548,19 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-28",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "【特集】七面鳥フランクリンは逃げ切れるのか？『あつ森』のサンクスギビングデーメニューを再現したら、結局丸焼きが欲しくなった話（インサイド）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VcklPQmUyYmFnUkZXTmNodmxUZ1RWMWFNVW4xS0ppQVJtR1MxTFdlV2pnaHFFRDg2RTRXSEtka2VqamZEMmdFN1RpaEQ0ckNEb2lZYy03SkJiR3JBZkd6WXlnWW5Lc1dtcnN1Q0JsdzE4TmNRRVFNdHVTaXpxVzg?oc=5"
+     "headline": "七面鳥フランクリンは逃げ切れるのか？『あつ森』のサンクスギビングデーメニューを再現したら、結局丸焼きが欲しくなった話",
+     "highlight": "",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000040-isd-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/e45ad2e463887498cdb568dbdbb279b4e5ff9402",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -1002,6 +979,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
+   "facts": [],
+   "last": {
+    "date": "2026-11-28",
+    "headline": "スヌーピー×ジェラピケの新作コレクションを一挙紹介！大人気だった17年AWコラボがアップデートして登場",
+    "url": "https://www.walkerplus.com/article/1149488/"
+   },
+   "name": "gelato pique",
+   "quiet": true,
+   "section": "好物",
+   "status": "10/20 Mrs. GREEN APPLE 联名发售 · 10/21 三丽鸥联名第 2 弾 · 福袋 2027 待公布（往年 10 月底抽选）",
+   "stories": [],
+   "subtitle": "ジェラート ピケ · ルームウェア",
+   "theme": {
+    "accent": "#EE8FA7",
+    "alt_accent": "#F4B6C6",
+    "alt_bg": "#BFE3DA",
+    "alt_fg": "#3F4F4B",
+    "bg": "#FFF6F3",
+    "fg": "#5A4049",
+    "font": "serif",
+    "split": true
    }
   },
   {

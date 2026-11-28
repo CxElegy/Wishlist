@@ -68,7 +68,10 @@
   "ぐでたま": 3,
   "哈利波特剧集": 3,
   "A2O LITE": 2,
-  "FROM": 1
+  "FROM": 1,
+  "The Mandalorian": 1,
+  "gelato pique": 1,
+  "あつ森": 1
  },
  "三星手机": [
   {
@@ -559,5 +562,29 @@
    ]
   }
  ],
- "FROM": []
+ "FROM": [],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian returns March 1: Din Djarin and Grogu",
+   "highlight": "returns March 1",
+   "blurb": "Red Five recaps Din Djarin's journey, Grogu's likely future, the returning villains and how The Mandalorian fits in.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hrlrr.img"
+  }
+ ],
+ "gelato pique": [],
+ "あつ森": [
+  {
+   "headline": "七面鳥フランクリンは逃げ切れるのか？『あつ森』のサンクスギビングデーメニューを再現したら、結局丸焼きが欲しくなった話",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }

@@ -2935,6 +2935,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image.news.livedoor.com/newsimage/stf/9/9/992be_1838_52303757c3fef1b5ce51d52f2bfde838.jpg": {
+  "w": 799,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://image.news.livedoor.com/newsimage/stf/b/3/b3f13_1847_93ebb8df5cef5b3d108b34c53634bb0e.jpg": {
   "w": 1200,
   "h": 630,
@@ -3127,6 +3133,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hX3NT.img": {
   "w": 1200,
   "h": 674,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hrlrr.img": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -5905,8 +5917,9 @@
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000040-isd-000-1-view.jpg?exp=10800": {
   "w": 800,
   "h": 600,
-  "target": 720,
+  "target": 1280,
   "v": 3,
+  "blur": 0.374,
   "local": "pics/3f35b3bc984b97a4.webp",
   "out": [
    800,
@@ -8165,12 +8178,6 @@
    0.947,
    0.923
   ]
- },
- "https://www.bing.com/th?id=ONUT.rgDSbhfDeC8QwNL8usv6jQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.rsrxlT6LA_Pywv7IT7a5EQ&pid=News&w=700": {
   "w": 700,

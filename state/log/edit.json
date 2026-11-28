@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-11-26T20:47:45+00:00",
-"text": "2026-11-27 第 4 バッチを出刊：周杰伦（1 版面・3 本・残り 3 版面） · token 新規入力 1,381・キャッシュ読み 7.9万・出力 492",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.72,
-"mem_total": 16868675584,
-"mem_free": 15963238400,
-"disk_used": 10425040896,
-"disk_free": 63388057600,
-"disk_total": 73813098496,
-"peak": 411631616
-},
-"batch": 4,
-"boards": [
-"周杰伦"
-],
-"stories": 3,
-"left": 3,
-"edited": 12,
-"run": 1795725146.244598,
-"tok": {
-"in": 2,
-"cw": 1379,
-"cr": 79260,
-"out": 492,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 81133
-},
-{
 "at": "2026-11-26T20:51:59+00:00",
 "text": "2026-11-27 第 5 バッチを出刊：dota2（1 版面・2 本・残り 2 版面） · token 新規入力 923・キャッシュ読み 8.1万・出力 592",
 "level": "ok",
@@ -2210,6 +2178,49 @@
 "cr": 2556514,
 "out": 13205,
 "calls": 31,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-11-28T19:27:52+00:00",
+"text": "2026-11-29 第 1 バッチを出刊：The Mandalorian、gelato pique、あつ森（3 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 4.4万・キャッシュ読み 68.4万・出力 2,541",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 1.0,
+"mem_total": 16868675584,
+"mem_free": 15758876672,
+"disk_used": 10414358528,
+"disk_free": 63398739968,
+"disk_total": 73813098496,
+"peak": 629948416
+},
+"batch": 1,
+"boards": [
+"The Mandalorian",
+"gelato pique",
+"あつ森"
+],
+"stories": 2,
+"left": 0,
+"edited": 18,
+"run": 1795893743.2891624,
+"tok": {
+"in": 21,
+"cw": 44327,
+"cr": 683960,
+"out": 2541,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 730849,
+"secs": 329,
+"run_tok": {
+"in": 21,
+"cw": 44327,
+"cr": 683960,
+"out": 2541,
+"calls": 11,
 "model": "claude-sonnet-5-5"
 }
 }
