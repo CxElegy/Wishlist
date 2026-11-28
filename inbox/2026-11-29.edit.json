@@ -54,6 +54,268 @@
   }
  ],
  "_covered": {
-  "GTA 6": 31
- }
+  "GTA 6": 31,
+  "三星手机": 22,
+  "漫威电影": 19,
+  "ILLIT": 18,
+  "dota2": 13,
+  "周杰伦": 10
+ },
+ "三星手机": [
+  {
+   "headline": "アップルのiOS 27「Siriモード」に対抗！サムスンOne UI 9.5ベータ版からカメラの2大新機能が判明、Galaxy S27で独占初公開の噂",
+   "highlight": "Galaxy S27で独占初公開",
+   "blurb": "One UI 9.5ベータ版の解析で、Galaxy S27向けのカメラの新機能2つが見つかったとの報道。",
+   "weight": "lead",
+   "refs": [
+    7,
+    16,
+    15
+   ],
+   "image": "https://mashdigi.com/wp-content/uploads/Galaxy-S26-series22.jpg"
+  },
+  {
+   "headline": "Samsung Galaxy S27 Pro and S27 Ultra Dummy Units Reveal a Bold New Camera Island",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "headline": "Galaxy S27向けに30以上の新AI機能を温存か、One UI 9.5ベータ解析で判明",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultraは暗所撮影の性能向上や新しいカメラ機能を搭載する可能性",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21,
+    22,
+    19,
+    20,
+    12,
+    9,
+    17
+   ]
+  },
+  {
+   "headline": "Galaxy S27が発売される前から、Galaxy S28に関する噂はすでに浮上していた。",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13,
+    8
+   ]
+  },
+  {
+   "headline": "Samsung May Give Galaxy S27 Pro a Camera the Ultra Won’t Have",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra Spotted with 60W Charging in New CB Certification",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Exynos 2700效能跑分曝光？三星S27 Pro疑現Geekbench資料庫",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "漫威电影": [
+  {
+   "headline": "復仇者聯盟 5 預售｜香港 12 月 1 日、台灣 12 月 2 日購票及特典",
+   "highlight": "12 月 1 日、台灣 12 月 2 日",
+   "blurb": "香港は12月1日、台灣は12月2日に購票開始、特典あり。インドでは前売りが71億ルピーを突破。",
+   "weight": "hero",
+   "refs": [
+    3,
+    16,
+    18
+   ],
+   "event": {
+    "date": "2026-12-01",
+    "label": "予約開始"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749"
+  },
+  {
+   "headline": "Watch the Action-Packed Final Trailer for 'Avengers: Doomsday'",
+   "highlight": "",
+   "blurb": "Avengers: Doomsday の最終予告が公開。公開は12月17日。",
+   "weight": "lead",
+   "refs": [
+    6,
+    1,
+    12,
+    15,
+    7
+   ],
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/peggy-carter-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+   "headline": "Chris Hemsworth Reveals Viking God Transformation Before Avengers: Doomsday",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    17
+   ]
+  },
+  {
+   "headline": "New Professor X Actor’s “Nightmare” MCU Debut Restores Marvel’s 18-Year Winning Casting Trick",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    2
+   ]
+  },
+  {
+   "headline": "Marvel Finally Acknowledges Scarlet Witch’s Mutant Origins",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    13
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT・MOKA、段階的に活動再開へ 2度の休養経て復活",
+   "highlight": "MOKA、段階的に活動再開へ",
+   "blurb": "MOKAが5カ月ぶりに復帰し、段階的にグループ活動を再開する。",
+   "weight": "lead",
+   "refs": [
+    5,
+    15,
+    7,
+    2,
+    1,
+    6,
+    12
+   ]
+  },
+  {
+   "headline": "ILLIT、ファン“GLLIT”のため「幸せを与えられるように準備してる」＜ベストアーティスト2026＞",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    10,
+    17,
+    16,
+    8
+   ]
+  },
+  {
+   "headline": "Iroha is featured in a special Marc Jacobs editorial for ELLE Japan’s January 2027 issue.",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18,
+    3
+   ]
+  },
+  {
+   "headline": "青龍獎台下藏逆天神顏！全道嬿女兒「跟唱ILLIT神曲」超萌反應曝光",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 patch 7.42: Tormentor, super creeps and shorter matches",
+   "highlight": "patch 7.42",
+   "blurb": "Patch 7.42 changes Tormentor and super creeps, aiming for shorter matches.",
+   "weight": "lead",
+   "refs": [
+    13
+   ],
+   "image": "https://foro3d.com/2026/noviembre/imagenes/dota-2-parche-742-tormentor-super-creeps-y-partidas-mas-cortas.webp"
+  },
+  {
+   "headline": "XG 最后机会赛对手锁定Liquid，凌晨 1 点这场硬仗不好打",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    2
+   ]
+  },
+  {
+   "headline": "EWC 2026 Dota 2 Results: PARIVISION Win in Paris",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "《周游记4》今晚22点 正式开播！！",
+   "highlight": "今晚22点 正式开播",
+   "blurb": "《周游记4》11月28日晚22点正式开播。",
+   "weight": "lead",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "周杰伦抖音发布第一条视频，巨星传奇盘中直线拉升",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "林書豪爆料周杰倫私下真面目！飛紐西蘭被欺負兩天 狠嗆不再錄了",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    1
+   ]
+  }
+ ]
 }
