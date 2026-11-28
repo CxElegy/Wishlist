@@ -4247,6 +4247,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://media.trilltrill.jp/articles/5204972/featured-image.6587edac5825a4582adade1b9e3243f4?w=1200": {
+  "w": 1200,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/11/1795265411810-5f16989da27141be94c40fd9afa2b6f8-850x446.webp": {
   "w": 850,
   "h": 446,
@@ -4355,7 +4361,7 @@
  "https://news-images.tvbs.com.tw/api/v1/image/01a22079-cde2-7130-9eee-52e05ad024f7.jpg?t=16x9&wp=l,t&c=0,0,1920,1080&w=1200&h=675": {
   "w": 1200,
   "h": 675,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y32aKHaE9S6KKOAHNM7AL26kKYoBarLHUFwatb7F7WO9PwmQfKFr93ahHBuUAZEItHFNZkHttm4PV72_EutMF9IpplSHwZJWle04ef5bc53UL5ezMuwnG_VW5UndLdXjXsoRpAsc8t7mo7HLdOJBtp_Q==": {
@@ -8091,6 +8097,12 @@
  "https://www.bing.com/th?id=ONUT.d3BmJJkvTBtX746T15WOIw&pid=News&w=820": {
   "w": 700,
   "h": 350,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.drGUqk4N0HopVUAFKJzX0A&pid=News&w=654": {
+  "w": 654,
+  "h": 405,
   "target": 720,
   "v": 3
  },
