@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-28T17:32:41+00:00",
+ "changed": true,
+ "checked": "2026-11-28T18:18:09+00:00",
  "fired": {
   "at": "2026-11-28T17:32:41+00:00",
   "results": {
@@ -91,63 +91,32 @@
     "sig": "1404641195ab"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:サッカー日本代表",
+    "lib:スプラトゥーン3",
+    "lib:大谷翔平",
     "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-11-28T05:42:25+00:00",
+   "last_batch": "2026-11-28T17:53:59+00:00",
    "last_error": {
     "at": "2026-11-28T04:40:01+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 0,
+   "prog": 154,
    "prog_day": "2026-11-29",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "1404641195ab",
+   "ripe": [],
+   "sig": "f1d84326f1b3",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 247 件（27 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 87531,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -366,6 +335,14 @@
    "in": 603,
    "out": 99256,
    "runs": 19
+  },
+  "2026-11-29": {
+   "batches": 3,
+   "cr": 2556514,
+   "cw": 74268,
+   "in": 58,
+   "out": 13205,
+   "runs": 1
   }
  }
 }
