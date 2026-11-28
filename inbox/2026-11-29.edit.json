@@ -40,7 +40,8 @@
    "weight": "normal",
    "refs": [
     10,
-    9
+    9,
+    54
    ]
   },
   {
@@ -55,16 +56,16 @@
   }
  ],
  "_covered": {
-  "GTA 6": 46,
+  "GTA 6": 67,
   "三星手机": 28,
-  "漫威电影": 35,
+  "漫威电影": 50,
   "ILLIT": 18,
   "dota2": 17,
-  "周杰伦": 13,
-  "绝区零": 8,
+  "周杰伦": 20,
+  "绝区零": 11,
   "MMORPG 新作": 5,
-  "チェーンソーマン": 4,
-  "滑雪": 4,
+  "チェーンソーマン": 7,
+  "滑雪": 7,
   "Astrae Oratio": 3,
   "ぐでたま": 3,
   "哈利波特剧集": 7,
@@ -189,7 +190,8 @@
     1,
     12,
     15,
-    7
+    7,
+    39
    ],
    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/peggy-carter-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop"
   },
@@ -377,7 +379,8 @@
    "weight": "normal",
    "refs": [
     8,
-    6
+    6,
+    9
    ]
   },
   {
@@ -458,6 +461,24 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "Should The Chainsaw Man Anime Just End At Part 1?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "少年ジャンプ＋が10周年！「SPY×FAMILY」「怪獣8号」「チェンソーマン」など22作品が無料公開",
+   "highlight": "22作品が無料公開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "滑雪": [
@@ -497,6 +518,29 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "華麗にシュプール 北上 夏油高原スキー場オープン",
+   "highlight": "夏油高原スキー場オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "ヴァル・ディゼール／フランス(12/13) 男子 スラローム【アルペンスキー FIS ワールドカップ 2026/27】",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ],
+   "event": {
+    "date": "2026-12-13",
+    "label": "試合",
+    "place": "ヴァル・ディゼール"
+   }
   }
  ],
  "Astrae Oratio": [
