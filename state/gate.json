@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-28T19:21:24+00:00",
+ "changed": true,
+ "checked": "2026-11-28T20:17:52+00:00",
  "fired": {
   "at": "2026-11-28T19:21:24+00:00",
   "results": {
@@ -91,36 +91,29 @@
     "sig": "776385ac3518"
    },
    "items": [
-    "The Mandalorian",
-    "gelato pique",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:サッカー日本代表",
-    "lib:スプラトゥーン3",
-    "lib:大谷翔平",
-    "あつ森",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:ユニクロ",
+    "lib:大相撲",
+    "lib:無印良品",
     "猫用品"
    ],
-   "last_batch": "2026-11-28T17:53:59+00:00",
+   "last_batch": "2026-11-28T19:27:52+00:00",
    "last_error": {
     "at": "2026-11-28T04:40:01+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 154,
+   "prog": 165,
    "prog_day": "2026-11-29",
-   "ripe": [
-    "The Mandalorian",
-    "gelato pique",
-    "あつ森"
-   ],
-   "sig": "776385ac3518",
+   "ripe": [],
+   "sig": "e7443cd02e83",
    "token_cap": 1000000,
-   "tokens_today": 87531,
-   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 134420,
+   "why": "整理待ちの記事 98 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -341,12 +334,12 @@
    "runs": 19
   },
   "2026-11-29": {
-   "batches": 3,
-   "cr": 2556514,
-   "cw": 74268,
-   "in": 58,
-   "out": 13205,
-   "runs": 1
+   "batches": 4,
+   "cr": 3240474,
+   "cw": 118595,
+   "in": 79,
+   "out": 15746,
+   "runs": 2
   }
  }
 }
