@@ -1,32 +1,32 @@
 {
- "admin": "f0a3b9325bce",
- "admin-ai": "dc1ad0dd7dd3",
+ "admin": "fe38d190c3ce",
+ "admin-ai": "1314bc0c0be2",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "4a33fa43"
+   "8820fd5a"
   ],
   "tokens": [
    "AI 編集のトークン",
    "97f890b0"
   ]
  },
- "admin-boards": "0af22c5c058c",
+ "admin-boards": "81757278aa5f",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "e3ef381e"
+   "9709b67f"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "1bedba2c904c",
+ "admin-emblem": "bc53e3462765",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "b873090a"
+   "2e74e0e9"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "ff0894be1036",
+ "admin-now": "604bc1264552",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "5c235c23"
+   "2c908c9d"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "ec6db87c"
+   "bf0ba78b"
   ],
   "term-panel": [
    "ライブログ",
-   "99e548fe"
+   "8053968b"
   ]
  },
- "admin-system": "f6363d10e4b7",
+ "admin-system": "540dd1662a3b",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "139a9330"
+   "cc543035"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "35358a70"
+   "9532e1f5"
   ]
  },
  "admin_marks": {},
- "heat": "b49358feb4ee",
+ "heat": "45fb54d731ed",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "a3eeec86"
+   "00e55609"
   ],
   "ranking": [
    "ランキング",
-   "1dbaef43"
+   "ed3021ab"
   ]
  },
- "index": "fc7de82f99f4",
+ "index": "6d780b89718a",
  "index_marks": {
   "front": [
    "トップ",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "44f6395e"
+   "6cf456d5"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -196,6 +196,6 @@
    "de051232"
   ]
  },
- "updated": "11.29 08:42",
+ "updated": "11.29 08:54",
  "wishlist": "c888b5e61d5e"
 }
