@@ -603,6 +603,57 @@
   "k": null,
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/008EsxBagy1iji9sz7czgj32wm1y9npd.jpg": {
+  "w": 2000,
+  "h": 1343,
+  "target": 720,
+  "v": 3,
+  "local": "pics/e90482463087bce7.webp",
+  "out": [
+   1280,
+   860
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    4,
+    3,
+    4,
+    4,
+    14,
+    45,
+    4,
+    3,
+    6,
+    5,
+    3
+   ],
+   [
+    1,
+    2,
+    4,
+    33,
+    32,
+    4,
+    3,
+    4,
+    5,
+    3,
+    4,
+    5
+   ]
+  ],
+  "c": "#896a57",
+  "k": null,
+  "p": [
+   0.115,
+   0.243,
+   0.902,
+   0.517
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/008kvqgEgy1ijhnu5rxwnj31401ft1ky.jpg": {
   "w": 1440,
   "h": 1865,
@@ -1558,6 +1609,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.cwibc.co.id/media/images/2026/11/5LBLltnCIZ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
+  "w": 1200,
+  "h": 674,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.cwibc.co.id/media/images/2026/11/oRQLd5csgB.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
   "w": 1200,
   "h": 674,
@@ -2162,12 +2219,6 @@
   "target": 720,
   "v": 3
  },
- "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38769/headline/ss01.jpg": {
-  "w": 1280,
-  "h": 960,
-  "target": 720,
-  "v": 3
- },
  "https://daebak.tokyo/wp-content/uploads/2026/11/thumb_2_thumb_2_2026-11-24-221855_20261124_20261124.webp": {
   "w": 332,
   "h": 200,
@@ -2634,12 +2685,6 @@
    0.802
   ]
  },
- "https://hotelbank.jp/wp-content/uploads/eyecatch-196068-auto.png": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://i.abcnewsfe.com/a/77b6f167-999d-433a-9332-93938dc147c3/MANDO1-DISNEY-AB-260513_1778708196774_hpMain_16x9.jpg?w=1600": {
   "w": 1600,
   "h": 900,
@@ -2932,12 +2977,6 @@
  "https://image.news.livedoor.com/newsimage/stf/7/7/778cd_1604_1926b238_04d3d8ee.jpg": {
   "w": 1200,
   "h": 560,
-  "target": 720,
-  "v": 3
- },
- "https://image.news.livedoor.com/newsimage/stf/9/9/992be_1838_52303757c3fef1b5ce51d52f2bfde838.jpg": {
-  "w": 799,
-  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -6518,6 +6557,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/e44c81198e3b9489ed35c00b5d6590e1cfa490b2d275df20b24faefca38e3d1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F509b042e286b7a04b1e139799ea5b5bd.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/e712067fe5ff4b2c67664ac993822995275d04599968e947d0b292a8c7f34e20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpeoplenews.tw%2F1d97a3c4c2cd71f63a06cbcfdd02fb2b": {
   "w": 1200,
   "h": 675,
@@ -6938,12 +6983,6 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/elizabeth-olsen-s-scarlet-witch-hovers-in-mcu-wandavision-art.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/harry-potter-hagrid.jpg?w=1600&h=900&fit=crop": {
@@ -7796,6 +7835,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.UkILZE-lUsWeCXTxfIBuyw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.V9oUOErfpMDYxDF0Sjo6Hg&pid=News&w=800": {
   "w": 700,
   "h": 700,
@@ -7860,9 +7905,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT._s_rSVSrf8pNPNmLkl1NEw&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.ZRsRV_tnoS0vqN9tmoF0dw&pid=News&w=960": {
   "w": 700,
-  "h": 400,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.ZslXDjx0Y9RB6683PtQRpw&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
   "target": 720,
   "v": 3
  },
@@ -8128,6 +8179,18 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.mQTF22h3eLcfoF73YskTwg&pid=News&w=960": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.nq9Ulw10i2tG03yGTn0VVQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 525,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
   "h": 525,
@@ -8230,12 +8293,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.sWV-gAaJMZHf6trewXSgIg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.sjI9owlE0YZK_hqyw64qEw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8293,6 +8350,12 @@
    0.851,
    0.603
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.uMZdLrTJZcVLdXvBmXZ_gA&pid=News&w=912": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wMDJDLbYtJdMj5WoIR677w&pid=News&w=1200": {
   "w": 700,
@@ -8650,9 +8713,9 @@
   "target": 1280,
   "v": 3
  },
- "https://www.inside-games.jp/imgs/ogp_f/1813229.jpg": {
-  "w": 600,
-  "h": 600,
+ "https://www.inside-games.jp/imgs/zoom/1813231.jpg": {
+  "w": 529,
+  "h": 1040,
   "target": 720,
   "v": 3
  },
@@ -8757,12 +8820,6 @@
   "w": 2560,
   "h": 1708,
   "target": 1280,
-  "v": 3
- },
- "https://www.talkesport.com/wp-content/uploads/wesg2018finals.jpg": {
-  "w": 720,
-  "h": 540,
-  "target": 720,
   "v": 3
  },
  "https://www.techjuice.pk/wp-content/uploads/2026/09/hbos-harry-potter-reboot-just-split-the-fandom-in-two-techjuice-252142.jpg": {
