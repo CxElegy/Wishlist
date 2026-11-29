@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-11-27T20:43:01+00:00",
-"text": "2026-11-28 第 2 バッチを出刊：あつ森（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 3,160・キャッシュ読み 42.4万・出力 1,438",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.35,
-"mem_total": 16868675584,
-"mem_free": 15776509952,
-"disk_used": 11248865280,
-"disk_free": 62564233216,
-"disk_total": 73813098496,
-"peak": 608620544
-},
-"batch": 2,
-"boards": [
-"あつ森"
-],
-"stories": 3,
-"left": 0,
-"edited": 12,
-"run": 1795811532.9993322,
-"tok": {
-"in": 9,
-"cw": 3151,
-"cr": 424463,
-"out": 1438,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 429061,
-"secs": 648,
-"run_tok": {
-"in": 32,
-"cw": 57910,
-"cr": 1258384,
-"out": 6278,
-"calls": 17,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-27T21:37:12+00:00",
 "text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、チェーンソーマン、星巴克马克杯、绝区零（4 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 64.2万・出力 3,153",
 "level": "ok",
@@ -2083,5 +2042,52 @@
 "at": "2026-11-29T14:40:51+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
+},
+{
+"at": "2026-11-29T14:47:17+00:00",
+"text": "2026-11-29 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 10（16 版面・61 本・残り 2 版面） · token 新規入力 4.4万・キャッシュ読み 57.9万・出力 2,297",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.83,
+"mem_total": 16868675584,
+"mem_free": 15929790464,
+"disk_used": 11179098112,
+"disk_free": 62634000384,
+"disk_total": 73813098496,
+"peak": 447188992
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"Vaundy",
+"dota2",
+"あつ森",
+"ぐでたま",
+"三星手机",
+"哈利波特剧集",
+"星巴克马克杯",
+"滑雪",
+"漫威电影",
+"猫用品"
+],
+"stories": 61,
+"left": 2,
+"edited": 21,
+"run": null,
+"tok": {
+"in": 17,
+"cw": 44034,
+"cr": 578614,
+"out": 2297,
+"calls": 9,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 624962
 }
 ]
