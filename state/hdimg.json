@@ -2299,12 +2299,6 @@
   "target": 1280,
   "v": 3
  },
- "https://eeo.today/media/wp-content/uploads/2026/11/sub3-2-4.jpg": {
-  "w": 1378,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://escharts.com/metaImage/tournaments/esports-nations-cup-2026-europe-west-qualifier-dota2-2?v=1795729309": {
   "w": 1200,
   "h": 630,
@@ -2412,6 +2406,12 @@
   "h": 1080,
   "target": 1280,
   "v": 3
+ },
+ "https://gazlog.jp/wp-content/uploads/2026/11/image-179.png": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
  },
  "https://gbres.dfcfw.com/Files/iimage/20261128/DF706CF22800F96AC43ACD255C6657AB_w1315h739.jpg": {
   "w": 1315,
@@ -4212,12 +4212,6 @@
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2623982-659a4de74ad7.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -6400,18 +6394,6 @@
   "target": 1280,
   "v": 3
  },
- "https://propakistani.pk/wp-content/uploads/2026/11/GTA-6-break.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://propakistani.pk/wp-content/uploads/2026/11/samsung-S27.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://prtimes.jp/img/24163/170/resize/d24163-170-2f9a605687a1d4f41f0f-0.jpg": {
   "w": 650,
   "h": 434,
@@ -8226,6 +8208,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.nsHIAHhdox-5-fXsZ7sSfQ&pid=News&w=1200": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
+ },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
   "h": 525,
@@ -8777,6 +8765,12 @@
   "h": 630,
   "target": 720,
   "v": 3
+ },
+ "https://www.kocpc.com.tw/wp-content/uploads/2026/11/20261129152453_0_87e730-768x432.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
  },
  "https://www.lanacion.com.ar/resizer/v2/la-oficinas-de-rockstar-north-en-edimburgo-el-dia-6H2XLSKT5FBP7OLF44NGDHUSJE.jpg?auth=e2a3a72a51066a2c6ebf2d7cf8d20efc58cd23703a7befb5501ff193b921b127&width=1200&height=800&quality=70&smart=true": {
   "w": 1200,
