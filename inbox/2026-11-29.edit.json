@@ -70,7 +70,7 @@
   "三星手机": 42,
   "漫威电影": 85,
   "ILLIT": 21,
-  "dota2": 20,
+  "dota2": 22,
   "周杰伦": 34,
   "绝区零": 17,
   "MMORPG 新作": 10,
@@ -79,12 +79,12 @@
   "Astrae Oratio": 6,
   "ぐでたま": 5,
   "哈利波特剧集": 7,
-  "A2O LITE": 6,
+  "A2O LITE": 7,
   "FROM": 1,
-  "The Mandalorian": 2,
+  "The Mandalorian": 3,
   "gelato pique": 3,
   "あつ森": 2,
-  "猫用品": 4,
+  "猫用品": 5,
   "Vaundy": 1
  },
  "三星手机": [
@@ -349,6 +349,15 @@
    "refs": [
     15,
     20
+   ]
+  },
+  {
+   "headline": "Dota 2: OG’s Ceb reveals what it feels like to win back-to-back Internationals",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
    ]
   }
  ],
@@ -788,6 +797,15 @@
    "refs": [
     6
    ]
+  },
+  {
+   "headline": "韩区Spotify日榜 2026年11月26日 A2O LITE-NEON获日冠39次",
+   "highlight": "日冠39次",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "FROM": [],
@@ -850,6 +868,15 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "獣医師が教えてくれた“猫に腸活”のススメ 毎日食べるフードで始める愛猫の腸活習慣！",
+   "highlight": "猫に腸活",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
