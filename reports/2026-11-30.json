@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "7f5b19f87581",
+ "edit_sig": "a378c8a25ba4",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?6wC5t2qhtJZtllO-YhLcO",
@@ -159,31 +159,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "In an exclusive Collider interview, Melissa Anelli explains why John Lithgow could bring a missing quality to HBO's Harry Potter series.",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "Collider",
-     "title": "HBO’s New Dumbledore Replacement Is Officially Much Closer to the Harry Potter Book Series",
-     "url": "https://collider.com/harry-potter-john-lithgow-dumbledore-original-actors/"
+     "headline": "HBO's New Dumbledore Replacement Is Officially Much Closer to the Harry Potter Book Series",
+     "highlight": "",
+     "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/copy-of-collider-template-2026-11-26t130008-761.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://collider.com/harry-potter-john-lithgow-dumbledore-original-actors/",
+     "weight": "lead"
     },
     {
-     "date": "2026-11-26",
-     "n": 2,
-     "source": "UHK 港生活",
-     "title": "HBO哈利波特劇集版｜聖誕節上架5大劇情看點+演員角色陣容！石內卜選角陷爭議",
-     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdUN5ZE9WNlA2RWYxTGgwUm1WdHNqNUozcUtSYXdhQkEybFBVQ1NoSlBFRmk4Ujg3VS1rQkJGTXY3ZEY5bjdGYzdXejJCazJMTnY2cUp0UnRvRUFIQlVkcWEzYW9ZbzBucGRQbDNHN01wcmxiaEVLa0VYOXI1Yk03UDVQN1RyY3lCY0pyWDRzbGEyNXJSNjlQRWVBVFFKRDZINkdjRHp2M2xIU2MwYWhjZ2pRZzlUQ2F6MmFYNUNnZ2E4UWNCekpldTdaT09PNjhEaXZjOXlRaWFmMzYxdVRDb0lVN1ZmbnFhY1BNTnNycklGVWxHMWY4RDBiWHFid25TZFZlMHo3YXFqMklJN0dYajh5UHNtcHJWX3l0OGswQVBXTWMxdUJpUU01OVE0dTE4UEdDOFI5MkFQRUg1QzFZc3pCVVJaUGktd2lhZzJZa3RUM2c?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-11-23",
-     "n": 3,
-     "source": "Radio Times",
-     "title": "Harry Potter TV series director reveals how new Philosopher's Stone is not just a remake",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQWhWY1BvNkVuRHhVZlJJdHlEejRHV2xWU0ZWMHZSeHRIa0w5RDhfSFZ3Ukg0ckZNRTN5T01zTGhOcHFTVllNbjBPa1BaR202QVozM0tRQ0k4RzhienBsbUFlT0hEUFE0bGxNMHE0VkJSY1JqVEVvMjE0ekJreGhId2lQRG5IeUxyU3lmRUxacmRQRG01YTN0LTladktsb19o?oc=5"
+     "headline": "Harry Potter TV series director reveals how new Philosopher's Stone is not just a remake",
+     "highlight": "",
+     "image": "https://images.production.immediate.co.uk/volatile/sites/3/2026/09/DAT092525AM0260R-6ea147f-e1790344988577.jpg?resize=1200%2C630",
+     "image_via": "og:image",
+     "url": "https://www.radiotimes.com/tv/fantasy/harry-potter-tv-series-director-mark-mylod-preview-interview/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-26",
+     "headline": "HBO哈利波特劇集版｜聖誕節上架5大劇情看點+演員角色陣容！石內卜選角陷爭議",
+     "highlight": "",
+     "image": "https://resource02.ulifestyle.com.hk/ulcms/content/article/thumbnail/1280x720/2026/11/20261116133227_adb57af90b38e852807c034bac06462906ac4e66.jpg",
+     "image_via": "og:image",
+     "url": "https://hk.ulifestyle.com.hk/topic/detail/20118665/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%8A%87%E9%9B%86%E7%89%88-hbomax-%E9%9B%86%E6%95%B8-%E4%B8%8A%E6%9E%B6%E6%97%A5%E6%9C%9F-%E9%81%B8%E8%A7%92-%E6%BC%94%E5%93%A1%E8%A7%92%E8%89%B2",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
