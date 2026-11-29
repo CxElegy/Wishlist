@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-29T17:32:31+00:00",
+ "changed": true,
+ "checked": "2026-11-29T17:44:49+00:00",
  "fired": {
   "at": "2026-11-29T17:32:31+00:00",
   "results": {
@@ -95,7 +95,6 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "dota2",
@@ -104,29 +103,24 @@
     "ぐでたま",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-11-29T16:52:49+00:00",
+   "last_batch": "2026-11-29T17:43:26+00:00",
    "last_error": {
     "at": "2026-11-29T14:40:51+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 62,
+   "prog": 86,
    "prog_day": "2026-11-30",
    "ripe": [
-    "GTA 6",
-    "The Mandalorian",
-    "哈利波特剧集",
-    "漫威电影"
+    "The Mandalorian"
    ],
-   "sig": "c52bfd85d85c",
+   "sig": "482c0dcfd877",
    "token_cap": 1000000,
-   "tokens_today": 63046,
-   "why": "整理待ちの記事 60 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 117257,
+   "why": "整理待ちの記事 36 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -355,12 +349,12 @@
    "runs": 17
   },
   "2026-11-30": {
-   "batches": 7,
-   "cr": 1861599,
-   "cw": 56105,
-   "in": 49,
-   "out": 6892,
-   "runs": 1
+   "batches": 10,
+   "cr": 2751501,
+   "cw": 106533,
+   "in": 74,
+   "out": 10650,
+   "runs": 2
   }
  }
 }
