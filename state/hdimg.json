@@ -2242,12 +2242,6 @@
   "target": 720,
   "v": 3
  },
- "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/gta-vi-screenshot-official.jpg?resize=1200%2C630&ssl=1": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://i2-prod.birminghammail.co.uk/incoming/article34957733.ece/ALTERNATES/s1200/0_GettyImages-2206898952.jpg": {
   "w": 1200,
   "h": 630,
@@ -7066,6 +7060,52 @@
   "target": 1280,
   "v": 3,
   "blur": 0.391
+ },
+ "https://www.bing.com/th?id=ONUT.OORHm9GlRq9sRjoVx9A48w&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.464,
+  "local": "pics/c4680ebd5a604a10.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    8,
+    14,
+    7,
+    7,
+    15,
+    8,
+    3,
+    14,
+    11,
+    3,
+    4
+   ],
+   [
+    4,
+    4,
+    7,
+    6,
+    5,
+    11,
+    10,
+    11,
+    19,
+    8,
+    7,
+    7
+   ]
+  ],
+  "c": "#3d4b51",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.VKNe2Fj-_N5R9-YQjPoylw&pid=News&w=1116": {
   "w": 700,
