@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T07:57:05+00:00",
+ "checked": "2026-11-29T08:18:02+00:00",
  "fired": {
   "at": "2026-11-29T07:41:43+00:00",
   "results": {
@@ -92,40 +92,39 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:羽生善治",
-    "チェーンソーマン",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:サッカー日本代表",
+    "lib:スプラトゥーン3",
+    "lib:大谷翔平",
     "三星手机",
     "周杰伦",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-11-29T06:46:17+00:00",
+   "last_batch": "2026-11-29T08:14:20+00:00",
    "last_error": {
     "at": "2026-11-29T05:39:58+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 415,
+   "prog": 434,
    "prog_day": "2026-11-29",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "チェーンソーマン",
     "三星手机",
-    "漫威电影",
     "绝区零"
    ],
-   "sig": "356bbf5571b2",
+   "sig": "c6f7c75d2e6b",
    "token_cap": 1000000,
-   "tokens_today": 500250,
-   "why": "整理待ちの記事 47 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 549728,
+   "why": "整理待ちの記事 112 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -346,12 +345,12 @@
    "runs": 19
   },
   "2026-11-29": {
-   "batches": 17,
-   "cr": 9001822,
-   "cw": 459826,
-   "in": 249,
-   "out": 40175,
-   "runs": 9
+   "batches": 21,
+   "cr": 9859289,
+   "cw": 506056,
+   "in": 274,
+   "out": 43398,
+   "runs": 10
   }
  }
 }
