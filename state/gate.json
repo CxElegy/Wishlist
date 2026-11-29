@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T20:30:31+00:00",
+ "checked": "2026-11-29T21:06:58+00:00",
  "fired": {
   "at": "2026-11-29T20:30:31+00:00",
   "results": {
@@ -127,44 +127,46 @@
    "prog": 90,
    "prog_day": "2026-11-30",
    "ripe": [
+    "A2O LITE",
     "GTA 6",
     "ILLIT",
+    "dota2",
     "ぐでたま",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影"
+    "漫威电影",
+    "猫用品"
    ],
-   "sig": "5552e5fbccb0",
+   "sig": "cacfb909a4bc",
    "token_cap": 1000000,
    "tokens_today": 119313,
    "why": "整理待ちの記事 149 件（23 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零",
-    "周杰伦"
-   ],
-   "need": true,
-   "sig": "8b9344a2ed08",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
