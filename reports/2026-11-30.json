@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "71add168faa6",
+ "edit_sig": "5e3fb3bc8e5f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?6wC5t2qhtJZtllO-YhLcO",
@@ -92,31 +92,18 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
-    {
-     "date": "2026-11-29",
-     "n": 1,
-     "source": "Socialite Life on MSN",
-     "title": "Trailer roundup: Avengers: Doomsday goes out big, Melissa McCarthy becomes Patsy Ramsey",
-     "url": "https://www.msn.com/en-us/entertainment/movies/trailer-roundup-avengers-doomsday-goes-out-big-melissa-mccarthy-becomes-patsy-ramsey/ar-AA2itx8W"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 3,
-     "source": "ComicBook.com",
-     "title": "5 Marvel Favorites That Could Be 1 of Avengers: Doomsday’s Biggest Unannounced Characters",
-     "url": "https://comicbook.com/movies/list/5-marvel-favorites-that-could-be-1-of-avengers-doomsdays-biggest-unannounced-characters/"
-    },
-    {
-     "date": "2026-11-28",
-     "n": 4,
-     "source": "PChome Online 新聞",
-     "title": "復仇者聯盟5：末日崛起之你們是誰X 戰警驚奇4超人新復仇者一次看懂- 羅比頻道- 旅遊新聞",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHo4dVo2UVVpc2hNZW9weHl4aHBOZ0FCdFdYajIxYlZ1ZFBmVXlOSWhncnRaWFFaTEZ6djJjWGl1X0lGMlBra1k1S1UtTThUeTZseW5rR1BwUEhMNnJlRUoyamFIbHI5YXpqemxMZVkwVkFqOG4tby1qUzVFc094MXZoRE4zZGFKNW9GZ3RsMHo?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
+    {
+     "blurb": "Marvel finally dropped its last big Avengers: Doomsday trailer in a full Thanksgiving-week trailer roundup.",
+     "date": "2026-11-29",
+     "headline": "Trailer roundup: Avengers: Doomsday goes out big, Melissa McCarthy becomes Patsy Ramsey",
+     "highlight": "Avengers: Doomsday",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itXZd.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/entertainment/movies/trailer-roundup-avengers-doomsday-goes-out-big-melissa-mccarthy-becomes-patsy-ramsey/ar-AA2itx8W",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-11-29",
@@ -125,7 +112,18 @@
      "image": "https://hermes.media.transform.aol.com/78f73fa810a946d7c0fa895091a28e5731f6b8c7/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/d731d8d2-4784-3361-b2e2-5e049e01dab1/42d7f7ab-1c3d-46db-859c-b1c35f35167f.jpg",
      "image_via": "og:image",
      "url": "https://www.aol.com/articles/avengers-doomsday-trailer-may-revealed-120751000.html",
-     "weight": "hero"
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-28",
+     "headline": "復仇者聯盟5：末日崛起之你們是誰X 戰警驚奇4超人新復仇者一次看懂",
+     "highlight": "",
+     "image": null,
+     "source": "PChome Online 新聞",
+     "source_icon": "https://www.google.com/s2/favicons?domain=news.pchome.com.tw&sz=128",
+     "url": "https://news.pchome.com.tw/travel/pchometravel/20261129/index-79588971580564222015.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "Marvel Studios · MCU",

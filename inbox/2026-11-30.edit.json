@@ -44,7 +44,8 @@
   "GTA 6": 17,
   "三星手机": 14,
   "周杰伦": 7,
-  "チェーンソーマン": 5
+  "チェーンソーマン": 5,
+  "漫威电影": 4
  },
  "三星手机": [
   {
@@ -122,6 +123,35 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "漫威电影": [
+  {
+   "headline": "Trailer roundup: Avengers: Doomsday goes out big, Melissa McCarthy becomes Patsy Ramsey",
+   "highlight": "Avengers: Doomsday",
+   "blurb": "Marvel finally dropped its last big Avengers: Doomsday trailer in a full Thanksgiving-week trailer roundup.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Avengers: Doomsday trailer may have revealed Tobey Maguire's Spider-Man fate rumors could be true",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "復仇者聯盟5：末日崛起之你們是誰X 戰警驚奇4超人新復仇者一次看懂",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
