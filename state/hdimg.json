@@ -1802,12 +1802,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.mos.cms.futurecdn.net/n3Nbde6CWgHtPgPkVbQzjG-1920-80.jpg": {
-  "w": 1920,
-  "h": 1072,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.news33.net/news/photo/202611/119639_85460_199.jpg": {
   "w": 600,
   "h": 295,
@@ -2617,6 +2611,12 @@
    0.741,
    0.802
   ]
+ },
+ "https://hochi.news/images/subsite/yohakuto/2026/11/29/20261129-YHK1I51011-C.jpg": {
+  "w": 1200,
+  "h": 300,
+  "target": 720,
+  "v": 3
  },
  "https://i.abcnewsfe.com/a/77b6f167-999d-433a-9332-93938dc147c3/MANDO1-DISNEY-AB-260513_1778708196774_hpMain_16x9.jpg?w=1600": {
   "w": 1600,
@@ -6112,12 +6112,6 @@
   "target": 1280,
   "v": 3
  },
- "https://pbs.twimg.com/media/HYNdAB8b0AA9Zt9?format=webp&name=large": {
-  "w": 2048,
-  "h": 1863,
-  "target": 720,
-  "v": 3
- },
  "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35550948.png&M=1&s=Y&x=0&y=0&sw=600&sh=400&sl=W&fw=800&exp=3600": {
   "w": 600,
   "h": 400,
@@ -6996,12 +6990,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/james-mcavoy-and-sir-patrick-stewart-as-professor-x-in-x-men_-days-of-future-past.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/jason-from-behind-gta-6.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7196,12 +7184,6 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
-  "v": 3
- },
- "https://today-obs.line-scdn.net/0hWZRvqcmMCHVvDxR75g13IldZBARcaRJ8TT1AERoGUhVGIx9xBj1bFkMGBVkSakp0TzwTR0sOUxJCaxtxUg/w1200": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {
@@ -7582,6 +7564,12 @@
    0.767
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.3piuh1SxT9T8e2xfuHfnAQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.4JxiWMvoAswbIm6bJMkHCA&pid=News&w=1200": {
   "w": 700,
@@ -8104,9 +8092,15 @@
    0.644
   ]
  },
- "https://www.bing.com/th?id=ONUT.hOOUWy-ihw7L6oatp3UbOw&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.epiVWIajRa7kajrNAW4JNw&pid=News&w=639": {
+  "w": 639,
+  "h": 386,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.gg4Xrfz_7Xfsqpur4oSQdw&pid=News&w=700": {
   "w": 700,
-  "h": 367,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8213,6 +8207,12 @@
    0.731
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.k5V73mKeQ6eCnACNWc0KQA&pid=News&w=1024": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.lnSndiMWFEbIO7nSDNSnog&pid=News&w=1200": {
   "w": 700,
