@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T15:18:08+00:00",
+ "checked": "2026-11-29T16:17:49+00:00",
  "fired": {
   "at": "2026-11-29T14:33:45+00:00",
   "results": {
@@ -91,14 +91,10 @@
     "sig": "cd0c114474a6"
    },
    "items": [
-    "The Mandalorian",
     "lib:ONE PIECE",
     "lib:美術館の企画展",
     "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
-    "チェーンソーマン",
-    "周杰伦",
-    "绝区零"
+    "lib:転生したら剣でした 第2期"
    ],
    "last_batch": "2026-11-29T15:03:23+00:00",
    "last_error": {
@@ -106,13 +102,13 @@
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 479,
-   "prog_day": "2026-11-29",
+   "prog": 8,
+   "prog_day": "2026-11-30",
    "ripe": [],
-   "sig": "654921afbb9b",
+   "sig": "c500a89bbc67",
    "token_cap": 1000000,
-   "tokens_today": 909997,
-   "why": "整理待ちの記事 49 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 42 件（4 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
