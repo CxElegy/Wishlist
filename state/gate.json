@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T21:18:02+00:00",
+ "checked": "2026-11-29T21:32:45+00:00",
  "fired": {
   "at": "2026-11-29T20:30:31+00:00",
   "results": {
@@ -94,10 +94,8 @@
     "sig": "5552e5fbccb0"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "dota2",
     "lib:SPY×FAMILY",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
@@ -107,26 +105,21 @@
     "lib:葬送のフリーレン",
     "lib:鬼滅の刃",
     "あつ森",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-11-29T21:10:04+00:00",
+   "last_batch": "2026-11-29T21:14:01+00:00",
    "last_error": {
     "at": "2026-11-29T14:40:51+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 134,
+   "prog": 138,
    "prog_day": "2026-11-30",
-   "ripe": [
-    "A2O LITE",
-    "dota2",
-    "猫用品"
-   ],
-   "sig": "8438553d60fa",
+   "ripe": [],
+   "sig": "cdededc07c0f",
    "token_cap": 1000000,
-   "tokens_today": 188462,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 192896,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -355,11 +348,11 @@
    "runs": 17
   },
   "2026-11-30": {
-   "batches": 13,
-   "cr": 5085556,
-   "cw": 169129,
-   "in": 133,
-   "out": 19200,
+   "batches": 14,
+   "cr": 5726457,
+   "cw": 171776,
+   "in": 147,
+   "out": 20973,
    "runs": 3
   }
  }
