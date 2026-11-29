@@ -1,10 +1,5 @@
 [
 {
-"at": "2026-11-28T04:40:01+00:00",
-"text": "出刊に失敗：No module named 'requests'",
-"level": "error"
-},
-{
 "at": "2026-11-28T04:43:35+00:00",
 "text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、The Mandalorian、Vaundy（4 版面・7 本・残り 8 版面） · token 新規入力 4.2万・キャッシュ読み 43.2万・出力 1,646",
 "level": "ok",
@@ -2077,5 +2072,37 @@
 "calls": 25,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-11-29T17:37:29+00:00",
+"text": "2026-11-30 第 1 バッチを出刊：GTA 6（1 版面・4 本・残り 3 版面） · token 新規入力 4.6万・キャッシュ読み 42.8万・出力 1,836",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 1.61,
+"mem_total": 16868675584,
+"mem_free": 15444901888,
+"disk_used": 10414927872,
+"disk_free": 63398170624,
+"disk_total": 73813098496,
+"peak": 891412480
+},
+"batch": 1,
+"boards": [
+"GTA 6"
+],
+"stories": 4,
+"left": 3,
+"edited": 6,
+"run": 1795973599.7140784,
+"tok": {
+"in": 14,
+"cw": 45884,
+"cr": 428465,
+"out": 1836,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 476199
 }
 ]
