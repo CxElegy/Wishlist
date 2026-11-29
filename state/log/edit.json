@@ -1,40 +1,5 @@
 [
 {
-"at": "2026-11-28T04:43:35+00:00",
-"text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、The Mandalorian、Vaundy（4 版面・7 本・残り 8 版面） · token 新規入力 4.2万・キャッシュ読み 43.2万・出力 1,646",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.5,
-"mem_total": 16868675584,
-"mem_free": 15910682624,
-"disk_used": 11173609472,
-"disk_free": 62639489024,
-"disk_total": 73813098496,
-"peak": 453672960
-},
-"batch": 1,
-"boards": [
-"BLEACH Mirrors High",
-"GTA 6",
-"The Mandalorian",
-"Vaundy"
-],
-"stories": 7,
-"left": 8,
-"edited": 18,
-"run": null,
-"tok": {
-"in": 14,
-"cw": 42483,
-"cr": 432213,
-"out": 1646,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 476356
-},
-{
 "at": "2026-11-28T04:50:49+00:00",
 "text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、The Mandalorian、Vaundy、漫威电影（5 版面・12 本・残り 7 版面） · token 新規入力 4.5万・キャッシュ読み 64.9万・出力 2,466",
 "level": "ok",
@@ -2104,5 +2069,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 476199
+},
+{
+"at": "2026-11-29T17:39:55+00:00",
+"text": "2026-11-30 第 2 バッチを出刊：漫威电影（1 版面・4 本・残り 2 版面） · token 新規入力 1,484・キャッシュ読み 15.0万・出力 676",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 1.02,
+"mem_total": 16868675584,
+"mem_free": 15920128000,
+"disk_used": 10418692096,
+"disk_free": 63394406400,
+"disk_total": 73813098496,
+"peak": 425574400
+},
+"batch": 2,
+"boards": [
+"漫威电影"
+],
+"stories": 4,
+"left": 2,
+"edited": 6,
+"run": 1795973599.7140784,
+"tok": {
+"in": 3,
+"cw": 1481,
+"cr": 150464,
+"out": 676,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 152624
 }
 ]
