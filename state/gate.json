@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-29T12:21:27+00:00",
+ "changed": true,
+ "checked": "2026-11-29T12:37:37+00:00",
  "fired": {
   "at": "2026-11-29T12:21:27+00:00",
   "results": {
@@ -91,42 +91,32 @@
     "sig": "21397ee04102"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:筋トレ",
-    "lib:観葉植物",
+    "lib:ポケモンGO",
+    "lib:宇宙・ロケット",
+    "lib:恐竜",
+    "lib:温泉",
+    "lib:生成AI",
+    "lib:羽生善治",
+    "lib:藤井風",
     "哈利波特剧集",
-    "星巴克马克杯",
-    "猫用品"
+    "星巴克马克杯"
    ],
-   "last_batch": "2026-11-29T11:20:54+00:00",
+   "last_batch": "2026-11-29T12:30:59+00:00",
    "last_error": {
     "at": "2026-11-29T10:40:12+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 498,
+   "prog": 511,
    "prog_day": "2026-11-29",
-   "ripe": [
-    "A2O LITE",
-    "The Mandalorian",
-    "dota2",
-    "猫用品"
-   ],
-   "sig": "21397ee04102",
+   "ripe": [],
+   "sig": "b28d3dd1a185",
    "token_cap": 1000000,
-   "tokens_today": 655100,
-   "why": "整理待ちの記事 108 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 700506,
+   "why": "整理待ちの記事 91 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -347,12 +337,12 @@
    "runs": 19
   },
   "2026-11-29": {
-   "batches": 29,
-   "cr": 11659216,
-   "cw": 604199,
-   "in": 326,
-   "out": 50575,
-   "runs": 12
+   "batches": 30,
+   "cr": 12371554,
+   "cw": 647218,
+   "in": 347,
+   "out": 52941,
+   "runs": 13
   }
  }
 }
