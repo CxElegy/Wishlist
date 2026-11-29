@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T17:44:49+00:00",
+ "checked": "2026-11-29T18:17:47+00:00",
  "fired": {
   "at": "2026-11-29T17:32:31+00:00",
   "results": {
@@ -96,31 +96,26 @@
    "items": [
     "A2O LITE",
     "ILLIT",
-    "The Mandalorian",
     "dota2",
-    "lib:世界最強の魔女、始めました",
-    "lib:将棋",
     "ぐでたま",
     "三星手机",
     "周杰伦",
     "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-11-29T17:43:26+00:00",
+   "last_batch": "2026-11-29T17:46:57+00:00",
    "last_error": {
     "at": "2026-11-29T14:40:51+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 86,
+   "prog": 90,
    "prog_day": "2026-11-30",
-   "ripe": [
-    "The Mandalorian"
-   ],
-   "sig": "482c0dcfd877",
+   "ripe": [],
+   "sig": "ff2a9de2fa0c",
    "token_cap": 1000000,
-   "tokens_today": 117257,
-   "why": "整理待ちの記事 36 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 119313,
+   "why": "整理待ちの記事 10 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -349,11 +344,11 @@
    "runs": 17
   },
   "2026-11-30": {
-   "batches": 10,
-   "cr": 2751501,
-   "cw": 106533,
-   "in": 74,
-   "out": 10650,
+   "batches": 11,
+   "cr": 2911282,
+   "cw": 107753,
+   "in": 78,
+   "out": 11482,
    "runs": 2
   }
  }
