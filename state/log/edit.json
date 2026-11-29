@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-11-28T02:48:12+00:00",
-"text": "2026-11-28 第 4 バッチを出刊：绝区零（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 889・キャッシュ読み 8.1万・出力 372",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.69,
-"mem_total": 16868675584,
-"mem_free": 15962501120,
-"disk_used": 10422583296,
-"disk_free": 63390515200,
-"disk_total": 73813098496,
-"peak": 408989696
-},
-"batch": 4,
-"boards": [
-"绝区零"
-],
-"stories": 1,
-"left": 0,
-"edited": 18,
-"run": 1795833086.3517878,
-"tok": {
-"in": 2,
-"cw": 887,
-"cr": 81486,
-"out": 372,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 82747,
-"secs": 1006,
-"run_tok": {
-"in": 29,
-"cw": 53226,
-"cr": 1054534,
-"out": 3647,
-"calls": 15,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-28T04:40:01+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2077,5 +2036,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 169283
+},
+{
+"at": "2026-11-29T16:52:49+00:00",
+"text": "2026-11-30 第 7 バッチを出刊：绝区零（1 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 657・キャッシュ読み 8.5万・出力 365",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.37,
+"mem_total": 16868675584,
+"mem_free": 15958548480,
+"disk_used": 10441687040,
+"disk_free": 63371411456,
+"disk_total": 73813098496,
+"peak": 407248896
+},
+"batch": 7,
+"boards": [
+"绝区零"
+],
+"stories": 0,
+"left": 0,
+"edited": 6,
+"run": 1795969911.7285404,
+"tok": {
+"in": 2,
+"cw": 655,
+"cr": 84597,
+"out": 365,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 85619,
+"secs": 1258,
+"run_tok": {
+"in": 49,
+"cw": 56105,
+"cr": 1861599,
+"out": 6892,
+"calls": 25,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
