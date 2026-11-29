@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "edit_sig": "ca2bba285cc0",
+ "edit_sig": "b2e920dc7064",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -488,17 +488,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Amazonブラックフライデーでジェラート ピケの人気商品がお得に。",
      "date": "2026-11-29",
-     "n": 4,
-     "source": "スポーツ報知",
-     "title": "【Amazonブラックフライデー】ジェラート ピケがセール中 お得になった人気商品がこちら！",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jLW1Mb3MydDVRTWFLWVVSMkxlM1gxbi1TbGMxa3gzZDNhSGZaaVZha1pQcndBWWhHaS1GWmxUUmswb0c5SjB0bVFWWEtrY2pBZXJhcXppTnFrNUJvX3oyMDJpZElLcTZLYWowN0F0ZlVQUEt6?oc=5"
+     "headline": "【Amazonブラックフライデー】ジェラート ピケがセール中 お得になった人気商品がこちら！",
+     "highlight": "ジェラート ピケがセール中",
+     "image": "https://hochi.news/images/subsite/yohakuto/2026/11/29/20261129-YHK1I51011-C.jpg",
+     "image_via": "og:image",
+     "url": "https://hochi.news/articles/20261129-YHK1T51001.html?genre=fashion",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
