@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T11:33:00+00:00",
+ "checked": "2026-11-29T12:17:59+00:00",
  "fired": {
   "at": "2026-11-29T10:32:30+00:00",
   "results": {
@@ -117,11 +117,16 @@
    "need": true,
    "prog": 498,
    "prog_day": "2026-11-29",
-   "ripe": [],
-   "sig": "89a5a1f16e8a",
+   "ripe": [
+    "A2O LITE",
+    "The Mandalorian",
+    "dota2",
+    "猫用品"
+   ],
+   "sig": "21397ee04102",
    "token_cap": 1000000,
    "tokens_today": 655100,
-   "why": "整理待ちの記事 108 件（17 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 108 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
