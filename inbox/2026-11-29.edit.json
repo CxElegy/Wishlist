@@ -60,14 +60,14 @@
   }
  ],
  "_covered": {
-  "GTA 6": 98,
+  "GTA 6": 107,
   "三星手机": 35,
-  "漫威电影": 59,
+  "漫威电影": 69,
   "ILLIT": 18,
   "dota2": 20,
-  "周杰伦": 24,
-  "绝区零": 11,
-  "MMORPG 新作": 5,
+  "周杰伦": 30,
+  "绝区零": 14,
+  "MMORPG 新作": 10,
   "チェーンソーマン": 7,
   "滑雪": 10,
   "Astrae Oratio": 6,
@@ -203,7 +203,8 @@
     12,
     15,
     7,
-    39
+    39,
+    65
    ],
    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/peggy-carter-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop"
   },
@@ -335,7 +336,9 @@
    "weight": "lead",
    "refs": [
     9,
-    23
+    23,
+    29,
+    28
    ]
   },
   {
@@ -408,6 +411,15 @@
    "refs": [
     7
    ]
+  },
+  {
+   "headline": "绝区零3.5 新角色休琪·赫蒙德登场",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
   }
  ],
  "MMORPG 新作": [
@@ -442,6 +454,18 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글 매출 1위",
+   "highlight": "구글 매출 1위",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    9,
+    10,
+    8
    ]
   }
  ],

@@ -1216,6 +1216,12 @@
   "target": 720,
   "v": 3
  },
+ "https://attach.setn.com/newsimages/2026/11/28/5807011-PH.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
+ },
  "https://biz.chosun.com/resizer/v2/B3XEXTQVOZGNPM64ORXFODGLRY.jpg?auth=3121660b40e3f1261375086702b774e33632535c5e622ab683b1ac5a6d019d65&width=718&height=376&smart=true": {
   "w": 718,
   "h": 376,
@@ -2145,12 +2151,6 @@
   "target": 1280,
   "v": 3
  },
- "https://eeo.today/media/wp-content/uploads/2026/11/sub3-2-4.jpg": {
-  "w": 1378,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://escharts.com/metaImage/tournaments/esports-nations-cup-2026-europe-west-qualifier-dota2-2?v=1795729309": {
   "w": 1200,
   "h": 630,
@@ -2270,6 +2270,12 @@
   "h": 1080,
   "target": 1280,
   "v": 3
+ },
+ "https://gazlog.jp/wp-content/uploads/2026/11/image-179.png": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
  },
  "https://gbres.dfcfw.com/Files/iimage/20261128/DF706CF22800F96AC43ACD255C6657AB_w1315h739.jpg": {
   "w": 1315,
@@ -4064,12 +4070,6 @@
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2623982-659a4de74ad7.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -6258,18 +6258,6 @@
   "target": 1280,
   "v": 3
  },
- "https://propakistani.pk/wp-content/uploads/2026/11/GTA-6-break.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://propakistani.pk/wp-content/uploads/2026/11/samsung-S27.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://prtimes.jp/img/24163/170/resize/d24163-170-2f9a605687a1d4f41f0f-0.jpg": {
   "w": 650,
   "h": 434,
@@ -7696,6 +7684,12 @@
    0.607
   ]
  },
+ "https://www.bing.com/th?id=ONUT.JVn-BJol_kR2zKs07t3uIQ&pid=News&w=1200": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
+ },
  "https://www.bing.com/th?id=ONUT.Ju6WKrVQcyGqGdNScF8VLQ&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -8071,6 +8065,12 @@
   "h": 466,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.nsHIAHhdox-5-fXsZ7sSfQ&pid=News&w=1200": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
  },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
@@ -8842,57 +8842,6 @@
    0.771,
    1.0
   ]
- },
- "https://wx2.sinaimg.cn/orj480/889310f9ly1ijir6n32j8j20u014077y.jpg": {
-  "w": 1080,
-  "h": 1440,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/0101eead6e114d3d.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    6,
-    7,
-    8,
-    10,
-    11,
-    11,
-    11,
-    12,
-    8,
-    6,
-    5,
-    5
-   ],
-   [
-    1,
-    3,
-    14,
-    11,
-    8,
-    18,
-    10,
-    2,
-    3,
-    13,
-    11,
-    8
-   ]
-  ],
-  "c": "#7e7b76",
-  "k": [
-   0.143,
-   0.154,
-   0.832,
-   0.857
-  ],
-  "p": null
  },
  "https://x0.ifengimg.com/res/2026/41542A6698301CBDB380091A044E19D331EFE3AA_size70_w1080_h460.jpg": {
   "w": 1080,
