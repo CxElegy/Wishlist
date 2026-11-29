@@ -18,7 +18,8 @@
    "weight": "normal",
    "refs": [
     13,
-    22
+    22,
+    49
    ]
   },
   {
@@ -46,17 +47,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    41
+    41,
+    45
    ]
   }
  ],
  "_covered": {
-  "GTA 6": 43,
-  "三星手机": 18,
-  "周杰伦": 12,
+  "GTA 6": 59,
+  "三星手机": 21,
+  "周杰伦": 15,
   "チェーンソーマン": 5,
-  "漫威电影": 24,
-  "绝区零": 3,
+  "漫威电影": 33,
+  "绝区零": 6,
   "哈利波特剧集": 7,
   "The Mandalorian": 2,
   "ILLIT": 3,
@@ -89,7 +91,8 @@
    "refs": [
     11,
     8,
-    15
+    15,
+    21
    ]
   },
   {
@@ -142,6 +145,15 @@
    "refs": [
     9,
     11
+   ]
+  },
+  {
+   "headline": "昆凌周杰伦野外挖黑松露，首次知晓长在土里，周董穿搭引春夏秋冬混搭风",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],
@@ -209,11 +221,37 @@
    "weight": "normal",
    "refs": [
     17,
-    22
+    22,
+    10,
+    28,
+    30
    ]
   }
  ],
- "绝区零": [],
+ "绝区零": [
+  {
+   "headline": "\"Zenless Zone Zero\" Ver.3.4 Arrives December 2",
+   "highlight": "December 2",
+   "blurb": "Ver.3.4 \"Finally, the Day's Long End\" releases Wednesday, December 2, with a new Agent.",
+   "weight": "hero",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2026-12-02",
+    "label": "Ver.3.4 配信開始"
+   }
+  },
+  {
+   "headline": "Zenless Zone Zero 3.4 Adds Free S-Rank Robin in Honkai: Star Rail Collab",
+   "highlight": "Free S-Rank Robin",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
  "哈利波特剧集": [
   {
    "headline": "HBO Max puts its 8-episode Harry Potter series on Christmas Day",
