@@ -1,42 +1,5 @@
 [
 {
-"at": "2026-11-28T04:54:19+00:00",
-"text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、The Mandalorian、Vaundy、三星手机、漫威电影（6 版面・20 本・残り 6 版面） · token 新規入力 4.6万・キャッシュ読み 72.2万・出力 2,982",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.44,
-"mem_total": 16868675584,
-"mem_free": 15937720320,
-"disk_used": 11186782208,
-"disk_free": 62626316288,
-"disk_total": 73813098496,
-"peak": 433762304
-},
-"batch": 1,
-"boards": [
-"BLEACH Mirrors High",
-"GTA 6",
-"The Mandalorian",
-"Vaundy",
-"三星手机",
-"漫威电影"
-],
-"stories": 20,
-"left": 6,
-"edited": 18,
-"run": null,
-"tok": {
-"in": 21,
-"cw": 46442,
-"cr": 722488,
-"out": 2982,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 771933
-},
-{
 "at": "2026-11-28T04:57:57+00:00",
 "text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、MMORPG 新作、The Mandalorian、Vaundy、三星手机 ほか 1（7 版面・25 本・残り 5 版面） · token 新規入力 4.8万・キャッシュ読み 79.8万・出力 3,660",
 "level": "ok",
@@ -2097,5 +2060,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 315290
+},
+{
+"at": "2026-11-29T17:46:57+00:00",
+"text": "2026-11-30 第 4 バッチを出刊：The Mandalorian（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 1,224・キャッシュ読み 16.0万・出力 832",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.86,
+"mem_total": 16868675584,
+"mem_free": 15923929088,
+"disk_used": 10425499648,
+"disk_free": 63387598848,
+"disk_total": 73813098496,
+"peak": 438349824
+},
+"batch": 4,
+"boards": [
+"The Mandalorian"
+],
+"stories": 2,
+"left": 0,
+"edited": 8,
+"run": 1795973599.7140784,
+"tok": {
+"in": 4,
+"cw": 1220,
+"cr": 159781,
+"out": 832,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 161837,
+"secs": 818,
+"run_tok": {
+"in": 29,
+"cw": 51648,
+"cr": 1049683,
+"out": 4590,
+"calls": 15,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

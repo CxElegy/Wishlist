@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "a378c8a25ba4",
+ "edit_sig": "b44af9fc5acc",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?6wC5t2qhtJZtllO-YhLcO",
@@ -350,24 +350,29 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-28",
-     "n": 1,
-     "source": "Jedi News",
-     "title": "The Mandalorian and Grogu is Among 20 Finalists for Best Visual Effects at the Academy Awards",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONjRxVHNZTjZaTGROUHp6MzJZMlQybHZJN3ZWdk9KRl9PekdwSHYxcHdORy1OdzQtN05fZjRWV2d0X0k4NFJyWmxIVVhjLUlia0h4SDNMZmc3THNWVk4xWkNUblJqTGVZcmZiZFdwN2YyVU5SRlFfV2lBNVMyUndvMEFqakhWTlF6cnpKTy13dXh5QmQwNXlfZEhDZXROVFhHbndrZV92NjIxeXg3dDluZ0pzSEdHT2ZPM0lRbzVucWdiSGttdldITTJBMVBjRVZN?oc=5"
+     "headline": "The Mandalorian and Grogu is Among 20 Finalists for Best Visual Effects at the Academy Awards",
+     "highlight": "20 Finalists",
+     "image": "https://www.jedinews.com/wp-content/uploads/2026/09/the-making-of-the-mandalorian-and-grogu-rotta-the-hutt-03-Sept26.jpeg",
+     "image_via": "AI 挑选",
+     "url": "https://www.jedinews.com/events/articles/the-mandalorian-and-grogu-is-among-20-finalists-for-best-visual-effects-at-the-academy-awards/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-26",
-     "n": 2,
-     "source": "The Hollywood Reporter",
-     "title": "Disney Admits ‘The Mandalorian and Grogu’ Disappointed at Box Office | THR News Video",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1FkOGZMUjZoRGowSUZPWGNpeFY2ODVIQXE3dVpzOGNrXzZSR1M1SjUxbjF1NE9UckRwZUg0d3lwbU9udWJWZFBHcC1sSWl6UThmenYzbUtDV1lfUGctWG4yRDRtaDZBR0tOZFlQNWgyTXFaamxVZEw2UzhIamx3dlR3azZ1NkxKOGVhTU54RjlFbDdCaXM1X083c1kyTjVkS2pXcDlIWXdJUQ?oc=5"
+     "headline": "Disney Admits 'The Mandalorian and Grogu' Disappointed at Box Office",
+     "highlight": "",
+     "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/THND-FF-000193-H-2026.jpg?w=1296&h=730&crop=1",
+     "image_via": "og:image",
+     "url": "https://www.hollywoodreporter.com/video/disney-admits-mandalorian-and-grogu-disappointed-box-office-video/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
