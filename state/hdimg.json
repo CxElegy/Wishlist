@@ -607,6 +607,57 @@
    0.437
   ]
  },
+ "http://wx2.sinaimg.cn/middle/006aPT79gy1ijgzpkkq3vj316q1kw111.jpg": {
+  "w": 1538,
+  "h": 2048,
+  "target": 720,
+  "v": 3,
+  "local": "pics/567f62e26fbfd235.webp",
+  "out": [
+   961,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    1,
+    9,
+    20,
+    16,
+    16,
+    18,
+    10,
+    4,
+    1,
+    2,
+    1
+   ],
+   [
+    3,
+    3,
+    17,
+    18,
+    17,
+    13,
+    5,
+    5,
+    5,
+    5,
+    4,
+    5
+   ]
+  ],
+  "c": "#aba6a3",
+  "k": null,
+  "p": [
+   0.094,
+   0.068,
+   0.786,
+   0.806
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/006dNg2Pgy1ijciuvbjqxj30xi1cn440.jpg": {
   "w": 1206,
   "h": 1751,
@@ -1988,6 +2039,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Harry-Gryffindor-Quidditch-Harry-Potter-and-the-Philosophers-Stone.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Harry-Potter-HBO-TV-Series-Diagon-Alley-1990s-Fashion.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -3019,6 +3076,12 @@
   "w": 1024,
   "h": 683,
   "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i9Ig0.img": {
+  "w": 1190,
+  "h": 768,
+  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i9b5M.img": {
@@ -8075,12 +8138,6 @@
    0.603
   ]
  },
- "https://www.bing.com/th?id=ONUT.v7pa4LSzXCbdWru3ETao3A&pid=News&w=1190": {
-  "w": 700,
-  "h": 451,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.wMDJDLbYtJdMj5WoIR677w&pid=News&w=1200": {
   "w": 700,
   "h": 390,
@@ -8308,6 +8365,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/Dota2-shanghai-skyline-wykrhm.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://www.diarypoint.com/news/photo/202610/6286_5865_2045.jpg": {
@@ -8647,7 +8710,7 @@
  "https://wx4.sinaimg.cn/orj480/008eBViFly1iji6ka82xkj30k00zk0ug.jpg": {
   "w": 720,
   "h": 1280,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/2b6be35648e1b1f3.webp",
   "out": [
