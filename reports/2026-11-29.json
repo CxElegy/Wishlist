@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "edit_sig": "6add625b4dc0",
+ "edit_sig": "9722e5a989ec",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -465,33 +465,6 @@
     "bg": "#0E1016",
     "fg": "#EEF1F6",
     "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
-   "facts": [],
-   "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-11-28",
-     "n": 3,
-     "source": "山陽新聞",
-     "title": "浪川大輔、40代でジェラピケに目覚める 下野紘からツッコミ「女子大生みたい（笑）」【声優と夜あそび】",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJNWswbHRTZUQ5bTJvWmdNVEw5UTk4RmtjbEVUMHlxbHpoTm41X1ZjdktKeThxeDFfMzRLZnhkb3lGNjJHNDlmaDd2UXl2MEsxYTMtOExvd2VXVW8teUswUkdzOFFDSU1QUXJTazY2MA?oc=5"
-    }
-   ],
-   "section": "好物",
-   "stories": [],
-   "subtitle": "ジェラート ピケ · ルームウェア",
-   "theme": {
-    "accent": "#EE8FA7",
-    "alt_accent": "#F4B6C6",
-    "alt_bg": "#BFE3DA",
-    "alt_fg": "#3F4F4B",
-    "bg": "#FFF6F3",
-    "fg": "#5A4049",
-    "font": "serif",
     "split": true
    }
   },
@@ -1045,22 +1018,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-11-26",
-     "n": 11,
-     "source": "note",
-     "title": "[2026–27] Top 3 Luxury Ski Hotels in Niseko | Comparing Ski-in Access, Hot Springs, and Convenience",
-     "url": "https://note.com/japan_trip365/n/n6db42e3eb9b9?hl=en"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 12,
-     "source": "白馬八方尾根スキー場",
-     "title": "HAKUBA HAPPO-ONE SNOW RESORT | HAKUBAVALLEY",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yX0VLbWx5RVVGZW04WUtDRjd6S0ZtWEFlUXZsZkM5Q3hNcXJvdDZMUXdybUJDbkZzLU9DOWl1dmUwZw?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -1259,6 +1216,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
+   "facts": [],
+   "last": {
+    "date": "2026-11-28",
+    "headline": "スヌーピー×ジェラピケの新作コレクションを一挙紹介！大人気だった17年AWコラボがアップデートして登場",
+    "url": "https://www.walkerplus.com/article/1149488/"
+   },
+   "name": "gelato pique",
+   "quiet": true,
+   "section": "好物",
+   "status": "10/20 Mrs. GREEN APPLE 联名发售 · 10/21 三丽鸥联名第 2 弾 · 福袋 2027 待公布（往年 10 月底抽选）",
+   "stories": [],
+   "subtitle": "ジェラート ピケ · ルームウェア",
+   "theme": {
+    "accent": "#EE8FA7",
+    "alt_accent": "#F4B6C6",
+    "alt_bg": "#BFE3DA",
+    "alt_fg": "#3F4F4B",
+    "bg": "#FFF6F3",
+    "fg": "#5A4049",
+    "font": "serif",
+    "split": true
    }
   },
   {

@@ -1282,6 +1282,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/155950/6b098b49536a3.png": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-29"
+ },
  "https://assets.st-note.com/production/uploads/images/336983412/rectangle_large_type_2_6ab3f3f2b8f17348b881bc944d8c523f.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
