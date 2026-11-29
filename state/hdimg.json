@@ -3373,6 +3373,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itsAB.img": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2hU8TF.img": {
   "w": 1920,
   "h": 1023,
@@ -6168,61 +6174,6 @@
    0.787
   ],
   "p": null
- },
- "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35558448.jpg&M=1&x=&y=&sw=&sh=&sl=W&fw=800&exp=3600": {
-  "w": 799,
-  "h": 532,
-  "target": 720,
-  "v": 3,
-  "local": "pics/0c43b355ef3f8e23.webp",
-  "out": [
-   799,
-   532
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    5,
-    3,
-    11,
-    19,
-    12,
-    3,
-    5,
-    3,
-    16,
-    15,
-    7,
-    1
-   ],
-   [
-    1,
-    7,
-    19,
-    19,
-    20,
-    8,
-    5,
-    5,
-    5,
-    5,
-    3,
-    3
-   ]
-  ],
-  "c": "#705d5f",
-  "k": [
-   0.147,
-   0.603,
-   0.229,
-   0.692
-  ],
-  "p": [
-   0.0,
-   0.047,
-   0.953,
-   0.946
-  ]
  },
  "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35560708.png&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=800&exp=3600": {
   "w": 800,
