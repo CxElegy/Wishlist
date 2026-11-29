@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-29T06:37:49+00:00",
+ "changed": true,
+ "checked": "2026-11-29T07:14:43+00:00",
  "fired": {
   "at": "2026-11-29T06:37:49+00:00",
   "results": {
@@ -91,36 +91,26 @@
     "sig": "95fa2a2d6f37"
    },
    "items": [
-    "A2O LITE",
     "ILLIT",
     "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
+    "lib:羽生善治",
     "チェーンソーマン",
     "三星手机",
     "滑雪"
    ],
-   "last_batch": "2026-11-29T03:46:15+00:00",
+   "last_batch": "2026-11-29T06:46:17+00:00",
    "last_error": {
     "at": "2026-11-29T05:39:58+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 405,
+   "prog": 415,
    "prog_day": "2026-11-29",
-   "ripe": [
-    "A2O LITE"
-   ],
-   "sig": "95fa2a2d6f37",
+   "ripe": [],
+   "sig": "440b2a42c026",
    "token_cap": 1000000,
-   "tokens_today": 450996,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 500250,
+   "why": "整理待ちの記事 19 件（6 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -341,12 +331,12 @@
    "runs": 19
   },
   "2026-11-29": {
-   "batches": 16,
-   "cr": 7694899,
-   "cw": 413944,
-   "in": 211,
-   "out": 36841,
-   "runs": 8
+   "batches": 17,
+   "cr": 9001822,
+   "cw": 459826,
+   "in": 249,
+   "out": 40175,
+   "runs": 9
   }
  }
 }
