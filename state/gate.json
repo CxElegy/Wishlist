@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-29T09:25:36+00:00",
+ "checked": "2026-11-29T10:18:01+00:00",
  "fired": {
   "at": "2026-11-29T09:25:36+00:00",
   "results": {
@@ -94,34 +94,30 @@
     "A2O LITE",
     "The Mandalorian",
     "dota2",
-    "gelato pique",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:サッカー日本代表",
-    "lib:スプラトゥーン3",
-    "lib:大谷翔平",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:ユニクロ",
+    "lib:大相撲",
+    "lib:無印良品",
     "周杰伦",
-    "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-11-29T08:26:30+00:00",
+   "last_batch": "2026-11-29T09:39:18+00:00",
    "last_error": {
-    "at": "2026-11-29T05:39:58+00:00",
+    "at": "2026-11-29T09:32:47+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 440,
+   "prog": 451,
    "prog_day": "2026-11-29",
-   "ripe": [
-    "滑雪"
-   ],
-   "sig": "6d31740c7ca9",
+   "ripe": [],
+   "sig": "b6ad9788ce8d",
    "token_cap": 1000000,
-   "tokens_today": 552855,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 600616,
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -342,12 +338,12 @@
    "runs": 19
   },
   "2026-11-29": {
-   "batches": 23,
-   "cr": 10011376,
-   "cw": 508416,
-   "in": 278,
-   "out": 44161,
-   "runs": 10
+   "batches": 24,
+   "cr": 10594557,
+   "cw": 554209,
+   "in": 295,
+   "out": 46112,
+   "runs": 11
   }
  }
 }
