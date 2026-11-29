@@ -398,6 +398,52 @@
    1.0
   ]
  },
+ "http://wx1.sinaimg.cn/middle/008kvqgEgy1ijiv917sdfj30u01a8dzi.jpg": {
+  "w": 1080,
+  "h": 1664,
+  "target": 720,
+  "v": 3,
+  "local": "pics/2770cfcaa65cf52f.webp",
+  "out": [
+   831,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    7,
+    9,
+    10,
+    10,
+    12,
+    12,
+    8,
+    7,
+    6,
+    7,
+    6
+   ],
+   [
+    7,
+    9,
+    11,
+    7,
+    6,
+    21,
+    7,
+    7,
+    7,
+    9,
+    6,
+    4
+   ]
+  ],
+  "c": "#6f7992",
+  "k": null,
+  "p": null
+ },
  "http://wx1.sinaimg.cn/middle/647c8fably1ijcqne1kxkj21480yg7je.jpg": {
   "target": 720,
   "v": 3,
@@ -812,6 +858,57 @@
    0.37
   ],
   "p": null
+ },
+ "http://wx4.sinaimg.cn/middle/006gNTEUly1ijizawkjkej399c64tu16.jpg": {
+  "w": 2000,
+  "h": 1325,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8e4c1b6923f14eb9.webp",
+  "out": [
+   1280,
+   848
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    6,
+    5,
+    9,
+    11,
+    8,
+    12,
+    10,
+    8,
+    10,
+    8,
+    9,
+    5
+   ],
+   [
+    4,
+    5,
+    8,
+    10,
+    10,
+    12,
+    13,
+    11,
+    10,
+    8,
+    6,
+    5
+   ]
+  ],
+  "c": "#a59d9f",
+  "k": null,
+  "p": [
+   0.583,
+   0.311,
+   0.7,
+   0.521
+  ]
  },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
@@ -2301,18 +2398,6 @@
  "https://games.app-liv.jp/images/articles/2026/08/gd_589689_-22-e1785911491805.jpg": {
   "w": 700,
   "h": 370,
-  "target": 720,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=news&key=%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%83%92%E3%83%A5%E3%83%BC%E3%82%AE%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E9%87%A3%E3%82%8A%E8%A6%8B%E5%87%BA%E3%81%97%E3%82%92%E3%83%8D%E3%82%BF%E3%81%AB&lang=ja&u=tp8d4i&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=news&key=%E7%BB%9D%E5%8C%BA%E9%9B%B6%E4%BC%91%E4%BC%8A%E7%89%B9%E5%B7%A5%E8%AE%B0%E5%BD%95%E6%88%8F%E4%BB%BF%E6%A0%87%E9%A2%98%E5%85%9A&lang=zh-CN&u=tp8d4i&v=3": {
-  "w": 1200,
-  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -6021,12 +6106,6 @@
   "target": 1280,
   "v": 3
  },
- "https://pbs.twimg.com/media/HYNdAB8b0AA9Zt9?format=webp&name=large": {
-  "w": 2048,
-  "h": 1863,
-  "target": 720,
-  "v": 3
- },
  "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35550948.png&M=1&s=Y&x=0&y=0&sw=600&sh=400&sl=W&fw=800&exp=3600": {
   "w": 600,
   "h": 400,
@@ -6739,6 +6818,12 @@
  "https://static.sanyonews.jp/image/article/size1/6/b/d/5/6bd5ae98a8676317af2175d8ef86b187_1.jpg": {
   "w": 450,
   "h": 640,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/6/e/d/6/6ed6b81b9b006ab6b39002277fb414d6_1.jpg": {
+  "w": 640,
+  "h": 360,
   "target": 720,
   "v": 3
  },
@@ -8340,12 +8425,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.xTfV1qPULMn3B08bbBc7vw&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.xUjZn3jRf9Ye3iC3uJjuSw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8631,6 +8710,12 @@
   "w": 2088,
   "h": 1174,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.happo-one.jp/wp2019/wp-content/uploads/2019/11/ogp-1024x929.png": {
+  "w": 1024,
+  "h": 929,
+  "target": 720,
   "v": 3
  },
  "https://www.happo-one.jp/wp2019/wp-content/uploads/2026/01/mainvisual_sp_3x4_390x520.jpg": {
