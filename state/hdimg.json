@@ -4101,7 +4101,7 @@
  "https://media.image.infoseek.co.jp/isnews/photos/mbs/mbs_3119616_0-enlarge.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://media.image.infoseek.co.jp/isnews/photos/ntv/ntv_2026112704428647_0-enlarge.jpg": {
@@ -8177,6 +8177,13 @@
   "c": "#645c51",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.hVbfDqWFAetFWECnTKlBmQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.41
  },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
