@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-11-29T09:22:24+00:00",
+ "changed": true,
+ "checked": "2026-11-29T09:25:36+00:00",
  "fired": {
-  "at": "2026-11-29T07:41:43+00:00",
+  "at": "2026-11-29T09:25:36+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -76,19 +76,19 @@
    "edit": 8
   },
   "2026-11-29": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-11-29T07:41:43+00:00",
+    "at": "2026-11-29T09:25:36+00:00",
     "attempts": 1,
     "day": "2026-11-29",
-    "prog": 415,
-    "resp": "cse_01W4x6f6NzjxcEHdY9okpFRE",
-    "sig": "356bbf5571b2"
+    "prog": 440,
+    "resp": "",
+    "sig": "6d31740c7ca9"
    },
    "items": [
     "A2O LITE",
@@ -115,11 +115,13 @@
    "need": true,
    "prog": 440,
    "prog_day": "2026-11-29",
-   "ripe": [],
-   "sig": "1363d5a5a7a0",
+   "ripe": [
+    "滑雪"
+   ],
+   "sig": "6d31740c7ca9",
    "token_cap": 1000000,
    "tokens_today": 552855,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
