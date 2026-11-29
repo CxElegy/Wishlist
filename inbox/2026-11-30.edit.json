@@ -58,7 +58,10 @@
   "漫威电影": 24,
   "绝区零": 3,
   "哈利波特剧集": 7,
-  "The Mandalorian": 2
+  "The Mandalorian": 2,
+  "ILLIT": 3,
+  "滑雪": 2,
+  "ぐでたま": 1
  },
  "三星手机": [
   {
@@ -276,6 +279,57 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "MMA2026 4관왕한 사람?🏆 It’s Me l MMA2026 비하인드",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "AI-sung ballad beats TXT and ILLIT on popular K-pop show",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "エルニーニョで明暗－日本のスキー場は雪不足の懸念、米西部では恵みの雪",
+   "highlight": "雪不足の懸念",
+   "blurb": "強力なエルニーニョ現象が、日米のスキー場に明暗をもたらしている。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "【女子 ハイライト】アルペンスキー FIS ワールドカップ 2026/27 スラローム（11月21日(現地)）",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "サークルKサンクスが“ぐでたま”のコラボフェア開催！",
+   "highlight": "コラボフェア開催",
+   "blurb": "サークルKサンクスで“ぐでたま”のコラボフェアが開催される。",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

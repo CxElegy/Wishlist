@@ -1,44 +1,5 @@
 [
 {
-"at": "2026-11-28T05:02:41+00:00",
-"text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、MMORPG 新作、The Mandalorian、Vaundy、dota2 ほか 2（8 版面・26 本・残り 4 版面） · token 新規入力 4.9万・キャッシュ読み 87.5万・出力 4,204",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.54,
-"mem_total": 16868675584,
-"mem_free": 15942025216,
-"disk_used": 11193331712,
-"disk_free": 62619766784,
-"disk_total": 73813098496,
-"peak": 436424704
-},
-"batch": 1,
-"boards": [
-"BLEACH Mirrors High",
-"GTA 6",
-"MMORPG 新作",
-"The Mandalorian",
-"Vaundy",
-"dota2",
-"三星手机",
-"漫威电影"
-],
-"stories": 26,
-"left": 4,
-"edited": 18,
-"run": null,
-"tok": {
-"in": 25,
-"cw": 48531,
-"cr": 874791,
-"out": 4204,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 927551
-},
-{
 "at": "2026-11-28T05:06:19+00:00",
 "text": "2026-11-28 第 1 バッチを出刊：BLEACH Mirrors High、GTA 6、MMORPG 新作、The Mandalorian、Vaundy、dota2 ほか 3（9 版面・29 本・残り 3 版面） · token 新規入力 4.9万・キャッシュ読み 95.2万・出力 4,833",
 "level": "ok",
@@ -2099,5 +2060,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 1708660
+},
+{
+"at": "2026-11-29T21:10:04+00:00",
+"text": "2026-11-30 第 2 バッチを出刊：ぐでたま（1 版面・1 本・残り 3 版面） · token 新規入力 4,487・キャッシュ読み 52.8万・出力 1,939",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.55,
+"mem_total": 16868675584,
+"mem_free": 15537246208,
+"disk_used": 10426458112,
+"disk_free": 63386640384,
+"disk_total": 73813098496,
+"peak": 871178240
+},
+"batch": 2,
+"boards": [
+"ぐでたま"
+],
+"stories": 1,
+"left": 3,
+"edited": 11,
+"run": 1795984289.8332489,
+"tok": {
+"in": 11,
+"cw": 4476,
+"cr": 528337,
+"out": 1939,
+"calls": 6,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 534763
 }
 ]

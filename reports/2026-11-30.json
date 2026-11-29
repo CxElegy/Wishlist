@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "9593ab870f71",
+ "edit_sig": "23a6e641d6d7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -102,24 +102,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "強力なエルニーニョ現象が、日米のスキー場に明暗をもたらしている。",
      "date": "2026-11-28",
-     "n": 1,
-     "source": "Bloomberg",
-     "title": "エルニーニョで明暗－日本のスキー場は雪不足の懸念、米西部では恵みの雪",
-     "url": "https://www.bloomberg.com/jp/news/articles/2026-11-29/TP5ZV5KJH6V500"
+     "headline": "エルニーニョで明暗－日本のスキー場は雪不足の懸念、米西部では恵みの雪",
+     "highlight": "雪不足の懸念",
+     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg",
+     "image_via": "og:image",
+     "url": "https://www.bloomberg.com/jp/news/articles/2026-11-29/TP5ZV5KJH6V500",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-26",
-     "n": 2,
-     "source": "スポーツナビ",
-     "title": "【女子 ハイライト】アルペンスキー FIS ワールドカップ 2026/27 スラローム（11月21日(現地)）",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ybEw2TXFoTUdHQUJzNmZQTU5fWUs0NUJvVmdKM3dLdXVCNkVONnM0SktqTTR1NGYyU25CeHVTUmdockFnWmIwNmRyZ0w4MVZCSVFaeVhWTHVZWkJT?oc=5"
+     "headline": "【女子 ハイライト】アルペンスキー FIS ワールドカップ 2026/27 スラローム（11月21日(現地)）",
+     "highlight": "",
+     "image": "https://yvpub-pctr.c.yimg.jp/dk/yvpub-bucket001-west/contents/yvpub-content-c5107fb3cab563f904aec69918eb1145/images/a42ca220-7882-4259-938f-6ec92e1ce860.jpg",
+     "image_via": "og:image",
+     "url": "https://sports.yahoo.co.jp/video/player/28855392",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -213,8 +218,8 @@
      "date": "2026-11-29",
      "headline": "HBO Max puts its 8-episode Harry Potter series on Christmas Day",
      "highlight": "Christmas Day",
-     "image": "https://ppc.land/content/images/2026/11/hbo-max-harry-potter-series-8-episodes-christmas-day-eight-gift-tower-pointed-hat-owl-chimney.jpg",
-     "image_via": "og:image",
+     "image": "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200",
+     "image_via": "AI 挑选",
      "url": "https://ppc.land/hbo-max-puts-its-8-episode-harry-potter-series-on-christmas-day/",
      "weight": "hero"
     },
@@ -348,14 +353,14 @@
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "サークルKサンクスで“ぐでたま”のコラボフェアが開催される。",
      "date": "2026-11-29",
-     "headline": "＜画像3 / 11＞サークルKサンクスが“ぐでたま”のコラボフェア開催！",
-     "highlight": "",
+     "headline": "サークルKサンクスが“ぐでたま”のコラボフェア開催！",
+     "highlight": "コラボフェア開催",
      "image": "https://news.walkerplus.com/article/77515/437427_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/77515/image437430.html",
-     "weight": "hero"
+     "weight": "lead"
     }
    ],
    "subtitle": "Gudetama",
@@ -623,31 +628,29 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "Aju Press",
-     "title": "AI-sung ballad beats TXT and ILLIT on popular K-pop show",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56LTh6bXNHUVdBOHpsY1VFd3NEd1hHby15MGZTR0hOY1Fqb01WVlN4Y1hXN2laZDlxa1Y3WmhBcG1mZGJueHRfWWJ6M09wNUUyMk55ZVBOS19yVTg?oc=5"
+     "headline": "MMA2026 4관왕한 사람?🏆 It’s Me l MMA2026 비하인드",
+     "highlight": "",
+     "image": "https://i4.ytimg.com/vi/sylzcnRs8-8/hqdefault.jpg",
+     "image_via": "条目自带",
+     "url": "https://www.youtube.com/watch?v=sylzcnRs8-8",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-29",
-     "n": 2,
-     "source": "YouTube · ILLIT",
-     "title": "MMA2026 4관왕한 사람?🏆 It’s Me l MMA2026 비하인드",
-     "url": "https://www.youtube.com/watch?v=sylzcnRs8-8"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 3,
-     "source": "Weverse",
-     "title": "ILLIT社群貼文 - 어제에 이어 1위 후보 할 수 있게 해줘서 감사합니다🫶🫶 - MINJU",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWDV6Y3lwM3V5VTZIcEJNWnlKalp1UTdlQ2JMcVhoN3BPTEpyd2VRcUduZlFlVUlwcDVoLXlYaUYzb3lKTnl5VTFrZTEtVmVwRWRLN3VKVDBQVjRNcllqeXRB?oc=5"
+     "headline": "AI-sung ballad beats TXT and ILLIT on popular K-pop show",
+     "highlight": "",
+     "image": "https://image.ajunews.com/content/image/2026/11/29/20261129222327867415.png",
+     "image_via": "og:image",
+     "url": "https://www.ajupress.com/view/20261129222052337",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
