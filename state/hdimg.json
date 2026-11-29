@@ -1714,12 +1714,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn.hk01.com/di/media/images/dw/20261128/1203455413744308224065218.jpeg/DKFJhUYihJxWMfXSBgycGAtDuxgmukOEfFj7snxY-7I?v=w1280r16_9": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.iwate-np.co.jp/media-static/article/198833/thumbnail/sw4b0-tm6b0779a8_fd5e5f980.jpg": {
   "w": 1200,
   "h": 675,
@@ -3371,6 +3365,12 @@
   "w": 1200,
   "h": 843,
   "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2isSEo.img": {
+  "w": 1204,
+  "h": 690,
+  "target": 1280,
   "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2hU8TF.img": {
@@ -6538,6 +6538,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/e44c81198e3b9489ed35c00b5d6590e1cfa490b2d275df20b24faefca38e3d1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F509b042e286b7a04b1e139799ea5b5bd.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/e712067fe5ff4b2c67664ac993822995275d04599968e947d0b292a8c7f34e20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fpeoplenews.tw%2F1d97a3c4c2cd71f63a06cbcfdd02fb2b": {
   "w": 1200,
   "h": 675,
@@ -8162,13 +8168,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.hVbfDqWFAetFWECnTKlBmQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.41
- },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -8458,6 +8457,12 @@
  "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
   "w": 700,
   "h": 499,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.zitYyKzH3OKI3mfvG8WiTg&pid=News&w=800": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },

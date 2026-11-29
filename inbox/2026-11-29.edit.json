@@ -74,18 +74,18 @@
  ],
  "_covered": {
   "GTA 6": 153,
-  "三星手机": 42,
-  "漫威电影": 85,
+  "三星手机": 46,
+  "漫威电影": 91,
   "ILLIT": 21,
   "dota2": 22,
   "周杰伦": 34,
   "绝区零": 17,
   "MMORPG 新作": 10,
   "チェーンソーマン": 14,
-  "滑雪": 12,
+  "滑雪": 16,
   "Astrae Oratio": 6,
   "ぐでたま": 5,
-  "哈利波特剧集": 7,
+  "哈利波特剧集": 12,
   "A2O LITE": 7,
   "FROM": 1,
   "The Mandalorian": 3,
@@ -122,7 +122,9 @@
     35,
     37,
     38,
-    40
+    40,
+    45,
+    46
    ]
   },
   {
@@ -162,7 +164,8 @@
    "refs": [
     13,
     8,
-    39
+    39,
+    43
    ]
   },
   {
@@ -206,7 +209,8 @@
     18,
     72,
     75,
-    76
+    76,
+    90
    ],
    "event": {
     "date": "2026-12-01",
@@ -256,7 +260,8 @@
    "weight": "normal",
    "refs": [
     26,
-    53
+    53,
+    89
    ]
   }
  ],
@@ -642,7 +647,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    9
+    9,
+    13
    ]
   },
   {
@@ -661,6 +667,15 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  },
+  {
+   "headline": "西日本で最速オープン！滋賀県米原市のスキー場、九州や四国からも 150日間営業へ新設備も導入",
+   "highlight": "西日本で最速オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
    ]
   }
  ],
@@ -754,7 +769,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    9
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter confirms 6 book scenes not in the films and 5 expanded storylines",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
    ]
   }
  ],
