@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "edit_sig": "78b387f4486a",
+ "edit_sig": "be3eb4fb93f2",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -426,8 +426,8 @@
      "date": "2026-11-28",
      "headline": "Samsung Galaxy S27 Ultraは暗所撮影の性能向上や新しいカメラ機能を搭載する可能性",
      "highlight": "",
-     "image": "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg",
-     "image_via": "og:image",
+     "image": "https://gazlog.jp/wp-content/uploads/2026/11/image-179.png",
+     "image_via": "og:image（其它来源）",
      "url": "https://mezha.net/jp/news/mezha-70b3ae8ed521ab25114e219c_samsung-galaxy-s27-ultra-may-bring/",
      "weight": "normal"
     },
@@ -446,8 +446,8 @@
      "date": "2026-11-27",
      "headline": "Samsung May Give Galaxy S27 Pro a Camera the Ultra Won’t Have",
      "highlight": "",
-     "image": "https://propakistani.pk/wp-content/uploads/2026/11/samsung-S27.jpg",
-     "image_via": "og:image",
+     "image": "https://www.bing.com/th?id=ONUT.nsHIAHhdox-5-fXsZ7sSfQ&pid=News&w=1200",
+     "image_via": "条目自带（Bing 缩略图）",
      "url": "https://propakistani.pk/2026/11/28/samsung-may-give-galaxy-s27-pro-a-camera-the-ultra-wont-have/",
      "weight": "normal"
     },
@@ -1191,24 +1191,29 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "スターバックスの地域限定マグカップ第3弾に「岐阜」と「福岡」が登場。",
      "date": "2026-11-26",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "スターバックスのJIMOTO Made＋新作は沖縄から。100年先をつなぐ、やちむんマグ(1/2)",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTdzhZbEp2OVRybWdVbFhnRmJVUU9BU1V5MkRRQlQ2eW8zNWFYUXJvRzJDSnpieDVMZExRQUY4eGo0RHA3SHBONTgybXo1NHBBWlRCekxn0gFbQVVfeXFMT1p2NHBZVWJra1VTUUJ5b2JrdWZOYkV3Y2kwWjZLSlF6cnZpSHRvR010eXRWX3o0UjU4Q3JncHFNaUxDVDIwZVdueE44MmNDUWVZbmVpWFNHQkFxNA?oc=5"
+     "headline": "スタバ“地域限定マグカップ”第3弾は「岐阜」と「福岡」",
+     "highlight": "第3弾は「岐阜」と「福岡」",
+     "image": "https://news.walkerplus.com/article/99778/552699_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/article/99778/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-26",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "スタバ“地域限定マグカップ”第3弾は「岐阜」と「福岡」",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHSWExTVVNYWRGdGhremJQNEQ2aTBDcFpPSnh4WXRhc1RhaWFsSkRSbHo5V21SajVTdW9OSzc5RU9sQ2Y1cjRrNFVVSDJzTXpXT0w00gFYQVVfeXFMTXladEN4N0pld181UDNhQTg0UER6UW5wTVRackJhNkN5ZkhIdllIZUw4Z3NvUmNxbG11ZU5oZTZrT2Z1M2VkWE1mY3pXaFlsTFkzUGF1dkpacA?oc=5"
+     "headline": "スターバックスのJIMOTO Made＋新作は沖縄から。100年先をつなぐ、やちむんマグ",
+     "highlight": "沖縄",
+     "image": "https://news.walkerplus.com/article/1269610/14714200_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1269610/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",

@@ -92,7 +92,8 @@
   "gelato pique": 3,
   "あつ森": 2,
   "猫用品": 5,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "星巴克马克杯": 2
  },
  "三星手机": [
   {
@@ -922,5 +923,26 @@
    ]
   }
  ],
- "Vaundy": []
+ "Vaundy": [],
+ "星巴克马克杯": [
+  {
+   "headline": "スタバ“地域限定マグカップ”第3弾は「岐阜」と「福岡」",
+   "highlight": "第3弾は「岐阜」と「福岡」",
+   "blurb": "スターバックスの地域限定マグカップ第3弾に「岐阜」と「福岡」が登場。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.walkerplus.com/article/99778/552699_615.jpg"
+  },
+  {
+   "headline": "スターバックスのJIMOTO Made＋新作は沖縄から。100年先をつなぐ、やちむんマグ",
+   "highlight": "沖縄",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
