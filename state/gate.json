@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-11-30T12:33:31+00:00",
+ "changed": true,
+ "checked": "2026-11-30T13:18:03+00:00",
  "fired": {
   "at": "2026-11-30T12:33:31+00:00",
   "results": {
@@ -96,50 +96,41 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:モンスターハンターワイルズ",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:呪術廻戦",
-    "lib:牧野植物園",
     "lib:葬送のフリーレン",
-    "あつ森",
+    "lib:鬼滅の刃",
     "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-11-30T11:29:09+00:00",
+   "last_batch": "2026-11-30T13:13:42+00:00",
    "last_error": {
     "at": "2026-11-30T06:42:46+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 419,
+   "prog": 484,
    "prog_day": "2026-11-30",
    "ripe": [
-    "GTA 6",
-    "MMORPG 新作",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "星巴克马克杯",
+    "滑雪"
    ],
-   "sig": "56e3ed8a3a58",
+   "sig": "d38efce84143",
    "token_cap": 1000000,
-   "tokens_today": 709748,
-   "why": "整理待ちの記事 132 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 768639,
+   "why": "整理待ちの記事 112 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -368,12 +359,12 @@
    "runs": 17
   },
   "2026-11-30": {
-   "batches": 28,
-   "cr": 14165351,
-   "cw": 649752,
-   "in": 382,
-   "out": 59614,
-   "runs": 12
+   "batches": 36,
+   "cr": 15811765,
+   "cw": 702779,
+   "in": 426,
+   "out": 65434,
+   "runs": 13
   }
  }
 }
