@@ -6282,7 +6282,7 @@
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10179525-it_nlab-000-1-view.jpg?exp=10800": {
   "w": 2048,
   "h": 1536,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/c9b3942f059f16bc.webp",
   "out": [
@@ -7456,6 +7456,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://today-obs.line-scdn.net/0hWZRvqcmMCHVvDxR75g13IldZBARcaRJ8TT1AERoGUhVGIx9xBj1bFkMGBVkSakp0TzwTR0sOUxJCaxtxUg/w1200": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {

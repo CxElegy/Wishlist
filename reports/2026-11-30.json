@@ -1,20 +1,11 @@
 {
  "date": "2026-11-30",
- "edit_sig": "ac85126b5877",
+ "edit_sig": "6094437d5574",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 8,
-     "source": "그린포스트코리아",
-     "title": "엔씨 서브컬처 신작 '아스오라', AGF서 국내 이용자 만난다",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94RlV2VzVOeGo1TFJaQkNuZzdUZ0s0eWhtUWpyWW9sTHlPNm1TdzUyUjBVeTh3c3FsOGYxbVNtR1k2dXlfakFIelV0VW1RV0dVM0s1cERLNmNELU9OSFRRZFU5TWFRdmllUkhTLVJodHFxd2JGM0HSAXpBVV95cUxNNlZac0dyWUE1bmoyeXdVUGJwb25OT1U4dTZ1ZFFHSVRLVHQ0cVlwTXNIcnktSzBwczFsMmEzZzN5NU5XakdXNExBY25tT3dNSEg4M2ppYi1EWkx6RHZaWW1ldjVTcUNNcWNudE5YUklaaGhaaVdqeHRlUQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -438,15 +429,6 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 4,
-     "source": "Yahoo!ニュース",
-     "title": "「何年経ってもあたたかく着心地良い」 ジェラートピケの“もこもこパーカ”が7920円→6732円！ 「着心地も良く毎日着てます」「あたたかさ別格」（ねとらぼ）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyOGZ1OXRZM0Y5Y3kxcHJSNGtpdkNUdkZ2V19sNlVCbnZzSWxuYjQ0Z1FnYWIwOXRUWGlhRDdtWVA3b2xzamtibG1vS1dYMHNGdWlUZHBlamYyNjZuU2ZhTFNpa3NpM2lPcy1rU2ZGazRXSzk1YkNGYXQ2UlZQZlU?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -477,6 +459,16 @@
      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1345790_1.jpg",
      "image_via": "og:image",
      "url": "https://news.dellows.jp/1345790/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "「何年経ってもあたたかく着心地良い」 ジェラートピケの“もこもこパーカ”が7920円→6732円！",
+     "highlight": "7920円→6732円",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10179525-it_nlab-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/1c30d2d4bdf2ef1985514bdb5610832bf230fb46",
      "weight": "normal"
     }
    ],
@@ -701,33 +693,6 @@
     "bg": "#F7EFE9",
     "fg": "#1E1A18",
     "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://vaundy.jp/og_image.png",
-   "facts": [],
-   "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 1,
-     "source": "Weverse",
-     "title": "Weverse WHIB Media - [ᴡʜɪʙ:ʟɪꜱᴛ] Vaundy - 怪獣の花唄 | Cover by HASEUNG, JINBEOM, LEEJEONG, WONJUN",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14ZFZMaTNLeEUxQmZzNDBaZVBJWmhBd2RTWDJYMVJzOFlOaHl6c2VaWU5iak5wNjVvUEt3UVlMNHpuc21xRDJfMkxqcHR4YWNBTmtB?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "演唱会",
-   "theme": {
-    "accent": "#B9A6F2",
-    "alt_accent": "#5B43A8",
-    "alt_bg": "#F1EEF8",
-    "alt_fg": "#1C1826",
-    "bg": "#15131C",
-    "fg": "#EEEAF4",
-    "font": "serif",
     "split": true
    }
   },
@@ -1247,6 +1212,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "https://vaundy.jp/og_image.png",
+   "facts": [],
+   "last": {
+    "date": "2026-11-28",
+    "headline": "Vaundy、初の甲子園球場で貴重ショット 夏の高校野球応援ソングに込めた思い「あえて答えを用意していません」",
+    "url": "https://www.sanyonews.jp/article/1965453?rct=oricon_music&kw=%E7%A6%8F%E7%A5%B1"
+   },
+   "name": "Vaundy",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "演唱会",
+   "theme": {
+    "accent": "#B9A6F2",
+    "alt_accent": "#5B43A8",
+    "alt_bg": "#F1EEF8",
+    "alt_fg": "#1C1826",
+    "bg": "#15131C",
+    "fg": "#EEEAF4",
+    "font": "serif",
+    "split": true
    }
   }
  ],
