@@ -291,57 +291,6 @@
   "dead": true,
   "day": "2026-12-01"
  },
- "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg": {
-  "w": 1080,
-  "h": 1440,
-  "target": 720,
-  "v": 3,
-  "local": "pics/ce836fb803b4ec1c.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    2,
-    11,
-    18,
-    15,
-    15,
-    13,
-    6,
-    5,
-    4,
-    4,
-    3
-   ],
-   [
-    6,
-    1,
-    3,
-    18,
-    18,
-    17,
-    8,
-    3,
-    3,
-    4,
-    4,
-    16
-   ]
-  ],
-  "c": "#7b7069",
-  "k": null,
-  "p": [
-   0.055,
-   0.114,
-   0.776,
-   0.872
-  ]
- },
  "http://wx2.sinaimg.cn/middle/006aPT79gy1ijgzpkkq3vj316q1kw111.jpg": {
   "w": 1538,
   "h": 2048,
@@ -3546,6 +3495,12 @@
  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1744323/media-745e3dbebc1e2fb5a929b8d077789dd20274c55efc210916ddc821676a6859ac.png": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1748419/media-dd00ca77b81e70653def1ea08aa99896df8981d676d86d5ca3812d307b5319c2.png": {
+  "w": 1145,
+  "h": 642,
   "target": 720,
   "v": 3
  },
@@ -6956,6 +6911,12 @@
    0.694
   ]
  },
+ "https://www.bing.com/th?id=ONUT.2cwnaOHzoPTcBNJTZZkdIQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -7279,15 +7240,15 @@
    0.607
   ]
  },
- "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.HFLkIV38ok1NtI2kxDmT9g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.LnU413iWcbv2lx1b5seHRQ&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
-  "h": 466,
+  "h": 393,
   "target": 720,
   "v": 3
  },
