@@ -11,125 +11,11 @@
   "target": 720,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd20261122ac/199/w639h360/20261122/fe7e-de236a7ffad64cbf05f716587b22e92a.jpg": {
-  "w": 639,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.414
- },
- "http://n.sinaimg.cn/sinakd20261122ac/321/w480h641/20261122/8c0a-e78903a0cf98cab6480b3e9568f5c1f3.jpg": {
-  "w": 480,
-  "h": 641,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.509,
-  "local": "pics/24dc821e1f73510c.webp",
-  "out": [
-   959,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    2,
-    16,
-    15,
-    13,
-    17,
-    21,
-    5,
-    5,
-    6,
-    0,
-    0
-   ],
-   [
-    1,
-    26,
-    13,
-    4,
-    6,
-    3,
-    5,
-    5,
-    6,
-    6,
-    17,
-    7
-   ]
-  ],
-  "c": "#bcbac2",
-  "k": [
-   0.132,
-   0.077,
-   0.832,
-   0.938
-  ],
-  "p": [
-   0.167,
-   0.3,
-   0.432,
-   0.634
-  ]
- },
  "http://n.sinaimg.cn/sinakd20261123ac/202/w642h360/20261123/21c9-090daa571120cbf12251f829237b26cc.jpg": {
   "w": 642,
   "h": 360,
   "target": 720,
   "v": 3
- },
- "http://n.sinaimg.cn/sinakd20261123s/640/w720h720/20261123/4289-14719d3287ffdc1a7697218391cc38bb.jpg": {
-  "w": 720,
-  "h": 720,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.543,
-  "local": "pics/a6ba6e40d27ba62f.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    2,
-    3,
-    10,
-    16,
-    30,
-    20,
-    15,
-    1,
-    2
-   ],
-   [
-    0,
-    0,
-    1,
-    5,
-    11,
-    19,
-    18,
-    11,
-    7,
-    7,
-    10,
-    11
-   ]
-  ],
-  "c": "#1b2c6b",
-  "k": null,
-  "p": [
-   0.536,
-   0.222,
-   0.763,
-   0.535
-  ]
  },
  "http://n.sinaimg.cn/sinakd20261124ac/533/w480h853/20261124/cef1-1b441ce55d11c1f2c12712bc5a717f2d.jpg": {
   "w": 480,
@@ -286,62 +172,6 @@
   "target": 720,
   "v": 3
  },
- "http://wx1.sinaimg.cn/middle/005XdLa2gy1ij5eimv3whj32bk2w0hdu.jpg": {
-  "w": 2000,
-  "h": 2489,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/ed1dc012d6e8ba36.webp",
-  "out": [
-   1029,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    4,
-    11,
-    12,
-    8,
-    11,
-    16,
-    4,
-    5,
-    3,
-    14,
-    6
-   ],
-   [
-    1,
-    2,
-    4,
-    3,
-    11,
-    29,
-    4,
-    11,
-    22,
-    4,
-    4,
-    4
-   ]
-  ],
-  "c": "#9b8d95",
-  "k": [
-   0.035,
-   0.863,
-   0.278,
-   0.989
-  ],
-  "p": [
-   0.029,
-   0.134,
-   0.957,
-   0.819
-  ]
- },
  "http://wx1.sinaimg.cn/middle/007bPoe5gy1ij8vrmel79j30z90ewqgp.jpg": {
   "w": 1269,
   "h": 536,
@@ -459,62 +289,57 @@
   "v": 3,
   "fail": "下载失败或不是图片",
   "dead": true,
-  "day": "2026-11-30"
+  "day": "2026-12-01"
  },
- "http://wx2.sinaimg.cn/middle/006ZneWLly1ijjeeel70wj31el0m3keg.jpg": {
-  "w": 1821,
-  "h": 795,
+ "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg": {
+  "w": 1080,
+  "h": 1440,
   "target": 720,
   "v": 3,
-  "local": "pics/29f783142836ef68.webp",
+  "local": "pics/ce836fb803b4ec1c.webp",
   "out": [
-   1280,
-   559
+   960,
+   1280
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
-    0,
     3,
-    3,
-    4,
-    9,
-    43,
-    12,
+    2,
+    11,
+    18,
+    15,
+    15,
+    13,
+    6,
     5,
     4,
-    5,
-    7,
-    4
+    4,
+    3
    ],
    [
-    2,
-    5,
-    3,
-    13,
-    23,
-    23,
-    14,
-    4,
-    4,
-    5,
+    6,
     1,
-    3
+    3,
+    18,
+    18,
+    17,
+    8,
+    3,
+    3,
+    4,
+    4,
+    16
    ]
   ],
-  "c": "#282622",
-  "k": [
-   0.422,
-   0.104,
-   0.994,
-   0.982
-  ],
+  "c": "#7b7069",
+  "k": null,
   "p": [
-   0.534,
-   0.313,
-   0.576,
-   0.437
+   0.055,
+   0.114,
+   0.776,
+   0.872
   ]
  },
  "http://wx2.sinaimg.cn/middle/006aPT79gy1ijgzpkkq3vj316q1kw111.jpg": {
@@ -920,52 +745,6 @@
   ],
   "p": null
  },
- "http://wx4.sinaimg.cn/middle/006ZneWLly1ijk5eda5wnj31960y0wmu.jpg": {
-  "w": 1626,
-  "h": 1224,
-  "target": 720,
-  "v": 3,
-  "local": "pics/2f16798daac187b6.webp",
-  "out": [
-   1280,
-   964
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    9,
-    42,
-    18,
-    9,
-    5,
-    4,
-    4,
-    4,
-    2,
-    2,
-    1,
-    0
-   ],
-   [
-    6,
-    14,
-    4,
-    5,
-    4,
-    10,
-    10,
-    5,
-    4,
-    23,
-    13,
-    2
-   ]
-  ],
-  "c": "#f7f7f7",
-  "k": null,
-  "p": null
- },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
   "h": 1276,
@@ -1066,62 +845,6 @@
    0.156,
    1.0,
    1.0
-  ]
- },
- "http://wx4.sinaimg.cn/middle/9b213501gy1ijh2717fmtj20k20k2t9s.jpg": {
-  "w": 722,
-  "h": 722,
-  "target": 720,
-  "v": 3,
-  "local": "pics/2fa64a03bfccfa71.webp",
-  "out": [
-   722,
-   722
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    2,
-    4,
-    21,
-    24,
-    21,
-    8,
-    1,
-    1,
-    7,
-    8,
-    1,
-    2
-   ],
-   [
-    4,
-    1,
-    3,
-    11,
-    22,
-    21,
-    15,
-    6,
-    3,
-    7,
-    7,
-    0
-   ]
-  ],
-  "c": "#bec7d3",
-  "k": [
-   0.841,
-   0.04,
-   0.922,
-   0.133
-  ],
-  "p": [
-   0.08,
-   0.209,
-   0.537,
-   0.846
   ]
  },
  "http://wx4.sinaimg.cn/middle/9b213501ly1ijehipvcd2j21qi265h35.jpg": {
@@ -1313,18 +1036,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets-prd.ignimgs.com/2026/11/23/gtavi-35-1795439002195.jpg?width=1280&format=jpg&auto=webp&quality=80": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://assets-prd.ignimgs.com/2026/11/23/hailee-steinfeld-kate-bishop-1795398586995.png?width=1280&format=jpg&auto=webp&quality=80": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
   "w": 1200,
   "h": 800,
@@ -1481,18 +1192,6 @@
    0.711
   ]
  },
- "https://biz.chosun.com/resizer/v2/MVSGMMJXGA2TANZRMVQTIYJRGA.jpg?auth=09bbf3b722c1717d0d3976c62d730b18185d35d8b0deea73aa06989afd7d376c&width=572&height=300&smart=true": {
-  "w": 572,
-  "h": 300,
-  "target": 720,
-  "v": 3
- },
- "https://blog.enjoymovie.net/wp-content/uploads/2026/11/avengers5-reasons-doom-thor-lightning.jpg": {
-  "w": 1000,
-  "h": 410,
-  "target": 720,
-  "v": 3
- },
  "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/8/ae/8aec6595-878e-589f-abff-f671a582b0d4/6aff53b48dd7e.image.jpg?crop=800%2C420%2C0%2C56": {
   "w": 800,
   "h": 420,
@@ -1579,12 +1278,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn.gamemeca.com/gmdata/0001/784/020/gm684589_thumb____AGF_2026.webp": {
-  "w": 1200,
-  "h": 670,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.gamemeca.com/gmdata/0001/784/068/gm452334_thumb___.webp": {
   "w": 1200,
   "h": 670,
@@ -1609,13 +1302,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn.gameple.co.kr/news/photo/202611/217047_251087_930.png": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.42
- },
  "https://cdn.hk01.com/di/media/images/dw/20261125/1202321786931253248638057.png/mpsH0fVB5J13VZWxNHMp75z2dHLBPGB7b2TXnW9k150": {
   "w": 713,
   "h": 400,
@@ -1633,57 +1319,6 @@
   "h": 720,
   "target": 1280,
   "v": 3
- },
- "https://cdn.khgames.co.kr/news/photo/202611/310609_319087_2925.jpg": {
-  "w": 600,
-  "h": 337,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.436,
-  "local": "pics/fc21b389facd5a1a.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    5,
-    6,
-    7,
-    9,
-    10,
-    8,
-    12,
-    15,
-    10,
-    9,
-    3
-   ],
-   [
-    7,
-    10,
-    11,
-    10,
-    6,
-    5,
-    5,
-    6,
-    9,
-    13,
-    8,
-    9
-   ]
-  ],
-  "c": "#495878",
-  "k": [
-   0.567,
-   0.612,
-   0.997,
-   0.96
-  ],
-  "p": null
  },
  "https://cdn.khgames.co.kr/news/photo/202611/310707_319268_201.jpg": {
   "w": 600,
@@ -2000,12 +1635,6 @@
   "target": 720,
   "v": 3
  },
- "https://cimg.kgl-systems.io/camion/files/dengeki/94547/a2587adc75f003fe5ac5289367bcb4a9a.jpg?x=1280": {
-  "w": 887,
-  "h": 1280,
-  "target": 1280,
-  "v": 3
- },
  "https://collabo-cafe.com/wp-content/uploads/og1500.png": {
   "w": 1500,
   "h": 788,
@@ -2135,21 +1764,9 @@
    0.485
   ]
  },
- "https://decider.com/wp-content/uploads/2026/06/from-finale-2.jpg?quality=75&strip=all&w=1200": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
-  "v": 3
- },
  "https://dht7q8fif4gks.cloudfront.net/2026-11/Ryan%20Kanten_Oilers_JP_2026.JPG": {
   "w": 2000,
   "h": 1334,
-  "target": 1280,
-  "v": 3
- },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/Japan-Ski-Resort-Cost-Comparison-2026-2027-Infographic.jpg": {
-  "w": 1055,
-  "h": 1491,
   "target": 1280,
   "v": 3
  },
@@ -2183,6 +1800,12 @@
   "target": 720,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/rusutsu_2026-2027-scaled.jpg": {
+  "w": 2560,
+  "h": 1707,
+  "target": 720,
+  "v": 3
+ },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/tanbara.jpg": {
   "w": 1962,
   "h": 1308,
@@ -2193,6 +1816,12 @@
   "w": 1909,
   "h": 1349,
   "target": 1280,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/marunuma-kogen-opening-flag-run-2026.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://dol.ismcdn.jp/mwimgs/1/5/-/img_15742c3d557120ef5eda2c700ee8a4f1428110.jpg": {
@@ -2207,21 +1836,9 @@
   "target": 1280,
   "v": 3
  },
- "https://e.usen.com/image/2e9c7a8a0dd813bf7dc85e2128be2f8de3baa981.jpg": {
-  "w": 837,
-  "h": 481,
-  "target": 1280,
-  "v": 3
- },
  "https://eeo.today/media/wp-content/uploads/2026/11/sub3-2-4.jpg": {
   "w": 1378,
   "h": 1920,
-  "target": 720,
-  "v": 3
- },
- "https://erp.adgully.com/artical_image/2ab6c574eaf23aebf23a01bb366b23e0.jpeg": {
-  "w": 800,
-  "h": 450,
   "target": 720,
   "v": 3
  },
@@ -2297,28 +1914,10 @@
   "target": 720,
   "v": 3
  },
- "https://gagadget.com/media/cache/5e/c6/5ec6d0b4cbbfb0e1015dd7f11b499c2d.webp": {
-  "w": 1524,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://game.donga.com/media/__sized__/images/2026/11/23/0ef2b3877af14464-thumbnail-1920x1080-70.jpg": {
-  "w": 1632,
-  "h": 918,
-  "target": 1280,
-  "v": 3
- },
  "https://gamegpu.com/images/1_2026/NEWS/Q4/nov/23/sdsimzsdsimzs_gpu.webp#joomlaImage://local-images/1_2026/NEWS/Q4/nov/23/sdsimzsdsimzs_gpu.webp?width=2752&height=1536": {
   "w": 2752,
   "h": 1536,
   "target": 720,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=news&key=dota-2742-%E6%9B%B4%E6%96%B0%E4%B8%8A%E7%B7%9A%E9%81%8A%E6%88%B2%E7%AF%80%E5%A5%8F%E5%8A%A0%E5%BF%AB%E4%B8%A6%E6%96%B0%E5%A2%9E%E5%BF%AB%E6%8D%B7%E9%8D%B5&lang=zh-Hant&u=torcjg&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://gazlog.jp/wp-content/uploads/2026/11/image-172.png": {
@@ -2369,12 +1968,6 @@
   "target": 1280,
   "v": 3
  },
- "https://hawk.live/storage/images/posts/dota-2s-new-hero-kez-25446.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://hawk.live/storage/images/posts/heroes-innate-abilities-dota-2-25524.jpg": {
   "w": 1200,
   "h": 628,
@@ -2397,24 +1990,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/05TkvXOgbPtwF3YdEEhVKvu/hero-image.fill.size_1200x675.v1678798745.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/05xd2sxV4Xs7qVNkbrM5HVb/hero-image.fill.size_1200x675.v1623390709.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/07ntDZAd0Rbc8foJuJkFKpU/hero-image.fill.size_1200x675.v1623391745.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://hermes.media.static.aol.com/media/2026/11/30/10d63720-e7d4-38ac-9298-baf24dca60df/cdac49cf-1e65-4636-927c-4fe0c099aef1.jpg": {
@@ -2491,13 +2066,6 @@
    0.526
   ],
   "p": null
- },
- "https://hk.on.cc/hk/bkn/cnt/entertainment/20261120/photo/bkn-20261120165808608-1120_00862_001_05b.jpg?20261120165808": {
-  "w": 780,
-  "h": 459,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.379
  },
  "https://hochi.news/images/subsite/yohakuto/2026/11/29/20261129-YHK1I51011-C.jpg": {
   "w": 1200,
@@ -2778,12 +2346,6 @@
   "target": 1280,
   "v": 3
  },
- "https://image.gallery.play.jp/knb-news/articles/d2e68ec95ab844e4a54a60f468bc55d5/aab9d0a3-ef57-434b-95c2-04f04d04c86c.jpg?w=1200": {
-  "w": 1024,
-  "h": 576,
-  "target": 1280,
-  "v": 3
- },
  "https://image.gallery.play.jp/nkt-news/articles/78722f1d3c11450687efa68fd245606d/c1f81040-eec8-40a7-b989-4a36c7225903.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -2979,12 +2541,6 @@
   "target": 720,
   "v": 3
  },
- "https://images.ctee.com.tw/newsphoto/2026-11-22/1024/20261122700634.jpg": {
-  "w": 1024,
-  "h": 683,
-  "target": 1280,
-  "v": 3
- },
  "https://images.digitalfoundry.net/5b5fb7858d826/1280x720.jpg": {
   "w": 1280,
   "h": 720,
@@ -3058,21 +2614,9 @@
   "target": 720,
   "v": 3
  },
- "https://images.pushsquare.com/1c1c7d7a7f5d6/1280x720.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://images.pushsquare.com/7e4e61ccfb897/1280x720.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://images.storm.mg/cloud/199eb2b816401612d93438c558f48a0682545c5d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2259385%2FK1xGqW9weX0Jwah1ROr0qjAp93hqEK0I9ZKSFVF2.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg": {
-  "w": 1600,
-  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -3124,12 +2668,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hGtxW.img": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hRyO5.img": {
   "w": 1920,
   "h": 1080,
@@ -3141,19 +2679,6 @@
   "h": 720,
   "target": 1280,
   "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i0irI.img": {
-  "w": 1000,
-  "h": 667,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i2J6l.img": {
-  "w": 565,
-  "h": 800,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.373
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i3KvH.img": {
   "w": 1200,
@@ -3714,13 +3239,6 @@
   "v": 3,
   "blur": 0.363
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/cat_benesse/m_cat_benesse-100664.jpg": {
-  "w": 560,
-  "h": 560,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.364
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-652855.jpg": {
   "w": 512,
   "h": 466,
@@ -3961,12 +3479,6 @@
   "target": 1280,
   "v": 3
  },
- "https://kotaku.com/app/uploads/2026/11/LEGO-Star-Wars-The-Mandalorians-N-1-Starfighter.jpg": {
-  "w": 1920,
-  "h": 1280,
-  "target": 1280,
-  "v": 3
- },
  "https://krcrtv.com/resources/media2/16x9/976/1320/169x0/90/81b0a9df-a565-4fa6-b6ff-93f597a7f559-Screenshot20261123at9.07.24AM.png": {
   "w": 1320,
   "h": 743,
@@ -4032,64 +3544,6 @@
   "h": 309,
   "target": 720,
   "v": 3
- },
- "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2494695_0-enlarge.jpg": {
-  "w": 640,
-  "h": 426,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.439,
-  "local": "pics/a8427e118c29a99a.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    3,
-    4,
-    26,
-    33,
-    4,
-    4,
-    4,
-    4,
-    5,
-    4,
-    4
-   ],
-   [
-    6,
-    6,
-    4,
-    15,
-    43,
-    7,
-    4,
-    4,
-    4,
-    3,
-    3,
-    3
-   ]
-  ],
-  "c": "#626041",
-  "k": null,
-  "p": [
-   0.285,
-   0.261,
-   0.759,
-   0.598
-  ]
- },
- "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1497325815460200769_0-enlarge.jpg": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.366
  },
  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1744323/media-745e3dbebc1e2fb5a929b8d077789dd20274c55efc210916ddc821676a6859ac.png": {
   "w": 1600,
@@ -4271,12 +3725,6 @@
   "target": 1280,
   "v": 3
  },
- "https://motoryokoblog.com/wp-content/uploads/2026/09/illit_18226_fv.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://news-images.tvbs.com.tw/api/v1/image/01a22079-cde2-7130-9eee-52e05ad024f7.jpg?t=16x9&wp=l,t&c=0,0,1920,1080&w=1200&h=675": {
   "w": 1200,
   "h": 675,
@@ -4287,12 +3735,6 @@
   "w": 934,
   "h": 657,
   "target": 1280,
-  "v": 3
- },
- "https://news.dellows.jp/wp-content/uploads/2026/10/960137_1.jpg": {
-  "w": 729,
-  "h": 1024,
-  "target": 720,
   "v": 3
  },
  "https://news.dellows.jp/wp-content/uploads/2026/11/1321183_1.jpg": {
@@ -4311,18 +3753,6 @@
   "w": 1920,
   "h": 1080,
   "target": 720,
-  "v": 3
- },
- "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ss_cd2b112cd30c7ed983af1efcafe37d808671d0dc.1920x1080-1024x576.jpg": {
-  "w": 1024,
-  "h": 576,
-  "target": 1280,
-  "v": 3
- },
- "https://news.lavx.hu/api/media/file/leak-ties-faster-galaxy-s27-ultra-memory-and-storage-to-512-gb-model-and-up_gen_1795407079761-1200x630.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://news.mynavi.jp/article/20261130-5411919/ogp_images/ogp.jpg": {
@@ -4637,52 +4067,6 @@
   "v": 3,
   "blur": 0.407
  },
- "https://news.walkerplus.com/article/1216593/13500416_615.jpg": {
-  "w": 615,
-  "h": 410,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.43,
-  "local": "pics/d590df133907a390.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    7,
-    9,
-    10,
-    11,
-    10,
-    9,
-    8,
-    9,
-    8,
-    8,
-    5
-   ],
-   [
-    7,
-    9,
-    12,
-    12,
-    12,
-    7,
-    7,
-    9,
-    7,
-    6,
-    6,
-    7
-   ]
-  ],
-  "c": "#6e5a3e",
-  "k": null,
-  "p": null
- },
  "https://news.walkerplus.com/article/1221758/13611140_615.jpg": {
   "w": 615,
   "h": 376,
@@ -4840,13 +4224,6 @@
    0.501
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/1454947/19073017_615.jpg": {
-  "w": 615,
-  "h": 769,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.363
  },
  "https://news.walkerplus.com/article/149014/847170_615.jpg": {
   "w": 615,
@@ -5443,12 +4820,6 @@
   ],
   "p": null
  },
- "https://news.walkerplus.com/article/8540/22863_615.jpg": {
-  "w": 615,
-  "h": 400,
-  "target": 720,
-  "v": 3
- },
  "https://news.walkerplus.com/article/99778/552699_615.jpg": {
   "w": 615,
   "h": 409,
@@ -5497,56 +4868,6 @@
    0.589,
    0.53,
    0.658
-  ],
-  "p": null
- },
- "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261119-10178037-it_nlab-000-1-view.jpg?exp=10800": {
-  "w": 2200,
-  "h": 1826,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/b5805c71a0953081.webp",
-  "out": [
-   1280,
-   1062
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    0,
-    0,
-    4,
-    4,
-    14,
-    30,
-    30,
-    10,
-    3,
-    4,
-    0,
-    0
-   ],
-   [
-    0,
-    1,
-    2,
-    14,
-    28,
-    28,
-    10,
-    6,
-    6,
-    4,
-    1,
-    0
-   ]
-  ],
-  "c": "#2b4534",
-  "k": [
-   0.169,
-   0.183,
-   0.908,
-   0.855
   ],
   "p": null
  },
@@ -6329,12 +5650,6 @@
   ],
   "p": null
  },
- "https://ni.yam.com/20261123/dota2-online-tournament-streaming-studio-20261123-88b55bb77031cc11.webp": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://ni.yam.com/20261125/pinnews-138810-cJQBar-338a997475c34dd0.webp": {
   "w": 1200,
   "h": 774,
@@ -6569,13 +5884,6 @@
   "target": 720,
   "v": 3
  },
- "https://photo.newsen.com/news_photo/2026/11/23/202611231347140310_1.jpg": {
-  "w": 650,
-  "h": 731,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.361
- },
  "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_2_A.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034": {
   "w": 2040,
   "h": 1067,
@@ -6720,12 +6028,6 @@
   "target": 720,
   "v": 3
  },
- "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/11/samsung-galaxy-s25-ultra-1795420956.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://resource.hanteonews.com/content/post/2026/11/26/29d040d1-0873-4836-b8e2-59de3d9df404.png": {
   "w": 2656,
   "h": 1494,
@@ -6846,12 +6148,6 @@
   "target": 1280,
   "v": 3
  },
- "https://sammyguru.com/wp-content/uploads/2026/04/Galaxy-S26-SammyGuru-Galaxy-AI-1024x576.jpg": {
-  "w": 1024,
-  "h": 576,
-  "target": 720,
-  "v": 3
- },
  "https://sammyguru.com/wp-content/uploads/2026/10/S27_Blue_Featured_1728x1080.png": {
   "w": 1728,
   "h": 1080,
@@ -6865,10 +6161,10 @@
   "v": 3
  },
  "https://samsungmagazine.eu/wp-content/uploads/2026/02/Galaxy-S26-Ultra-4.jpg": {
-  "target": 1280,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-11-30"
+  "w": 1900,
+  "h": 1425,
+  "target": 720,
+  "v": 3
  },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-11.jpg": {
   "w": 1900,
@@ -6967,12 +6263,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://smhn.info/wp-content/uploads/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp": {
-  "w": 1500,
-  "h": 750,
-  "target": 1280,
   "v": 3
  },
  "https://snowbrains.com/wp-content/uploads/2026/11/IMG_8114.jpeg": {
@@ -7130,27 +6420,9 @@
   "target": 720,
   "v": 3
  },
- "https://static.sanyonews.jp/image/article/size1/a/d/a/d/adadf5719e09d5f1edb695115c6e2419_1.jpg": {
-  "w": 640,
-  "h": 427,
-  "target": 720,
-  "v": 3
- },
  "https://static.sanyonews.jp/image/article/size1/c/2/1/a/c21a835c4583b1e77eac1f78e65ddc45_1.jpg": {
   "w": 640,
   "h": 359,
-  "target": 720,
-  "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/c/c/8/a/cc8a68666a0c0ab2af51729864d4d114_1.jpg": {
-  "w": 453,
-  "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/d/2/7/9/d279786f71916414f12a466a0f0d91a0_1.jpg": {
-  "w": 452,
-  "h": 640,
   "target": 720,
   "v": 3
  },
@@ -7184,27 +6456,9 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/harry-potter-paapa-essiedu-severus-snape-1.jpeg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/star-wars_-the-mandalorian-grogu-2.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
-  "target": 1280,
-  "v": 3
- },
- "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-2-1.jpg": {
-  "w": 2800,
-  "h": 1400,
-  "target": 1280,
-  "v": 3
- },
- "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/harry-potter-2-1-1.avif?w=1200&h=675&fit=crop": {
-  "w": 1200,
-  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -7217,12 +6471,6 @@
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/11/how-to-get-gloves-in-gta-6-featured-image.jpg?&fit=crop": {
   "w": 2560,
   "h": 1440,
-  "target": 720,
-  "v": 3
- },
- "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/doctor-doom-avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -7244,12 +6492,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_14-2.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/florence-pugh-s-yelena-looking-intense-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7263,12 +6505,6 @@
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/harry-potter-hagrid.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/jason-from-behind-gta-6.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 1280,
@@ -7368,12 +6604,6 @@
   "target": 720,
   "v": 3
  },
- "https://sumahodigest.com/wp-content/uploads/2026/11/Screenshot-2026-11-23-084151.jpg": {
-  "w": 1189,
-  "h": 763,
-  "target": 720,
-  "v": 3
- },
  "https://sumahodigest.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-223027.jpg": {
   "w": 1885,
   "h": 989,
@@ -7414,12 +6644,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/10/29045558/6c2b15c009984d71862435fc618c4296.png": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://thedroidguy.com/wp-content/uploads/2026/11/galaxy-s27-ultra-release-date.png": {
@@ -7541,57 +6765,6 @@
   "h": 1440,
   "target": 1280,
   "v": 3
- },
- "https://www.animenewsnetwork.com/thumbnails/crop600x315gL1/cms/daily-briefs/244054/713pf8p6eyl.sl1500.jpg": {
-  "w": 600,
-  "h": 315,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.421,
-  "local": "pics/564461d533aba361.webp",
-  "out": [
-   1280,
-   672
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    2,
-    7,
-    9,
-    12,
-    11,
-    16,
-    14,
-    10,
-    11,
-    4,
-    3
-   ],
-   [
-    7,
-    4,
-    8,
-    12,
-    11,
-    10,
-    10,
-    11,
-    10,
-    8,
-    4,
-    5
-   ]
-  ],
-  "c": "#886d53",
-  "k": [
-   0.166,
-   0.321,
-   0.258,
-   0.374
-  ],
-  "p": null
  },
  "https://www.appbank.net/wp-content/uploads/2026/11/20261124_112202_829_01.webp": {
   "w": 1010,
@@ -7979,18 +7152,17 @@
    0.607
   ]
  },
- "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.FF94hL_6OlCoNUz4eyFEaQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.HjGjrD0sVhAO2d89q_12QA&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.376
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.LnU413iWcbv2lx1b5seHRQ&pid=News&w=1200": {
   "w": 700,
@@ -8118,6 +7290,12 @@
  "https://www.bing.com/th?id=ONUT.ZslXDjx0Y9RB6683PtQRpw&pid=News&w=1200": {
   "w": 700,
   "h": 366,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.bidIk60CeI7JSevbeKu9bw&pid=News&w=1200": {
+  "w": 700,
+  "h": 447,
   "target": 720,
   "v": 3
  },
@@ -8490,69 +7668,12 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.rvlPnM2nvRkb26ap1adwcg&pid=News&w=512": {
-  "w": 512,
-  "h": 384,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.sjI9owlE0YZK_hqyw64qEw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 1280,
   "v": 3,
   "blur": 0.402
- },
- "https://www.bing.com/th?id=ONUT.t58_K2H_x7qIrD4RUb5dqA&pid=News&w=1000": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.564,
-  "local": "pics/cc1a36725987f296.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    4,
-    5,
-    3,
-    3,
-    54,
-    6,
-    5,
-    3,
-    2,
-    4,
-    7
-   ],
-   [
-    3,
-    2,
-    1,
-    3,
-    26,
-    34,
-    8,
-    9,
-    4,
-    5,
-    2,
-    2
-   ]
-  ],
-  "c": "#302e2a",
-  "k": null,
-  "p": [
-   0.373,
-   0.251,
-   0.851,
-   0.603
-  ]
  },
  "https://www.bing.com/th?id=ONUT.wMDJDLbYtJdMj5WoIR677w&pid=News&w=1200": {
   "w": 700,
@@ -8604,12 +7725,6 @@
    0.894
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.xAujQOGjw0ZUU3gmm1-M_A&pid=News&w=536": {
-  "w": 536,
-  "h": 302,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
   "w": 700,
@@ -8672,12 +7787,6 @@
    1.0,
    0.837
   ]
- },
- "https://www.chosun.com/resizer/v2/GI2GGZLDMJQTMYLDGFQTANBWG4.jpg?auth=25d3490feb9b7ac8fd4f15807f0dbd16ad9e918d9de2d6f1f20cf67811da9427&width=530&height=278&smart=true": {
-  "w": 530,
-  "h": 278,
-  "target": 720,
-  "v": 3
  },
  "https://www.chosun.com/resizer/v2/HAZTQZJZGA2WIZRRGBQTAODDHA.jpg?auth=5f691742d5989558d0dce86d3b3521938c35afb1d6f28dc37874b797298abc2c&width=650&height=341&smart=true": {
   "w": 650,
@@ -8783,12 +7892,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/2023/03/21/the-mandalorian-season-3-timeline.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/Ceb-7ckngmad-TI9-OG.jpg": {
   "w": 1600,
   "h": 900,
@@ -8851,12 +7954,6 @@
   "v": 3
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/galaxy-s27-5.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/galaxy-s27-ultra-design-10.jpg": {
   "w": 1280,
   "h": 720,
   "target": 1280,
@@ -8982,12 +8079,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung-Begins-One-UI-95-Beta-Program.jpg": {
-  "w": 1200,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg": {
   "w": 1920,
   "h": 1080,
@@ -9049,21 +8140,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.thenews.com.pk/assets/uploads/2026-11-22/1424655_103946_updates.jpg": {
-  "w": 1200,
-  "h": 686,
-  "target": 720,
-  "v": 3
- },
  "https://www.trustedreviews.com/wp-content/uploads/sites/7/2026/11/3a794511-7979-4356-81b4-68d70b871a78.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 1280,
-  "v": 3
- },
- "https://www.tvline.com/img/gallery/harry-potter-hbo-tv-series-posters-spotlight-dumbledore-mcgonagall-snape-and-hagrid/l-intro-1795425317.jpg": {
-  "w": 1600,
-  "h": 899,
   "target": 1280,
   "v": 3
  },
@@ -9090,62 +8169,6 @@
   "h": 960,
   "target": 720,
   "v": 3
- },
- "https://www3.wowkorea.jp/img/news/108/542840/460515_tmb.webp": {
-  "w": 320,
-  "h": 240,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.655,
-  "local": "pics/bf0dee89050b85ae.webp",
-  "out": [
-   960,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    1,
-    1,
-    3,
-    19,
-    24,
-    21,
-    24,
-    6,
-    1,
-    1,
-    0
-   ],
-   [
-    2,
-    3,
-    5,
-    15,
-    17,
-    15,
-    15,
-    13,
-    7,
-    4,
-    1,
-    1
-   ]
-  ],
-  "c": "#ba8095",
-  "k": [
-   0.427,
-   0.49,
-   0.568,
-   0.657
-  ],
-  "p": [
-   0.261,
-   0.129,
-   0.771,
-   1.0
-  ]
  },
  "https://wx4.sinaimg.cn/orj480/008eBViFly1iji6ka82xkj30k00zk0ug.jpg": {
   "w": 720,
