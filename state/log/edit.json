@@ -1,47 +1,5 @@
 [
 {
-"at": "2026-11-29T09:39:18+00:00",
-"text": "2026-11-29 第 1 バッチを出刊：gelato pique、滑雪（2 版面・9 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 58.3万・出力 1,951",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.43,
-"mem_total": 16868675584,
-"mem_free": 15865995264,
-"disk_used": 11192262656,
-"disk_free": 62620835840,
-"disk_total": 73813098496,
-"peak": 490168320
-},
-"batch": 1,
-"boards": [
-"gelato pique",
-"滑雪"
-],
-"stories": 9,
-"left": 0,
-"edited": 20,
-"run": 1795944380.6720846,
-"tok": {
-"in": 17,
-"cw": 45793,
-"cr": 583181,
-"out": 1951,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 630942,
-"secs": 778,
-"run_tok": {
-"in": 17,
-"cw": 45793,
-"cr": 583181,
-"out": 1951,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-29T10:40:12+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2055,5 +2013,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 173849
+},
+{
+"at": "2026-11-30T15:22:52+00:00",
+"text": "2026-11-30 第 7 バッチを出刊：dota2（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 1,092・キャッシュ読み 17.5万・出力 564",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.53,
+"mem_total": 16868675584,
+"mem_free": 15920156672,
+"disk_used": 10451087360,
+"disk_free": 63362011136,
+"disk_total": 73813098496,
+"peak": 430587904
+},
+"batch": 7,
+"boards": [
+"dota2"
+],
+"stories": 4,
+"left": 0,
+"edited": 21,
+"run": 1796049511.9701378,
+"tok": {
+"in": 4,
+"cw": 1088,
+"cr": 174618,
+"out": 564,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 176274,
+"secs": 2660,
+"run_tok": {
+"in": 53,
+"cw": 59039,
+"cr": 2078947,
+"out": 7419,
+"calls": 28,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

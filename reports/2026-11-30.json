@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "c1898a8a89f0",
+ "edit_sig": "855d0f2be44a",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -139,8 +139,8 @@
      "date": "2026-11-28",
      "headline": "エルニーニョで明暗－日本のスキー場は雪不足の懸念、米西部では恵みの雪",
      "highlight": "雪不足の懸念",
-     "image": "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg",
+     "image_via": "og:image",
      "url": "https://www.bloomberg.com/jp/news/articles/2026-11-29/TP5ZV5KJH6V500",
      "weight": "lead"
     },
@@ -858,29 +858,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 13,
-     "source": "The Daily Scrum News",
-     "title": "BLAST Unveils Lockout Draft And Four Tournament Slate For 2027 Dota 2 Season",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmNHV1BnNHFlOEhjV0VJTV9BeDdYdG5yYWVkRlJ6aEduN21GZDlHX1J3LVRPelU3SFhua2RfQWdyZGNkT3Y5cTVNNHBZVmVwT29CaHYzdTJCaEQ2UU9CLVFiSnFrSldaYUdscjhXQXRoTXBiWmNmYTNNeGN1ektyN1F5Ym9nWTRERFF2UWN1d2R0cUZwZ3Z1djdpRWptbVZPdGNFdkRTRkVuS2ZzekpjWA?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 14,
-     "source": "KeenGamer",
-     "title": "Dota 2: BLAST SLAM IX Results – Team Liquid Beat Team Yandex 3-2",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnNzYTc0bGdsczQ4RlJQMEViRWFFWjFKNzNFVTVoYkF6b2g2LUpvVVY0SHdNazdkVHlWd1hsejlRVGk3ejlTTGF6b2tmdk5EUEVJRGJJb0MwSnNkQ3R2ek5UVWl1aV9xWUNWZTN2S0c1T1lOSW5mb2JkM0FaTW1vOC1DQ25jSVlTZ201SHlycEVENU1lOU9lOVpDUllOTzhweUw3ai1rQmpQREtOVlYtVkhCVUlFX3pZ?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 15,
-     "source": "新浪网",
-     "title": "大妖精这待产期间天天可以看鲷老英雄，心情应该不错~[哈哈] #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBubW5hY2cyb2otRDFOMDFTMmdmT1lGelRteVJvN2pHNmhKV1pLWGtSOFRtalhOREdiRFNTOHlJamJobS12c29MR3dTa0FxQ0tFVzNZeVU1SWZveUpJNmFPZVZnMA?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -915,12 +892,12 @@
     },
     {
      "blurb": "",
-     "date": "2026-11-29",
-     "headline": "以为 Yandex 要二追三，液体 45 分钟拿下决胜局捧杯",
+     "date": "2026-11-30",
+     "headline": "Dota 2: BLAST SLAM IX Results – Team Liquid Beat Team Yandex 3",
      "highlight": "",
      "image": "https://images.keengamer.com/wp-content/uploads/2026/11/Dota-2-BLAST-SLAM-IX-Results-Cover.jpg",
-     "image_via": "同一件事的别家报道 www.keengamer.com",
-     "url": "https://www.sina.cn/news/detail/5370839761683794.html",
+     "image_via": "og:image",
+     "url": "https://www.keengamer.com/articles/features/reportages/dota-2-blast-slam-ix-results-team-liquid-beat-team-yandex-3-2/",
      "weight": "normal"
     }
    ],
