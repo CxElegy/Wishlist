@@ -6675,7 +6675,7 @@
  "https://prcdn.freetls.fastly.net/release_image/61751/57/61751-57-89a6983618c7de58f6f757d6eed80146-2160x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1008,
   "h": 1260,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/92870/26/92870-26-030e0c36967b9a1828163582a5b83319-3900x2059.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
@@ -8886,6 +8886,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {
   "w": 1280,
   "h": 720,
@@ -9056,6 +9062,12 @@
   "v": 3
  },
  "https://www.wowkorea.jp/img/news/107/536956/453389_1280W.webp": {
+  "w": 1280,
+  "h": 960,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.wowkorea.jp/img/news/107/538149/454668_1280W.webp": {
   "w": 1280,
   "h": 960,
   "target": 720,
