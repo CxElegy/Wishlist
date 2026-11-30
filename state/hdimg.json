@@ -5,6 +5,12 @@
   "target": 720,
   "v": 3
  },
+ "http://j.people.com.cn/NMediaFile/2026/1130/FOREIGN1796023802974PCQL4PIIYG.jpg": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "http://n.sinaimg.cn/sinakd20261122ac/199/w639h360/20261122/fe7e-de236a7ffad64cbf05f716587b22e92a.jpg": {
   "w": 639,
   "h": 360,
@@ -1320,12 +1326,6 @@
  "https://assets-prd.ignimgs.com/2026/11/23/hailee-steinfeld-kate-bishop-1795398586995.png?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -4263,6 +4263,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://news.mynavi.jp/article/20261130-5411919/ogp_images/ogp.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://news.vocofm.com/wp-content/uploads/2026/11/SaveClip.App_914585069_17977538262150563_5188789442050482441_n-scaled-e1795225303198-1024x576.jpg": {
   "w": 1024,
   "h": 576,
@@ -6134,6 +6140,12 @@
   "target": 720,
   "v": 3
  },
+ "https://ninten-switch.com/wp-content/uploads/2026/11/atsumori-photo-event-2026-12-korea1.png": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://nokiapoweruser.com/wp-content/uploads/2026/11/Samsung-Galaxy-S27-Pro-and-S27-Ultra-Dummy-Units-Reveal-a-Bold-New-Camera-Island.jpg": {
   "w": 1440,
   "h": 810,
@@ -7099,6 +7111,12 @@
   "v": 3,
   "blur": 0.312
  },
+ "https://straightpress.jp/wp-content/uploads/2026/11/hirai11292129.jpg": {
+  "w": 600,
+  "h": 450,
+  "target": 720,
+  "v": 3
+ },
  "https://stupiddope.com/wp-content/uploads/2026/11/01-featured-13.jpg": {
   "w": 1600,
   "h": 1067,
@@ -7609,12 +7627,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.C2u4ZmzYCienqFBlFBXSWg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C8ZWrZSnnpRz05U0ZkMw1Q&pid=News&w=974": {
   "w": 700,
   "h": 458,
@@ -7722,9 +7734,9 @@
    0.607
   ]
  },
- "https://www.bing.com/th?id=ONUT.DHUOvGBQNDDcMAGyLq6eDg&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.D2Y2Lb0BkHKHIbyIEBnstQ&pid=News&w=1200": {
   "w": 700,
-  "h": 373,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7734,9 +7746,16 @@
   "fail": "ModuleNotFoundError: No module named 'cv2'",
   "day": "2026-11-30"
  },
- "https://www.bing.com/th?id=ONUT.HEoNOmzMPTD4Hk_uTR8QDQ&pid=News&w=720": {
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
   "w": 700,
-  "h": 496,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.38
+ },
+ "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7861,12 +7880,6 @@
  "https://www.bing.com/th?id=ONUT.Z69zFYxxEHpPjgo4yiUpQg&pid=News&w=900": {
   "w": 525,
   "h": 700,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.ZslXDjx0Y9RB6683PtQRpw&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
   "target": 720,
   "v": 3
  },
@@ -8080,12 +8093,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.leLxWxS14Nb_e6zn7IuqQA&pid=News&w=640": {
-  "w": 640,
-  "h": 395,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.lnSndiMWFEbIO7nSDNSnog&pid=News&w=1200": {
   "w": 700,
   "h": 367,
@@ -8244,6 +8251,12 @@
    0.193
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.rvlPnM2nvRkb26ap1adwcg&pid=News&w=512": {
+  "w": 512,
+  "h": 384,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.sjI9owlE0YZK_hqyw64qEw&pid=News&w=1200": {
   "w": 700,
@@ -8633,12 +8646,6 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
-  "v": 3
- },
- "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {
