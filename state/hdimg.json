@@ -262,61 +262,11 @@
    0.749
   ]
  },
- "http://n.sinaimg.cn/sinakd20261129ac/256/w696h360/20261129/2ba0-243c139d2bd496bb82dc837aa977c0cd.jpg": {
-  "w": 696,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.501,
-  "local": "pics/fb0f5dd52086eda9.webp",
-  "out": [
-   1280,
-   662
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    7,
-    8,
-    7,
-    10,
-    9,
-    7,
-    10,
-    9,
-    11,
-    13,
-    6
-   ],
-   [
-    2,
-    13,
-    4,
-    4,
-    5,
-    8,
-    9,
-    12,
-    10,
-    10,
-    12,
-    11
-   ]
-  ],
-  "c": "#99999b",
-  "k": [
-   0.802,
-   0.89,
-   0.941,
-   0.983
-  ],
-  "p": [
-   0.45,
-   0.41,
-   0.503,
-   0.536
-  ]
+ "http://n.sinaimg.cn/sinakd20261129ac/533/w480h853/20261129/b887-577bdf2c250a38a3e8ad8ba5407a1611.jpg": {
+  "w": 480,
+  "h": 853,
+  "target": 720,
+  "v": 3
  },
  "http://news.yule.com.cn/uploadfile/2026/1118/20261118102907998.jpg": {
   "w": 647,
@@ -1372,12 +1322,6 @@
  "https://assets-prd.ignimgs.com/2026/11/23/hailee-steinfeld-kate-bishop-1795398586995.png?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -3929,6 +3873,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://inews.gtimg.com/news_ls/OKh3UHaSdI9v5dsFX9xVtTgX4AJhD2TZB09uRGyVlbI4cAA/0": {
+  "w": 3840,
+  "h": 2160,
+  "target": 720,
+  "v": 3
+ },
  "https://inews.gtimg.com/news_ls/Or-uhgw4PEvqRAzIDJAMG_TKEnRTr9efXfRxYzTZaBxGcAA/0": {
   "w": 1920,
   "h": 1080,
@@ -3986,57 +3936,18 @@
   ],
   "p": null
  },
- "https://inews.gtimg.com/om_ls/Og8g3jdGFpYLhy7XrlYIuaMU9HS7EqwNrLEG-SwdHnBn0AA_330330/0": {
-  "w": 330,
-  "h": 330,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.556,
-  "local": "pics/1101d7d68493c60c.webp",
-  "out": [
-   990,
-   990
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    3,
-    11,
-    11,
-    7,
-    10,
-    8,
-    8,
-    15,
-    17,
-    9,
-    0
-   ],
-   [
-    7,
-    0,
-    0,
-    7,
-    16,
-    22,
-    21,
-    12,
-    12,
-    2,
-    0,
-    0
-   ]
-  ],
-  "c": "#1f1514",
-  "k": null,
-  "p": null
- },
  "https://jamonline.ph/wp-content/uploads/2026/11/samsung-galaxy-s27-pro-s27-ultra-dummy-hands-on.jpg": {
   "w": 1280,
   "h": 720,
   "target": 720,
   "v": 3
+ },
+ "https://k.sinaimg.cn/n/sinakd20261130s/449/w876h373/20261130/324d-3331af2d3864259203d9a0d54405e759.jpg/w700d1q75cms.jpg": {
+  "w": 700,
+  "h": 298,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.412
  },
  "https://kagit-media.atreez.cc/uploads/2026-10-12/cmrxskfeewhmq1nily8bdsp8.webp": {
   "w": 990,
@@ -6779,13 +6690,6 @@
   "target": 720,
   "v": 3
  },
- "https://q3.itc.cn/q_70/images03/20250702/c974a67b23eb49278948db3ea88a777e.jpeg": {
-  "w": 360,
-  "h": 640,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.406
- },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -8062,6 +7966,13 @@
    0.653,
    0.607
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
