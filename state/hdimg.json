@@ -1323,6 +1323,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.hldycdn.com/b203cda0-1eab-4304-8df8-85af6e1e8abc.jpeg": {
   "w": 1800,
   "h": 1350,
@@ -3362,62 +3368,6 @@
   "h": 607,
   "target": 1280,
   "v": 3
- },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2iswqB.img": {
-  "w": 600,
-  "h": 307,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.506,
-  "local": "pics/952d4ab57f9e892c.webp",
-  "out": [
-   1280,
-   655
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    2,
-    8,
-    9,
-    7,
-    9,
-    17,
-    18,
-    14,
-    7,
-    2,
-    2
-   ],
-   [
-    1,
-    2,
-    3,
-    4,
-    6,
-    8,
-    6,
-    3,
-    2,
-    9,
-    30,
-    27
-   ]
-  ],
-  "c": "#6e6a60",
-  "k": [
-   0.2,
-   0.822,
-   0.786,
-   0.996
-  ],
-  "p": [
-   0.111,
-   0.043,
-   0.58,
-   0.741
-  ]
  },
  "https://img.4gamers.com.tw/news-image/2b59cd55-bb59-40c1-88da-561bc076066b.jpg": {
   "w": 1600,
@@ -6677,6 +6627,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/02/Galaxy-S26-Ultra-4.jpg": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-30"
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-11.jpg": {
   "w": 1900,
   "h": 1425,
@@ -7189,6 +7145,12 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://themainstreetmouse.com/wp-content/uploads/2026/11/Survivor-Series-Wargames-WWE-Doctor-Doom.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-30"
  },
  "https://thetv.jp/i/nw/1236954/13963747.jpg?w=1284": {
   "w": 1284,
@@ -7741,18 +7703,17 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.FQmFFpROSCUIWfOqTcwdmA&pid=News&w=1200": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-11-30"
+ },
  "https://www.bing.com/th?id=ONUT.HEoNOmzMPTD4Hk_uTR8QDQ&pid=News&w=720": {
   "w": 700,
   "h": 496,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.HjGjrD0sVhAO2d89q_12QA&pid=News&w=1200": {
   "w": 700,

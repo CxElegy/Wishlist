@@ -54,29 +54,32 @@
    "refs": [
     79,
     41,
-    45
+    45,
+    91,
+    95,
+    100
    ]
   }
  ],
  "_covered": {
-  "GTA 6": 89,
-  "三星手机": 37,
+  "GTA 6": 103,
+  "三星手机": 42,
   "周杰伦": 21,
   "チェーンソーマン": 5,
-  "漫威电影": 48,
+  "漫威电影": 60,
   "绝区零": 8,
   "哈利波特剧集": 9,
   "The Mandalorian": 2,
   "ILLIT": 7,
   "滑雪": 2,
   "ぐでたま": 2,
-  "dota2": 5,
+  "dota2": 9,
   "A2O LITE": 1,
   "猫用品": 1,
   "Astrae Oratio": 1,
   "FROM": 1,
   "あつ森": 1,
-  "MMORPG 新作": 4,
+  "MMORPG 新作": 10,
   "gelato pique": 2
  },
  "三星手机": [
@@ -107,7 +110,10 @@
     15,
     21,
     23,
-    29
+    29,
+    39,
+    38,
+    40
    ]
   },
   {
@@ -154,7 +160,8 @@
     31,
     33,
     34,
-    36
+    36,
+    41
    ]
   },
   {
@@ -165,6 +172,15 @@
    "refs": [
     37,
     27
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra レンズとレーザーオートフォーカスは失われるが、大幅な改善がもたらされる",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    42
    ]
   }
  ],
@@ -238,7 +254,8 @@
    "weight": "normal",
    "refs": [
     2,
-    48
+    48,
+    54
    ]
   },
   {
@@ -474,6 +491,16 @@
    "refs": [
     5
    ]
+  },
+  {
+   "headline": "Dota 2 BLAST SLAM X introduces new Lockout Draft format",
+   "highlight": "Lockout Draft",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    7
+   ]
   }
  ],
  "A2O LITE": [
@@ -530,7 +557,10 @@
    "weight": "lead",
    "refs": [
     2,
-    1
+    1,
+    8,
+    10,
+    9
    ]
   },
   {
