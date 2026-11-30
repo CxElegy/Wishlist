@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "d08b3f8db478",
+ "edit_sig": "4af400bec01c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -656,17 +656,24 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-30",
-     "n": 2,
-     "source": "Nintendo Switch 情報ブログ",
-     "title": "『あつまれ どうぶつの森』の撮影イベントが2026年12月1日から韓国で開催決定！",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSnhQNExtb0pIUzFjMzV6bEZMdWswc2p5TmpUb3NWZkhjU25mQTlpRzcyOHhKX2dfYVViQWxmbVFhU1BCUmpwcC1iWGF4OUdmQWNscTUtU0cwcTNkejFmRU8wOVBOTEo0elNoVw?oc=5"
+     "event": {
+      "date": "2026-12-01",
+      "label": "イベント",
+      "place": "韓国"
+     },
+     "headline": "『あつまれ どうぶつの森』の撮影イベントが2026年12月1日から韓国で開催決定！",
+     "highlight": "2026年12月1日",
+     "image": "https://ninten-switch.com/wp-content/uploads/2026/11/atsumori-photo-event-2026-12-korea1.png",
+     "image_via": "og:image",
+     "url": "https://ninten-switch.com/atsumori-photo-event-2026-12-korea",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",

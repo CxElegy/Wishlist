@@ -1,50 +1,5 @@
 [
 {
-"at": "2026-11-29T03:46:15+00:00",
-"text": "2026-11-29 第 1 バッチを出刊：The Mandalorian、Vaundy、gelato pique、ぐでたま、猫用品（5 版面・8 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 57.1万・出力 2,896",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.49,
-"mem_total": 16868675584,
-"mem_free": 15941967872,
-"disk_used": 10413580288,
-"disk_free": 63399518208,
-"disk_total": 73813098496,
-"peak": 443281408
-},
-"batch": 1,
-"boards": [
-"The Mandalorian",
-"Vaundy",
-"gelato pique",
-"ぐでたま",
-"猫用品"
-],
-"stories": 8,
-"left": 0,
-"edited": 20,
-"run": 1795923571.776069,
-"tok": {
-"in": 17,
-"cw": 45894,
-"cr": 571489,
-"out": 2896,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 620296,
-"secs": 404,
-"run_tok": {
-"in": 17,
-"cw": 45894,
-"cr": 571489,
-"out": 2896,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-29T05:39:58+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2023,5 +1978,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 160561
+},
+{
+"at": "2026-11-30T13:08:59+00:00",
+"text": "2026-11-30 第 7 バッチを出刊：あつ森（1 版面・1 本・残り 3 版面） · token 新規入力 902・キャッシュ読み 16.1万・出力 522",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.73,
+"mem_total": 16868675584,
+"mem_free": 15928160256,
+"disk_used": 10442248192,
+"disk_free": 63370850304,
+"disk_total": 73813098496,
+"peak": 445132800
+},
+"batch": 7,
+"boards": [
+"あつ森"
+],
+"stories": 1,
+"left": 3,
+"edited": 20,
+"run": 1796042082.475624,
+"tok": {
+"in": 4,
+"cw": 898,
+"cr": 161216,
+"out": 522,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 162640
 }
 ]
