@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "f718c8882979",
+ "edit_sig": "db911c59e80d",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -111,8 +111,8 @@
      "date": "2026-11-28",
      "headline": "エルニーニョで明暗－日本のスキー場は雪不足の懸念、米西部では恵みの雪",
      "highlight": "雪不足の懸念",
-     "image": "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg",
+     "image_via": "og:image",
      "url": "https://www.bloomberg.com/jp/news/articles/2026-11-29/TP5ZV5KJH6V500",
      "weight": "lead"
     },
@@ -515,33 +515,6 @@
   {
    "cover": null,
    "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-11-29",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "【あつまれどうぶつの森】歌みた聴いてくれた〜！？【 きゃむまる 】",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Va2ljdDFzbUc2QS1lbml3ZDdEYjExdWdBTi1sdXRaTXhDSmRZRW9GT29ZTzRkTWxoMWNB?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
    "name": "周杰伦",
    "pending": [
     {
@@ -805,17 +778,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "When does the next season drop on Netflix and MGM+?",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "Decider on MSN",
-     "title": "Will ‘From’ Season 4 be on Netflix? Where to watch, Season 5 update",
-     "url": "https://www.msn.com/en-us/entertainment/tv/will-from-season-4-be-on-netflix-where-to-watch-season-5-update/ar-AA2itF8m"
+     "headline": "Will ‘From’ Season 4 be on Netflix? Where to watch, Season 5 update",
+     "highlight": "Season 5 update",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24nddD.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/en-us/entertainment/tv/will-from-season-4-be-on-netflix-where-to-watch-season-5-update/ar-AA2itF8m",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
@@ -926,6 +901,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-11-29",
+    "headline": "七面鳥フランクリンは逃げ切れるのか？『あつ森』のサンクスギビングデーメニューを再現したら、結局丸焼きが欲しくなった話",
+    "url": "https://news.yahoo.co.jp/articles/e45ad2e463887498cdb568dbdbb279b4e5ff9402"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "sans",
+    "split": true
    }
   },
   {
