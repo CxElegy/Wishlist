@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-30T15:37:25+00:00",
+ "checked": "2026-11-30T15:38:46+00:00",
  "fired": {
   "at": "2026-11-30T15:37:25+00:00",
   "results": {
@@ -101,8 +101,14 @@
     "The Mandalorian",
     "Vaundy",
     "gelato pique",
+    "lib:Ado",
+    "lib:F1",
     "lib:King Gnu",
-    "lib:羽生善治",
+    "lib:Mrs. GREEN APPLE",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "ぐでたま",
     "星巴克马克杯",
     "滑雪",
@@ -115,7 +121,7 @@
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 512,
+   "prog": 507,
    "prog_day": "2026-11-30",
    "ripe": [
     "A2O LITE",
@@ -127,10 +133,10 @@
     "猫用品",
     "绝区零"
    ],
-   "sig": "a99ce6437a78",
+   "sig": "c188092f3a13",
    "token_cap": 1000000,
    "tokens_today": 837874,
-   "why": "整理待ちの記事 41 件（14 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 113 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
