@@ -1323,12 +1323,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.hldycdn.com/b203cda0-1eab-4304-8df8-85af6e1e8abc.jpeg": {
   "w": 1800,
   "h": 1350,
@@ -7815,6 +7809,13 @@
   "h": 496,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.LHrMKOXX6OdrajPFQo-vZg&pid=News&w=1200": {
   "w": 700,
