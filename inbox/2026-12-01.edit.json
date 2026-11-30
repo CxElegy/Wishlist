@@ -293,7 +293,7 @@
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
   "周杰伦": 4,
-  "绝区零": 4,
+  "绝区零": 8,
   "ILLIT": 3,
   "The Mandalorian": 3,
   "A2O LITE": 1,
@@ -316,10 +316,24 @@
  "周杰伦": [],
  "绝区零": [
   {
+   "headline": "ZZZ 3.4 maintenance schedule and countdown: Time until Zenless Zone Zero update releases",
+   "highlight": "3.4",
+   "blurb": "The Zenless Zone Zero 3.4 update is slated to launch on December 2, 2026.",
+   "weight": "lead",
+   "refs": [
+    6
+   ],
+   "event": {
+    "date": "2026-12-02",
+    "label": "アップデート"
+   },
+   "image": "https://staticg.sportskeeda.com/editor/2026/11/a1029-17960633901013-1920.jpg"
+  },
+  {
    "headline": "《绝区零》新美女角色：身材绝美的魅惑大姐姐",
    "highlight": "新代理人塞西莉亚",
-   "blurb": "米哈游通过官方账号公开新代理人塞西莉亚，所属阵营「妄想天使」，风属性支援，日语配音菊池由里奈。",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     4
    ],
@@ -332,6 +346,24 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero Kafka skills and abilities explained",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "为什么《绝区零》前瞻直播间里，突然开始全员抢内裤？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],

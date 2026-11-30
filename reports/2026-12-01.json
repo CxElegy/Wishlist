@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "edit_sig": "7436310d540f",
+ "edit_sig": "e368c64adc71",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -556,47 +556,31 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/22b56d833834d90674b30498f78e0839e48792db/header_alt_assets_2.jpg?t=1792533213",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 5,
-     "source": "GameDaily on MSN",
-     "title": "Zenless Zone Zero Kafka skills and abilities explained",
-     "url": "https://www.msn.com/en-us/news/other/zenless-zone-zero-kafka-skills-and-abilities-explained/ar-AA2izmbF"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 6,
-     "source": "Sportskeeda",
-     "title": "ZZZ 3.4 maintenance schedule and countdown: Time until Zenless Zone Zero update releases",
-     "url": "https://www.sportskeeda.com/esports/zzz-3-4-maintenance-schedule-countdown-time-zenless-zone-zero-update-releases"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 7,
-     "source": "风闻",
-     "title": "为什么《绝区零》前瞻直播间里，突然开始全员抢内裤？",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VWDVlb3RQWEM2clR6a0tkbGlGSzJkemtmVFFQNUNrR3ZrWlNudXRjMV9rRnJTbXRlQWo5NWdrQVhGbkwwZTBCNV8xcjFfRGh2UEhtLVNHLUMwTFU?oc=5"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 8,
-     "source": "手机新浪网",
-     "title": "#绝区零[超话]##六二二同学[超话]##二次元cos大赏##六哥哥你在干森么# 最后一场了，这次FES就要谢幕了~ ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1SURmV1ZOdERNMGxOSXdGM1p3d2lSeFMtVzhNQnBJdHZ3YV9CT1hNemcwbmlyM0s5Tk9MNFJLMFJLemxWRjVUemlUbEpsckFaZElPSklxbGtBTU9XX1NOdWlvWQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "米哈游通过官方账号公开新代理人塞西莉亚，所属阵营「妄想天使」，风属性支援，日语配音菊池由里奈。",
+     "blurb": "The Zenless Zone Zero 3.4 update is slated to launch on December 2, 2026.",
+     "date": "2026-11-30",
+     "event": {
+      "date": "2026-12-02",
+      "label": "アップデート"
+     },
+     "headline": "ZZZ 3.4 maintenance schedule and countdown: Time until Zenless Zone Zero update releases",
+     "highlight": "3.4",
+     "image": "https://staticg.sportskeeda.com/editor/2026/11/a1029-17960633901013-1920.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.sportskeeda.com/esports/zzz-3-4-maintenance-schedule-countdown-time-zenless-zone-zero-update-releases",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
      "date": "2026-11-28",
      "headline": "《绝区零》新美女角色：身材绝美的魅惑大姐姐",
      "highlight": "新代理人塞西莉亚",
      "image": "https://img1b.gamersky.com/new/content/2026/11/28/cas_auto/small_0_9519212.jpg",
      "image_via": "AI 挑选",
      "url": "https://www.gamersky.com/news/202611/2255342.shtml",
-     "weight": "lead"
+     "weight": "normal"
     },
     {
      "blurb": "",
@@ -607,6 +591,27 @@
      "source": "搜狐",
      "source_icon": "https://statics.itc.cn/web/static/images/pic/sohu-logo/logo-144.png",
      "url": "https://www.sohu.com/a/1108441673_122348420",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "Zenless Zone Zero Kafka skills and abilities explained",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izeoF.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/zenless-zone-zero-kafka-skills-and-abilities-explained/ar-AA2izmbF",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-29",
+     "headline": "为什么《绝区零》前瞻直播间里，突然开始全员抢内裤？",
+     "highlight": "",
+     "image": null,
+     "source": "风闻",
+     "source_icon": "https://www.google.com/s2/favicons?domain=user.guancha.cn&sz=128",
+     "url": "https://user.guancha.cn/main/content?id=1779504",
      "weight": "normal"
     }
    ],
