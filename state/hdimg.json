@@ -172,6 +172,12 @@
   "target": 720,
   "v": 3
  },
+ "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b09988c0bef3d280112e0f5/1796057994271/New+AVENGERS-+DOOMSDAY+Teaser+Sends+Ridiculous+Cillian+Murphy+Doctor+Doom+Theory+Off+the+Rails.jpg?format=1500w": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "http://wx1.sinaimg.cn/middle/007bPoe5gy1ij8vrmel79j30z90ewqgp.jpg": {
   "w": 1269,
   "h": 536,
@@ -485,62 +491,6 @@
   "k": null,
   "p": null
  },
- "http://wx2.sinaimg.cn/middle/6337367dgy1ijjen8uxlnj21111jkwvv.jpg": {
-  "w": 1333,
-  "h": 2000,
-  "target": 720,
-  "v": 3,
-  "local": "pics/fdd08b854c7c4c3b.webp",
-  "out": [
-   853,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    4,
-    3,
-    3,
-    3,
-    5,
-    6,
-    25,
-    38,
-    7,
-    3,
-    1,
-    1
-   ],
-   [
-    6,
-    3,
-    48,
-    9,
-    3,
-    4,
-    3,
-    4,
-    3,
-    6,
-    5,
-    6
-   ]
-  ],
-  "c": "#6b626b",
-  "k": [
-   0.534,
-   0.431,
-   0.669,
-   0.475
-  ],
-  "p": [
-   0.481,
-   0.142,
-   0.71,
-   0.343
-  ]
- },
  "http://wx3.sinaimg.cn/middle/005XdLa2gy1ijive3nv4jj31qi267x6p.jpg": {
   "w": 2000,
   "h": 2502,
@@ -744,6 +694,62 @@
    0.37
   ],
   "p": null
+ },
+ "http://wx4.sinaimg.cn/middle/006ZneWLly1ijklwdgtbej32160uxhdt.jpg": {
+  "w": 2000,
+  "h": 845,
+  "target": 720,
+  "v": 3,
+  "local": "pics/80e26a2ff94ec926.webp",
+  "out": [
+   1280,
+   541
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    10,
+    9,
+    9,
+    12,
+    6,
+    10,
+    10,
+    10,
+    7,
+    10,
+    3
+   ],
+   [
+    5,
+    7,
+    7,
+    11,
+    14,
+    13,
+    12,
+    9,
+    9,
+    7,
+    1,
+    5
+   ]
+  ],
+  "c": "#2d2c2e",
+  "k": [
+   0.038,
+   0.051,
+   0.995,
+   0.983
+  ],
+  "p": [
+   0.048,
+   0.314,
+   0.092,
+   0.454
+  ]
  },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
@@ -1052,12 +1058,6 @@
   "w": 1200,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://assets.murphysmultiverse.com/uploads/2026/11/Doomsday-evans-steve-rogers.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://assets.st-note.com/production/uploads/images/338357095/rectangle_large_type_2_3efadbee5ff02b28b40296f50464823e.jpeg?fit=bounds&quality=85&width=1280": {
@@ -1852,12 +1852,6 @@
   "w": 1200,
   "h": 800,
   "target": 1280,
-  "v": 3
- },
- "https://erp.adgully.com/artical_image/2ab6c574eaf23aebf23a01bb366b23e0.jpeg": {
-  "w": 800,
-  "h": 450,
-  "target": 720,
   "v": 3
  },
  "https://escharts.com/metaImage/tournaments/esports-nations-cup-2026-europe-west-qualifier-dota2-2?v=1795729309": {
@@ -2971,6 +2965,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixqOC.img": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iyEok.img": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -6142,12 +6142,6 @@
   "target": 720,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/6f612ef2ea4a2fa90ba04c10948d3e0ffcd0c94ef4a470e6a28f5b314644edd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftotal_film_411%2F36b1f62520759ba6408a8b337f630b49.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/71f5c0105fe2b7599af0e4273ab93e777c9a267d3ddc28b01fadf351b0fba182/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftnn_com_tw_939%2F8cc1b8aee43166295a58316570e9428e.jpg_up.jpg": {
   "w": 1200,
   "h": 675,
@@ -7323,6 +7317,13 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Lxr9fzc_hz-onP8DyB0OUw&pid=News&w=430": {
+  "w": 430,
+  "h": 430,
+  "target": 720,
+  "v": 3,
+  "blur": 0.338
+ },
  "https://www.bing.com/th?id=ONUT.NftOrlMlp0dZymF9YFbJsw&pid=News&w=1200": {
   "w": 700,
   "h": 525,
@@ -7606,6 +7607,18 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.hI3PraAxgs_rz0ZxAuYKSg&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.hR4dLObA-pqz0P3bKAJcrg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -7656,6 +7669,12 @@
    0.731
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.koPlW5LXccmfcl_aNubWlA&pid=News&w=1125": {
+  "w": 700,
+  "h": 373,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.lnSndiMWFEbIO7nSDNSnog&pid=News&w=1200": {
   "w": 700,
@@ -7815,12 +7834,6 @@
    0.193
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.rvlPnM2nvRkb26ap1adwcg&pid=News&w=512": {
-  "w": 512,
-  "h": 384,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.sjI9owlE0YZK_hqyw64qEw&pid=News&w=1200": {
   "w": 700,
@@ -8198,12 +8211,6 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
-  "v": 3
- },
- "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {

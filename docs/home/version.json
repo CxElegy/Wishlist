@@ -1,32 +1,32 @@
 {
- "admin": "9177fc53da42",
- "admin-ai": "890a7f4b42c1",
+ "admin": "3473c7da1f83",
+ "admin-ai": "c25e3d876f68",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "58a609da"
+   "7223ccf3"
   ],
   "tokens": [
    "AI 編集のトークン",
    "37e1599f"
   ]
  },
- "admin-boards": "f136d10bec58",
+ "admin-boards": "95e06422c86a",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "4b6ef19b"
+   "1e586d7e"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "20d1e4972576",
+ "admin-emblem": "6fb703763c1f",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "12967354"
+   "7359dd3a"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "d19b1484301f",
+ "admin-now": "f07b60a3bd3e",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "6ae5fee9"
+   "d0c1c24c"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "eb66ca3d"
+   "4eb123a7"
   ],
   "term-panel": [
    "ライブログ",
-   "d876796f"
+   "b3a662a5"
   ]
  },
- "admin-system": "a666bf43c519",
+ "admin-system": "12134a9d7920",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "c10f3cca"
+   "7685d1c4"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "9db6b490"
+   "faa872c5"
   ]
  },
  "admin_marks": {},
- "heat": "eed1c7c56076",
+ "heat": "41966ffd1490",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "02d83488"
+   "8a536b51"
   ],
   "ranking": [
    "ランキング",
-   "d51d7d61"
+   "16d2e4cd"
   ]
  },
- "index": "1b3cce11f382",
+ "index": "3f223e47e1d5",
  "index_marks": {
   "front": [
    "トップ",
-   "c2d96ace"
+   "e4e9f5a7"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "d7eea5ae"
+   "b06ec9fa"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "40659f2b"
+   "a0025267"
   ],
   "w-b867582f": [
    "あつ森",
@@ -196,6 +196,6 @@
    "b74c4dd7"
   ]
  },
- "updated": "12.01 05:18",
+ "updated": "12.01 05:29",
  "wishlist": "b3709fa192f0"
 }
