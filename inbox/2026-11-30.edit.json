@@ -19,7 +19,10 @@
    "refs": [
     13,
     22,
-    49
+    49,
+    74,
+    69,
+    67
    ]
   },
   {
@@ -53,20 +56,21 @@
   }
  ],
  "_covered": {
-  "GTA 6": 59,
-  "三星手机": 21,
+  "GTA 6": 75,
+  "三星手机": 25,
   "周杰伦": 15,
   "チェーンソーマン": 5,
-  "漫威电影": 33,
+  "漫威电影": 37,
   "绝区零": 6,
   "哈利波特剧集": 7,
   "The Mandalorian": 2,
   "ILLIT": 3,
   "滑雪": 2,
   "ぐでたま": 1,
-  "dota2": 2,
+  "dota2": 5,
   "A2O LITE": 1,
-  "猫用品": 1
+  "猫用品": 1,
+  "Astrae Oratio": 1
  },
  "三星手机": [
   {
@@ -81,18 +85,21 @@
     5,
     9,
     1
-   ]
+   ],
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795962244169_img_5b34ccdb.jpeg"
   },
   {
-   "headline": "Entire Samsung Galaxy S27 series to get new video feature for all sensors, but no square front camera",
-   "highlight": "",
+   "headline": "Galaxy S27シリーズは4機種とも撮影後に縦横を選べるOpen Gate動画に対応へ。前面カメラは正方形にならず",
+   "highlight": "Open Gate動画",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    22,
     11,
     8,
     15,
-    21
+    21,
+    23
    ]
   },
   {
@@ -103,7 +110,8 @@
    "refs": [
     10,
     7,
-    2
+    2,
+    24
    ]
   },
   {
@@ -185,7 +193,8 @@
    "weight": "lead",
    "refs": [
     1
-   ]
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.nSQj8v9YKghTw2h085ze3Q&pid=News&w=1160"
   },
   {
    "headline": "Avengers: Doomsday trailer may have revealed Tobey Maguire's Spider-Man fate rumors could be true",
@@ -202,7 +211,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    34
    ]
   },
   {
@@ -383,6 +393,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "Dota 2 Innate Abilities After Patch 7.41",
+   "highlight": "Patch 7.41",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "A2O LITE": [
@@ -401,6 +420,17 @@
    "headline": "Black Friday 2026: Best deals for pets",
    "highlight": "",
    "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "엔씨, 내년 신작 10종 출격… 서브컬처·슈팅까지 확장",
+   "highlight": "신작 10종",
+   "blurb": "엔씨(NC)가 2027년 서브컬처·슈팅·MMORPG 등 다양한 장르의 신작 10종을 글로벌 시장에 선보인다。'아스오라' 등이 포함된다。",
    "weight": "lead",
    "refs": [
     1

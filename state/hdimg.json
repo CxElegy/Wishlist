@@ -2340,6 +2340,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gazlog.jp/wp-content/uploads/2026/11/image-184.png": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://gbres.dfcfw.com/Files/iimage/20261128/DF706CF22800F96AC43ACD255C6657AB_w1315h739.jpg": {
   "w": 1315,
   "h": 739,
@@ -2377,6 +2383,12 @@
   "v": 3
  },
  "https://hawk.live/storage/images/posts/dota-2s-new-hero-kez-25446.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
+ "https://hawk.live/storage/images/posts/heroes-innate-abilities-dota-2-25524.jpg": {
   "w": 1200,
   "h": 628,
   "target": 720,
@@ -3298,12 +3310,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itXZd.img": {
-  "w": 1160,
-  "h": 774,
-  "target": 1280,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itotD.img": {
   "w": 600,
   "h": 338,
@@ -3313,6 +3319,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itsAB.img": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iuIvq.img": {
+  "w": 1200,
+  "h": 530,
   "target": 1280,
   "v": 3
  },
@@ -7215,9 +7227,9 @@
   "target": 720,
   "v": 3
  },
- "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795962238906_img_eddc6136.jpeg": {
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795962244169_img_5b34ccdb.jpeg": {
   "w": 1200,
-  "h": 630,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -8064,6 +8076,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.nSQj8v9YKghTw2h085ze3Q&pid=News&w=1160": {
+  "w": 700,
+  "h": 467,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.586,
+  "local": "pics/4367d6528e957d70.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    3,
+    8,
+    8,
+    1,
+    2,
+    6,
+    19,
+    21,
+    23,
+    3,
+    1
+   ],
+   [
+    2,
+    7,
+    16,
+    17,
+    15,
+    16,
+    10,
+    4,
+    4,
+    4,
+    4,
+    2
+   ]
+  ],
+  "c": "#666f76",
+  "k": null,
+  "p": [
+   0.0,
+   0.05,
+   0.9,
+   1.0
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
   "h": 525,
@@ -8625,12 +8688,6 @@
  "https://www.naijaandroidarena.com/wp-content/uploads/2026/11/Samsung-Galaxy-S27-Pro-certification.jpeg": {
   "w": 997,
   "h": 642,
-  "target": 720,
-  "v": 3
- },
- "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Ganze-Samsung-Galaxy-S27-Serie-bekommt-neues-Videokamera-Feature-wohl-fuer-alle-Sensoren.jpg": {
-  "w": 2384,
-  "h": 1341,
   "target": 720,
   "v": 3
  },
