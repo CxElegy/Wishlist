@@ -976,6 +976,57 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/006kvRjAly1ijjsm34e03j31lv0wi7wi.jpg": {
+  "w": 2000,
+  "h": 1123,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/2081a491bb85eef4.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    12,
+    10,
+    9,
+    10,
+    11,
+    10,
+    7,
+    7,
+    10,
+    6,
+    4,
+    4
+   ],
+   [
+    9,
+    6,
+    7,
+    8,
+    9,
+    8,
+    7,
+    9,
+    8,
+    8,
+    12,
+    9
+   ]
+  ],
+  "c": "#58583b",
+  "k": null,
+  "p": [
+   0.19,
+   0.895,
+   0.249,
+   1.0
+  ]
+ },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
   "h": 1276,
@@ -1326,12 +1377,6 @@
  "https://assets-prd.ignimgs.com/2026/11/23/hailee-steinfeld-kate-bishop-1795398586995.png?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -2892,6 +2937,12 @@
   "v": 3,
   "blur": 0.411
  },
+ "https://image.news.livedoor.com/newsimage/stf/5/0/508d4_1847_a3c44da2f392e005fc15e26f888ec254.jpg": {
+  "w": 1200,
+  "h": 673,
+  "target": 720,
+  "v": 3
+ },
  "https://image.news.livedoor.com/newsimage/stf/5/7/57d7a_1761_04f0f06e_77670ae8.jpg": {
   "w": 1200,
   "h": 675,
@@ -2984,6 +3035,12 @@
   "target": 720,
   "v": 3,
   "blur": 0.376
+ },
+ "https://images.keengamer.com/wp-content/uploads/2026/11/BLAST-SLAM-2027-Events-Cover.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
  },
  "https://images.khan.co.kr/article/2026/11/18/news-p.v1.20261118.c65f173b29f149b3b2f3b06f09a7680a_P1.jpg": {
   "w": 1200,
@@ -4272,7 +4329,7 @@
  "https://news.mynavi.jp/article/20261130-5411919/ogp_images/ogp.jpg": {
   "w": 1200,
   "h": 1200,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://news.vocofm.com/wp-content/uploads/2026/11/SaveClip.App_914585069_17977538262150563_5188789442050482441_n-scaled-e1795225303198-1024x576.jpg": {
@@ -7170,8 +7227,53 @@
  "https://straightpress.jp/wp-content/uploads/2026/11/hirai11292129.jpg": {
   "w": 600,
   "h": 450,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.439,
+  "local": "pics/a1b9332e729bef0b.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    5,
+    7,
+    7,
+    5,
+    11,
+    11,
+    11,
+    12,
+    13,
+    12,
+    3
+   ],
+   [
+    2,
+    1,
+    5,
+    5,
+    8,
+    9,
+    12,
+    22,
+    21,
+    9,
+    3,
+    3
+   ]
+  ],
+  "c": "#c4a894",
+  "k": [
+   0.174,
+   0.58,
+   0.951,
+   0.819
+  ],
+  "p": null
  },
  "https://stupiddope.com/wp-content/uploads/2026/11/01-featured-13.jpg": {
   "w": 1600,
@@ -7796,11 +7898,18 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.FQmFFpROSCUIWfOqTcwdmA&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.DHUOvGBQNDDcMAGyLq6eDg&pid=News&w=1200": {
+  "w": 700,
+  "h": 373,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
   "target": 1280,
   "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-11-30"
+  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
@@ -8689,6 +8798,12 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {

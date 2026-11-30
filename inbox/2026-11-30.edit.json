@@ -69,20 +69,21 @@
   "周杰伦": 24,
   "チェーンソーマン": 7,
   "漫威电影": 69,
-  "绝区零": 8,
+  "绝区零": 11,
   "哈利波特剧集": 9,
   "The Mandalorian": 2,
-  "ILLIT": 7,
+  "ILLIT": 10,
   "滑雪": 5,
   "ぐでたま": 2,
-  "dota2": 9,
+  "dota2": 12,
   "A2O LITE": 1,
-  "猫用品": 1,
+  "猫用品": 4,
   "Astrae Oratio": 7,
   "FROM": 1,
   "あつ森": 1,
   "MMORPG 新作": 14,
-  "gelato pique": 2
+  "gelato pique": 2,
+  "日本顶级网球赛事": 1
  },
  "三星手机": [
   {
@@ -334,6 +335,15 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "Zenless Zone Zero reveals Cecilia, Hugie for version 3.5",
+   "highlight": "version 3.5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -425,7 +435,9 @@
    "weight": "normal",
    "refs": [
     1,
-    6
+    6,
+    8,
+    10
    ]
   },
   {
@@ -435,7 +447,8 @@
    "weight": "normal",
    "refs": [
     4,
-    7
+    7,
+    9
    ],
    "event": {
     "date": "2026-11-30",
@@ -538,7 +551,17 @@
    "weight": "normal",
    "refs": [
     6,
-    7
+    7,
+    10
+   ]
+  },
+  {
+   "headline": "以为 Yandex 要二追三，液体 45 分钟拿下决胜局捧杯",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
@@ -561,6 +584,33 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "札幌「定山渓 鹿の湯」とサウナブランド「Saunya」のコラボ第二弾発売！鹿の着ぐるみをかぶった猫グッズが登場",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "【新作ガシャポン】「そんなところで爪とぎしないで～!」自由すぎる猫たちがガシャポンに、ちゃとらや三毛など全5種",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "寒い時期は愛猫の腎臓・泌尿器系トラブルに要注意 冬場の水分補給を促すポイント",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -669,5 +719,6 @@
     2
    ]
   }
- ]
+ ],
+ "日本顶级网球赛事": []
 }
