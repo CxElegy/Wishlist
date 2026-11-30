@@ -970,57 +970,6 @@
   ],
   "p": null
  },
- "http://wx4.sinaimg.cn/middle/006gNTEUly1ijizawkjkej399c64tu16.jpg": {
-  "w": 2000,
-  "h": 1325,
-  "target": 720,
-  "v": 3,
-  "local": "pics/8e4c1b6923f14eb9.webp",
-  "out": [
-   1280,
-   848
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    6,
-    5,
-    9,
-    11,
-    8,
-    12,
-    10,
-    8,
-    10,
-    8,
-    9,
-    5
-   ],
-   [
-    4,
-    5,
-    8,
-    10,
-    10,
-    12,
-    13,
-    11,
-    10,
-    8,
-    6,
-    5
-   ]
-  ],
-  "c": "#a59d9f",
-  "k": null,
-  "p": [
-   0.583,
-   0.311,
-   0.7,
-   0.521
-  ]
- },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
   "h": 1276,
@@ -1371,12 +1320,6 @@
  "https://assets-prd.ignimgs.com/2026/11/23/hailee-steinfeld-kate-bishop-1795398586995.png?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -1926,6 +1869,12 @@
  "https://cdn.theplaylist.net/wp-content/uploads/2026/11/26090217/SHANG-CHI-2_UPDATE_DAVE-CALLAHAM_SIMU-LIU_AVENGERS-DOOMSDAY_.jpg": {
   "w": 1500,
   "h": 896,
+  "target": 720,
+  "v": 3
+ },
+ "https://cdn.thetab.com/uploads/2026/11/Ellissas-Featured-Images-2026-11-27T113817.546.jpg": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -2979,12 +2928,6 @@
   "target": 720,
   "v": 3
  },
- "https://images.pushsquare.com/0cc66b19e8ed5/1280x720.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://images.pushsquare.com/1c1c7d7a7f5d6/1280x720.jpg": {
   "w": 1280,
   "h": 720,
@@ -3809,6 +3752,12 @@
  "https://inews.gtimg.com/news_ls/O-W9SvRzLrl0AWkOU22nFjHs7dtycvo9N88WR5zHL3OQUAA/0": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://inews.gtimg.com/news_ls/OKh3UHaSdI9v5dsFX9xVtTgX4AJhD2TZB09uRGyVlbI4cAA/0": {
+  "w": 3840,
+  "h": 2160,
   "target": 1280,
   "v": 3
  },
@@ -6104,12 +6053,6 @@
   "target": 720,
   "v": 3
  },
- "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/e/e3/Transgressor1-3.jpg": {
-  "w": 3840,
-  "h": 2160,
-  "target": 720,
-  "v": 3
- },
  "https://p2.bahamut.com.tw/B/2KU/14/4529a8f0337e0c4e2f115aeb2c219qq5.PNG": {
   "w": 579,
   "h": 326,
@@ -6429,6 +6372,13 @@
   "target": 720,
   "v": 3
  },
+ "https://q3.itc.cn/q_70/images03/20250702/c974a67b23eb49278948db3ea88a777e.jpeg": {
+  "w": 360,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.406
+ },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -6708,6 +6658,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://snowbrains.com/wp-content/uploads/2026/11/IMG_8114.jpeg": {
+  "w": 1320,
+  "h": 1093,
+  "target": 720,
+  "v": 3
+ },
  "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
   "w": 1920,
   "h": 1080,
@@ -6742,6 +6698,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://static.actugaming.net/media/2026/11/guide-gta-6-magazine-rx-men-4.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
   "v": 3
  },
  "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/From-1.jpg": {
@@ -7189,12 +7151,6 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
-  "v": 3
- },
- "https://today-obs.line-scdn.net/0hWZRvqcmMCHVvDxR75g13IldZBARcaRJ8TT1AERoGUhVGIx9xBj1bFkMGBVkSakp0TzwTR0sOUxJCaxtxUg/w1200": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {
@@ -7712,11 +7668,30 @@
    0.607
   ]
  },
- "https://www.bing.com/th?id=ONUT.HqX1rnWdKCIVYcoXKgkB4Q&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.DHUOvGBQNDDcMAGyLq6eDg&pid=News&w=1200": {
+  "w": 700,
+  "h": 373,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HEl1r8jJaPGlV7EDGXWxmQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HEoNOmzMPTD4Hk_uTR8QDQ&pid=News&w=720": {
+  "w": 700,
+  "h": 496,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.LHrMKOXX6OdrajPFQo-vZg&pid=News&w=1200": {
   "w": 700,
@@ -7783,15 +7758,9 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.Q1l4frg7eIMtZ_jRLjVLzQ&pid=News&w=1186": {
+ "https://www.bing.com/th?id=ONUT.TDOK3diwc9l3YQKv1b3z0A&pid=News&w=1200": {
   "w": 700,
-  "h": 441,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.VKNe2Fj-_N5R9-YQjPoylw&pid=News&w=1116": {
-  "w": 700,
-  "h": 355,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7850,12 +7819,6 @@
  "https://www.bing.com/th?id=ONUT.ZslXDjx0Y9RB6683PtQRpw&pid=News&w=1200": {
   "w": 700,
   "h": 366,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.aJ_mDS2gFOEZ6W0OWAYSJA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8598,12 +8561,6 @@
   "w": 2088,
   "h": 1174,
   "target": 1280,
-  "v": 3
- },
- "https://www.happo-one.jp/wp2019/wp-content/uploads/2019/11/ogp-1024x929.png": {
-  "w": 1024,
-  "h": 929,
-  "target": 720,
   "v": 3
  },
  "https://www.highonfilms.com/wp-content/uploads/2026/11/From-Netflix-Binge-watching.jpg": {
