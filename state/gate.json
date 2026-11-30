@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-11-30T15:38:46+00:00",
+ "checked": "2026-11-30T16:18:15+00:00",
  "fired": {
   "at": "2026-11-30T15:37:25+00:00",
   "results": {
@@ -94,49 +94,21 @@
     "sig": "a99ce6437a78"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
-    "lib:Ado",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "ぐでたま",
-    "星巴克马克杯",
-    "滑雪",
-    "猫用品",
-    "绝区零"
+    "lib:羽生善治"
    ],
-   "last_batch": "2026-11-30T15:22:52+00:00",
+   "last_batch": "2026-11-30T15:57:46+00:00",
    "last_error": {
     "at": "2026-11-30T06:42:46+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 507,
-   "prog_day": "2026-11-30",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
-    "ぐでたま",
-    "猫用品",
-    "绝区零"
-   ],
-   "sig": "c188092f3a13",
+   "prog": 13,
+   "prog_day": "2026-12-01",
+   "ripe": [],
+   "sig": "69f192c44717",
    "token_cap": 1000000,
-   "tokens_today": 837874,
-   "why": "整理待ちの記事 113 件（20 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 12 件（1 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -365,12 +337,12 @@
    "runs": 17
   },
   "2026-11-30": {
-   "batches": 45,
-   "cr": 18221724,
-   "cw": 763528,
-   "in": 486,
-   "out": 73860,
-   "runs": 14
+   "batches": 47,
+   "cr": 19157994,
+   "cw": 821626,
+   "in": 511,
+   "out": 78955,
+   "runs": 15
   }
  }
 }
