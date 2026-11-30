@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "edit_sig": "186c7c14fdd7",
+ "edit_sig": "c43574366a91",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -463,74 +463,22 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "FROM",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 1,
-     "source": "UpNext by Reelgood",
-     "title": "How to Watch FROM for Free",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3X0pTV0w2SWROY2RqeGtrb1RmZFlXYXhYRHlIS3JmeTBfR3NRTEMwN0Z4QmZSLV9pNWZOVkJhdTdVSjQ2QUVWdTA0SERPMTZaaGU1SzJ2ZEo5cl81Y193MU1n?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "美剧 · MGM+ 恐怖悬疑",
-   "theme": {
-    "accent": "#E3B04B",
-    "alt_accent": "#8C2F1E",
-    "alt_bg": "#ECE7DC",
-    "alt_fg": "#0F1512",
-    "bg": "#0F1512",
-    "fg": "#ECE7DC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 1,
-     "source": "MMORPG.com",
-     "title": "What Australian MMO Players Do When Their Guild Is Offline",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUW9mMjBpeVQxLXV5ei1OU1praVZfMlNRUnVHeHRSR0tzR0ZqYk9XSmg0ZjM3c1NUYjJpQVUzU29UbUtzM1dkaWJSLXcxRWI3cDFvVXp4dXVoMzN5TzBnQmVMUy1XaC1UQkhjWmdoc00tQlN4U1dISlZIMDQ5ellkRXYzaDBrcWo4Tll6TG5JYzZQRnBlcmE1X0F3TQ?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "近期上线 · 测试 · 新公布的网游",
-   "theme": {
-    "accent": "#E3B341",
-    "alt_accent": "#B794F6",
-    "alt_bg": "#2C2148",
-    "alt_fg": "#F3EEDF",
-    "bg": "#15131F",
-    "fg": "#F3EEDF",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "韓国のスターバックスでハローキティとのクリスマスコラボが11月19日に発売。マグやタンブラーはソウル・江南の店で午前中にほぼ売り切れた。",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "note",
-     "title": "開店前から行列、午前中に完売!韓国スタバの「ハローキティ」グッズが大人気",
-     "url": "https://note.com/cman726/n/na5af903a0b9f"
+     "headline": "開店前から行列、午前中に完売!韓国スタバの「ハローキティ」グッズが大人気",
+     "highlight": "午前中に完売",
+     "image": "https://www.bing.com/th?id=ONUT.Y5dgCMP1yvLa02Vc1hKRKw&pid=News&w=1200",
+     "image_via": "AI 挑选",
+     "url": "https://note.com/cman726/n/na5af903a0b9f",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
@@ -589,6 +537,56 @@
     "alt_fg": "#F4EEE4",
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-11-30",
+    "headline": "「アイテム」に集中した成長に原作のスパイスを、『テムパル ～アイテムの力～』",
+    "url": "https://www.gamemeca.com/ja/view.php?gid=1784468"
+   },
+   "name": "MMORPG 新作",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "近期上线 · 测试 · 新公布的网游",
+   "theme": {
+    "accent": "#E3B341",
+    "alt_accent": "#B794F6",
+    "alt_bg": "#2C2148",
+    "alt_fg": "#F3EEDF",
+    "bg": "#15131F",
+    "fg": "#F3EEDF",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-11-30",
+    "headline": "Will ‘From’ Season 4 be on Netflix? Where to watch, Season 5 update",
+    "url": "https://www.msn.com/en-us/entertainment/tv/will-from-season-4-be-on-netflix-where-to-watch-season-5-update/ar-AA2itF8m"
+   },
+   "name": "FROM",
+   "quiet": true,
+   "section": "影视",
+   "status": "第 4 季已于 2026 年 6 月播完 · 第 5 季（最终季）已续订，预计 2027 年，日期未定",
+   "stories": [],
+   "subtitle": "美剧 · MGM+ 恐怖悬疑",
+   "theme": {
+    "accent": "#E3B04B",
+    "alt_accent": "#8C2F1E",
+    "alt_bg": "#ECE7DC",
+    "alt_fg": "#0F1512",
+    "bg": "#0F1512",
+    "fg": "#ECE7DC",
     "font": "serif",
     "split": true
    }
