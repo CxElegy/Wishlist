@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "a3e43dc89fc6",
+ "edit_sig": "a0396ace9873",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1178,17 +1178,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-26",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "渋かわいいマグカップ!? スタバから熊本限定で発売！",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5falU5NjV2YWRFQkt5dUFsUi1rUEJDU21YTFhoOVpnalhjM2k0d0p0N2t4X1NlemVPZkp1NGd1Y0pXYkoxSldWczZKa3FfMXlKXzhQZdIBWkFVX3lxTE8xTXV3eURYSlR6NUVXVmVNV0VRX3d1N3VUUjRvVlQ2S0ZaWjVBLVFKMllhNWxzRmU3VDBtWGxxMnNtTjlJWmJ5Q2VHeUdXSHN0YkJnbDd1V1ppdw?oc=5"
+     "headline": "渋かわいいマグカップ!? スタバから熊本限定で発売！",
+     "highlight": "熊本限定",
+     "image": "https://news.walkerplus.com/article/198076/1194751_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/198076/",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
