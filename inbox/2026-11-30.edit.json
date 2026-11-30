@@ -64,8 +64,8 @@
   "周杰伦": 21,
   "チェーンソーマン": 5,
   "漫威电影": 48,
-  "绝区零": 6,
-  "哈利波特剧集": 7,
+  "绝区零": 8,
+  "哈利波特剧集": 9,
   "The Mandalorian": 2,
   "ILLIT": 7,
   "滑雪": 2,
@@ -76,7 +76,8 @@
   "Astrae Oratio": 1,
   "FROM": 1,
   "あつ森": 1,
-  "MMORPG 新作": 4
+  "MMORPG 新作": 4,
+  "gelato pique": 2
  },
  "三星手机": [
   {
@@ -343,7 +344,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    9
    ]
   }
  ],
@@ -547,6 +549,27 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "マッシュスタイルラボ 楠神あさみ新社長が担う「本気のチームづくり」",
+   "highlight": "楠神あさみ新社長",
+   "blurb": "スナイデル・ジェラートピケを運営するマッシュスタイルラボが2027年1月1日からの新体制を発表。近藤広幸氏が会長に就く。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://fashionsnap-assets.com/asset/format=auto,fit=crop,gravity=center,width=1200,height=675/article/images/2026/11/d61a91b4-54a1-4a89-94ae-cd41e4cf2a66.jpg"
+  },
+  {
+   "headline": "Amazonブラックフライデー、ジェラピケのもこもこルームウェアも安いぞ 新作もセール対象に",
+   "highlight": "新作もセール対象",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
