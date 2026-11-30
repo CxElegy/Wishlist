@@ -970,6 +970,52 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/006ZneWLly1ijk5eda5wnj31960y0wmu.jpg": {
+  "w": 1626,
+  "h": 1224,
+  "target": 720,
+  "v": 3,
+  "local": "pics/2f16798daac187b6.webp",
+  "out": [
+   1280,
+   964
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    42,
+    18,
+    9,
+    5,
+    4,
+    4,
+    4,
+    2,
+    2,
+    1,
+    0
+   ],
+   [
+    6,
+    14,
+    4,
+    5,
+    4,
+    10,
+    10,
+    5,
+    4,
+    23,
+    13,
+    2
+   ]
+  ],
+  "c": "#f7f7f7",
+  "k": null,
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
   "h": 1276,
@@ -2990,12 +3036,6 @@
   "v": 3,
   "blur": 0.376
  },
- "https://images.keengamer.com/wp-content/uploads/2026/11/BLAST-SLAM-2027-Events-Cover.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://images.keengamer.com/wp-content/uploads/2026/11/Dota-2-BLAST-SLAM-IX-Results-Cover.jpg": {
   "w": 1600,
   "h": 900,
@@ -3072,12 +3112,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://img-cdn.hltv.org/gallerypicture/tcrpj4frNW4xEUlCvl_p0n.jpg?ixlib=java-2.1.0&w=1200&s=2b246935b87b10d225623132ebc7f775": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
   "v": 3
  },
  "https://img-cdn.publive.online/fit-in/1200x675/pcq/media/media_files/2026/11/25/will-samsung-galaxy-s27-become-more-expensive-in-india-2026-11-25-12-05-21.jpeg": {
@@ -3859,12 +3893,6 @@
   "target": 1280,
   "v": 3
  },
- "https://inews.gtimg.com/news_ls/OKh3UHaSdI9v5dsFX9xVtTgX4AJhD2TZB09uRGyVlbI4cAA/0": {
-  "w": 3840,
-  "h": 2160,
-  "target": 1280,
-  "v": 3
- },
  "https://inews.gtimg.com/news_ls/Or-uhgw4PEvqRAzIDJAMG_TKEnRTr9efXfRxYzTZaBxGcAA/0": {
   "w": 1920,
   "h": 1080,
@@ -3920,6 +3948,52 @@
    0.454,
    0.927
   ],
+  "p": null
+ },
+ "https://inews.gtimg.com/om_ls/Og8g3jdGFpYLhy7XrlYIuaMU9HS7EqwNrLEG-SwdHnBn0AA_330330/0": {
+  "w": 330,
+  "h": 330,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.556,
+  "local": "pics/1101d7d68493c60c.webp",
+  "out": [
+   990,
+   990
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    3,
+    11,
+    11,
+    7,
+    10,
+    8,
+    8,
+    15,
+    17,
+    9,
+    0
+   ],
+   [
+    7,
+    0,
+    0,
+    7,
+    16,
+    22,
+    21,
+    12,
+    12,
+    2,
+    0,
+    0
+   ]
+  ],
+  "c": "#1f1514",
+  "k": null,
   "p": null
  },
  "https://jamonline.ph/wp-content/uploads/2026/11/samsung-galaxy-s27-pro-s27-ultra-dummy-hands-on.jpg": {
@@ -3979,6 +4053,12 @@
  "https://media.assettype.com/deccanherald%2F2026-07-28%2F0f37nips%2FSamsung-Galaxy-S26-Ultra-cs-5.jpg?rect=0%2C19%2C990%2C520&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop": {
   "w": 1200,
   "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://media.dotesports.com/wp-content/uploads/2026/11/dota-2-blast-slam-lockout-draft.webp": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -5251,6 +5331,62 @@
   "c": "#8d846a",
   "k": null,
   "p": null
+ },
+ "https://news.walkerplus.com/article/69154/387994_615.jpg": {
+  "w": 615,
+  "h": 402,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.424,
+  "local": "pics/e91f94156f5e52f2.webp",
+  "out": [
+   1280,
+   837
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    9,
+    12,
+    16,
+    13,
+    11,
+    8,
+    7,
+    7,
+    10,
+    5,
+    1
+   ],
+   [
+    1,
+    2,
+    5,
+    7,
+    10,
+    17,
+    14,
+    7,
+    16,
+    13,
+    7,
+    1
+   ]
+  ],
+  "c": "#d6c489",
+  "k": [
+   0.09,
+   0.322,
+   0.75,
+   0.785
+  ],
+  "p": [
+   0.756,
+   0.568,
+   0.896,
+   0.823
+  ]
  },
  "https://news.walkerplus.com/article/73055/410281_615.jpg": {
   "w": 615,
@@ -6985,12 +7121,6 @@
   "target": 1280,
   "v": 3
  },
- "https://startefacts.com/k2/news/canvas/1200x630/upload/upload/news/221788292947.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://startefacts.com/k2/news/canvas/1200x630/upload/upload/news/671683521188.jpg": {
   "w": 1200,
   "h": 630,
@@ -7191,6 +7321,12 @@
  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/harry-potter-2-1-1.avif?w=1200&h=675&fit=crop": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-robert-downey-jr.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -7417,12 +7553,6 @@
  "https://thedroidguy.com/wp-content/uploads/2026/11/galaxy-s27-ultra-release-date.png": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://themainstreetmouse.com/wp-content/uploads/2026/11/Survivor-Series-Wargames-WWE-Doctor-Doom.jpg": {
-  "w": 1280,
-  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -7864,12 +7994,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.C2u4ZmzYCienqFBlFBXSWg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C8ZWrZSnnpRz05U0ZkMw1Q&pid=News&w=974": {
   "w": 700,
   "h": 458,
@@ -7976,18 +8100,6 @@
    0.653,
    0.607
   ]
- },
- "https://www.bing.com/th?id=ONUT.D2Y2Lb0BkHKHIbyIEBnstQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.DHUOvGBQNDDcMAGyLq6eDg&pid=News&w=1200": {
-  "w": 700,
-  "h": 373,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
   "w": 700,
@@ -8113,6 +8225,12 @@
   "c": "#d5d3d1",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.Y5dgCMP1yvLa02Vc1hKRKw&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.YF6KnIULIklf294gHAcqTw&pid=News&w=1200": {
   "w": 700,
@@ -8615,6 +8733,12 @@
    0.894
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.xAujQOGjw0ZUU3gmm1-M_A&pid=News&w=536": {
+  "w": 536,
+  "h": 302,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
   "w": 700,
