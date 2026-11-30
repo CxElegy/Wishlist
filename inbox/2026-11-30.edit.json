@@ -70,19 +70,19 @@
   "チェーンソーマン": 7,
   "漫威电影": 69,
   "绝区零": 11,
-  "哈利波特剧集": 9,
+  "哈利波特剧集": 11,
   "The Mandalorian": 2,
   "ILLIT": 10,
   "滑雪": 5,
   "ぐでたま": 2,
   "dota2": 12,
-  "A2O LITE": 1,
+  "A2O LITE": 2,
   "猫用品": 4,
   "Astrae Oratio": 7,
   "FROM": 1,
   "あつ森": 1,
   "MMORPG 新作": 14,
-  "gelato pique": 2,
+  "gelato pique": 3,
   "日本顶级网球赛事": 1
  },
  "三星手机": [
@@ -363,7 +363,8 @@
    "weight": "hero",
    "refs": [
     4,
-    5
+    5,
+    11
    ],
    "image": "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200"
   },
@@ -726,6 +727,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "GELATO PIQUE HOMME、松坂屋名古屋店で期間限定ストア",
+   "highlight": "期間限定ストア",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],

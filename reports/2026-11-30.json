@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "edit_sig": "a6d69b85541e",
+ "edit_sig": "efb11b300869",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -251,22 +251,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 10,
-     "source": "The Direct",
-     "title": "HBO Alters 'Harry Potter' Footage of Dominic McLaughlin's Harry and Arabella Stanton's Hermione Alongside Hogwarts Students From Trailer Scenes",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDhIQjRhU3FQc1JhZUM4eGJVS0dCOW5IVWhIUEZ2Q3dwcDEzSDRrdHk5YkRFc2lCYVhsRXN5V3VBRTFGTGJlbXJQeE1DbFVzNUpfSF9aY3BkbnVCbEJaZkRlUnFCVDVFTjBlbWhER2hVSTBDNElTZWJPWDVHOEdIdUFGbzNwNWdMYl84X3l4eFBRRjNLQUFBZWk5TGM2MTlBdVd5TjREand5VmhXZTVhUDhsWXJtN1I3?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 11,
-     "source": "Analytics Insight",
-     "title": "9 Things to Know About the Upcoming Harry Potter TV Series",
-     "url": "https://www.analyticsinsight.net/ampstories/entertainment/9-things-to-know-about-the-upcoming-harry-potter-tv-series"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -435,15 +419,6 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-11-29",
-     "n": 3,
-     "source": "Dellows News",
-     "title": "GELATO PIQUE HOMME、松坂屋名古屋店で期間限定ストア",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90a3E1ZW90YXJVcHJoU2NuRVExbW81M2h4X1VLNjVrcWZXM0lZcVA4VGFCVzRZRFA0dUNGWktZRjFfaUVlcnUw?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -464,6 +439,16 @@
      "image": "https://www.iza.ne.jp/resizer/v2/5SVLOR3IXNH5ZNZ7ONHDKTWZXE.jpg?auth=fab935f0222cd9511d629c1e83334183c84910a33c6994bda3ab6a5d32891088&quality=50&smart=true&width=1200&height=675",
      "image_via": "og:image",
      "url": "https://www.iza.ne.jp/article/20261130-6NMQSBKGMRDVDPCLWFX4QYZJFU/?outputType=theme_osusume",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-29",
+     "headline": "GELATO PIQUE HOMME、松坂屋名古屋店で期間限定ストア",
+     "highlight": "期間限定ストア",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1345790_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1345790/",
      "weight": "normal"
     }
    ],
@@ -816,15 +801,6 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-11-27",
-     "n": 2,
-     "source": "新浪网",
-     "title": "A2O LITE更新Blooming Talk美照🌹九明珠闪闪发光的美貌呀✨#A2O_LITE[超话]# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqSFNlTGlvMWpwcEhGX1VOdm1IX09HaG55Ykl5Uy1ra2ticE9uOEctUXFWS1hzZGhRZHFWUUU0OXM2UjdteEstRU5FbVZ6TFBLT0VGcDR0SGM0U0pxck81aTk2WQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1130,7 +1106,7 @@
    }
   },
   {
-   "cover": "https://vaundy.jp/og_image.png",
+   "cover": null,
    "facts": [],
    "last": {
     "date": "2026-11-28",
@@ -1150,7 +1126,7 @@
     "alt_fg": "#1C1826",
     "bg": "#15131C",
     "fg": "#EEEAF4",
-    "font": "serif",
+    "font": "sans",
     "split": true
    }
   }
