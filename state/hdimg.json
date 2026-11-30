@@ -172,12 +172,6 @@
   "target": 720,
   "v": 3
  },
- "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b09988c0bef3d280112e0f5/1796057994271/New+AVENGERS-+DOOMSDAY+Teaser+Sends+Ridiculous+Cillian+Murphy+Doctor+Doom+Theory+Off+the+Rails.jpg?format=1500w": {
-  "w": 1920,
-  "h": 1080,
-  "target": 1280,
-  "v": 3
- },
  "http://wx1.sinaimg.cn/middle/007bPoe5gy1ij8vrmel79j30z90ewqgp.jpg": {
   "w": 1269,
   "h": 536,
@@ -1060,6 +1054,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.murphysmultiverse.com/uploads/2026/11/Doomsday-evans-steve-rogers.webp": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
+ },
  "https://assets.st-note.com/production/uploads/images/338357095/rectangle_large_type_2_3efadbee5ff02b28b40296f50464823e.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
@@ -1635,18 +1635,6 @@
   "target": 1280,
   "v": 3
  },
- "https://chibimegane.jp/wp-content/uploads/2026/03/galaxys26.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://cimg.cnyes.cool/prod/news/6671592/o/1b58d1aa6c803a12201c2146099222f7.jpg": {
-  "w": 1500,
-  "h": 843,
-  "target": 1280,
-  "v": 3
- },
  "https://cimg.kgl-systems.io/camion/files/95172/ogp_mOso.jpg?x=1280": {
   "w": 1280,
   "h": 720,
@@ -2009,6 +1997,12 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://helios-i.mashable.com/imagery/articles/02THNY75hx3iavt8X3aAnQq/hero-image.fill.size_1200x675.v1795450004.webp": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
  },
  "https://hermes.media.static.aol.com/media/2026/11/30/10d63720-e7d4-38ac-9298-baf24dca60df/cdac49cf-1e65-4636-927c-4fe0c099aef1.jpg": {
   "w": 1280,
@@ -3032,6 +3026,12 @@
   "k": null,
   "p": null
  },
+ "https://img.biggo.com/8WROIyGfkfo9r-7J-EewhRNQzjkDN6_mxxjrRlZaiEE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzk5YTY2YmIzLWU0OWMtNDkwZS1iMDRlLWRmNTk5YTk3MzY4OV8xNzk1NTIwMTI5X2RlZmF1bHQuanBn.jpg": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
+ },
  "https://img.biggo.com/GdxtIBHnNRg4UXqKd0y--IwRSBrBMUQQSP7B8e-tyPg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzljY2UyMGZiLTEwMjAtNDQ1OC04YWU5LTdkZDg1MTAxNjVlNF8xNzk1Nzk3NTU0X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
@@ -3101,57 +3101,6 @@
   ],
   "c": "#b3a087",
   "k": null,
-  "p": null
- },
- "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498082097369318476/origin_1.jpg": {
-  "w": 360,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.628,
-  "local": "pics/f6bde8ef5a1e7697.webp",
-  "out": [
-   1080,
-   1080
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    13,
-    10,
-    4,
-    5,
-    11,
-    10,
-    9,
-    6,
-    3,
-    11,
-    10
-   ],
-   [
-    8,
-    3,
-    2,
-    5,
-    10,
-    9,
-    5,
-    6,
-    8,
-    7,
-    12,
-    23
-   ]
-  ],
-  "c": "#a28157",
-  "k": [
-   0.04,
-   0.654,
-   0.25,
-   0.875
-  ],
   "p": null
  },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498140860871820890/origin_1.jpg": {
@@ -6142,6 +6091,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/6f612ef2ea4a2fa90ba04c10948d3e0ffcd0c94ef4a470e6a28f5b314644edd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftotal_film_411%2F36b1f62520759ba6408a8b337f630b49.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
+ },
  "https://s.yimg.com/lo/mysterio/api/71f5c0105fe2b7599af0e4273ab93e777c9a267d3ddc28b01fadf351b0fba182/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftnn_com_tw_939%2F8cc1b8aee43166295a58316570e9428e.jpg_up.jpg": {
   "w": 1200,
   "h": 675,
@@ -6249,6 +6204,12 @@
   "h": 799,
   "target": 1280,
   "v": 3
+ },
+ "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/896177066_1116388651392304_4286258330486764162_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=WO1ArLgTlM8Q7kNvwHwOayc&_nc_oc=AdrHkrlRtg31rQfuC9nkkJk_8kyGRUc-LAdGdTkJpuatjrg6vbygDOG_IgXMhciCj60&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=q1HUvEvi9-bGwOdd_G5ldw&_nc_ss=7830f&oh=00_AQXuIeDbOpAoubzQZQH6sR1dY5UrIffo22jPEpBCsObNNg&oe=6B139F6F": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
  },
  "https://sdprodstorage.blob.core.windows.net/sd-cms-prod/cms-post/Honkai%20Nexus%20Anima%20CBT-1795555183364.webp": {
   "w": 901,
@@ -6447,12 +6408,6 @@
    0.301
   ]
  },
- "https://static.invenglobal.com/upload/image/2026/11/26/i1795673645853209.jpeg": {
-  "w": 1200,
-  "h": 1500,
-  "target": 1280,
-  "v": 3
- },
  "https://static.sanyonews.jp/image/article/size1/1/9/a/4/19a437ddf115dcddc38bac417318a495_1.jpg": {
   "w": 512,
   "h": 640,
@@ -6593,6 +6548,12 @@
   "h": 900,
   "target": 1280,
   "v": 3
+ },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/jason-and-some-swamp-people-enemies-in-gta-6-screenshot.jpg?w=1600&h=900&fit=crop": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-01"
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/pedro-pascal-as-din-djarin-in-the-mandalorian-season-3-episode-8.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
