@@ -208,7 +208,9 @@
    "blurb": "The upcoming Harry Potter show has offered a new glimpse at Hogwarts and the iconic wizarding sport of Quidditch.",
    "weight": "lead",
    "refs": [
-    4
+    4,
+    6,
+    9
    ],
    "image": "https://www.bing.com/th?id=ONUT.wqkKEWOUclG42Isq0sls8A&pid=News&w=1200"
   },
@@ -274,12 +276,15 @@
   "漫威电影": 50,
   "三星手机": 26,
   "dota2": 9,
-  "哈利波特剧集": 5,
+  "哈利波特剧集": 9,
   "滑雪": 3,
   "FROM": 1,
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
-  "周杰伦": 4
+  "周杰伦": 4,
+  "绝区零": 4,
+  "ILLIT": 3,
+  "The Mandalorian": 3
  },
  "FROM": [],
  "MMORPG 新作": [],
@@ -295,5 +300,48 @@
    "image": "https://www.bing.com/th?id=ONUT.Y5dgCMP1yvLa02Vc1hKRKw&pid=News&w=1200"
   }
  ],
- "周杰伦": []
+ "周杰伦": [],
+ "绝区零": [
+  {
+   "headline": "《绝区零》新美女角色：身材绝美的魅惑大姐姐",
+   "highlight": "新代理人塞西莉亚",
+   "blurb": "米哈游通过官方账号公开新代理人塞西莉亚，所属阵营「妄想天使」，风属性支援，日语配音菊池由里奈。",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "image": "https://img1b.gamersky.com/new/content/2026/11/28/cas_auto/small_0_9519212.jpg"
+  },
+  {
+   "headline": "绝区零FES漫展复盘：玩家Coser成主角，老漫展梦核味回归",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "ILLIT": [],
+ "The Mandalorian": [
+  {
+   "headline": "Star Wars Officially Replaces the Mandalorian & Grogu 6 Months After Failed Big-Screen Comeback",
+   "highlight": "Officially Replaces",
+   "blurb": "MovieWeb reports Star Wars has officially replaced The Mandalorian & Grogu six months after its big-screen comeback fell short.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-30t184745-927.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+   "headline": "Peter Ramsey added to The Mandalorian directing team",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }
