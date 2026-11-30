@@ -1673,6 +1673,62 @@
   "v": 3,
   "blur": 0.378
  },
+ "https://cdn.khgames.co.kr/news/photo/202611/310858_319533_431.jpg": {
+  "w": 600,
+  "h": 314,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.432,
+  "local": "pics/d58a5e06e226893c.webp",
+  "out": [
+   1280,
+   670
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    6,
+    12,
+    16,
+    10,
+    3,
+    10,
+    13,
+    14,
+    7,
+    2,
+    2
+   ],
+   [
+    4,
+    10,
+    13,
+    11,
+    6,
+    7,
+    8,
+    8,
+    7,
+    8,
+    12,
+    7
+   ]
+  ],
+  "c": "#cdb39c",
+  "k": [
+   0.007,
+   0.008,
+   0.798,
+   0.882
+  ],
+  "p": [
+   0.296,
+   0.162,
+   0.407,
+   0.488
+  ]
+ },
  "https://cdn.livedoor.jp/kstyle/b3baee50bfc99cae4eeb99678af1698d_WI.jpg": {
   "w": 1024,
   "h": 576,
@@ -2559,6 +2615,62 @@
   "target": 720,
   "v": 3
  },
+ "https://i4.ytimg.com/vi/OXoKLgzOjR8/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.618,
+  "local": "pics/fc826b326a0b62e9.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    1,
+    13,
+    13,
+    18,
+    19,
+    17,
+    15,
+    1,
+    1,
+    1
+   ],
+   [
+    5,
+    6,
+    7,
+    8,
+    9,
+    9,
+    11,
+    11,
+    9,
+    5,
+    8,
+    12
+   ]
+  ],
+  "c": "#685e59",
+  "k": [
+   0.428,
+   0.311,
+   0.61,
+   0.636
+  ],
+  "p": [
+   0.416,
+   0.353,
+   0.644,
+   0.652
+  ]
+ },
  "https://i4.ytimg.com/vi/sylzcnRs8-8/hqdefault.jpg": {
   "w": 480,
   "h": 360,
@@ -2958,12 +3070,6 @@
   "target": 720,
   "v": 3
  },
- "https://images.thedirect.com/media/article_full/1000014679.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://images.thedirect.com/media/article_full/1000014717.jpg": {
   "w": 1280,
   "h": 720,
@@ -3004,6 +3110,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2gYi4z.img": {
+  "w": 800,
+  "h": 534,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hGtxW.img": {
@@ -3280,6 +3392,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itsAB.img": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iuArt.img": {
+  "w": 1200,
+  "h": 674,
   "target": 1280,
   "v": 3
  },
@@ -4072,6 +4190,12 @@
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626876-2ef4b1b0361f.jpg": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -7757,6 +7881,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.Rmwe2lQTbTdrfrhT1mhI3A&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.TDOK3diwc9l3YQKv1b3z0A&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8634,6 +8764,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.mymobileindia.com/wp-content/uploads/2026/11/leaksed.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://www.mymobileindia.com/wp-content/uploads/2026/11/samsung-7.webp": {
   "w": 1200,
   "h": 675,
@@ -8661,6 +8797,12 @@
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung-Begins-One-UI-95-Beta-Program.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
