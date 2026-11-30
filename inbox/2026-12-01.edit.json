@@ -297,7 +297,8 @@
   "ILLIT": 6,
   "The Mandalorian": 3,
   "A2O LITE": 1,
-  "チェーンソーマン": 1
+  "チェーンソーマン": 1,
+  "猫用品": 3
  },
  "FROM": [],
  "MMORPG 新作": [],
@@ -407,6 +408,26 @@
    "highlight": "Chainsaw Man",
    "blurb": "",
    "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "貓奴快搶！森永牛奶糖萌貓限定，大牛奶糖貓抓板限量抽",
+   "highlight": "限量抽",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Ten Smart Automatic Cat Feeder Brands Ranked on Timed and App Feeding",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     1
    ]
