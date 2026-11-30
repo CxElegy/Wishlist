@@ -1,54 +1,5 @@
 [
 {
-"at": "2026-11-29T15:03:23+00:00",
-"text": "2026-11-29 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 12（18 版面・66 本・今日の整理待ちは全部終わり） · token 新規入力 4.7万・キャッシュ読み 95.1万・出力 4,049",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.64,
-"mem_total": 16868675584,
-"mem_free": 15960465408,
-"disk_used": 11185635328,
-"disk_free": 62627463168,
-"disk_total": 73813098496,
-"peak": 426446848
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"Vaundy",
-"dota2",
-"gelato pique",
-"あつ森",
-"ぐでたま",
-"三星手机",
-"哈利波特剧集",
-"星巴克马克杯",
-"滑雪",
-"漫威电影",
-"猫用品"
-],
-"stories": 66,
-"left": 0,
-"edited": 21,
-"run": null,
-"tok": {
-"in": 27,
-"cw": 46941,
-"cr": 950589,
-"out": 4049,
-"calls": 14,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1001606
-},
-{
 "at": "2026-11-29T16:34:01+00:00",
 "text": "2026-11-30 第 1 バッチを出刊：GTA 6（1 版面・4 本・残り 5 版面） · token 新規入力 4.6万・キャッシュ読み 58.4万・出力 2,145",
 "level": "ok",
@@ -2052,5 +2003,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 232354
+},
+{
+"at": "2026-11-30T23:50:01+00:00",
+"text": "2026-12-01 第 5 バッチを出刊：ILLIT（1 版面・1 本・残り 1 版面） · token 新規入力 2,522・キャッシュ読み 23.6万・出力 1,015",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.46,
+"mem_total": 16868675584,
+"mem_free": 15924572160,
+"disk_used": 10430959616,
+"disk_free": 63382138880,
+"disk_total": 73813098496,
+"peak": 433799168
+},
+"batch": 5,
+"boards": [
+"ILLIT"
+],
+"stories": 1,
+"left": 1,
+"edited": 15,
+"run": 1796081530.120975,
+"tok": {
+"in": 5,
+"cw": 2517,
+"cr": 235840,
+"out": 1015,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 239377
 }
 ]
