@@ -1,48 +1,5 @@
 [
 {
-"at": "2026-11-28T19:27:52+00:00",
-"text": "2026-11-29 第 1 バッチを出刊：The Mandalorian、gelato pique、あつ森（3 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 4.4万・キャッシュ読み 68.4万・出力 2,541",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 1.0,
-"mem_total": 16868675584,
-"mem_free": 15758876672,
-"disk_used": 10414358528,
-"disk_free": 63398739968,
-"disk_total": 73813098496,
-"peak": 629948416
-},
-"batch": 1,
-"boards": [
-"The Mandalorian",
-"gelato pique",
-"あつ森"
-],
-"stories": 2,
-"left": 0,
-"edited": 18,
-"run": 1795893743.2891624,
-"tok": {
-"in": 21,
-"cw": 44327,
-"cr": 683960,
-"out": 2541,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 730849,
-"secs": 329,
-"run_tok": {
-"in": 21,
-"cw": 44327,
-"cr": 683960,
-"out": 2541,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-28T20:42:08+00:00",
 "text": "2026-11-29 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 1 版面） · token 新規入力 5.4万・キャッシュ読み 72.1万・出力 3,681",
 "level": "ok",
@@ -2047,5 +2004,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 796439
+},
+{
+"at": "2026-11-30T06:53:53+00:00",
+"text": "2026-11-30 第 2 バッチを出刊：Astrae Oratio（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 3,641・キャッシュ読み 24.7万・出力 1,211",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.44,
+"mem_total": 16868675584,
+"mem_free": 15879405568,
+"disk_used": 11208585216,
+"disk_free": 62604513280,
+"disk_total": 73813098496,
+"peak": 488779776
+},
+"batch": 2,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 2,
+"left": 0,
+"edited": 19,
+"run": 1796020685.1077042,
+"tok": {
+"in": 6,
+"cw": 3635,
+"cr": 247448,
+"out": 1211,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 252300,
+"secs": 949,
+"run_tok": {
+"in": 27,
+"cw": 56276,
+"cr": 987382,
+"out": 5054,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

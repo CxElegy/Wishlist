@@ -1323,12 +1323,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.hldycdn.com/b203cda0-1eab-4304-8df8-85af6e1e8abc.jpeg": {
   "w": 1800,
   "h": 1350,
@@ -1734,6 +1728,13 @@
    0.407,
    0.488
   ]
+ },
+ "https://cdn.lcnews.co.kr/news/photo/202611/212267_216059_3331.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
  },
  "https://cdn.livedoor.jp/kstyle/b3baee50bfc99cae4eeb99678af1698d_WI.jpg": {
   "w": 1024,
@@ -6437,7 +6438,7 @@
  "https://predge.jp/wp-content/uploads/2026/11/predge2611-kawaba-01-1024x682.jpg": {
   "w": 1024,
   "h": 682,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://propakistani.pk/wp-content/uploads/2026/11/samsung-S27.jpg": {
@@ -6735,6 +6736,12 @@
  "https://smhn.info/wp-content/uploads/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp": {
   "w": 1500,
   "h": 750,
+  "target": 1280,
+  "v": 3
+ },
+ "https://snowbrains.com/wp-content/uploads/2026/11/IMG_8114.jpeg": {
+  "w": 1320,
+  "h": 1093,
   "target": 1280,
   "v": 3
  },
@@ -7590,6 +7597,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.C2u4ZmzYCienqFBlFBXSWg&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.C8ZWrZSnnpRz05U0ZkMw1Q&pid=News&w=974": {
   "w": 700,
   "h": 458,
@@ -7714,6 +7727,13 @@
   "h": 496,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HQeDJ62_6V9_Jub_jReRLw&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.38
  },
  "https://www.bing.com/th?id=ONUT.HjGjrD0sVhAO2d89q_12QA&pid=News&w=1200": {
   "w": 700,
