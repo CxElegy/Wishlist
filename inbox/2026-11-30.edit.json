@@ -82,7 +82,7 @@
   "Astrae Oratio": 7,
   "FROM": 1,
   "あつ森": 1,
-  "MMORPG 新作": 14,
+  "MMORPG 新作": 17,
   "gelato pique": 3,
   "日本顶级网球赛事": 1
  },
@@ -700,11 +700,12 @@
  "あつ森": [],
  "MMORPG 新作": [
   {
-   "headline": "넥슨 '템빨: 오버기어드', 출시 사흘 만에 구글플레이 매출 정상…흥행 청신호",
+   "headline": "「アイテム」に集中した成長に原作のスパイスを、『テムパル ～アイテムの力～』",
    "highlight": "구글플레이 매출 정상",
    "blurb": "넥슨의 신작 MMORPG '템빨: 오버기어드'가 출시 사흘 만에 국내 구글 플레이 매출 1위에 올랐다.",
    "weight": "lead",
    "refs": [
+    17,
     2,
     1,
     8,
@@ -743,6 +744,15 @@
     "date": "2026-12-19",
     "label": "Beta テスト"
    }
+  },
+  {
+   "headline": "アクションMMORPG『ArcheAge Chronicles』販売不振でXLGAMESが経営難に",
+   "highlight": "経営難",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
   }
  ],
  "gelato pique": [
