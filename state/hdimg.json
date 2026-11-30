@@ -318,12 +318,6 @@
    0.536
   ]
  },
- "http://n.sinaimg.cn/sinakd20261129ac/533/w480h853/20261129/b887-577bdf2c250a38a3e8ad8ba5407a1611.jpg": {
-  "w": 480,
-  "h": 853,
-  "target": 720,
-  "v": 3
- },
  "http://news.yule.com.cn/uploadfile/2026/1118/20261118102907998.jpg": {
   "w": 647,
   "h": 808,
@@ -975,57 +969,6 @@
    0.37
   ],
   "p": null
- },
- "http://wx4.sinaimg.cn/middle/006kvRjAly1ijjsm34e03j31lv0wi7wi.jpg": {
-  "w": 2000,
-  "h": 1123,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/2081a491bb85eef4.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    12,
-    10,
-    9,
-    10,
-    11,
-    10,
-    7,
-    7,
-    10,
-    6,
-    4,
-    4
-   ],
-   [
-    9,
-    6,
-    7,
-    8,
-    9,
-    8,
-    7,
-    9,
-    8,
-    8,
-    12,
-    9
-   ]
-  ],
-  "c": "#58583b",
-  "k": null,
-  "p": [
-   0.19,
-   0.895,
-   0.249,
-   1.0
-  ]
  },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
@@ -1942,12 +1885,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.thetab.com/uploads/2026/11/Ellissas-Featured-Images-2026-11-27T113817.546.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.upmedia.mg/upfile/img/2026/1125/202611250118243699.webp": {
   "w": 1800,
   "h": 1200,
@@ -2461,6 +2398,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hermes.media.static.aol.com/media/2026/11/30/10d63720-e7d4-38ac-9298-baf24dca60df/cdac49cf-1e65-4636-927c-4fe0c099aef1.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://hermes.media.transform.aol.com/78f73fa810a946d7c0fa895091a28e5731f6b8c7/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/d731d8d2-4784-3361-b2e2-5e049e01dab1/42d7f7ab-1c3d-46db-859c-b1c35f35167f.jpg": {
   "w": 1200,
   "h": 897,
@@ -2624,6 +2567,12 @@
   ]
  },
  "https://i3.ytimg.com/vi/bYj7Fu93r-w/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
+ "https://i3.ytimg.com/vi/rRuYQc6sYAM/hqdefault.jpg": {
   "w": 480,
   "h": 360,
   "target": 720,
@@ -3042,6 +2991,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.keengamer.com/wp-content/uploads/2026/11/Dota-2-BLAST-SLAM-IX-Results-Cover.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://images.khan.co.kr/article/2026/11/18/news-p.v1.20261118.c65f173b29f149b3b2f3b06f09a7680a_P1.jpg": {
   "w": 1200,
   "h": 801,
@@ -3437,6 +3392,12 @@
   "w": 1200,
   "h": 530,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ixEAp.img": {
+  "w": 318,
+  "h": 569,
+  "target": 720,
   "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2icjvU.img": {
@@ -4022,6 +3983,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://media.dotesports.com/wp-content/uploads/2026/11/zzz-cecilia-hugie.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://media.esports.gg/uploads/2026/11/noone-dota-2-player-for-parivision.webp": {
   "w": 1200,
   "h": 675,
@@ -4186,6 +4153,12 @@
   "v": 3
  },
  "https://media.trilltrill.jp/articles/5204972/featured-image.6587edac5825a4582adade1b9e3243f4?w=1200": {
+  "w": 1200,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.trilltrill.jp/articles/5229024/featured-image.7e793c0421ba6c8320b1bf9f36147936?w=1200": {
   "w": 1200,
   "h": 1200,
   "target": 720,
@@ -4905,12 +4878,6 @@
    0.842
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/149426/850637_615.jpg": {
-  "w": 615,
-  "h": 364,
-  "target": 720,
-  "v": 3
  },
  "https://news.walkerplus.com/article/150620/858239_615.jpg": {
   "w": 615,
@@ -6185,6 +6152,56 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-10179525-it_nlab-000-1-view.jpg?exp=10800": {
+  "w": 2048,
+  "h": 1536,
+  "target": 720,
+  "v": 3,
+  "local": "pics/c9b3942f059f16bc.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    6,
+    5,
+    5,
+    8,
+    12,
+    14,
+    16,
+    11,
+    8,
+    5,
+    5,
+    5
+   ],
+   [
+    0,
+    12,
+    5,
+    22,
+    6,
+    16,
+    6,
+    5,
+    8,
+    3,
+    9,
+    6
+   ]
+  ],
+  "c": "#85847f",
+  "k": [
+   0.362,
+   0.391,
+   0.624,
+   0.532
+  ],
+  "p": null
+ },
  "https://ni.yam.com/20261123/dota2-online-tournament-streaming-studio-20261123-88b55bb77031cc11.webp": {
   "w": 1200,
   "h": 675,
@@ -6469,6 +6486,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://phinf.wevpstatic.net/MjAyNjExMzBfMjkx/MDAxNzk2MDI5MjU5Mzcw.B6oaRXmZJAGG0HKa8xtsgKgj2fd9joS5H_qRF3yX0UAg.Hy6jqq6-7hr5LzLa_fidpRikSN5COLaWLPr989a0TIkg.JPEG/maxresdefault.jpg?type=w1414": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://photo.newsen.com/news_photo/2026/11/23/202611231347140310_1.jpg": {
   "w": 650,
   "h": 731,
@@ -6570,6 +6593,12 @@
   "w": 1890,
   "h": 1260,
   "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/61751/57/61751-57-89a6983618c7de58f6f757d6eed80146-2160x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1008,
+  "h": 1260,
+  "target": 720,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/92870/26/92870-26-030e0c36967b9a1828163582a5b83319-3900x2059.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
@@ -6924,12 +6953,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static.actugaming.net/media/2026/11/guide-gta-6-magazine-rx-men-4.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/From-1.jpg": {
   "w": 1200,
   "h": 650,
@@ -7131,6 +7154,12 @@
   "w": 2800,
   "h": 1575,
   "target": 1280,
+  "v": 3
+ },
+ "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/11/how-to-get-gloves-in-gta-6-featured-image.jpg?&fit=crop": {
+  "w": 2560,
+  "h": 1440,
+  "target": 720,
   "v": 3
  },
  "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/doctor-doom-avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
@@ -7347,12 +7376,6 @@
   "target": 720,
   "v": 3
  },
- "https://themainstreetmouse.com/wp-content/uploads/2026/11/Survivor-Series-Wargames-WWE-Doctor-Doom.jpg": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-11-30"
- },
  "https://thetv.jp/i/nw/1236954/13963747.jpg?w=1284": {
   "w": 1284,
   "h": 963,
@@ -7383,16 +7406,16 @@
   "target": 1280,
   "v": 3
  },
- "https://today-obs.line-scdn.net/0hWZRvqcmMCHVvDxR75g13IldZBARcaRJ8TT1AERoGUhVGIx9xBj1bFkMGBVkSakp0TzwTR0sOUxJCaxtxUg/w1200": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {
   "w": 1200,
   "h": 832,
   "target": 720,
+  "v": 3
+ },
+ "https://townsquare.media/site/442/files/2026/11/attachment-doomsday-final-t-2.jpg?w=1200&q=75&format=natural": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://unofficialnetworks.com/wp-content/uploads/2026/11/niseko-grand-hirafu-lift-ticket-line-16x9-1.jpg": {
@@ -7440,6 +7463,12 @@
  "https://win.gg/wp-content/uploads/2026/11/16x9_7_a67e4e48a8.jpg.webp": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://wp.clutchpoints.com/wp-content/uploads/2024/03/gina-carano-ends-silence-on-the-mandalorian-firing-battle-with-disney.jpg": {
+  "w": 1200,
+  "h": 673,
   "target": 720,
   "v": 3
  },
@@ -7917,12 +7946,6 @@
   "v": 3,
   "blur": 0.38
  },
- "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.HjGjrD0sVhAO2d89q_12QA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7930,7 +7953,7 @@
   "v": 3,
   "blur": 0.376
  },
- "https://www.bing.com/th?id=ONUT.LHrMKOXX6OdrajPFQo-vZg&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.LnU413iWcbv2lx1b5seHRQ&pid=News&w=1200": {
   "w": 700,
   "h": 466,
   "target": 720,
@@ -8034,6 +8057,12 @@
   "c": "#d5d3d1",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.YF6KnIULIklf294gHAcqTw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Z69zFYxxEHpPjgo4yiUpQg&pid=News&w=900": {
   "w": 525,
@@ -8804,12 +8833,6 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
-  "v": 3
- },
- "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-clumping-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1795903889.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://www.indiewire.com/wp-content/uploads/2026/11/ar6w52.png": {
