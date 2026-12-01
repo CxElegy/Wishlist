@@ -26,7 +26,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    12,
+    30
    ]
   },
   {
@@ -37,19 +38,34 @@
    "refs": [
     17
    ]
+  },
+  {
+   "headline": "Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    36
+   ]
   }
  ],
  "A2O LITE": [
   {
-   "headline": "A2O LITE出席拉夫劳伦品牌活动，出道后首个站台活动！",
-   "highlight": "出道后首个站台活动",
-   "blurb": "出道後初のブランドイベント出席。COEX 東広場でのフォトコールにメンバーが登場。",
+   "headline": "A2O LITE、Ralph Laurenで初のお出かけ",
+   "highlight": "Ralph Laurenで初のお出かけ",
+   "blurb": "A2O LITEがRalph Laurenのホリデーイベントに出席。デビュー後初のブランドイベントでの姿が伝えられた。",
    "weight": "lead",
    "refs": [
+    23,
     4,
     14,
     16,
-    17
+    17,
+    18,
+    19,
+    20,
+    22,
+    24
    ],
    "image": "https://biz.chosun.com/resizer/v2/GBSWGNBSMQ4DCYJTGM4TGNBRMY.jpg?auth=7007120432daebb56b3bf9086e359cf5d93c29bc116ef775346bbbd1485226a9&width=572&height=300&smart=true"
   },
@@ -79,14 +95,17 @@
    "blurb": "Harry Potter and the Philosopher's Stone debuts with two episodes on Dec. 25 at 12 a.m. PST / 3 a.m. ET; full season schedule confirmed.",
    "weight": "hero",
    "refs": [
-    11,
-    2,
     1,
+    2,
     3,
     4,
     5,
+    8,
+    11,
     12,
-    14
+    14,
+    17,
+    21
    ],
    "event": {
     "date": "2026-12-25",
@@ -102,7 +121,10 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    15
+    15,
+    16,
+    19,
+    23
    ]
   },
   {
@@ -122,12 +144,14 @@
    "blurb": "Final trailer released ahead of the December 18 theatrical release.",
    "weight": "lead",
    "refs": [
-    7
+    7,
+    22
    ],
    "event": {
     "date": "2026-12-18",
     "label": "公開日"
-   }
+   },
+   "image": "https://www.thatericalper.com/wp-content/uploads/2026/12/download-2026-12-01T100235.567.jpg"
   },
   {
    "headline": "Avengers: Doomsday won’t ease you in, says Joe Russo",
@@ -145,7 +169,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    24
    ]
   },
   {
@@ -194,12 +219,13 @@
   }
  ],
  "_covered": {
-  "GTA 6": 18,
-  "A2O LITE": 17,
-  "哈利波特剧集": 15,
-  "漫威电影": 12,
+  "GTA 6": 38,
+  "A2O LITE": 24,
+  "哈利波特剧集": 23,
+  "漫威电影": 32,
   "绝区零": 6,
-  "周杰伦": 4
+  "周杰伦": 4,
+  "三星手机": 10
  },
  "周杰伦": [
   {
@@ -227,6 +253,47 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 UltraとS27 Proのデザイン、レンダリング画像で明らかに",
+   "highlight": "レンダリング画像",
+   "blurb": "S27 UltraとS27 Proのデザインがレンダリング画像で公開された（リーク情報）。",
+   "weight": "lead",
+   "refs": [
+    6,
+    5,
+    7
+   ],
+   "image": "https://mobidevices.com/images/2026/12/samsung-galaxy-s27-pro-and-s27-ultra_1.jpeg"
+  },
+  {
+   "headline": "New Galaxy S27 Pro leak shows Samsung's new chip benchmarks, and it could give the Snapdragon 8 Elite Extreme Gen 6 a run for its money",
+   "highlight": "chip benchmarks",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "传三星Galaxy S27录影升级 同步增产高端机型",
+   "highlight": "录影升级",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 配色因数据库泄露曝光",
+   "highlight": "配色",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
