@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-01T03:29:29+00:00",
+ "checked": "2026-12-01T04:18:05+00:00",
  "fired": {
   "at": "2026-12-01T02:35:41+00:00",
   "results": {
@@ -101,6 +101,14 @@
     "ILLIT",
     "The Mandalorian",
     "dota2",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:モンスターハンターワイルズ",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃",
     "ぐでたま",
     "チェーンソーマン"
    ],
@@ -114,13 +122,14 @@
    "prog_day": "2026-12-01",
    "ripe": [
     "A2O LITE",
+    "ILLIT",
     "The Mandalorian",
     "dota2"
    ],
-   "sig": "69cef30a881f",
+   "sig": "d3f5b3f5a85e",
    "token_cap": 1000000,
    "tokens_today": 387659,
-   "why": "整理待ちの記事 8 件（6 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
