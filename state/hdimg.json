@@ -490,6 +490,113 @@
   "k": null,
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/61e46fb5gy1ijl2rtgcnjj20u01hcqni.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/c7f5287b196db2b4.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    20,
+    16,
+    5,
+    4,
+    2,
+    7,
+    14,
+    9,
+    6,
+    7,
+    4
+   ],
+   [
+    0,
+    11,
+    8,
+    11,
+    7,
+    6,
+    9,
+    9,
+    2,
+    11,
+    14,
+    12
+   ]
+  ],
+  "c": "#e6d5c6",
+  "k": [
+   0.048,
+   0.094,
+   0.23,
+   0.123
+  ],
+  "p": [
+   0.352,
+   0.761,
+   0.726,
+   0.892
+  ]
+ },
+ "http://wx2.sinaimg.cn/middle/6e48db9egy1ijl5gvfe6xj20te1hcaj0.jpg": {
+  "w": 1058,
+  "h": 1920,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/a3d216e1b53986d4.webp",
+  "out": [
+   705,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    7,
+    9,
+    11,
+    10,
+    10,
+    10,
+    10,
+    10,
+    9,
+    6,
+    5
+   ],
+   [
+    7,
+    8,
+    8,
+    13,
+    9,
+    11,
+    5,
+    9,
+    6,
+    9,
+    9,
+    7
+   ]
+  ],
+  "c": "#d5c5d2",
+  "k": [
+   0.143,
+   0.037,
+   0.934,
+   0.987
+  ],
+  "p": null
+ },
  "http://wx3.sinaimg.cn/middle/005XdLa2gy1ijive3nv4jj31qi267x6p.jpg": {
   "w": 2000,
   "h": 2502,
@@ -1607,7 +1714,7 @@
  "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-01/0354ad81-59d7-48cc-a013-197d6a4ab862.jpg": {
   "w": 1200,
   "h": 844,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cdn01.dcfever.com/articles/news/2026/11/42532_1795657780_8d4d53_fb.jpg": {
@@ -6911,6 +7018,12 @@
   "target": 720,
   "v": 3
  },
+ "https://wjla.com/resources/media2/16x9/5254/1320/0x274/90/4f6e3207-0a44-475e-9589-bd666b3d6823-AP26322012517816.jpg": {
+  "w": 1320,
+  "h": 743,
+  "target": 720,
+  "v": 3
+ },
  "https://woman-asset.tvbs.com.tw/images/2026/11/20261127171826-oMS3pweq.webp": {
   "w": 1080,
   "h": 1080,
@@ -6956,12 +7069,6 @@
  "https://www.billboard-japan.com/common/sys/img/news/00000167/167862/image.jpeg": {
   "w": 999,
   "h": 999,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.1TfSKFF4FavBcX-HwKGs8A&pid=News&w=800": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },

@@ -32,7 +32,9 @@
     69,
     75,
     80,
-    68
+    68,
+    100,
+    83
    ]
   },
   {
@@ -48,12 +50,14 @@
    ]
   },
   {
-   "headline": "GTA VI, new gadgets to push Cyber Monday sales over $15 billion, data shows",
+   "headline": "Man Claiming to Be GTA 6 Character Accused of Thanksgiving Crime Spree",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    13
+    92,
+    93,
+    102
    ]
   },
   {
@@ -66,7 +70,8 @@
     35,
     59,
     66,
-    61
+    61,
+    89
    ]
   }
  ],
@@ -86,7 +91,9 @@
     29,
     37,
     35,
-    40
+    40,
+    71,
+    80
    ],
    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-key-art.jpg?w=1600&h=900&fit=crop"
   },
@@ -120,7 +127,8 @@
    "refs": [
     13,
     52,
-    62
+    62,
+    73
    ]
   },
   {
@@ -159,7 +167,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    12,
+    34
    ]
   },
   {
@@ -174,7 +183,9 @@
     21,
     25,
     27,
-    29
+    29,
+    32,
+    31
    ]
   },
   {
@@ -186,7 +197,8 @@
     6,
     8,
     9,
-    17
+    17,
+    33
    ]
   },
   {
@@ -302,16 +314,16 @@
   }
  ],
  "_covered": {
-  "GTA 6": 82,
-  "漫威电影": 66,
-  "三星手机": 30,
+  "GTA 6": 104,
+  "漫威电影": 86,
+  "三星手机": 38,
   "dota2": 9,
   "哈利波特剧集": 12,
   "滑雪": 3,
   "FROM": 1,
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
-  "周杰伦": 4,
+  "周杰伦": 12,
   "绝区零": 8,
   "ILLIT": 6,
   "The Mandalorian": 3,
@@ -319,7 +331,8 @@
   "チェーンソーマン": 1,
   "猫用品": 3,
   "gelato pique": 2,
-  "あつ森": 1
+  "あつ森": 1,
+  "Astrae Oratio": 4
  },
  "FROM": [],
  "MMORPG 新作": [],
@@ -335,7 +348,54 @@
    "image": "https://www.bing.com/th?id=ONUT.Y5dgCMP1yvLa02Vc1hKRKw&pid=News&w=1200"
   }
  ],
- "周杰伦": [],
+ "周杰伦": [
+  {
+   "headline": "周杰伦中国风新曲《湘女多情》杭州演唱会震撼现场！",
+   "highlight": "《湘女多情》",
+   "blurb": "周杰伦在杭州演唱会现场演唱中国风新曲《湘女多情》。",
+   "weight": "lead",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "在皇后镇把烦恼忘在脑后，周游记首播四项第一",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "年度回顾上线，周杰伦排第一，我笑而不语",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    9
+   ]
+  },
+  {
+   "headline": "星巴克兩款冬日限定飲品登場，品牌大使周杰倫再度攜手太妃核果風味那堤",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "刘欢京剧腔混搭周杰伦抒情嗓，《一笑而过+你的背包》唱出新高度",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
  "绝区零": [
   {
    "headline": "ZZZ 3.4 maintenance schedule and countdown: Time until Zenless Zone Zero update releases",
@@ -485,6 +545,20 @@
     1
    ],
    "image": "https://news.walkerplus.com/article/1068055/10648730_615.jpg"
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "엔씨소프트 서브컬처 기대작 ‘아스오라’, ‘AGF 2026’ 메인 스폰서 전격 출격… 국내 팬심 정조준",
+   "highlight": "AGF 2026",
+   "blurb": "엔씨소프트의 ‘아스오라’가 ‘AGF 2026’ 메인 스폰서로 참가한다.",
+   "weight": "lead",
+   "refs": [
+    4,
+    1,
+    2,
+    3
+   ]
   }
  ]
 }
