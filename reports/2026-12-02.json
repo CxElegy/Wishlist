@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "7c77063ac44e",
+ "edit_sig": "06ace130672c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -486,38 +486,41 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "Apple Music 2026年中国大陆年度百大热门歌曲榜单公布，周杰伦三首作品领跑。",
      "date": "2026-12-01",
-     "n": 1,
-     "source": "新浪网",
-     "title": "周杰伦：點解覺得呢張相咁啱配一首廣東歌嘅？ #周杰伦日常##周杰伦[超话]# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55d3RwMkUxMDVrbFFkanJUNEduWUozWkRhZ3hzLWdoVmJOVHprTU4wd0lHbXlPckNCQ1d4OWlNNnRXT0djNy1yTm5PbEsyRVFlaFJpeFl2UkswOFZ6eEpsOWowSQ?oc=5"
+     "headline": "Apple Music年度百大热歌榜出炉 周杰伦三首作品领跑",
+     "highlight": "周杰伦三首作品领跑",
+     "image": "https://img-s.msn.cn/tenant/amp/entityid/AA1UvZOu.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.cn/zh-cn/news/other/apple-music%E5%B9%B4%E5%BA%A6%E7%99%BE%E5%A4%A7%E7%83%AD%E6%AD%8C%E6%A6%9C%E5%87%BA%E7%82%89-%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%89%E9%A6%96%E4%BD%9C%E5%93%81%E9%A2%86%E8%B7%91/ar-AA2iD1NG",
+     "weight": "lead"
     },
     {
-     "date": "2026-11-30",
-     "n": 2,
-     "source": "网易新闻客户端",
-     "title": "零跑麦当劳、iCAR 茶百道、别克周杰伦特饮，我先替你尝了！",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1saVY2bXo2Ym1fSFZfcUt2aG9jZFhJcnRCMnBfZW9rU2tmNnNVN2lITDY0bDhaMlVRa3haVHhldEFvWWVvNnVzVDhDWHpXWjRHM1dR?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-11-29",
-     "n": 3,
+     "headline": "周杰伦转发中国台北海报：绿媒跳脚破防，反倒替新综省了宣传费",
+     "highlight": "",
+     "image": null,
      "source": "网易新闻客户端",
-     "title": "周杰伦转发中国台北海报：绿媒跳脚破防，反倒替新综省了宣传费",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PM3dOcTlnV0JZeEZhUzBzenNVM2o4MkFaNVBkc3Z0ajE0NkI1U2psLVlQUkRaelloOS1CUXlmVGlSal9FcHV5X09tVHozQ3NHSHNB?oc=5"
+     "source_icon": "https://static.ws.126.net/163/frontend/images/logo-netease-144.png",
+     "url": "https://c.m.163.com/news/v/VXC04D0M1.html",
+     "weight": "normal"
     },
     {
-     "date": "2026-12-01",
-     "n": 4,
-     "source": "ITBear科技资讯 on MSN",
-     "title": "Apple Music年度百大热歌榜出炉 周杰伦三首作品领跑",
-     "url": "https://www.msn.cn/zh-cn/news/other/apple-music%E5%B9%B4%E5%BA%A6%E7%99%BE%E5%A4%A7%E7%83%AD%E6%AD%8C%E6%A6%9C%E5%87%BA%E7%82%89-%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%89%E9%A6%96%E4%BD%9C%E5%93%81%E9%A2%86%E8%B7%91/ar-AA2iD1NG"
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "零跑麦当劳、iCAR 茶百道、别克周杰伦特饮，我先替你尝了！",
+     "highlight": "",
+     "image": null,
+     "source": "网易新闻客户端",
+     "source_icon": "https://static.ws.126.net/163/frontend/images/logo-netease-144.png",
+     "url": "https://c.m.163.com/news/v/VLC2N3U7R.html",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "周杰倫",
    "theme": {
     "accent": "#2F5F8F",
@@ -726,7 +729,7 @@
    }
   },
   {
-   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
+   "cover": null,
    "facts": [],
    "last": {
     "date": "2026-12-01",
