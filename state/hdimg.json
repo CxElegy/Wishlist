@@ -1949,6 +1949,12 @@
   "target": 720,
   "v": 3
  },
+ "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/01053543/chainsaw-man-finally-brings-back-aki-hayakawa-after-7-years.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://gamegpu.com/images/1_2026/NEWS/Q4/nov/23/sdsimzsdsimzs_gpu.webp#joomlaImage://local-images/1_2026/NEWS/Q4/nov/23/sdsimzsdsimzs_gpu.webp?width=2752&height=1536": {
   "w": 2752,
   "h": 1536,
@@ -2772,12 +2778,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i9b5M.img": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iA91h.img": {
-  "w": 800,
-  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -3660,6 +3660,12 @@
   "w": 1200,
   "h": 1200,
   "target": 720,
+  "v": 3
+ },
+ "https://media.trilltrill.jp/articles/5231552/featured-image.4e997081d6ff29e6cec5bfbf15b2e871?w=1200": {
+  "w": 1200,
+  "h": 1200,
+  "target": 1280,
   "v": 3
  },
  "https://media.wwdjapan.com/wp-content/uploads/2026/12/01110104/OG-1.jpg": {
@@ -6683,6 +6689,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.gosugamers.net/76/b0/41/7f4104ff570c421b92d3c455066cac87c56cb469354c38f8bf805a144a.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://static.hkcna.hk/dams-res/editing/image/202611/26/6b07fdf1e4b0855d0a39fbd6.jpg": {
   "w": 640,
   "h": 360,
@@ -7216,6 +7228,62 @@
   "h": 455,
   "target": 720,
   "v": 3
+ },
+ "https://www.4gamer.net/games/060/G106010/20261201032/SS/001.jpg": {
+  "w": 600,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.464,
+  "local": "pics/3ad82048b3a6128b.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    9,
+    7,
+    9,
+    9,
+    10,
+    10,
+    10,
+    9,
+    8,
+    6,
+    5
+   ],
+   [
+    2,
+    4,
+    6,
+    10,
+    13,
+    11,
+    11,
+    11,
+    9,
+    10,
+    9,
+    4
+   ]
+  ],
+  "c": "#625e77",
+  "k": [
+   0.686,
+   0.772,
+   0.944,
+   0.919
+  ],
+  "p": [
+   0.37,
+   0.286,
+   0.959,
+   0.82
+  ]
  },
  "https://www.4gamer.net/games/579/G057943/20261124047/SS/006.jpg": {
   "w": 1920,
