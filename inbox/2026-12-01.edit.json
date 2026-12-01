@@ -297,7 +297,8 @@
    "event": {
     "date": "2026-12-05",
     "label": "開幕イベント"
-   }
+   },
+   "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/marunuma-kogen-opening-flag-run-2026.jpg"
   },
   {
    "headline": "ルスツリゾートスキー場、12月1日より2026-2027ウィンターシーズン営業開始",
@@ -311,6 +312,15 @@
     "date": "2026-12-01",
     "label": "営業開始"
    }
+  },
+  {
+   "headline": "白馬ホスピタリティグループ、2026/27冬季シーズンに和田野エリアで新ホテルと3つのレストランをオープン",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "_covered": {
@@ -319,12 +329,12 @@
   "三星手机": 38,
   "dota2": 9,
   "哈利波特剧集": 12,
-  "滑雪": 3,
+  "滑雪": 6,
   "FROM": 1,
-  "MMORPG 新作": 1,
+  "MMORPG 新作": 5,
   "星巴克马克杯": 1,
   "周杰伦": 12,
-  "绝区零": 8,
+  "绝区零": 11,
   "ILLIT": 6,
   "The Mandalorian": 3,
   "A2O LITE": 1,
@@ -335,7 +345,36 @@
   "Astrae Oratio": 4
  },
  "FROM": [],
- "MMORPG 新作": [],
+ "MMORPG 新作": [
+  {
+   "headline": "Nexon「Temppal: Overgeared」、正式サービス開始3日でGoogle Play売上首位",
+   "highlight": "Google Play売上首位",
+   "blurb": "Nexonの新作MMORPG「Temppal: Overgeared」が韓国・台湾・香港・マカオで正式サービス開始から3日でGoogle Play売上首位を記録。",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200"
+  },
+  {
+   "headline": "カカオゲームズの新作MMORPG『ODIN Q: VALKYRIE’S CALL』、ティザー映像を公開",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "플레이위드코리아, '로한 원' 내년 1분기 출시 목표…글로벌 통합 서비스 추진",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
  "星巴克马克杯": [
   {
    "headline": "開店前から行列、午前中に完売!韓国スタバの「ハローキティ」グッズが大人気",
@@ -403,7 +442,8 @@
    "blurb": "The Zenless Zone Zero 3.4 update is slated to launch on December 2, 2026.",
    "weight": "lead",
    "refs": [
-    6
+    6,
+    9
    ],
    "event": {
     "date": "2026-12-02",

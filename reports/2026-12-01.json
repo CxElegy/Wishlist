@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "edit_sig": "16ff975cdb96",
+ "edit_sig": "e5a4a9f9c129",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -104,29 +104,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 4,
-     "source": "PChome Online 新聞",
-     "title": "日本2026–27冬季滑雪與雪景指南 白馬八方、奧伊吹已開滑，六甲山雪樂園12/5開幕，奧入瀨冰瀑、界奧飛驒冰柱夜遊",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXpJV2NrQjVsYUlDSkhvQU1vYzBwZ2hvRURnWHRRM2c0djluS3ptRnNlRWQ0LUt0aHpEemhhaDhESGFna0F1cDIwYnMtWncwREJlcWNfTmdwTGJVNnUwYVVxbWZrNndva1Bfcmh4bFhyY3pVcWp5dlBhU3c4OU9JLXMzVGR2Zkxmb2c0?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 5,
-     "source": "PR TIMES",
-     "title": "白馬ホスピタリティグループ、2026/27冬季シーズンに和田野エリアで新ホテルと3つのレストランをオープン",
-     "url": "https://prtimes.jp/main/html/rd/p/000000002.000194608.html"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 6,
-     "source": "PR TIMES",
-     "title": "スキー場選びの決め手は「雪質」42%、ただし20代は「価格」、40代は「アクセス」年代で分かれるスキー旅の選び方【トラベルイン ...",
-     "url": "https://prtimes.jp/main/html/rd/p/000000032.000074259.html"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -155,6 +132,16 @@
      "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/rusutsu_2026-2027-scaled.jpg",
      "image_via": "og:image",
      "url": "https://dmksnowboard.com/rusutsu-season-opening-2026-2027/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "白馬ホスピタリティグループ、2026/27冬季シーズンに和田野エリアで新ホテルと3つのレストランをオープン",
+     "highlight": "",
+     "image": "https://prcdn.freetls.fastly.net/release_image/194608/2/194608-2-248948d3fdf55484983d981cb0e98d07-2102x1401.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.jp/main/html/rd/p/000000002.000194608.html",
      "weight": "normal"
     }
    ],
@@ -668,34 +655,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/22b56d833834d90674b30498f78e0839e48792db/header_alt_assets_2.jpg?t=1792533213",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 10,
-     "source": "지디넷코리아",
-     "title": "호요버스 첫 생활 시뮬레이션 ‘쁘띠플래닛’…행성 가꾸기로 팬층 넓힌다",
-     "url": "https://zdnet.co.kr/view/?no=20261201101148"
-    },
-    {
-     "date": "2026-11-28",
-     "n": 11,
-     "source": "手机新浪网",
-     "title": "放松时刻 #绝区零##绝区零3.3# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TOVBPUnBjemV2c19IRXVRU2VobEZZR3lpcnAzRHNPeUY4VEF6cThkYVBNS29rNk9wdnhEbDJJeS1HWEVCWDhETFVYeXBlOWpWS3R2T2xrNUVUNHNlcldfdXl5RQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-11-30",
-     "headline": "[Zenless Zone Zero] Ver. 3.4 Arrives on December 2: Getting Robin Simply by Logging in During the Star Rail Collab",
-     "highlight": "",
-     "image": "https://assets.st-note.com/production/uploads/images/343094228/rectangle_large_type_2_6a8301b02d2a789b04e3f86f3f1a7bc6.png?fit=bounds&quality=85&width=1280",
-     "image_via": "og:image",
-     "url": "https://note.com/yoh_kitajima/n/n9ce2b78d63b5?hl=en",
-     "weight": "hero"
-    },
     {
      "blurb": "The Zenless Zone Zero 3.4 update is slated to launch on December 2, 2026.",
      "date": "2026-11-30",
@@ -739,6 +700,17 @@
      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izeoF.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/en-us/news/other/zenless-zone-zero-kafka-skills-and-abilities-explained/ar-AA2izmbF",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-29",
+     "headline": "为什么《绝区零》前瞻直播间里，突然开始全员抢内裤？",
+     "highlight": "",
+     "image": null,
+     "source": "风闻",
+     "source_icon": "https://www.google.com/s2/favicons?domain=user.guancha.cn&sz=128",
+     "url": "https://user.guancha.cn/main/content?id=1779504",
      "weight": "normal"
     }
    ],
@@ -830,38 +802,39 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Nexonの新作MMORPG「Temppal: Overgeared」が韓国・台湾・香港・マカオで正式サービス開始から3日でGoogle Play売上首位を記録。",
      "date": "2026-11-30",
-     "n": 2,
-     "source": "Massively Overpowered",
-     "title": "Spirit Crossing’s first post-release update focuses on balancing crafting, coins, tournaments, and tiny scrap",
-     "url": "https://massivelyop.com/2026/11/30/spirit-crossings-first-post-release-update-focuses-on-balancing-crafting-coins-tournaments-and-tiny-scrap/"
+     "headline": "Nexon「Temppal: Overgeared」、正式サービス開始3日でGoogle Play売上首位",
+     "highlight": "Google Play売上首位",
+     "image": "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200",
+     "image_via": "AI 挑选",
+     "url": "https://www.digitaltoday.co.kr/jp/view/132357/nexons-overgeared-reaches-no-1-on-google-play-revenue-chart-in-three-days",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-30",
-     "n": 3,
-     "source": "DigitalToday",
-     "title": "Nexon「Temppal: Overgeared」、正式サービス開始3日でGoogle Play売上首位",
-     "url": "https://www.digitaltoday.co.kr/jp/view/132357/nexons-overgeared-reaches-no-1-on-google-play-revenue-chart-in-three-days"
+     "headline": "カカオゲームズの新作MMORPG『ODIN Q: VALKYRIE’S CALL』、ティザー映像を公開",
+     "highlight": "",
+     "image": "https://prcdn.freetls.fastly.net/release_image/73021/274/73021-274-f3a8ee43b85ab59985d200899f699eeb-1600x928.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.jp/main/html/rd/p/000000274.000073021.html",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-11-30",
-     "n": 4,
-     "source": "디지털데일리 on MSN",
-     "title": "플레이위드코리아, '로한 원' 내년 1분기 출시 목표…글로벌 통합 서비스 추진",
-     "url": "https://www.msn.com/ko-kr/news/other/%ED%94%8C%EB%A0%88%EC%9D%B4%EC%9C%84%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84-%EB%A1%9C%ED%95%9C-%EC%9B%90-%EB%82%B4%EB%85%84-1%EB%B6%84%EA%B8%B0-%EC%B6%9C%EC%8B%9C-%EB%AA%A9%ED%91%9C-%EA%B8%80%EB%A1%9C%EB%B2%8C-%ED%86%B5%ED%95%A9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B6%94%EC%A7%84/ar-AA2izEU9"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 5,
-     "source": "PR TIMES",
-     "title": "カカオゲームズの新作MMORPG『ODIN Q: VALKYRIE’S CALL』、ティザー映像を公開",
-     "url": "https://prtimes.jp/main/html/rd/p/000000274.000073021.html"
+     "headline": "플레이위드코리아, '로한 원' 내년 1분기 출시 목표…글로벌 통합 서비스 추진",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iA91h.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%94%8C%EB%A0%88%EC%9D%B4%EC%9C%84%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84-%EB%A1%9C%ED%95%9C-%EC%9B%90-%EB%82%B4%EB%85%84-1%EB%B6%84%EA%B8%B0-%EC%B6%9C%EC%8B%9C-%EB%AA%A9%ED%91%9C-%EA%B8%80%EB%A1%9C%EB%B2%8C-%ED%86%B5%ED%95%A9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%B6%94%EC%A7%84/ar-AA2izEU9",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

@@ -1190,12 +1190,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.st-note.com/production/uploads/images/343094228/rectangle_large_type_2_6a8301b02d2a789b04e3f86f3f1a7bc6.png?fit=bounds&quality=85&width=1280": {
-  "w": 1280,
-  "h": 670,
-  "target": 1280,
-  "v": 3
- },
  "https://attach.mobile01.com/attach/202611/mobile01-52c62fdc80a3434e7ef3271dad37e656.jpg": {
   "w": 780,
   "h": 439,
@@ -2867,6 +2861,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i9b5M.img": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iA91h.img": {
+  "w": 800,
+  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -6121,6 +6121,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/194608/2/194608-2-248948d3fdf55484983d981cb0e98d07-2102x1401.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1890,
+  "h": 1260,
+  "target": 720,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/25615/4009/25615-4009-3434cc7ccff1bca416a7d527ec969a7e-1415x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 891,
   "h": 1260,
@@ -6161,6 +6167,18 @@
   "w": 1008,
   "h": 1260,
   "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/73021/274/73021-274-f3a8ee43b85ab59985d200899f699eeb-1600x928.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1600,
+  "h": 928,
+  "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/74259/32/74259-32-d40e8161b1b36a53999f757a447e33a9-2400x1260.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 2400,
+  "h": 1260,
+  "target": 720,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/92870/26/92870-26-030e0c36967b9a1828163582a5b83319-3900x2059.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
@@ -7458,17 +7476,18 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.HM2NR1T9pi_Lz3XZ1xwLng&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
  },
  "https://www.bing.com/th?id=ONUT.NftOrlMlp0dZymF9YFbJsw&pid=News&w=1200": {
   "w": 700,
