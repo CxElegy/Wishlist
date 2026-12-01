@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-01T22:32:25+00:00",
+ "checked": "2026-12-01T23:31:29+00:00",
  "fired": {
   "at": "2026-12-01T22:32:25+00:00",
   "results": {
@@ -133,39 +133,39 @@
     "A2O LITE",
     "GTA 6",
     "The Mandalorian",
+    "ぐでたま",
     "三星手机",
     "滑雪",
     "漫威电影"
    ],
-   "sig": "0ca77436fbac",
+   "sig": "d3476d61e4be",
    "token_cap": 1000000,
    "tokens_today": 182275,
    "why": "整理待ちの記事 152 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "The Mandalorian",
-    "绝区零",
-    "A2O LITE",
-    "周杰伦"
-   ],
-   "need": true,
-   "sig": "02c805536e24",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
+    "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
