@@ -1794,6 +1794,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/happy-circle-2027-sachi-tanaka-parada.jpg": {
+  "w": 991,
+  "h": 1400,
+  "target": 720,
+  "v": 3
+ },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/marunuma-kogen-opening-flag-run-2026.jpg": {
   "w": 1280,
   "h": 720,
@@ -2417,6 +2423,12 @@
   "v": 3,
   "blur": 0.397
  },
+ "https://image.p-c2-x.abema-tv.com/image/programs/js_113345-L/thumb001.png?height=720&quality=75&version=1795513454&width=1280": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://image.p-c2-x.abema-tv.com/image/programs/js_113354-L/thumb001.png?height=720&quality=75&version=1795513237&width=1280": {
   "w": 1280,
   "h": 720,
@@ -2606,6 +2618,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://images2.minutemediacdn.com/image/upload/c_crop,x_89,y_59,w_2363,h_1329/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/385/01m8s8djfkx7r1atwbab.jpg": {
+  "w": 1440,
+  "h": 810,
+  "target": 720,
   "v": 3
  },
  "https://img-cdn.publive.online/fit-in/1200x675/pcq/media/media_files/2026/11/25/will-samsung-galaxy-s27-become-more-expensive-in-india-2026-11-25-12-05-21.jpeg": {
@@ -3165,6 +3183,12 @@
   "c": "#5c495e",
   "k": null,
   "p": null
+ },
+ "https://img.particlenews.com/img/id/1i5vIc_1HdKSEMc00": {
+  "w": 960,
+  "h": 640,
+  "target": 720,
+  "v": 3
  },
  "https://img.petfoodindustry.com/mindful/watt/workspaces/default/uploads/2026/11/recycled-family-and-cats-in-a-dollhouse.lJdqsUhZ4n.png?auto=format%2Ccompress&bg=ffffff&fit=crop&h=675&q=70&w=1200": {
   "w": 1200,
@@ -5611,6 +5635,51 @@
    0.542
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00010000-sotolover-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 1200,
+  "target": 720,
+  "v": 3,
+  "local": "pics/687e7d5d976cb818.webp",
+  "out": [
+   1200,
+   1200
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    6,
+    7,
+    10,
+    11,
+    10,
+    8,
+    8,
+    7,
+    8,
+    9,
+    7,
+    9
+   ],
+   [
+    2,
+    2,
+    4,
+    4,
+    5,
+    11,
+    10,
+    13,
+    16,
+    9,
+    11,
+    12
+   ]
+  ],
+  "c": "#6090b6",
+  "k": null,
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -7470,12 +7539,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.HZCwFRKLIvCkFJfN-ysm3A&pid=News&w=1200": {
-  "w": 700,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8624,6 +8687,52 @@
   "h": 695,
   "target": 720,
   "v": 3
+ },
+ "https://www.uhb.jp/news/data/64002/image.jpg?v=1796129192": {
+  "w": 480,
+  "h": 270,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.516,
+  "local": "pics/ded6054ee797ae91.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    14,
+    13,
+    10,
+    10,
+    7,
+    5,
+    5,
+    5,
+    5,
+    4,
+    11,
+    12
+   ],
+   [
+    11,
+    14,
+    9,
+    5,
+    7,
+    9,
+    12,
+    13,
+    14,
+    3,
+    1,
+    1
+   ]
+  ],
+  "c": "#b9b9b7",
+  "k": null,
+  "p": null
  },
  "https://www.vitalthrills.com/wp-content/uploads/2026/11/hogwartspotter1.jpg": {
   "w": 1280,
