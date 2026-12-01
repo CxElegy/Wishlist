@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-01T04:21:41+00:00",
+ "changed": true,
+ "checked": "2026-12-01T05:08:26+00:00",
  "fired": {
   "at": "2026-12-01T04:21:41+00:00",
   "results": {
@@ -97,39 +97,26 @@
     "sig": "d3f5b3f5a85e"
    },
    "items": [
-    "A2O LITE",
-    "ILLIT",
-    "The Mandalorian",
-    "dota2",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:大谷翔平",
-    "lib:鬼滅の刃",
+    "lib:F1",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
     "ぐでたま",
     "チェーンソーマン"
    ],
-   "last_batch": "2026-12-01T02:56:36+00:00",
+   "last_batch": "2026-12-01T04:29:19+00:00",
    "last_error": {
     "at": "2026-11-30T21:37:55+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 355,
+   "prog": 369,
    "prog_day": "2026-12-01",
-   "ripe": [
-    "A2O LITE",
-    "ILLIT",
-    "The Mandalorian",
-    "dota2"
-   ],
-   "sig": "d3f5b3f5a85e",
+   "ripe": [],
+   "sig": "72b0ed3e1be0",
    "token_cap": 1000000,
-   "tokens_today": 387659,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 433251,
+   "why": "整理待ちの記事 50 件（6 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -366,12 +353,12 @@
    "runs": 15
   },
   "2026-12-01": {
-   "batches": 16,
-   "cr": 6646865,
-   "cw": 354416,
-   "in": 186,
-   "out": 33057,
-   "runs": 7
+   "batches": 17,
+   "cr": 7137921,
+   "cw": 397612,
+   "in": 202,
+   "out": 35437,
+   "runs": 8
   }
  }
 }
