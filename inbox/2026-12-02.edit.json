@@ -199,8 +199,9 @@
    "blurb": "Ver. 3.4 releases December 2 with the Honkai: Star Rail collab; update contents and compensation announced.",
    "weight": "hero",
    "refs": [
+    1,
     6,
-    1
+    7
    ],
    "event": {
     "date": "2026-12-02",
@@ -216,6 +217,15 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "ヤマハ発動機、“体験型ショールーム”リニューアルオープン 「ゼンレスゾーンゼロ×ヤマハ発動機スペシャルコラボ展」も開催",
+   "highlight": "スペシャルコラボ展",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
   }
  ],
  "_covered": {
@@ -223,9 +233,11 @@
   "A2O LITE": 24,
   "哈利波特剧集": 23,
   "漫威电影": 32,
-  "绝区零": 6,
-  "周杰伦": 4,
-  "三星手机": 10
+  "绝区零": 10,
+  "周杰伦": 8,
+  "三星手机": 10,
+  "dota2": 6,
+  "The Mandalorian": 4
  },
  "周杰伦": [
   {
@@ -234,7 +246,9 @@
    "blurb": "Apple Music 2026年中国大陆年度百大热门歌曲榜单公布，周杰伦三首作品领跑。",
    "weight": "lead",
    "refs": [
-    4
+    4,
+    6,
+    8
    ]
   },
   {
@@ -253,6 +267,16 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "【周杰倫｜林書豪】《周遊記4》首播奪冠 林書豪邀功之餘竟公然調侃周董（有片）",
+   "highlight": "首播奪冠",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    7
    ]
   }
  ],
@@ -294,6 +318,37 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "dota2": [],
+ "The Mandalorian": [
+  {
+   "headline": "Star Wars Is Retelling The Mandalorian's Story For A Third Time",
+   "highlight": "Third Time",
+   "blurb": "ScreenRant reports Star Wars is retelling The Mandalorian's story for a third time.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-mandalorian_0sse2d.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+   "headline": "Ryan Gosling’s Star Wars Trailer Officially Blasts Past ‘The Mandalorian and Grogu’ in Just 24 Hours",
+   "highlight": "in Just 24 Hours",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Was The Mandalorian and Grogu a flop? Its box office, and why Starfighter brought it back",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
