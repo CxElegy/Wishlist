@@ -347,108 +347,6 @@
   "dead": true,
   "day": "2026-12-01"
  },
- "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg": {
-  "w": 1080,
-  "h": 1440,
-  "target": 720,
-  "v": 3,
-  "local": "pics/ce836fb803b4ec1c.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    2,
-    11,
-    18,
-    15,
-    15,
-    13,
-    6,
-    5,
-    4,
-    4,
-    3
-   ],
-   [
-    6,
-    1,
-    3,
-    18,
-    18,
-    17,
-    8,
-    3,
-    3,
-    4,
-    4,
-    16
-   ]
-  ],
-  "c": "#7b7069",
-  "k": null,
-  "p": [
-   0.055,
-   0.114,
-   0.776,
-   0.872
-  ]
- },
- "http://wx2.sinaimg.cn/middle/006aPT79gy1ijgzpkkq3vj316q1kw111.jpg": {
-  "w": 1538,
-  "h": 2048,
-  "target": 720,
-  "v": 3,
-  "local": "pics/567f62e26fbfd235.webp",
-  "out": [
-   961,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    1,
-    1,
-    9,
-    20,
-    16,
-    16,
-    18,
-    10,
-    4,
-    1,
-    2,
-    1
-   ],
-   [
-    3,
-    3,
-    17,
-    18,
-    17,
-    13,
-    5,
-    5,
-    5,
-    5,
-    4,
-    5
-   ]
-  ],
-  "c": "#aba6a3",
-  "k": null,
-  "p": [
-   0.094,
-   0.068,
-   0.786,
-   0.806
-  ]
- },
  "http://wx2.sinaimg.cn/middle/006dNg2Pgy1ijciuvbjqxj30xi1cn440.jpg": {
   "w": 1206,
   "h": 1751,
@@ -1305,6 +1203,12 @@
    0.711
   ]
  },
+ "https://biz.chosun.com/resizer/v2/GAZTGN3DGM3GMYTFGQZGINRVGU.jpg?auth=c8e9cc5bdfdcde66bc078b9ccfe5aff0a0b225fc79eebb9575d51ef7b6dca70b&width=572&height=300&smart=true": {
+  "w": 572,
+  "h": 300,
+  "target": 720,
+  "v": 3
+ },
  "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/8/ae/8aec6595-878e-589f-abff-f671a582b0d4/6aff53b48dd7e.image.jpg?crop=800%2C420%2C0%2C56": {
   "w": 800,
   "h": 420,
@@ -1965,12 +1869,6 @@
   "w": 1909,
   "h": 1349,
   "target": 1280,
-  "v": 3
- },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/happy-circle-2027-sachi-tanaka-parada.jpg": {
-  "w": 991,
-  "h": 1400,
-  "target": 720,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/marunuma-kogen-opening-flag-run-2026.jpg": {
@@ -3668,12 +3566,6 @@
  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1744323/media-745e3dbebc1e2fb5a929b8d077789dd20274c55efc210916ddc821676a6859ac.png": {
   "w": 1600,
   "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1748419/media-dd00ca77b81e70653def1ea08aa99896df8981d676d86d5ca3812d307b5319c2.png": {
-  "w": 1145,
-  "h": 642,
   "target": 720,
   "v": 3
  },
@@ -6412,6 +6304,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://q7.itc.cn/images01/20261201/31050f19b1144678af2b02ca8eb59416.gif": {
+  "w": 1079,
+  "h": 719,
+  "target": 720,
+  "v": 3
+ },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -7354,6 +7252,12 @@
    0.694
   ]
  },
+ "https://www.bing.com/th?id=ONUT.5Q_O8H3qjfSX5uKIM3wkmg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -7404,6 +7308,12 @@
    0.794,
    0.874
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.7s4rVjhZjUf4BMvnAFzZXg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.889u-8VWT14BKF74jIsDhw&pid=News&w=1200": {
   "w": 700,
@@ -7746,6 +7656,12 @@
  "https://www.bing.com/th?id=ONUT.V4T8XXMKp6Fsh0yUd6VdDg&pid=News&w=560": {
   "w": 560,
   "h": 315,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Wn8pNebbvZcRf-_byKTkAA&pid=News&w=950": {
+  "w": 700,
+  "h": 389,
   "target": 720,
   "v": 3
  },
@@ -8499,6 +8415,12 @@
    0.667
   ]
  },
+ "https://www.chosun.com/resizer/v2/HFTGENZUGU2TMYLDGNRGMMRTGE.jpg?auth=758a886ba4ad5cab17f4472203b17f88c69a871c24402f0b07ca062217c01263&width=530&height=278&smart=true": {
+  "w": 530,
+  "h": 278,
+  "target": 720,
+  "v": 3
+ },
  "https://www.chosun.com/resizer/v2/MQ3TENDBG5QTQYRWMNSTMYJUHA.jpg?auth=2a44185fe76f4e28e919023dc81814dc8f7b4a5bd34d7cb09d81883ce3a70462&width=530&height=278&smart=true": {
   "w": 530,
   "h": 278,
@@ -8656,6 +8578,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-tunnel-cat-toys-market-analysis-forecast-size-trends-and-insights-1796098292.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://www.indianbroadcastingworld.com/wp-content/uploads/2026/11/Harry-Potter.png": {
   "w": 655,
   "h": 357,
@@ -8704,12 +8632,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.limedia.tw/wp-content/uploads/2026/11/202611304.jpg": {
-  "w": 800,
-  "h": 533,
-  "target": 720,
-  "v": 3
- },
  "https://www.michigandaily.com/wp-content/uploads/2026/11/The-rise-of-rookie-girl-group-A2O-LITE.jpg": {
   "w": 2400,
   "h": 1600,
@@ -8743,12 +8665,6 @@
  "https://www.naijaandroidarena.com/wp-content/uploads/2026/11/Samsung-Galaxy-S27-Pro-certification.jpeg": {
   "w": 997,
   "h": 642,
-  "target": 720,
-  "v": 3
- },
- "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Zenless-Zone-Zero-update34.jpg": {
-  "w": 1200,
-  "h": 900,
   "target": 720,
   "v": 3
  },
