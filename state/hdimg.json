@@ -1203,12 +1203,6 @@
    0.711
   ]
  },
- "https://biz.chosun.com/resizer/v2/GAZTGN3DGM3GMYTFGQZGINRVGU.jpg?auth=c8e9cc5bdfdcde66bc078b9ccfe5aff0a0b225fc79eebb9575d51ef7b6dca70b&width=572&height=300&smart=true": {
-  "w": 572,
-  "h": 300,
-  "target": 720,
-  "v": 3
- },
  "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/8/ae/8aec6595-878e-589f-abff-f671a582b0d4/6aff53b48dd7e.image.jpg?crop=800%2C420%2C0%2C56": {
   "w": 800,
   "h": 420,
@@ -1411,12 +1405,6 @@
   "w": 1024,
   "h": 576,
   "target": 1280,
-  "v": 3
- },
- "https://cdn.lowkickmma.com/2026/11/Israel-Adesanya-reacts-to-Curtis-Blaydes-hilarious-GTA-6-clip.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
   "v": 3
  },
  "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg": {
@@ -2291,6 +2279,18 @@
   "target": 720,
   "v": 3
  },
+ "https://image.ajunews.com/content/image/2026/12/01/20261201223613899920.jpg": {
+  "w": 640,
+  "h": 809,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.ajunews.com/content/image/2026/12/01/20261201224452869370.jpg": {
+  "w": 640,
+  "h": 906,
+  "target": 720,
+  "v": 3
+ },
  "https://image.bastillepost.com/640x/wp-content/uploads/hongkong/2026/11/20261127_EN_illit-FB_source-web_.jpg": {
   "w": 640,
   "h": 335,
@@ -3114,6 +3114,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.huffingtonpost.com/asset/699cbd442700002b27471dc3.png?cache=HFvVi5fUsQ&ops=500_281%2Cscalefit_1200_630": {
+  "w": 1126,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498140860871820890/origin_1.jpg": {
@@ -4914,6 +4920,52 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/90965/509951_615.jpg": {
+  "w": 615,
+  "h": 492,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.494,
+  "local": "pics/0e4a8d826a01f1e8.webp",
+  "out": [
+   1280,
+   1024
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    5,
+    5,
+    9,
+    13,
+    12,
+    15,
+    13,
+    13,
+    7,
+    8,
+    0
+   ],
+   [
+    0,
+    0,
+    4,
+    9,
+    17,
+    10,
+    16,
+    15,
+    10,
+    18,
+    1,
+    0
+   ]
+  ],
+  "c": "#e8d8bf",
+  "k": null,
+  "p": null
+ },
  "https://news.walkerplus.com/article/99778/552699_615.jpg": {
   "w": 615,
   "h": 409,
@@ -6310,12 +6362,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q7.itc.cn/images01/20261201/31050f19b1144678af2b02ca8eb59416.gif": {
-  "w": 1079,
-  "h": 719,
-  "target": 720,
-  "v": 3
- },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -6756,6 +6802,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/11/samsung-galaxy-s26-ultra-held-on-a-hand-showing-its-cameras-and-back.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-season-1-janet-mcteer-sorting-ceremony.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6874,12 +6926,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://storage.liga.net/images/general/social/social-4650909-en.png?v=1796049031": {
-  "w": 1200,
-  "h": 640,
-  "target": 720,
   "v": 3
  },
  "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32848/3/large.jpg": {
@@ -7258,12 +7304,6 @@
    0.694
   ]
  },
- "https://www.bing.com/th?id=ONUT.5Q_O8H3qjfSX5uKIM3wkmg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -7314,12 +7354,6 @@
    0.794,
    0.874
   ]
- },
- "https://www.bing.com/th?id=ONUT.7s4rVjhZjUf4BMvnAFzZXg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.889u-8VWT14BKF74jIsDhw&pid=News&w=1200": {
   "w": 700,
@@ -7587,6 +7621,12 @@
    0.607
   ]
  },
+ "https://www.bing.com/th?id=ONUT.EEa1b-uGlRc0Tq8Gb6V0MQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.HFLkIV38ok1NtI2kxDmT9g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7668,6 +7708,12 @@
  "https://www.bing.com/th?id=ONUT.Wn8pNebbvZcRf-_byKTkAA&pid=News&w=950": {
   "w": 700,
   "h": 389,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Xaajh-1LncIn3A2LzYdCnQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7781,12 +7827,6 @@
   "c": "#938e61",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.cIA8aLRIeg5Z6D0PjEQ_8A&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.cJTXvdkmP71Z9a4veb9C5A&pid=News&w=1200": {
   "w": 700,
@@ -8010,6 +8050,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.koPlW5LXccmfcl_aNubWlA&pid=News&w=1125": {
+  "w": 700,
+  "h": 373,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.lnSndiMWFEbIO7nSDNSnog&pid=News&w=1200": {
   "w": 700,
   "h": 367,
@@ -8176,18 +8222,18 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.sQk5vvaQiA2c19hAQXuWpw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.sjI9owlE0YZK_hqyw64qEw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 1280,
   "v": 3,
   "blur": 0.402
- },
- "https://www.bing.com/th?id=ONUT.uAtgRCAJuE3PX8UgbY1NyQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wMDJDLbYtJdMj5WoIR677w&pid=News&w=1200": {
   "w": 700,
@@ -8421,12 +8467,6 @@
    0.667
   ]
  },
- "https://www.chosun.com/resizer/v2/HFTGENZUGU2TMYLDGNRGMMRTGE.jpg?auth=758a886ba4ad5cab17f4472203b17f88c69a871c24402f0b07ca062217c01263&width=530&height=278&smart=true": {
-  "w": 530,
-  "h": 278,
-  "target": 720,
-  "v": 3
- },
  "https://www.chosun.com/resizer/v2/MQ3TENDBG5QTQYRWMNSTMYJUHA.jpg?auth=2a44185fe76f4e28e919023dc81814dc8f7b4a5bd34d7cb09d81883ce3a70462&width=530&height=278&smart=true": {
   "w": 530,
   "h": 278,
@@ -8437,6 +8477,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.cinie.net/uploadfile/2026/0920/20260920050225677.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/13_d1b948.jpg?resize=1200,630": {
