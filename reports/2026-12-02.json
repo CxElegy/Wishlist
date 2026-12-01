@@ -1,34 +1,7 @@
 {
  "date": "2026-12-02",
- "edit_sig": "b401f86d3ff7",
+ "edit_sig": "2cb78cffc0ca",
  "items": [
-  {
-   "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
-   "facts": [],
-   "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 1,
-     "source": "국민일보",
-     "title": "“우리가 만든 캐릭터 좀 보세요”⋯ 애니 축제로 몰려간 게임사들",
-     "url": "https://www.kmib.co.kr/article/20261201502146"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "アストラエ・オラティオ",
-   "theme": {
-    "accent": "#C27270",
-    "alt_accent": "#A14744",
-    "alt_bg": "#F6EAE9",
-    "alt_fg": "#1E1A18",
-    "bg": "#211212",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
    "facts": [],
@@ -102,24 +75,30 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "創始者禮包購買者限定で、2027年4月に先行体験が始まる。",
      "date": "2026-12-01",
-     "n": 1,
+     "headline": "像素風 MMORPG《Drakantos》2027 年 4 月開搶先體驗",
+     "highlight": "2027 年 4 月",
+     "image": null,
      "source": "Ludens Media",
-     "title": "像素風 MMORPG《Drakantos》2027 年 4 月開搶先體驗 僅限創始者禮包購買者",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oUXZZLTB0ODVHZ1k3aTV3RmRyOFZld1laWFpCbE5pd1RnbnNabl9nalJPMmZCS1kyMHUycllKNkdmbkRQZENsWDdyVEtYSlZzU0pxOEhoLVlBaFVVX1l4a0RUeUFjYzZGRHFSRw?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.ludens.com.tw&sz=128",
+     "url": "https://www.ludens.com.tw/drakantos-early-access-april-2027/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-01",
-     "n": 2,
-     "source": "蕃新聞",
-     "title": "雷神索爾、女武神迎戰諸神黃昏！《奧丁：神叛》IP全新MMORPG《ODIN Q》首支前導影片曝光",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xWHR1c3B6X3VYUmVJSnhGdVQ5dVNTWXQycllwc00zUkw4Z3g4WnF4aFZDYi1nS3o4U1JNeVh6ekFSSG1SLUNXTE5NY0ZicEJ2UXc?oc=5"
+     "headline": "《奧丁：神叛》IP全新MMORPG《ODIN Q》首支前導影片曝光",
+     "highlight": "首支前導影片",
+     "image": "https://img.youtube.com/vi/xotZLgJ23KM/hqdefault.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://n.yam.com/Article/20261201845248",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -296,7 +275,7 @@
      "date": "2026-12-01",
      "headline": "Did Peacock remove the Harry Potter movies? Where to watch the beloved films",
      "highlight": "",
-     "image": "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200",
+     "image": "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=680&h=356&crop=1",
      "image_via": "og:image",
      "url": "https://decider.com/2026/12/01/harry-potter-movies-removed-peacock-where-to-watch-harry-potter-hbo/",
      "weight": "normal"
@@ -318,24 +297,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "CDTVライブ！ライブ！で最新曲「You’re Under Arrest」を日本のテレビ初披露。",
      "date": "2026-12-01",
-     "n": 1,
-     "source": "韓スタ！",
-     "title": "【CDTVライブ！ライブ！】｢R U Next?｣発・日本人MOKAとIROHA所属 K-POP人気ガールグループ ILLIT (アイリット)、最新曲｢You’re Under Arrest｣日本のテレビ初披露―キミの心を逮捕│番組レポ",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KMTFTWFVNQk9wd3pjczdNUnRJWlo5Y2FYR1VkZUowMHUyQ2VlT1hRTUFkS0tmb0xnVUxKYmphNm0xUF9OMW16eWNR?oc=5"
-    },
-    {
-     "date": "2026-11-25",
-     "n": 2,
-     "source": "Weverse",
-     "title": "ILLIT社区帖子 - 글릿!!ㅠㅠㅠ오늘 뮤직뱅크 1위 했어요!!🥲 정말",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kMG1BOTQ3NzZ6NTZnVmxjb29veEphWkpvTDNReXJPZlVZa3dxOTVTaDZtRHpTbXhibDRvRmlGMGY1XzZlMFU2NWdHcFMteTF3bm5aYlB2Y0h4T3ZPYW45MDFn?oc=5"
+     "headline": "ILLIT、最新曲「You’re Under Arrest」日本のテレビ初披露",
+     "highlight": "日本のテレビ初披露",
+     "image": "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1",
+     "image_via": "og:image",
+     "url": "https://kanstarpress.com/?p=209537",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -352,24 +326,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "ネコグッズが集まるイベントが九段下で開かれる。",
      "date": "2026-12-01",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像3 / 4＞ネコグッズが集結！九段下で「ネコマーケット」開催",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRWThRRDV6Y3Z2Y2tiNGZDS1BqcE0zS211N2ZlVTlSZHl6V2E5VHVNemJCRnFoMWZZenoyaDBIa0ZZSjdwQkZfM0U3MjZBT01aMlMtNWhGc2V6X1JQZnFpdkJ6WVVVejk3?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 2,
-     "source": "American Animal Hospital Association - AAHA",
-     "title": "Rethinking feline health care: Best practices for shifting demands",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjdaT0hWc2FYSW9YbG9RLWVHV3RxMWtLVVRrTVBtSDhpdHMtWm1IbzlBWFp5SVhjZC1sbUo5ei1rOVZTUW4tNlI1YTFpRTdOVjRpU3EyUkg1eVJTN2QxTG5Ed3B4cloyRmE5OWw0T0J6LWo5SjgxZ0V2WFFUT2trVFY1NHlMVlloY3NsRmdrUTJDTkhqeUp1ZDRrNmttdEUtLTdIY0o2aVJuVWl4anBiY1B1RFZxNU0?oc=5"
+     "headline": "ネコグッズが集結！九段下で「ネコマーケット」開催",
+     "highlight": "ネコマーケット",
+     "image": "https://news.walkerplus.com/article/70590/395871_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/70590/image395873.html",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -403,9 +372,8 @@
      "date": "2026-12-01",
      "headline": "New Galaxy S27 Pro leak shows Samsung's new chip benchmarks, and it could give the Snapdragon 8 Elite Extreme Gen 6 a run for its money",
      "highlight": "chip benchmarks",
-     "image": null,
-     "source": "Android Central",
-     "source_icon": "https://www.google.com/s2/favicons?domain=www.androidcentral.com&sz=128",
+     "image": "https://s.yimg.com/lo/mysterio/api/4bbe43df19b5036880e32afdd561574fa62565f2baacf5fdf8026ebab45880a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fandroid_central_347%2F34ffc027151a0fb76833b5a4895ea922.jpg",
+     "image_via": "转载 tech.yahoo.com",
      "url": "https://www.androidcentral.com/phones/samsung-galaxy/leaked-galaxy-s27-pro-benchmarks-suggest-samsungs-new-chip-is-going-head-to-head-with-the-snapdragon-8-elite-extreme-gen-6",
      "weight": "normal"
     },
@@ -524,24 +492,19 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "サンクスギビングデーを楽しんだ11月を振り返り、12月の冬の気配を綴る。",
      "date": "2026-12-01",
-     "n": 1,
-     "source": "note",
-     "title": "【あつ森】「とほほ」な秋の名残と冬の足音。",
-     "url": "https://note.com/merutai_chimi5/n/n41eeea7ee4d2"
-    },
-    {
-     "date": "2026-11-25",
-     "n": 2,
-     "source": "Howl.Link",
-     "title": "【あつ森】サンクスギビングデー2026やる！おはなししながら深夜までのんびりプレイ！雑談＆マシュマロ配信！",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxYUo1ZXh5cWlIX0xURTJ3QVRlSzdSZ2ozSnEzblU3ZjRCcEFjUl94N3JNTW1WUlR2VVFZ?oc=5"
+     "headline": "【あつ森】「とほほ」な秋の名残と冬の足音。",
+     "highlight": "",
+     "image": "https://assets.st-note.com/production/uploads/images/343132333/rectangle_large_type_2_b522b2d142be1adc5a67d9351d681b41.png?fit=bounds&quality=85&width=1280",
+     "image_via": "og:image",
+     "url": "https://note.com/merutai_chimi5/n/n41eeea7ee4d2",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -733,6 +696,31 @@
     "alt_fg": "#F4EEE4",
     "bg": "#FBEFF4",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
+   "facts": [],
+   "last": {
+    "date": "2026-12-01",
+    "headline": "NCのサブカルチャー期待作『アストラエ・オラティオ』、「AGF 2026」にメインスポンサーとして出展…韓国ファンの心を狙う",
+    "url": "https://www.cineplay.co.kr/ja-jp/articles/31082"
+   },
+   "name": "Astrae Oratio",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "アストラエ・オラティオ",
+   "theme": {
+    "accent": "#C27270",
+    "alt_accent": "#A14744",
+    "alt_bg": "#F6EAE9",
+    "alt_fg": "#1E1A18",
+    "bg": "#211212",
+    "fg": "#F4EEE4",
     "font": "serif",
     "split": true
    }

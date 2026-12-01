@@ -980,6 +980,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.st-note.com/production/uploads/images/343132333/rectangle_large_type_2_b522b2d142be1adc5a67d9351d681b41.png?fit=bounds&quality=85&width=1280": {
+  "w": 1280,
+  "h": 670,
+  "target": 1280,
+  "v": 3
+ },
  "https://attach.mobile01.com/attach/202611/mobile01-52c62fdc80a3434e7ef3271dad37e656.jpg": {
   "w": 780,
   "h": 439,
@@ -1716,9 +1722,9 @@
    0.485
   ]
  },
- "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200": {
-  "w": 1200,
-  "h": 800,
+ "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=680&h=356&crop=1": {
+  "w": 680,
+  "h": 356,
   "target": 720,
   "v": 3
  },
@@ -1978,6 +1984,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/doomsday2.jpeg?fit=777%2C394&ssl=1": {
@@ -3254,6 +3266,62 @@
   "h": 720,
   "target": 1280,
   "v": 3
+ },
+ "https://img.youtube.com/vi/xotZLgJ23KM/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.513,
+  "local": "pics/bf6c510beba27b65.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    12,
+    12,
+    14,
+    14,
+    14,
+    8,
+    3,
+    7,
+    7,
+    5,
+    1
+   ],
+   [
+    0,
+    4,
+    8,
+    10,
+    15,
+    12,
+    9,
+    18,
+    12,
+    9,
+    3,
+    0
+   ]
+  ],
+  "c": "#564240",
+  "k": [
+   0.62,
+   0.335,
+   0.942,
+   0.668
+  ],
+  "p": [
+   0.0,
+   0.017,
+   0.677,
+   1.0
+  ]
  },
  "https://img1.mydrivers.com/img/20261127/6f397fad-22d4-4c42-b4aa-f0452851bc2a.jpg": {
   "w": 600,
@@ -4567,8 +4635,48 @@
  "https://news.walkerplus.com/article/70590/395871_615.jpg": {
   "w": 615,
   "h": 615,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.553,
+  "local": "pics/d4931d8751afda31.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    7,
+    8,
+    9,
+    9,
+    6,
+    8,
+    11,
+    10,
+    8,
+    7,
+    7
+   ],
+   [
+    10,
+    16,
+    11,
+    12,
+    10,
+    11,
+    3,
+    4,
+    5,
+    5,
+    8,
+    4
+   ]
+  ],
+  "c": "#a19a97",
+  "k": null,
+  "p": null
  },
  "https://news.walkerplus.com/article/73055/410281_615.jpg": {
   "w": 615,
@@ -6082,6 +6190,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/4bbe43df19b5036880e32afdd561574fa62565f2baacf5fdf8026ebab45880a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fandroid_central_347%2F34ffc027151a0fb76833b5a4895ea922.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/63cfb4f8eed3148b8be79b3f320c7bf20f9784ab19b7ef486cef870e7b6071b2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2Fa9b0902cadd54ab73d787d9899f43fd2.jpg": {
   "w": 1200,
   "h": 675,
@@ -7422,9 +7536,9 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.OaxkkU2RZbIwyzI3njS3Ig&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.V4T8XXMKp6Fsh0yUd6VdDg&pid=News&w=560": {
+  "w": 560,
+  "h": 315,
   "target": 720,
   "v": 3
  },

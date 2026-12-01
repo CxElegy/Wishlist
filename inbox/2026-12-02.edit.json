@@ -237,7 +237,12 @@
   "周杰伦": 8,
   "三星手机": 10,
   "dota2": 6,
-  "The Mandalorian": 4
+  "The Mandalorian": 4,
+  "ILLIT": 2,
+  "MMORPG 新作": 2,
+  "あつ森": 2,
+  "猫用品": 2,
+  "Astrae Oratio": 1
  },
  "周杰伦": [
   {
@@ -351,5 +356,59 @@
     3
    ]
   }
- ]
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT、最新曲「You’re Under Arrest」日本のテレビ初披露",
+   "highlight": "日本のテレビ初披露",
+   "blurb": "CDTVライブ！ライブ！で最新曲「You’re Under Arrest」を日本のテレビ初披露。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "像素風 MMORPG《Drakantos》2027 年 4 月開搶先體驗",
+   "highlight": "2027 年 4 月",
+   "blurb": "創始者禮包購買者限定で、2027年4月に先行体験が始まる。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "《奧丁：神叛》IP全新MMORPG《ODIN Q》首支前導影片曝光",
+   "highlight": "首支前導影片",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "【あつ森】「とほほ」な秋の名残と冬の足音。",
+   "highlight": "",
+   "blurb": "サンクスギビングデーを楽しんだ11月を振り返り、12月の冬の気配を綴る。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "ネコグッズが集結！九段下で「ネコマーケット」開催",
+   "highlight": "ネコマーケット",
+   "blurb": "ネコグッズが集まるイベントが九段下で開かれる。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Astrae Oratio": []
 }
