@@ -2143,12 +2143,6 @@
    0.476
   ]
  },
- "https://i3.ytimg.com/vi/bYj7Fu93r-w/hqdefault.jpg": {
-  "w": 480,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://i3.ytimg.com/vi/rRuYQc6sYAM/hqdefault.jpg": {
   "w": 480,
   "h": 360,
@@ -2552,12 +2546,6 @@
  "https://images.digitalfoundry.net/5b5fb7858d826/1280x720.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://images.entertainment.ie/uploads/2021/02/04114544/don-cheadle-war-machine.jpg?w=1280&h=768&q=high": {
-  "w": 1280,
-  "h": 768,
   "target": 720,
   "v": 3
  },
@@ -3572,6 +3560,12 @@
  "https://media.image.infoseek.co.jp/isnews/photos/ntv/ntv_2026112704428647_0-enlarge.jpg": {
   "w": 550,
   "h": 309,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2496554_0-enlarge.jpg": {
+  "w": 640,
+  "h": 416,
   "target": 720,
   "v": 3
  },
@@ -6512,6 +6506,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-bis-samsung-india.jpg": {
+  "w": 2560,
+  "h": 594,
+  "target": 1280,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2024/02/Galaxy-AI-cover.jpg": {
   "w": 1900,
   "h": 1425,
@@ -6868,6 +6868,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/florence-pugh-s-yelena-looking-intense-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7190,12 +7196,6 @@
  "https://win.gg/wp-content/uploads/2026/11/16x9_7_a67e4e48a8.jpg.webp": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://wjla.com/resources/media2/16x9/5254/1320/0x274/90/4f6e3207-0a44-475e-9589-bd666b3d6823-AP26322012517816.jpg": {
-  "w": 1320,
-  "h": 743,
   "target": 720,
   "v": 3
  },
@@ -8411,6 +8411,57 @@
    0.837
   ]
  },
+ "https://www.chosun.com/resizer/v2/HAYDAYLCGNSGCNJXMEZGMZTDGM.jpg?auth=5413185ab75c5b2cd99c9e28bcfcab1d5d30da686cc8c2ca0af85116cf252716&width=530&height=278&smart=true": {
+  "w": 530,
+  "h": 278,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.606,
+  "local": "pics/18a5f55531fcec30.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    9,
+    13,
+    11,
+    11,
+    13,
+    15,
+    5,
+    4,
+    5,
+    3
+   ],
+   [
+    4,
+    7,
+    8,
+    9,
+    12,
+    8,
+    7,
+    8,
+    10,
+    10,
+    9,
+    7
+   ]
+  ],
+  "c": "#866e52",
+  "k": null,
+  "p": [
+   0.034,
+   0.0,
+   0.827,
+   1.0
+  ]
+ },
  "https://www.chosun.com/resizer/v2/HAZTQZJZGA2WIZRRGBQTAODDHA.jpg?auth=5f691742d5989558d0dce86d3b3521938c35afb1d6f28dc37874b797298abc2c&width=650&height=341&smart=true": {
   "w": 650,
   "h": 341,
@@ -8779,6 +8830,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.techpowerup.com/img/n4fzTnaTTLkT933t.jpg": {
+  "w": 1707,
+  "h": 960,
+  "target": 720,
   "v": 3
  },
  "https://www.theinertia.com/wp-content/uploads/2025/10/DSC01030-3-1761771810.jpg": {
