@@ -154,6 +154,62 @@
   "target": 720,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd20261130ac/200/w640h360/20261130/66aa-8472bf8d38199c40a9a32a16ae7ee2b3.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.466,
+  "local": "pics/030a30955d40f834.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    4,
+    3,
+    5,
+    6,
+    9,
+    9,
+    9,
+    16,
+    16,
+    14,
+    6
+   ],
+   [
+    6,
+    8,
+    6,
+    7,
+    14,
+    19,
+    14,
+    8,
+    6,
+    6,
+    3,
+    3
+   ]
+  ],
+  "c": "#443026",
+  "k": [
+   0.1,
+   0.394,
+   0.951,
+   0.828
+  ],
+  "p": [
+   0.227,
+   0.221,
+   0.543,
+   0.504
+  ]
+ },
  "http://news.yule.com.cn/uploadfile/2026/1118/20261118102907998.jpg": {
   "w": 647,
   "h": 808,
@@ -638,6 +694,62 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/006ZneWLly1ijklwdgtbej32160uxhdt.jpg": {
+  "w": 2000,
+  "h": 845,
+  "target": 720,
+  "v": 3,
+  "local": "pics/80e26a2ff94ec926.webp",
+  "out": [
+   1280,
+   541
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    10,
+    9,
+    9,
+    12,
+    6,
+    10,
+    10,
+    10,
+    7,
+    10,
+    3
+   ],
+   [
+    5,
+    7,
+    7,
+    11,
+    14,
+    13,
+    12,
+    9,
+    9,
+    7,
+    1,
+    5
+   ]
+  ],
+  "c": "#2d2c2e",
+  "k": [
+   0.038,
+   0.051,
+   0.995,
+   0.983
+  ],
+  "p": [
+   0.048,
+   0.314,
+   0.092,
+   0.454
+  ]
+ },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
   "h": 1276,
@@ -969,6 +1081,12 @@
   "w": 1280,
   "h": 670,
   "target": 720,
+  "v": 3
+ },
+ "https://assets.st-note.com/production/uploads/images/343094228/rectangle_large_type_2_6a8301b02d2a789b04e3f86f3f1a7bc6.png?fit=bounds&quality=85&width=1280": {
+  "w": 1280,
+  "h": 670,
+  "target": 1280,
   "v": 3
  },
  "https://attach.mobile01.com/attach/202611/mobile01-52c62fdc80a3434e7ef3271dad37e656.jpg": {
@@ -1484,6 +1602,12 @@
   "w": 2560,
   "h": 1427,
   "target": 1280,
+  "v": 3
+ },
+ "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-01/0354ad81-59d7-48cc-a013-197d6a4ab862.jpg": {
+  "w": 1200,
+  "h": 844,
+  "target": 720,
   "v": 3
  },
  "https://cdn01.dcfever.com/articles/news/2026/11/42532_1795657780_8d4d53_fb.jpg": {
@@ -5944,15 +6068,15 @@
   "target": 720,
   "v": 3
  },
- "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
-  "w": 1116,
-  "h": 567,
+ "https://q7.itc.cn/q_70/images03/20261201/e5129393f4704b828f1d9f6214c3d35b.jpeg": {
+  "w": 1080,
+  "h": 1920,
   "target": 1280,
   "v": 3
  },
- "https://q9.itc.cn/q_70/images03/20261124/2c3b15bb2d804e1cae9381a93873d879.jpeg": {
-  "w": 1198,
-  "h": 1590,
+ "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
+  "w": 1116,
+  "h": 567,
   "target": 1280,
   "v": 3
  },
@@ -6892,6 +7016,12 @@
    0.694
   ]
  },
+ "https://www.bing.com/th?id=ONUT.2bJCJAG-UCJTUJ0bOim1Zg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -7102,12 +7232,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.C2u4ZmzYCienqFBlFBXSWg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C8ZWrZSnnpRz05U0ZkMw1Q&pid=News&w=974": {
   "w": 700,
   "h": 458,
@@ -7221,18 +7345,17 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.HM2NR1T9pi_Lz3XZ1xwLng&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.Lxr9fzc_hz-onP8DyB0OUw&pid=News&w=430": {
-  "w": 430,
-  "h": 430,
-  "target": 720,
-  "v": 3,
-  "blur": 0.338
  },
  "https://www.bing.com/th?id=ONUT.NftOrlMlp0dZymF9YFbJsw&pid=News&w=1200": {
   "w": 700,
@@ -7520,12 +7643,6 @@
  "https://www.bing.com/th?id=ONUT.hI3PraAxgs_rz0ZxAuYKSg&pid=News&w=1200": {
   "w": 700,
   "h": 366,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.hR4dLObA-pqz0P3bKAJcrg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7860,6 +7977,12 @@
    0.613,
    0.52
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.yq-p0wv1zOvF53VzTsIg4g&pid=News&w=640": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
   "w": 700,
