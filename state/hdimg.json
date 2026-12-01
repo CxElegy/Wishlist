@@ -946,6 +946,57 @@
    0.711
   ]
  },
+ "https://biz.chosun.com/resizer/v2/GBSWGNBSMQ4DCYJTGM4TGNBRMY.jpg?auth=7007120432daebb56b3bf9086e359cf5d93c29bc116ef775346bbbd1485226a9&width=572&height=300&smart=true": {
+  "w": 572,
+  "h": 300,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.649,
+  "local": "pics/2b2b8cda7fc906ba.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    6,
+    6,
+    5,
+    14,
+    19,
+    19,
+    17,
+    3,
+    3,
+    1,
+    1
+   ],
+   [
+    4,
+    4,
+    4,
+    11,
+    12,
+    13,
+    12,
+    13,
+    13,
+    6,
+    5,
+    4
+   ]
+  ],
+  "c": "#5b594b",
+  "k": null,
+  "p": [
+   0.277,
+   0.085,
+   0.733,
+   1.0
+  ]
+ },
  "https://businessupturn.com/uploads/media/1796037427474-vl4y6s-hyxmhxewsaaooif.webp": {
   "w": 1200,
   "h": 675,
@@ -1383,6 +1434,57 @@
   "target": 720,
   "v": 3
  },
+ "https://clan.akamai.steamstatic.com/images/46096005/0869741ed4b09887d824babb81f3afafec841f87.png": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.434,
+  "local": "pics/11306285e2b1de85.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    9,
+    9,
+    9,
+    7,
+    5,
+    9,
+    9,
+    10,
+    11,
+    11,
+    6
+   ],
+   [
+    3,
+    5,
+    11,
+    14,
+    11,
+    10,
+    12,
+    9,
+    5,
+    4,
+    7,
+    8
+   ]
+  ],
+  "c": "#556585",
+  "k": [
+   0.044,
+   0.225,
+   0.375,
+   0.588
+  ],
+  "p": null
+ },
  "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg": {
   "w": 1600,
   "h": 1132,
@@ -1425,6 +1527,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/harry-potter-temp.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 1280,
+  "v": 3
+ },
  "https://comicbookmovie.com/images/articles/banners/avengers-doomsday-doom-unmasked-teaser-may-confirm-a-major-character-death---spoilers-ab231229.jpg": {
   "w": 1575,
   "h": 844,
@@ -1437,16 +1545,16 @@
   "target": 1280,
   "v": 3
  },
+ "https://d.ibtimes.com.au/en/full/1897492/ab-project-lights-hongdae-streets-slick-neon-dance.jpg?w=1600&h=900&q=88&f=eb83a92bbba6969452dfbd97ef42695f": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://d2l930y2yx77uc.cloudfront.net/production/social_images/1897586ae9788fb50412384d003d4253edd197b2.png": {
   "w": 1280,
   "h": 670,
   "target": 720,
-  "v": 3
- },
- "https://d2l930y2yx77uc.cloudfront.net/production/social_images/3b01c3a00a5242c4837eefb001cf8a0a7311c8b3.png": {
-  "w": 1280,
-  "h": 670,
-  "target": 1280,
   "v": 3
  },
  "https://d2l930y2yx77uc.cloudfront.net/production/social_images/a431a28b8cb9d69c3f8bbe59c9a6b75e16e6f0c8.png": {
@@ -1505,6 +1613,12 @@
    0.483,
    0.485
   ]
+ },
+ "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
  },
  "https://dht7q8fif4gks.cloudfront.net/2026-11/Ryan%20Kanten_Oilers_JP_2026.JPG": {
   "w": 2000,
@@ -1752,9 +1866,27 @@
   "target": 1280,
   "v": 3
  },
+ "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/iKKNlGbuiwhggau.jpg": {
+  "w": 690,
+  "h": 320,
+  "target": 720,
+  "v": 3
+ },
  "https://i.abcnewsfe.com/a/77b6f167-999d-433a-9332-93938dc147c3/MANDO1-DISNEY-AB-260513_1778708196774_hpMain_16x9.jpg?w=1600": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://i.abcnewsfe.com/a/a8089307-a082-430f-9af2-ec6b9456b3ca/pedro-abc-ab-261130_1796092483782_hpMain_16x9.jpeg?w=1600": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/doomsday2.jpeg?fit=777%2C394&ssl=1": {
+  "w": 777,
+  "h": 394,
   "target": 720,
   "v": 3
  },
@@ -1953,6 +2085,12 @@
  "https://image.ajunews.com/content/image/2026/11/29/20261129222327867415.png": {
   "w": 640,
   "h": 355,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.ajunews.com/content/image/2026/12/01/20261201223613899920.jpg": {
+  "w": 640,
+  "h": 809,
   "target": 720,
   "v": 3
  },
@@ -2190,6 +2328,12 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/8ea2ff5b-409d-4b81-a6ef-e13432f2f159.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 1280,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/b807f838-4df7-42e1-a637-3310694b478b.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 1280,
@@ -5239,6 +5383,12 @@
   ],
   "p": null
  },
+ "https://newsone.com/wp-content/uploads/sites/22/2026/11/17960564883307.jpg": {
+  "w": 1024,
+  "h": 683,
+  "target": 720,
+  "v": 3
+ },
  "https://ni.yam.com/20261125/pinnews-138810-cJQBar-338a997475c34dd0.webp": {
   "w": 1200,
   "h": 774,
@@ -6001,6 +6151,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sm.ign.com/t/ign_nordic/news/r/rockstar-g/rockstar-games-confirms-gta-6-was-designed-with-future-updat_m4r8.1200.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://snowbrains.com/wp-content/uploads/2026/11/IMG_8114.jpeg": {
   "w": 1320,
   "h": 1093,
@@ -6149,6 +6305,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/charlie-cox-on-the-rooftops-as-daredevil.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-season-1-janet-mcteer-sorting-ceremony.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6185,6 +6347,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.colliderimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/avengers_-doomsday-poster.jpg": {
+  "w": 1350,
+  "h": 2000,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-30t184745-927.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6210,6 +6378,12 @@
   "v": 3
  },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-first-year-begins-harry-potter.jpeg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 1280,
@@ -6783,8 +6957,53 @@
  "https://www.bing.com/th?id=ONUT.98orNtuQQVhmPLYNJKDpBA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.499,
+  "local": "pics/14c3b7a0df2a373e.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    4,
+    4,
+    4,
+    6,
+    29,
+    30,
+    5,
+    4,
+    4,
+    5
+   ],
+   [
+    2,
+    13,
+    27,
+    23,
+    7,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4,
+    5
+   ]
+  ],
+  "c": "#364c6f",
+  "k": null,
+  "p": [
+   0.487,
+   0.06,
+   0.689,
+   0.558
+  ]
  },
  "https://www.bing.com/th?id=ONUT.AMkXmyoYFhmKgWYKxHNylw&pid=News&w=600": {
   "w": 600,
@@ -7033,7 +7252,7 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Q7lm7xIxbWFq3cBnZoklYA&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.Xaajh-1LncIn3A2LzYdCnQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
