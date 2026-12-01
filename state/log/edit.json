@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-11-29T17:39:55+00:00",
-"text": "2026-11-30 第 2 バッチを出刊：漫威电影（1 版面・4 本・残り 2 版面） · token 新規入力 1,484・キャッシュ読み 15.0万・出力 676",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 1.02,
-"mem_total": 16868675584,
-"mem_free": 15920128000,
-"disk_used": 10418692096,
-"disk_free": 63394406400,
-"disk_total": 73813098496,
-"peak": 425574400
-},
-"batch": 2,
-"boards": [
-"漫威电影"
-],
-"stories": 4,
-"left": 2,
-"edited": 6,
-"run": 1795973599.7140784,
-"tok": {
-"in": 3,
-"cw": 1481,
-"cr": 150464,
-"out": 676,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 152624
-},
-{
 "at": "2026-11-29T17:43:26+00:00",
 "text": "2026-11-30 第 3 バッチを出刊：哈利波特剧集（1 版面・3 本・残り 1 版面） · token 新規入力 3,071・キャッシュ読み 31.1万・出力 1,246",
 "level": "ok",
@@ -2084,5 +2052,51 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 765594
+},
+{
+"at": "2026-12-01T05:39:38+00:00",
+"text": "2026-12-01 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作 ほか 9（15 版面・35 本・今日の整理待ちは全部終わり） · token 新規入力 5.3万・キャッシュ読み 87.3万・出力 4,662",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.45,
+"mem_total": 16868573184,
+"mem_free": 15789961216,
+"disk_used": 10425757696,
+"disk_free": 63387340800,
+"disk_total": 73813098496,
+"peak": 603176960
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"MMORPG 新作",
+"Vaundy",
+"dota2",
+"gelato pique",
+"三星手机",
+"周杰伦",
+"星巴克马克杯",
+"滑雪",
+"漫威电影",
+"猫用品"
+],
+"stories": 35,
+"left": 0,
+"edited": 19,
+"run": null,
+"tok": {
+"in": 25,
+"cw": 52743,
+"cr": 872515,
+"out": 4662,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 929945
 }
 ]

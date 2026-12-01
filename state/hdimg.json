@@ -1292,12 +1292,6 @@
   "target": 720,
   "v": 3
  },
- "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?&fit=crop&enable=upscale&auto=webp": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://attach.mobile01.com/attach/202611/mobile01-52c62fdc80a3434e7ef3271dad37e656.jpg": {
   "w": 780,
   "h": 439,
@@ -1416,62 +1410,6 @@
    0.227,
    0.801,
    0.711
-  ]
- },
- "https://biz.chosun.com/resizer/v2/HEZTMZBTHE2DKMJWMY2GGMDGHE.png?auth=085a8ef0de00fe927bfb516bf7ae965cb1f329588229c29746185e7e4edab817&width=650&height=341&smart=true": {
-  "w": 650,
-  "h": 341,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.653,
-  "local": "pics/d134cfef0d30c16c.webp",
-  "out": [
-   1280,
-   672
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    4,
-    11,
-    5,
-    8,
-    22,
-    19,
-    3,
-    3,
-    3,
-    6,
-    8
-   ],
-   [
-    4,
-    3,
-    12,
-    22,
-    22,
-    16,
-    4,
-    3,
-    2,
-    4,
-    4,
-    3
-   ]
-  ],
-  "c": "#7c4d56",
-  "k": [
-   0.002,
-   0.008,
-   0.999,
-   0.143
-  ],
-  "p": [
-   0.16,
-   0.043,
-   0.88,
-   0.915
   ]
  },
  "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/8/ae/8aec6595-878e-589f-abff-f671a582b0d4/6aff53b48dd7e.image.jpg?crop=800%2C420%2C0%2C56": {
@@ -3758,6 +3696,12 @@
   "target": 720,
   "v": 3
  },
+ "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200.webp": {
+  "w": 1279,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://k.sinaimg.cn/n/sinakd20261130s/449/w876h373/20261130/324d-3331af2d3864259203d9a0d54405e759.jpg/w700d1q75cms.jpg": {
   "w": 700,
   "h": 298,
@@ -5984,6 +5928,62 @@
    0.532
   ],
   "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000030-cdj-000-1-view.jpg?exp=10800": {
+  "w": 640,
+  "h": 480,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.405,
+  "local": "pics/94fbe28cd6c50e35.webp",
+  "out": [
+   640,
+   480
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    5,
+    6,
+    7,
+    9,
+    13,
+    13,
+    11,
+    11,
+    6,
+    8,
+    8
+   ],
+   [
+    9,
+    7,
+    8,
+    10,
+    14,
+    13,
+    12,
+    12,
+    3,
+    3,
+    4,
+    4
+   ]
+  ],
+  "c": "#4a3f40",
+  "k": [
+   0.357,
+   0.106,
+   0.766,
+   0.648
+  ],
+  "p": [
+   0.174,
+   0.3,
+   0.953,
+   0.542
+  ]
  },
  "https://ni.yam.com/20261125/pinnews-138810-cJQBar-338a997475c34dd0.webp": {
   "w": 1200,
