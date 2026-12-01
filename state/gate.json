@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-01T16:45:26+00:00",
+ "checked": "2026-12-01T16:52:21+00:00",
  "fired": {
   "at": "2026-12-01T16:19:19+00:00",
   "results": {
@@ -100,52 +100,38 @@
     "sig": "71d749582320"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
     "dota2",
-    "lib:ブラッククローバー 第2期",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:宮崎駿",
-    "lib:広島旅行",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:藤井風",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
+    "lib:ONE PIECE",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:台風・天気",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収",
     "あつ森",
     "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-01T15:46:59+00:00",
+   "last_batch": "2026-12-01T16:33:31+00:00",
    "last_error": {
     "at": "2026-11-30T21:37:55+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 16,
+   "prog": 96,
    "prog_day": "2026-12-02",
-   "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "71d749582320",
+   "ripe": [],
+   "sig": "c2032cd5d3bc",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 182 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 64153,
+   "why": "整理待ちの記事 87 件（18 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -388,6 +374,14 @@
    "in": 411,
    "out": 68251,
    "runs": 16
+  },
+  "2026-12-02": {
+   "batches": 2,
+   "cr": 1446693,
+   "cw": 57188,
+   "in": 38,
+   "out": 6927,
+   "runs": 1
   }
  }
 }
