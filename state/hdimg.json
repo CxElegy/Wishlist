@@ -1794,12 +1794,6 @@
   "target": 1280,
   "v": 3
  },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/happy-circle-2027-sachi-tanaka-parada.jpg": {
-  "w": 991,
-  "h": 1400,
-  "target": 720,
-  "v": 3
- },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/marunuma-kogen-opening-flag-run-2026.jpg": {
   "w": 1280,
   "h": 720,
@@ -1939,12 +1933,6 @@
   "v": 3
  },
  "https://helios-i.mashable.com/imagery/articles/01dcdOgTHme7HFYnAgwR3A0/hero-image.fill.size_1200x675.v1795536118.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/06ZeTaqW8dY32w4dbTfi4Un/hero-image.fill.size_1200x675.v1623387453.png": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -7078,12 +7066,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.0_Bd6bsTRx53UFcLgdn9HA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.1F0608vILoITGPlmjBKtwA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7140,6 +7122,12 @@
    0.809,
    0.694
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.4SCI1eaX0pzLSvmjQLhMAQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.5iz696aKZqxhTZVfa2Iohw&pid=News&w=1200": {
   "w": 700,
@@ -7470,9 +7458,21 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.DXe0mcQbrmJd79a_Uat9VQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.EEa1b-uGlRc0Tq8Gb6V0MQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HZCwFRKLIvCkFJfN-ysm3A&pid=News&w=1200": {
+  "w": 700,
+  "h": 700,
   "target": 720,
   "v": 3
  },
@@ -7541,12 +7541,6 @@
   "c": "#3d4b51",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.V4T8XXMKp6Fsh0yUd6VdDg&pid=News&w=560": {
-  "w": 560,
-  "h": 315,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Xaajh-1LncIn3A2LzYdCnQ&pid=News&w=1200": {
   "w": 700,
