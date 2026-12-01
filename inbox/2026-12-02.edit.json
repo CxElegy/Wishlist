@@ -238,7 +238,7 @@
   "漫威电影": 46,
   "绝区零": 10,
   "周杰伦": 8,
-  "三星手机": 10,
+  "三星手机": 13,
   "dota2": 6,
   "The Mandalorian": 7,
   "ILLIT": 2,
@@ -248,7 +248,8 @@
   "Astrae Oratio": 1,
   "FROM": 1,
   "Vaundy": 1,
-  "滑雪": 5
+  "滑雪": 5,
+  "ぐでたま": 1
  },
  "周杰伦": [
   {
@@ -329,6 +330,33 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra shown off on video — and it looks a lot like the iPhone 18 Pro Max",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra battery: Samsung tested 7,000mAh prototype",
+   "highlight": "7,000mAh",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "Galaxy S27 camera leaks point to a bold redesign, 16MP selfies, and pro-grade video tricks",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -500,6 +528,17 @@
     "label": "試合",
     "place": "北京"
    }
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「これならコンプリートできる」と『ぐでたま』ファンも歓喜、47都道府県の地域限定ぐでたまのステッカーが発売",
+   "highlight": "47都道府県の地域限定ぐでたまのステッカー",
+   "blurb": "47都道府県それぞれの地域限定ぐでたまステッカーが発売され、コンプリートしやすいとファンが喜んでいる。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }

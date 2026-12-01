@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "7b609f5828a2",
+ "edit_sig": "4484ee1cc22e",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -420,29 +420,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 11,
-     "source": "Tom's Guide",
-     "title": "Samsung Galaxy S27 Ultra shown off on video — and it looks a lot like the iPhone 18 Pro Max",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ19CNkZsMnNiZWlVRERuc3JQeXNnNzNuQUJhTGpHT0JUY3BHQ0hoTDBzYVVtbnpuTDd4bDdGemNkTTRVNDItanJiVmVpbmt2N2lTbFhjeFR2VEtxeWdGTjBsV2xBVG9kY21sM1NlSEF2QlBDWDdUOUlMNGpWR2ltdDJoR01TUHp4b1A0VHc3ZVRDd2xSb0dHVzZLbGpfVFBUNlN4X200elloNGRMLXcxSDNzdGI0Y2xueXVDaGRJcG1mX2VBQ0I5elZWaU8taDlrUXR1akdn?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 12,
-     "source": "Tbreak UAE",
-     "title": "Galaxy S27 Ultra battery: Samsung tested 7,000mAh prototype",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Hbm5NTkUzbUNtVmt0c0VsUnlxMXlDVDgzWmZiMW9UalN2all5OTFDSGthNUd3bWlMSjhTOEYwbWtFeW9aYTVBek8xbEhjQ3FiT29VelFTTnBUNWg2ZU4xSWlqWUdjQklZ?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 13,
-     "source": "SamMobile",
-     "title": "Galaxy S27 camera leaks point to a bold redesign, 16MP selfies, and pro-grade video tricks",
-     "url": "https://www.sammobile.com/news/samsung-galaxy-s27-cameras-rumor-roundup/"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -484,6 +461,37 @@
      "image_via": "og:image",
      "url": "https://www.notebookcheck-cn.com/Samsung-Galaxy-S27.1464485.0.html",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Samsung Galaxy S27 Ultra shown off on video — and it looks a lot like the iPhone 18 Pro Max",
+     "highlight": "",
+     "image": "https://s.yimg.com/lo/mysterio/api/cae3cbd29e4046d19e570a9690d33271c3410d9820c1198132289cffc375492f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_guide_826%2F6aff5aeb92028ad0060c174f42e680ed.jpg",
+     "image_via": "转载 tech.yahoo.com",
+     "url": "https://www.tomsguide.com/audio/airpods/samsung-galaxy-s27-ultra-shown-off-on-video-and-it-looks-a-heck-of-a-lot-like-the-iphone-18-pro-max",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Galaxy S27 Ultra battery: Samsung tested 7,000mAh prototype",
+     "highlight": "7,000mAh",
+     "image": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/08/s26u_official-1.jpg?fit=1154%2C769&ssl=1",
+     "image_via": "og:image",
+     "url": "https://tbreak.com/galaxy-s27-ultra-7000mah-battery-leak/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Galaxy S27 camera leaks point to a bold redesign, 16MP selfies, and pro-grade video tricks",
+     "highlight": "",
+     "image": null,
+     "source": "SamMobile",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.sammobile.com&sz=128",
+     "url": "https://www.sammobile.com/news/samsung-galaxy-s27-cameras-rumor-roundup/",
+     "weight": "normal"
     }
    ],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
@@ -505,14 +513,14 @@
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "47都道府県それぞれの地域限定ぐでたまステッカーが発売され、コンプリートしやすいとファンが喜んでいる。",
      "date": "2026-11-26",
      "headline": "「これならコンプリートできる」と『ぐでたま』ファンも歓喜、47都道府県の地域限定ぐでたまのステッカーが発売",
-     "highlight": "",
+     "highlight": "47都道府県の地域限定ぐでたまのステッカー",
      "image": "https://news.walkerplus.com/article/1005677/10040979_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/1005677/",
-     "weight": "hero"
+     "weight": "lead"
     }
    ],
    "subtitle": "Gudetama",
