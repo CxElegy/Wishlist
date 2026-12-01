@@ -347,57 +347,6 @@
   "dead": true,
   "day": "2026-12-01"
  },
- "http://wx2.sinaimg.cn/middle/002mNrIZgy1ijk725b2qcj60u00ly0xr02.jpg": {
-  "w": 1080,
-  "h": 790,
-  "target": 720,
-  "v": 3,
-  "local": "pics/9d51c6563bf77e92.webp",
-  "out": [
-   1080,
-   790
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    4,
-    5,
-    8,
-    9,
-    8,
-    8,
-    8,
-    13,
-    13,
-    11,
-    8,
-    4
-   ],
-   [
-    8,
-    9,
-    11,
-    10,
-    6,
-    6,
-    6,
-    9,
-    10,
-    6,
-    15,
-    5
-   ]
-  ],
-  "c": "#4e5d7f",
-  "k": [
-   0.655,
-   0.535,
-   0.956,
-   0.798
-  ],
-  "p": null
- },
  "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg": {
   "w": 1080,
   "h": 1440,
@@ -902,62 +851,6 @@
    0.37
   ],
   "p": null
- },
- "http://wx4.sinaimg.cn/middle/006ZneWLly1ijklwdgtbej32160uxhdt.jpg": {
-  "w": 2000,
-  "h": 845,
-  "target": 720,
-  "v": 3,
-  "local": "pics/80e26a2ff94ec926.webp",
-  "out": [
-   1280,
-   541
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    10,
-    9,
-    9,
-    12,
-    6,
-    10,
-    10,
-    10,
-    7,
-    10,
-    3
-   ],
-   [
-    5,
-    7,
-    7,
-    11,
-    14,
-    13,
-    12,
-    9,
-    9,
-    7,
-    1,
-    5
-   ]
-  ],
-  "c": "#2d2c2e",
-  "k": [
-   0.038,
-   0.051,
-   0.995,
-   0.983
-  ],
-  "p": [
-   0.048,
-   0.314,
-   0.092,
-   0.454
-  ]
  },
  "http://wx4.sinaimg.cn/middle/008tBTpAgy1ijdbs18snfj31ba0zg4pu.jpg": {
   "w": 1702,
@@ -2236,6 +2129,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/n0tail-spoke-best-players-pro-scene-25540.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://helios-i.mashable.com/imagery/articles/00dDrbqFpo0mbX0aD80wXT6/hero-image.fill.size_1200x675.v1681316975.jpg": {
   "w": 1200,
   "h": 675,
@@ -3480,12 +3379,6 @@
   "v": 3,
   "blur": 0.414
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/newscn/m_newscn-J000034_20261201_CBMFN0.jpg": {
-  "w": 360,
-  "h": 640,
-  "target": 720,
-  "v": 3
- },
  "https://img.toy-people.com/member/179561542855_1200.png": {
   "w": 1200,
   "h": 630,
@@ -3668,9 +3561,9 @@
   "target": 720,
   "v": 3
  },
- "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200-1023x576.webp": {
-  "w": 1023,
-  "h": 576,
+ "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200.webp": {
+  "w": 1279,
+  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -3794,12 +3687,6 @@
   "w": 1000,
   "h": 667,
   "target": 1280,
-  "v": 3
- },
- "https://media.townhall.com/cdn/hodl/2023/345/476c509e-a930-4336-a185-2702c4c58a86-1200x630.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://media.trilltrill.jp/articles/5197751/featured-image.67644a28809fe041d4f12e64da30f60b?w=1200": {
@@ -5958,6 +5845,12 @@
    0.542
   ]
  },
+ "https://newsone.com/wp-content/uploads/sites/22/2026/11/17960564883307.jpg": {
+  "w": 1024,
+  "h": 683,
+  "target": 720,
+  "v": 3
+ },
  "https://ni.yam.com/20261125/pinnews-138810-cJQBar-338a997475c34dd0.webp": {
   "w": 1200,
   "h": 774,
@@ -7770,6 +7663,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.V4T8XXMKp6Fsh0yUd6VdDg&pid=News&w=560": {
+  "w": 560,
+  "h": 315,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.XjCfDZEZAmMcbkQrHGIWDA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7832,6 +7731,12 @@
  "https://www.bing.com/th?id=ONUT.Z69zFYxxEHpPjgo4yiUpQg&pid=News&w=900": {
   "w": 525,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.cIA8aLRIeg5Z6D0PjEQ_8A&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8120,6 +8025,12 @@
    0.9,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.oJFYbb-T1F_zSROt9_v9Sw&pid=News&w=1200": {
+  "w": 700,
+  "h": 367,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
@@ -8706,6 +8617,12 @@
  "https://www.naijaandroidarena.com/wp-content/uploads/2026/11/Samsung-Galaxy-S27-Pro-certification.jpeg": {
   "w": 997,
   "h": 642,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Zenless-Zone-Zero-update34.jpg": {
+  "w": 1200,
+  "h": 900,
   "target": 720,
   "v": 3
  },
