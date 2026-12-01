@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-01T05:23:26+00:00",
+ "checked": "2026-12-01T06:30:12+00:00",
  "fired": {
   "at": "2026-12-01T05:23:26+00:00",
   "results": {
@@ -98,70 +98,56 @@
    },
    "items": [
     "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "lib:F1",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
+    "lib:iPhone",
+    "lib:羽生善治",
+    "lib:転生したら剣でした 第2期",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-01T04:29:19+00:00",
+   "last_batch": "2026-12-01T05:39:38+00:00",
    "last_error": {
     "at": "2026-11-30T21:37:55+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 369,
+   "prog": 436,
    "prog_day": "2026-12-01",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影"
+    "ぐでたま",
+    "チェーンソーマン"
    ],
-   "sig": "cc4f6bab9dc8",
+   "sig": "47b6b654c1e8",
    "token_cap": 1000000,
-   "tokens_today": 433251,
-   "why": "整理待ちの記事 122 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 546157,
+   "why": "整理待ちの記事 47 件（10 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "The Mandalorian",
-    "Astrae Oratio",
-    "绝区零",
-    "周杰伦"
-   ],
-   "need": true,
-   "sig": "ddaf3ff527d1",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
-    "ぐでたま"
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -374,12 +360,12 @@
    "runs": 15
   },
   "2026-12-01": {
-   "batches": 17,
-   "cr": 7137921,
-   "cw": 397612,
-   "in": 202,
-   "out": 35437,
-   "runs": 8
+   "batches": 19,
+   "cr": 8720554,
+   "cw": 501925,
+   "in": 248,
+   "out": 43984,
+   "runs": 10
   }
  }
 }
