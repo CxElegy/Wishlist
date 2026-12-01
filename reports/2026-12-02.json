@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "2cb78cffc0ca",
+ "edit_sig": "1260b1d8849e",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -115,17 +115,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "11月下旬から順次営業が始まった関東のスキー場を、営業期間・リフト料金・アクセスとともに紹介。",
      "date": "2026-11-30",
-     "n": 1,
-     "source": "note",
-     "title": "関東のスキー場2026-2027おすすめ6選｜ハンターマウンテン・たんばら・川場など営業期間とリフト料金、行き方と近くの宿を紹介",
-     "url": "https://note.com/monoclo/n/n414e84339bb8"
+     "headline": "関東のスキー場2026-2027おすすめ6選｜ハンターマウンテン・たんばら・川場など",
+     "highlight": "2026-2027",
+     "image": "https://assets.st-note.com/production/uploads/images/342621264/rectangle_large_type_2_7f5328e688bd24e9fec097a1898bd097.png?fit=bounds&quality=85&width=1280",
+     "image_via": "og:image",
+     "url": "https://note.com/monoclo/n/n414e84339bb8",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -215,17 +217,20 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Creators explain why the series is heading toward its planned endgame rather than a Season 6.",
      "date": "2026-12-01",
-     "n": 1,
+     "headline": "Why Isn’t ‘From’ Getting a Season 6? Creators Explain the Show’s ‘Endgame’",
+     "highlight": "Season 6",
+     "image": null,
      "source": "IMDb",
-     "title": "Why Isn’t ‘From’ Getting a Season 6? Creators Explain the Show’s ‘Endgame’",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1tM0hTUWNNTkM2RVotUVFZZGJLeU5EOWJpeG0zSVRVVUdhazhzZktQcnBtWkhfaTNMYXE3OXMxQU1Fdk5rMTZMZGE2UVQwUQ?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+     "url": "https://www.imdb.com/news/ni66092420/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
@@ -275,7 +280,7 @@
      "date": "2026-12-01",
      "headline": "Did Peacock remove the Harry Potter movies? Where to watch the beloved films",
      "highlight": "",
-     "image": "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=680&h=356&crop=1",
+     "image": "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200",
      "image_via": "og:image",
      "url": "https://decider.com/2026/12/01/harry-potter-movies-removed-peacock-where-to-watch-harry-potter-hbo/",
      "weight": "normal"
@@ -524,14 +529,14 @@
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "オリコンのストリーミング上位動向で、Vaundy「しわあわせ」が最高2位を記録。",
      "date": "2026-12-01",
-     "headline": "【写真・画像】【オリコン】原因は自分にある。「ラブリーズン」2週連続1位 Vaundy「しわあわせ」最高2位、M!LK新曲初登場4位【ストリーミング上位動向】 | | オリコンニュース",
-     "highlight": "",
+     "headline": "【オリコン】Vaundy「しわあわせ」ストリーミング最高2位、「ラブリーズン」2週連続1位",
+     "highlight": "最高2位",
      "image": "https://saga.ismcdn.jp/mwimgs/f/7/1200m/img_f7f9a82773946173d559569a56474db779120.jpg",
      "image_via": "og:image",
      "url": "https://www.saga-s.co.jp/articles/gallery/1823163?ph=1",
-     "weight": "hero"
+     "weight": "lead"
     }
    ],
    "subtitle": "演唱会",

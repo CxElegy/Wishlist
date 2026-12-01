@@ -242,7 +242,10 @@
   "MMORPG 新作": 2,
   "あつ森": 2,
   "猫用品": 2,
-  "Astrae Oratio": 1
+  "Astrae Oratio": 1,
+  "FROM": 1,
+  "Vaundy": 1,
+  "滑雪": 1
  },
  "周杰伦": [
   {
@@ -410,5 +413,38 @@
    ]
   }
  ],
- "Astrae Oratio": []
+ "Astrae Oratio": [],
+ "FROM": [
+  {
+   "headline": "Why Isn’t ‘From’ Getting a Season 6? Creators Explain the Show’s ‘Endgame’",
+   "highlight": "Season 6",
+   "blurb": "Creators explain why the series is heading toward its planned endgame rather than a Season 6.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "【オリコン】Vaundy「しわあわせ」ストリーミング最高2位、「ラブリーズン」2週連続1位",
+   "highlight": "最高2位",
+   "blurb": "オリコンのストリーミング上位動向で、Vaundy「しわあわせ」が最高2位を記録。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "関東のスキー場2026-2027おすすめ6選｜ハンターマウンテン・たんばら・川場など",
+   "highlight": "2026-2027",
+   "blurb": "11月下旬から順次営業が始まった関東のスキー場を、営業期間・リフト料金・アクセスとともに紹介。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
