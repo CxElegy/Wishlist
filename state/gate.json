@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-01T09:33:49+00:00",
+ "changed": true,
+ "checked": "2026-12-01T10:17:58+00:00",
  "fired": {
   "at": "2026-12-01T09:33:49+00:00",
   "results": {
@@ -97,31 +97,28 @@
     "sig": "f53c534c7f64"
    },
    "items": [
-    "The Mandalorian",
     "lib:ガンプラ",
     "lib:キャンプ",
     "lib:コーヒー",
     "lib:ラーメン",
-    "lib:京都",
     "lib:東京ディズニーリゾート",
     "lib:無印良品",
-    "lib:筋トレ"
+    "lib:筋トレ",
+    "lib:観葉植物"
    ],
-   "last_batch": "2026-12-01T08:50:35+00:00",
+   "last_batch": "2026-12-01T09:41:37+00:00",
    "last_error": {
     "at": "2026-11-30T21:37:55+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 519,
+   "prog": 521,
    "prog_day": "2026-12-01",
-   "ripe": [
-    "The Mandalorian"
-   ],
-   "sig": "f53c534c7f64",
+   "ripe": [],
+   "sig": "efa1a9b4f28b",
    "token_cap": 1000000,
-   "tokens_today": 662590,
-   "why": "整理待ちの記事 98 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 709567,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -358,12 +355,12 @@
    "runs": 15
   },
   "2026-12-01": {
-   "batches": 23,
-   "cr": 10501298,
-   "cw": 609940,
-   "in": 298,
-   "out": 52352,
-   "runs": 12
+   "batches": 24,
+   "cr": 11606685,
+   "cw": 653831,
+   "in": 333,
+   "out": 55403,
+   "runs": 13
   }
  }
 }
