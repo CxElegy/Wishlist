@@ -3764,6 +3764,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.wwdjapan.com/wp-content/uploads/2026/12/01110104/OG-1.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://mediadogs.jp/wp-content/uploads/2026/11/eyecatch-393.webp": {
   "w": 1200,
   "h": 675,
@@ -7267,6 +7273,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.absolutegeeks.com/wp-content/uploads/2026/12/starfighter.jpg.webp": {
+  "w": 1000,
+  "h": 667,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-camera-closeup-scaled.jpg": {
   "w": 2560,
   "h": 1440,
@@ -7802,6 +7814,52 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.536,
+  "local": "pics/974d8beab752428e.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    4,
+    9,
+    21,
+    9,
+    17,
+    3,
+    5,
+    5,
+    8,
+    8
+   ],
+   [
+    2,
+    3,
+    3,
+    12,
+    10,
+    11,
+    12,
+    10,
+    9,
+    9,
+    9,
+    10
+   ]
+  ],
+  "c": "#938e61",
+  "k": null,
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.cIA8aLRIeg5Z6D0PjEQ_8A&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8093,12 +8151,6 @@
    0.9,
    1.0
   ]
- },
- "https://www.bing.com/th?id=ONUT.oJFYbb-T1F_zSROt9_v9Sw&pid=News&w=1200": {
-  "w": 700,
-  "h": 367,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,

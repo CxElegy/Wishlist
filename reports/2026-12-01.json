@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "edit_sig": "01a48f479d4a",
+ "edit_sig": "d66cb99ea1e8",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -433,9 +433,8 @@
      "date": "2026-12-01",
      "headline": "I just tested a phone with the same chip that should power Samsung Galaxy S27 — and the results are disappointing",
      "highlight": "",
-     "image": null,
-     "source": "Tom's Guide",
-     "source_icon": "https://www.google.com/s2/favicons?domain=www.tomsguide.com&sz=128",
+     "image": "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200",
+     "image_via": "转载 www.msn.com（Bing 缩略图）",
      "url": "https://www.tomsguide.com/phones/android-phones/i-just-tested-a-phone-with-the-same-chip-that-should-power-samsung-galaxy-s27-and-the-results-are-disappointing",
      "weight": "normal"
     }
@@ -571,22 +570,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 5,
-     "source": "Absolute Geeks",
-     "title": "Ryan Gosling’s Star Wars debut looks a lot like The Mandalorian",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUNkZ2RGLVQxTWQ4Q1AzRTEyOXpaMk92Z0psTUxtakZyQWVFczdWeXV4VmJwWVBpQTFJZDdqSVN6U0YyRXM4aTE2ZUdRR3BSbkJNcHZpQVJTTkxSOFgyWDl3MDJ4Rmw1ZmRrd3I4OC1vTE9BVlBPczRtUXd4eDQ4QUFzb3J1a1djQ3ZkWjlrREw1Z0M3QjBfVEhSNTN6RG8?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 6,
-     "source": "WWDJAPAN",
-     "title": "「ウィンダンシー」×「スター・ウォーズ／マンダロリアン・アンド・グローグー」 INI西洸人とのコラボブランケットも",
-     "url": "https://www.wwdjapan.com/articles/2565202"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -607,6 +590,26 @@
      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iyEok.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/en-us/news/other/peter-ramsey-added-to-the-mandalorian-directing-team/vi-AA2iznyU",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "「ウィンダンシー」×「スター・ウォーズ／マンダロリアン・アンド・グローグー」 INI西洸人とのコラボブランケットも",
+     "highlight": "",
+     "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/01110104/OG-1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.wwdjapan.com/articles/2565202",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Ryan Gosling’s Star Wars debut looks a lot like The Mandalorian",
+     "highlight": "",
+     "image": "https://www.absolutegeeks.com/wp-content/uploads/2026/12/starfighter.jpg.webp",
+     "image_via": "og:image",
+     "url": "https://www.absolutegeeks.com/tv-2/ryan-goslings-star-wars-debut-looks-a-lot-like-the-mandalorian/",
      "weight": "normal"
     }
    ],
