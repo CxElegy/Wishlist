@@ -223,7 +223,8 @@
     2,
     3,
     4,
-    5
+    5,
+    11
    ],
    "image": "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp"
   }
@@ -327,7 +328,7 @@
   "GTA 6": 104,
   "漫威电影": 86,
   "三星手机": 38,
-  "dota2": 9,
+  "dota2": 11,
   "哈利波特剧集": 12,
   "滑雪": 6,
   "FROM": 1,
@@ -335,9 +336,9 @@
   "星巴克马克杯": 1,
   "周杰伦": 12,
   "绝区零": 11,
-  "ILLIT": 6,
-  "The Mandalorian": 3,
-  "A2O LITE": 1,
+  "ILLIT": 8,
+  "The Mandalorian": 4,
+  "A2O LITE": 2,
   "チェーンソーマン": 1,
   "猫用品": 3,
   "gelato pique": 2,
@@ -499,6 +500,16 @@
     6
    ],
    "image": "https://woman-asset.tvbs.com.tw/images/2026/11/20261127171826-oMS3pweq.webp"
+  },
+  {
+   "headline": "ILLIT debuts \"You're Under Arrest\" on Japanese TV as song ranks No. 8",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8
+   ]
   }
  ],
  "The Mandalorian": [
@@ -508,7 +519,8 @@
    "blurb": "MovieWeb reports Star Wars has officially replaced The Mandalorian & Grogu six months after its big-screen comeback fell short.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    4
    ],
    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-30t184745-927.jpg?w=1600&h=900&fit=crop"
   },
@@ -522,7 +534,17 @@
    ]
   }
  ],
- "A2O LITE": [],
+ "A2O LITE": [
+  {
+   "headline": "김숙, 춤 왜 잘추는 건데…A2O LITE 댄스 챌린지 합류",
+   "highlight": "A2O LITE 댄스 챌린지",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
  "チェーンソーマン": [
   {
    "headline": "Anime Gifts: Chainsaw Man, The Apothecary Diaries & More Exclusives at Crunchyroll Store",

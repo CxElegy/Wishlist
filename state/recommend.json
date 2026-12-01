@@ -1,6 +1,5 @@
 {
  "image_misses": {
-  "http://www.atstar1.com/news/articleView.html?idxno=6041340": "2026-12-01",
   "https://blog.reelgood.com/how-to-watch-from-for-free": "2026-12-01",
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": "2026-12-01",
   "https://news.nicovideo.jp/watch/nw20037988?news_ref=20_20": "2026-12-01",
@@ -12,7 +11,6 @@
   "https://zeekmagazine.com/archives/267252": "2026-12-01"
  },
  "images": {
-  "http://www.atstar1.com/news/articleView.html?idxno=6041340": null,
   "https://blog.reelgood.com/how-to-watch-from-for-free": null,
   "https://chibimegane.jp/galaxy-s26-cashback/": "https://chibimegane.jp/wp-content/uploads/2026/02/galaxys26cashback.jpg",
   "https://dengekionline.com/article/202611/95172": "https://cimg.kgl-systems.io/camion/files/95172/ogp_mOso.jpg?x=1280",
@@ -80,6 +78,7 @@
   "https://www.sanyonews.jp/article/1985192?kw=%E7%A6%8F%E7%A5%81": "https://static.sanyonews.jp/image/article/size1/f/3/2/6/f326269d8ddcb4c98d77b3cdb2ef639f_1.jpg",
   "https://www.sanyonews.jp/article/1998024?kw=%E7%A6%8F%E7%A5%89": "https://static.sanyonews.jp/image/article/size1/c/2/1/a/c21a835c4583b1e77eac1f78e65ddc45_1.jpg",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
+  "https://www.sina.cn/news/detail/5369883420263143.html": "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg",
   "https://www.sina.cn/news/detail/5369953457800784.html": "http://wx2.sinaimg.cn/middle/006aPT79gy1ijgzpkkq3vj316q1kw111.jpg",
   "https://www.sina.cn/news/detail/5371086734625496.html": "http://wx4.sinaimg.cn/middle/006ZneWLly1ijklwdgtbej32160uxhdt.jpg",
   "https://www.sportsdunia.com/gaming/honkai-nexus-anima-closed-beta-download": "https://sdprodstorage.blob.core.windows.net/sd-cms-prod/cms-post/Honkai%20Nexus%20Anima%20CBT-1795555183364.webp",
@@ -1343,27 +1342,6 @@
   },
   {
    "batch": 4,
-   "because": "A2O LITE",
-   "date": "2026-11-30",
-   "hits": [],
-   "image": null,
-   "kind": "board",
-   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
-   "score": 6,
-   "source": "앳스타일",
-   "taste": [
-    [
-     "作品:A2O LITE",
-     2
-    ]
-   ],
-   "title": "김숙, 춤 왜 잘추는 건데…A2O LITE 댄스 챌린지 합류",
-   "url": "http://www.atstar1.com/news/articleView.html?idxno=6041340",
-   "words": [],
-   "work": "A2O LITE"
-  },
-  {
-   "batch": 4,
    "because": "漫威电影",
    "date": "2026-11-30",
    "hits": [],
@@ -1405,7 +1383,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "The Mandalorian",
    "date": "2026-11-30",
    "hits": [],
@@ -1485,6 +1463,27 @@
    ],
    "title": "📸A2O LITE 泡泡更新九人新图",
    "url": "https://www.sina.cn/news/detail/5369953457800784.html",
+   "words": [],
+   "work": "A2O LITE"
+  },
+  {
+   "batch": 5,
+   "because": "A2O LITE",
+   "date": "2026-11-27",
+   "hits": [],
+   "image": "http://wx2.sinaimg.cn/middle/005tlYValy1ijgroobgcej30u0140gsu.jpg",
+   "kind": "board",
+   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
+   "score": 6,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:A2O LITE",
+     2
+    ]
+   ],
+   "title": "A2O LITE更新Blooming Talk美照🌹九明珠闪闪发光的美貌呀✨#A2O_LITE[超话]# ​",
+   "url": "https://www.sina.cn/news/detail/5369883420263143.html",
    "words": [],
    "work": "A2O LITE"
   },
@@ -2023,11 +2022,11 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ],
   [

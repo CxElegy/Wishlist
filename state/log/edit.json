@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-11-29T16:52:49+00:00",
-"text": "2026-11-30 第 7 バッチを出刊：绝区零（1 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 657・キャッシュ読み 8.5万・出力 365",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.37,
-"mem_total": 16868675584,
-"mem_free": 15958548480,
-"disk_used": 10441687040,
-"disk_free": 63371411456,
-"disk_total": 73813098496,
-"peak": 407248896
-},
-"batch": 7,
-"boards": [
-"绝区零"
-],
-"stories": 0,
-"left": 0,
-"edited": 6,
-"run": 1795969911.7285404,
-"tok": {
-"in": 2,
-"cw": 655,
-"cr": 84597,
-"out": 365,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 85619,
-"secs": 1258,
-"run_tok": {
-"in": 49,
-"cw": 56105,
-"cr": 1861599,
-"out": 6892,
-"calls": 25,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-29T17:37:29+00:00",
 "text": "2026-11-30 第 1 バッチを出刊：GTA 6（1 版面・4 本・残り 3 版面） · token 新規入力 4.6万・キャッシュ読み 42.8万・出力 1,836",
 "level": "ok",
@@ -2067,6 +2026,50 @@
 "cr": 1319461,
 "out": 6702,
 "calls": 18,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-01T04:29:19+00:00",
+"text": "2026-12-01 第 1 バッチを出刊：A2O LITE、ILLIT、The Mandalorian、dota2（4 版面・6 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 49.1万・出力 2,380",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.49,
+"mem_total": 16868573184,
+"mem_free": 15749939200,
+"disk_used": 10415927296,
+"disk_free": 63397171200,
+"disk_total": 73813098496,
+"peak": 668467200
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"ILLIT",
+"The Mandalorian",
+"dota2"
+],
+"stories": 6,
+"left": 0,
+"edited": 19,
+"run": 1796098984.1623476,
+"tok": {
+"in": 16,
+"cw": 43196,
+"cr": 491056,
+"out": 2380,
+"calls": 8,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 536648,
+"secs": 376,
+"run_tok": {
+"in": 16,
+"cw": 43196,
+"cr": 491056,
+"out": 2380,
+"calls": 8,
 "model": "claude-sonnet-5-5"
 }
 }
