@@ -28,7 +28,11 @@
     36,
     65,
     62,
-    64
+    64,
+    69,
+    75,
+    80,
+    68
    ]
   },
   {
@@ -221,7 +225,8 @@
    "refs": [
     4,
     6,
-    9
+    9,
+    10
    ],
    "image": "https://www.bing.com/th?id=ONUT.wqkKEWOUclG42Isq0sls8A&pid=News&w=1200"
   },
@@ -240,8 +245,13 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
-   ]
+    2,
+    11
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
   },
   {
    "headline": "25 Days of Hogwarts to Count Down to Harry Potter Series",
@@ -250,6 +260,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "J.K. Rowling praises HBO’s new Harry Potter series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
    ]
   }
  ],
@@ -283,11 +302,11 @@
   }
  ],
  "_covered": {
-  "GTA 6": 66,
+  "GTA 6": 82,
   "漫威电影": 66,
   "三星手机": 30,
   "dota2": 9,
-  "哈利波特剧集": 9,
+  "哈利波特剧集": 12,
   "滑雪": 3,
   "FROM": 1,
   "MMORPG 新作": 1,
@@ -298,7 +317,9 @@
   "The Mandalorian": 3,
   "A2O LITE": 1,
   "チェーンソーマン": 1,
-  "猫用品": 3
+  "猫用品": 3,
+  "gelato pique": 2,
+  "あつ森": 1
  },
  "FROM": [],
  "MMORPG 新作": [],
@@ -431,6 +452,39 @@
    "refs": [
     1
    ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "【韓ペンオリジナルレポ】～ 『GELATO PIQUE CHRISTMAS GIFT MARKET 2026』 ～ 11月14日(土)オープン初日に gelato pique Holiday Museの志尊淳がセレモニーに登場！",
+   "highlight": "志尊淳がセレモニーに登場",
+   "blurb": "『GELATO PIQUE CHRISTMAS GIFT MARKET 2026』が11月14日にオープンし、初日のセレモニーに志尊淳さんが登場した。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://kanpen.asia/wp-content/uploads/2026/11/199A0067.jpg"
+  },
+  {
+   "headline": "生成AIのルームウェア調査かわいいはgelato pique寝汗はGUNZE首位",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトを買いそろえるチャンス！最大26％OFFで話題のタイトルがめちゃくちゃ安い！【Amazonセール】",
+   "highlight": "最大26％OFF",
+   "blurb": "Amazonセールで『あつまれ どうぶつの森』など Nintendo Switch ソフトが最大26％OFF。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/1068055/10648730_615.jpg"
   }
  ]
 }
