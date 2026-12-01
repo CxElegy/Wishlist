@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "edit_sig": "06ae47f29291",
+ "edit_sig": "e5ddf1c5b0fa",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -71,8 +71,8 @@
      "date": "2026-11-30",
      "headline": "GTA VI soundtrack becomes highest-performing video game soundtrack of all time: Billboard",
      "highlight": "",
-     "image": "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200.webp",
-     "image_via": "og:image（其它来源）",
+     "image": "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200-1023x576.webp",
+     "image_via": "正文图（其它来源）（4 枚から）",
      "url": "https://www.cbc.ca/news/entertainment/gta-vi-album-soundtrack-billboard-chart-9.7442229",
      "weight": "normal"
     },
@@ -475,17 +475,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "ウォーカープラスが、サンリオキャラ「ぐでたま」のクレープの新メニューを紹介。",
      "date": "2026-11-30",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像2 / 3＞サンリオキャラ「ぐでたま」のクレープに新メニュー",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeWZOS1BvaVdGUkhQUF80SkhQbm1JMTZCX0h4NW1meGEyNEhvSzNETFlheEFOWVlaR09jRktOaGFqajFKYmsyU1Ezbnp5NnlvajAxT2dBa216UDRYZmZwaEIzazVIMzJw?oc=5"
+     "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
+     "highlight": "新メニュー",
+     "image": "https://news.walkerplus.com/article/49501/266318_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/article/49501/image266318.html",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",

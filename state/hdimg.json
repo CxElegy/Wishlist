@@ -1855,9 +1855,27 @@
   "target": 1280,
   "v": 3
  },
+ "https://chibimegane.jp/wp-content/uploads/2026/03/galaxys26.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cimg.cnyes.cool/prod/news/6671592/o/1b58d1aa6c803a12201c2146099222f7.jpg": {
+  "w": 1500,
+  "h": 843,
+  "target": 1280,
+  "v": 3
+ },
  "https://cimg.kgl-systems.io/camion/files/95172/ogp_mOso.jpg?x=1280": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg": {
+  "w": 1600,
+  "h": 1132,
   "target": 720,
   "v": 3
  },
@@ -1994,6 +2012,12 @@
   "w": 2000,
   "h": 1334,
   "target": 1280,
+  "v": 3
+ },
+ "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/F5E7D199157AE51D5B346D84479E1C25391958C89DBD0239CAE5A573371F74FB/scale?format=webp&width=1200": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/blackcomb-open-day.jpg": {
@@ -2223,12 +2247,6 @@
   "h": 675,
   "target": 720,
   "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/02THNY75hx3iavt8X3aAnQq/hero-image.fill.size_1200x675.v1795450004.webp": {
-  "target": 1280,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-01"
  },
  "https://hermes.media.transform.aol.com/78f73fa810a946d7c0fa895091a28e5731f6b8c7/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/29/d731d8d2-4784-3361-b2e2-5e049e01dab1/42d7f7ab-1c3d-46db-859c-b1c35f35167f.jpg": {
   "w": 1200,
@@ -3264,12 +3282,6 @@
   "k": null,
   "p": null
  },
- "https://img.biggo.com/8WROIyGfkfo9r-7J-EewhRNQzjkDN6_mxxjrRlZaiEE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzk5YTY2YmIzLWU0OWMtNDkwZS1iMDRlLWRmNTk5YTk3MzY4OV8xNzk1NTIwMTI5X2RlZmF1bHQuanBn.jpg": {
-  "target": 1280,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-01"
- },
  "https://img.biggo.com/GdxtIBHnNRg4UXqKd0y--IwRSBrBMUQQSP7B8e-tyPg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzljY2UyMGZiLTEwMjAtNDQ1OC04YWU5LTdkZDg1MTAxNjVlNF8xNzk1Nzk3NTU0X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
@@ -3294,52 +3306,6 @@
   "h": 630,
   "target": 1280,
   "v": 3
- },
- "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498078293455767050/origin_1.jpg": {
-  "w": 360,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.668,
-  "local": "pics/f89bddb9785dde61.webp",
-  "out": [
-   1080,
-   1080
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    3,
-    3,
-    3,
-    4,
-    7,
-    33,
-    27,
-    5,
-    4,
-    4,
-    5
-   ],
-   [
-    10,
-    7,
-    7,
-    5,
-    23,
-    30,
-    7,
-    2,
-    2,
-    3,
-    3,
-    2
-   ]
-  ],
-  "c": "#b3a087",
-  "k": null,
-  "p": null
  },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498140860871820890/origin_1.jpg": {
   "w": 360,
@@ -3702,9 +3668,9 @@
   "target": 720,
   "v": 3
  },
- "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200.webp": {
-  "w": 1279,
-  "h": 720,
+ "https://jctechspace.com/wp-content/uploads/2026/12/gta-6-first-game-soundtrack-number-1-billboard-200-1023x576.webp": {
+  "w": 1023,
+  "h": 576,
   "target": 720,
   "v": 3
  },
@@ -4670,6 +4636,52 @@
   "target": 720,
   "v": 3
  },
+ "https://news.walkerplus.com/article/49501/266318_615.jpg": {
+  "w": 615,
+  "h": 775,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.48,
+  "local": "pics/b593114f94f66dc8.webp",
+  "out": [
+   1016,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    4,
+    7,
+    9,
+    14,
+    16,
+    15,
+    18,
+    9,
+    4,
+    1,
+    0
+   ],
+   [
+    27,
+    11,
+    7,
+    12,
+    6,
+    9,
+    3,
+    11,
+    9,
+    3,
+    3,
+    1
+   ]
+  ],
+  "c": "#f5e6d7",
+  "k": null,
+  "p": null
+ },
  "https://news.walkerplus.com/article/49841/268601_615.jpg": {
   "w": 615,
   "h": 409,
@@ -5432,51 +5444,6 @@
    0.451
   ]
  },
- "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00194835-crankinn-000-1-view.jpg?exp=10800": {
-  "w": 650,
-  "h": 867,
-  "target": 720,
-  "v": 3,
-  "local": "pics/fb0ad1eae7af4b51.webp",
-  "out": [
-   650,
-   867
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    0,
-    6,
-    18,
-    16,
-    7,
-    2,
-    4,
-    15,
-    16,
-    13,
-    4,
-    0
-   ],
-   [
-    0,
-    0,
-    3,
-    32,
-    28,
-    16,
-    8,
-    5,
-    5,
-    4,
-    0,
-    0
-   ]
-  ],
-  "c": "#e8e5e6",
-  "k": null,
-  "p": null
- },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-10179095-it_nlab-000-1-view.jpg?exp=10800": {
   "w": 2200,
   "h": 1826,
@@ -6039,6 +6006,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
+  "w": 1280,
+  "h": 719,
+  "target": 720,
+  "v": 3
+ },
  "https://pbs.twimg.com/media/HX-FDyLaMAE6k9t?format=jpg&name=medium": {
   "w": 1200,
   "h": 675,
@@ -6207,6 +6180,51 @@
    0.889
   ]
  },
+ "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35571331.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=853&exp=3600": {
+  "w": 1278,
+  "h": 853,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8425a9cc5970b8e1.webp",
+  "out": [
+   1278,
+   853
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    7,
+    6,
+    11,
+    10,
+    8,
+    9,
+    10,
+    10,
+    10,
+    9,
+    8,
+    3
+   ],
+   [
+    0,
+    0,
+    3,
+    4,
+    9,
+    17,
+    16,
+    15,
+    12,
+    10,
+    10,
+    4
+   ]
+  ],
+  "c": "#a7897e",
+  "k": null,
+  "p": null
+ },
  "https://phandroid.com/wp-content/uploads/2026/02/Samsung-galaxy-s26-ultra-1.jpg": {
   "w": 2000,
   "h": 1500,
@@ -6351,6 +6369,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/9170/821/9170-821-e1160b89e4c48f96c28342ef56b0e197-900x1200.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 900,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/92870/26/92870-26-030e0c36967b9a1828163582a5b83319-3900x2059.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 2387,
   "h": 1260,
@@ -6367,6 +6391,58 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://prtimes.jp/img/187689/5/thumb/d187689-5-5692403780cf040664ba-0.png": {
+  "w": 400,
+  "h": 300,
+  "target": 720,
+  "v": 3,
+  "blur": 0.489,
+  "local": "pics/ab4805b09eb737d5.webp",
+  "out": [
+   720,
+   540
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    10,
+    12,
+    8,
+    10,
+    11,
+    10,
+    6,
+    12,
+    9,
+    5,
+    3
+   ],
+   [
+    5,
+    1,
+    1,
+    1,
+    1,
+    6,
+    17,
+    8,
+    7,
+    14,
+    29,
+    10
+   ]
+  ],
+  "c": "#a2a0a1",
+  "k": null,
+  "p": null
+ },
+ "https://q0.itc.cn/q_70/images03/20261125/decc34bb133d4eab9a37095521611474.jpeg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 1280,
   "v": 3
  },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
@@ -6459,12 +6535,6 @@
   "target": 1280,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/834d7d301bc33c51650b429e266f3ee4f3f1f4a03b2f085b60dbf4bdbe324f45/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fctwant_styletc_883%2F93b8f1c8a1f5e0eb9c66aff32ba74b98.jpg_up.jpg": {
-  "w": 1200,
-  "h": 728,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/9296d71be3412f5d362a7016f9d16f1befe7a9ee4dcbce1d4ea51cb631a7e024/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fvi%2Fupmedia.mg.tw%2F7cc7d0119bec47d381b69faa8b4df6b9.jpg_up.jpg": {
   "w": 1200,
   "h": 801,
@@ -6475,12 +6545,6 @@
   "w": 1200,
   "h": 1500,
   "target": 1280,
-  "v": 3
- },
- "https://s.yimg.com/lo/mysterio/api/e2c3c934d1a42a4cb3922e5ab30f795040c7607fcaf0e74d436a23b27396f1cf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fctwant_styletc_883%2F4f880a680e5c394286f2638ace1e34f0.jpg_up.jpg": {
-  "w": 1200,
-  "h": 728,
-  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/e44c81198e3b9489ed35c00b5d6590e1cfa490b2d275df20b24faefca38e3d1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F509b042e286b7a04b1e139799ea5b5bd.jpg": {
@@ -6499,6 +6563,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/f70fb69290008c340cd841205340b3b0aa63cd1a5543d5303f2edb106c0fabff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgood_housekeeping_ecomm_articles_921%2Ff90637695533e8c043657082da6ff0b2.png": {
+  "w": 1200,
+  "h": 600,
+  "target": 1280,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/f75ee194de33cde4afe1dfd5fa2e6d16db96f08052339213e5c55a53db63eaac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F0647a2d6f311167a42c57d4d5fc66341.jpg": {
@@ -6566,12 +6636,6 @@
   "v": 3,
   "fail": "ModuleNotFoundError: No module named 'cv2'",
   "day": "2026-12-01"
- },
- "https://sdprodstorage.blob.core.windows.net/sd-cms-prod/cms-post/Honkai%20Nexus%20Anima%20CBT-1795555183364.webp": {
-  "w": 901,
-  "h": 507,
-  "target": 720,
-  "v": 3
  },
  "https://senken.co.jp/production/uploads/file_content/file/430147/facebook_gelatopiqu.jpg": {
   "w": 760,
@@ -7158,6 +7222,12 @@
   "target": 720,
   "v": 3
  },
+ "https://today-obs.line-scdn.net/0hcI6I7LwNPGYLMCEEI5FDMTNmMBc4ViZvKVdwUns2Z1B1HHgzZwZvBSdiN0p2Bi9iKwJ2UitiN1AmAnNkMg/w1200": {
+  "w": 768,
+  "h": 480,
+  "target": 720,
+  "v": 3
+ },
  "https://today-obs.line-scdn.net/0hfHr1ggZFOWdPSBWCDLxGMHYeOgh8JCpkK35oZAwmZ1MycX00J350CWxIM1NqK345IXx-B2wNZlExLHg1eyw/w1200": {
   "w": 1200,
   "h": 832,
@@ -7173,12 +7243,6 @@
  "https://urepia.ismcdn.jp/mwimgs/e/b/1200w/img_ebe2e2132a22acc042c736a668d9819c41228.jpg": {
   "w": 1200,
   "h": 800,
-  "target": 720,
-  "v": 3
- },
- "https://v-storage.jp/wp-content/uploads/2026/11/78042ea541338f80de191733f4e53155-2.jpg": {
-  "w": 1200,
-  "h": 630,
   "target": 720,
   "v": 3
  },
