@@ -1,34 +1,11 @@
 {
  "date": "2026-12-01",
- "edit_sig": "4887c7e41a9c",
+ "edit_sig": "01a48f479d4a",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 5,
-     "source": "화이트페이퍼",
-     "title": "엔씨, 'AGF 2026' 최대 규모로 참가···'아스오라' 전면 배치",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mQ3AzLV8tT0dBYi1rbHNvSUpCSzVkRGhfWTNDcmVpZklrbHRQdlZMMllVSTJYMlBNRWQtWXF3M2ZHOUJJcFZBZlVQaFBOcDh1MXd0dGdMNXJILWRhOC1zMDhqcjBSLUVGRmNINjZsdUvSAXNBVV95cUxNUDRtNnFLVkFrTUh3bUdMUnNqMTFxaDlpTXM4WnhpN0ZSRzViTmkwYkQ1Vm5BNlZqSDRhTk85WkxEMlVDYXl2MVowcHZ2ZnJlLUVwdWN6blpETW9GNnRlT3JsNEV0T3huVWkzZzdLUlNuWTd3?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 6,
-     "source": "데일리안",
-     "title": "1989년 봄날 도쿄, 겨울 AGF에 상륙…오타쿠 향수 자극할 '아스트라에 오라티오'",
-     "url": "https://www.dailian.co.kr/news/view/1721938/1989%EB%85%84-%EB%B4%84%EB%82%A0-%EB%8F%84%EC%BF%84-%EA%B2%A8%EC%9A%B8-AGF-%EC%83%81-2026"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 7,
-     "source": "NSP통신",
-     "title": "엔씨 ‘아스트라에 오라티오’ AGF 최대 부스로 국내 팬 공략",
-     "url": "https://www.nspna.com/news/?mode=view&newsid=838571"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -127,29 +104,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 11,
-     "source": "KONGGOK",
-     "title": "Moncler Grenoble 2026 秋冬｜Chloe Kim、滑雪服及聯乘雪板",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEdtQTc5OWpzYTFzWDJPNVNPa0psWThHMF83bGRnZk42eDN2ZnlyNVVudkpNR2JfbDFFZS1Rd3pDVXlfeE1haEpUTDdMWVFFd2Y4X2J0X2tuSTBrdjhsOTgxVTkzNWo3MTdWRVRDekNJcEs2QU0wNU40YnMzTFBVdVhMYl9RaXU0QVMtTndB?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 12,
-     "source": "PR TIMES",
-     "title": "雪遊び、たき火、ドッグラン スキーをしない家族も楽しめる新エリア富士見高原スキー場「COFUJI FAMILY VILLAGE」12月19日（土）オープン",
-     "url": "https://prtimes.jp/main/html/rd/p/000000002.000195729.html"
-    },
-    {
-     "date": "2026-11-28",
-     "n": 13,
-     "source": "DMKsnowboard",
-     "title": "【秋田・たざわ湖スキー場】リフト1日券付き宿泊プランを1月4日発売！乳頭温泉郷で雪見風呂も満喫",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3JzTXNjclE3NUVUZXhhcUZaaGlGSUc2bzQtZHR0Zm81Q01fVW9fNXpSMXVKazV5Wkh0T3dSaTZlX1NSd2tUWEpkZC01enUxbU9nVC1zZE9iNUVOSHprc1dzVWNKb3FFLUJ0QkpGcXhxdWpEYUt2MWpNdlpZcHJhRjJjYjdlZw?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -188,6 +142,30 @@
      "image": "https://prcdn.freetls.fastly.net/release_image/194608/2/194608-2-248948d3fdf55484983d981cb0e98d07-2102x1401.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
      "image_via": "og:image",
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000194608.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "event": {
+      "date": "2026-12-19",
+      "label": "オープン"
+     },
+     "headline": "雪遊び、たき火、ドッグラン スキーをしない家族も楽しめる新エリア富士見高原スキー場「COFUJI FAMILY VILLAGE」12月19日（土）オープン",
+     "highlight": "",
+     "image": "https://prcdn.freetls.fastly.net/release_image/195729/2/195729-2-9ae34e8d1c10aa8f43eb022a3e16d211-682x966.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.jp/main/html/rd/p/000000002.000195729.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-28",
+     "headline": "【秋田・たざわ湖スキー場】リフト1日券付き宿泊プランを1月4日発売！乳頭温泉郷で雪見風呂も満喫",
+     "highlight": "",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/11/tazawako-ski-resort-lift-ticket-nyuto-onsen-plan-2027.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/tazawako-ski-resort-lift-ticket-nyuto-onsen-plan-2027/",
      "weight": "normal"
     }
    ],
@@ -349,39 +327,16 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 12,
-     "source": "Kagit",
-     "title": "ILLIT's Moka Returns After Half-Year Hiatus, Sparks Debate Over Changed Appearance in First Live Stream",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPdTBRSzdVSmNzdTEtR3dtM1UtTWR0ZjBub1FNbFBCUVRCS3JYby1zU3dyMFdTN3Y1eUFqMGpwTS1oUjgzRGV1UHIwVmRfUGdGTXV0cnlvY1hnQXNfdWJBQzV3?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 13,
-     "source": "THE FIRST TIMES on MSN",
-     "title": "ラウール×ILLITミンジュの“リアル王子様とお姫様”のような2ショットに反響！「美男美女」「身長差にキュンとする」「デカくて ...",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%83%A9%E3%82%A6%E3%83%BC%E3%83%AB-illit%E3%83%9F%E3%83%B3%E3%82%B8%E3%83%A5%E3%81%AE-%E3%83%AA%E3%82%A2%E3%83%AB%E7%8E%8B%E5%AD%90%E6%A7%98%E3%81%A8%E3%81%8A%E5%A7%AB%E6%A7%98-%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA2%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E3%81%AB%E5%8F%8D%E9%9F%BF-%E7%BE%8E%E7%94%B7%E7%BE%8E%E5%A5%B3-%E8%BA%AB%E9%95%B7%E5%B7%AE%E3%81%AB%E3%82%AD%E3%83%A5%E3%83%B3%E3%81%A8%E3%81%99%E3%82%8B-%E3%83%87%E3%82%AB%E3%81%8F%E3%81%A6%E3%83%A1%E3%83%AD%E3%81%84/ar-AA2iB5Sj"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 14,
-     "source": "Yahoo!ニュース",
-     "title": "CDTVライブ！ライブ！で「よかったと思うアーティスト」は？ 3組を紹介！",
-     "url": "https://news.yahoo.co.jp/articles/e7d4ae9abdba17e1d500c0163a20855f62679788"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
      "blurb": "",
-     "date": "2026-11-27",
-     "headline": "因焦慮症狀停工休養5個月！ILLIT成員MOKA宣布回歸：一直在期待這天",
-     "highlight": "MOKA宣布回歸",
+     "date": "2026-12-01",
+     "headline": "ILLIT's Moka Returns After Half-Year Hiatus, Sparks Debate Over Changed Appearance in First Live Stream",
+     "highlight": "",
      "image": "https://woman-asset.tvbs.com.tw/images/2026/11/20261127171826-oMS3pweq.webp",
      "image_via": "AI 挑选",
-     "url": "https://woman.tvbs.com.tw/entertainment/68781",
+     "url": "https://kagit.kr/en/posts/illit-moka-comeback-change",
      "weight": "lead"
     },
     {
@@ -392,6 +347,16 @@
      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-00000030-cdj-000-1-view.jpg?exp=10800",
      "image_via": "og:image",
      "url": "https://news.yahoo.co.jp/articles/3028ad83ff70e915c1a15f922477ea64263299b5",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "ラウール×ILLITミンジュの“リアル王子様とお姫様”のような2ショットに反響！「美男美女」「身長差にキュンとする」",
+     "highlight": "",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+     "image_via": "转载 news.yahoo.co.jp",
+     "url": "https://www.msn.com/ja-jp/news/other/%E3%83%A9%E3%82%A6%E3%83%BC%E3%83%AB-illit%E3%83%9F%E3%83%B3%E3%82%B8%E3%83%A5%E3%81%AE-%E3%83%AA%E3%82%A2%E3%83%AB%E7%8E%8B%E5%AD%90%E6%A7%98%E3%81%A8%E3%81%8A%E5%A7%AB%E6%A7%98-%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA2%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%E3%81%AB%E5%8F%8D%E9%9F%BF-%E7%BE%8E%E7%94%B7%E7%BE%8E%E5%A5%B3-%E8%BA%AB%E9%95%B7%E5%B7%AE%E3%81%AB%E3%82%AD%E3%83%A5%E3%83%B3%E3%81%A8%E3%81%99%E3%82%8B-%E3%83%87%E3%82%AB%E3%81%8F%E3%81%A6%E3%83%A1%E3%83%AD%E3%81%84/ar-AA2iB5Sj",
      "weight": "normal"
     }
    ],
@@ -661,29 +626,6 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-11-30",
-     "n": 2,
-     "source": "note",
-     "title": "【あつ森】外装┃スライムな家",
-     "url": "https://note.com/apt_briony7679/n/n2aceda4b58b4"
-    },
-    {
-     "date": "2026-11-28",
-     "n": 3,
-     "source": "攻略大百科",
-     "title": "【あつ森】クリスマスイベント(2026)の開催日や進め方｜プレゼントが渡せない時の対処法【あつまれどうぶつの森】",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LWU5SRnhiZTNjQmRsWm5PSWF1dkRTY0RWWGxIZENRcGgzeEQ2b1JnbWZDN0t2OXhUUEJkWTVHZWVuRl9QdnFfdlNUVW5EX1NobDV4WkNoSlY?oc=5"
-    },
-    {
-     "date": "2026-11-29",
-     "n": 4,
-     "source": "뉴스1 on MSN",
-     "title": "동숲·포켓몬도 제쳤다…GTA6, 일주일 만에 5300만장 팔려",
-     "url": "https://www.msn.com/ko-kr/gaming/%EA%B2%8C%EC%9E%84-%ED%94%8C%EB%9E%AB%ED%8F%BC/%EB%8F%99%EC%88%B2-%ED%8F%AC%EC%BC%93%EB%AA%AC%EB%8F%84-%EC%A0%9C%EC%B3%A4%EB%8B%A4-gta6-%EC%9D%BC%EC%A3%BC%EC%9D%BC-%EB%A7%8C%EC%97%90-5300%EB%A7%8C%EC%9E%A5-%ED%8C%94%EB%A0%A4/ar-AA2iwkt9"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -695,6 +637,16 @@
      "image_via": "AI 挑选",
      "url": "https://www.walkerplus.com/article/1068055/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-28",
+     "headline": "【あつ森】クリスマスイベント(2026)の開催日や進め方｜プレゼントが渡せない時の対処法【あつまれどうぶつの森】",
+     "highlight": "",
+     "image": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/11/28130615/344abd0b2e6359cef023a330754f9c2f.jpg",
+     "image_via": "og:image",
+     "url": "https://gamepedia.jp/ac-switch/archives/56232",
+     "weight": "normal"
     }
    ],
    "subtitle": "あつまれ どうぶつの森",
@@ -713,36 +665,6 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 18,
-     "source": "新浪网",
-     "title": "当每一首歌都被放在天平上称量，惊喜就成了最先被牺牲的代价|周杰伦|歌手|音综|版权|预算_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2OWk0RlRxdDFsTXJvLWZTZUZla28zam5qay1JSjFDZnFpSlVUeVlnY3pjSUZYRVVsdnZwV3M1OEMycUpNcnVuRGNGajE2YU1raDR3MVNTVk51TS1fZWdEeVVSaw?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 19,
-     "source": "手机新浪网",
-     "title": "昆凌做饭喊周杰伦试味道，周杰伦太会给情绪价值了，这个鸡肉的做",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPaXg5Q3FnYVAyU1FkeDRGV25qTy1SMlFOVmJ4bFFtSnEtejgzZk5lQTd6TmNEM0Rnb1FxWWJEZllfVG1pdkZrWFhwV2dHUHZfOXhmeFJNR1NPUFEwbWdEZTNjQm9KWUpJUm9Ea1ZzQk9GelE?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 20,
-     "source": "新浪网",
-     "title": "Olivia Dean|Bad Bunny - 米津玄师|周杰伦|2026 年度单曲榜",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNVREaVdVRHpvcS1TRzZnMU0tOG1fUjBaWHFrZTlKWjQtNmRnazEwYTkySmF4MHdtRE9jTDRGdHhQZnFHNUJrbXhQRVhyUkxRTGZSZGR6Q1BELS1OZDh5aFdlcw?oc=5"
-    },
-    {
-     "date": "2026-11-28",
-     "n": 21,
-     "source": "腾讯新闻",
-     "title": "许飞来学学周杰伦怎么哄人吧 周董平时都这么幽默的吗",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WZmo3N3YzdXg5UnluUHQzREYwNllXUWNMaHVnbXJ4dFlXT2ZrbkNoMFhBRERoaEVTOGx3cDZ0ZmJPUENkQ3Brd0ZsOHVjZEo0WVBEVkNn?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -792,36 +714,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/22b56d833834d90674b30498f78e0839e48792db/header_alt_assets_2.jpg?t=1792533213",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 12,
-     "source": "新浪网",
-     "title": "#QQ音乐新歌首发#就像那如此沉重的太阳，替她宣判了命运。三人并肩，燃烧心中火焰。@绝区零挽昼EP单曲《Triple Threat》正式上线QQ音乐>>《http://t.cn/AXHhzGRX》—— 欢迎来到罗斯凯利法！——🎼QQ音乐限定音乐活动同步开启！🔍即刻打开QQ音乐，在搜索栏",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NYm1kNWtXV21nR1daTHQ0c2pydU5RUkc4YlhoMFh1RldfTFNQSkF0Wjl4S0VVQXVCZE9OMm1QSzFqYnpvVEd4bjF3WUpMY1RWUE52SXk2dTNacmpvSXYtOERoOA?oc=5"
-    },
-    {
-     "date": "2026-11-27",
-     "n": 13,
-     "source": "新浪网",
-     "title": "绝区零第一可爱兔宝",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HYVdVQ0ZKTXhDbC1vWlZlVXhlOTRnOF81UmhQX1hHYjRhdm5sZDlGQkVuTGtHNEJhb2dleTF3YUtKU3JOZTFsemhFQklhSnMzUVV5dlE1SHQydGppYTA0UHJndw?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 14,
-     "source": "Notebookcheck CN",
-     "title": "《绝区零》3.4 版本预下载现已开启",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUlpPWnRMeWxQQXQ3UHFpVmFUMUNHUXFrWjhSaEpaZVFhaU1fNVhlbzhNb2Y2X0lhQ1FLeGloMDRnVTMxNzJCZGxKd3RTWU1mLXp2UUQ5cWcwSmFBVU9CWQ?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 15,
-     "source": "新浪网",
-     "title": "当旋律裹挟战意，绝区零挽昼EP 邀你听歌领菲林|酷狗音乐|绝区零|挽昼|Triple Threat_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BTVFTYzJOZy1HQ2lxbnJmY1ZYcGY3bVdIUXJxaHpfUVFmMVE2UXUySjV2aV9POXBibFNremJjY2FadHdxQWhreWhEd2t2aE13U3lXLVQtTlVYUUFIRTlYM0ZQQQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -897,36 +789,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 12,
-     "source": "天天上新聞",
-     "title": "Dota 2 BLAST SLAM 2027導入Lockout賽制 選角禁用全系列鎖定",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xNjVOT3lCOGRjbGhUaUk4eWJqSDZGVjAtRzFJSnhmaERGbkl0TVFZNmYxQW44bnQ2T3VjWmVyUEQ1dmV2N0EzR2dqYXZGa2M?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 13,
-     "source": "Hawk Live",
-     "title": "N0tail named the best players of the Dota 2 pro scene",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBodTNTTWdOYkJOZURDcDZVdjFIY2VadjRqM2gtWE1XMDhUcE8tZkk5aWdlOWk2Y1VZNnRCQlZyMnU4RTR4QlotV3k3MW9aM05xZjY0Q3o4T3R0bzBMSkt2S2RqRWF1N2t6T20ySjZraGpLTk91?oc=5"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 14,
-     "source": "Gambling.com",
-     "title": "BLAST Unveils 2027 Dota 2 Circuit: Four SLAM Events And $3 Million In Payouts",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZUhoQWFRU21WVk9xOTJQaDUyTXBEdzl1ZENfRHg0bWZDTHZRSXVhTjFEdU9oSU5Ca3VNTEpJel8zMkthSHQ5OWZpeWk5YjBySUdnbVF0YzQ1aTJEYXo0N21ocWg4U0YyYlQ4cTFwLVJxczljUW5vOWJ0eUZUVDhIUVNxSVRrdVBtc3NHY051SHA0SXoxSnQ5ZG1pMWtWUlg5b09yT2Rfbko?oc=5"
-    },
-    {
-     "date": "2026-11-26",
-     "n": 15,
-     "source": "Dexerto",
-     "title": "Two Dota 2 Players Don’t Make it Home Following Tournament in Philippines, One Confirmed Deceased",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVVVWldkR01DN3ZNMFhRMkhpNXQzTjdlYmQ5MFNCWVRaaXlRb2ZnTEdqOVphVDBWZmtvSmZYdVFuMGxRb08zNmx0a1Fsb2hpTWYyRU9iNHdtWHN6bFFfSFpDdlBEQ01sUHdUUFBKa2Nqay1nYlJvUDJxcGcxVnZqRTZjNkVBcWk4Q3cyM3I5eVlReDkydFA0Nl9vSkoyTGJocUJkOWN3Q3pURlIwMTJ3ckRjM2laNmswMjAxb3ExZm1uTURFMlJoaUtRVWY5amdX?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -938,6 +800,16 @@
      "image_via": "AI 挑选",
      "url": "https://games.gg/ja/news/dota-2blast-slam%E3%81%8C2027%E5%B9%B4%E3%81%AB4%E5%A4%A7%E4%BC%9A%E3%82%92%E9%96%8B%E5%82%AC%E6%B1%BA%E5%AE%9A/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-26",
+     "headline": "Two Dota 2 Players Don’t Make it Home Following Tournament in Philippines, One Confirmed Deceased",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/One-player-dead-and-another-missing-after-Dota-tournament-in-Philippines.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/esports/two-dota-2-players-dont-make-it-home-following-tournament-in-philippines-one-confirmed-deceased-155628/",
+     "weight": "normal"
     }
    ],
    "subtitle": "Dota 2",
