@@ -2014,26 +2014,26 @@
  "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2026/12/847737-Wellness-Pet-Asia-jpg-400-zDbXQp.jpg": {
   "w": 400,
   "h": 267,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "blur": 0.467,
+  "blur": 0.548,
   "local": "pics/7cbddde37f6db6dc.webp",
   "out": [
-   720,
-   481
+   1200,
+   801
   ],
   "why": "看不清",
   "m": [
    [
     3,
-    2,
     3,
     3,
-    8,
+    3,
+    9,
     16,
-    31,
+    30,
     18,
-    15,
+    14,
     1,
     0,
     0
@@ -7329,6 +7329,12 @@
   "w": 1920,
   "h": 1081,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.aaha.org/wp-content/uploads/2026/11/female-veterinarian-and-small-white-and-gray-cat.jpg": {
+  "w": 1776,
+  "h": 1212,
+  "target": 720,
   "v": 3
  },
  "https://www.absolutegeeks.com/wp-content/uploads/2026/12/starfighter.jpg.webp": {

@@ -25,7 +25,6 @@
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": null,
   "https://m.sohu.com/a/1106163938_121119309?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q0.itc.cn/q_70/images03/20261125/decc34bb133d4eab9a37095521611474.jpeg",
   "https://m.sohu.com/a/1108715706_121761735?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png",
-  "https://macaubusiness.com/wellness-launches-new-wet-cat-food-range-for-every-life-stage-and-different-needs/": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2026/12/847737-Wellness-Pet-Asia-jpg-400-zDbXQp.jpg",
   "https://natalie.mu/music/pp/everydayfashion-moritahikaru": "https://ogre.natalie.mu/media/pp/static/music/everydayfashion-moritahikaru/thumb_ogp.jpg",
   "https://news.cnyes.com/news/id/6671592": "https://cimg.cnyes.cool/prod/news/6671592/o/1b58d1aa6c803a12201c2146099222f7.jpg",
   "https://news.dellows.jp/1480184/": "https://news.dellows.jp/wp-content/uploads/2026/12/1480184_1.jpg",
@@ -54,6 +53,7 @@
   "https://udn.com/news/story/7270/9913121": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35571331.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=853&exp=3600",
   "https://udn.com/news/story/7320/9902862": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/26/35554948.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
   "https://weverse.io/whib/media/4-244386063": "https://phinf.wevpstatic.net/MjAyNjExMzBfMjkx/MDAxNzk2MDI5MjU5Mzcw.B6oaRXmZJAGG0HKa8xtsgKgj2fd9joS5H_qRF3yX0UAg.Hy6jqq6-7hr5LzLa_fidpRikSN5COLaWLPr989a0TIkg.JPEG/maxresdefault.jpg?type=w1414",
+  "https://www.aaha.org/trends-magazine/publications/rethinking-feline-health-care-best-practices-for-shifting-demands/": "https://www.aaha.org/wp-content/uploads/2026/11/female-veterinarian-and-small-white-and-gray-cat.jpg",
   "https://www.animatetimes.com/news/details.php?id=1791876036&pagemode=amp": "https://img2.animatetimes.com/2026/10/43da3fd247a8776dee5250eaf1ba64476acddd286b1e69_46084719_247e14ecf20f706e295cf87ae42e81cc7a816be6.jpg",
   "https://www.crank-in.net/trend/item/195249": "https://www.crank-in.net/img/db/267122011171351_1200.jpg",
   "https://www.disneyplus.com/explore/articles/spider-man-movies-shows": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/F5E7D199157AE51D5B346D84479E1C25391958C89DBD0239CAE5A573371F74FB/scale?format=webp&width=1200",
@@ -765,27 +765,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-02",
-   "hits": [],
-   "image": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2026/12/847737-Wellness-Pet-Asia-jpg-400-zDbXQp.jpg",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "Macau Business",
-   "taste": [
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "Wellness® Launches New Wet Cat Food Range for Every Life Stage and Different Needs",
-   "url": "https://macaubusiness.com/wellness-launches-new-wet-cat-food-range-for-every-life-stage-and-different-needs/",
-   "words": [],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
    "because": "チェーンソーマン",
    "date": "2026-12-02",
    "hits": [],
@@ -846,6 +825,27 @@
    "url": "https://thetab.com/2026/12/01/vicki-from-gta-6-sounds-so-familiar-because-shes-voiced-by-an-orange-is-the-new-black-actor",
    "words": [],
    "work": "GTA 6"
+  },
+  {
+   "batch": 1,
+   "because": "猫用品",
+   "date": "2026-12-01",
+   "hits": [],
+   "image": "https://www.aaha.org/wp-content/uploads/2026/11/female-veterinarian-and-small-white-and-gray-cat.jpg",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "American Animal Hospital Association - AAHA",
+   "taste": [
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "Rethinking feline health care: Best practices for shifting demands",
+   "url": "https://www.aaha.org/trends-magazine/publications/rethinking-feline-health-care-best-practices-for-shifting-demands/",
+   "words": [],
+   "work": "猫用品"
   },
   {
    "batch": 1,
@@ -1900,15 +1900,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "三星 Galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]
