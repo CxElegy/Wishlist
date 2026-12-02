@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "d20f30773aa6",
+ "edit_sig": "a010d2f540fc",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -611,31 +611,29 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "クリスマスギフトマーケットで販売したカプセルトイ商品をオンラインで再販売。",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "Dellows News",
-     "title": "gelato pique、カプセルトイ商品をオンラインで再販売へ",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KX3BhMlYyWWF2YzJ4RlpRbW9kTFd2VXRXQ1FrMFJfcXY0amY5S0pFT2ZzNElNWGdFVTUxZ0hrQkllaUpTSXdJ?oc=5"
+     "headline": "gelato pique、カプセルトイ商品をオンラインで再販売へ",
+     "highlight": "再販売",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1480905_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1480905/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-02",
-     "n": 2,
-     "source": "Dtimes",
-     "title": "全6種のピケベアチャームとエコバッグがオンライン抽選で再登場！gelato pique「ピケベアめじるしチャーム（全種コンプリートセット）」「エコバッグ（ランダム1種）」",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHc0Z2bkNfbzl5MnhUekVQemFDbDBzWDhLZjgzRjdXQlhIRTd2bFljSkstLTNycVowSjl3U3JJODktbUlYX3c?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 3,
-     "source": "PR TIMES",
-     "title": "「GELATO PIQUE CHRISTMAS GIFT MARKET 2026」にて販売していたカプセルトイ商品のオンライン抽選販売が決定",
-     "url": "https://prtimes.jp/main/html/rd/p/000004672.000018505.html"
+     "headline": "全6種のピケベアチャームとエコバッグがオンライン抽選で再登場！",
+     "highlight": "オンライン抽選",
+     "image": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-518ae3fc174f4ebb96a954497d449022-20261202-05eeed.jpg",
+     "image_via": "og:image",
+     "url": "https://dtimes.jp/post-1486517/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
