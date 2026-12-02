@@ -4022,6 +4022,12 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/1216363/13496343_615.jpg": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-02"
+ },
  "https://news.walkerplus.com/article/1221758/13611140_615.jpg": {
   "w": 615,
   "h": 376,
@@ -5730,12 +5736,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
-  "w": 1280,
-  "h": 719,
-  "target": 720,
   "v": 3
  },
  "https://pbs.twimg.com/media/HX-FDyLaMAE6k9t?format=jpg&name=medium": {
