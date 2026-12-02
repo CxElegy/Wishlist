@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-02T15:18:06+00:00",
+ "checked": "2026-12-02T16:17:57+00:00",
  "fired": {
   "at": "2026-12-02T14:40:23+00:00",
   "results": {
@@ -100,9 +100,6 @@
     "sig": "c9bbab000c67"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "The Mandalorian",
     "lib:F1",
     "lib:Nintendo Switch 2",
     "lib:iPhone",
@@ -110,12 +107,7 @@
     "lib:モンスターハンターワイルズ",
     "lib:ユニクロ",
     "lib:大相撲",
-    "lib:大谷翔平",
-    "あつ森",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "猫用品"
+    "lib:大谷翔平"
    ],
    "last_batch": "2026-12-02T14:52:55+00:00",
    "last_error": {
@@ -123,13 +115,13 @@
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 620,
-   "prog_day": "2026-12-02",
+   "prog": 0,
+   "prog_day": "2026-12-03",
    "ripe": [],
-   "sig": "b4dde3a173bb",
+   "sig": "ef032cd126d4",
    "token_cap": 1000000,
-   "tokens_today": 802837,
-   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
