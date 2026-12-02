@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "6dbd4e586540",
+ "edit_sig": "676f321a7289",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -232,31 +232,23 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "HBO's Harry Potter series premieres Christmas Day with two episodes, alongside a 25 Days of Hogwarts campaign.",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "stupidDOPE",
-     "title": "HBO Harry Potter Series Premieres Christmas Day With 2 Episodes and a 25 Days of Hogwarts Campaign",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ1N5bGR0LXEtT25fZDdBTWVVaWJIUUpSTmRkdW56cHFlLUNid3hCMjdkakdsOURXS0Q3OVlvYUxfMVNmdFFnNEo5Qk5DTXptMUgxWlNTdzNkUlI2UF9xR1BKdDdLMTZUQU5idFkxTVNqYTBkcUowQUlhTlJkdG8zZDlMc1MyOGhadXJJbTdWbXRpc0xHTmlXQVVzS2hYbjJLNWxVMU1IdklmNWJFN01Lb0xWd0wxR3NJUndVRDR3MkczdE5zaGZVaFNB?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 2,
-     "source": "CultureCues",
-     "title": "When Is the Harry Potter HBO Series Out? HBO Confirms Full Episode Release Schedule and New Images",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dlBUVFFPSzFGZk9BNTdWTHJLZUE2WWpFSDJGVjVWZVFwREsybTd5WUpFX3hjNDlyOThMOGJVRFNaN2VyUlFNazZNMExUQXp5ZDJJeWpjdHdrQ0lXSXRITHlZMWFJdGJFbGlMX0dRazBOa3U4RS1N?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 3,
-     "source": "KTLO",
-     "title": "‘Harry Potter and the Philosopher’s Stone’ to debut with two-episode premiere",
-     "url": "https://www.ktlo.com/2026/12/02/harry-potter-and-the-philosophers-stone-to-debut-with-two-episode-premiere-2/"
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "HBO Harry Potter Series Premieres Christmas Day With 2 Episodes and a 25 Days of Hogwarts Campaign",
+     "highlight": "Premieres Christmas Day",
+     "image": "https://culturecues.co.uk/wp-content/uploads/2026/12/HP-1024x577.webp",
+     "image_via": "AI 挑选",
+     "url": "https://stupiddope.com/2026/12/hbo-harry-potter-series-premieres-christmas-day-with-2-episodes-and-a-25-days-of-hogwarts-campaign/",
+     "weight": "hero"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -499,33 +491,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "【あつまれ どうぶつの森】ゆた〜り回【はいはぴ!! / 雫空】",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HNUd4LXFoQXFjdmZkY01XUnBNZmNOME5WTUxXT2JjUzhETmxKNFVqLTkybmNzdkNnaEdr?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
@@ -673,31 +638,29 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
-     "date": "2026-12-02",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "A2O LITE 가을 소풍? 분석중~ 🪁 Ep.2 - YouTube",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ya1lxcXNQY2hDVzBvdUlrY1Z0TDNWNGJPMDlQQl9qamI1VWVsQUFFNkh2T295eUt0Q0dJ?oc=5"
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "A2O LITEのボラ「憂いを帯びた眼差し」【MKフォト】",
+     "highlight": "",
+     "image": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.bc835da6aa5b4138823eb05a88562f4b_R.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.mk.co.kr/jp/entertain/12223129",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-01",
-     "n": 2,
-     "source": "매일경제",
-     "title": "A2O LITEのボラ「憂いを帯びた眼差し」【MKフォト】",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pVW1FQlA5SVBQcHprUmpKYTlhSzFpYjI0Y3djWTlUaXJiaVotbFM0MEZlcHBPMkoyY1M3WUNnMDVJLUtCcFp5MUc3RHpjMDdtYktlMg?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 3,
-     "source": "뉴스엔",
-     "title": "A2O LITE 영-오아, 화사한 코엑스의 밤 [포토엔HD]",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94NEhmQWYwSk1qa2RQREdnVGF0V1YyYThRZzI3WnhWdnBGNjZpRVRTc2lhT2pIdzc1V1NnVWd2Qmg0M2hBb0ZSTGNRVGloVXdlcWNMdVJDSVdHOXU4ZGpVaEI1d0sxZEQ5?oc=5"
+     "headline": "A2O LITE 영-오아, 화사한 코엑스의 밤 [포토엔HD]",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.CaVcowT3GKuYlzIxEq9buQ&pid=News&w=650",
+     "image_via": "转载 www.newsen.com（Bing 缩略图）",
+     "url": "https://m.newsen.com/news_view.php?uid=202612012036065510",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
@@ -830,6 +793,31 @@
     "alt_bg": "#211C12",
     "alt_fg": "#F4EEE4",
     "bg": "#F7F2E9",
+    "fg": "#1E1A18",
+    "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-02",
+    "headline": "【あつ森】「とほほ」な秋の名残と冬の足音。",
+    "url": "https://note.com/merutai_chimi5/n/n41eeea7ee4d2"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
     "fg": "#1E1A18",
     "font": "sans",
     "split": true

@@ -56,7 +56,10 @@
   "GTA 6": 23,
   "周杰伦": 9,
   "三星手机": 8,
-  "猫用品": 4
+  "猫用品": 4,
+  "A2O LITE": 3,
+  "哈利波特剧集": 3,
+  "あつ森": 1
  },
  "GTA 6": [
   {
@@ -213,5 +216,45 @@
     2
    ]
   }
- ]
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITEのボラ「憂いを帯びた眼差し」【MKフォト】",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.bc835da6aa5b4138823eb05a88562f4b_R.jpg"
+  },
+  {
+   "headline": "A2O LITE 영-오아, 화사한 코엑스의 밤 [포토엔HD]",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO Harry Potter Series Premieres Christmas Day With 2 Episodes and a 25 Days of Hogwarts Campaign",
+   "highlight": "Premieres Christmas Day",
+   "blurb": "HBO's Harry Potter series premieres Christmas Day with two episodes, alongside a 25 Days of Hogwarts campaign.",
+   "weight": "hero",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   },
+   "image": "https://culturecues.co.uk/wp-content/uploads/2026/12/HP-1024x577.webp"
+  }
+ ],
+ "あつ森": []
 }
