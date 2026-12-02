@@ -919,6 +919,13 @@
   "target": 720,
   "v": 3
  },
+ "https://arzuw.news/wp-content/uploads/2026/12/1111_20261202_100122-hd.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "下载失败或不是图片",
+  "dead": true,
+  "day": "2026-12-02"
+ },
  "https://ascendants.in/wp-content/uploads/2026/11/s27-ultra.jpg": {
   "w": 1600,
   "h": 900,
@@ -2046,6 +2053,12 @@
  "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/iKKNlGbuiwhggau.jpg": {
   "w": 690,
   "h": 320,
+  "target": 720,
+  "v": 3
+ },
+ "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vUOovRbuiwjfAyy.jpg": {
+  "w": 1080,
+  "h": 1350,
   "target": 720,
   "v": 3
  },
@@ -7122,7 +7135,7 @@
  "https://storage.united24media.com/og/f/e4/59fba9b3df21042bc36fca0b12657e4f.jpg": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://straightpress.jp/wp-content/uploads/2026/11/hirai11292129.jpg": {

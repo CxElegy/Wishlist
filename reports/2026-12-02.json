@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "704ee262b0cf",
+ "edit_sig": "1dfff3f38372",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1114,36 +1114,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1791407503",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 16,
-     "source": "UNITED24 Media",
-     "title": "Russia Hits Counter-Strike and Dota 2 Creator Valve With First-Ever $72,000 Fine",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTl6NFR3Uk9sQ2YxTl9QdmRCUUwzUjlQaGNTbjBJZVhJa1BMMlNYOG11QlQ2ZnhGOGpnYURmLWV0SnllY19qaHFOUThBZUFvN2llQjRUQ1pwTVlEZWh5cnYyNEdoemw3XzJJbzk2dENBZjZLeFNNbXJFMEV6UmFpWlFsbUQtMV9weE5CTWxoWlpCSTl3WE0wd1llelBYY1hHMUVvbm9HYTd1cWxaWGJIMFhvcjAycE0?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 17,
-     "source": "新浪网",
-     "title": "瑞士轮首战定在晚七点，LGD 想和你一起开场|LGD GAMING|Team Resilience|DreamLeague Season 30|DOTA2",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpd2pUUkZWb3ZPUTliejNteWNOUFFsY05URTByVlhLVFRmQmM1UlJGb1Q2a1BxWS14cnNVdm5DMHpfSjFfSVF4SVE2UlVHMHZvSGtMWnE3a3ctVGNidnNMUVRiUQ?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 18,
-     "source": "搜狐",
-     "title": "全局BP来袭！BLAST如何重塑DOTA2赛事格局？",
-     "url": "https://www.sohu.com/a/1108987874_122001004"
-    },
-    {
-     "date": "2026-11-30",
-     "n": 19,
-     "source": "17173",
-     "title": "《刀塔2》Liquid斩获BLAST冠军，Yandex让二追三失败",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qVHdVTjFBWXlrSHRvRHlWQm1VR0piSkZFX2N0TFYyN29wbmdVOTdLamo0STAtZVFKZ3VvUGdRTGNxalNSdjZmdHB4eFRrVEtfMWUwVjktT2tYc1Voa2pqRnZZdks?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -1185,6 +1155,26 @@
      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-2-players-copping-massive-20-years-bans-following-update.jpg",
      "image_via": "og:image",
      "url": "https://www.dexerto.com/dota2/dota-2-players-receiving-absurdly-long-bans-latest-ranked-update-1037298/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "Russia Hits Counter-Strike and Dota 2 Creator Valve With First-Ever $72,000 Fine",
+     "highlight": "$72,000",
+     "image": "https://storage.united24media.com/og/f/e4/59fba9b3df21042bc36fca0b12657e4f.jpg",
+     "image_via": "og:image",
+     "url": "https://united24media.com/world/russia-hits-counter-strike-and-dota-2-creator-valve-with-first-ever-72000-fine-24896",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-30",
+     "headline": "《刀塔2》Liquid斩获BLAST冠军，Yandex让二追三失败",
+     "highlight": "Liquid斩获BLAST冠军",
+     "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/vUOovRbuiwjfAyy.jpg",
+     "image_via": "JSON-LD",
+     "url": "http://news.17173.com/content/11302026/210917819.shtml",
      "weight": "normal"
     }
    ],

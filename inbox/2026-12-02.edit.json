@@ -306,7 +306,7 @@
   "绝区零": 34,
   "周杰伦": 42,
   "三星手机": 41,
-  "dota2": 15,
+  "dota2": 19,
   "The Mandalorian": 8,
   "ILLIT": 11,
   "MMORPG 新作": 26,
@@ -492,7 +492,8 @@
    "blurb": "DreamLeague Season 30 に出場する下馬評の低いチーム RISE・Froglings・CyberHero を紹介。",
    "weight": "lead",
    "refs": [
-    7
+    7,
+    17
    ]
   },
   {
@@ -520,6 +521,25 @@
    "weight": "normal",
    "refs": [
     13
+   ]
+  },
+  {
+   "headline": "Russia Hits Counter-Strike and Dota 2 Creator Valve With First-Ever $72,000 Fine",
+   "highlight": "$72,000",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
+  },
+  {
+   "headline": "《刀塔2》Liquid斩获BLAST冠军，Yandex让二追三失败",
+   "highlight": "Liquid斩获BLAST冠军",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19,
+    18
    ]
   }
  ],

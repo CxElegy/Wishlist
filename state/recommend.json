@@ -9,6 +9,7 @@
  },
  "images": {
   "https://3c.ltn.com.tw/news/68469": null,
+  "https://arzuw.news/zh/dota-2": "https://arzuw.news/wp-content/uploads/2026/12/1111_20261202_100122-hd.jpg",
   "https://blog.reelgood.com/how-to-watch-from-for-free": null,
   "https://classy-online.jp/prtimes/item-224036/": "https://prtimes.jp/img/187689/5/thumb/d187689-5-5692403780cf040664ba-0.png",
   "https://collabo-cafe.com/events/collabo/kurobas-fleece-roomwear-paseos-2026/": "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg",
@@ -42,7 +43,6 @@
   "https://today.line.me/tw/v3/posts/list/article/2D9XKma": "https://today-obs.line-scdn.net/0hNu10THGDEVoMSQw4iXZuDTQfHSs_LwtTLn9cPi9OTD8mZVcNMC1COS8eH3YoflMNLHtZbnlAHDkpelFbYw/w1200",
   "https://travel.yam.com/article/141798": "https://ytimg.yam.com/img/blob/20261201/1200x630/10290374.jpg",
   "https://udn.com/news/story/7320/9902862": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/26/35554948.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-  "https://united24media.com/world/russia-hits-counter-strike-and-dota-2-creator-valve-with-first-ever-72000-fine-24896": "https://storage.united24media.com/og/f/e4/59fba9b3df21042bc36fca0b12657e4f.jpg",
   "https://weverse.io/whib/media/4-244386063": "https://phinf.wevpstatic.net/MjAyNjExMzBfMjkx/MDAxNzk2MDI5MjU5Mzcw.B6oaRXmZJAGG0HKa8xtsgKgj2fd9joS5H_qRF3yX0UAg.Hy6jqq6-7hr5LzLa_fidpRikSN5COLaWLPr989a0TIkg.JPEG/maxresdefault.jpg?type=w1414",
   "https://www.animatetimes.com/news/details.php?id=1791876036&pagemode=amp": "https://img2.animatetimes.com/2026/10/43da3fd247a8776dee5250eaf1ba64476acddd286b1e69_46084719_247e14ecf20f706e295cf87ae42e81cc7a816be6.jpg",
   "https://www.cbci.co.kr/news/articleView.html?idxno=632649": null,
@@ -1111,27 +1111,6 @@
    "because": "dota2",
    "date": "2026-12-02",
    "hits": [],
-   "image": "https://storage.united24media.com/og/f/e4/59fba9b3df21042bc36fca0b12657e4f.jpg",
-   "kind": "board",
-   "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
-   "score": 5,
-   "source": "UNITED24 Media",
-   "taste": [
-    [
-     "作品:dota2",
-     1
-    ]
-   ],
-   "title": "Russia Hits Counter-Strike and Dota 2 Creator Valve With First-Ever $72,000 Fine",
-   "url": "https://united24media.com/world/russia-hits-counter-strike-and-dota-2-creator-valve-with-first-ever-72000-fine-24896",
-   "words": [],
-   "work": "dota2"
-  },
-  {
-   "batch": 5,
-   "because": "dota2",
-   "date": "2026-12-02",
-   "hits": [],
    "image": "https://techchina.nancai.net/2026/1119/36a6e06631b55b0.jpg",
    "kind": "board",
    "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
@@ -1145,6 +1124,27 @@
    ],
    "title": "DOTA2 怎么改名？DOTA2 游戏昵称修改操作方法",
    "url": "https://tech.china.com/lieqi/20261202/12021989161.html",
+   "words": [],
+   "work": "dota2"
+  },
+  {
+   "batch": 5,
+   "because": "dota2",
+   "date": "2026-12-02",
+   "hits": [],
+   "image": "https://arzuw.news/wp-content/uploads/2026/12/1111_20261202_100122-hd.jpg",
+   "kind": "board",
+   "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
+   "score": 5,
+   "source": "Arzuw.news",
+   "taste": [
+    [
+     "作品:dota2",
+     1
+    ]
+   ],
+   "title": "土库曼斯坦参加独联体+运动会Dota 2比赛",
+   "url": "https://arzuw.news/zh/dota-2",
    "words": [],
    "work": "dota2"
   },
@@ -1673,15 +1673,15 @@
    8
   ],
   [
-   "galaxy",
-   7
-  ],
-  [
    "作品:三星手机",
    7
   ],
   [
    "三星 Galaxy",
+   7
+  ],
+  [
+   "galaxy",
    7
   ]
  ]
