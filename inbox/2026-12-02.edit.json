@@ -7,7 +7,8 @@
    "weight": "lead",
    "refs": [
     8,
-    11
+    11,
+    130
    ],
    "image": "https://www.bing.com/th?id=ONUT.98orNtuQQVhmPLYNJKDpBA&pid=News&w=1200"
   },
@@ -31,7 +32,8 @@
     74,
     60,
     86,
-    97
+    97,
+    122
    ]
   },
   {
@@ -45,7 +47,9 @@
     62,
     99,
     96,
-    91
+    91,
+    117,
+    123
    ]
   },
   {
@@ -81,7 +85,9 @@
     32,
     36,
     31,
-    34
+    34,
+    47,
+    45
    ],
    "image": "https://biz.chosun.com/resizer/v2/GBSWGNBSMQ4DCYJTGM4TGNBRMY.jpg?auth=7007120432daebb56b3bf9086e359cf5d93c29bc116ef775346bbbd1485226a9&width=572&height=300&smart=true"
   },
@@ -124,7 +130,9 @@
     21,
     30,
     29,
-    31
+    31,
+    32,
+    33
    ],
    "event": {
     "date": "2026-12-25",
@@ -199,7 +207,9 @@
    "refs": [
     1,
     2,
-    85
+    85,
+    93,
+    90
    ]
   },
   {
@@ -211,7 +221,8 @@
     4,
     24,
     75,
-    76
+    76,
+    88
    ]
   },
   {
@@ -280,23 +291,23 @@
   }
  ],
  "_covered": {
-  "GTA 6": 108,
-  "A2O LITE": 40,
-  "哈利波特剧集": 31,
-  "漫威电影": 86,
+  "GTA 6": 130,
+  "A2O LITE": 47,
+  "哈利波特剧集": 34,
+  "漫威电影": 99,
   "绝区零": 25,
-  "周杰伦": 25,
-  "三星手机": 38,
-  "dota2": 11,
+  "周杰伦": 35,
+  "三星手机": 41,
+  "dota2": 15,
   "The Mandalorian": 8,
-  "ILLIT": 5,
-  "MMORPG 新作": 10,
+  "ILLIT": 11,
+  "MMORPG 新作": 21,
   "あつ森": 5,
   "猫用品": 4,
-  "Astrae Oratio": 1,
+  "Astrae Oratio": 4,
   "FROM": 1,
   "Vaundy": 1,
-  "滑雪": 15,
+  "滑雪": 19,
   "ぐでたま": 6,
   "チェーンソーマン": 4,
   "gelato pique": 3,
@@ -312,7 +323,8 @@
     4,
     6,
     8,
-    17
+    17,
+    35
    ]
   },
   {
@@ -329,7 +341,9 @@
     23,
     19,
     24,
-    25
+    25,
+    30,
+    27
    ]
   },
   {
@@ -349,7 +363,11 @@
    "weight": "normal",
    "refs": [
     5,
-    7
+    7,
+    26,
+    32,
+    33,
+    34
    ]
   }
  ],
@@ -484,6 +502,15 @@
    "refs": [
     8
    ]
+  },
+  {
+   "headline": "Dota 2 players receiving absurdly long bans after latest ranked update",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
   }
  ],
  "The Mandalorian": [
@@ -561,7 +588,20 @@
    "weight": "normal",
    "refs": [
     4,
-    5
+    5,
+    10,
+    11
+   ]
+  },
+  {
+   "headline": "ILLIT、K-POPアーティスト唯一の快挙！ユーチューブ年間ランキングで世界を席巻 日本でも4位に",
+   "highlight": "日本でも4位",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -635,7 +675,26 @@
    ]
   }
  ],
- "Astrae Oratio": [],
+ "Astrae Oratio": [
+  {
+   "headline": "Astrae Oratio Closed Beta Players Spend Nearly 80,000 Hours in the Game Ahead of 2027 Launch",
+   "highlight": "2027 Launch",
+   "blurb": "Closed beta players logged nearly 80,000 hours ahead of the 2027 launch.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "《阿索拉：星之祈願》預告將於韓國AGF 2026 展出PC 版本並提供現場試玩",
+   "highlight": "PC 版本",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "FROM": [
   {
    "headline": "Why Isn’t ‘From’ Getting a Season 6? Creators Explain the Show’s ‘Endgame’",
@@ -675,7 +734,8 @@
    "weight": "normal",
    "refs": [
     2,
-    4
+    4,
+    19
    ]
   },
   {
