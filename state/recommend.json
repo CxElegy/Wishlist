@@ -44,9 +44,9 @@
   "https://pets.udn.com/pets/amp/story/122674/9900411": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35550948.png&M=1&s=Y&x=0&y=0&sw=600&sh=400&sl=W&fw=800&exp=3600",
   "https://pointed.jp/2026/11/27/kpop-demon-hunters-soundtrack-japan-deluxe/": "https://pointed.jp/wp-content/uploads/2026/11/artwork_small.jpg",
   "https://prtimes.jp/main/html/rd/p/000000093.000047181.html": "https://prcdn.freetls.fastly.net/release_image/47181/93/47181-93-a0654a9ddc6e0f6861e734a0a36fa37a-3000x1688.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "https://qooah.com/2026/12/02/major-patch-released-for-gta-6-01-003-000/": "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp",
   "https://shopping.yahoo.com/gift-ideas/articles/20-cutest-snoopy-gifts-thatll-201700869.html": "https://s.yimg.com/lo/mysterio/api/f70fb69290008c340cd841205340b3b0aa63cd1a5543d5303f2edb106c0fabff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgood_housekeeping_ecomm_articles_921%2Ff90637695533e8c043657082da6ff0b2.png",
   "https://sporked.com/article/starbucks-just-dropped-the-cutest-cloudy-cups-mugs/": "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg",
-  "https://sunmedia.tw/news/technology/1796079183-%E3%80%8A%E4%BF%A0%E7%9B%9C%E7%8D%B5%E8%BB%8A%E6%89%8B%20VI%E3%80%8B%E9%A6%96%E6%97%A5%E7%8B%82%E8%B3%A3%2037.9%20%E5%84%84%E7%BE%8E%E5%85%83%E3%80%80%E9%80%9F%E9%A3%9F%E5%B7%A8%E9%A0%AD%E7%98%8B%E6%90%B6%E5%91%A8%E9%82%8A%E8%A1%8C%E9%8A%B7%E7%86%B1%E6%BD%AE": "https://image.sunmedia.tw/banners/b807f838-4df7-42e1-a637-3310694b478b.jpeg",
   "https://supertaste.tvbs.com.tw/food/362702": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg",
   "https://thetab.com/2026/12/01/vicki-from-gta-6-sounds-so-familiar-because-shes-voiced-by-an-orange-is-the-new-black-actor": "https://cdn.thetab.com/uploads/2026/12/claudias-canva-chaos-viii-39.png",
   "https://today.line.me/tw/v3/posts/list/article/GgNJL7y": "https://today-obs.line-scdn.net/0hcI6I7LwNPGYLMCEEI5FDMTNmMBc4ViZvKVdwUns2Z1B1HHgzZwZvBSdiN0p2Bi9iKwJ2UitiN1AmAnNkMg/w1200",
@@ -848,6 +848,27 @@
   },
   {
    "batch": 1,
+   "because": "GTA 6",
+   "date": "2026-12-01",
+   "hits": [],
+   "image": "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp",
+   "kind": "board",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
+   "score": 8,
+   "source": "Qooah",
+   "taste": [
+    [
+     "作品:GTA 6",
+     6
+    ]
+   ],
+   "title": "《GTA 6》大型修補程式推送，修復主線卡進度、崩潰、NPC異常與畫面問題",
+   "url": "https://qooah.com/2026/12/02/major-patch-released-for-gta-6-01-003-000/",
+   "words": [],
+   "work": "GTA 6"
+  },
+  {
+   "batch": 2,
    "because": "三星手机",
    "date": "2026-12-01",
    "hits": [
@@ -878,27 +899,6 @@
     "galaxy"
    ],
    "work": "三星手机"
-  },
-  {
-   "batch": 2,
-   "because": "GTA 6",
-   "date": "2026-12-01",
-   "hits": [],
-   "image": "https://image.sunmedia.tw/banners/b807f838-4df7-42e1-a637-3310694b478b.jpeg",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "商傳媒",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "《俠盜獵車手 VI》首日狂賣 37.9 億美元 速食巨頭瘋搶周邊行銷熱潮",
-   "url": "https://sunmedia.tw/news/technology/1796079183-%E3%80%8A%E4%BF%A0%E7%9B%9C%E7%8D%B5%E8%BB%8A%E6%89%8B%20VI%E3%80%8B%E9%A6%96%E6%97%A5%E7%8B%82%E8%B3%A3%2037.9%20%E5%84%84%E7%BE%8E%E5%85%83%E3%80%80%E9%80%9F%E9%A3%9F%E5%B7%A8%E9%A0%AD%E7%98%8B%E6%90%B6%E5%91%A8%E9%82%8A%E8%A1%8C%E9%8A%B7%E7%86%B1%E6%BD%AE",
-   "words": [],
-   "work": "GTA 6"
   },
   {
    "batch": 2,
@@ -1903,11 +1903,11 @@
    7
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
