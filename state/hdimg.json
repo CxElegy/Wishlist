@@ -5967,12 +5967,6 @@
   "target": 720,
   "v": 3
  },
- "https://ogre.natalie.mu/media/pp/static/music/everydayfashion-moritahikaru/thumb_ogp.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://p2.bahamut.com.tw/B/2KU/14/4529a8f0337e0c4e2f115aeb2c219qq5.PNG": {
   "w": 579,
   "h": 326,
@@ -6303,6 +6297,12 @@
  "https://prcdn.freetls.fastly.net/release_image/25615/4009/25615-4009-3434cc7ccff1bca416a7d527ec969a7e-1415x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 891,
   "h": 1260,
+  "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/33130/381/33130-381-e6637dc51703b3c3fa7e40c47e7407b4-1920x1081.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1920,
+  "h": 1081,
   "target": 1280,
   "v": 3
  },
@@ -7898,6 +7898,57 @@
   "c": "#3d4b51",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.T2nNncZOXqirrIF53M5PAQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 367,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.443,
+  "local": "pics/53978d224b310fad.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    5,
+    6,
+    2,
+    2,
+    46,
+    31,
+    7,
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    4,
+    21,
+    21,
+    16,
+    3,
+    3,
+    3,
+    8,
+    9,
+    7,
+    4
+   ]
+  ],
+  "c": "#b1bfd0",
+  "k": null,
+  "p": [
+   0.463,
+   0.083,
+   0.701,
+   0.662
+  ]
  },
  "https://www.bing.com/th?id=ONUT.XjCfDZEZAmMcbkQrHGIWDA&pid=News&w=1200": {
   "w": 700,

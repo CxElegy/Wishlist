@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "c387dd0bbfee",
+ "edit_sig": "60510c04b241",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -527,15 +527,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 5,
-     "source": "PR TIMES",
-     "title": "Neakasaのオープン型全自動猫トイレ「M9」が国際デザイン賞「2026 MUSE Design Awards」金賞を受賞",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EODZKZC1waXBrSWVTdU0wUlBvWmZFUkRSMjFNX1NMNDYzN0x4NjRWVnY1Ul9HVjVMUHNSWkkzMzJLbVUzWWJRRVB1YXpqRC0yWjR5cnM2NklTazY5MkZWQ001Y1I0OTlxYWc?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -556,6 +547,16 @@
      "image": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2026/12/847737-Wellness-Pet-Asia-jpg-400-zDbXQp.jpg",
      "image_via": "og:image",
      "url": "https://macaubusiness.com/wellness-launches-new-wet-cat-food-range-for-every-life-stage-and-different-needs/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "Neakasaのオープン型全自動猫トイレ「M9」が国際デザイン賞「2026 MUSE Design Awards」金賞を受賞",
+     "highlight": "金賞を受賞",
+     "image": "https://prcdn.freetls.fastly.net/release_image/33130/381/33130-381-e6637dc51703b3c3fa7e40c47e7407b4-1920x1081.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.jp/main/html/rd/p/000000381.000033130.html",
      "weight": "normal"
     }
    ],
