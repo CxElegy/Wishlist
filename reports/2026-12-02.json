@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "d15643c05f30",
+ "edit_sig": "16e8bcc455ed",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -916,16 +916,6 @@
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-01",
-     "headline": "Vaundy、自身初のライブ音源を配信へ 東京ドーム公演での“圧倒的な歌唱力”を収録",
-     "highlight": "",
-     "image": "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg",
-     "image_via": "正文图（5 枚から）",
-     "url": "https://www.sanyonews.jp/photo/detail?article_id=1981032",
-     "weight": "hero"
-    },
-    {
      "blurb": "オリコンのストリーミング上位動向で、Vaundy「しわあわせ」が最高2位を記録。",
      "date": "2026-12-01",
      "headline": "【オリコン】Vaundy「しわあわせ」ストリーミング最高2位、「ラブリーズン」2週連続1位",
@@ -934,6 +924,16 @@
      "image_via": "og:image",
      "url": "https://www.saga-s.co.jp/articles/gallery/1823163?ph=1",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Vaundy、自身初のライブ音源を配信へ 東京ドーム公演での“圧倒的な歌唱力”を収録",
+     "highlight": "自身初のライブ音源を配信へ",
+     "image": "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg",
+     "image_via": "正文图（5 枚から）",
+     "url": "https://www.sanyonews.jp/photo/detail?article_id=1981032",
+     "weight": "normal"
     }
    ],
    "subtitle": "演唱会",

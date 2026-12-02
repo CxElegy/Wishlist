@@ -1,32 +1,32 @@
 {
- "admin": "128644c17da6",
- "admin-ai": "ba819773b531",
+ "admin": "a641beeca20a",
+ "admin-ai": "6335ec6e1410",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "0305a0d1"
+   "6c6c5c11"
   ],
   "tokens": [
    "AI 編集のトークン",
    "2774fa90"
   ]
  },
- "admin-boards": "cdae4d269446",
+ "admin-boards": "9621297f36d8",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "e1d802cd"
+   "e2944acf"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "99c27c5f492e",
+ "admin-emblem": "2607ef5f732d",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "1c21042d"
+   "6d369aac"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "b8324276cd8f",
+ "admin-now": "506572bebfaa",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "aa4175a5"
+   "bb2079c2"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "6d39caa6"
   ]
  },
- "admin-system": "263be584b670",
+ "admin-system": "2b866015e9c1",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "ed03051c"
+   "4223df8e"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -78,7 +78,7 @@
   ]
  },
  "admin_marks": {},
- "heat": "cc92e831b52c",
+ "heat": "a3cab412b155",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "d26e63a4"
+   "586091fc"
   ],
   "ranking": [
    "ランキング",
-   "d0becf1f"
+   "1fb95ff9"
   ]
  },
- "index": "b0f03a3d6aa2",
+ "index": "d63da9bbd6a6",
  "index_marks": {
   "front": [
    "トップ",
-   "3aea5aff"
+   "7824c804"
   ],
   "picks": [
    "気になるかも？",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "ae4b04b1"
+   "6ba5b6e0"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "5cd889b6"
+   "df05ab2b"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -181,7 +181,7 @@
   ],
   "w-da15ac21": [
    "Vaundy",
-   "e0842192"
+   "c069e01e"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
@@ -196,6 +196,6 @@
    "3c36ee29"
   ]
  },
- "updated": "12.02 20:42",
+ "updated": "12.02 20:49",
  "wishlist": "5d3854cfc86f"
 }
