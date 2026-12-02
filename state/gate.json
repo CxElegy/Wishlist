@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-02T05:31:05+00:00",
+ "checked": "2026-12-02T05:35:17+00:00",
  "fired": {
-  "at": "2026-12-02T04:32:23+00:00",
+  "at": "2026-12-02T05:35:17+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -85,25 +85,23 @@
    "edit": 15
   },
   "2026-12-02": {
-   "edit": 8
+   "edit": 9
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-02T04:32:23+00:00",
+    "at": "2026-12-02T05:35:17+00:00",
     "attempts": 1,
     "day": "2026-12-02",
-    "prog": 316,
-    "resp": "cse_01W4x6f8e9saCZL1WnFMHYNu",
-    "sig": "4da71a71c441"
+    "prog": 410,
+    "resp": "",
+    "sig": "cd6bb2255649"
    },
    "items": [
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "gelato pique",
     "lib:NBA",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
@@ -113,31 +111,25 @@
     "lib:葬送のフリーレン",
     "lib:観葉植物",
     "あつ森",
-    "チェーンソーマン",
     "哈利波特剧集",
-    "日本顶级网球赛事",
-    "猫用品"
+    "日本顶级网球赛事"
    ],
-   "last_batch": "2026-12-02T05:14:58+00:00",
+   "last_batch": "2026-12-02T05:32:59+00:00",
    "last_error": {
     "at": "2026-12-02T02:39:54+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 397,
+   "prog": 410,
    "prog_day": "2026-12-02",
    "ripe": [
-    "MMORPG 新作",
     "The Mandalorian",
-    "gelato pique",
-    "チェーンソーマン",
-    "日本顶级网球赛事",
-    "猫用品"
+    "日本顶级网球赛事"
    ],
-   "sig": "0d2980ac060d",
+   "sig": "cd6bb2255649",
    "token_cap": 1000000,
-   "tokens_today": 411258,
-   "why": "整理待ちの記事 114 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 416300,
+   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -382,11 +374,11 @@
    "runs": 16
   },
   "2026-12-02": {
-   "batches": 19,
-   "cr": 7929962,
-   "cw": 374158,
-   "in": 218,
-   "out": 36882,
+   "batches": 23,
+   "cr": 8279385,
+   "cw": 377535,
+   "in": 226,
+   "out": 38539,
    "runs": 7
   }
  }
