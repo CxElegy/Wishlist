@@ -22,7 +22,10 @@
     31,
     33,
     35,
-    45
+    45,
+    54,
+    61,
+    62
    ]
   },
   {
@@ -41,7 +44,8 @@
    "weight": "normal",
    "refs": [
     11,
-    1
+    1,
+    58
    ]
   },
   {
@@ -54,26 +58,29 @@
     44,
     29,
     30,
-    37
+    37,
+    60,
+    59,
+    64
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 53,
-  "GTA 6": 39,
+  "漫威电影": 67,
+  "GTA 6": 57,
   "周杰伦": 9,
   "三星手机": 8,
   "猫用品": 4,
-  "A2O LITE": 3,
+  "A2O LITE": 11,
   "哈利波特剧集": 3,
   "あつ森": 1,
   "Astrae Oratio": 2,
   "The Mandalorian": 1,
-  "dota2": 11,
+  "dota2": 16,
   "チェーンソーマン": 5,
   "绝区零": 4,
   "gelato pique": 2,
-  "ILLIT": 1,
+  "ILLIT": 8,
   "MMORPG 新作": 1,
   "Vaundy": 1,
   "滑雪": 1
@@ -86,7 +93,8 @@
    "weight": "lead",
    "refs": [
     21,
-    7
+    7,
+    56
    ],
    "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg"
   },
@@ -107,7 +115,9 @@
    "weight": "normal",
    "refs": [
     3,
-    8
+    8,
+    45,
+    53
    ]
   },
   {
@@ -253,6 +263,27 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "李圣经与Winter型格迎圣诞A2O LITE出道后首出席品牌活动",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "headline": "A2O LITE 아윤, 사랑스러운 하트 [포토엔HD]",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -344,6 +375,35 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "XG 首局56 分钟告负，Nemsis 拿下开门红，第二局怎么打？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15,
+    12
+   ]
+  },
+  {
+   "headline": "34 比 20 的 KDA，LGD 用两组胜利拿下DreamLeague 第三十季",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13,
+    14
+   ]
+  },
+  {
+   "headline": "Dota 2 Patch 7.42 Best Heroes After BLAST SLAM IX",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -419,7 +479,21 @@
    "blurb": "",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    6
+   ]
+  },
+  {
+   "headline": "아일릿, 日 앙코르 공연 전석 매진⋯뜨거운 티켓 파워",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3,
+    4,
+    5,
+    7
    ]
   }
  ],

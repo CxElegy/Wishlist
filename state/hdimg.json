@@ -210,6 +210,57 @@
   "target": 720,
   "v": 3
  },
+ "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
+  "w": 1269,
+  "h": 711,
+  "target": 720,
+  "v": 3,
+  "local": "pics/da3192d9386b2ceb.webp",
+  "out": [
+   1269,
+   711
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    12,
+    7,
+    12,
+    8,
+    6,
+    8,
+    10,
+    9,
+    8,
+    8,
+    5,
+    6
+   ],
+   [
+    13,
+    9,
+    11,
+    11,
+    8,
+    6,
+    4,
+    4,
+    4,
+    4,
+    13,
+    13
+   ]
+  ],
+  "c": "#5e5f45",
+  "k": null,
+  "p": [
+   0.215,
+   0.918,
+   0.268,
+   1.0
+  ]
+ },
  "http://wx1.sinaimg.cn/middle/008HYumVgy1ijeklrd7juj30lb09y0ud.jpg": {
   "w": 767,
   "h": 358,
@@ -378,6 +429,52 @@
    0.934,
    0.987
   ],
+  "p": null
+ },
+ "http://wx2.sinaimg.cn/middle/809865c3ly1ijmwno73d9j229o19yqv6.jpg": {
+  "w": 2000,
+  "h": 1125,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8c2cb8ea9f013677.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    11,
+    9,
+    9,
+    11,
+    12,
+    9,
+    9,
+    8,
+    7,
+    9,
+    5
+   ],
+   [
+    4,
+    10,
+    3,
+    11,
+    13,
+    13,
+    8,
+    7,
+    8,
+    7,
+    5,
+    12
+   ]
+  ],
+  "c": "#452923",
+  "k": null,
   "p": null
  },
  "http://wx3.sinaimg.cn/middle/005XdLa2gy1ijive3nv4jj31qi267x6p.jpg": {
@@ -1839,6 +1936,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png": {
+  "w": 1280,
+  "h": 721,
+  "target": 1280,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=news&key=gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81&lang=zh-Hant&u=tpf8zf&v=3": {
   "w": 1200,
   "h": 630,
@@ -1926,6 +2029,12 @@
  "https://hips.hearstapps.com/hmg-prod/images/a947c3ee-813a-473f-9fd6-b5fc0fd1e5c3.jpeg?crop=0.832xw:0.832xh;0.082xw,0.137xh&resize=1200:*": {
   "w": 1200,
   "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://hk.on.cc/hk/bkn/cnt/entertainment/20261202/photo/bkn-20261202170251999-1202_00862_001_02b.jpg?20261202170251": {
+  "w": 780,
+  "h": 1139,
   "target": 1280,
   "v": 3
  },
@@ -2674,6 +2783,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iCHsr.img": {
+  "w": 650,
+  "h": 854,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ibTRi.img": {
   "w": 322,
   "h": 581,
@@ -3000,6 +3115,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.382
+ },
+ "https://img.etoday.co.kr/pto_db/2026/12/20261203080436_2427564_1200_844.jpg": {
+  "w": 1200,
+  "h": 844,
+  "target": 720,
+  "v": 3
  },
  "https://img.gamewith.jp/article/thumbnail/gamearticle/11666/rectangle/66585.png?t=1796175405": {
   "w": 600,
