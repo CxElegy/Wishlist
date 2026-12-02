@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-02T11:36:09+00:00",
+ "changed": true,
+ "checked": "2026-12-02T12:17:57+00:00",
  "fired": {
   "at": "2026-12-02T11:36:09+00:00",
   "results": {
@@ -100,36 +100,29 @@
     "sig": "5016f5c04071"
    },
    "items": [
-    "Vaundy",
-    "gelato pique",
-    "lib:Ado",
-    "lib:ブラッククローバー 第2期",
-    "lib:生徒会にも穴はある！",
-    "ぐでたま",
-    "チェーンソーマン",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:原神",
     "星巴克马克杯",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-02T10:42:22+00:00",
+   "last_batch": "2026-12-02T12:04:03+00:00",
    "last_error": {
     "at": "2026-12-02T02:39:54+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 591,
+   "prog": 600,
    "prog_day": "2026-12-02",
-   "ripe": [
-    "Vaundy",
-    "gelato pique",
-    "ぐでたま",
-    "チェーンソーマン",
-    "猫用品"
-   ],
-   "sig": "5016f5c04071",
+   "ripe": [],
+   "sig": "40c67469cb3a",
    "token_cap": 1000000,
-   "tokens_today": 642972,
-   "why": "整理待ちの記事 45 件（10 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 690639,
+   "why": "整理待ちの記事 87 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -374,12 +367,12 @@
    "runs": 16
   },
   "2026-12-02": {
-   "batches": 32,
-   "cr": 13591853,
-   "cw": 585881,
-   "in": 366,
-   "out": 56725,
-   "runs": 11
+   "batches": 37,
+   "cr": 14436706,
+   "cw": 630094,
+   "in": 391,
+   "out": 60154,
+   "runs": 12
   }
  }
 }
