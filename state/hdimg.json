@@ -1524,6 +1524,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn2.ettoday.net/images/9038/e9038714.jpg": {
+  "w": 1170,
+  "h": 641,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn2.techbang.com/system/excerpt_images/135227/original/5eb6fe8a6f54f814d3cfa93c2e00dc77.jpg?1795763115": {
   "w": 1200,
   "h": 630,
@@ -2982,6 +2988,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.cava.tw/cava2022/news/2026/12/02/1796251000_19556.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://img.digitimes.com/newsimg/2026/1202/776701-1-2vmxu_l.jpg": {
   "w": 1024,
   "h": 682,
@@ -3379,6 +3391,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://massivelyop.com/wp-content/uploads/2026/07/everquest-eqlegends-10-1.jpg": {
+  "w": 880,
+  "h": 290,
+  "target": 1280,
+  "v": 3
+ },
  "https://massivelyop.com/wp-content/uploads/2026/07/necesse-love.jpg": {
   "w": 880,
   "h": 290,
@@ -3484,7 +3502,7 @@
  "https://mikiki.ismcdn.jp/mwimgs/c/0/-/img_c0d220bbb81bb85f29b87616c5b03c4e575251.jpg": {
   "w": 1680,
   "h": 1007,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg": {
@@ -5844,6 +5862,52 @@
   "target": 1280,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/18505/4675/18505-4675-bfa356e933227a2314183613a7979596-437x321.png": {
+  "w": 437,
+  "h": 321,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.503,
+  "local": "pics/cb257c007f708ba5.webp",
+  "out": [
+   1280,
+   940
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    4,
+    5,
+    13,
+    8,
+    10,
+    8,
+    10,
+    19,
+    7,
+    5,
+    4
+   ],
+   [
+    3,
+    6,
+    0,
+    5,
+    7,
+    22,
+    23,
+    27,
+    7,
+    0,
+    0,
+    0
+   ]
+  ],
+  "c": "#cac7bf",
+  "k": null,
+  "p": null
+ },
  "https://prcdn.freetls.fastly.net/release_image/194608/2/194608-2-248948d3fdf55484983d981cb0e98d07-2102x1401.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1890,
   "h": 1260,
@@ -5974,6 +6038,13 @@
   "c": "#a2a0a1",
   "k": null,
   "p": null
+ },
+ "https://prtimes.jp/img/24668/4180/resize/d24668-4180-4189631512fd42f37f9b-0.jpg": {
+  "w": 650,
+  "h": 434,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.324
  },
  "https://prtimes.jp/img/53318/103/resize/d53318-103-07f723a568e216c21f17-0.png": {
   "w": 650,
@@ -6275,6 +6346,12 @@
  "https://static.futunn.com/futunn_news_nuxt/static/img/nn_flash_img.png": {
   "w": 1840,
   "h": 1380,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/30/619adc2f/gta_vi_6.jpg.webp": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -6779,12 +6856,6 @@
   "target": 720,
   "v": 3
  },
- "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png": {
-  "w": 1024,
-  "h": 682,
-  "target": 720,
-  "v": 3
- },
  "https://thedroidguy.com/wp-content/uploads/2026/11/galaxy-s27-ultra-release-date.png": {
   "w": 1200,
   "h": 675,
@@ -7160,12 +7231,6 @@
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.IQRt8Kyag2o-OKGSD6LUmQ&pid=News&w=536": {
-  "w": 466,
-  "h": 700,
   "target": 720,
   "v": 3
  },

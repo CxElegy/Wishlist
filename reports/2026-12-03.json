@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "f3369617af65",
+ "edit_sig": "43b2c9ef5cf7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -81,8 +81,8 @@
      "date": "2026-12-02",
      "headline": "Exclusive: The Secret Document Revealing What ‘GTA VI’ Paid for Music",
      "highlight": "What ‘GTA VI’ Paid for Music",
-     "image": "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png",
-     "image_via": "og:image",
+     "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/30/619adc2f/gta_vi_6.jpg.webp",
+     "image_via": "og:image（其它来源）",
      "url": "https://theankler.com/exclusive-the-secret-document-revealing-what-gta-vi-paid-for-music/",
      "weight": "normal"
     },
@@ -123,17 +123,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "A year-end roundup of the most surprising MMO news stories of 2026.",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "End-of-year Eleven: The most surprising MMO news stories of 2026",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUG1WMmtreVc2bmJyZFEwenk2Z09GakVmS1VQT28zazVQWDhGeTVuNGFQTUJBM2F1ZndMRVJ6cFpTNlVaTmdXWFJjSHh4ejVzanBRZWlDeEVkQTNoSXd4NWJObjhfWlo5N0kzcU02TURSbGlGYUZzSzZubE96ZjVkYlBZeDZUYmxUU1J0T0dVb0NFdlpWMmhrMk1sRFlvTktJ?oc=5"
+     "headline": "End-of-year Eleven: The most surprising MMO news stories of 2026",
+     "highlight": "most surprising MMO news",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/07/everquest-eqlegends-10-1.jpg",
+     "image_via": "og:image",
+     "url": "https://massivelyop.com/2026/12/02/end-of-year-eleven-the-most-surprising-mmo-news-stories-of-2026/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -150,17 +152,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "志賀高原 焼額山スキー場と志賀高原プリンスホテルが営業を開始。",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "Infoseek",
-     "title": "志賀高原 焼額山スキー場・志賀高原プリンスホテルの営業を開始します",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZmhidU95Nm05ci1iekY5NFBiZEpkVGNiOXJHeW9UWkFNQVdjSlpJWi1LaWhrdDZzNTUzeFFVLW1ralpXOWpSaE9HbzBCcndIYmVlX012MzkyNmhVWDZIRjIxQUlTbWIzeTNIaE5IUTdvUQ?oc=5"
+     "headline": "志賀高原 焼額山スキー場・志賀高原プリンスホテルの営業を開始します",
+     "highlight": "営業を開始",
+     "image": "https://prtimes.jp/img/24668/4180/resize/d24668-4180-4189631512fd42f37f9b-0.jpg",
+     "image_via": "正文图（2 枚から）",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000004180_000024668/",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -288,17 +292,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "ETtoday星光雲| ETtoday新聞雲",
-     "title": "AI歌曲擊敗TXT、ILLIT奪冠！金在中心疼真人歌手：只有我這麼想？",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNy1QeGppUzFRUnJXZFNnVi1NeUNMTGRJTUM2LThmdUtxaGdLSnQtY3dYT29LTVNXMENvOHptM3hsSUtjeXBvSDBqenR3UdIBTEFVX3lxTFBidzlxaExMSFNoRW1tMmwzODRFOXgyc1FYSzNzSVNFTXpURHJlSkw0SWlyS1NWejVtbldhR2cxU0pQbmh2VDFuZ0FSMXg?oc=5"
+     "headline": "AI歌曲擊敗TXT、ILLIT奪冠！金在中心疼真人歌手：只有我這麼想？",
+     "highlight": "ILLIT奪冠",
+     "image": "https://cdn2.ettoday.net/images/9038/e9038714.jpg",
+     "image_via": "og:image",
+     "url": "https://star.ettoday.net/news/3280676",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -448,24 +454,34 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "「SNIDEL」や「gelato pique」の限定商品を販売するほか、MA CARD会員様10％OFFキャンペーンやポイントアップも実施。",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "造咖",
-     "title": "7大美食聯名盤點！CoCo×酷洛米周邊超燒、GELATO PIQUE CAFE×史努比萌翻",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TN2dJSE83blNjNkRhTmRGdXhIaU5OY01FSE9oaXZ0Q1JYSTJiQ1pBajRPV04zakg1SnhJU253cjhNaFpHeHBSWWYtVmM2YS1YNFdJRElEUQ?oc=5"
+     "event": {
+      "date": "2026-12-09",
+      "label": "オープン",
+      "place": "アトレ中野店"
+     },
+     "headline": "USAGI ONLINE STORE アトレ中野店が12月9日(水)オープン！限定アイテムやスペシャルノベルティをご用意！",
+     "highlight": "12月9日(水)オープン",
+     "image": "https://prcdn.freetls.fastly.net/release_image/18505/4675/18505-4675-bfa356e933227a2314183613a7979596-437x321.png",
+     "image_via": "og:image",
+     "url": "https://www.jiji.com/jc/article?k=000004675.000018505&g=prt",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-02",
-     "n": 2,
-     "source": "時事ドットコム",
-     "title": "USAGI ONLINE STORE アトレ中野店が12月9日(水)オープン！限定アイテムやスペシャルノベルティをご用意！",
-     "url": "https://www.jiji.com/jc/article?k=000004675.000018505&g=prt"
+     "headline": "7大美食聯名盤點！CoCo×酷洛米周邊超燒、GELATO PIQUE CAFE×史努比萌翻",
+     "highlight": "GELATO PIQUE CAFE×史努比",
+     "image": "https://img.cava.tw/cava2022/news/2026/12/02/1796251000_19556.jpg",
+     "image_via": "og:image",
+     "url": "https://cava.tw/lifestyle/travel-food/268659",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
@@ -599,17 +615,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-01",
-     "n": 1,
-     "source": "Mikiki by TOWER RECORDS",
-     "title": "夏フェス出演者の作品を聴こう! Vaundy × yama、BAND-MAID、PUFFY、キタニタツヤ、岡村靖幸 × 中島健人、エルミーン × 藤井 風……",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fX19GamV3NElwdFpySFI2OVh0b2o1OGxTcjFweC1IekxqbW5rcDllZV9jZWJmZWtIV0F0SGN0UXVEbDlUNlNkVldycVIwWFU4dXc?oc=5"
+     "headline": "夏フェス出演者の作品を聴こう! Vaundy × yama、BAND-MAID、PUFFY、キタニタツヤ……",
+     "highlight": "Vaundy × yama",
+     "image": "https://mikiki.ismcdn.jp/mwimgs/c/0/-/img_c0d220bbb81bb85f29b87616c5b03c4e575251.jpg",
+     "image_via": "og:image",
+     "url": "https://mikiki.tokyo.jp/articles/-/45624",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",

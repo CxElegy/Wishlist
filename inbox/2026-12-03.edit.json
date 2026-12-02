@@ -71,7 +71,12 @@
   "The Mandalorian": 1,
   "dota2": 11,
   "チェーンソーマン": 5,
-  "绝区零": 4
+  "绝区零": 4,
+  "gelato pique": 2,
+  "ILLIT": 1,
+  "MMORPG 新作": 1,
+  "Vaundy": 1,
+  "滑雪": 1
  },
  "GTA 6": [
   {
@@ -377,6 +382,75 @@
    "highlight": "全7種",
    "blurb": "",
    "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "USAGI ONLINE STORE アトレ中野店が12月9日(水)オープン！限定アイテムやスペシャルノベルティをご用意！",
+   "highlight": "12月9日(水)オープン",
+   "blurb": "「SNIDEL」や「gelato pique」の限定商品を販売するほか、MA CARD会員様10％OFFキャンペーンやポイントアップも実施。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "event": {
+    "date": "2026-12-09",
+    "label": "オープン",
+    "place": "アトレ中野店"
+   }
+  },
+  {
+   "headline": "7大美食聯名盤點！CoCo×酷洛米周邊超燒、GELATO PIQUE CAFE×史努比萌翻",
+   "highlight": "GELATO PIQUE CAFE×史努比",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "AI歌曲擊敗TXT、ILLIT奪冠！金在中心疼真人歌手：只有我這麼想？",
+   "highlight": "ILLIT奪冠",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "End-of-year Eleven: The most surprising MMO news stories of 2026",
+   "highlight": "most surprising MMO news",
+   "blurb": "A year-end roundup of the most surprising MMO news stories of 2026.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "夏フェス出演者の作品を聴こう! Vaundy × yama、BAND-MAID、PUFFY、キタニタツヤ……",
+   "highlight": "Vaundy × yama",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "志賀高原 焼額山スキー場・志賀高原プリンスホテルの営業を開始します",
+   "highlight": "営業を開始",
+   "blurb": "志賀高原 焼額山スキー場と志賀高原プリンスホテルが営業を開始。",
+   "weight": "lead",
    "refs": [
     1
    ]
