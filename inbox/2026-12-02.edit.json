@@ -278,7 +278,7 @@
   "dota2": 11,
   "The Mandalorian": 7,
   "ILLIT": 3,
-  "MMORPG 新作": 2,
+  "MMORPG 新作": 6,
   "あつ森": 3,
   "猫用品": 2,
   "Astrae Oratio": 1,
@@ -531,13 +531,18 @@
  ],
  "MMORPG 新作": [
   {
-   "headline": "像素風 MMORPG《Drakantos》2027 年 4 月開搶先體驗",
-   "highlight": "2027 年 4 月",
+   "headline": "MMORPG『Drakantos』早期アクセスが2027年4月に決定！シームレスなエリア移動やPvPvE「ヘルゲート」など最新開発状況も公開",
+   "highlight": "2027年4月",
    "blurb": "創始者禮包購買者限定で、2027年4月に先行体験が始まる。",
    "weight": "lead",
    "refs": [
+    5,
     1
-   ]
+   ],
+   "event": {
+    "date": "2027-04-01",
+    "label": "早期アクセス"
+   }
   },
   {
    "headline": "《奧丁：神叛》IP全新MMORPG《ODIN Q》首支前導影片曝光",
@@ -546,6 +551,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "2000年代前半、生活との境目がなくなるほどハマった初めてのMMORPGが、あの頃の仕様で帰ってくる。『リネージュ クラシック』を前に…",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],

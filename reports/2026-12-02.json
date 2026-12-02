@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "9c47efe0f90d",
+ "edit_sig": "f74747697358",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -75,46 +75,20 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 3,
-     "source": "電ファミニコゲーマー",
-     "title": "2000年代前半、生活との境目がなくなるほどハマった初めてのMMORPGが、あの頃の仕様で帰ってくる。『リネージュ クラシック』を前に当時のプレイヤーと運営が集まったら、MMORPG老人会の同窓会と化した",
-     "url": "https://news.denfaminicogamer.jp/interview/261202c"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 4,
-     "source": "AUTOMATON",
-     "title": "MMORPG『AION2』で“地味に面倒なゲーム外の操作”を、「Stream Deck」に押し込んでみた。攻略サイトもDiscordも、ワンボタンで呼び出す徹底快適化",
-     "url": "https://automaton-media.com/articles/reportjp/20261202-482101/"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 5,
-     "source": "GameWith",
-     "title": "MMORPG『Drakantos』早期アクセスが2027年4月に決定！シームレスなエリア移動やPvPvE「ヘルゲート」など最新開発状況も公開",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PQm55Q3UzR0NTVHgyNC10NjNNWnAybHpjNlg4R3NQZnY3QzRTV3FfcG5wX0VabXI1TWNCTnBfOExNTFY3eXp2bzBXU0hiZ1dGSkszbUozTFVOQlk?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 6,
-     "source": "케이벤치 on MSN",
-     "title": "컴투스 제우스: 오만의 신, 출시 100일 기념 피자헛 컬래버레이션",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%BB%B4%ED%88%AC%EC%8A%A4-%EC%A0%9C%EC%9A%B0%EC%8A%A4-%EC%98%A4%EB%A7%8C%EC%9D%98-%EC%8B%A0-%EC%B6%9C%EC%8B%9C-100%EC%9D%BC-%EA%B8%B0%EB%85%90-%ED%94%BC%EC%9E%90%ED%97%9B-%EC%BB%AC%EB%9E%98%EB%B2%84%EB%A0%88%EC%9D%B4%EC%85%98/ar-AA2iFwvy"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
      "blurb": "創始者禮包購買者限定で、2027年4月に先行体験が始まる。",
-     "date": "2026-12-01",
-     "headline": "像素風 MMORPG《Drakantos》2027 年 4 月開搶先體驗",
-     "highlight": "2027 年 4 月",
+     "date": "2026-12-02",
+     "event": {
+      "date": "2027-04-01",
+      "label": "早期アクセス"
+     },
+     "headline": "MMORPG『Drakantos』早期アクセスが2027年4月に決定！シームレスなエリア移動やPvPvE「ヘルゲート」など最新開発状況も公開",
+     "highlight": "2027年4月",
      "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/11666/rectangle/66585.png?t=1796175405",
      "image_via": "同一件事的别家报道 gamewith.jp",
-     "url": "https://www.ludens.com.tw/drakantos-early-access-april-2027/",
+     "url": "https://gamewith.jp/gamedb/11666/articles/66585",
      "weight": "lead"
     },
     {
@@ -125,6 +99,16 @@
      "image": "https://img.youtube.com/vi/xotZLgJ23KM/hqdefault.jpg",
      "image_via": "JSON-LD",
      "url": "https://n.yam.com/Article/20261201845248",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "2000年代前半、生活との境目がなくなるほどハマった初めてのMMORPGが、あの頃の仕様で帰ってくる。『リネージュ クラシック』を前に…",
+     "highlight": "",
+     "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/11/samune-1024x576.jpg",
+     "image_via": "条目自带",
+     "url": "https://news.denfaminicogamer.jp/interview/261202c",
      "weight": "normal"
     }
    ],
