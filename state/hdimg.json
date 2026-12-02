@@ -1590,6 +1590,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Sienna-Spiro-Avengers-Doomsday-Soundtrack-End-of-the-World.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/12/harry-potter-temp.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1929,12 +1935,6 @@
   "target": 720,
   "v": 3
  },
- "https://i.ytimg.com/vi/HDNkz2OC8l8/maxresdefault.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1": {
   "w": 1200,
   "h": 800,
@@ -1944,6 +1944,12 @@
  "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/08/s26u_official-1.jpg?fit=1154%2C769&ssl=1": {
   "w": 1154,
   "h": 769,
+  "target": 720,
+  "v": 3
+ },
+ "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/09/harry.webp?fit=1200%2C675&ssl=1": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -2427,16 +2433,16 @@
   "target": 720,
   "v": 3
  },
- "https://images.digitalfoundry.net/f5898d451e4e9/1280x720.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://images.highwise.com/media/entertainment-television.jpg": {
   "w": 1200,
   "h": 1326,
   "target": 1280,
+  "v": 3
+ },
+ "https://images.highwise.com/stories/466522-1796147707368.jpg": {
+  "w": 1280,
+  "h": 704,
+  "target": 720,
   "v": 3
  },
  "https://images.indianexpress.com/2026/11/Cosmic-Samson-movie-review-rating-Sandeep-Pradeep.jpg": {
@@ -4015,13 +4021,6 @@
    0.211
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/1216363/13496343_615.jpg": {
-  "w": 615,
-  "h": 362,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.407
  },
  "https://news.walkerplus.com/article/1221758/13611140_615.jpg": {
   "w": 615,
@@ -5685,12 +5684,6 @@
   ],
   "p": null
  },
- "https://newsone.com/wp-content/uploads/sites/22/2026/11/17960564883307.jpg": {
-  "w": 1024,
-  "h": 683,
-  "target": 720,
-  "v": 3
- },
  "https://ni.yam.com/20261125/pinnews-138810-cJQBar-338a997475c34dd0.webp": {
   "w": 1200,
   "h": 774,
@@ -6164,6 +6157,12 @@
   "w": 1116,
   "h": 567,
   "target": 1280,
+  "v": 3
+ },
+ "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp": {
+  "w": 1200,
+  "h": 627,
+  "target": 720,
   "v": 3
  },
  "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgizchina.com%2Fimages%2F2026-10%2Fgalaxy-s27-ultra-1-6acb81da39c50.jpg": {
@@ -6980,6 +6979,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/02/1796168432546_galaxy-s27-ultra-hai-nang-cap-giup-samsung-thay-doi-cuoc-choi-2969.png": {
+  "w": 1428,
+  "h": 764,
+  "target": 1280,
+  "v": 3
+ },
  "https://win.gg/wp-content/uploads/2026/11/16x9_7_a67e4e48a8.jpg.webp": {
   "w": 1920,
   "h": 1080,
@@ -7503,12 +7508,6 @@
  "https://www.bing.com/th?id=ONUT.DXe0mcQbrmJd79a_Uat9VQ&pid=News&w=1200": {
   "w": 700,
   "h": 366,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.EEa1b-uGlRc0Tq8Gb6V0MQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8535,7 +8534,7 @@
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
   "w": 1672,
   "h": 941,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Jason-and-Lucia-fleeing-police-on-a-quad-bike-in-GTA-6..png": {
