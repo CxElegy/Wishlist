@@ -52,6 +52,7 @@
   "https://www.animatetimes.com/news/details.php?id=1791876036&pagemode=amp": "https://img2.animatetimes.com/2026/10/43da3fd247a8776dee5250eaf1ba64476acddd286b1e69_46084719_247e14ecf20f706e295cf87ae42e81cc7a816be6.jpg",
   "https://www.chiba-tv.com/plus/detail/2026122278264": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500433825456260568/origin_1.jpg",
   "https://www.chosun.com/special/special_section/2026/11/28/PAFN2WWO5VBA7EWY53NNPXZIQY/": "https://www.chosun.com/resizer/v2/YGNTYNYXRNGTDBEWKVC5MUHM4M.jpg?auth=a92c74e76d1a20af1be68d2cbfb43d93393973cf58e3c7cb4594d1f55ae16f31&width=1200&height=630&smart=true",
+  "https://www.comingsoon.net/movies/news/2236299-gemma-chan-eternals-avengers-doomsday-response": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/15.jpg?resize=1200,630",
   "https://www.delish.com/food-news/a74568139/burger-king-peanuts-holiday-menu-taste-test-review/": "https://hips.hearstapps.com/hmg-prod/images/a947c3ee-813a-473f-9fd6-b5fc0fd1e5c3.jpeg?crop=0.832xw:0.832xh;0.082xw,0.137xh&resize=1200:*",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719924": "https://cdn.digitaltoday.co.kr/news/photo/202612/719924_667119_2555.jpg",
   "https://www.disneyplus.com/explore/articles/spider-man-movies-shows": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/F5E7D199157AE51D5B346D84479E1C25391958C89DBD0239CAE5A573371F74FB/scale?format=webp&width=1200",
@@ -78,8 +79,7 @@
   "https://www.walkerplus.com/article/33564/image160126.html": "https://news.walkerplus.com/article/33564/160123_615.jpg",
   "https://www.walkerplus.com/article/40260/image207549.html": "https://news.walkerplus.com/article/40260/207548_615.jpg",
   "https://www.walkerplus.com/article/50019/image269744.html": "https://news.walkerplus.com/article/50019/269743_615.jpg",
-  "https://www.walkerplus.com/article/67338/image376391.html": "https://news.walkerplus.com/article/67338/376340_615.jpg",
-  "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-rumor-hints-154047166.html": "https://s.yimg.com/lo/mysterio/api/108195b7d19a4b8ac3f012c829bae4f6793558d6118598ae8b3e682e1c5209bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F3d67526d10aae41337964b13343bd759"
+  "https://www.walkerplus.com/article/67338/image376391.html": "https://news.walkerplus.com/article/67338/376340_615.jpg"
  },
  "picks": [
   {
@@ -1046,6 +1046,27 @@
   },
   {
    "batch": 3,
+   "because": "漫威电影",
+   "date": "2026-12-02",
+   "hits": [],
+   "image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/15.jpg?resize=1200,630",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "ComingSoon.net",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "Eternals Star’s Avengers: Doomsday Response Is Raising More Questions Than Answers",
+   "url": "https://www.comingsoon.net/movies/news/2236299-gemma-chan-eternals-avengers-doomsday-response",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 3,
    "because": "A2O LITE",
    "date": "2026-12-02",
    "hits": [],
@@ -1066,7 +1087,7 @@
    "work": "A2O LITE"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "漫威电影",
    "date": "2026-12-02",
    "hits": [],
@@ -1106,27 +1127,6 @@
    "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553751219",
    "words": [],
    "work": "A2O LITE"
-  },
-  {
-   "batch": 4,
-   "because": "漫威电影",
-   "date": "2026-12-02",
-   "hits": [],
-   "image": "https://s.yimg.com/lo/mysterio/api/108195b7d19a4b8ac3f012c829bae4f6793558d6118598ae8b3e682e1c5209bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F3d67526d10aae41337964b13343bd759",
-   "kind": "board",
-   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
-   "score": 6,
-   "source": "Yahoo",
-   "taste": [
-    [
-     "作品:漫威电影",
-     2
-    ]
-   ],
-   "title": "Avengers: Secret Wars Rumor Hints at the MCU’s Most Unforgiving Movie Yet",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-rumor-hints-154047166.html",
-   "words": [],
-   "work": "漫威电影"
   },
   {
    "batch": 4,
@@ -1782,11 +1782,11 @@
    8
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
