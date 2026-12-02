@@ -1634,6 +1634,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Sienna-Spiro-Avengers-Doomsday-Soundtrack-End-of-the-World.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/12/harry-potter-temp.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -2707,12 +2713,6 @@
   "target": 1280,
   "v": 3
  },
- "https://images2.minutemediacdn.com/image/upload/c_crop,x_303,y_159,w_2043,h_1149/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/308/01m8e66g3f5vahmqmzc8.jpg": {
-  "w": 1440,
-  "h": 810,
-  "target": 1280,
-  "v": 3
- },
  "https://images2.minutemediacdn.com/image/upload/c_crop,x_89,y_59,w_2363,h_1329/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/385/01m8s8djfkx7r1atwbab.jpg": {
   "w": 1440,
   "h": 810,
@@ -3221,57 +3221,6 @@
   "v": 3,
   "blur": 0.361
  },
- "https://img.gamewith.jp/article/thumbnail/gamearticle/7776/rectangle/66663.png?t=1796213900": {
-  "w": 600,
-  "h": 315,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.479,
-  "local": "pics/359bba323fac79f4.webp",
-  "out": [
-   1280,
-   672
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    5,
-    6,
-    8,
-    10,
-    11,
-    9,
-    12,
-    14,
-    8,
-    7,
-    4
-   ],
-   [
-    10,
-    10,
-    13,
-    11,
-    7,
-    6,
-    5,
-    6,
-    6,
-    10,
-    11,
-    5
-   ]
-  ],
-  "c": "#485676",
-  "k": [
-   0.138,
-   0.02,
-   0.994,
-   0.963
-  ],
-  "p": null
- },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1498140860871820890/origin_1.jpg": {
   "w": 360,
   "h": 265,
@@ -3487,62 +3436,6 @@
   "h": 720,
   "target": 1280,
   "v": 3
- },
- "https://img.youtube.com/vi/xotZLgJ23KM/hqdefault.jpg": {
-  "w": 480,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.513,
-  "local": "pics/bf6c510beba27b65.webp",
-  "out": [
-   1280,
-   960
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    12,
-    12,
-    14,
-    14,
-    14,
-    8,
-    3,
-    7,
-    7,
-    5,
-    1
-   ],
-   [
-    0,
-    4,
-    8,
-    10,
-    15,
-    12,
-    9,
-    18,
-    12,
-    9,
-    3,
-    0
-   ]
-  ],
-  "c": "#564240",
-  "k": [
-   0.62,
-   0.335,
-   0.942,
-   0.668
-  ],
-  "p": [
-   0.0,
-   0.017,
-   0.677,
-   1.0
-  ]
  },
  "https://img1.mydrivers.com/img/20261127/6f397fad-22d4-4c42-b4aa-f0452851bc2a.jpg": {
   "w": 600,
@@ -3879,12 +3772,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://mediadogs.jp/wp-content/uploads/2026/12/zenless-zone-zero-ver34-update-eyecatch.webp": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2623982-659a4de74ad7.jpg": {
@@ -7513,6 +7400,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.4gamer.net/games/579/G057943/20261202055/SS/001.jpg": {
+  "w": 1024,
+  "h": 576,
+  "target": 720,
+  "v": 3
+ },
  "https://www.absolutegeeks.com/wp-content/uploads/2026/12/starfighter.jpg.webp": {
   "w": 1000,
   "h": 667,
@@ -7662,12 +7555,6 @@
    0.794,
    0.874
   ]
- },
- "https://www.bing.com/th?id=ONUT.85SfoIPaf00i6HedoH2skw&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.87DoFq68Bb8X3wTUgE6mIQ&pid=News&w=640": {
   "w": 640,
