@@ -136,12 +136,6 @@
    0.749
   ]
  },
- "http://n.sinaimg.cn/sinakd20261129ac/533/w480h853/20261129/b887-577bdf2c250a38a3e8ad8ba5407a1611.jpg": {
-  "w": 480,
-  "h": 853,
-  "target": 720,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261130ac/200/w640h360/20261130/66aa-8472bf8d38199c40a9a32a16ae7ee2b3.jpg": {
   "w": 640,
   "h": 360,
@@ -487,57 +481,6 @@
    0.753,
    0.601
   ]
- },
- "http://wx3.sinaimg.cn/middle/006ZneWLly1ijlsj3wm1bj31qx0qc4qp.jpg": {
-  "w": 2000,
-  "h": 837,
-  "target": 720,
-  "v": 3,
-  "local": "pics/a19bad7881cedb4d.webp",
-  "out": [
-   1280,
-   536
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    17,
-    6,
-    6,
-    4,
-    10,
-    14,
-    10,
-    5,
-    12,
-    5,
-    6,
-    5
-   ],
-   [
-    5,
-    10,
-    10,
-    10,
-    7,
-    7,
-    7,
-    8,
-    8,
-    9,
-    10,
-    9
-   ]
-  ],
-  "c": "#151717",
-  "k": [
-   0.019,
-   0.195,
-   0.994,
-   0.982
-  ],
-  "p": null
  },
  "http://wx3.sinaimg.cn/middle/006aPT79gy1ijh1raxl3wj30qo0zkwh7.jpg": {
   "w": 960,
@@ -1452,6 +1395,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.thetab.com/uploads/2026/12/claudias-canva-chaos-viii-39.png": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.upmedia.mg/upfile/img/2026/1125/202611250118243699.webp": {
   "w": 1800,
   "h": 1200,
@@ -1794,9 +1743,9 @@
   "target": 1280,
   "v": 3
  },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/happy-circle-2027-sachi-tanaka-parada.jpg": {
-  "w": 991,
-  "h": 1400,
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-skypark-direct-bus-ueno-2026.jpg": {
+  "w": 1128,
+  "h": 635,
   "target": 720,
   "v": 3
  },
@@ -1980,10 +1929,10 @@
   "target": 720,
   "v": 3
  },
- "https://i.abcnewsfe.com/a/a8089307-a082-430f-9af2-ec6b9456b3ca/pedro-abc-ab-261130_1796092483782_hpMain_16x9.jpeg?w=1600": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
+ "https://i.ytimg.com/vi/HDNkz2OC8l8/maxresdefault.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1": {
@@ -7204,9 +7153,21 @@
    0.694
   ]
  },
+ "https://www.bing.com/th?id=ONUT.311ndc8DURtNVctKdpHNcw&pid=News&w=1024": {
+  "w": 700,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.4SCI1eaX0pzLSvmjQLhMAQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.4bWfB6EnoWAsWsLTD1cA3A&pid=News&w=800": {
+  "w": 700,
+  "h": 464,
   "target": 720,
   "v": 3
  },
@@ -7551,6 +7512,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.EJp3KpX_VW1KHz9p4KAg4A&pid=News&w=800": {
+  "w": 638,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7616,12 +7583,6 @@
   "c": "#3d4b51",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.Xaajh-1LncIn3A2LzYdCnQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.XjCfDZEZAmMcbkQrHGIWDA&pid=News&w=1200": {
   "w": 700,
@@ -8007,12 +7968,6 @@
    0.947,
    0.923
   ]
- },
- "https://www.bing.com/th?id=ONUT.rKutiCiiqeMtpNUq7x6gJA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.rsrxlT6LA_Pywv7IT7a5EQ&pid=News&w=700": {
   "w": 700,
@@ -8499,6 +8454,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.hotspawn.com/wp-content/uploads/2026/12/dreamleague-season-30-underdogs-rise.jpg": {
+  "w": 1199,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://www.indianbroadcastingworld.com/wp-content/uploads/2026/11/Harry-Potter.png": {
   "w": 655,
   "h": 357,
@@ -8599,6 +8560,12 @@
   "w": 1200,
   "h": 800,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.property118.com/wp-content/uploads/2026/11/Tabby-Cat-with-Renters-Rights-Act.png": {
+  "w": 1254,
+  "h": 1254,
+  "target": 720,
   "v": 3
  },
  "https://www.sammobile.com/wp-content/uploads/2026/01/Galaxy-AI-Now-Brief.jpg": {
