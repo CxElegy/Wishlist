@@ -1218,6 +1218,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.newsworks.co.kr/news/photo/202612/905258_907671_2147.png": {
+  "w": 640,
+  "h": 470,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.slist.kr/news/thumbnail/202611/785080_1198497_324_v150.jpg": {
   "w": 300,
   "h": 281,
@@ -1332,6 +1338,12 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
+  "v": 3
+ },
+ "https://cdn0.techbang.com/system/excerpt_images/135272/original/3540882ae54fceda0d65b24aead491bf.jpg?1796032255": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://cdn01.dcfever.com/articles/news/2026/11/42532_1795657780_8d4d53_fb.jpg": {
@@ -1625,6 +1637,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=news&key=gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81&lang=zh-Hant&u=tpf8zf&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp": {
   "w": 1440,
   "h": 803,
@@ -1776,6 +1794,12 @@
  "https://i.abcnewsfe.com/a/77b6f167-999d-433a-9332-93938dc147c3/MANDO1-DISNEY-AB-260513_1778708196774_hpMain_16x9.jpg?w=1600": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
+  "w": 1120,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -5558,6 +5582,12 @@
   "target": 720,
   "v": 3
  },
+ "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "target": 1280,
+  "v": 3
+ },
  "https://portal.auone.jp/media/thumbnails/2026/11/25/https___news_mynavi_jp_article_20261125-5408221__w1200.webp": {
   "w": 1200,
   "h": 381,
@@ -5657,8 +5687,9 @@
  "https://prtimes.jp/img/185231/2/resize/d185231-2-e61166a2ccb09fc4c4b3-9.png": {
   "w": 650,
   "h": 404,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.381
  },
  "https://prtimes.jp/img/187689/5/thumb/d187689-5-5692403780cf040664ba-0.png": {
   "w": 400,
@@ -5718,10 +5749,22 @@
   "target": 1280,
   "v": 3
  },
+ "https://q3.itc.cn/q_70/images03/20261202/43fb656baf2f4106ae43b36c3fddafcd.png": {
+  "w": 1080,
+  "h": 1620,
+  "target": 720,
+  "v": 3
+ },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
   "w": 1240,
   "h": 930,
   "target": 1280,
+  "v": 3
+ },
+ "https://q4.itc.cn/images01/20261202/d0687ff34d764c22af398da2a1fda0f4.jpeg": {
+  "w": 939,
+  "h": 1920,
+  "target": 720,
   "v": 3
  },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
@@ -6431,6 +6474,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-115357.jpg": {
+  "w": 1326,
+  "h": 793,
+  "target": 1280,
+  "v": 3
+ },
  "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
   "w": 1200,
   "h": 675,
@@ -6458,6 +6507,12 @@
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/11/28130615/344abd0b2e6359cef023a330754f9c2f.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png": {
+  "w": 1024,
+  "h": 682,
   "target": 720,
   "v": 3
  },
@@ -6628,6 +6683,12 @@
  "https://www.4gamer.net/games/579/G057943/20261202055/SS/001.jpg": {
   "w": 1024,
   "h": 576,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.aaha.org/wp-content/uploads/2026/11/female-veterinarian-and-small-white-and-gray-cat.jpg": {
+  "w": 1776,
+  "h": 1212,
   "target": 720,
   "v": 3
  },
@@ -6832,12 +6893,6 @@
    0.689,
    0.558
   ]
- },
- "https://www.bing.com/th?id=ONUT.FVGsMFI23Vd0gK0tPvU8iw&pid=News&w=939": {
-  "w": 342,
-  "h": 700,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
@@ -7081,6 +7136,12 @@
  "https://www.bing.com/th?id=ONUT.hI3PraAxgs_rz0ZxAuYKSg&pid=News&w=1200": {
   "w": 700,
   "h": 366,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.i_3EAyAFCvAWy0Y8tKdqNA&pid=News&w=480": {
+  "w": 480,
+  "h": 480,
   "target": 720,
   "v": 3
  },
@@ -7656,6 +7717,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.ehime-np.co.jp/media/images/news/20261202/img9356b0f7d1fd7abb.jpeg": {
+  "w": 650,
+  "h": 434,
+  "target": 720,
+  "v": 3
+ },
  "https://www.elconstitucional.es/uploads/s1/22/10/91/europapress-6185796-evento-back-to-hogwarts-gran-teatro-caixabank-principe-pio-septiembre-2024.webp": {
   "w": 1920,
   "h": 1280,
@@ -7682,6 +7749,12 @@
   "blur": 0.352
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-3.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg": {
   "w": 1280,
   "h": 720,
   "target": 720,
@@ -7811,6 +7884,12 @@
   "w": 1200,
   "h": 800,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.property118.com/wp-content/uploads/2026/11/Tabby-Cat-with-Renters-Rights-Act.png": {
+  "w": 1254,
+  "h": 1254,
+  "target": 720,
   "v": 3
  },
  "https://www.sportsworldi.com/content/image/2026/11/26/20261126515159.jpg": {
@@ -7950,6 +8029,57 @@
   ],
   "c": "#b9b9b7",
   "k": null,
+  "p": null
+ },
+ "https://www.vgchartz.com/articles_media/images/switch-2-vs-ps5-sales-comparison-october-2026-385483_featured.jpg": {
+  "w": 600,
+  "h": 250,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.51,
+  "local": "pics/83905f4502f64664.webp",
+  "out": [
+   1280,
+   533
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    3,
+    9,
+    4,
+    2,
+    1,
+    8,
+    18,
+    11,
+    10,
+    21,
+    4
+   ],
+   [
+    3,
+    5,
+    5,
+    8,
+    8,
+    8,
+    10,
+    8,
+    9,
+    10,
+    11,
+    15
+   ]
+  ],
+  "c": "#9a6366",
+  "k": [
+   0.104,
+   0.479,
+   0.377,
+   0.684
+  ],
   "p": null
  },
  "https://www.vitalthrills.com/wp-content/uploads/2026/11/hogwartspotter1.jpg": {

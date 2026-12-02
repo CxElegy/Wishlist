@@ -52,6 +52,166 @@
   }
  ],
  "_covered": {
-  "漫威电影": 28
- }
+  "漫威电影": 28,
+  "GTA 6": 23,
+  "周杰伦": 9,
+  "三星手机": 8,
+  "猫用品": 4
+ },
+ "GTA 6": [
+  {
+   "headline": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+   "highlight": "7,900 GitHub Repositories",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    21,
+    7
+   ],
+   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gta-vi-released-before-june-2026-igCgZsDMejF1.jpg"
+  },
+  {
+   "headline": "Grand Theft Auto VI Had Biggest Physical Launch in the US Since 2023's Zelda: Tears of the Kingdom",
+   "highlight": "Biggest Physical Launch",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    5
+   ]
+  },
+  {
+   "headline": "Exclusive: The Secret Document Revealing What ‘GTA VI’ Paid for Music",
+   "highlight": "What ‘GTA VI’ Paid for Music",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    8
+   ]
+  },
+  {
+   "headline": "GTA 6 Got a 99 From Critics. I Paid $100 to Find Out They're Wrong",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18,
+    6
+   ]
+  },
+  {
+   "headline": "《GTA VI》發售帶動主機維修潮：波蘭維修店家 Modibox 透露送修量出現暴增現況",
+   "highlight": "送修量出現暴增",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "广州周杰伦演唱会彩排来了，抢不到票的上来我这里看",
+   "highlight": "广州周杰伦演唱会彩排",
+   "blurb": "广州演唱会的彩排现场内容流出。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "AppleMusic年度榜单：前十周杰伦一人占七首，孙燕姿也很能打",
+   "highlight": "前十周杰伦一人占七首",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    2
+   ]
+  },
+  {
+   "headline": "周杰伦转发综艺预告片标注“中国台北”，国台办回应",
+   "highlight": "国台办回应",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    1,
+    8
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27に搭載のExynos 2700、AI性能は最大35％向上か、実際のベンチマークでは8％程度の伸び",
+   "highlight": "Exynos 2700",
+   "blurb": "Galaxy S27 搭載の Exynos 2700 は AI 性能が最大35％向上とされるが、ベンチマークでは8％程度の伸び。",
+   "weight": "lead",
+   "refs": [
+    1,
+    6
+   ],
+   "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-115357.jpg"
+  },
+  {
+   "headline": "三星S27系列規格提前外洩！新增Pro版機型、頂規Ultra鏡頭設計大改",
+   "highlight": "新增Pro版機型",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "Why Rumoured Galaxy S27 Ultra Camera Changes Target Better Night Shots While Dropping 3x Zoom",
+   "highlight": "Dropping 3x Zoom",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    7,
+    3
+   ]
+  },
+  {
+   "headline": "\"Downgrading\", \"less\", \"problem\": any other labels for the Galaxy S27 Ultra and the iPhone 18? Yes: pricier!",
+   "highlight": "pricier",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    4
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "爪とぎを置いている家庭でも、84%は「ソファや壁」で研がれていた--猫の飼い主調査で見えた“置くだけ対策”の限界",
+   "highlight": "84%",
+   "blurb": "猫の飼い主調査で、爪とぎがあっても84%の家庭でソファや壁が研がれていることがわかった。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "天然木の表情を楽しむ“愛猫専用世界に1つだけのキャットタワー”「こもれびの木」に新色ダークブラウンが登場！12月2日新発売",
+   "highlight": "12月2日新発売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "洋菓子店の倒産が2年連続で過去最多。街のケーキ屋さんの新しいお客様は「犬と猫」",
+   "highlight": "犬と猫",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }
