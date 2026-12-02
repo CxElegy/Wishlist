@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "7de0cfe0c710",
+ "edit_sig": "5d9fae8d6afb",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR",
@@ -1054,33 +1054,6 @@
    }
   },
   {
-   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
-   "facts": [],
-   "name": "日本顶级网球赛事",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 1,
-     "source": "WEBザテレビジョン",
-     "title": "錦織圭、感動をありがとう！ テニス名勝負戦「ジャパンオープンテニス2012 決勝 錦織圭vsM.ラオニッチ」",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4RDVEckpXX1AwX0k4dWpMTWpFa3E0VHJCZlFIUm9jUV9ORThzV1QtVDFaUG0zZEhwa3BSYTBzdHZ5S195SUkxdmxYTHB3ZzZG?oc=5"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "ATP・WTA ツアー 日本開催",
-   "theme": {
-    "accent": "#D7F03C",
-    "alt_accent": "#2E7D32",
-    "alt_bg": "#F5F7F2",
-    "alt_fg": "#1F4E79",
-    "bg": "#1F4E79",
-    "fg": "#F5F7F2",
-    "font": "sans",
-    "split": false
-   }
-  },
-  {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "last": {
@@ -1153,6 +1126,31 @@
     "fg": "#1E3932",
     "font": "serif",
     "split": true
+   }
+  },
+  {
+   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
+   "facts": [],
+   "last": {
+    "date": "2026-11-25",
+    "headline": "Ce-sensei and the Mysterious Journey: Japan Open Tennis Spectating Trip Part 2",
+    "url": "https://note.com/reiryuu_33175/n/n21c3d3d5c432?hl=en"
+   },
+   "name": "日本顶级网球赛事",
+   "quiet": true,
+   "section": "运动",
+   "status": "大阪 WTA250 10/17–25（周末：10/17–18 资格赛、10/24 半决赛、10/25 决赛）· 东京东丽 PPO 10/24–11/1",
+   "stories": [],
+   "subtitle": "ATP・WTA ツアー 日本開催",
+   "theme": {
+    "accent": "#D7F03C",
+    "alt_accent": "#2E7D32",
+    "alt_bg": "#F5F7F2",
+    "alt_fg": "#1F4E79",
+    "bg": "#1F4E79",
+    "fg": "#F5F7F2",
+    "font": "sans",
+    "split": false
    }
   }
  ],
