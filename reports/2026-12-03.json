@@ -1,29 +1,34 @@
 {
  "date": "2026-12-03",
- "edit_sig": "676f321a7289",
+ "edit_sig": "3e7bcc337995",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-02",
-     "n": 1,
-     "source": "www.duckhub.co.kr",
-     "title": "아키나 괴담 연구소에 계셔야 할 분이 왜 여기에? 엔씨 '아스오라' 쿠로사기 미오 공개",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wb1FFQkRYdTdnaHRpeko0clVESXd1NENEUXgyaFU1R1gydml6aXZ3YWpsX3pZQmtNdWVuWGl4ZHVuUXNiYVdMTDk5ZWhzclU5dDNDQmZWeFVWeXd2UnBxY0JuODdpRGl3bWc?oc=5"
+     "blurb": "엔씨가 서브컬처 신작 ‘아스트라에 오라티오(아스오라)’로 장르 다변화를 서두르던 시점에, 개발사 디나미스원의 핵심 개발진을 둘러싼 악재가 불거졌다.",
+     "date": "2026-12-01",
+     "headline": "서브컬처 축제 AGF 개막 코앞인데…엔씨, 개발사 리스크 ‘날벼락’",
+     "highlight": "개발사 리스크",
+     "image": "https://cdn.insightkorea.co.kr/news/photo/202612/260319_273548_24.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260319",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-01",
-     "n": 2,
-     "source": "인사이트코리아",
-     "title": "서브컬처 축제 AGF 개막 코앞인데…엔씨, 개발사 리스크 ‘날벼락’",
-     "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260319"
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "아키나 괴담 연구소에 계셔야 할 분이 왜 여기에? 엔씨 '아스오라' 쿠로사기 미오 공개",
+     "highlight": "쿠로사기 미오 공개",
+     "image": "https://cdn.duckhub.co.kr/news/photo/202612/2722_12225_3649.jpg",
+     "image_via": "og:image",
+     "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=2722",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -67,8 +72,8 @@
      "date": "2026-12-02",
      "headline": "Exclusive: The Secret Document Revealing What ‘GTA VI’ Paid for Music",
      "highlight": "What ‘GTA VI’ Paid for Music",
-     "image": "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png",
-     "image_via": "og:image",
+     "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/30/619adc2f/gta_vi_6.jpg.webp",
+     "image_via": "og:image（其它来源）",
      "url": "https://theankler.com/exclusive-the-secret-document-revealing-what-gta-vi-paid-for-music/",
      "weight": "normal"
     },
@@ -87,8 +92,9 @@
      "date": "2026-12-02",
      "headline": "《GTA VI》發售帶動主機維修潮：波蘭維修店家 Modibox 透露送修量出現暴增現況",
      "highlight": "送修量出現暴增",
-     "image": "https://games.gg/api/og/content/?kind=news&key=gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81&lang=zh-Hant&u=tpf8zf&v=3",
-     "image_via": "og:image",
+     "image": null,
+     "source": "games.gg",
+     "source_icon": "https://www.google.com/s2/favicons?domain=games.gg&sz=128",
      "url": "https://games.gg/zh-Hant/news/gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81/",
      "weight": "normal"
     }
@@ -368,8 +374,8 @@
      "date": "2026-12-02",
      "headline": "Why Rumoured Galaxy S27 Ultra Camera Changes Target Better Night Shots While Dropping 3x Zoom",
      "highlight": "Dropping 3x Zoom",
-     "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg",
-     "image_via": "og:image",
+     "image": "https://iamabiker.com/wp-content/uploads/2026/12/Samsung-Galaxy-S27-Colours.jpg",
+     "image_via": "og:image（其它来源）",
      "url": "https://www.geeky-gadgets.com/ssamsung-galaxy-s27-ultra-camera-upgrade-isocell-hp6-trade-offs/",
      "weight": "normal"
     },
