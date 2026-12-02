@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "edit_sig": "c08e5d911b8f",
+ "edit_sig": "c2d6774d8ff8",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -453,22 +453,6 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-11-27",
-     "n": 4,
-     "source": "hellokpop",
-     "title": "Illit’s Moka Set to Rejoin Group After Five-Month Health Break",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaF9KSTN2UHdBN1gtbTZGWHRWUzIzMmh5NENnenhCZ04tMEY0Si1nV2twSW52UlBqVGpIYnJfZlo0d2xFOGhjTWg2SkZMb2FIS2daNmpUQzFYdDJabjlZWElSWi10a2pJSVNnSEdjLXNRYnVld0FpLTV1VS1tSUtNWS1NUFRmRl9KN0JrS0IxUFBTNFZud0Rkbw?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 5,
-     "source": "Complex",
-     "title": "GLLIT are celebrating Moka’s live return after her time away from ILLIT ❤️‍🩹 : illit",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pWDlnZ25fbkF0NHVwbEZGN3BEN3dlMzNmSU5iVXc2Q09OMHlhRHRmbTBleHJVRzN6Q0J5cW55aURYQ2thc18xODM3YVJjaDFyeGJxM1psWEJuZW84MGl4ZnVRRVFvb1R6Ymc?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -490,6 +474,16 @@
      "source": "bnt뉴스",
      "source_icon": "https://www.google.com/s2/favicons?domain=www.bntnews.co.kr&sz=128",
      "url": "https://www.bntnews.co.kr/article/view/bnt202612020022",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-11-27",
+     "headline": "Illit’s Moka Set to Rejoin Group After Five-Month Health Break",
+     "highlight": "Rejoin Group",
+     "image": "https://www.hellokpop.com/wp-content/uploads/2026/11/news-370744.jpg",
+     "image_via": "og:image",
+     "url": "https://www.hellokpop.com/news/illits-moka-set-to-rejoin-group-after-five-month-health-break/",
      "weight": "normal"
     }
    ],

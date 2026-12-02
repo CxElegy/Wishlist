@@ -1,48 +1,5 @@
 [
 {
-"at": "2026-11-30T18:46:09+00:00",
-"text": "2026-12-01 第 1 バッチを出刊：FROM、MMORPG 新作、星巴克马克杯（3 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 62.6万・出力 2,340",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.58,
-"mem_total": 16868675584,
-"mem_free": 15630163968,
-"disk_used": 10421972992,
-"disk_free": 63391125504,
-"disk_total": 73813098496,
-"peak": 727392256
-},
-"batch": 1,
-"boards": [
-"FROM",
-"MMORPG 新作",
-"星巴克马克杯"
-],
-"stories": 1,
-"left": 0,
-"edited": 9,
-"run": 1796064150.171896,
-"tok": {
-"in": 19,
-"cw": 42615,
-"cr": 626006,
-"out": 2340,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 670980,
-"secs": 219,
-"run_tok": {
-"in": 19,
-"cw": 42615,
-"cr": 626006,
-"out": 2340,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-11-30T20:36:49+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2119,5 +2076,37 @@
 "calls": 22,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-02T08:45:21+00:00",
+"text": "2026-12-02 第 1 バッチを出刊：ILLIT（1 版面・3 本・残り 1 版面） · token 新規入力 4.0万・キャッシュ読み 35.8万・出力 1,381",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.62,
+"mem_total": 16868556800,
+"mem_free": 15951171584,
+"disk_used": 10424147968,
+"disk_free": 63388950528,
+"disk_total": 73813098496,
+"peak": 431640576
+},
+"batch": 1,
+"boards": [
+"ILLIT"
+],
+"stories": 3,
+"left": 1,
+"edited": 21,
+"run": 1796200607.825254,
+"tok": {
+"in": 12,
+"cw": 40185,
+"cr": 358303,
+"out": 1381,
+"calls": 6,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 399881
 }
 ]
