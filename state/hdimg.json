@@ -1498,17 +1498,62 @@
   "target": 1280,
   "v": 3
  },
- "https://cimg.kgl-systems.io/camion/files/95161/thumbnail_BQux.png?x=1280": {
-  "w": 966,
-  "h": 543,
-  "target": 1280,
-  "v": 3
- },
  "https://cimg.kgl-systems.io/camion/files/95172/ogp_mOso.jpg?x=1280": {
   "w": 1280,
   "h": 720,
   "target": 720,
   "v": 3
+ },
+ "https://clan.akamai.steamstatic.com/images/46096005/0869741ed4b09887d824babb81f3afafec841f87.png": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.434,
+  "local": "pics/11306285e2b1de85.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    9,
+    9,
+    9,
+    7,
+    5,
+    9,
+    9,
+    10,
+    11,
+    11,
+    6
+   ],
+   [
+    3,
+    5,
+    11,
+    14,
+    11,
+    10,
+    12,
+    9,
+    5,
+    4,
+    7,
+    8
+   ]
+  ],
+  "c": "#556585",
+  "k": [
+   0.044,
+   0.225,
+   0.375,
+   0.588
+  ],
+  "p": null
  },
  "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg": {
   "w": 1600,
