@@ -1,32 +1,32 @@
 {
- "admin": "f5adb1ecdcdc",
- "admin-ai": "f2195fd99b9a",
+ "admin": "833a8140ec90",
+ "admin-ai": "72eb27bfac03",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "fe29d08d"
+   "fe5f6619"
   ],
   "tokens": [
    "AI 編集のトークン",
    "8fa81238"
   ]
  },
- "admin-boards": "81ebbde19013",
+ "admin-boards": "cdae4d269446",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "5cf7577e"
+   "e1d802cd"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "fdb3a83943ab",
+ "admin-emblem": "c3609becfe62",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "6902670f"
+   "50bef427"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "8cbcaf077253",
+ "admin-now": "131629ffe48f",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "5978576b"
+   "4478a3b2"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "b8378bf3"
+   "9bdb4f54"
   ],
   "term-panel": [
    "ライブログ",
-   "f2ad9378"
+   "13c172d8"
   ]
  },
- "admin-system": "d803e8cdd2e7",
+ "admin-system": "9903c79787dc",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "f2034f61"
+   "861ce9b0"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "62649402"
+   "be65e5d8"
   ]
  },
  "admin_marks": {},
- "heat": "e79721c60984",
+ "heat": "53c6cb01e205",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "42b5d85b"
+   "a5b9b8e4"
   ],
   "ranking": [
    "ランキング",
-   "e96613e1"
+   "19a1373d"
   ]
  },
- "index": "eaf85a742f63",
+ "index": "9414190817a9",
  "index_marks": {
   "front": [
    "トップ",
-   "3aea5aff"
+   "5f356731"
   ],
   "picks": [
    "気になるかも？",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "4c7c9016"
+   "9cfefc8f"
   ],
   "w-130724c0": [
    "猫用品",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "30de8352"
+   "6ba6f9b8"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -196,6 +196,6 @@
    "3c36ee29"
   ]
  },
- "updated": "12.02 19:18",
+ "updated": "12.02 19:31",
  "wishlist": "5d3854cfc86f"
 }
