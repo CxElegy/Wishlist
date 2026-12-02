@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "33d4d423df0d",
+ "edit_sig": "24768cbfebe9",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -472,17 +472,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "ScreenRant",
-     "title": "Star Wars' Mandalorian & Grogu Replacement Is Officially Bigger (& Already Looks Better, Too)",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXZzU1BYZ0tyTXBMM3RLRll2d3pFQ3kydnN6TmR2Sl91eGZyTW9OY0ZidzFyVGNXXzNXbzZuQTNiaU5QMW50NFJ0ZkhnQk95SjZDcGxlZ2pkcllaOWNfOTlfV3RDbHB6cUYzNnlhS1JrOHFZRDZlMG55UkVtdFBnaGFFQUo3dmw4eE9seVAtOE1hZFk?oc=5"
+     "headline": "Star Wars' Mandalorian & Grogu Replacement Is Officially Bigger (& Already Looks Better, Too)",
+     "highlight": "",
+     "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/star-wars-the-mandalorian-and-grogu-promotional-art.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://screenrant.com/star-wars-starfighter-mandalorian-grogu-replacement-bigger-better/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",

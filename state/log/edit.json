@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-01T04:29:19+00:00",
-"text": "2026-12-01 第 1 バッチを出刊：A2O LITE、ILLIT、The Mandalorian、dota2（4 版面・6 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 49.1万・出力 2,380",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.49,
-"mem_total": 16868573184,
-"mem_free": 15749939200,
-"disk_used": 10415927296,
-"disk_free": 63397171200,
-"disk_total": 73813098496,
-"peak": 668467200
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"ILLIT",
-"The Mandalorian",
-"dota2"
-],
-"stories": 6,
-"left": 0,
-"edited": 19,
-"run": 1796098984.1623476,
-"tok": {
-"in": 16,
-"cw": 43196,
-"cr": 491056,
-"out": 2380,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 536648,
-"secs": 376,
-"run_tok": {
-"in": 16,
-"cw": 43196,
-"cr": 491056,
-"out": 2380,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-01T05:30:53+00:00",
 "text": "2026-12-01 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、MMORPG 新作、Vaundy ほか 7（13 版面・30 本・残り 2 版面） · token 新規入力 5.2万・キャッシュ読み 71.0万・出力 3,885",
 "level": "ok",
@@ -2114,5 +2070,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 758290
+},
+{
+"at": "2026-12-02T18:50:27+00:00",
+"text": "2026-12-03 第 2 バッチを出刊：The Mandalorian（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 2,756・キャッシュ読み 30.0万・出力 1,056",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.47,
+"mem_total": 16868556800,
+"mem_free": 15934808064,
+"disk_used": 11212140544,
+"disk_free": 62600957952,
+"disk_total": 73813098496,
+"peak": 444411904
+},
+"batch": 2,
+"boards": [
+"The Mandalorian"
+],
+"stories": 1,
+"left": 0,
+"edited": 10,
+"run": 1796236596.2056835,
+"tok": {
+"in": 8,
+"cw": 2748,
+"cr": 300439,
+"out": 1056,
+"calls": 4,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 304251,
+"secs": 831,
+"run_tok": {
+"in": 29,
+"cw": 47855,
+"cr": 1010600,
+"out": 4057,
+"calls": 15,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
