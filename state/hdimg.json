@@ -962,6 +962,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/156428/6b0f739de2044.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2026/11/Doomsday-evans-steve-rogers.webp": {
   "w": 1600,
   "h": 900,
@@ -7790,12 +7796,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Iab4y2wKAOgOCZGFmrvPiA&pid=News&w=550": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-02"
- },
  "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8327,12 +8327,6 @@
    0.193
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.sGI7boVZv0lkAZk1GGsdyA&pid=News&w=800": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-02"
  },
  "https://www.bing.com/th?id=ONUT.tJ1lUo-c11EaWBExAIz05A&pid=News&w=1200": {
   "w": 415,
