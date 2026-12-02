@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-01T02:56:36+00:00",
-"text": "2026-12-01 第 3 バッチを出刊：MMORPG 新作（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 4,200・キャッシュ読み 34.1万・出力 1,852",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.76,
-"mem_total": 16868573184,
-"mem_free": 15885012992,
-"disk_used": 10670379008,
-"disk_free": 63142719488,
-"disk_total": 73813098496,
-"peak": 508280832
-},
-"batch": 3,
-"boards": [
-"MMORPG 新作"
-],
-"stories": 3,
-"left": 0,
-"edited": 19,
-"run": 1796092606.180823,
-"tok": {
-"in": 7,
-"cw": 4193,
-"cr": 341363,
-"out": 1852,
-"calls": 4,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 347415,
-"secs": 1190,
-"run_tok": {
-"in": 34,
-"cw": 59049,
-"cr": 1319461,
-"out": 6702,
-"calls": 18,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-01T04:29:19+00:00",
 "text": "2026-12-01 第 1 バッチを出刊：A2O LITE、ILLIT、The Mandalorian、dota2（4 版面・6 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 49.1万・出力 2,380",
 "level": "ok",
@@ -2123,5 +2082,37 @@
 "at": "2026-12-02T18:39:32+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
+},
+{
+"at": "2026-12-02T18:43:49+00:00",
+"text": "2026-12-03 第 1 バッチを出刊：Astrae Oratio（1 版面・2 本・残り 1 版面） · token 新規入力 4.5万・キャッシュ読み 71.0万・出力 3,001",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.59,
+"mem_total": 16868556800,
+"mem_free": 15881691136,
+"disk_used": 11203162112,
+"disk_free": 62609936384,
+"disk_total": 73813098496,
+"peak": 462725120
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 2,
+"left": 1,
+"edited": 9,
+"run": 1796236596.2056835,
+"tok": {
+"in": 21,
+"cw": 45107,
+"cr": 710161,
+"out": 3001,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 758290
 }
 ]
