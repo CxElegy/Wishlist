@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-02T13:33:42+00:00",
+ "checked": "2026-12-02T14:29:13+00:00",
  "fired": {
   "at": "2026-12-02T13:33:42+00:00",
   "results": {
@@ -101,17 +101,12 @@
    },
    "items": [
     "A2O LITE",
+    "Astrae Oratio",
     "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
+    "The Mandalorian",
+    "lib:iPhone",
+    "lib:モンスターハンターワイルズ",
     "あつ森",
     "三星手机",
     "周杰伦",
@@ -119,54 +114,51 @@
     "星巴克马克杯",
     "滑雪",
     "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-02T12:04:03+00:00",
+   "last_batch": "2026-12-02T13:51:11+00:00",
    "last_error": {
     "at": "2026-12-02T02:39:54+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 600,
+   "prog": 669,
    "prog_day": "2026-12-02",
    "ripe": [
     "GTA 6",
-    "MMORPG 新作",
-    "dota2",
-    "周杰伦",
-    "漫威电影",
-    "绝区零"
+    "ILLIT",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "6a86ab26dac1",
+   "sig": "7006ea2c8e96",
    "token_cap": 1000000,
-   "tokens_today": 690639,
-   "why": "整理待ちの記事 158 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 747710,
+   "why": "整理待ちの記事 73 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "绝区零",
-    "周杰伦",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "aaf2ebe57a38",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -387,12 +379,12 @@
    "runs": 16
   },
   "2026-12-02": {
-   "batches": 37,
-   "cr": 14436706,
-   "cw": 630094,
-   "in": 391,
-   "out": 60154,
-   "runs": 12
+   "batches": 39,
+   "cr": 15389160,
+   "cw": 682598,
+   "in": 418,
+   "out": 64694,
+   "runs": 13
   }
  }
 }
