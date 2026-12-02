@@ -18,7 +18,11 @@
    "refs": [
     5,
     6,
-    10
+    10,
+    31,
+    33,
+    35,
+    45
    ]
   },
   {
@@ -41,19 +45,22 @@
    ]
   },
   {
-   "headline": "Avengers: Secret Wars Rumor Hints at the MCU’s Most Unforgiving Movie Yet",
-   "highlight": "",
+   "headline": "‘Avengers: Doomsday’ Officially Confirms a Major MCU Return With New Footage Release",
+   "highlight": "Major MCU Return",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    20,
-    21
+    51,
+    44,
+    29,
+    30,
+    37
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 28,
-  "GTA 6": 23,
+  "漫威电影": 53,
+  "GTA 6": 39,
   "周杰伦": 9,
   "三星手机": 8,
   "猫用品": 4,
@@ -61,7 +68,10 @@
   "哈利波特剧集": 3,
   "あつ森": 1,
   "Astrae Oratio": 2,
-  "The Mandalorian": 1
+  "The Mandalorian": 1,
+  "dota2": 11,
+  "チェーンソーマン": 5,
+  "绝区零": 4
  },
  "GTA 6": [
   {
@@ -290,6 +300,86 @@
     1
    ],
    "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/star-wars-the-mandalorian-and-grogu-promotional-art.jpg"
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "《DOTA2 刀塔》重返2027电竞俱乐部世界杯",
+   "highlight": "重返2027",
+   "blurb": "《DOTA2 刀塔》确认重返 2027 年电竞俱乐部世界杯。",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://d3h9qea4qy4169.cloudfront.net/16x9_7_b17f7953c2.png"
+  },
+  {
+   "headline": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
+   "highlight": "20 year matchmaking bans",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "ESL One Munich 2027: Schedule, Teams, News & Prize Pool",
+   "highlight": "ESL One Munich 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "Wisper 第一时间打开Liquipedia，确认 Tier 1 首冠记录",
+   "highlight": "Tier 1 首冠",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
+   "highlight": "『ダンダダン』イラスト",
+   "blurb": "藤本タツキが『ダンダダン』のイラストを描き、ファンから大きな反響。",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "MAPPA設立15周年の記念展覧会9月開催 入場特典はチェンソーマン・進撃の巨人・呪術廻戦の原画ポストカード",
+   "highlight": "9月開催",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "『ゼンレスゾーンゼロ』Ver.2.8「新・エリー都の落日」は5月6日（水）にリリース！",
+   "highlight": "5月6日（水）",
+   "blurb": "Ver.2.8「新・エリー都の落日」のリリース日が5月6日（水）と案内された。",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png"
+  },
+  {
+   "headline": "miHoYo『ゼンレスゾーンゼロ』実際に撮影できる「パシャッとメモリー」シリーズ ミニカメラが登場！全7種のブラインドボックス",
+   "highlight": "全7種",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
   }
  ]
 }

@@ -431,6 +431,57 @@
    0.601
   ]
  },
+ "http://wx3.sinaimg.cn/middle/006ZneWLly1ijmx2qpetmj31hu0pudzt.jpg": {
+  "w": 1938,
+  "h": 930,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8cefcb2316a5c397.webp",
+  "out": [
+   1280,
+   614
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    6,
+    8,
+    7,
+    8,
+    6,
+    3,
+    11,
+    13,
+    8,
+    14,
+    12,
+    6
+   ],
+   [
+    0,
+    5,
+    3,
+    4,
+    18,
+    15,
+    15,
+    15,
+    6,
+    6,
+    7,
+    4
+   ]
+  ],
+  "c": "#e9e9e6",
+  "k": [
+   0.019,
+   0.088,
+   0.999,
+   0.993
+  ],
+  "p": null
+ },
  "http://wx3.sinaimg.cn/middle/006ZneWLly1ijmzkw8xggj31yi0t0hdt.jpg": {
   "w": 2000,
   "h": 823,
@@ -639,6 +690,58 @@
    0.726,
    0.677
   ]
+ },
+ "http://wx4.sinaimg.cn/middle/647c8fably1ijjucwu2x9j208u06qdgq.jpg": {
+  "w": 318,
+  "h": 242,
+  "target": 720,
+  "v": 3,
+  "blur": 0.523,
+  "local": "pics/0862e5c7714b79ff.webp",
+  "out": [
+   720,
+   548
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    3,
+    3,
+    4,
+    6,
+    9,
+    11,
+    13,
+    12,
+    13,
+    14,
+    11
+   ],
+   [
+    0,
+    8,
+    4,
+    6,
+    10,
+    8,
+    13,
+    21,
+    10,
+    2,
+    2,
+    16
+   ]
+  ],
+  "c": "#1f2325",
+  "k": [
+   0.613,
+   0.465,
+   0.832,
+   0.529
+  ],
+  "p": null
  },
  "http://wx4.sinaimg.cn/middle/6f5ef307gy1ijgkodympej20p00xcjvf.jpg": {
   "w": 900,
@@ -1583,7 +1686,7 @@
  "https://d3h9qea4qy4169.cloudfront.net/16x9_7_b17f7953c2.png": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200": {
@@ -1730,12 +1833,11 @@
   "target": 1280,
   "v": 3
  },
- "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-18.png": {
-  "w": 700,
-  "h": 370,
+ "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png": {
+  "w": 1280,
+  "h": 721,
   "target": 1280,
-  "v": 3,
-  "blur": 0.411
+  "v": 3
  },
  "https://games.gg/api/og/content/?kind=news&key=gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81&lang=zh-Hant&u=tpf8zf&v=3": {
   "w": 1200,
@@ -1936,12 +2038,6 @@
  "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/doomsday2.jpeg?fit=777%2C394&ssl=1": {
   "w": 777,
   "h": 394,
-  "target": 720,
-  "v": 3
- },
- "https://i0.wp.com/theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL.png?fit=2000%2C1333&quality=80&ssl=1": {
-  "w": 2000,
-  "h": 1333,
   "target": 720,
   "v": 3
  },
@@ -3052,6 +3148,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.toy-people.com/member/179622083667_1200.png": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://img1.mydrivers.com/img/20261127/6f397fad-22d4-4c42-b4aa-f0452851bc2a.jpg": {
@@ -6176,6 +6278,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.gosugamers.net/74/c7/1a/8ec0875717e22e35b2ff7d24b4626a65938e74100c7eac6ece8d0456e0.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://static.gosugamers.net/76/b0/41/7f4104ff570c421b92d3c455066cac87c56cb469354c38f8bf805a144a.webp": {
   "w": 1200,
   "h": 675,
@@ -6366,9 +6474,22 @@
   ],
   "p": null
  },
+ "https://static.sanyonews.jp/image/article/size1/7/a/9/8/7a9874075471c27e646838f53ce747be_1.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.385
+ },
  "https://static.sanyonews.jp/image/article/size1/9/1/7/9/9179248e10de5d450d706548e5be2a76_1.jpg": {
   "w": 640,
   "h": 426,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/e/c/e/9/ece9014af2ea113353fd99aa0649aa84_1.jpg": {
+  "w": 452,
+  "h": 640,
   "target": 720,
   "v": 3
  },
@@ -6412,6 +6533,12 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/copy-of-collider-template-2026-11-26t130008-761.jpg": {
@@ -6652,6 +6779,12 @@
   "target": 720,
   "v": 3
  },
+ "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png": {
+  "w": 1024,
+  "h": 682,
+  "target": 720,
+  "v": 3
+ },
  "https://thedroidguy.com/wp-content/uploads/2026/11/galaxy-s27-ultra-release-date.png": {
   "w": 1200,
   "h": 675,
@@ -6838,12 +6971,6 @@
   "w": 640,
   "h": 360,
   "target": 720,
-  "v": 3
- },
- "https://www.bgr.com/img/gallery/this-avengers-doomsday-fan-theory-claims-the-trailers-are-hiding-deadpool/l-intro-1796137394.jpg": {
-  "w": 1600,
-  "h": 899,
-  "target": 1280,
   "v": 3
  },
  "https://www.billboard-japan.com/common/sys/img/news/00000167/167862/image.jpeg": {
@@ -7860,6 +7987,12 @@
   "v": 3
  },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-2-players-copping-massive-20-years-bans-following-update.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-ban-2.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,

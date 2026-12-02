@@ -1,95 +1,5 @@
 [
 {
-"at": "2026-12-01T05:30:53+00:00",
-"text": "2026-12-01 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、MMORPG 新作、Vaundy ほか 7（13 版面・30 本・残り 2 版面） · token 新規入力 5.2万・キャッシュ読み 71.0万・出力 3,885",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.43,
-"mem_total": 16868573184,
-"mem_free": 15818104832,
-"disk_used": 10416803840,
-"disk_free": 63396294656,
-"disk_total": 73813098496,
-"peak": 585875456
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"MMORPG 新作",
-"Vaundy",
-"dota2",
-"gelato pique",
-"三星手机",
-"周杰伦",
-"星巴克马克杯",
-"漫威电影",
-"猫用品"
-],
-"stories": 30,
-"left": 2,
-"edited": 19,
-"run": null,
-"tok": {
-"in": 21,
-"cw": 51570,
-"cr": 710118,
-"out": 3885,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 765594
-},
-{
-"at": "2026-12-01T05:39:38+00:00",
-"text": "2026-12-01 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作 ほか 9（15 版面・35 本・今日の整理待ちは全部終わり） · token 新規入力 5.3万・キャッシュ読み 87.3万・出力 4,662",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.45,
-"mem_total": 16868573184,
-"mem_free": 15789961216,
-"disk_used": 10425757696,
-"disk_free": 63387340800,
-"disk_total": 73813098496,
-"peak": 603176960
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"Vaundy",
-"dota2",
-"gelato pique",
-"三星手机",
-"周杰伦",
-"星巴克马克杯",
-"滑雪",
-"漫威电影",
-"猫用品"
-],
-"stories": 35,
-"left": 0,
-"edited": 19,
-"run": null,
-"tok": {
-"in": 25,
-"cw": 52743,
-"cr": 872515,
-"out": 4662,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 929945
-},
-{
 "at": "2026-12-01T06:40:08+00:00",
 "text": "2026-12-01 第 1 バッチを出刊：チェーンソーマン（1 版面・2 本・残り 1 版面） · token 新規入力 5.1万・キャッシュ読み 49.6万・出力 1,677",
 "level": "ok",
@@ -2109,6 +2019,86 @@
 "cr": 1010600,
 "out": 4057,
 "calls": 15,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-02T20:42:55+00:00",
+"text": "2026-12-03 第 1 バッチを出刊：绝区零（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 5.3万・キャッシュ読み 135.0万・出力 5,126",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.81,
+"mem_total": 16868556800,
+"mem_free": 15668129792,
+"disk_used": 10425303040,
+"disk_free": 63387795456,
+"disk_total": 73813098496,
+"peak": 734818304
+},
+"batch": 1,
+"boards": [
+"绝区零"
+],
+"stories": 2,
+"left": 0,
+"edited": 13,
+"run": 1796243855.472881,
+"tok": {
+"in": 39,
+"cw": 52589,
+"cr": 1350449,
+"out": 5126,
+"calls": 20,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1408203,
+"secs": 320,
+"run_tok": {
+"in": 39,
+"cw": 52589,
+"cr": 1350449,
+"out": 5126,
+"calls": 20,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-02T20:45:44+00:00",
+"text": "2026-12-03 第 2 バッチを出刊：（新しく終わった版面なし）（0 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 1,068・キャッシュ読み 16.4万・出力 642",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.66,
+"mem_total": 16868556800,
+"mem_free": 15923249152,
+"disk_used": 10425323520,
+"disk_free": 63387774976,
+"disk_total": 73813098496,
+"peak": 432959488
+},
+"batch": 2,
+"boards": [],
+"stories": 0,
+"left": 0,
+"edited": 13,
+"run": 1796243855.472881,
+"tok": {
+"in": 4,
+"cw": 1064,
+"cr": 164081,
+"out": 642,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 165791,
+"secs": 489,
+"run_tok": {
+"in": 43,
+"cw": 53653,
+"cr": 1514530,
+"out": 5768,
+"calls": 22,
 "model": "claude-sonnet-5-5"
 }
 }
