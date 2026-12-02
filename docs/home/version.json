@@ -1,32 +1,32 @@
 {
- "admin": "d29c1d0fd002",
- "admin-ai": "45cf0fabc20c",
+ "admin": "da3bfae9c6ab",
+ "admin-ai": "a4d1c1dd9235",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "3d416f84"
+   "cff2bf38"
   ],
   "tokens": [
    "AI 編集のトークン",
    "9d0d8563"
   ]
  },
- "admin-boards": "f8a8db065c2b",
+ "admin-boards": "81ebbde19013",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "7fa677f1"
+   "5cf7577e"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "ec2a2b62dc88",
+ "admin-emblem": "f9349888c408",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0b58ca7b"
+   "e92d00cd"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "e8e2880c18a3",
+ "admin-now": "c63c0db6f200",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "044fc763"
+   "8b41c7ab"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "225c2e70"
+   "b8378bf3"
   ],
   "term-panel": [
    "ライブログ",
-   "796d17e5"
+   "eb19590f"
   ]
  },
- "admin-system": "438c3388b3c8",
+ "admin-system": "eccd110cad75",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "b189070e"
+   "6a934046"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "7943b057"
+   "f37a0d7c"
   ]
  },
  "admin_marks": {},
- "heat": "4b9757a35e1e",
+ "heat": "7f88329c589f",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "2287df78"
+   "e321e36d"
   ],
   "ranking": [
    "ランキング",
-   "3bec61b7"
+   "ceb732b5"
   ]
  },
- "index": "f2401ab6487b",
+ "index": "ce22813b8c94",
  "index_marks": {
   "front": [
    "トップ",
-   "dacd480b"
+   "181bac5a"
   ],
   "picks": [
    "気になるかも？",
@@ -105,11 +105,11 @@
   ],
   "w-0242c181": [
    "dota2",
-   "4c7c9016"
+   "9cfefc8f"
   ],
   "w-130724c0": [
    "猫用品",
-   "65fdafe4"
+   "d306bbc7"
   ],
   "w-2309d720": [
    "ぐでたま",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "8d00a95d"
+   "1a1a5434"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "df05ab2b"
+   "5cd889b6"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -181,11 +181,11 @@
   ],
   "w-da15ac21": [
    "Vaundy",
-   "f43def10"
+   "e0842192"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "1a89c8a2"
+   "15aac2ef"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "3c36ee29"
   ]
  },
- "updated": "12.02 16:18",
+ "updated": "12.02 16:31",
  "wishlist": "f483e2cdaa8f"
 }
