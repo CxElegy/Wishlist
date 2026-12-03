@@ -2274,12 +2274,6 @@
    0.75
   ]
  },
- "https://iamabiker.com/wp-content/uploads/2026/12/Samsung-Galaxy-S27-Colours.jpg": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-03"
- },
  "https://iimono.town/wp-content/uploads/2026/11/main_R-5.jpg": {
   "w": 1200,
   "h": 800,
@@ -8300,6 +8294,12 @@
   "blur": 0.352
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-3.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg": {
   "w": 1280,
   "h": 720,
   "target": 720,
