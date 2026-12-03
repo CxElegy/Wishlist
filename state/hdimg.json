@@ -1079,6 +1079,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/156530/6b106263ef8cc.png": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-03"
+ },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1886,11 +1892,11 @@
   "target": 1280,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=news&key=gta-vi%E7%99%BC%E5%94%AE%E6%BD%AE%E5%B8%B6%E5%8B%95%E7%B6%AD%E4%BF%AE%E9%87%8F%E6%9A%B4%E5%A2%9E%E6%B3%A2%E8%98%AD%E5%BA%97%E5%AE%B6-modibox-%E6%9B%9D%E7%8F%BE%E6%B3%81&lang=zh-Hant&u=tpf8zf&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
+ "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-03"
  },
  "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp": {
   "w": 1440,
@@ -2267,6 +2273,12 @@
    0.912,
    0.75
   ]
+ },
+ "https://iamabiker.com/wp-content/uploads/2026/12/Samsung-Galaxy-S27-Colours.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-03"
  },
  "https://iimono.town/wp-content/uploads/2026/11/main_R-5.jpg": {
   "w": 1200,
@@ -6482,6 +6494,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/30/619adc2f/gta_vi_6.jpg.webp": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-03"
+ },
  "https://static.gosugamers.net/74/c7/1a/8ec0875717e22e35b2ff7d24b4626a65938e74100c7eac6ece8d0456e0.webp": {
   "w": 1200,
   "h": 675,
@@ -6696,6 +6714,12 @@
   "h": 640,
   "target": 720,
   "v": 3
+ },
+ "https://static.the-independent.com/2026/12/02/13/06/Screenshot-2026-12-02-at-13-04-56.png?trim=1,2,159,0&width=1200&height=800&crop=1200:800": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-03"
  },
  "https://static.toiimg.com/thumb/msid-136225607,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg": {
   "w": 1280,
@@ -6980,12 +7004,6 @@
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/11/28130615/344abd0b2e6359cef023a330754f9c2f.jpg": {
   "w": 1200,
   "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png": {
-  "w": 1024,
-  "h": 682,
   "target": 720,
   "v": 3
  },
@@ -8282,12 +8300,6 @@
   "blur": 0.352
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-3.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg": {
   "w": 1280,
   "h": 720,
   "target": 720,
