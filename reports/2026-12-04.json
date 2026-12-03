@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "4298bd809fac",
+ "edit_sig": "b64da9208729",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -423,33 +423,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-03",
-     "n": 1,
-     "source": "新浪网",
-     "title": "烂片出神曲周杰伦张惠妹合作不该",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cGNwT2diU3R6QnI3dVRyaW95Yk40Q19ISGM4dFRHck1oYUI3MXRuamtKclZNY1k5Rlg2Y0FtMi1tVVRqTzd5QUM2dk95d3lKWFhvZXM1UVdqNVNBajVSYmR0ckNiWF84Z0FSeldIS1FJUlE?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "周杰倫",
-   "theme": {
-    "accent": "#2F5F8F",
-    "alt_accent": "#8DB6DE",
-    "alt_bg": "#14202E",
-    "alt_fg": "#EEF1F4",
-    "bg": "#F6F2EA",
-    "fg": "#1D2430",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
@@ -730,6 +703,31 @@
     "bg": "#15131C",
     "fg": "#EEEAF4",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-03",
+    "headline": "广州周杰伦演唱会彩排来了，抢不到票的上来我这里看",
+    "url": "https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vpze.html"
+   },
+   "name": "周杰伦",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "周杰倫",
+   "theme": {
+    "accent": "#2F5F8F",
+    "alt_accent": "#8DB6DE",
+    "alt_bg": "#14202E",
+    "alt_fg": "#EEF1F4",
+    "bg": "#F6F2EA",
+    "fg": "#1D2430",
+    "font": "sans",
     "split": true
    }
   },
