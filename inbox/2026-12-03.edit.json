@@ -61,15 +61,18 @@
     37,
     60,
     59,
-    64
+    64,
+    80,
+    77,
+    70
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 67,
-  "GTA 6": 57,
+  "漫威电影": 84,
+  "GTA 6": 75,
   "周杰伦": 11,
-  "三星手机": 12,
+  "三星手机": 16,
   "猫用品": 6,
   "A2O LITE": 11,
   "哈利波特剧集": 5,
@@ -77,10 +80,10 @@
   "Astrae Oratio": 3,
   "The Mandalorian": 4,
   "dota2": 16,
-  "チェーンソーマン": 5,
+  "チェーンソーマン": 11,
   "绝区零": 4,
   "gelato pique": 2,
-  "ILLIT": 8,
+  "ILLIT": 25,
   "MMORPG 新作": 5,
   "Vaundy": 1,
   "滑雪": 1,
@@ -133,12 +136,12 @@
    ]
   },
   {
-   "headline": "《GTA VI》發售帶動主機維修潮：波蘭維修店家 Modibox 透露送修量出現暴增現況",
-   "highlight": "送修量出現暴增",
+   "headline": "GTA 6旋風席捲全球 支線DLC將比預期更快推出",
+   "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    22
+    63
    ]
   }
  ],
@@ -235,6 +238,26 @@
     10,
     11,
     12
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultraのカメラのアップグレードは、間違った場所にあるのだろうか？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14,
+    13,
+    15
+   ]
+  },
+  {
+   "headline": "One UI 9.5 Beta 2 Code Hints at 3x Crop Zoom for the Galaxy S27 Ultra",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
    ]
   }
  ],
@@ -494,6 +517,18 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "SEGAプライズ『チェンソーマン』パワー エンディングVer.がプライズ化！チャイナドレス、ポリス、バニーガールなど全6種",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    9,
+    8,
+    10
+   ]
   }
  ],
  "绝区零": [
@@ -554,16 +589,40 @@
    ]
   },
   {
-   "headline": "아일릿, 日 앙코르 공연 전석 매진⋯뜨거운 티켓 파워",
-   "highlight": "",
+   "headline": "ILLIT、日本アンコール公演全席完売",
+   "highlight": "全席完売",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    21,
+    22,
+    24,
+    23,
+    13,
+    15,
+    9,
+    12,
+    20,
+    10,
+    11,
+    14,
+    16,
+    18,
+    19,
     2,
     3,
     4,
     5,
     7
+   ]
+  },
+  {
+   "headline": "KATSEYE, ILLIT, CORTIS… HYBE also takes over YouTube’s year-end charts",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
