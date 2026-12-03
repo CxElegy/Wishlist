@@ -68,13 +68,13 @@
  "_covered": {
   "漫威电影": 67,
   "GTA 6": 57,
-  "周杰伦": 9,
+  "周杰伦": 11,
   "三星手机": 12,
-  "猫用品": 4,
+  "猫用品": 6,
   "A2O LITE": 11,
-  "哈利波特剧集": 3,
+  "哈利波特剧集": 5,
   "あつ森": 1,
-  "Astrae Oratio": 2,
+  "Astrae Oratio": 3,
   "The Mandalorian": 4,
   "dota2": 16,
   "チェーンソーマン": 5,
@@ -83,7 +83,8 @@
   "ILLIT": 8,
   "MMORPG 新作": 5,
   "Vaundy": 1,
-  "滑雪": 1
+  "滑雪": 1,
+  "ぐでたま": 2
  },
  "GTA 6": [
   {
@@ -168,7 +169,8 @@
    "refs": [
     9,
     1,
-    8
+    8,
+    10
    ]
   }
  ],
@@ -262,6 +264,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "フルーツタルトの具になって寝るだけでかわいい猫用クッションが新登場！",
+   "highlight": "猫用クッションが新登場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Wellness launches functional wet cat food for life stages",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "A2O LITE": [
@@ -315,7 +335,9 @@
    "refs": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ],
    "event": {
     "date": "2026-12-25",
@@ -343,6 +365,15 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "《阿索拉：星之祈願》韓國 AGF 2026 首度公開 PC 版！現場提供 PC、手機雙平台試玩！",
+   "highlight": "首度公開 PC 版",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
@@ -584,6 +615,18 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "蛋黃哥推手又出事 涉內線交易",
+   "highlight": "涉內線交易",
+   "blurb": "蛋黃哥の版権元・飛躍文創の前董事長が上場廃止前に株を売り、758万元の損失を避けたとして起訴された。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
    ]
   }
  ]
