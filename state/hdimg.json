@@ -5731,6 +5731,12 @@
   "target": 720,
   "v": 3
  },
+ "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/0cb35c8d004a4878afb7ecb5af072d05.png": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://ninten-switch.com/wp-content/uploads/2026/11/atsumori-photo-event-2026-12-korea1.png": {
   "w": 1920,
   "h": 1080,
@@ -6494,12 +6500,6 @@
   "target": 720,
   "v": 3
  },
- "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/30/619adc2f/gta_vi_6.jpg.webp": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-03"
- },
  "https://static.gosugamers.net/74/c7/1a/8ec0875717e22e35b2ff7d24b4626a65938e74100c7eac6ece8d0456e0.webp": {
   "w": 1200,
   "h": 675,
@@ -7004,6 +7004,12 @@
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/11/28130615/344abd0b2e6359cef023a330754f9c2f.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://theankler.com/wp-content/uploads/2026/12/SMONEY-2026-12_01-GTA-music-LEAD-TC-FINAL-1024x682.png": {
+  "w": 1024,
+  "h": 682,
   "target": 720,
   "v": 3
  },
