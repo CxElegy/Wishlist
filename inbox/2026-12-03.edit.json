@@ -82,9 +82,9 @@
   "A2O LITE": 17,
   "哈利波特剧集": 9,
   "あつ森": 1,
-  "Astrae Oratio": 3,
+  "Astrae Oratio": 6,
   "The Mandalorian": 4,
-  "dota2": 23,
+  "dota2": 26,
   "チェーンソーマン": 11,
   "绝区零": 11,
   "gelato pique": 3,
@@ -484,7 +484,10 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    4,
+    5,
+    6
    ]
   }
  ],
@@ -573,7 +576,8 @@
    "weight": "normal",
    "refs": [
     13,
-    14
+    14,
+    26
    ]
   },
   {
@@ -593,7 +597,9 @@
    "refs": [
     20,
     21,
-    19
+    19,
+    24,
+    25
    ]
   }
  ],
