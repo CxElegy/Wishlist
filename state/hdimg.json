@@ -7515,6 +7515,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.backtothemovies.com/wp-content/uploads/2026/12/HBO-Harry-Potter.jpg": {
+  "w": 394,
+  "h": 221,
+  "target": 720,
+  "v": 3,
+  "blur": 0.426,
+  "local": "pics/ebda16d2ce97ea47.webp",
+  "out": [
+   720,
+   404
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    4,
+    15,
+    15,
+    15,
+    16,
+    12,
+    13,
+    6,
+    2,
+    1
+   ],
+   [
+    1,
+    2,
+    4,
+    12,
+    15,
+    6,
+    23,
+    25,
+    10,
+    1,
+    0,
+    0
+   ]
+  ],
+  "c": "#615042",
+  "k": [
+   0.215,
+   0.197,
+   0.79,
+   0.765
+  ],
+  "p": null
+ },
  "https://www.bgnes.com/static/images/news/2026/11/26/25342/23283.webp": {
   "w": 640,
   "h": 360,
