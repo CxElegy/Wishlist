@@ -1,29 +1,35 @@
 {
  "date": "2026-12-04",
- "edit_sig": "8018a91f0e31",
+ "edit_sig": "c4af47caa89e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Anime X Game Festival 2026 の会場ブースを紹介する現地レポート。",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "GNN 新聞網",
-     "title": "《阿索拉：星之祈願》Anime X Game Festival 2026 現場展位搶先看一覽AGF 眾多攤位《Astrae Oratio》",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PNjVfaGhDQmt0RWIzVERWSXZjMUxjSHJ4UWRWQ3EyVzR1LXhBUFBTTnI0ckxYYWJyVWZuZTE0NVBab3JUd0tjQjd4T2c0bTBZU3k0Sy0yaHE?oc=5"
+     "headline": "《阿索拉：星之祈願》Anime X Game Festival 2026 現場展位搶先看一覽",
+     "highlight": "",
+     "image": "https://p2.bahamut.com.tw/B/2KU/19/f5c28e0aeeb744780c6581423921cof5.JPG?v=1796312209167",
+     "image_via": "AI 挑选",
+     "url": "https://gnn.gamer.com.tw/detail.php?sn=316100",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-28",
-     "n": 2,
+     "headline": "Astrae Oratio Introduces Kageyama Wakaba, a Helmet-Wearing Otaku Magician Who Talks to Kaiju",
+     "highlight": "",
+     "image": null,
      "source": "GamerBraves",
-     "title": "Astrae Oratio Introduces Kageyama Wakaba, a Helmet-Wearing Otaku Magician Who Talks to Kaiju",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5veFc0OXFNNFRYc3BTR3loZ2hGV0tRcHdWM0VydHdkWTFMd0RQYWJkb1hNZjhWZTZNampqeGNDVzVPTkppajhmTnBKY1JseU1KQVh4ajA5Z3pNSDd3?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.gamerbraves.com&sz=128",
+     "url": "https://www.gamerbraves.com/astrae-oratio-otaku/",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -109,24 +115,30 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Drakantos is slated for early access in April 2027, though entry requires a purchase.",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "Pixel art MMO Drakantos ties down an early access release window of April 2027 – but you’ll have to buy in",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMFJISzg5X2gwSDhRalNmbXZNVlRGTlZpMS0ydmZzUTRDTDhYT2Q5UXYwMnNaQmZVTng3ZWZMVWJ3T21YMHpRYlBzNy1RM3NnLU5xODZheFplM3F0bTI2OHMxODFnYkMtTWxCb0c0a0VTdDNVblVjdS1jbkdxY1RFY0h6anliTS1WVDhuX2RtWTNfd2pYQXg0aXZtUzBkb0VwOG9naXlOSkRLQjM0RWJjRzRHSGZwUzEzZnZvVktHSVYycEE5ZDJkSVFwaWNTcnZvUWRoUWVn?oc=5"
+     "headline": "Pixel art MMO Drakantos ties down an early access release window of April 2027 – but you’ll have to buy in",
+     "highlight": "April 2027",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/drakantos-roster-pose.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://massivelyop.com/2026/12/03/pixel-art-mmo-drakantos-ties-down-an-early-access-release-window-of-april-2027-but-youll-have-to-buy-in/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-03",
-     "n": 2,
+     "headline": "Kakao Games新作MMORPG《ODIN Q》公開首支前導影片",
+     "highlight": "",
+     "image": null,
      "source": "Zeek玩家誌",
-     "title": "Kakao Games新作MMORPG《ODIN Q》公開首支前導影片",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XMmtXUm1MYUlDcVdZWGJiZWRhdzFYZmpPX2pfcmJHWHJjdTVVNkxoTDdLdGtoU2ttcm84Q3Y0Mko3bTBoM0NPeUduYkJPVzJobnc?oc=5"
+     "source_icon": null,
+     "url": "https://zeekmagazine.com/archives/268857",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -143,17 +155,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-02",
-     "n": 1,
-     "source": "note",
-     "title": "Japan Ski First-Timer: The Booking Order — and What One Day on the Slopes Actually Costs (2026–27)",
-     "url": "https://note.com/microguidesjapan/n/nd6aba3990ef2?hl=en"
+     "headline": "Japan Ski First-Timer: The Booking Order — and What One Day on the Slopes Actually Costs (2026–27)",
+     "highlight": "",
+     "image": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ea14658df63b81509e5c729b947a0a8812237468.png",
+     "image_via": "og:image",
+     "url": "https://note.com/microguidesjapan/n/nd6aba3990ef2?hl=en",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -285,24 +299,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "日本で開催するアンコール公演の全席が完売した。",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "K-PLAZA",
-     "title": "ILLIT(アイリット)が、日本で開催するアンコール公演の全席を完売させ、圧倒的なチケットパワーと人気を証明した。",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lUXJzQ0IzT2UwWGJWOXphYUVYVnpKNVdaaG5jMko1d0ZHZGM1aE05MWxPRi13aDJKRC1tOXZ1NXJKMHJQUE45MWUtc2h4dlpIRURydEVuaXA?oc=5"
-    },
-    {
-     "date": "2026-11-27",
-     "n": 2,
-     "source": "Weverse",
-     "title": "ILLIT社群貼文 - 글릿!!! 체포하겠어 활동 첫 1위라니!!!! 진짜",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52UWh0MDlnWlhSbVppeUJpR2hGWnFOYVRCTWVfU0lHNTBOcDJqdTF6eVo5WEVaYlNNNnZnZGZJMzlNbWg4WGo2ejB0RXE4R0hURXd1OWR0SmxfUFRNZGc4emtR?oc=5"
+     "headline": "ILLIT(アイリット)が、日本で開催するアンコール公演の全席を完売させ、圧倒的なチケットパワーと人気を証明した。",
+     "highlight": "全席を完売",
+     "image": "https://k-plaza.com/wp-content/uploads/2026/12/ILLIT-2.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://k-plaza.com/2026/12/illit-261203.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -319,24 +328,29 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "TRILL",
-     "title": "増えていく猫グッズに引っ越しを決意！ 理想を詰め込んだドリームハウスを夢見るも",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BRDNTblBkaWs2WDlUWkI2dWhJaTJKaExBeDVjLVctN3lRT2NIeG9SWl9uMVlzdkFrT3RFaGluZy03dm5FaDZwWmlGUWhib1E?oc=5"
+     "headline": "増えていく猫グッズに引っ越しを決意！ 理想を詰め込んだドリームハウスを夢見るも",
+     "highlight": "",
+     "image": "https://media.trilltrill.jp/articles/5235699/description-image.671f3965e352072dd011377ac23bfa13",
+     "image_via": "JSON-LD",
+     "url": "https://trilltrill.jp/articles/5235699",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-01",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "＜画像15 / 20＞ネコグッズ大放出！ネコ好きにはたまらない「ちよだ猫まつり」に行ってきた",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CNloyOVdHR2FLbFozZkJDUHRqNFEwVWhUeUtSUjY0RmpvY29BWW9GMHhoa2pWNHpfWVlhNjhaWGJoYjhKREQ1NUZnTTJjQjRrcVZkUTFFVUNrTWJDQVVnSld1aVVXbkVmX2U2eDc4OWtvOHh2aXBXVTU0MA?oc=5"
+     "headline": "＜画像15 / 20＞ネコグッズ大放出！ネコ好きにはたまらない「ちよだ猫まつり」に行ってきた",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/137789/772111_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/trend/matome/article/137789/image772125.html",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",

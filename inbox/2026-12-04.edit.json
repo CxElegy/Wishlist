@@ -209,7 +209,12 @@
   "The Mandalorian": 3,
   "哈利波特剧集": 3,
   "周杰伦": 4,
-  "dota2": 8
+  "dota2": 8,
+  "Astrae Oratio": 2,
+  "ILLIT": 2,
+  "MMORPG 新作": 2,
+  "猫用品": 2,
+  "滑雪": 1
  },
  "The Mandalorian": [
   {
@@ -257,6 +262,91 @@
     5
    ],
    "image": "https://assets.games.gg/dota_2_dark_carnival_act_2_og_8687983d8a_7e4e0fe486.webp"
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "《阿索拉：星之祈願》Anime X Game Festival 2026 現場展位搶先看一覽",
+   "highlight": "",
+   "blurb": "Anime X Game Festival 2026 の会場ブースを紹介する現地レポート。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://p2.bahamut.com.tw/B/2KU/19/f5c28e0aeeb744780c6581423921cof5.JPG?v=1796312209167"
+  },
+  {
+   "headline": "Astrae Oratio Introduces Kageyama Wakaba, a Helmet-Wearing Otaku Magician Who Talks to Kaiju",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT(アイリット)が、日本で開催するアンコール公演の全席を完売させ、圧倒的なチケットパワーと人気を証明した。",
+   "highlight": "全席を完売",
+   "blurb": "日本で開催するアンコール公演の全席が完売した。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://k-plaza.com/wp-content/uploads/2026/12/ILLIT-2.jpg"
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "Pixel art MMO Drakantos ties down an early access release window of April 2027 – but you’ll have to buy in",
+   "highlight": "April 2027",
+   "blurb": "Drakantos is slated for early access in April 2027, though entry requires a purchase.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://massivelyop.com/wp-content/uploads/2026/12/drakantos-roster-pose.jpg"
+  },
+  {
+   "headline": "Kakao Games新作MMORPG《ODIN Q》公開首支前導影片",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "増えていく猫グッズに引っ越しを決意！ 理想を詰め込んだドリームハウスを夢見るも",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "＜画像15 / 20＞ネコグッズ大放出！ネコ好きにはたまらない「ちよだ猫まつり」に行ってきた",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "Japan Ski First-Timer: The Booking Order — and What One Day on the Slopes Actually Costs (2026–27)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
   }
  ]
 }

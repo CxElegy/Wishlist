@@ -1680,6 +1680,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://d2l930y2yx77uc.cloudfront.net/production/social_images/ea14658df63b81509e5c729b947a0a8812237468.png": {
+  "w": 1280,
+  "h": 670,
+  "target": 720,
+  "v": 3
+ },
  "https://d3h9qea4qy4169.cloudfront.net/16x9_7_b17f7953c2.png": {
   "w": 1920,
   "h": 1080,
@@ -2566,6 +2572,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iKAxC.img": {
+  "w": 615,
+  "h": 410,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNGM5.img": {
   "w": 1920,
   "h": 1080,
@@ -3130,6 +3142,13 @@
   "target": 720,
   "v": 3
  },
+ "https://k-plaza.com/wp-content/uploads/2026/12/ILLIT-2.jpg": {
+  "w": 700,
+  "h": 492,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.369
+ },
  "https://k.sinaimg.cn/n/sinakd20261130s/449/w876h373/20261130/324d-3331af2d3864259203d9a0d54405e759.jpg/w700d1q75cms.jpg": {
   "w": 700,
   "h": 298,
@@ -3163,6 +3182,12 @@
   "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2026/07/everquest-eqlegends-10-1.jpg": {
+  "w": 880,
+  "h": 290,
+  "target": 1280,
+  "v": 3
+ },
+ "https://massivelyop.com/wp-content/uploads/2026/12/drakantos-roster-pose.jpg": {
   "w": 880,
   "h": 290,
   "target": 1280,
@@ -3243,8 +3268,9 @@
  "https://media.trilltrill.jp/articles/5235699/description-image.671f3965e352072dd011377ac23bfa13": {
   "w": 615,
   "h": 626,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.322
  },
  "https://media.wwdjapan.com/wp-content/uploads/2026/12/01110104/OG-1.jpg": {
   "w": 1200,
@@ -3678,6 +3704,12 @@
  "https://news.walkerplus.com/article/1316402/15899455_615.jpg": {
   "w": 615,
   "h": 615,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.walkerplus.com/article/137789/772111_615.jpg": {
+  "w": 615,
+  "h": 411,
   "target": 720,
   "v": 3
  },
@@ -5260,6 +5292,12 @@
   "target": 720,
   "v": 3
  },
+ "https://p2.bahamut.com.tw/B/2KU/19/f5c28e0aeeb744780c6581423921cof5.JPG?v=1796312209167": {
+  "w": 1477,
+  "h": 1108,
+  "target": 1280,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/34/505baa8b0c3c091ca91d98532821boq5.JPG": {
   "w": 1200,
   "h": 1200,
@@ -5270,12 +5308,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://p2.bahamut.com.tw/B/2KU/91/a004eced70847f319dc052062121ct75.JPG": {
-  "w": 1108,
-  "h": 623,
-  "target": 720,
   "v": 3
  },
  "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
@@ -5644,6 +5676,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://s.eximg.jp/exnews/feed/nekochan/83/nekochan_cat51243/nekochan_cat51243_1.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/3bcce12fa707bf1d8ed04243992cc7e73c8f5a4b29dd3b753d1ecf3527bdc0e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F88cbe5ca27958ec6124f9ac2e40bad5a.jpg_up.jpg": {
@@ -6801,6 +6839,12 @@
    0.897
   ]
  },
+ "https://www.bing.com/th?id=ONUT.87DoFq68Bb8X3wTUgE6mIQ&pid=News&w=640": {
+  "w": 640,
+  "h": 389,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.889u-8VWT14BKF74jIsDhw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6970,12 +7014,6 @@
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.J1bTgPVKJXWVUYh6iMYwTg&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
   "target": 720,
   "v": 3
  },
