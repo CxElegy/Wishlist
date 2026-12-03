@@ -6392,6 +6392,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://q5.itc.cn/q_70/images03/20261203/fa560e9361634be7968931c5a8e28b01.jpeg": {
+  "w": 690,
+  "h": 4062,
+  "target": 1280,
+  "v": 3
+ },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -7661,12 +7667,6 @@
   "v": 3,
   "blur": 0.392
  },
- "https://www.bing.com/th?id=ONUT.Mdtwfpwd4YpG-qNgI5k5eg&pid=News&w=700": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.NftOrlMlp0dZymF9YFbJsw&pid=News&w=1200": {
   "w": 700,
   "h": 525,
@@ -8372,6 +8372,62 @@
   "h": 499,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.zzw7z-p_GUO5ZITpwLL_Xw&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
+  "target": 720,
+  "v": 3,
+  "blur": 0.573,
+  "local": "pics/43efc69090c80e92.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    3,
+    6,
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    16,
+    26,
+    19
+   ],
+   [
+    3,
+    5,
+    5,
+    5,
+    6,
+    13,
+    23,
+    21,
+    14,
+    5,
+    1,
+    0
+   ]
+  ],
+  "c": "#686575",
+  "k": [
+   0.0,
+   0.0,
+   0.615,
+   0.834
+  ],
+  "p": [
+   0.558,
+   0.355,
+   1.0,
+   0.905
+  ]
  },
  "https://www.bing.com/th?id=ORMS.beee711856d63832aa2ff79d75e9a75d&pid=News&w=700": {
   "w": 700,
