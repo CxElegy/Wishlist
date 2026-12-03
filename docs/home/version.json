@@ -1,14 +1,14 @@
 {
- "admin": "b7269b26c8c6",
- "admin-ai": "82a08302a6f2",
+ "admin": "dca7c4e6f477",
+ "admin-ai": "ff2db5caef27",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "0ca0513e"
+   "50c07194"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "c70ed042"
+   "7b501004"
   ]
  },
  "admin-boards": "32969dc8b774",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "1d58b9aea8f2",
+ "admin-emblem": "c62025112e72",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "a558ac1c"
+   "e3a772c1"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "caf1f0e4c065",
+ "admin-now": "75a269317400",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "2150b7c9"
+   "733ac75d"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "944981dd"
+   "5630a65f"
   ]
  },
- "admin-system": "0c6a0975076b",
+ "admin-system": "62d4918f5d76",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "afe9675d"
+   "7a977f6d"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "9b8b1abc"
+   "54d0b43b"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "4e6f7311"
   ]
  },
- "index": "c645c617a768",
+ "index": "e0d5732507af",
  "index_marks": {
   "front": [
    "トップ",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "6024636e"
+   "0cc3a4f3"
   ],
   "w-130724c0": [
    "猫用品",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "b18e3d71"
+   "10e5d1c0"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "b590adc3"
+   "9068cd5b"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "0be0fd1b"
   ]
  },
- "updated": "12.03 14:47",
+ "updated": "12.03 14:53",
  "wishlist": "261870291e45"
 }

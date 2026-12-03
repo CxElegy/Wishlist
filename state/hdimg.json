@@ -2775,6 +2775,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iK8VG.img": {
+  "w": 1423,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ibTRi.img": {
   "w": 322,
   "h": 581,
@@ -3337,12 +3343,6 @@
  "https://img2.animatetimes.com/2026/11/020e1c507b5c520a2e9dbabbfcd0a10d6affe58195cce6_99475076_12d9b6d108a7f653e7a13f8afd3a38d35be0146e.jpg": {
   "w": 1280,
   "h": 864,
-  "target": 720,
-  "v": 3
- },
- "https://img5.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202145700017_01_i_P4.jpg": {
-  "w": 1200,
-  "h": 609,
   "target": 720,
   "v": 3
  },
@@ -6203,12 +6203,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q4.itc.cn/images01/20261202/d0687ff34d764c22af398da2a1fda0f4.jpeg": {
-  "w": 939,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
@@ -6479,6 +6473,12 @@
  "https://ssl-cache.stream.ne.jp/www50/eqb972zbds/jmc_pub/thumbnail/00130/f84e05a4a86e4a90a49cde2ad0b79836_17_15.jpg": {
   "w": 852,
   "h": 480,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static-cdn.nextapple.tw/prod/2026-12/0445BE98B6EE7E998E5C0017EF26474E/0f805744b48310114f77c4d9ff0cc549_1280.jpeg": {
+  "w": 1028,
+  "h": 702,
   "target": 1280,
   "v": 3
  },
@@ -7717,12 +7717,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.kAAFl4PSHZINVpvQb4cDCw&pid=News&w=1200": {
-  "w": 700,
-  "h": 351,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.l9-FJg4aoTqHWdwq0-Wozw&pid=News&w=1200": {
   "w": 700,
   "h": 366,
@@ -8338,6 +8332,12 @@
  "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/FotoJet-2026-10-21T151438.658.jpg?w=1440&h=810&crop=1": {
   "w": 1440,
   "h": 810,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.hotspawn.com/wp-content/uploads/2026/12/dota-2-cosmic-chaos-event.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
