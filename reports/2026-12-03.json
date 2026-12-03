@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "86576c368000",
+ "edit_sig": "7071b3ccfc81",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1127,24 +1127,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-03",
-     "n": 1,
-     "source": "ABEMA",
-     "title": "ジャパンオープンテニス2014 1回戦 錦織圭vsI.ドディグ 【錦織圭、感動をありがとう！ テニス名勝負戦】",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqU1kxR1d2eGlRQm9mVFB6ckxrVzFpeW45Yk9qT2JTc0ZRXzR6QlFXaGxXRGg4UFhTclBraTFfYWFHM2x5Ymc4U3luQW9Rbkpkeko4?oc=5"
-    },
-    {
+     "blurb": "ディアナ・シュナイデルが東レPPOで初優勝を果たし、「また来年戻ってきたい」と語った。",
      "date": "2026-12-02",
-     "n": 2,
-     "source": "山陽新聞",
-     "title": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qaGxNRlN6NWdBS3RhaF9SeG9kTUZBMG83LW9ST0N6OFJ3SFJ6dXNSa2lTdE5XQW5aLTlnd1RFbU5JbktkYlBCNUs2b2E1eWJQQ3VpWGNyRXh2TzhqRTc5Z2t5SjVjaUEtdGFBVVFhdjF4ZGFVMHY3cg?oc=5"
+     "headline": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
+     "highlight": "初優勝",
+     "image": "https://static.sanyonews.jp/image/article/size1/2/7/2/d/272d9ad6903e75ef2c5c6a80c8175c22_1.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.sanyonews.jp/article/2014298?rct=oricon_news&kw=%E7%A6%8F",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
