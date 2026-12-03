@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-03T14:54:05+00:00",
+ "checked": "2026-12-03T15:17:53+00:00",
  "fired": {
   "at": "2026-12-03T14:31:34+00:00",
   "results": {
@@ -103,48 +103,42 @@
     "sig": "e85bdd843c0b"
    },
    "items": [
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
     "lib:コーヒー",
-    "lib:スプラトゥーン3",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:筋トレ",
-    "lib:観葉植物",
-    "三星手机",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:原神",
     "周杰伦",
     "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-03T13:30:06+00:00",
+   "last_batch": "2026-12-03T15:01:29+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 581,
+   "prog": 557,
    "prog_day": "2026-12-03",
    "ripe": [
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "dota2",
-    "三星手机",
     "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "sig": "f3c2f4705f41",
+   "sig": "ba8ea5f778af",
    "token_cap": 1000000,
-   "tokens_today": 723728,
-   "why": "整理待ちの記事 169 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 777521,
+   "why": "整理待ちの記事 123 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -397,12 +391,12 @@
    "runs": 14
   },
   "2026-12-03": {
-   "batches": 25,
-   "cr": 14093847,
-   "cw": 664283,
-   "in": 392,
-   "out": 59053,
-   "runs": 13
+   "batches": 28,
+   "cr": 15041207,
+   "cw": 714182,
+   "in": 419,
+   "out": 62920,
+   "runs": 14
   }
  }
 }
