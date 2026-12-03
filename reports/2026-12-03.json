@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "31792c2306e5",
+ "edit_sig": "1949945d37fc",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -818,15 +818,6 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-03",
-     "n": 3,
-     "source": "佐賀新聞",
-     "title": "『ROCK IN JAPAN FESTIVAL 2026』ライブ映像の配信タイムテーブル公開 XG、Vaundy、バンプ、超特急、M!LK、ずとまよ、HANAら4日間のステージをYouTubeで配信",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRG1YbWZJWlVCeldodjU1bFllb0NDZllaRFMwcTVQcGRrZGVsc2dsbWxUZWRTRmhscWtONE1UUnpQQ1dya2VHaWxUUm9EMW54RlhFUG8xcnk0MHVuYUpydEJsVFM?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -848,6 +839,16 @@
      "source": "LIGNEA",
      "source_icon": "https://www.google.com/s2/favicons?domain=lignea.co.jp&sz=128",
      "url": "https://lignea.co.jp/vaundy-setlist/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-03",
+     "headline": "『ROCK IN JAPAN FESTIVAL 2026』ライブ映像の配信タイムテーブル公開 XG、Vaundy、バンプ、超特急、M!LK、ずとまよ、HANAら4日間のステージをYouTubeで配信",
+     "highlight": "配信タイムテーブル公開",
+     "image": "https://saga.ismcdn.jp/mwimgs/8/c/1200m/img_8ca26765474245eb5e1b959f792d59d995906.jpg",
+     "image_via": "og:image",
+     "url": "https://www.saga-s.co.jp/articles/gallery/1828840?ph=1",
      "weight": "normal"
     }
    ],
