@@ -1269,7 +1269,8 @@
     },
     {
      "date": "2026-12-02T14:40:00+00:00",
-     "image": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJNql.img",
+     "image_via": "MSN 接口",
      "n": 4,
      "seen": "2026-12-03T02:26:27+00:00",
      "source": "福島民友新聞社 みんゆうNet on MSN",
@@ -1280,7 +1281,8 @@
     },
     {
      "date": "2026-12-02T12:01:00+00:00",
-     "image": "",
+     "image": "https://www.sponichi.co.jp/society/news/2026/12/03/jpeg/20261203s10042000094000p_view.webp",
+     "image_via": "og:image",
      "n": 5,
      "seen": "2026-12-03T02:26:27+00:00",
      "source": "スポニチ",
@@ -4801,7 +4803,9 @@
     },
     {
      "date": "2026-12-02T02:30:00+00:00",
-     "image": "",
+     "image": "https://newsweekjapan.ismcdn.jp/mwimgs/c/c/1200x/img_cc35674d04b36c84a50faea962af26cd143391.jpg",
+     "image_via": "og:image",
+     "link": "https://www.newsweekjapan.jp/articles/-/341283",
      "n": 12,
      "seen": "2026-12-03T02:27:22+00:00",
      "site": "https://www.newsweekjapan.jp",
@@ -4814,6 +4818,7 @@
     {
      "date": "2026-12-01T09:44:54+00:00",
      "image": "",
+     "link": "https://daebak.tokyo/2026/12/01/winter-s2o-lite-attend-ralph-lauren-holiday-event/",
      "n": 13,
      "seen": "2026-12-03T02:27:22+00:00",
      "site": "https://daebak.tokyo",

@@ -71,22 +71,22 @@
  "_covered": {
   "漫威电影": 84,
   "GTA 6": 75,
-  "周杰伦": 11,
+  "周杰伦": 15,
   "三星手机": 16,
   "猫用品": 6,
-  "A2O LITE": 11,
+  "A2O LITE": 14,
   "哈利波特剧集": 5,
   "あつ森": 1,
   "Astrae Oratio": 3,
   "The Mandalorian": 4,
   "dota2": 16,
   "チェーンソーマン": 11,
-  "绝区零": 4,
+  "绝区零": 7,
   "gelato pique": 2,
   "ILLIT": 25,
   "MMORPG 新作": 5,
   "Vaundy": 1,
-  "滑雪": 1,
+  "滑雪": 5,
   "ぐでたま": 2,
   "星巴克马克杯": 1
  },
@@ -174,7 +174,19 @@
     9,
     1,
     8,
-    10
+    10,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "headline": "周杰伦为法拉利车队新赛季加油：期待红色跃马的2025",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -337,7 +349,8 @@
     4,
     7,
     8,
-    10
+    10,
+    13
    ]
   },
   {
@@ -347,6 +360,24 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "東方神起、少女時代を生んだPD×クリエーターが復活！ 新人ガールズグループA2O LITEに見る「懐かしくて新しい」K-POP",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "TXT、A2O Liteおさえ「Angel Bite」4冠目！20261130「Show K-pop」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],
@@ -550,6 +581,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "【Google Play(12/3)】S級エージェント「サンブリンガー」登場の『ゼンゼロ』が3位に",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "gelato pique": [
@@ -674,7 +714,26 @@
    "blurb": "志賀高原 焼額山スキー場と志賀高原プリンスホテルが営業を開始。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    2
+   ]
+  },
+  {
+   "headline": "箕輪スキー場、12月10日再開 3シーズンぶり",
+   "highlight": "12月10日再開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "白馬47スキー場ゲレンデにクマ リフト運行見合わせ、リフト券も販売中止",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
