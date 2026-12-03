@@ -70,7 +70,9 @@
    "refs": [
     18,
     23,
-    25
+    25,
+    46,
+    49
    ]
   },
   {
@@ -128,7 +130,28 @@
     7,
     9,
     10,
-    13
+    13,
+    14,
+    15,
+    17
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Pro said to use Galaxy S26 Ultra’s 3x telephoto camera",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
+  },
+  {
+   "headline": "Every Galaxy S27 Model May Get Cinema-Style Open Gate Video Recording; Selfie Boost for Pro and Ultra",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18
    ]
   }
  ],
@@ -201,20 +224,21 @@
   }
  ],
  "_covered": {
-  "GTA 6": 42,
-  "漫威电影": 39,
-  "三星手机": 13,
+  "GTA 6": 61,
+  "漫威电影": 58,
+  "三星手机": 18,
   "绝区零": 6,
   "gelato pique": 4,
   "The Mandalorian": 3,
   "哈利波特剧集": 3,
   "周杰伦": 4,
-  "dota2": 8,
+  "dota2": 15,
   "Astrae Oratio": 2,
   "ILLIT": 2,
   "MMORPG 新作": 2,
   "猫用品": 2,
-  "滑雪": 1
+  "滑雪": 1,
+  "あつ森": 3
  },
  "The Mandalorian": [
   {
@@ -262,6 +286,45 @@
     5
    ],
    "image": "https://assets.games.gg/dota_2_dark_carnival_act_2_og_8687983d8a_7e4e0fe486.webp"
+  },
+  {
+   "headline": "XG 2:0 晋级！XM 这局影魔杀爽了，凌晨还有两场硬仗",
+   "highlight": "XG 2:0 晋级",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14,
+    13,
+    15
+   ]
+  },
+  {
+   "headline": "盾撞脸没买活不敢推，这场67 分钟的对决看得人屏住呼吸",
+   "highlight": "67 分钟",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9
+   ]
+  },
+  {
+   "headline": "大优局没打好？CH 战队 51 分钟翻盘TR 拿下首局",
+   "highlight": "51 分钟翻盘",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "【赛事战报】 12月3日 LGD vs Team Liquid DreamLeague Season 30 BO3 LGD 0:1 Team Liquid",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
   }
  ],
  "Astrae Oratio": [
@@ -346,6 +409,17 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "【あつ森】雪だるまの乗せ方(作り方)・完璧に作るコツ・入手できるレシピ一覧【あつまれどうぶつの森】",
+   "highlight": "雪だるま",
+   "blurb": "冬の雪だるまの作り方と、完璧に作るコツ、入手できるレシピの一覧。",
+   "weight": "lead",
+   "refs": [
+    2
    ]
   }
  ]
