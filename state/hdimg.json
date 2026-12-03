@@ -1431,12 +1431,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.newsworks.co.kr/news/photo/202612/905258_907671_2147.png": {
-  "w": 640,
-  "h": 470,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.popcornnews.net/news/thumbnail/202611/142009_168975_3526_v150.jpg": {
   "w": 300,
   "h": 450,
@@ -7228,6 +7222,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-084152.jpg": {
+  "w": 1676,
+  "h": 988,
+  "target": 1280,
+  "v": 3
+ },
  "https://sunmattu.jp/wp-content/uploads/2026/10/image-98.png": {
   "w": 1600,
   "h": 900,
@@ -7719,6 +7719,62 @@
   "c": "#3d4b51",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.PH4SCr3sG2lQ1408CIeTig&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.456,
+  "local": "pics/b802990eee2afb33.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    6,
+    5,
+    0,
+    11,
+    5,
+    8,
+    59,
+    1,
+    2,
+    1,
+    0
+   ],
+   [
+    3,
+    11,
+    2,
+    1,
+    28,
+    37,
+    5,
+    3,
+    2,
+    2,
+    4,
+    2
+   ]
+  ],
+  "c": "#d8d6d5",
+  "k": [
+   0.81,
+   0.051,
+   0.951,
+   0.122
+  ],
+  "p": [
+   0.347,
+   0.327,
+   0.681,
+   0.625
+  ]
  },
  "https://www.bing.com/th?id=ONUT.RrG7mHFfi-kve6njyQ4SaQ&pid=News&w=700": {
   "w": 700,
