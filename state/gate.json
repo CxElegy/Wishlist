@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-03T11:32:39+00:00",
+ "checked": "2026-12-03T12:28:20+00:00",
  "fired": {
   "at": "2026-12-03T11:32:39+00:00",
   "results": {
@@ -103,79 +103,57 @@
     "sig": "7eea43ebfdc0"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:サッカー日本代表",
-    "lib:モンスターハンターワイルズ",
-    "lib:呪術廻戦",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:鬼滅の刃",
-    "三星手机",
-    "周杰伦",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:ユニクロ",
+    "lib:無印良品",
     "哈利波特剧集",
-    "日本顶级网球赛事",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "日本顶级网球赛事"
    ],
-   "last_batch": "2026-12-03T08:54:27+00:00",
+   "last_batch": "2026-12-03T11:55:54+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 480,
+   "prog": 571,
    "prog_day": "2026-12-03",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "三星手机",
-    "周杰伦",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "日本顶级网球赛事"
    ],
-   "sig": "7eea43ebfdc0",
+   "sig": "1d9e1a0d042b",
    "token_cap": 1000000,
-   "tokens_today": 614275,
-   "why": "整理待ちの記事 183 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 679692,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "绝区零",
-    "Vaundy",
-    "周杰伦",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "1af673556fe4",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -404,12 +382,12 @@
    "runs": 14
   },
   "2026-12-03": {
-   "batches": 21,
-   "cr": 12299588,
-   "cw": 562002,
-   "in": 343,
-   "out": 51930,
-   "runs": 11
+   "batches": 24,
+   "cr": 13536552,
+   "cw": 622272,
+   "in": 375,
+   "out": 57045,
+   "runs": 12
   }
  }
 }
