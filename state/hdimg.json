@@ -1073,12 +1073,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/156530/6b106263ef8cc.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1914,12 +1908,6 @@
   "target": 1280,
   "v": 3
  },
- "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png": {
-  "w": 1280,
-  "h": 721,
-  "target": 1280,
-  "v": 3
- },
  "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp": {
   "w": 1440,
   "h": 803,
@@ -2612,6 +2600,12 @@
   "w": 1280,
   "h": 704,
   "target": 720,
+  "v": 3
+ },
+ "https://images.highwise.com/stories/482206-1796303150569.jpg": {
+  "w": 1280,
+  "h": 704,
+  "target": 1280,
   "v": 3
  },
  "https://images.indianexpress.com/2026/11/Cosmic-Samson-movie-review-rating-Sandeep-Pradeep.jpg": {
@@ -5967,12 +5961,6 @@
   "target": 1280,
   "v": 3
  },
- "https://p2.bahamut.com.tw/B/2KU/68/216f7242cdcd143f597835679721chg5.JPG": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
   "w": 1280,
   "h": 719,
@@ -6972,6 +6960,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/the-mandalorian.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-season-1-janet-mcteer-sorting-ceremony.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7624,6 +7618,18 @@
    0.558
   ]
  },
+ "https://www.bing.com/th?id=ONUT.Fv_3UsoFDVekTQmw0Mmygw&pid=News&w=800": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.H1hlSpiH1v5Ko7E-MJtYQA&pid=News&w=700": {
+  "w": 700,
+  "h": 496,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7642,6 +7648,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.392
+ },
+ "https://www.bing.com/th?id=ONUT.Mdtwfpwd4YpG-qNgI5k5eg&pid=News&w=700": {
+  "w": 700,
+  "h": 350,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.NftOrlMlp0dZymF9YFbJsw&pid=News&w=1200": {
   "w": 700,
@@ -7695,6 +7707,12 @@
   "c": "#3d4b51",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.RrG7mHFfi-kve6njyQ4SaQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.S-IQ7QTE7AUpqfyyjx8z0w&pid=News&w=1200": {
   "w": 700,
@@ -7962,12 +7980,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.lNM_8BXGOmDeUMCbniiNOQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.llA19-TILcHm9DCQfuq11g&pid=News&w=300": {
   "w": 300,
   "h": 200,
@@ -8076,12 +8088,6 @@
    0.9,
    1.0
   ]
- },
- "https://www.bing.com/th?id=ONUT.oXSdrq2lZjLAsQoF9Rq4Ow&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qWiATvEw15puPVYDxWtgUA&pid=News&w=1024": {
   "w": 700,
@@ -8299,61 +8305,11 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.zzw7z-p_GUO5ZITpwLL_Xw&pid=News&w=330": {
-  "w": 330,
-  "h": 330,
+ "https://www.bing.com/th?id=ORMS.beee711856d63832aa2ff79d75e9a75d&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
-  "v": 3,
-  "blur": 0.573,
-  "local": "pics/43efc69090c80e92.webp",
-  "out": [
-   720,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    3,
-    6,
-    5,
-    4,
-    5,
-    4,
-    4,
-    3,
-    16,
-    26,
-    19
-   ],
-   [
-    3,
-    5,
-    5,
-    5,
-    6,
-    13,
-    23,
-    21,
-    14,
-    5,
-    1,
-    0
-   ]
-  ],
-  "c": "#686575",
-  "k": [
-   0.0,
-   0.0,
-   0.615,
-   0.834
-  ],
-  "p": [
-   0.558,
-   0.355,
-   1.0,
-   0.905
-  ]
+  "v": 3
  },
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/02/bnt20261202000027.jpg": {
   "w": 1920,
@@ -8807,6 +8763,12 @@
    0.938
   ],
   "p": null
+ },
+ "https://www.theguru.co.kr/data/photos/20261249/art_17962689351962_865e21.jpg": {
+  "w": 875,
+  "h": 615,
+  "target": 720,
+  "v": 3
  },
  "https://www.theinertia.com/wp-content/uploads/2025/10/DSC01030-3-1761771810.jpg": {
   "w": 1200,
