@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "edit_sig": "27c077bb282a",
+ "edit_sig": "daa702c261be",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -955,17 +955,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-27",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "お家でスターバックス気分に！マグカップやタンブラーなどお洒落アイテム5選",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RRlQyS2d3WWFoOGxqRURYalVraFVEQ2FWYVg5TVpvajJTZVdqNzFuQWppRHZtdkduUHpaeFg2ZGMxcVl4UEt1SkUwY1ViWFNPYnNDb0F30gFbQVVfeXFMUE9kYldjWkpsYTZIMk5mLUNycWpKa2gxTTF4TXM5Yks2NTFGTWljN3AzWXh5U0xHeDhiNnJPWEZHZ3lpWEJaNXNacXViSFlOc0cxWVpyWGd1Zl9uMA?oc=5"
+     "headline": "お家でスターバックス気分に！マグカップやタンブラーなどお洒落アイテム5選",
+     "highlight": "マグカップやタンブラー",
+     "image": "https://news.walkerplus.com/article/1005392/10038375_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1005392/",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
