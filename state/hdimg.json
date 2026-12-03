@@ -2448,7 +2448,7 @@
  "https://image.news.livedoor.com/newsimage/stf/1/5/15a05_1604_3a2086c2_77d1b895.jpg": {
   "w": 1200,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/3/a/3a9e6_1682_e99a10d7_3a64e2c4.jpg": {
@@ -2689,6 +2689,12 @@
   "w": 1200,
   "h": 630,
   "target": 720,
+  "v": 3
+ },
+ "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Harry-Potter-TV-show-2026-group-5376902.jpg?resize=1200%2C630": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://images.static-bluray.com/movies/covers/414975_front.jpg": {
@@ -7493,6 +7499,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.42
+ },
+ "https://www.bing.com/th?id=ONUT.Y9NfLxDZFdewfXuh3gvhEQ&pid=News&w=640": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200": {
   "w": 700,

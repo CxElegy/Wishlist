@@ -76,8 +76,8 @@
   "周杰伦": 22,
   "三星手机": 20,
   "猫用品": 6,
-  "A2O LITE": 14,
-  "哈利波特剧集": 5,
+  "A2O LITE": 17,
+  "哈利波特剧集": 9,
   "あつ森": 1,
   "Astrae Oratio": 3,
   "The Mandalorian": 4,
@@ -85,10 +85,10 @@
   "チェーンソーマン": 11,
   "绝区零": 7,
   "gelato pique": 2,
-  "ILLIT": 25,
+  "ILLIT": 28,
   "MMORPG 新作": 13,
   "Vaundy": 2,
-  "滑雪": 5,
+  "滑雪": 9,
   "ぐでたま": 2,
   "星巴克马克杯": 1
  },
@@ -408,13 +408,29 @@
     2,
     3,
     4,
-    5
+    5,
+    9
    ],
    "event": {
     "date": "2026-12-25",
     "label": "放送開始"
    },
    "image": "https://culturecues.co.uk/wp-content/uploads/2026/12/HP-1024x577.webp"
+  },
+  {
+   "headline": "Exclusive: Inside HBO's Harry Potter TV reboot with the new cast, Hogwarts secrets and major additions to books",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    8,
+    7
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
   }
  ],
  "あつ森": [],
@@ -680,15 +696,17 @@
     3,
     4,
     5,
-    7
+    7,
+    27
    ]
   },
   {
-   "headline": "KATSEYE, ILLIT, CORTIS… HYBE also takes over YouTube’s year-end charts",
+   "headline": "ILLIT、米Billboard年間チャート5部門＆YouTube年末決算に同時ランクイン！",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    26,
     17
    ]
   }
@@ -776,6 +794,21 @@
    "refs": [
     5
    ]
+  },
+  {
+   "headline": "平日ペアリフト無料で初心者も安心！ひるがの高原スキー場 2026-2027シーズン",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    7
+   ],
+   "event": {
+    "date": "2026-12-23",
+    "label": "オープン",
+    "place": "ひるがの高原"
+   }
   }
  ],
  "ぐでたま": [
