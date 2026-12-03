@@ -201,7 +201,8 @@
   "gelato pique": 4,
   "The Mandalorian": 3,
   "哈利波特剧集": 3,
-  "周杰伦": 1
+  "周杰伦": 1,
+  "dota2": 8
  },
  "The Mandalorian": [
   {
@@ -225,5 +226,20 @@
    ]
   }
  ],
- "周杰伦": []
+ "周杰伦": [],
+ "dota2": [
+  {
+   "headline": "『Dota 2』Dark Carnival Act 2配信：5体のオートマトンペルソナが新登場",
+   "highlight": "Dark Carnival Act 2",
+   "blurb": "Dark Carnival Act 2 が配信され、5体のオートマトンペルソナが追加された。",
+   "weight": "lead",
+   "refs": [
+    6,
+    3,
+    4,
+    5
+   ],
+   "image": "https://assets.games.gg/dota_2_dark_carnival_act_2_og_8687983d8a_7e4e0fe486.webp"
+  }
+ ]
 }
