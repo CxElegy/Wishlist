@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "d2516d610474",
+ "edit_sig": "4298bd809fac",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -215,31 +215,20 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "HBO has announced the release date for its Harry Potter series.",
      "date": "2026-12-03",
-     "n": 1,
+     "headline": "HBO announces release date for Harry Potter series",
+     "highlight": "release date",
+     "image": null,
      "source": "Daily Observer",
-     "title": "HBO announces release date for Harry Potter series",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZcDU1S3NiUk5Nd24zZ2pkQkhxYUszMGI5ZG0tOExpM0lZYjRqTDZTano5cFVvbVdUSkJOeTBUeE1TNzRkU2pXWG93?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 2,
-     "source": "PinkNews on MSN",
-     "title": "HBO Harry Potter crew reportedly hang transgender pride flag behind-the-scenes",
-     "url": "https://www.msn.com/en-us/entertainment/celebrities/hbo-harry-potter-crew-reportedly-hang-transgender-pride-flag-behind-the-scenes/ar-AA2iN7a7"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 3,
-     "source": "Parade on MSN",
-     "title": "Transgender pride flag spotted on HBO's Harry Potter set amid Rowling controversy",
-     "url": "https://www.msn.com/en-us/entertainment/celebrities/transgender-pride-flag-spotted-on-hbo-s-harry-potter-set-amid-rowling-controversy/ar-AA2iN59w"
+     "source_icon": null,
+     "url": "https://observerbd.com/news/610734",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -408,31 +397,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "The Direct reports Lateef Crowder appears to tease Pedro Pascal's next Star Wars project.",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "The Direct",
-     "title": "Pedro Pascal’s Next Star Wars Project Gets Seemingly Teased By The Mandalorian’s Din Djarin Performer Lateef Crowder",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmtyYk4tbFRBZ3BFSHJLSDYxbEV4VUZ4SFhjdEhIYXZNR2VCaWhjMGJnTGt6czhuVUw0U2RXWm1ONlk1LXp4a1pHS1BDbERhLW93MFRidTEyOVpuM1NBVmJlZk9uTlp0VWprN3BIdFBlYUFzVUs0RWFEWU54d29QQndzMnIzeGlyT193aHNudWY1TXB3Q3NjRjBn?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 2,
-     "source": "Red Five on MSN",
-     "title": "The Darksaber: Mandalorian black lightsaber and its role in Mandalore",
-     "url": "https://www.msn.com/en-us/news/other/the-darksaber-mandalorian-black-lightsaber-and-its-role-in-mandalore/vi-AA2iN5uK"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 3,
-     "source": "Jedi News",
-     "title": "LEGO Star Wars: The Mandalorian | Full Episode | Star Wars Kids",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOai1GR1Rpc2p5RUJ5MmxTODEtX3ZjRHZ1ci1laWo5OTdad2dZNHNfUkZEcm1VVU5vM0pEdXJueVlSak00MktPbDhJVERTX2xHMHkxeXVJWUVIOVZOTkZrSWNzTkhZN3pkQnFvbWYweThlbWZ3cXRRTmpESjRGZ3NFTTZQNzZ0UWRSTVR6OExJTTE5NzZZWDhjZm5uUnRMSkZIZm1BSzB2UmRPV00?oc=5"
+     "headline": "Pedro Pascal’s Next Star Wars Project Gets Seemingly Teased By The Mandalorian’s Din Djarin Performer Lateef Crowder",
+     "highlight": "Next Star Wars Project",
+     "image": "https://images.thedirect.com/media/article_full/20261203_064620.jpg",
+     "image_via": "og:image",
+     "url": "https://thedirect.com/article/the-mandalorian-pedro-pascal-star-wars-din-djarin-lateef-crowder",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",

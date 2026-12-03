@@ -185,6 +185,30 @@
   "漫威电影": 17,
   "三星手机": 6,
   "绝区零": 6,
-  "gelato pique": 4
- }
+  "gelato pique": 4,
+  "The Mandalorian": 3,
+  "哈利波特剧集": 3
+ },
+ "The Mandalorian": [
+  {
+   "headline": "Pedro Pascal’s Next Star Wars Project Gets Seemingly Teased By The Mandalorian’s Din Djarin Performer Lateef Crowder",
+   "highlight": "Next Star Wars Project",
+   "blurb": "The Direct reports Lateef Crowder appears to tease Pedro Pascal's next Star Wars project.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO announces release date for Harry Potter series",
+   "highlight": "release date",
+   "blurb": "HBO has announced the release date for its Harry Potter series.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
