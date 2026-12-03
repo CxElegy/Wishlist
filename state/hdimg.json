@@ -2765,6 +2765,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOETJ.img": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iheCH.img": {
   "w": 1000,
   "h": 687,
@@ -3555,6 +3561,12 @@
  "https://news-images.tvbs.com.tw/api/v1/image/01a22079-cde2-7130-9eee-52e05ad024f7.jpg?t=16x9&wp=l,t&c=0,0,1920,1080&w=1200&h=675": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://news.agentm.tw/wp-content/uploads/2231_11_HBO_Max_Harry_Potter_and_the_Philosopher_s_Stone_005_Credit_Lara___Cornell_l_HBO_l_HBO_Max.jpg": {
+  "w": 1584,
+  "h": 1056,
   "target": 1280,
   "v": 3
  },
@@ -5883,6 +5895,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/4f4a6b78ef0f032b0e45d9dc65f7711276f82a5332481701c1b250d805b92079/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbored_panda_ca_576%2Ff543826bc8213e3fbbdd117e1a19a4ed.jpg": {
+  "w": 1200,
+  "h": 801,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/6f612ef2ea4a2fa90ba04c10948d3e0ffcd0c94ef4a470e6a28f5b314644edd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftotal_film_411%2F36b1f62520759ba6408a8b337f630b49.jpg": {
   "w": 1200,
   "h": 675,
@@ -7330,12 +7348,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.VurAjnOC7fDieaA0P48IYQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Y5dgCMP1yvLa02Vc1hKRKw&pid=News&w=1200": {
   "w": 700,
   "h": 366,
@@ -7500,6 +7512,12 @@
  "https://www.bing.com/th?id=ONUT.h7L-SedqpcqmXJ7dSSGKxA&pid=News&w=700": {
   "w": 700,
   "h": 411,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.ih1wXfon9wv512Y_0UlPew&pid=News&w=1200": {
+  "w": 700,
+  "h": 390,
   "target": 720,
   "v": 3
  },
@@ -8037,6 +8055,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.fashion-press.net/img/news/152099/Hc4.jpg?1792131831": {
+  "w": 1438,
+  "h": 1600,
+  "target": 720,
+  "v": 3
+ },
  "https://www.fashion-press.net/img/news/152891/tIs.jpg?1793781115": {
   "w": 1090,
   "h": 1362,
@@ -8163,6 +8187,57 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://www.nikkansports.com/entertainment/news/img/202612030002064-w500_0.jpg": {
+  "w": 500,
+  "h": 583,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.461,
+  "local": "pics/3ac66436c953c325.webp",
+  "out": [
+   1098,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    1,
+    4,
+    9,
+    39,
+    36,
+    3,
+    5,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    19,
+    32,
+    11,
+    8,
+    8,
+    6,
+    5,
+    6,
+    5
+   ]
+  ],
+  "c": "#5e81a3",
+  "k": null,
+  "p": [
+   0.334,
+   0.213,
+   0.647,
+   0.658
+  ]
  },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
   "w": 1672,
