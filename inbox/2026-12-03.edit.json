@@ -84,7 +84,7 @@
   "三星手机": 57,
   "猫用品": 10,
   "A2O LITE": 21,
-  "哈利波特剧集": 9,
+  "哈利波特剧集": 12,
   "あつ森": 1,
   "Astrae Oratio": 10,
   "The Mandalorian": 8,
@@ -474,7 +474,8 @@
     3,
     4,
     5,
-    9
+    9,
+    10
    ],
    "event": {
     "date": "2026-12-25",
@@ -496,6 +497,16 @@
     "date": "2026-12-25",
     "label": "放送開始"
    }
+  },
+  {
+   "headline": "Teen who almost got HBO Harry Potter role says 'JK Rowling is a no'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    11
+   ]
   }
  ],
  "あつ森": [],
