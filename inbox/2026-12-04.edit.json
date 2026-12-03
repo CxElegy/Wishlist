@@ -239,6 +239,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "ジェラート ピケとPEANUTSコラボ10周年を記念した新作コレクション！スヌーピーたちがもこもこルームウェアを着用したデザインがかわいすぎる",
+   "highlight": "PEANUTSコラボ10周年",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "_covered": {
@@ -246,8 +255,8 @@
   "漫威电影": 58,
   "三星手机": 18,
   "绝区零": 9,
-  "gelato pique": 4,
-  "The Mandalorian": 3,
+  "gelato pique": 5,
+  "The Mandalorian": 5,
   "哈利波特剧集": 6,
   "周杰伦": 4,
   "dota2": 15,
@@ -257,7 +266,9 @@
   "猫用品": 2,
   "滑雪": 1,
   "あつ森": 3,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "FROM": 2,
+  "Vaundy": 1
  },
  "The Mandalorian": [
   {
@@ -267,6 +278,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Pedro Pascal reveals the surprising connection between The Mandalorian and his new film Behemoth",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -471,6 +491,29 @@
    "refs": [
     3
    ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "From season 2: sci-fi horror series returns to MGM+ in April",
+   "highlight": "returns to MGM+ in April",
+   "blurb": "JoBlo reports the sci-fi horror series returns to MGM+ in April.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "【USJ】バック・トゥ・ザ・フューチャーのドクにまた会える！Vaundyが手掛けたテーマソングにも大興奮の25周年イベントレポ",
+   "highlight": "Vaundyが手掛けたテーマソング",
+   "blurb": "USJの25周年イベントのレポート。Vaundyが手掛けたテーマソングにも注目。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/1332026/16357072_615.jpg"
   }
  ]
 }

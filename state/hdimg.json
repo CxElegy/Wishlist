@@ -2663,6 +2663,12 @@
   "target": 720,
   "v": 3
  },
+ "https://images.production.immediate.co.uk/volatile/sites/3/2026/10/behemoth-pedro-pascal-will-arnett-288bf50.jpg?resize=1200%2C630": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://images.production.immediate.co.uk/volatile/sites/3/2026/12/Harry-Potter-TV-show-2026-group-5376902.jpg?resize=1200%2C630": {
   "w": 1200,
   "h": 630,
@@ -2762,6 +2768,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iK8VG.img": {
   "w": 1423,
   "h": 800,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNGM5.img": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -3170,6 +3182,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.406
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/walkerplus/m_walkerplus-1454374.jpg": {
+  "w": 512,
+  "h": 640,
+  "target": 720,
+  "v": 3
  },
  "https://img.toy-people.com/member/179576390872.webp": {
   "w": 1200,
@@ -3905,6 +3923,13 @@
   "h": 615,
   "target": 720,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/1332026/16357072_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.406
  },
  "https://news.walkerplus.com/article/137789/772111_615.jpg": {
   "w": 615,
