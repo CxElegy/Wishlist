@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-03T06:37:58+00:00",
+ "changed": true,
+ "checked": "2026-12-03T07:18:00+00:00",
  "fired": {
   "at": "2026-12-03T06:37:58+00:00",
   "results": {
@@ -104,34 +104,22 @@
    },
    "items": [
     "Astrae Oratio",
-    "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ONE PIECE",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:世界最強の魔女、始めました",
-    "lib:台風・天気",
-    "lib:牧野植物園",
-    "ぐでたま",
-    "猫用品",
+    "lib:葬送のフリーレン",
     "绝区零"
    ],
-   "last_batch": "2026-12-03T06:00:54+00:00",
+   "last_batch": "2026-12-03T06:48:53+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 408,
+   "prog": 417,
    "prog_day": "2026-12-03",
-   "ripe": [
-    "gelato pique",
-    "ぐでたま",
-    "猫用品"
-   ],
-   "sig": "171f731b84b8",
+   "ripe": [],
+   "sig": "e70880801bed",
    "token_cap": 1000000,
-   "tokens_today": 507045,
-   "why": "整理待ちの記事 65 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 552520,
+   "why": "整理待ちの記事 14 件（3 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -384,12 +372,12 @@
    "runs": 14
   },
   "2026-12-03": {
-   "batches": 18,
-   "cr": 10042446,
-   "cw": 462841,
-   "in": 280,
-   "out": 43924,
-   "runs": 9
+   "batches": 19,
+   "cr": 10602439,
+   "cw": 506117,
+   "in": 297,
+   "out": 46106,
+   "runs": 10
   }
  }
 }
