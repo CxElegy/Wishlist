@@ -1749,6 +1749,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=news&key=dota-2%E7%8B%82%E6%AC%A2%E8%8A%82%E7%AC%AC%E4%BA%8C%E5%B9%95%E6%96%B0%E5%A2%9E%E4%BA%94%E6%AC%BE%E8%87%AA%E5%8A%A8%E4%BA%BA%E5%81%B6%E4%B8%AA%E6%80%A7%E5%8C%96%E5%A4%96%E8%A7%82&lang=zh-CN&u=tphaot&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp": {
   "w": 1440,
   "h": 803,
@@ -2693,6 +2699,52 @@
    0.298,
    0.836
   ]
+ },
+ "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
+  "w": 720,
+  "h": 405,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.461,
+  "local": "pics/ea0adf1324fc924f.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    6,
+    9,
+    14,
+    10,
+    10,
+    12,
+    14,
+    9,
+    9,
+    4,
+    2
+   ],
+   [
+    3,
+    5,
+    4,
+    8,
+    11,
+    13,
+    13,
+    12,
+    12,
+    11,
+    7,
+    1
+   ]
+  ],
+  "c": "#475278",
+  "k": null,
+  "p": null
  },
  "https://img.4gamers.com.tw/news-image/0e6efa7d-4ac2-4b72-a6cc-02ca702b0b60.jpg": {
   "w": 1600,
@@ -6664,6 +6716,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.5u1-XuVGzsUXNfiWLK1H4g&pid=News&w=700": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -6713,6 +6771,62 @@
    0.047,
    0.794,
    0.874
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.81tp3VQOq7xTqnesrx_PtQ&pid=News&w=400": {
+  "w": 400,
+  "h": 225,
+  "target": 720,
+  "v": 3,
+  "blur": 0.556,
+  "local": "pics/dc31161df345df0c.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    5,
+    11,
+    16,
+    18,
+    16,
+    11,
+    8,
+    6,
+    3,
+    4,
+    1
+   ],
+   [
+    7,
+    9,
+    10,
+    9,
+    10,
+    11,
+    9,
+    9,
+    8,
+    8,
+    6,
+    6
+   ]
+  ],
+  "c": "#84767c",
+  "k": [
+   0.254,
+   0.165,
+   0.652,
+   0.809
+  ],
+  "p": [
+   0.306,
+   0.0,
+   0.955,
+   0.897
   ]
  },
  "https://www.bing.com/th?id=ONUT.889u-8VWT14BKF74jIsDhw&pid=News&w=1200": {
@@ -6863,9 +6977,15 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.Fv_3UsoFDVekTQmw0Mmygw&pid=News&w=800": {
+ "https://www.bing.com/th?id=ONUT.F6bntzRzN1RHKnYbHHHpaA&pid=News&w=636": {
+  "w": 636,
+  "h": 357,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.GmsNov4BSMvmdIsum6wxrQ&pid=News&w=700": {
   "w": 700,
-  "h": 393,
+  "h": 700,
   "target": 720,
   "v": 3
  },
@@ -6965,12 +7085,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.OygrG8Vt6A-Jqe2MYGahdQ&pid=News&w=700": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.PH4SCr3sG2lQ1408CIeTig&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7026,6 +7140,24 @@
    0.681,
    0.625
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.PVk10Y1eMrMtC83xpATA4A&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.PvQURXV7C4uJtsiC5Gzrlw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.QnnsPWniKa5sZhx6dYjs1Q&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.RrG7mHFfi-kve6njyQ4SaQ&pid=News&w=700": {
   "w": 700,
@@ -7101,12 +7233,6 @@
  "https://www.bing.com/th?id=ONUT.alWUGLdsseWRT7ypjS5B9w&pid=News&w=512": {
   "w": 512,
   "h": 309,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.cEOpeGVrhmbKMrzEFxsQXg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
   "target": 720,
   "v": 3
  },
@@ -7275,18 +7401,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.l9-FJg4aoTqHWdwq0-Wozw&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.lOb4ckLR7YqtOJXVXyOzOQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.llA19-TILcHm9DCQfuq11g&pid=News&w=300": {
   "w": 300,
   "h": 200,
@@ -7447,12 +7561,6 @@
    0.923
   ]
  },
- "https://www.bing.com/th?id=ONUT.qsyTgSRWs65dYGACoCJjiA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.tJ1lUo-c11EaWBExAIz05A&pid=News&w=1200": {
   "w": 415,
   "h": 700,
@@ -7564,12 +7672,6 @@
  "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
   "w": 700,
   "h": 499,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ORMS.beee711856d63832aa2ff79d75e9a75d&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
