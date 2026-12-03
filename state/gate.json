@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-03T15:37:25+00:00",
+ "checked": "2026-12-03T16:18:13+00:00",
  "fired": {
   "at": "2026-12-03T15:37:25+00:00",
   "results": {
@@ -103,37 +103,28 @@
     "sig": "d3cc4955afe6"
    },
    "items": [
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:コーヒー",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
-    "周杰伦",
-    "哈利波特剧集"
+    "lib:スプラトゥーン3",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ラーメン",
+    "lib:京都",
+    "lib:東京ディズニーリゾート",
+    "lib:温泉",
+    "lib:筋トレ",
+    "lib:観葉植物"
    ],
-   "last_batch": "2026-12-03T15:31:04+00:00",
+   "last_batch": "2026-12-03T15:52:22+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 573,
-   "prog_day": "2026-12-03",
-   "ripe": [
-    "The Mandalorian",
-    "Vaundy",
-    "哈利波特剧集"
-   ],
-   "sig": "d3cc4955afe6",
+   "prog": 8,
+   "prog_day": "2026-12-04",
+   "ripe": [],
+   "sig": "9a3f28bcc35b",
    "token_cap": 1000000,
-   "tokens_today": 785264,
-   "why": "整理待ちの記事 107 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 94 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -386,12 +377,12 @@
    "runs": 14
   },
   "2026-12-03": {
-   "batches": 31,
-   "cr": 15447781,
-   "cw": 720048,
-   "in": 428,
-   "out": 64788,
-   "runs": 14
+   "batches": 33,
+   "cr": 15974861,
+   "cw": 767378,
+   "in": 444,
+   "out": 67193,
+   "runs": 15
   }
  }
 }
