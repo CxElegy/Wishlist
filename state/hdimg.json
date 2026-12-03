@@ -267,57 +267,6 @@
    1.0
   ]
  },
- "http://wx1.sinaimg.cn/middle/006kvRjAly1ijngu1yhndj30hr0c7tdd.jpg": {
-  "w": 639,
-  "h": 439,
-  "target": 720,
-  "v": 3,
-  "local": "pics/a1c84fdcc73d7311.webp",
-  "out": [
-   639,
-   439
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    4,
-    5,
-    14,
-    12,
-    15,
-    13,
-    9,
-    7,
-    7,
-    8,
-    3,
-    2
-   ],
-   [
-    2,
-    7,
-    4,
-    9,
-    21,
-    1,
-    18,
-    16,
-    7,
-    3,
-    5,
-    8
-   ]
-  ],
-  "c": "#201f21",
-  "k": [
-   0.152,
-   0.159,
-   0.479,
-   0.856
-  ],
-  "p": null
- },
  "http://wx1.sinaimg.cn/middle/008HYumVgy1ijeklrd7juj30lb09y0ud.jpg": {
   "w": 767,
   "h": 358,
@@ -1079,12 +1028,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/156530/6b106263ef8cc.png": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-03"
- },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1443,6 +1386,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.shinailbo.co.kr/news/photo/202612/5091205_2088370_4310.jpg": {
+  "w": 960,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.slist.kr/news/thumbnail/202611/785080_1198497_324_v150.jpg": {
   "w": 300,
   "h": 281,
@@ -1545,12 +1494,6 @@
   "w": 2560,
   "h": 1427,
   "target": 1280,
-  "v": 3
- },
- "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-01/0354ad81-59d7-48cc-a013-197d6a4ab862.jpg": {
-  "w": 1200,
-  "h": 844,
-  "target": 720,
   "v": 3
  },
  "https://cdn.www.cineplay.co.kr/w1200/q75/f_jpg/article-images/2026-12-01/e019c0ac-433f-4376-a5dc-c308389f5f03.jpg": {
@@ -1891,12 +1834,6 @@
   "h": 900,
   "target": 1280,
   "v": 3
- },
- "https://games.app-liv.jp/images/articles/2026/05/gd_586001_-1-1280x721.png": {
-  "target": 1280,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-03"
  },
  "https://games.gg/cdn-cgi/image/width=1920,quality=75,format=auto,fit=scale-down,metadata=none,onerror=redirect/https://assets.games.gg/blast_slam_dota_2_2027_events_inline_1_bb121e6d14_fe738c905f.webp": {
   "w": 1440,
@@ -2497,6 +2434,12 @@
  "https://image.news.livedoor.com/newsimage/stf/d/c/dc3a7_1830_a5cfdaa1_b47d21fa.jpeg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/e/9/e973c_1717_ba5040f3_e76347e6.jpg": {
+  "w": 640,
+  "h": 458,
   "target": 720,
   "v": 3
  },
@@ -3173,6 +3116,57 @@
   "k": null,
   "p": null
  },
+ "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500108180174653257/origin_1.jpg": {
+  "w": 360,
+  "h": 360,
+  "target": 720,
+  "v": 3,
+  "blur": 0.515,
+  "local": "pics/556e036da042bbc0.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    8,
+    10,
+    8,
+    6,
+    4,
+    4,
+    9,
+    15,
+    14,
+    7,
+    5
+   ],
+   [
+    3,
+    4,
+    4,
+    7,
+    10,
+    11,
+    2,
+    8,
+    14,
+    15,
+    12,
+    10
+   ]
+  ],
+  "c": "#c2ac93",
+  "k": [
+   0.194,
+   0.614,
+   0.548,
+   0.777
+  ],
+  "p": null
+ },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500433825456260568/origin_1.jpg": {
   "w": 360,
   "h": 480,
@@ -3580,6 +3574,12 @@
   "w": 1920,
   "h": 1389,
   "target": 720,
+  "v": 3
+ },
+ "https://media.nownews.com/nn_media/thumbnail/2026/12/1796272675538-d15463a74a4b4efa955dc4e1f3722812-1200x675.webp?unShow=false": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://media.trilltrill.jp/articles/5200764/featured-image.3011cce4b2c671aaa87c814845d2486e?w=1200": {
@@ -6299,12 +6299,6 @@
   "target": 1280,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/9c5dc7f253c47d106a4f80ec1f565e552655b48ad4f69956a29732a4c4c39ba4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fmrsun20261203_5847.png": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/cae3cbd29e4046d19e570a9690d33271c3410d9820c1198132289cffc375492f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_guide_826%2F6aff5aeb92028ad0060c174f42e680ed.jpg": {
   "w": 1200,
   "h": 675,
@@ -6714,12 +6708,6 @@
   "h": 640,
   "target": 720,
   "v": 3
- },
- "https://static.the-independent.com/2026/12/02/13/06/Screenshot-2026-12-02-at-13-04-56.png?trim=1,2,159,0&width=1200&height=800&crop=1200:800": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-03"
  },
  "https://static.toiimg.com/thumb/msid-136225607,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg": {
   "w": 1280,
@@ -7195,12 +7183,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.aaha.org/wp-content/uploads/2026/11/female-veterinarian-and-small-white-and-gray-cat.jpg": {
-  "w": 1776,
-  "h": 1212,
-  "target": 720,
-  "v": 3
- },
  "https://www.absolutegeeks.com/wp-content/uploads/2026/12/starfighter.jpg.webp": {
   "w": 1000,
   "h": 667,
@@ -7403,21 +7385,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.GCyCWzcxupCalpkBOt-bPQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.K6YyqBv5CN11Bgkze_hacg&pid=News&w=800": {
-  "w": 700,
-  "h": 394,
+ "https://www.bing.com/th?id=ONUT.Lgu6Bl5XFDNPvqWVy99CXw&pid=News&w=650": {
+  "w": 466,
+  "h": 700,
   "target": 720,
   "v": 3
  },
@@ -7481,6 +7457,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.S-IQ7QTE7AUpqfyyjx8z0w&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.VBCJWBBmza8ijszfrJRVFA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7490,12 +7472,6 @@
  "https://www.bing.com/th?id=ONUT.VeIfpE4axp1EsBlGIIREPQ&pid=News&w=630": {
   "w": 630,
   "h": 354,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.XH4KdjIkl5wQUrtmleWwUw&pid=News&w=1200": {
-  "w": 700,
-  "h": 399,
   "target": 720,
   "v": 3
  },
@@ -7557,12 +7533,6 @@
   "c": "#938e61",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.b1pgnRJXIKt0Jyy8og_wcg&pid=News&w=1056": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.cEOpeGVrhmbKMrzEFxsQXg&pid=News&w=1200": {
   "w": 700,
@@ -7672,6 +7642,12 @@
    0.644
   ]
  },
+ "https://www.bing.com/th?id=ONUT.fKJZIll_hoSvuXzH9yy3Hw&pid=News&w=799": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.hI3PraAxgs_rz0ZxAuYKSg&pid=News&w=1200": {
   "w": 700,
   "h": 366,
@@ -7735,9 +7711,22 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.kjhnmu7RENBpl943DA_hOA&pid=News&w=450": {
+  "w": 450,
+  "h": 300,
+  "target": 720,
+  "v": 3,
+  "blur": 0.414
+ },
  "https://www.bing.com/th?id=ONUT.l9-FJg4aoTqHWdwq0-Wozw&pid=News&w=1200": {
   "w": 700,
   "h": 366,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.l9N060RroEE_QuGTcusMAg&pid=News&w=704": {
+  "w": 700,
+  "h": 328,
   "target": 720,
   "v": 3
  },
@@ -7798,6 +7787,12 @@
    0.9,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.oXSdrq2lZjLAsQoF9Rq4Ow&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.pMO_CxfZv2GhN6P5KHW_EQ&pid=News&w=1200": {
   "w": 700,
@@ -8015,15 +8010,15 @@
    0.52
   ]
  },
- "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
+ "https://www.bing.com/th?id=ONUT.yo2IRpX0unEZ7kI4ZhRVMg&pid=News&w=1200": {
   "w": 700,
-  "h": 499,
+  "h": 466,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.zyrI9lqknglnS_-Z6TlWfg&pid=News&w=647": {
-  "w": 647,
-  "h": 455,
+ "https://www.bing.com/th?id=ONUT.zgdj2lKHl-bPpWkFVmfzNA&pid=News&w=800": {
+  "w": 700,
+  "h": 499,
   "target": 720,
   "v": 3
  },
@@ -8434,12 +8429,6 @@
  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://www.property118.com/wp-content/uploads/2026/11/Tabby-Cat-with-Renters-Rights-Act.png": {
-  "w": 1254,
-  "h": 1254,
   "target": 720,
   "v": 3
  },
