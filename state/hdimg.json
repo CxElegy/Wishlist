@@ -1962,6 +1962,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cinema.ne.jp/wp-content/uploads/2026/12/chainsaw-reze-cinema-live-characters.png": {
+  "w": 1812,
+  "h": 497,
+  "target": 720,
+  "v": 3
+ },
  "https://cinema.ne.jp/wp-content/uploads/2026/12/gelato-pique-shison-holiday-vol2-main-1024x478.jpg": {
   "w": 1024,
   "h": 478,
@@ -2890,6 +2896,12 @@
  },
  "https://images.keengamer.com/wp-content/uploads/2026/11/Dota-2-BLAST-SLAM-IX-Results-Cover.jpg": {
   "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://images.keizai.biz/morioka_keizai/headline/1796352191_photo.jpg": {
+  "w": 1200,
   "h": 900,
   "target": 1280,
   "v": 3
@@ -5767,6 +5779,56 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00010008-piaeigat-000-1-view.jpg?exp=10800": {
+  "w": 1553,
+  "h": 2200,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/780d84491c680dfe.webp",
+  "out": [
+   904,
+   1280
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    8,
+    9,
+    12,
+    11,
+    11,
+    10,
+    6,
+    10,
+    11,
+    6,
+    5,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    7,
+    5,
+    10,
+    25,
+    16,
+    30
+   ]
+  ],
+  "c": "#ced5de",
+  "k": null,
+  "p": [
+   0.209,
+   0.42,
+   0.811,
+   0.733
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -6919,12 +6981,6 @@
   "w": 1350,
   "h": 2000,
   "target": 720,
-  "v": 3
- },
- "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/06/chainsaw-man-season-2-poster.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
   "v": 3
  },
  "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-30t184745-927.jpg?w=1600&h=900&fit=crop": {
