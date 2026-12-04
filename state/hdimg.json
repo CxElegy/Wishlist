@@ -2839,12 +2839,6 @@
   "fail": "ModuleNotFoundError: No module named 'cv2'",
   "day": "2026-12-04"
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOlpc.img": {
-  "target": 720,
-  "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-04"
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iheCH.img": {
   "w": 1000,
   "h": 687,
@@ -3562,6 +3556,12 @@
   "w": 1200,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://mezha.net/eng/wp-content/mezha-og-r205/kd_image_generate/eng/3761090-23aebc978096.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
@@ -6831,6 +6831,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/1d1c625f/ffcfcc4c-fd59-4301-a7a5-6e77d2421d5f.jpg?w=1200": {
   "w": 795,
   "h": 1170,
@@ -7350,6 +7356,12 @@
  "https://www.bing.com/th?id=ONUT.LGanbkxIHY11zfvQHXgYaw&pid=News&w=700": {
   "w": 700,
   "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Lgu6Bl5XFDNPvqWVy99CXw&pid=News&w=650": {
+  "w": 466,
+  "h": 700,
   "target": 720,
   "v": 3
  },
