@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T06:25:52+00:00",
+ "checked": "2026-12-04T07:18:20+00:00",
  "fired": {
   "at": "2026-12-04T05:41:34+00:00",
   "results": {
@@ -107,34 +107,29 @@
    },
    "items": [
     "MMORPG 新作",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "あつ森",
-    "ぐでたま",
-    "星巴克马克杯"
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ラーメン",
+    "lib:無印良品",
+    "lib:筋トレ",
+    "あつ森"
    ],
-   "last_batch": "2026-12-04T06:19:13+00:00",
+   "last_batch": "2026-12-04T06:45:44+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 457,
+   "prog": 467,
    "prog_day": "2026-12-04",
-   "ripe": [
-    "ぐでたま",
-    "星巴克马克杯"
-   ],
-   "sig": "f8c8f28ecd7d",
+   "ripe": [],
+   "sig": "9a5174604537",
    "token_cap": 1000000,
-   "tokens_today": 578704,
-   "why": "整理待ちの記事 100 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 584035,
+   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -395,11 +390,11 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 26,
-   "cr": 12220249,
-   "cw": 525087,
-   "in": 326,
-   "out": 53291,
+   "batches": 28,
+   "cr": 12982843,
+   "cw": 528534,
+   "in": 339,
+   "out": 55162,
    "runs": 10
   }
  }
