@@ -48,14 +48,12 @@
    ]
   },
   {
-   "headline": "Chris Hemsworth rushed by man in shocking moment at 'Avengers Doomsday' event",
-   "highlight": "",
+   "headline": "《復仇者聯盟：末日之戰》預售首日售出22萬2034張 SCREENX、4DX場次開放預約",
+   "highlight": "22萬2034張",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    19,
-    1,
-    25
+    48
    ]
   }
  ],
@@ -114,6 +112,25 @@
     15,
     16
    ]
+  },
+  {
+   "headline": "Samsung's Galaxy S27 Ultra Might Have a Better Privacy Display",
+   "highlight": "Better Privacy Display",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17,
+    19
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro Picks Up Two SGS Certifications With 60W Charging",
+   "highlight": "60W Charging",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18
+   ]
   }
  ],
  "GTA 6": [
@@ -143,7 +160,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    9
+    9,
+    25
    ]
   },
   {
@@ -153,6 +171,15 @@
    "weight": "normal",
    "refs": [
     13
+   ]
+  },
+  {
+   "headline": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+   "highlight": "PC Release Confirmed",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
    ]
   }
  ],
@@ -201,15 +228,17 @@
   }
  ],
  "_covered": {
-  "漫威电影": 29,
-  "三星手机": 16,
-  "GTA 6": 15,
+  "漫威电影": 50,
+  "三星手机": 19,
+  "GTA 6": 26,
   "A2O LITE": 13,
   "周杰伦": 4,
   "哈利波特剧集": 3,
   "绝区零": 3,
   "MMORPG 新作": 2,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "ILLIT": 4,
+  "あつ森": 2
  },
  "哈利波特剧集": [
   {
@@ -296,6 +325,38 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT モカ、一部スケジュールから活動再開へ 事務所がコメント「体調に合わせて調整」",
+   "highlight": "活動再開へ",
+   "blurb": "ILLIT モカ、一部スケジュールから活動再開へ 事務所がコメント「体調に合わせて調整」",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cdn.livedoor.jp/kstyle/b921eb5e89810693ea00f94130a9a46d_WI.jpg"
+  },
+  {
+   "headline": "아일릿, 빌보드 재팬 연간 차트 싹쓸이..‘핫 100’ 해외 가수 최고 순위",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "『ポケモンレジェンズ Z-A』2,499円、『あつまれ どうぶつの森』2,728円、『マーベルズ ウルヴァリン』『P3R』は2,178円に！ ゲオ店舗＆ストアのブラックフライデーセールは11月21日から",
+   "highlight": "2,728円",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
    ]
   }
  ]
