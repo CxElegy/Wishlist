@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-04T09:19:01+00:00",
+ "changed": true,
+ "checked": "2026-12-04T10:23:01+00:00",
  "fired": {
   "at": "2026-12-04T09:19:01+00:00",
   "results": {
@@ -106,37 +106,58 @@
     "sig": "bbdb38cd7b40"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:Ado",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:将棋",
-    "lib:東京ディズニーリゾート",
-    "lib:温泉",
-    "lib:生成AI",
-    "あつ森",
+    "lib:【推しの子】",
+    "lib:スプラトゥーン3",
+    "lib:ポケットモンスター",
+    "lib:ポケモンGO",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:羽生善治",
+    "lib:藤井風",
+    "チェーンソーマン",
+    "三星手机",
     "周杰伦",
+    "哈利波特剧集",
     "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-04T08:11:57+00:00",
+   "last_batch": "2026-12-04T09:28:34+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 609,
+   "prog": 618,
    "prog_day": "2026-12-04",
    "ripe": [
-    "あつ森"
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "MMORPG 新作",
+    "Vaundy",
+    "dota2",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "bbdb38cd7b40",
+   "sig": "9a2b31ed7965",
    "token_cap": 1000000,
-   "tokens_today": 665907,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 711594,
+   "why": "整理待ちの記事 253 件（25 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -397,12 +418,12 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 30,
-   "cr": 16344352,
-   "cw": 600560,
-   "in": 427,
-   "out": 64920,
-   "runs": 11
+   "batches": 31,
+   "cr": 17235188,
+   "cw": 643223,
+   "in": 454,
+   "out": 67917,
+   "runs": 12
   }
  }
 }
