@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-04T11:22:39+00:00",
+ "checked": "2026-12-04T11:29:33+00:00",
  "fired": {
-  "at": "2026-12-04T10:26:37+00:00",
+  "at": "2026-12-04T11:29:33+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -91,19 +91,19 @@
    "edit": 15
   },
   "2026-12-04": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-04T10:26:37+00:00",
+    "at": "2026-12-04T11:29:33+00:00",
     "attempts": 1,
     "day": "2026-12-04",
-    "prog": 618,
-    "resp": "cse_01W4x6f6cFiSn9gfMFDVfg8c",
-    "sig": "9a2b31ed7965"
+    "prog": 776,
+    "resp": "",
+    "sig": "213f17cf4faa"
    },
    "items": [
     "FROM",
@@ -128,11 +128,14 @@
    "need": true,
    "prog": 776,
    "prog_day": "2026-12-04",
-   "ripe": [],
-   "sig": "10bf31ffdcab",
+   "ripe": [
+    "gelato pique",
+    "猫用品"
+   ],
+   "sig": "213f17cf4faa",
    "token_cap": 1000000,
    "tokens_today": 787027,
-   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
