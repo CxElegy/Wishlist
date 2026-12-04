@@ -28,7 +28,9 @@
    "refs": [
     13,
     15,
-    34
+    34,
+    93,
+    97
    ]
   },
   {
@@ -38,7 +40,8 @@
    "weight": "normal",
    "refs": [
     62,
-    73
+    73,
+    107
    ]
   },
   {
@@ -48,7 +51,8 @@
    "weight": "normal",
    "refs": [
     40,
-    86
+    86,
+    99
    ]
   }
  ],
@@ -76,7 +80,10 @@
     46,
     49,
     104,
-    105
+    105,
+    115,
+    119,
+    120
    ]
   },
   {
@@ -86,7 +93,9 @@
    "weight": "normal",
    "refs": [
     62,
-    73
+    73,
+    122,
+    126
    ]
   },
   {
@@ -102,15 +111,21 @@
    ]
   },
   {
-   "headline": "Marvel Studios Reveals New Film Leadership 2 Weeks Before Avengers: Doomsday",
-   "highlight": "New Film Leadership",
+   "headline": "Avengers: Doomsday’s CCXP Trailer Implies Loki’s Dark Fate, Shows Cyclops Destroying Sentinels",
+   "highlight": "CCXP Trailer",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    75,
-    74,
-    86,
-    93
+    133,
+    129,
+    123,
+    124,
+    132,
+    116,
+    118,
+    134,
+    130,
+    111
    ]
   }
  ],
@@ -134,11 +149,13 @@
    ]
   },
   {
-   "headline": "Galaxy S27 Ultra reportedly gets upgraded Privacy Display, smaller Pro does not",
-   "highlight": "",
+   "headline": "「Galaxy S27 Ultra」、のぞき見防止機能が大幅進化か。S26世代の画質・輝度低下を改善との噂",
+   "highlight": "のぞき見防止機能が大幅進化か",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    43,
+    42,
     6,
     7,
     9,
@@ -179,7 +196,8 @@
     22,
     24,
     37,
-    30
+    30,
+    48
    ]
   },
   {
@@ -188,7 +206,22 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    28
+    28,
+    41,
+    46,
+    40
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Series Leaks: New Design, Magnetic Charging and Expected India Prices",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    47,
+    50,
+    44,
+    51
    ]
   }
  ],
@@ -296,25 +329,25 @@
   }
  ],
  "_covered": {
-  "GTA 6": 91,
-  "漫威电影": 110,
-  "三星手机": 39,
+  "GTA 6": 111,
+  "漫威电影": 135,
+  "三星手机": 51,
   "绝区零": 11,
   "gelato pique": 12,
   "The Mandalorian": 7,
   "哈利波特剧集": 10,
   "周杰伦": 16,
   "dota2": 27,
-  "Astrae Oratio": 19,
+  "Astrae Oratio": 58,
   "ILLIT": 9,
-  "MMORPG 新作": 2,
+  "MMORPG 新作": 7,
   "猫用品": 6,
   "滑雪": 6,
   "あつ森": 3,
   "チェーンソーマン": 7,
   "FROM": 4,
   "Vaundy": 1,
-  "A2O LITE": 33,
+  "A2O LITE": 63,
   "ぐでたま": 1,
   "星巴克马克杯": 1
  },
@@ -484,18 +517,31 @@
  ],
  "Astrae Oratio": [
   {
-   "headline": "[AGF 2026] 엔씨 ‘아스오라’, PC 버전 최초 공개...내년 1분기 글로벌 출시 목표",
-   "highlight": "내년 1분기 글로벌 출시",
-   "blurb": "엔씨소프트가 AGF 2026에서 PC 빌드를 처음 공개하고 2027년 1분기 글로벌 출시를 목표로 밝혔다. PC 버전은 동시 출시를 준비 중이다.",
+   "headline": "新作『アストラエ・オラティオ』韓国「AGF 2026」でPC版が初公開！新ボス「デスマスク」戦の試遊やCBT参加者の93%が支持した改善点も発表",
+   "highlight": "PC版が初公開",
+   "blurb": "NCソフトが韓国のAGF 2026でPC版を初公開し、2027年第1四半期のグローバル展開を目標に掲げた。CBT参加者の93%が支持した改善点も発表された。",
    "weight": "hero",
    "refs": [
+    24,
+    23,
     6,
     3,
     4,
     9,
     14,
     15,
-    16
+    16,
+    30,
+    35,
+    33,
+    43,
+    46,
+    49,
+    51,
+    22,
+    44,
+    54,
+    57
    ],
    "image": "https://cdn.m-i.kr/news/photo/202612/2027237_2028201_4121.jpg"
   },
@@ -505,19 +551,27 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
+    27,
     10,
     1,
     19
    ]
   },
   {
-   "headline": "[AGF 2026] 엔씨 \"아스오라, 연재물처럼 캐릭터 年 30종 추가\"",
-   "highlight": "",
+   "headline": "NC新作「Astrae Oratio」、連載作品のように運営 年30体規模でキャラクター追加",
+   "highlight": "年30体規模でキャラクター追加",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    40,
     5,
-    17
+    17,
+    41,
+    45,
+    25,
+    39,
+    55,
+    56
    ]
   },
   {
@@ -527,7 +581,13 @@
    "weight": "normal",
    "refs": [
     11,
-    12
+    12,
+    29,
+    31,
+    36,
+    42,
+    47,
+    53
    ]
   },
   {
@@ -537,6 +597,18 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "엔씨 '아스트라에 오라티오', CBT 피드백 반영해 전투·편의성 개선",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    50,
+    38,
+    52,
+    58
    ]
   }
  ],
@@ -585,6 +657,20 @@
     1
    ],
    "image": "https://massivelyop.com/wp-content/uploads/2026/12/drakantos-roster-pose.jpg"
+  },
+  {
+   "headline": "『ラグナロク：ニューワールド』第1回CBT参加者募集開始。『ラグナロクオンライン』がオープンワールドになって進化した“集大成”をひと足お先に遊べる",
+   "highlight": "第1回CBT参加者募集開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    5
+   ],
+   "event": {
+    "date": "2026-12-16",
+    "label": "CBT開始"
+   }
   },
   {
    "headline": "Kakao Games新作MMORPG《ODIN Q》公開首支前導影片",
@@ -753,11 +839,18 @@
    "blurb": "A2O LITE がソウル・聖水のMUSINSA スタンダード店のオープン記念イベントに登場した。",
    "weight": "lead",
    "refs": [
+    39,
+    37,
     20,
     32,
     7,
     29,
-    11
+    11,
+    34,
+    35,
+    36,
+    41,
+    55
    ],
    "image": "https://cdn.livedoor.jp/kstyle/d7f416851855763df752ed0d30e00ff8.jpg/r.580x0"
   },
@@ -768,7 +861,24 @@
    "weight": "normal",
    "refs": [
     2,
-    1
+    1,
+    38,
+    40,
+    42,
+    44,
+    46,
+    47,
+    48,
+    49,
+    52,
+    53,
+    54,
+    56,
+    57,
+    58,
+    59,
+    61,
+    63
    ]
   },
   {
@@ -779,7 +889,10 @@
    "refs": [
     13,
     17,
-    21
+    21,
+    50,
+    51,
+    62
    ]
   },
   {
@@ -791,7 +904,8 @@
     9,
     18,
     25,
-    33
+    33,
+    43
    ]
   },
   {
@@ -802,7 +916,9 @@
    "refs": [
     10,
     8,
-    31
+    31,
+    45,
+    60
    ]
   }
  ],

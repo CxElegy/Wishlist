@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-02T18:50:27+00:00",
-"text": "2026-12-03 第 2 バッチを出刊：The Mandalorian（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 2,756・キャッシュ読み 30.0万・出力 1,056",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.47,
-"mem_total": 16868556800,
-"mem_free": 15934808064,
-"disk_used": 11212140544,
-"disk_free": 62600957952,
-"disk_total": 73813098496,
-"peak": 444411904
-},
-"batch": 2,
-"boards": [
-"The Mandalorian"
-],
-"stories": 1,
-"left": 0,
-"edited": 10,
-"run": 1796236596.2056835,
-"tok": {
-"in": 8,
-"cw": 2748,
-"cr": 300439,
-"out": 1056,
-"calls": 4,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 304251,
-"secs": 831,
-"run_tok": {
-"in": 29,
-"cw": 47855,
-"cr": 1010600,
-"out": 4057,
-"calls": 15,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-02T20:42:55+00:00",
 "text": "2026-12-03 第 1 バッチを出刊：绝区零（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 5.3万・キャッシュ読み 135.0万・出力 5,126",
 "level": "ok",
@@ -2067,5 +2026,42 @@
 "calls": 54,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-04T07:48:23+00:00",
+"text": "2026-12-04 第 1 バッチを出刊：A2O LITE、Astrae Oratio、GTA 6、MMORPG 新作、三星手机、漫威电影（6 版面・30 本・残り 1 版面） · token 新規入力 5.8万・キャッシュ読み 99.0万・出力 5,656",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.6,
+"mem_total": 16868786176,
+"mem_free": 15893463040,
+"disk_used": 10425516032,
+"disk_free": 63385006080,
+"disk_total": 73810522112,
+"peak": 475041792
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"Astrae Oratio",
+"GTA 6",
+"MMORPG 新作",
+"三星手机",
+"漫威电影"
+],
+"stories": 30,
+"left": 1,
+"edited": 21,
+"run": 1796369788.195918,
+"tok": {
+"in": 27,
+"cw": 58441,
+"cr": 990410,
+"out": 5656,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1054534
 }
 ]
