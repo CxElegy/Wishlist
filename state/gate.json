@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-03T23:36:52+00:00",
+ "changed": true,
+ "checked": "2026-12-04T00:18:17+00:00",
  "fired": {
   "at": "2026-12-03T23:36:52+00:00",
   "results": {
@@ -107,33 +107,29 @@
    },
    "items": [
     "A2O LITE",
-    "FROM",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:世界最強の魔女、始めました",
+    "lib:SPY×FAMILY",
+    "lib:サッカー日本代表",
+    "lib:モンスターハンターワイルズ",
+    "lib:呪術廻戦",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃",
     "周杰伦",
     "滑雪"
    ],
-   "last_batch": "2026-12-03T22:52:24+00:00",
+   "last_batch": "2026-12-03T23:45:12+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 227,
+   "prog": 235,
    "prog_day": "2026-12-04",
-   "ripe": [
-    "FROM",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique"
-   ],
-   "sig": "c55e796149a5",
+   "ripe": [],
+   "sig": "407b8cb229e0",
    "token_cap": 1000000,
-   "tokens_today": 226454,
-   "why": "整理待ちの記事 24 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 276982,
+   "why": "整理待ちの記事 89 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -394,12 +390,12 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 11,
-   "cr": 4201057,
-   "cw": 205959,
-   "in": 116,
-   "out": 20379,
-   "runs": 4
+   "batches": 12,
+   "cr": 4882941,
+   "cw": 253500,
+   "in": 137,
+   "out": 23345,
+   "runs": 5
   }
  }
 }
