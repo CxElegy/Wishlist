@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T23:31:34+00:00",
+ "checked": "2026-12-04T23:37:35+00:00",
  "fired": {
   "at": "2026-12-04T22:38:50+00:00",
   "results": {
@@ -111,7 +111,6 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "Vaundy",
@@ -133,18 +132,17 @@
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-04T22:56:48+00:00",
+   "last_batch": "2026-12-04T23:30:34+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 175,
+   "prog": 190,
    "prog_day": "2026-12-05",
    "ripe": [
     "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
@@ -157,10 +155,10 @@
     "滑雪",
     "绝区零"
    ],
-   "sig": "4b8e1df96eae",
+   "sig": "7357e18438cc",
    "token_cap": 1000000,
-   "tokens_today": 284895,
-   "why": "整理待ちの記事 148 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 291873,
+   "why": "整理待ちの記事 133 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -429,11 +427,11 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 7,
-   "cr": 3950649,
-   "cw": 259177,
-   "in": 110,
-   "out": 25608,
+   "batches": 8,
+   "cr": 4495562,
+   "cw": 264410,
+   "in": 123,
+   "out": 27340,
    "runs": 5
   }
  }
