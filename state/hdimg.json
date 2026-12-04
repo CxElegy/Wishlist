@@ -2833,6 +2833,18 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOCkz.img": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOlpc.img": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iheCH.img": {
   "w": 1000,
   "h": 687,
@@ -3550,12 +3562,6 @@
   "w": 1200,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://mezha.net/eng/wp-content/mezha-og-r205/kd_image_generate/eng/3761090-23aebc978096.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
@@ -5573,6 +5579,12 @@
   "target": 720,
   "v": 3
  },
+ "https://p1-634a4370.imageflux.jp/w=768,f=webp:auto,q=78/https%3A%2F%2Fs3.ap-northeast-1.amazonaws.com%2Fdomingo-wp.production%2Fwp%2Fwp-content%2Fuploads%2F2026%2F11%2F19160838%2F6696dfabf4335a6694eb726751918a81.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
  "https://p2.bahamut.com.tw/B/2KU/19/f5c28e0aeeb744780c6581423921cof5.JPG?v=1796312209167": {
   "w": 1477,
   "h": 1108,
@@ -6819,12 +6831,6 @@
   "target": 1280,
   "v": 3
  },
- "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/1d1c625f/ffcfcc4c-fd59-4301-a7a5-6e77d2421d5f.jpg?w=1200": {
   "w": 795,
   "h": 1170,
@@ -7335,12 +7341,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.I_Z10p6G5JTjOM3Wkm87yA&pid=News&w=640": {
-  "w": 640,
-  "h": 480,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Ik-ovtcBLk6k40dqj3RzqQ&pid=News&w=700": {
   "w": 700,
   "h": 399,
@@ -7350,12 +7350,6 @@
  "https://www.bing.com/th?id=ONUT.LGanbkxIHY11zfvQHXgYaw&pid=News&w=700": {
   "w": 700,
   "h": 466,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.Lgu6Bl5XFDNPvqWVy99CXw&pid=News&w=650": {
-  "w": 466,
-  "h": 700,
   "target": 720,
   "v": 3
  },
