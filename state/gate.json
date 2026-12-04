@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T07:35:35+00:00",
+ "checked": "2026-12-04T08:27:15+00:00",
  "fired": {
   "at": "2026-12-04T07:35:35+00:00",
   "results": {
@@ -106,75 +106,61 @@
     "sig": "826995e30720"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "dota2",
     "gelato pique",
-    "lib:iPhone",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ユニクロ",
-    "lib:ラーメン",
-    "lib:無印良品",
-    "lib:筋トレ",
+    "lib:Ado",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:京都",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:東京ディズニーリゾート",
+    "lib:温泉",
+    "lib:生成AI",
     "あつ森",
-    "三星手机",
     "周杰伦",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-04T06:45:44+00:00",
+   "last_batch": "2026-12-04T08:11:57+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 467,
+   "prog": 609,
    "prog_day": "2026-12-04",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "三星手机",
-    "漫威电影"
+    "あつ森"
    ],
-   "sig": "826995e30720",
+   "sig": "bbdb38cd7b40",
    "token_cap": 1000000,
-   "tokens_today": 584035,
-   "why": "整理待ちの記事 240 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 665907,
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "绝区零",
-    "周杰伦",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "d7a0ce7e6260",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集"
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -411,12 +397,12 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 28,
-   "cr": 12982843,
-   "cw": 528534,
-   "in": 339,
-   "out": 55162,
-   "runs": 10
+   "batches": 30,
+   "cr": 16344352,
+   "cw": 600560,
+   "in": 427,
+   "out": 64920,
+   "runs": 11
   }
  }
 }
