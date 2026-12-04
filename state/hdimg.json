@@ -1445,12 +1445,6 @@
   "target": 720,
   "v": 3
  },
- "https://biz.chosun.com/resizer/v2/MZSTOZRVMEYGINJYMZSTCYZQMQ.jpg?auth=533cb2e6e28a1080bc50e1d2916c95b5e6827b945a021defa4aa341ef7689db3&width=572&height=300&smart=true": {
-  "w": 572,
-  "h": 300,
-  "target": 720,
-  "v": 3
- },
  "https://businessupturn.com/uploads/media/1796037427474-vl4y6s-hyxmhxewsaaooif.webp": {
   "w": 1200,
   "h": 675,
@@ -1547,13 +1541,6 @@
   "v": 3,
   "blur": 0.366
  },
- "https://cdn.duckhub.co.kr/news/photo/202612/2807_12615_451.jpg": {
-  "w": 600,
-  "h": 422,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.385
- },
  "https://cdn.en.sportalkorea.com/news/photo/202611/48939_94327_1795165857.jpg": {
   "w": 1400,
   "h": 954,
@@ -1601,6 +1588,13 @@
   "h": 640,
   "target": 1280,
   "v": 3
+ },
+ "https://cdn.ipnn.co.kr/news/photo/202612/418544_81059_3825.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.411
  },
  "https://cdn.khgames.co.kr/news/photo/202611/310242_318370_1937.png": {
   "w": 1280,
@@ -8205,12 +8199,6 @@
    0.598,
    0.795
   ]
- },
- "https://www.bing.com/th?id=ONUT.coJmiAZoQQAH8PYvTe79EQ&pid=News&w=700": {
-  "w": 700,
-  "h": 394,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.crFJIxIdAQOvBnTtsHo_Fw&pid=News&w=997": {
   "w": 700,
