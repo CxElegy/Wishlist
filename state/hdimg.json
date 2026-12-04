@@ -1533,6 +1533,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.gamemeca.com/gmdata/0001/784/841/gm383105_thumb____.webp": {
+  "w": 1200,
+  "h": 670,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.hk01.com/di/media/images/dw/20261125/1202321786931253248638057.png/mpsH0fVB5J13VZWxNHMp75z2dHLBPGB7b2TXnW9k150": {
   "w": 713,
   "h": 400,
@@ -1785,6 +1791,13 @@
   "k": null,
   "p": null
  },
+ "https://cdn.s-journal.co.kr/news/photo/202612/45992_57331_1532.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
+ },
  "https://cdn.slist.kr/news/thumbnail/202612/787197_1201356_632_v150.jpg": {
   "target": 720,
   "v": 3,
@@ -2012,12 +2025,6 @@
    0.588
   ],
   "p": null
- },
- "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612041619020988702d6fc799692207617378.jpg&nmt=7": {
-  "w": 600,
-  "h": 338,
-  "target": 720,
-  "v": 3
  },
  "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg": {
   "w": 1600,
@@ -3011,12 +3018,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iCHsr.img": {
   "w": 650,
   "h": 854,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJMKR.img": {
-  "w": 960,
-  "h": 540,
   "target": 720,
   "v": 3
  },
@@ -6213,6 +6214,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/4a1550a99c250038b709fe87ce361e9dbf9d62f833cf7eaf2fc4af899d35c961/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fyt-1204-1_2141.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/4bbe43df19b5036880e32afdd561574fa62565f2baacf5fdf8026ebab45880a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fandroid_central_347%2F34ffc027151a0fb76833b5a4895ea922.jpg": {
   "w": 1200,
   "h": 675,
@@ -6545,12 +6552,6 @@
    0.301
   ]
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/0/5/7/2/05721c44543c32dba574da8685589382_1.webp?20261204162946": {
-  "w": 1200,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static.sanyonews.jp/image/article/size1/0/7/1/2/0712a2cf3028db7b536452ff4246228f_1.jpg": {
   "w": 640,
   "h": 532,
@@ -6869,6 +6870,12 @@
   "w": 1350,
   "h": 2000,
   "target": 720,
+  "v": 3
+ },
+ "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/06/chainsaw-man-season-2-poster.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/movieweb-featured-image-template-2026-11-30t184745-927.jpg?w=1600&h=900&fit=crop": {
@@ -7572,12 +7579,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.DzzlCefW_Njkyy3cgQi7qw&pid=News&w=640": {
-  "w": 640,
-  "h": 478,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.EmzUNxcp4yGN2AZhKNH_Aw&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7641,9 +7642,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.LGanbkxIHY11zfvQHXgYaw&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
+ "https://www.bing.com/th?id=ONUT.Kc0tvDx9sTX90UehsSIjUg&pid=News&w=500": {
+  "w": 500,
+  "h": 374,
   "target": 720,
   "v": 3
  },
@@ -7769,15 +7770,21 @@
    0.625
   ]
  },
- "https://www.bing.com/th?id=ONUT.VBCJWBBmza8ijszfrJRVFA&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.PdBvYRedsGYPtThprpp3Yg&pid=News&w=700": {
   "w": 700,
-  "h": 393,
+  "h": 394,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.VeIfpE4axp1EsBlGIIREPQ&pid=News&w=630": {
-  "w": 630,
-  "h": 354,
+ "https://www.bing.com/th?id=ONUT.TjXCB-sNGhJVdlJlFELFFQ&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.VBCJWBBmza8ijszfrJRVFA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7833,6 +7840,12 @@
   "c": "#938e61",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT._gRKuBkpvjUOpuqJvDBkcA&pid=News&w=572": {
+  "w": 572,
+  "h": 300,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.alWUGLdsseWRT7ypjS5B9w&pid=News&w=512": {
   "w": 512,
@@ -7951,12 +7964,6 @@
  "https://www.bing.com/th?id=ONUT.h7L-SedqpcqmXJ7dSSGKxA&pid=News&w=700": {
   "w": 700,
   "h": 411,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.hwJHlBV9fzg6XWLwulLvpw&pid=News&w=700": {
-  "w": 700,
-  "h": 700,
   "target": 720,
   "v": 3
  },
@@ -8240,9 +8247,9 @@
    0.52
   ]
  },
- "https://www.bing.com/th?id=ONUT.wtvs-wM3lTJzqupZI-9cnQ&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.x60L_JqGnQem0gmLnmA4gQ&pid=News&w=700": {
   "w": 700,
-  "h": 466,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8632,6 +8639,12 @@
    0.647,
    0.658
   ]
+ },
+ "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
  },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
   "w": 1672,
