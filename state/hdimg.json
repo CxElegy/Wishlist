@@ -3070,6 +3070,12 @@
   "fail": "ModuleNotFoundError: No module named 'cv2'",
   "day": "2026-12-04"
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOETJ.img": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iheCH.img": {
   "w": 1000,
   "h": 687,
@@ -7791,12 +7797,6 @@
  "https://www.bing.com/th?id=ONUT.VeIfpE4axp1EsBlGIIREPQ&pid=News&w=630": {
   "w": 630,
   "h": 354,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.VurAjnOC7fDieaA0P48IYQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },

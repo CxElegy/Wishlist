@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "48c7bb8802af",
+ "edit_sig": "adaf55525173",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -875,26 +875,17 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 11,
-     "source": "opencritic",
-     "title": "Zenless Zone Zero Is Backtracking After Event Joke Lands Poorly Among Players",
-     "url": "https://opencritic.com/news/40790/zenless-zone-zero-is-backtracking-after-event-joke-lands-poorly-among-players"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "スシローと『ゼンレスゾーンゼロ』の初コラボが決定し、限定ミニフィギュアや描き下ろしグッズが登場する。",
      "date": "2026-12-03",
      "headline": "スシロー×RPG『ゼンレスゾーンゼロ』初コラボ決定 限定ミニフィギュアや描き下ろしグッズ登場",
-     "highlight": "",
+     "highlight": "初コラボ決定",
      "image": "https://static.sanyonews.jp/image/article/size1/0/7/1/2/0712a2cf3028db7b536452ff4246228f_1.jpg",
      "image_via": "og:image",
      "url": "https://www.sanyonews.jp/article/1936811?rct=oricon_news&kw=NIB",
-     "weight": "hero"
+     "weight": "lead"
     },
     {
      "blurb": "バージョン3.4アップデート後、Steamで最高同接を更新。週間プレイ数ランキングも34位上昇。",
@@ -904,16 +895,6 @@
      "image": "https://cdn.gamemeca.com/gmdata/0001/784/777/gm964061_pjh261203-1.webp",
      "image_via": "og:image",
      "url": "https://www.gamemeca.com/ja/view.php?gid=1784777",
-     "weight": "lead"
-    },
-    {
-     "blurb": "",
-     "date": "2026-12-03",
-     "headline": "绝区零3.4 版本活动封面截修合集",
-     "highlight": "3.4 版本",
-     "image": "http://wx2.sinaimg.cn/middle/006gNTEUly1ijnoozv3c1j3buo6o0kjy.jpg",
-     "image_via": "正文图（本站保存）",
-     "url": "https://www.sina.cn/news/detail/5372052055785724.html",
      "weight": "normal"
     },
     {
@@ -935,6 +916,16 @@
      "image": "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80",
      "image_via": "og:image",
      "url": "https://news.18183.com/yxxw/202612/9221944.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-03",
+     "headline": "Zenless Zone Zero devs sincerely apologize to fans of male characters, make urgent revisions",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOETJ.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/entertainment/gaming/zenless-zone-zero-devs-sincerely-apologize-to-fans-of-male-characters-make-urgent-revisions/ar-AA2iOuFD",
      "weight": "normal"
     }
    ],
