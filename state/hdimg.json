@@ -1979,7 +1979,7 @@
  "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png": {
   "w": 1456,
   "h": 816,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://charagoo.jp/wp-content/uploads/2025/08/L101043_01.jpg": {
@@ -2766,6 +2766,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image.news.livedoor.com/newsimage/stf/e/9/e973c_1717_ba5040f3_e76347e6.jpg": {
+  "w": 640,
+  "h": 458,
+  "target": 720,
+  "v": 3
+ },
  "https://image.p-c2-x.abema-tv.com/image/programs/js_113345-L/thumb001.png?height=720&quality=75&version=1795513454&width=1280": {
   "w": 1280,
   "h": 720,
@@ -2953,6 +2959,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://images.thedirect.com/media/article_full/1000014756.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://images.thedirect.com/media/article_full/20261203_064620.jpg": {
@@ -3449,6 +3461,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.414
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/netkeizai/m_netkeizai-20767.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-164953.jpg": {
   "w": 640,
@@ -6255,6 +6273,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/fb2397cf4a73515baf3016e891042d7a7897c565b8f6380e36ad8899190936c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomingsoon_net_477%2F0e4465119ecd23e0e3b5692684f1ad9e.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.jp/images/news-web/versions/20261127-93b9b54/all/images/ogp_user_commentPerma.jpg": {
   "w": 1200,
   "h": 630,
@@ -6773,6 +6797,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/4accd841-4350-434c-8692-f15a04f6820d.jpeg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/kevin-feige.jpg?w=1600&h=900&fit=crop": {
@@ -8107,6 +8137,12 @@
    0.947,
    0.923
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.tJ1lUo-c11EaWBExAIz05A&pid=News&w=1200": {
+  "w": 415,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wMDJDLbYtJdMj5WoIR677w&pid=News&w=1200": {
   "w": 700,

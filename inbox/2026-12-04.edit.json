@@ -301,16 +301,16 @@
   "绝区零": 9,
   "gelato pique": 12,
   "The Mandalorian": 5,
-  "哈利波特剧集": 6,
+  "哈利波特剧集": 10,
   "周杰伦": 16,
   "dota2": 27,
   "Astrae Oratio": 19,
   "ILLIT": 9,
   "MMORPG 新作": 2,
-  "猫用品": 2,
+  "猫用品": 6,
   "滑雪": 3,
   "あつ森": 3,
-  "チェーンソーマン": 3,
+  "チェーンソーマン": 7,
   "FROM": 2,
   "Vaundy": 1,
   "A2O LITE": 33
@@ -343,7 +343,8 @@
    "weight": "lead",
    "refs": [
     1,
-    4
+    4,
+    10
    ]
   },
   {
@@ -354,6 +355,24 @@
    "refs": [
     5,
     6
+   ]
+  },
+  {
+   "headline": "Harry Potter: Hans Zimmer Takes Back His ‘Stupid’ Viral Comment About HBO TV Show",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter: John Lithgow Looks Perfect as Albus Dumbledore On New Hogwarts Wizard Card Merch",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
    ]
   }
  ],
@@ -574,6 +593,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "賣出52萬包的紙貓砂改版島忠加椰殼提升消臭、更好結團3款898日圓起- 生活新聞",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "【最大40％OFFも！】AmazonPrimeSAILで見つけた犬・猫用品のセール商品",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "滑雪": [
@@ -614,7 +651,9 @@
    "blurb": "劇場版「チェンソーマン レゼ篇」主題歌「IRIS OUT」がビルボードジャパン年間Hot 100で1位、ソロ最速で5億回再生を突破。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    7,
+    6
    ]
   },
   {
@@ -624,6 +663,24 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "Chainsaw Man: Assassins Arc's New Release Update Drops December 20",
+   "highlight": "December 20",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "TVアニメ『チェンソーマン』 ねんどろいどぷらす らばーますこっと - HAGANEDUKA SHOP",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
