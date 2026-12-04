@@ -2135,6 +2135,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://deadline.com/wp-content/uploads/2026/12/From-The-Body.jpg?w=1000": {
+  "w": 1000,
+  "h": 667,
+  "target": 1280,
+  "v": 3
+ },
  "https://decider.com/wp-content/uploads/2021/01/Harry-Potter-.jpg?quality=75&strip=all&w=1200": {
   "w": 1200,
   "h": 800,
@@ -2193,6 +2199,12 @@
   "w": 1962,
   "h": 1308,
   "target": 720,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/burton-50th-gerepon-campaign-2026.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-skypark-direct-bus-ueno-2026.jpg": {
@@ -2312,8 +2324,9 @@
  "https://hagane.palegoblog.com/wp-content/uploads/2026/12/IMG_0093.jpeg": {
   "w": 800,
   "h": 600,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.371
  },
  "https://happygamer.com/wp-content/uploads/2026/11/official-zenless-zone-zero-key-art.jpg": {
   "w": 1200,
@@ -6802,7 +6815,7 @@
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/4accd841-4350-434c-8692-f15a04f6820d.jpeg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
-  "target": 1280,
+  "target": 720,
   "v": 3
  },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/02/kevin-feige.jpg?w=1600&h=900&fit=crop": {
@@ -8886,6 +8899,12 @@
  "https://www.wowkorea.jp/img/news/107/539793/456608_1280W.webp": {
   "w": 1280,
   "h": 960,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.wowkorea.jp/img/topic/33/167306/328419_1280W.jpg": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
