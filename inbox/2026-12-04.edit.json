@@ -343,7 +343,8 @@
    "weight": "lead",
    "refs": [
     10
-   ]
+   ],
+   "image": "https://static.sanyonews.jp/image/article/size1/0/7/1/2/0712a2cf3028db7b536452ff4246228f_1.jpg"
   },
   {
    "headline": "[本日のSteam] アップデート効果はこれほど？ゼンレスゾーンゼロの評価「非常に好評」",
@@ -392,8 +393,21 @@
    "weight": "normal",
    "refs": [
     14,
-    15
+    15,
+    21
    ]
+  },
+  {
+   "headline": "米哈游推出《绝区零》迷你相机盲盒：1280×720分辨率，129元",
+   "highlight": "129元",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19
+   ],
+   "price": {
+    "now": "129元"
+   }
   }
  ],
  "gelato pique": [
@@ -455,7 +469,7 @@
   "GTA 6": 148,
   "漫威电影": 186,
   "三星手机": 87,
-  "绝区零": 18,
+  "绝区零": 21,
   "gelato pique": 13,
   "The Mandalorian": 7,
   "哈利波特剧集": 13,
