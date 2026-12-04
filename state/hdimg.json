@@ -1165,9 +1165,9 @@
   "target": 720,
   "v": 3
  },
- "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80": {
-  "w": 1280,
-  "h": 720,
+ "https://assets-prd.ignimgs.com/2026/12/04/gtavi-18-1796387749072.jpg": {
+  "w": 3840,
+  "h": 2160,
   "target": 1280,
   "v": 3
  },
@@ -1301,57 +1301,6 @@
    1.0
   ]
  },
- "https://biz.chosun.com/resizer/v2/GEZWGYZTGBQTGYJVMU3DAYJTGA.jpg?auth=4c8a504031adec757ddebaad2e208203b319d2eea2147c73073d04d175a631e4&width=572&height=300&smart=true": {
-  "w": 572,
-  "h": 300,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.614,
-  "local": "pics/7695318010313119.webp",
-  "out": [
-   1280,
-   671
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    3,
-    2,
-    3,
-    16,
-    24,
-    25,
-    10,
-    2,
-    4,
-    6,
-    2
-   ],
-   [
-    1,
-    2,
-    6,
-    13,
-    14,
-    14,
-    13,
-    13,
-    8,
-    6,
-    5,
-    6
-   ]
-  ],
-  "c": "#999b9c",
-  "k": null,
-  "p": [
-   0.276,
-   0.068,
-   0.694,
-   1.0
-  ]
- },
  "https://biz.chosun.com/resizer/v2/MQ3GMZRUMUZTKNTDMEZDKZRSGU.jpg?auth=96b29cb52a2717da4ebe781734cba011e48d997c7e578b7f398b37c124ccf548&width=650&height=341&smart=true": {
   "w": 650,
   "h": 341,
@@ -1419,6 +1368,57 @@
    0.252,
    0.612,
    0.529
+  ]
+ },
+ "https://cdn.artkoreatv.com/news/thumbnail/202612/105970_340516_4217_v150.jpg": {
+  "w": 300,
+  "h": 203,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.599,
+  "local": "pics/565ba15e600d709c.webp",
+  "out": [
+   900,
+   609
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    10,
+    9,
+    7,
+    9,
+    8,
+    10,
+    8,
+    9,
+    9,
+    10,
+    7
+   ],
+   [
+    6,
+    2,
+    14,
+    15,
+    13,
+    11,
+    10,
+    8,
+    7,
+    9,
+    5,
+    0
+   ]
+  ],
+  "c": "#b7b4b7",
+  "k": null,
+  "p": [
+   0.05,
+   0.177,
+   0.949,
+   0.362
   ]
  },
  "https://cdn.bsinews.id/media/images/2026/11/2SsKUcerTv.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
@@ -5685,12 +5685,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
-  "w": 1080,
-  "h": 1440,
-  "target": 1280,
-  "v": 3
- },
  "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp": {
   "w": 1200,
   "h": 627,
@@ -7361,6 +7355,13 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
+  "w": 525,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.272
+ },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -7806,9 +7807,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.mymobileindia.com/wp-content/uploads/2026/12/sasmung.webp": {
-  "w": 1200,
-  "h": 675,
+ "https://www.mymobileindia.com/wp-content/uploads/2026/12/image-2026-12-04T212755.687.webp": {
+  "w": 814,
+  "h": 694,
   "target": 1280,
   "v": 3
  },
