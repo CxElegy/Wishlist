@@ -1707,6 +1707,12 @@
   "v": 3,
   "blur": 0.392
  },
+ "https://cdn.livedoor.jp/kstyle/73ecea3e281fcae39033ddec3c5095a7_WI.jpg": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
  "https://cdn.livedoor.jp/kstyle/b3baee50bfc99cae4eeb99678af1698d_WI.jpg": {
   "w": 1024,
   "h": 576,
@@ -1770,6 +1776,18 @@
   "c": "#5e5d5b",
   "k": null,
   "p": null
+ },
+ "https://cdn.slist.kr/news/thumbnail/202612/787197_1201356_632_v150.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
+ "https://cdn.slist.kr/news/thumbnail/202612/787201_1201357_723_v150.jpg": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
  },
  "https://cdn.technobezz.com/c/1/galaxy_s26_nightography_2000_820935c13f.jpg": {
   "w": 2000,
@@ -2912,6 +2930,12 @@
   "fail": "ModuleNotFoundError: No module named 'cv2'",
   "day": "2026-12-04"
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOlpc.img": {
+  "target": 720,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iheCH.img": {
   "w": 1000,
   "h": 687,
@@ -3631,12 +3655,6 @@
   "target": 1280,
   "v": 3
  },
- "https://mezha.net/eng/wp-content/mezha-og-r205/kd_image_generate/eng/3761090-23aebc978096.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2626178-a31f7adad4f9.jpg": {
   "w": 1200,
   "h": 630,
@@ -3752,12 +3770,6 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
-  "v": 3
- },
- "https://news.dellows.jp/wp-content/uploads/2026/12/1523652_1.jpg": {
-  "w": 1200,
-  "h": 560,
-  "target": 720,
   "v": 3
  },
  "https://news.lavx.hu/api/media/file/samsung-galaxy-s27-ultra-may-drop-laser-autofocus-and-3x-telephoto-camera_gen_1795524400799-1200x630.jpg": {
@@ -5800,6 +5812,12 @@
   "k": null,
   "p": null
  },
+ "https://photo.newsen.com/news_photo/2026/12/04/202612041254321510_1.jpg": {
+  "target": 1280,
+  "v": 3,
+  "fail": "ModuleNotFoundError: No module named 'cv2'",
+  "day": "2026-12-04"
+ },
  "https://pimg.mk.co.kr/news/cms/202612/01/news-p.v1.20261201.bc835da6aa5b4138823eb05a88562f4b_R.jpg": {
   "w": 640,
   "h": 817,
@@ -6898,12 +6916,6 @@
   "target": 1280,
   "v": 3
  },
- "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-11/1d1c625f/ffcfcc4c-fd59-4301-a7a5-6e77d2421d5f.jpg?w=1200": {
   "w": 795,
   "h": 1170,
@@ -7475,12 +7487,6 @@
  "https://www.bing.com/th?id=ONUT.LGanbkxIHY11zfvQHXgYaw&pid=News&w=700": {
   "w": 700,
   "h": 466,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.Lgu6Bl5XFDNPvqWVy99CXw&pid=News&w=650": {
-  "w": 466,
-  "h": 700,
   "target": 720,
   "v": 3
  },
