@@ -238,7 +238,10 @@
   "MMORPG 新作": 2,
   "Vaundy": 1,
   "ILLIT": 4,
-  "あつ森": 2
+  "あつ森": 2,
+  "ぐでたま": 2,
+  "FROM": 1,
+  "猫用品": 1
  },
  "哈利波特剧集": [
   {
@@ -357,6 +360,40 @@
    "weight": "lead",
    "refs": [
     2
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+   "highlight": "梅田にオープン",
+   "blurb": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/70253/393787_615.jpg"
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "'From' Is the Biggest Show in Streaming And Is As Unsatisfying as It Is Addictive",
+   "highlight": "Biggest Show in Streaming",
+   "blurb": "Pajiba's take on From as streaming's biggest show, both addictive and unsatisfying.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "猫用ベッドをくわえて移動し始めた猫…あまりにも『大忙しな様子』に爆笑する人が続出",
+   "highlight": "大忙しな様子",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "d4a42df3345c",
+ "edit_sig": "9c75aa3d4663",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -479,24 +479,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン。",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像5 / 10＞大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWm5GSE85b0tJdXVobFBBeXZWa2Z6YlM1djFuZklYT3JWZVFCX2hWMEQ2YnlzYnZrRTVQc1N3Q3VhNUY4SDYtbVA0QjVlT04xVHN1c2xjU1luT2NwT0VxMS1nR1VTY05i?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 2,
-     "source": "山陽新聞",
-     "title": "【あすから】「サンリオキャラクターズ ガーデンカフェ」夏季限定メニューの6品が登場 定番人気の“ぐでたまかき氷”も",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUJqSnFqbUxBNDhuZTJQcW1WaURrWl9wWTJnZEo4ajN1Y1pYY0FDNnlKeldlYkF3NnRERTJNRjh6dklWWklyUlctMloxYXNZQTlqOWo3M0dzMzZPZndqbFVYWmtWYVZjN0t3ejdwdjJjdUg3dk5RLXZiQXVGeVN2OENPOTRiMGFIa19ZcC1RTEZmcUJvR2Frak9qZlRtQUtlRDdYRw?oc=5"
+     "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+     "highlight": "梅田にオープン",
+     "image": "https://news.walkerplus.com/article/70253/393787_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/article/70253/image393796.html",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
@@ -727,7 +722,7 @@
      "date": "2026-12-04",
      "headline": "米哈游上线《绝区零》咔嚓留影mini相机盲盒",
      "highlight": "",
-     "image": "https://img6.donews.com/img/2025/04/29/img_pic_1745890151.jpg?x-oss-process=image/resize,w_1000",
+     "image": "https://www.donews.com/static/v2/images/code.png",
      "image_via": "正文图（4 枚から）",
      "url": "https://www.donews.com/news/detail/8/6791205.html",
      "weight": "normal"
@@ -814,17 +809,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-11-29",
-     "n": 1,
-     "source": "ライブドアニュース",
-     "title": "猫用ベッドをくわえて移動し始めた猫…あまりにも『大忙しな様子』に爆笑する人が続出「落ち着いてｗ」「ずっと見ていたいｗ」と30万再生 (2026年11月29日掲載)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KS3EyVUk3QzM3eU5kVkg0dV8xdVpEM1BPZjYtZTFFdGpXX0VhUDNJWHVTOFM2bDFpc09ya1loRXExaXdNY0R0ajNWWGprTEpxaGQ1TjVrWk55YXRUcEE?oc=5"
+     "headline": "猫用ベッドをくわえて移動し始めた猫…あまりにも『大忙しな様子』に爆笑する人が続出",
+     "highlight": "大忙しな様子",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/6/d6ccc_1847_4c3a826438d8589fd5c58ea77311102f.jpg",
+     "image_via": "og:image",
+     "url": "https://news.livedoor.com/topics/detail/32933080/",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -841,17 +838,21 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Pajiba's take on From as streaming's biggest show, both addictive and unsatisfying.",
      "date": "2026-12-04",
-     "n": 1,
+     "headline": "'From' Is the Biggest Show in Streaming And Is As Unsatisfying as It Is Addictive",
+     "highlight": "Biggest Show in Streaming",
+     "image": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
+     "image_via": "作品封面",
      "source": "Pajiba",
-     "title": "'From' Is the Biggest Show in Streaming And Is As Unsatisfying as It Is Addictive",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGdwTDV1TUJFREY5ZW8tdU5XYjhaZkozTDUxMVY3UkY1OVJ2Q1FlaXpHZE9uNG5MbzdKZjJZTEZNWWZNZS1hX1BpMXRQRVdfMjNSNzFncTZBMlkyaG82QUdQSlgxMHp3T3g0TEV1bFNyVWtudzdYVHZyYkpyd2p4RnlBZkZta3EtVk9Ud1lVT3p0YjFrVmQ1YW9tRFFoLS1rQ0ZzMVp0RkREMVFQZlJqeFJ3R21yTWp4?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.pajiba.com&sz=128",
+     "url": "https://www.pajiba.com/tv_reviews/from-is-the-biggest-show-in-streaming-and-is-as-unsatisfying-as-it-is-addictive.php",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
