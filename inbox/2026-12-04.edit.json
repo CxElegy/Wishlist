@@ -32,12 +32,13 @@
    ]
   },
   {
-   "headline": "November Steam Revenue Posted Its First Annual Drop on Record. GTA VI Was Probably Why.",
-   "highlight": "",
+   "headline": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+   "highlight": "commercial release",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    22
+    62,
+    73
    ]
   },
   {
@@ -76,12 +77,13 @@
    ]
   },
   {
-   "headline": "Avengers: Doomsday Box Office Debut Projections Climb $30 Million In A Week",
-   "highlight": "$30 Million",
+   "headline": "Holiday Box Office Buzz: ‘Jumanji: Open World’ Aims for $45M+ Debut as ‘Avengers: Doomsday’ Surges Past $300M",
+   "highlight": "Surges Past $300M",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    29
+    62,
+    73
    ]
   },
   {
@@ -94,12 +96,14 @@
    ]
   },
   {
-   "headline": "AVENGERS: DOOMSDAY Directors Explain Why the Movie Isn’t a Three-Hour Epic Like ENDGAME",
-   "highlight": "",
+   "headline": "Marvel Studios Reveals New Film Leadership 2 Weeks Before Avengers: Doomsday",
+   "highlight": "New Film Leadership",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    13
+    75,
+    74,
+    86
    ]
   }
  ],
@@ -133,7 +137,10 @@
     13,
     14,
     15,
-    17
+    17,
+    19,
+    20,
+    21
    ]
   },
   {
@@ -142,7 +149,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    16
+    16,
+    23
    ]
   },
   {
@@ -151,7 +159,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    18
+    18,
+    22,
+    24
    ]
   }
  ],
@@ -251,15 +261,15 @@
   }
  ],
  "_covered": {
-  "GTA 6": 61,
-  "漫威电影": 58,
-  "三星手机": 18,
+  "GTA 6": 78,
+  "漫威电影": 91,
+  "三星手机": 25,
   "绝区零": 9,
   "gelato pique": 5,
   "The Mandalorian": 5,
   "哈利波特剧集": 6,
   "周杰伦": 4,
-  "dota2": 15,
+  "dota2": 20,
   "Astrae Oratio": 2,
   "ILLIT": 2,
   "MMORPG 新作": 2,
@@ -268,7 +278,8 @@
   "あつ森": 3,
   "チェーンソーマン": 3,
   "FROM": 2,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "A2O LITE": 3
  },
  "The Mandalorian": [
   {
@@ -333,7 +344,10 @@
     6,
     3,
     4,
-    5
+    5,
+    17,
+    19,
+    18
    ],
    "image": "https://assets.games.gg/dota_2_dark_carnival_act_2_og_8687983d8a_7e4e0fe486.webp"
   },
@@ -514,6 +528,18 @@
     1
    ],
    "image": "https://news.walkerplus.com/article/1332026/16357072_615.jpg"
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "[HD포토] A2O LITE, ‘데뷔 첫 브랜드 행사에 설레는 미소’ (랄프 로렌 포토월)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    1
+   ]
   }
  ]
 }
