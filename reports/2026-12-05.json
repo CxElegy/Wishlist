@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "0ccc80d6d2a3",
+ "edit_sig": "65a42332edaf",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -248,36 +248,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 4,
-     "source": "The Everymom",
-     "title": "Excited for the New Harry Potter HBO Series? How to Introduce Harry Potter to Kids",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaZU9HUlh0R0NBVm5jN21nZ2I4WE5JelBlWjZHVW5tV29NSlRPV0lvVGtVd1M5RTh3NldwMG5qNDFYcXhzV3BSMVdOV3pvd1pOTkdtbG9NNkQ4UWdNbC1LZlhybEoyamRUTFlscmI3Yw?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 5,
-     "source": "People.com",
-     "title": "Robbie Coltrane’s Family Gave New Hagrid Actor Nick Frost Their Blessing Ahead of Harry Potter TV Show",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHFzMHMxQTZxZXNGblFabEJqZzM3T2NvZmpFcVIzQXpEdFBHcGtfa2tRYWRkMjcyYS1qVUJmOWV4ZXFhdTZweF9pYzhhSlBLS05iSGpIT3lWeHJjWDJUQXE0dU9FaUxKSlJrODI2MXpFbkxJeFQwQXZGWjN1U3BIYlB2azFSNmcxZTFJMnl2RkpqTUhPY3Ftc2gyMm1QOVBPM0VlRUZQbTk2VGYz?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 6,
-     "source": "SuperHeroHype",
-     "title": "Harry Potter TV Show Casts Andor Star as New Character Not in the Books or Movies",
-     "url": "https://www.superherohype.com/tv/712424-josie-walker-harry-potter-franchise-connections"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 7,
-     "source": "FandomWire",
-     "title": "HBO’s Harry Potter Season 1 Officially Confirms Andor Star as Brand New Original Character",
-     "url": "https://fandomwire.com/josie-walker-edda-harry-potter-hbo-series/"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -308,6 +278,27 @@
      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/professor-dumbledore-checking-something-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop",
      "image_via": "og:image",
      "url": "https://screenrant.com/harry-potter-hbo-wizarding-world-disaster-canon-soap-blizzard/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "Harry Potter TV Show Casts Andor Star as New Character Not in the Books or Movies",
+     "highlight": "",
+     "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-05T023301.519.png?resize=1200,630",
+     "image_via": "og:image",
+     "url": "https://www.superherohype.com/tv/712424-josie-walker-harry-potter-franchise-connections",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "Robbie Coltrane’s Family Gave New Hagrid Actor Nick Frost Their Blessing Ahead of Harry Potter TV Show",
+     "highlight": "",
+     "image": null,
+     "source": "People.com",
+     "source_icon": "https://www.google.com/s2/favicons?domain=people.com&sz=128",
+     "url": "https://people.com/robbie-coltrane-family-gave-hagrid-actor-nick-frost-blessing-harry-potter-series-12337368",
      "weight": "normal"
     }
    ],
