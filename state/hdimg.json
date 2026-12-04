@@ -186,6 +186,12 @@
   "target": 720,
   "v": 3
  },
+ "http://www.celuvmedia.com/upimages/gisaimg/202612/1796381696_532095.jpg": {
+  "w": 800,
+  "h": 432,
+  "target": 720,
+  "v": 3
+ },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
   "h": 711,
@@ -1153,6 +1159,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg?width=1280&format=jpg&auto=webp&quality=80": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWISJI7YdJ2s/v0/1200x800.jpg": {
   "w": 1200,
   "h": 800,
@@ -1280,6 +1298,57 @@
    0.277,
    0.085,
    0.733,
+   1.0
+  ]
+ },
+ "https://biz.chosun.com/resizer/v2/GEZWGYZTGBQTGYJVMU3DAYJTGA.jpg?auth=4c8a504031adec757ddebaad2e208203b319d2eea2147c73073d04d175a631e4&width=572&height=300&smart=true": {
+  "w": 572,
+  "h": 300,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.614,
+  "local": "pics/7695318010313119.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    3,
+    2,
+    3,
+    16,
+    24,
+    25,
+    10,
+    2,
+    4,
+    6,
+    2
+   ],
+   [
+    1,
+    2,
+    6,
+    13,
+    14,
+    14,
+    13,
+    13,
+    8,
+    6,
+    5,
+    6
+   ]
+  ],
+  "c": "#999b9c",
+  "k": null,
+  "p": [
+   0.276,
+   0.068,
+   0.694,
    1.0
   ]
  },
@@ -1847,6 +1916,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn3.am730.com.hk/processed/2026-12/1067480/article/1067480/df/01M913T5XQ8NTYQ9VXH0FFD28D.jpg?updatedAt=1796408496": {
+  "w": 1919,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
@@ -2166,6 +2241,12 @@
   "w": 1315,
   "h": 739,
   "target": 720,
+  "v": 3
+ },
+ "https://gdm-universal-media.b-cdn.net/epicstream/738718c2-doctor-doom.webp?width=1600&height=840": {
+  "w": 1493,
+  "h": 840,
+  "target": 1280,
   "v": 3
  },
  "https://hagane.palegoblog.com/wp-content/uploads/2026/12/IMG_0093.jpeg": {
@@ -2672,6 +2753,12 @@
   "w": 902,
   "h": 1200,
   "target": 720,
+  "v": 3
+ },
+ "https://images.digitalfoundry.net/e30a483ff5e59/1280x720.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://images.highwise.com/media/entertainment-television.jpg": {
@@ -3203,6 +3290,12 @@
  "https://img.4gamers.com.tw/news-image/d6b26968-ac4e-491e-9422-a6acec7e5226.jpg": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.biggo.com/A9UFsnxNS0mzwWuB6zBQd8PJVbArQZt0ohXJBYeMnrM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzBmNmE1ZGY0LTIzNmItNDg1NS1hMTAxLTgwYmJmM2JhYzZjM18xNzk2Mzk4NjgyX2RlZmF1bHQuanBn.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -5279,6 +5372,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://nokiapoweruser.com/wp-content/uploads/2026/08/Samsung-Galaxy-S27-Ultra-and-Pro-dummy-leak-reveals-the-design.jpg": {
+  "w": 896,
+  "h": 1195,
+  "target": 720,
+  "v": 3
+ },
  "https://nokiapoweruser.com/wp-content/uploads/2026/11/Samsung-Galaxy-S27-Pro-and-S27-Ultra-Dummy-Units-Reveal-a-Bold-New-Camera-Island.jpg": {
   "w": 1440,
   "h": 810,
@@ -5562,12 +5661,6 @@
   "target": 720,
   "v": 3
  },
- "https://q2.itc.cn/q_70/images03/20261204/752b036ccd854e469acd6aed65e560f9.jpeg": {
-  "w": 690,
-  "h": 920,
-  "target": 1280,
-  "v": 3
- },
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
   "h": 1064,
@@ -5592,13 +5685,31 @@
   "target": 1280,
   "v": 3
  },
+ "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 1280,
+  "v": 3
+ },
  "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp": {
   "w": 1200,
   "h": 627,
   "target": 720,
   "v": 3
  },
+ "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgizchina.com%2Fimages%2F2026-12%2Fsamsung-galaxy-s27-ultra-1-1536x864-6b12a47d4e11b.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://resource02.ulifestyle.com.hk/ulcms/content/article/thumbnail/1280x720/2026/11/20261116133227_adb57af90b38e852807c034bac06462906ac4e66.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://rockstarintel.com/wp-content/uploads/2024/09/r-star-and-gta-vi-header.webp": {
   "w": 1280,
   "h": 720,
   "target": 720,
@@ -5614,6 +5725,12 @@
   "w": 896,
   "h": 518,
   "target": 1280,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/259f5a801a94ba218447be1e590629086c9cd5236fede042402a5e4c4190bdc9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-avengers-doomsday-clip_4084.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/3bcce12fa707bf1d8ed04243992cc7e73c8f5a4b29dd3b753d1ecf3527bdc0e3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F88cbe5ca27958ec6124f9ac2e40bad5a.jpg_up.jpg": {
@@ -5826,6 +5943,12 @@
   "target": 720,
   "v": 3
  },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/03/Privacy-Display-13.jpg": {
+  "w": 1900,
+  "h": 1425,
+  "target": 720,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/08/Galaxy-S27-Pro-cover.png": {
   "w": 1434,
   "h": 948,
@@ -5848,6 +5971,12 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
+  "v": 3
+ },
+ "https://sm.ign.com/ign_nordic/cover/a/avengers-t/avengers-the-kang-dynasty_k69y.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "target": 720,
   "v": 3
  },
  "https://sm.ign.com/t/ign_nordic/news/r/rockstar-g/rockstar-games-confirms-gta-6-was-designed-with-future-updat_m4r8.1200.jpg": {
@@ -6259,6 +6388,12 @@
  "https://static0.colliderimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/avengers_-doomsday-poster.jpg": {
   "w": 1350,
   "h": 2000,
+  "target": 720,
+  "v": 3
+ },
+ "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-theaters-december-18-0-23-screenshot.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -7100,6 +7235,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.alWUGLdsseWRT7ypjS5B9w&pid=News&w=512": {
+  "w": 512,
+  "h": 309,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.cJTXvdkmP71Z9a4veb9C5A&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7220,12 +7361,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
-  "w": 525,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -7280,6 +7415,12 @@
  "https://www.bing.com/th?id=ONUT.jp_lupR4OmSyto8P-cuYtw&pid=News&w=360": {
   "w": 360,
   "h": 640,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.mTVvIIrpxnPjR_xzuuAHYQ&pid=News&w=700": {
+  "w": 700,
+  "h": 354,
   "target": 720,
   "v": 3
  },
@@ -7663,6 +7804,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://www.mymobileindia.com/wp-content/uploads/2026/12/sasmung.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
