@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T01:42:17+00:00",
+ "checked": "2026-12-04T02:18:11+00:00",
  "fired": {
   "at": "2026-12-04T01:19:59+00:00",
   "results": {
@@ -106,49 +106,36 @@
     "sig": "c781668844ed"
    },
    "items": [
-    "A2O LITE",
     "FROM",
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
-    "dota2",
-    "lib:SPY×FAMILY",
-    "lib:サッカー日本代表",
-    "lib:モンスターハンターワイルズ",
-    "lib:呪術廻戦",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:羽生善治",
-    "lib:鬼滅の刃",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:ユニクロ",
+    "lib:無印良品",
     "ぐでたま",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-03T23:45:12+00:00",
+   "last_batch": "2026-12-04T01:42:00+00:00",
    "last_error": {
     "at": "2026-12-03T05:42:21+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 235,
+   "prog": 310,
    "prog_day": "2026-12-04",
-   "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "dota2",
-    "三星手机",
-    "周杰伦",
-    "漫威电影"
-   ],
-   "sig": "601f9fd3835c",
+   "ripe": [],
+   "sig": "4df90b276698",
    "token_cap": 1000000,
-   "tokens_today": 276982,
-   "why": "整理待ちの記事 175 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 387425,
+   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -409,12 +396,12 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 12,
-   "cr": 4882941,
-   "cw": 253500,
-   "in": 137,
-   "out": 23345,
-   "runs": 5
+   "batches": 14,
+   "cr": 7177966,
+   "cw": 355795,
+   "in": 203,
+   "out": 31427,
+   "runs": 7
   }
  }
 }
