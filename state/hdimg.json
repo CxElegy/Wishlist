@@ -1916,12 +1916,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn3.am730.com.hk/processed/2026-12/1067480/article/1067480/df/01M913T5XQ8NTYQ9VXH0FFD28D.jpg?updatedAt=1796408496": {
-  "w": 1919,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
@@ -7194,6 +7188,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.WbtKeOyCB3VSPxyodrSWPg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.WzlNkhC9WVU1HD9YvJ9PYQ&pid=News&w=584": {
   "w": 584,
   "h": 328,
@@ -7443,12 +7443,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.mTVvIIrpxnPjR_xzuuAHYQ&pid=News&w=700": {
-  "w": 700,
-  "h": 354,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.mwPrmLU6KKTlEFhPvsci7g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7691,6 +7685,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://www.diarypoint.com/media/82db449e-b322-4cba-b3c3-0198112914d2.jpg": {
+  "w": 1280,
+  "h": 719,
+  "target": 1280,
   "v": 3
  },
  "https://www.donews.com/static/v2/images/code.png": {
@@ -7977,6 +7977,57 @@
   "h": 695,
   "target": 720,
   "v": 3
+ },
+ "https://www.thepaper.cn/_next/static/media/wechat.ebe50fdd.png": {
+  "w": 468,
+  "h": 528,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.483,
+  "local": "pics/06c20c63fbde8312.webp",
+  "out": [
+   1135,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    10,
+    11,
+    9,
+    8,
+    10,
+    10,
+    10,
+    9,
+    10,
+    10,
+    1
+   ],
+   [
+    3,
+    8,
+    9,
+    9,
+    9,
+    9,
+    10,
+    9,
+    8,
+    6,
+    14,
+    4
+   ]
+  ],
+  "c": "#adadad",
+  "k": [
+   0.057,
+   0.051,
+   0.932,
+   0.934
+  ],
+  "p": null
  },
  "https://www.thepinknews.com/wp-content/uploads/2026/11/child-actor-hbo-harry-potter-jk-rowling_37b25a.jpg": {
   "w": 1996,
