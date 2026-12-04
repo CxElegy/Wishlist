@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-04T07:18:20+00:00",
+ "checked": "2026-12-04T07:35:35+00:00",
  "fired": {
-  "at": "2026-12-04T05:41:34+00:00",
+  "at": "2026-12-04T07:35:35+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -91,22 +91,28 @@
    "edit": 15
   },
   "2026-12-04": {
-   "edit": 9
+   "edit": 10
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-04T05:41:34+00:00",
+    "at": "2026-12-04T07:35:35+00:00",
     "attempts": 1,
     "day": "2026-12-04",
-    "prog": 436,
-    "resp": "cse_01W4x6f6DfAxLAf4bDxHxFr7",
-    "sig": "e689cbd2ca35"
+    "prog": 467,
+    "resp": "",
+    "sig": "826995e30720"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "dota2",
+    "gelato pique",
     "lib:iPhone",
     "lib:ガンプラ",
     "lib:キャンプ",
@@ -115,7 +121,13 @@
     "lib:ラーメン",
     "lib:無印良品",
     "lib:筋トレ",
-    "あつ森"
+    "あつ森",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-04T06:45:44+00:00",
    "last_error": {
@@ -125,35 +137,44 @@
    "need": true,
    "prog": 467,
    "prog_day": "2026-12-04",
-   "ripe": [],
-   "sig": "9a5174604537",
+   "ripe": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "三星手机",
+    "漫威电影"
+   ],
+   "sig": "826995e30720",
    "token_cap": 1000000,
    "tokens_today": 584035,
-   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 240 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
+   "items": [
+    "dota2",
+    "漫威电影",
+    "GTA 6",
     "Astrae Oratio",
+    "绝区零",
+    "周杰伦",
+    "A2O LITE"
+   ],
+   "need": true,
+   "sig": "d7a0ce7e6260",
+   "waiting": [
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "哈利波特剧集"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
