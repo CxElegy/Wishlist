@@ -295,10 +295,10 @@
   "gelato pique": 5,
   "The Mandalorian": 5,
   "哈利波特剧集": 6,
-  "周杰伦": 7,
+  "周杰伦": 16,
   "dota2": 20,
   "Astrae Oratio": 19,
-  "ILLIT": 2,
+  "ILLIT": 9,
   "MMORPG 新作": 2,
   "猫用品": 2,
   "滑雪": 3,
@@ -357,7 +357,8 @@
    "blurb": "Spotify 2026 台灣年度榜單で周杰倫が8度目の年間首位アーティストに。",
    "weight": "lead",
    "refs": [
-    2
+    2,
+    12
    ]
   },
   {
@@ -366,7 +367,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    11,
+    10
    ]
   }
  ],
@@ -487,14 +490,37 @@
  ],
  "ILLIT": [
   {
-   "headline": "ILLIT(アイリット)が、日本で開催するアンコール公演の全席を完売させ、圧倒的なチケットパワーと人気を証明した。",
-   "highlight": "全席を完売",
-   "blurb": "日本で開催するアンコール公演の全席が完売した。",
+   "headline": "ILLIT、〈PRESS START〉アンコール公演4日間が全席完売 チャートTOP10独占&広告賞受賞も",
+   "highlight": "全席完売",
+   "blurb": "ILLIT（アイリット）が日本で開催するアンコール公演の全席を完売させた。チャートTOP10の独占や広告賞の受賞も伝えられている。",
    "weight": "lead",
    "refs": [
+    8,
     1
    ],
    "image": "https://k-plaza.com/wp-content/uploads/2026/12/ILLIT-2.jpg"
+  },
+  {
+   "headline": "ILLIT tops international acts on Billboard Japan year-end charts",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    3,
+    7,
+    6
+   ]
+  },
+  {
+   "headline": "장민호, '공개재판' 피고 출석..아일릿 '체포하겠어' 부른다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    5
+   ]
   }
  ],
  "MMORPG 新作": [

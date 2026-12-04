@@ -242,6 +242,12 @@
    0.504
   ]
  },
+ "http://n.sinaimg.cn/sinakd20261204ac/321/w480h641/20261204/999e-992354395f8701bf239d09c7137ae23e.jpg": {
+  "w": 480,
+  "h": 641,
+  "target": 720,
+  "v": 3
+ },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b0080149b81392ab94692cd/1795878055402/Kevin+Feige+Finally+Confirms+Which+Gambit+We%27re+Getting+in+AVENGERS-+DOOMSDAY.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -770,62 +776,6 @@
   "c": "#452923",
   "k": null,
   "p": null
- },
- "http://wx3.sinaimg.cn/middle/001SA3p8gy1ijmamdep30j60ky1aj7ki02.jpg": {
-  "w": 754,
-  "h": 1675,
-  "target": 720,
-  "v": 3,
-  "local": "pics/01660a4b2f75166a.webp",
-  "out": [
-   576,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    4,
-    8,
-    11,
-    12,
-    13,
-    12,
-    12,
-    10,
-    8,
-    4,
-    4
-   ],
-   [
-    5,
-    12,
-    6,
-    8,
-    7,
-    4,
-    8,
-    9,
-    16,
-    11,
-    7,
-    8
-   ]
-  ],
-  "c": "#3a4f7b",
-  "k": [
-   0.148,
-   0.058,
-   0.823,
-   0.899
-  ],
-  "p": [
-   0.288,
-   0.619,
-   0.706,
-   0.825
-  ]
  },
  "http://wx3.sinaimg.cn/middle/005XdLa2gy1ijive3nv4jj31qi267x6p.jpg": {
   "w": 2000,
@@ -1489,6 +1439,12 @@
    0.733,
    1.0
   ]
+ },
+ "https://biz.chosun.com/resizer/v2/MQ3GMZRUMUZTKNTDMEZDKZRSGU.jpg?auth=96b29cb52a2717da4ebe781734cba011e48d997c7e578b7f398b37c124ccf548&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 720,
+  "v": 3
  },
  "https://biz.chosun.com/resizer/v2/Z5PPG762UBA3JCAAS5BAESAWZQ.jpg?auth=387b7d6f6be15566bbba3b7fd8c254162b786807e4c26be58c711fc91d6dd24b&width=1200&height=630&smart=true": {
   "w": 1200,
@@ -2814,6 +2770,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120409154151747_1.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/12/2026120118371980011_1.jpg": {
