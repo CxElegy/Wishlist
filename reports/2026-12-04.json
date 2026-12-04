@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "adaf55525173",
+ "edit_sig": "67229dd83c9f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -615,33 +615,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-03",
-     "n": 1,
-     "source": "wingedcanvas on MSN",
-     "title": "Drawing Gudetama in a cozy stocking scene",
-     "url": "https://www.msn.com/en-us/entertainment/general/drawing-gudetama-in-a-cozy-stocking-scene/vi-AA25T8QC"
-    }
-   ],
-   "section": "好物",
-   "stories": [],
-   "subtitle": "Gudetama",
-   "theme": {
-    "accent": "#885D0C",
-    "alt_accent": "#EEB444",
-    "alt_bg": "#211C12",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7F2E9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
    "facts": [
     {
@@ -1124,17 +1097,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "米国・カナダの店舗で店内用の陶器マグを順次導入。店舗改装の新展開として12/2に発表。",
      "date": "2026-12-03",
-     "n": 1,
-     "source": "LALALA USA",
-     "title": "スターバックス、米国・カナダで店内用陶器マグを順次導入 店舗改装の新展開を発表（12/2）",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83dFQ3NTlWWHdhR3djU252TUowcmVOTGV2N09feWdTLXZ2R3pHalZSVEREdzFnUGxPMG8wNGxJX0NrblRnSjN1OUFGeXM?oc=5"
+     "headline": "スターバックス、米国・カナダで店内用陶器マグを順次導入 店舗改装の新展開を発表（12/2）",
+     "highlight": "店内用陶器マグ",
+     "image": "https://lalalausa.com/wp-content/uploads/2026/12/LALALA-20261202-04-v2.jpg",
+     "image_via": "og:image",
+     "url": "https://lalalausa.com/archives/85663",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
@@ -1195,6 +1170,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-03",
+    "headline": "「ぐでたま」仕掛け人が再びインサイダー取引で起訴 台湾・飛躍文創の元会長王氏、上場廃止前に株売却で758万台湾ドル回避",
+    "url": "https://finance.biggo.jp/news/996ad93e-8963-490e-baca-dc112cc631f0"
+   },
+   "name": "ぐでたま",
+   "quiet": true,
+   "section": "好物",
+   "status": "",
+   "stories": [],
+   "subtitle": "Gudetama",
+   "theme": {
+    "accent": "#885D0C",
+    "alt_accent": "#EEB444",
+    "alt_bg": "#211C12",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7F2E9",
+    "fg": "#1E1A18",
+    "font": "sans",
+    "split": true
    }
   }
  ],
