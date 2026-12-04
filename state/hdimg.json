@@ -1344,12 +1344,6 @@
   "target": 1280,
   "v": 3
  },
- "https://bellawebsite.s3.ap-northeast-1.amazonaws.com/ogimage/6b64fc32-ef4b-11f1-81df-06fff9aea6d3.webp": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://biz.chosun.com/resizer/v2/GBSWGNBSMQ4DCYJTGM4TGNBRMY.jpg?auth=7007120432daebb56b3bf9086e359cf5d93c29bc116ef775346bbbd1485226a9&width=572&height=300&smart=true": {
   "w": 572,
   "h": 300,
@@ -2199,6 +2193,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/orion-tour-bus-safety-meeting-2026.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "target": 720,
+  "v": 3
+ },
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-518ae3fc174f4ebb96a954497d449022-20261202-05eeed.jpg": {
   "w": 1350,
   "h": 1350,
@@ -2209,6 +2209,12 @@
   "w": 1200,
   "h": 472,
   "target": 720,
+  "v": 3
+ },
+ "https://e.usen.com/image/a238255df5d6679c8c325d5e80732b09df39a0ff.jpg": {
+  "w": 1000,
+  "h": 561,
+  "target": 1280,
   "v": 3
  },
  "https://escharts.com/metaImage/tournaments/esports-nations-cup-2026-europe-west-qualifier-dota2-2?v=1795729309": {
@@ -3050,11 +3056,51 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOCkz.img": {
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iO0HQ.img": {
+  "w": 500,
+  "h": 375,
   "target": 1280,
   "v": 3,
-  "fail": "ModuleNotFoundError: No module named 'cv2'",
-  "day": "2026-12-04"
+  "blur": 0.43,
+  "local": "pics/4e910380884c45e3.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    12,
+    10,
+    10,
+    10,
+    12,
+    13,
+    10,
+    8,
+    7,
+    3,
+    2,
+    4
+   ],
+   [
+    13,
+    19,
+    22,
+    20,
+    9,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    2
+   ]
+  ],
+  "c": "#8eaccb",
+  "k": null,
+  "p": null
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOETJ.img": {
   "w": 1920,
@@ -3452,6 +3498,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.turkiyetoday.com/images/2026/12/2/hbo-to-premiere-first-two-episodes-of-harry-potter-series-on-christmas-day-3233665_20261202111451.webp": {
+  "w": 1280,
+  "h": 853,
+  "target": 1280,
+  "v": 3
+ },
  "https://img1.mydrivers.com/img/20261127/6f397fad-22d4-4c42-b4aa-f0452851bc2a.jpg": {
   "w": 600,
   "h": 399,
@@ -3704,6 +3756,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.nownews.com/nn_media/thumbnail/2026/03/1774331992218-0d0797c4287b483692894e0f2df52899-1200x804.webp?unShow=false": {
+  "w": 1200,
+  "h": 804,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.trilltrill.jp/articles/5204972/featured-image.6587edac5825a4582adade1b9e3243f4?w=1200": {
   "w": 1200,
   "h": 1200,
@@ -3843,12 +3901,6 @@
  "https://news-images.tvbs.com.tw/api/v1/image/01a22079-cde2-7130-9eee-52e05ad024f7.jpg?t=16x9&wp=l,t&c=0,0,1920,1080&w=1200&h=675": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://news.agentm.tw/wp-content/uploads/2231_11_HBO_Max_Harry_Potter_and_the_Philosopher_s_Stone_005_Credit_Lara___Cornell_l_HBO_l_HBO_Max.jpg": {
-  "w": 1584,
-  "h": 1056,
   "target": 1280,
   "v": 3
  },
@@ -5070,6 +5122,56 @@
    0.658
   ],
   "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261103-00000100-kstylens-000-3-view.jpg?exp=10800": {
+  "w": 1507,
+  "h": 1080,
+  "target": 720,
+  "v": 3,
+  "local": "pics/1470d4cd465c5b22.webp",
+  "out": [
+   1280,
+   917
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    10,
+    10,
+    12,
+    11,
+    9,
+    9,
+    4,
+    9,
+    8,
+    7,
+    7,
+    4
+   ],
+   [
+    6,
+    7,
+    9,
+    9,
+    7,
+    8,
+    4,
+    7,
+    12,
+    11,
+    11,
+    8
+   ]
+  ],
+  "c": "#7c7f83",
+  "k": null,
+  "p": [
+   0.02,
+   0.024,
+   0.944,
+   0.93
+  ]
  },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261121-00000338-spnannex-000-4-view.jpg?exp=10800": {
   "w": 1200,
@@ -8738,57 +8840,6 @@
   "h": 675,
   "target": 720,
   "v": 3
- },
- "https://www.nikkansports.com/entertainment/news/img/202612030002064-w500_0.jpg": {
-  "w": 500,
-  "h": 583,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.461,
-  "local": "pics/3ac66436c953c325.webp",
-  "out": [
-   1098,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    1,
-    4,
-    9,
-    39,
-    36,
-    3,
-    5,
-    2,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    1,
-    19,
-    32,
-    11,
-    8,
-    8,
-    6,
-    5,
-    6,
-    5
-   ]
-  ],
-  "c": "#5e81a3",
-  "k": null,
-  "p": [
-   0.334,
-   0.213,
-   0.647,
-   0.658
-  ]
  },
  "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
   "w": 1200,

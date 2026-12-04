@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-03T04:25:19+00:00",
-"text": "2026-12-03 第 1 バッチを出刊：Vaundy（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 4.0万・キャッシュ読み 48.7万・出力 1,735",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.56,
-"mem_total": 16868655104,
-"mem_free": 15944466432,
-"disk_used": 10424791040,
-"disk_free": 63388307456,
-"disk_total": 73813098496,
-"peak": 435568640
-},
-"batch": 1,
-"boards": [
-"Vaundy"
-],
-"stories": 2,
-"left": 0,
-"edited": 20,
-"run": 1796271613.7060747,
-"tok": {
-"in": 16,
-"cw": 40339,
-"cr": 487420,
-"out": 1735,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 529510,
-"secs": 306,
-"run_tok": {
-"in": 16,
-"cw": 40339,
-"cr": 487420,
-"out": 1735,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-03T05:42:21+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2030,5 +1989,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 956068
+},
+{
+"at": "2026-12-04T13:03:29+00:00",
+"text": "2026-12-04 第 2 バッチを出刊：ILLIT（1 版面・4 本・残り 1 版面） · token 新規入力 8,940・キャッシュ読み 61.3万・出力 2,778",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.33,
+"mem_total": 16868786176,
+"mem_free": 15589031936,
+"disk_used": 11216986112,
+"disk_free": 62593536000,
+"disk_total": 73810522112,
+"peak": 777261056
+},
+"batch": 2,
+"boards": [
+"ILLIT"
+],
+"stories": 4,
+"left": 1,
+"edited": 21,
+"run": 1796388048.182053,
+"tok": {
+"in": 13,
+"cw": 8927,
+"cr": 612890,
+"out": 2778,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 624608
 }
 ]

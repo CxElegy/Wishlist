@@ -458,16 +458,16 @@
   "绝区零": 18,
   "gelato pique": 13,
   "The Mandalorian": 7,
-  "哈利波特剧集": 10,
-  "周杰伦": 21,
+  "哈利波特剧集": 13,
+  "周杰伦": 25,
   "dota2": 31,
   "Astrae Oratio": 88,
-  "ILLIT": 12,
+  "ILLIT": 16,
   "MMORPG 新作": 11,
   "猫用品": 8,
-  "滑雪": 12,
+  "滑雪": 15,
   "あつ森": 4,
-  "チェーンソーマン": 14,
+  "チェーンソーマン": 17,
   "FROM": 4,
   "Vaundy": 6,
   "A2O LITE": 123,
@@ -521,8 +521,11 @@
    "refs": [
     1,
     4,
-    10
-   ]
+    10,
+    11,
+    12
+   ],
+   "image": "https://img.turkiyetoday.com/images/2026/12/2/hbo-to-premiere-first-two-episodes-of-harry-potter-series-on-christmas-day-3233665_20261202111451.webp"
   },
   {
    "headline": "HBO's Harry Potter Reboot Unveils Its First Official Photos, But Not Everyone Is Impressed",
@@ -551,6 +554,15 @@
    "refs": [
     8
    ]
+  },
+  {
+   "headline": "Fans slam ‘AI filtered’ Harry Potter series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
   }
  ],
  "周杰伦": [
@@ -561,8 +573,10 @@
    "weight": "lead",
    "refs": [
     2,
-    12
-   ]
+    12,
+    23
+   ],
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/03/1774331992218-0d0797c4287b483692894e0f2df52899-1200x804.webp?unShow=false"
   },
   {
    "headline": "12 月广州见，带上期待与热爱，赴一场时光机之约",
@@ -572,7 +586,8 @@
    "refs": [
     5,
     11,
-    10
+    10,
+    25
    ]
   },
   {
@@ -828,6 +843,15 @@
     5,
     10
    ]
+  },
+  {
+   "headline": "ILLITからStray Kids、RIIZEまで出演決定！「2026 FNS歌謡祭」12月2日・9日に放送…豪華36組を一挙発表",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
   }
  ],
  "MMORPG 新作": [
@@ -939,7 +963,8 @@
    "weight": "lead",
    "refs": [
     2
-   ]
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iO0HQ.img"
   },
   {
    "headline": "ひるがの高原スキー場が2026-2027シーズン開幕へ 入場料制導入で快適な雪山体験を提供",
@@ -956,7 +981,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    13
    ]
   },
   {
@@ -966,6 +992,24 @@
    "weight": "normal",
    "refs": [
     10
+   ]
+  },
+  {
+   "headline": "「くじゅうスキー場」日本最南端のスキー場が今季のオープンを１週間延期…季節外れの陽気で解ける恐れ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "新たな一手で誘客へ「選ばれるスキー場に」ガーラ湯沢に新スポット登場【新潟】",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],
@@ -999,7 +1043,8 @@
     1,
     7,
     6
-   ]
+   ],
+   "image": "https://e.usen.com/image/a238255df5d6679c8c325d5e80732b09df39a0ff.jpg"
   },
   {
    "headline": "クロックス「チェンソーマン」”チェンソーの刃”付きサンダル＆ポチタのもこもこクロッグ",
@@ -1038,7 +1083,9 @@
    "weight": "normal",
    "refs": [
     11,
-    13
+    13,
+    15,
+    17
    ]
   },
   {
@@ -1049,6 +1096,15 @@
    "refs": [
     9,
     8
+   ]
+  },
+  {
+   "headline": "ねんどろいどフェイスメーカーで「劇場版『チェンソーマン レゼ篇』天使の悪魔」とのコラボが開催！限定表情",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
    ]
   }
  ],

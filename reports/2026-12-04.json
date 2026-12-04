@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "bd13c0b5cb62",
+ "edit_sig": "6a20eacaeb5b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -228,34 +228,8 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 13,
-     "source": "ニコニコニュース",
-     "title": "Burton創業50周年×SURF&SNOW 全国17スキー場でチェックインすると限定ステッカーが当たる「ゲレポン」キャンペーン",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IVjRDbjlodWJrSjE5c0s2bjBSQjFkdTJhRjZiWVJuaHBUcDZfTFI1eHl1TERCeFFtTGNMdHJlRkRrYjBlcXBxdThvUm9RUWg3RTVZX3ZWRHF0aVYtbHdUS2lNemhsbHBB?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 14,
-     "source": "UX新潟テレビ21",
-     "title": "新たな一手で誘客へ「選ばれるスキー場に」ガーラ湯沢に新スポット登場【新潟】",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zWGl0dkNyT19QSHQyZlE3T0x2LVJHanRQWExBanB3bHRRTU5fRGowQjJnUFU5SVM5MF83WEtyZHF4bnNIZXZDVGcxV3B1OHBHZmFsNVFJajBKQ2s?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-04",
-     "headline": "「くじゅうスキー場」日本最南端のスキー場が今季のオープンを１週間延期…季節外れの陽気で解ける恐れ",
-     "highlight": "",
-     "image": "https://www.yomiuri.co.jp/media/2026/12/20261204-GYS1I00083-1.jpg?type=ogp",
-     "image_via": "og:image",
-     "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261204-GYS1T00082/",
-     "weight": "hero"
-    },
     {
      "blurb": "",
      "date": "2026-12-02",
@@ -271,8 +245,8 @@
      "date": "2026-12-03",
      "headline": "「奥只見丸山スキー場」が新潟県内トップで開幕 「極上のパウダースノー」を初滑りから満喫!",
      "highlight": "新潟県内トップで開幕",
-     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iOCkz.img",
-     "image_via": "MSN 接口",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iO0HQ.img",
+     "image_via": "AI 挑选",
      "url": "https://www.msn.com/ja-jp/travel/outdoor-activities/%E5%A5%A5%E5%8F%AA%E8%A6%8B%E4%B8%B8%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E3%81%8C%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%86%85%E3%83%88%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E5%B9%95-%E6%A5%B5%E4%B8%8A%E3%81%AE%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC-%E3%82%92%E5%88%9D%E6%BB%91%E3%82%8A%E3%81%8B%E3%82%89%E6%BA%80%E5%96%AB/ar-AA2iOmSi",
      "weight": "lead"
     },
@@ -304,6 +278,26 @@
      "image": "https://images.keizai.biz/morioka_keizai/headline/1796352191_photo.jpg",
      "image_via": "og:image",
      "url": "https://morioka.keizai.biz/headline/4655/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "「くじゅうスキー場」日本最南端のスキー場が今季のオープンを１週間延期…季節外れの陽気で解ける恐れ",
+     "highlight": "",
+     "image": "https://www.yomiuri.co.jp/media/2026/12/20261204-GYS1I00083-1.jpg?type=ogp",
+     "image_via": "og:image",
+     "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261204-GYS1T00082/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "新たな一手で誘客へ「選ばれるスキー場に」ガーラ湯沢に新スポット登場【新潟】",
+     "highlight": "",
+     "image": "https://www.uxtv.co.jp/wp-content/themes/uxtv/assets/img/common/ogp.jpg",
+     "image_via": "og:image",
+     "url": "https://www.uxtv.co.jp/ux-news/20261204-ux-011/",
      "weight": "normal"
     }
    ],
@@ -392,29 +386,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 11,
-     "source": "Indian Television Dot Com",
-     "title": "Harry Potter series to premiere on Christmas Day in India",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3NZOUdyZlJsd0M1TWFXMXBFbWxOUkdNZ2dObk5BSEQwOU5pVnhabVo5T1pudjJrU19OekVzcnpqLW5LeGU5cGNJaGxxS01vRi1NWkR3TmVCa3NmOWFXVlB3aDktZl9mdVRYX3oxVFY0ODBLNUZ6Rlc3MWlveV9SZElNbm9GY05CVERaU3NlTlhPUUlPc0tTRk85b2lGbEFHMk9QZmtaV3d2ZWJaOUJz?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 12,
-     "source": "FilmiBeat",
-     "title": "Harry Potter And The Philosopher's Stone Release India: What's New In HBO Reboot Series?",
-     "url": "https://www.filmibeat.com/hollywood/news/2026/harry-potter-and-the-philosophers-stone-series-release-time-india-whats-new-what-to-expect-cast-540227.html"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 13,
-     "source": "News.com.au",
-     "title": "Fans slam ‘AI filtered’ Harry Potter series",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeC05VFJReFJGbzVEZmZfVWRLaE1xeFFvTlY3Z0xyS1U2bjZHVThLSG84aml0OXcxTzd4aTFaYVZxOEx0dkhBbzhENm1VWjFNMjhWMWxfbDJLSzVUb3VrQndCZnl0N1ZrT25IUGEyZTdGM1ZKdFhVS0N4Y0dkb2I3MGY0RnJlV0s0ZF9ES1dtZnEwQ2V5RlJSY1hSRzVaVGVVR2VrNUF2eThHekstdS1WYWtoNGlabzdqUDlaMVlNd0lvVndXQWczYWJVUDViT3dVbGdMbW9neDRRdmMzOHlxMEJ3OGhDeU10S3VVV1ZOUmZFRVV3cGhV0gH8AUFVX3lxTFBlRU1RY1RIbnp2MThCdV9MOTMxN2RUbEFGX1lLa2xSMDl3VGt2OUVndmVHcUlyWlAwWjFJMkMtcURValFnQUdLWjNnQ1ZlY3VaZHZ1c1lNZTdYNFZxZFhoN21QdVV4ZFRDT0hianJqYVN6aFgyNnE0T19NMFJjXzJTS2tKaS14S1ZRbXFyNHdtcTlkbUl4bHY1M1o3NVRhQ05BRUZYSlp6akNmb1RmRVlIM1NVYkhSaXpiYWF6NmtRdThtUjVVZmdXaWV0dHgySmpQWDZtY05GYUlLWjJzMms5LVJ2Z2t6ZXhpQ05qeHZ4LW84RjBXVnBvbnFqdw?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -422,8 +393,8 @@
      "date": "2026-12-03",
      "headline": "HBO announces release date for Harry Potter series",
      "highlight": "release date",
-     "image": "https://news.agentm.tw/wp-content/uploads/2231_11_HBO_Max_Harry_Potter_and_the_Philosopher_s_Stone_005_Credit_Lara___Cornell_l_HBO_l_HBO_Max.jpg",
-     "image_via": "og:image（其它来源）",
+     "image": "https://img.turkiyetoday.com/images/2026/12/2/hbo-to-premiere-first-two-episodes-of-harry-potter-series-on-christmas-day-3233665_20261202111451.webp",
+     "image_via": "AI 挑选",
      "url": "https://observerbd.com/news/610734",
      "weight": "lead"
     },
@@ -456,6 +427,17 @@
      "image_via": "og:image",
      "url": "https://thedirect.com/article/hbo-harry-potter-john-lithgow-albus-dumbledore-hogwarts-wizard-card-merch",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "Fans slam ‘AI filtered’ Harry Potter series",
+     "highlight": "",
+     "image": null,
+     "source": "News.com.au",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.news.com.au&sz=128",
+     "url": "https://www.news.com.au/entertainment/tv/feels-the-exact-opposite-fans-blast-harry-potter-television-remake-for-ai-style/news-story/a071fef8ca0c0f4110beaa8f8be78e2f",
+     "weight": "normal"
     }
    ],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
@@ -474,41 +456,8 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 13,
-     "source": "news.sbs.co.kr",
-     "title": "TWICE NAYEON·ITZY CHAERYEONG·ILLIT WONHEE Bring Multi-Generation Girl Group Power to 'Running Man'",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Mzc5ejI5a1lldzFnaDlOamNnRVhwZGRGSnpBVThGRDVaYndiSk80d2VBOHZhWUtCdGhaalJ1UG1JbEJkbklTb1MxaGU5cXRqb2FjUk1lcS1iLWJZeGplcHlJTHhXdw?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 14,
-     "source": "デバク",
-     "title": "ENHYPEN、ILLITおさえ「I Want You」1冠目！20261204「ミューバン」",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aRzlfVXAwdWZtdHUwM0NkaFlPdzNKcFFuazNKbWZ0M1lrQ0RXLUdYdzBsemVod1NBSlhHZ3dYb2hENzIzT0E2ZXdQb284U05TcmJRNjY4SmxDZUpyeVJRNTJ6RTVrYllXQ01RSktn?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 16,
-     "source": "Yahoo!ニュース",
-     "title": "ILLITからStray Kids、RIIZEまで出演決定！「2026 FNS歌謡祭」12月2日・9日に放送…豪華36組を一挙発表（Kstyle）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSFNhWlFYMEFKOFVqUGlkYXRYREFkS2J5cFI2QjUzaGRQdlRCeUxVMjk1U0dPVGY3UjlOODRMbXRJX28xRDNfeHpfWnZrcUdoSWhKMmUwZU42X282MWk4TzNNLWNKNDlvSTZpRi1RZ2JkdHRjdDlBQUxEUXRWRUE?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-04",
-     "headline": "LE SSERAFIMの魅力をプロが徹底解剖！ ILLITやME:Iの振付を手がけるYUMEKI、元モーニング娘。生田衣梨奈が熱弁！ 京セラドーム大阪公演を記念した特別番組放送決定",
-     "highlight": "",
-     "image": "https://www.kpopmonster.jp/wp-content/uploads/2026/12/lesserafim_special.webp",
-     "image_via": "og:image",
-     "url": "https://www.kpopmonster.jp/?p=179693",
-     "weight": "hero"
-    },
     {
      "blurb": "ILLIT（アイリット）が日本で開催するアンコール公演の全席を完売させた。チャートTOP10の独占や広告賞の受賞も伝えられている。",
      "date": "2026-12-04",
@@ -537,6 +486,16 @@
      "image": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120409154151747_1.jpg",
      "image_via": "og:image",
      "url": "https://www.starnewskorea.com/en/broadcast-show/2026/12/04/2026120409154151747",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "ILLITからStray Kids、RIIZEまで出演決定！「2026 FNS歌謡祭」12月2日・9日に放送…豪華36組を一挙発表",
+     "highlight": "",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261103-00000100-kstylens-000-3-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/414e6266798ba0e9d5e4721f3f327b0a6c200d12",
      "weight": "normal"
     }
    ],
@@ -770,41 +729,15 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 16,
-     "source": "電撃ホビーウェブ on MSN",
-     "title": "ねんどろいどフェイスメーカーで「劇場版『チェンソーマン レゼ篇』天使の悪魔」とのコラボが開催！限定表情パーツを販売中!!",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%81%AD%E3%82%93%E3%81%A9%E3%82%8D%E3%81%84%E3%81%A9%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A7-%E5%8A%87%E5%A0%B4%E7%89%88-%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%9E%E3%83%B3-%E3%83%AC%E3%82%BC%E7%AF%87-%E5%A4%A9%E4%BD%BF%E3%81%AE%E6%82%AA%E9%AD%94-%E3%81%A8%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%8C%E9%96%8B%E5%82%AC-%E9%99%90%E5%AE%9A%E8%A1%A8%E6%83%85%E3%83%91%E3%83%BC%E3%83%84%E3%82%92%E8%B2%A9%E5%A3%B2%E4%B8%AD/ar-AA2iRi5b"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 17,
-     "source": "ナタリー",
-     "title": "「チェンソーマン レゼ篇」生演奏上映イベント、デンジやレゼのグッズイラスト公開",
-     "url": "https://natalie.mu/comic/news/701253"
-    }
-   ],
    "section": "影视",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-04",
-     "headline": "【写真・画像 1/7枚】「チェンソーマン レゼ篇」のシネマライブ「劇場版『チェンソーマン レゼ篇』-CINEMA LIVE 2027-」のレゼのキャラクターイラスト（C）2025 MAPPA／チェンソーマンプロジェクト （C）藤本タツキ／ミックスグリーン",
-     "highlight": "",
-     "image": "https://cinema.ne.jp/wp-content/uploads/2026/12/chainsaw-reze-cinema-live-characters.png",
-     "image_via": "同一件事的别家报道 cinema.ne.jp",
-     "url": "https://mantan-web.jp/article/20261204dog00m200074000a/photopage/001.html",
-     "weight": "hero"
-    },
     {
      "blurb": "劇場版「チェンソーマン レゼ篇」主題歌「IRIS OUT」がビルボードジャパン年間Hot 100で1位、ソロ最速で5億回再生を突破。",
      "date": "2026-12-04",
      "headline": "米津玄師「IRIS OUT」が年間１位 ソロ最速５億回突破 ビルボード年間ソングチャート",
      "highlight": "年間１位",
-     "image": "https://www.nikkansports.com/entertainment/news/img/202612030002064-w500_0.jpg",
-     "image_via": "og:image",
+     "image": "https://e.usen.com/image/a238255df5d6679c8c325d5e80732b09df39a0ff.jpg",
+     "image_via": "AI 挑选",
      "url": "https://www.nikkansports.com/entertainment/news/202612030002064.html",
      "weight": "lead"
     },
@@ -836,6 +769,16 @@
      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/4accd841-4350-434c-8692-f15a04f6820d.jpeg?w=1600&h=900&fit=crop",
      "image_via": "og:image",
      "url": "https://www.cbr.com/chainsaw-man-assassins-arc-update-jump-festa-2027/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "劇場版『チェンソーマン レゼ篇』シネマライブ、デンジら5人の全身イラストとグッズ5商品を公開",
+     "highlight": "",
+     "image": "https://cinema.ne.jp/wp-content/uploads/2026/12/chainsaw-reze-cinema-live-characters.png",
+     "image_via": "og:image",
+     "url": "https://cinema.ne.jp/article/detail/95983",
      "weight": "normal"
     }
    ],
@@ -1001,36 +944,6 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 22,
-     "source": "新浪网",
-     "title": "流水的冠军，铁打的周杰伦！这些亚军单曲，首首都是天花板",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LcXp3Q1VYb1dFcWUxMVAwR3VJdng2NUpPek9ORmRYX0RHTFh2TFBjY2c0TEtWNFpRZ1E0Qng4YWdXN1hJV3huajQ5b19XTmFoR3NiUFhGWHliTXlIV1o2WFFmVzNQZ3puOTBrODN4Z2xRN3M?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 23,
-     "source": "JUKSY 街星",
-     "title": "Spotify 2026 台灣年度排行榜出爐！盧廣仲〈太陽與地球〉奪冠，周杰倫再登台灣歌手榜首！",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QeGVsd2t1US1UYXNyM2l3c3NqckNEdE82NENoVGNURlBMNmdRZDlRR2M0TU9UMmFtWV9aNVZaLUZMT1c1NHd4X1NORVA?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 24,
-     "source": "新浪网",
-     "title": "郑钦文绝境翻盘6连胜！周杰伦发文祝贺，对手砸自己头部发泄 美网",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KMW01TVpUZGhzck5BMm9KWC1uc2F5NU9mOXg1RGtMbEhWWnhJcXI3VHR2ZU9ELVhBd1g4NFRpc0Z0Tm1ld2tNaGo1dkhVcU9wN1doTlFNSDNCU0k3aFRtZEpYYjNGNW9JTUZFTlpWSGoxclU?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 25,
-     "source": "新浪网",
-     "title": "佛山广州12月演唱会怎么选？周深周杰伦林峯扎堆开唱，3个维度说清+FAQ",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LZ1BFNHdZQ3FZQVR4MUhFcEFuZjJMSGNJOGExR1BEMnNhM3Qtc0NxQmNpWUVrRy03UVpoa3BDb2hNbTNZUURFcVA1TnNXNVMtc0UtRDU4bkY2THltOFJnYkxrYmItb1hueDVWejdibzltQQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1038,8 +951,8 @@
      "date": "2026-12-03",
      "headline": "Spotify 2026台灣年度榜單回顧！周杰倫8度蟬聯冠軍歌手、BTS《ARIRANG》奪專輯冠軍",
      "highlight": "周杰倫8度蟬聯冠軍歌手",
-     "image": "https://bellawebsite.s3.ap-northeast-1.amazonaws.com/ogimage/6b64fc32-ef4b-11f1-81df-06fff9aea6d3.webp",
-     "image_via": "og:image",
+     "image": "https://media.nownews.com/nn_media/thumbnail/2026/03/1774331992218-0d0797c4287b483692894e0f2df52899-1200x804.webp?unShow=false",
+     "image_via": "AI 挑选",
      "url": "https://www.bella.tw/articles/music/61489/spotify-2026-top-artists-and-songs-in-taiwan",
      "weight": "lead"
     },
