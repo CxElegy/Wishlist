@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-04T08:27:15+00:00",
+ "changed": false,
+ "checked": "2026-12-04T09:19:01+00:00",
  "fired": {
-  "at": "2026-12-04T07:35:35+00:00",
+  "at": "2026-12-04T09:19:01+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -91,19 +91,19 @@
    "edit": 15
   },
   "2026-12-04": {
-   "edit": 10
+   "edit": 11
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-04T07:35:35+00:00",
+    "at": "2026-12-04T09:19:01+00:00",
     "attempts": 1,
     "day": "2026-12-04",
-    "prog": 467,
-    "resp": "cse_01W4x6f63unqyJHeqAgesjZs",
-    "sig": "826995e30720"
+    "prog": 609,
+    "resp": "",
+    "sig": "bbdb38cd7b40"
    },
    "items": [
     "dota2",
