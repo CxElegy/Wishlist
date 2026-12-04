@@ -1,10 +1,10 @@
 {
- "admin": "005a757debc3",
- "admin-ai": "e2b3e24031f4",
+ "admin": "d0bcfff84bec",
+ "admin-ai": "46dc3097a85a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "bbea2af3"
+   "fe602dae"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "6e9cce245526",
+ "admin-emblem": "f40776020813",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "af3d7f74"
+   "ade727e7"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "4c132558b7e6",
+ "admin-now": "6bef58ab593a",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "55586f49"
+   "54507176"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "a57a9c0d"
   ]
  },
- "admin-system": "35800e85b629",
+ "admin-system": "80b04d6d78a7",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "d483079b"
+   "d2f42dbe"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "e5cdfd6f"
+   "b1bb9058"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "58043e72"
   ]
  },
- "index": "28f7cc8cf9ac",
+ "index": "706682ca50b5",
  "index_marks": {
   "front": [
    "トップ",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "d75bae30"
+   "3a6c2518"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "7af827aa"
   ]
  },
- "updated": "12.04 10:30",
+ "updated": "12.04 10:41",
  "wishlist": "5a7d810cad70"
 }
