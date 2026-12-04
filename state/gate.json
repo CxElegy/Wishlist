@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-04T21:18:00+00:00",
+ "changed": true,
+ "checked": "2026-12-04T22:18:06+00:00",
  "fired": {
   "at": "2026-12-04T19:40:49+00:00",
   "results": {
@@ -115,13 +115,13 @@
     "Vaundy",
     "dota2",
     "gelato pique",
+    "lib:Ado",
     "lib:NBA",
     "lib:Nintendo Switch 2",
     "lib:ガンプラ",
     "lib:キャンプ",
     "lib:コーヒー",
     "lib:ユニクロ",
-    "lib:ラーメン",
     "lib:無印良品",
     "チェーンソーマン",
     "周杰伦",
@@ -138,7 +138,7 @@
    "prog": 148,
    "prog_day": "2026-12-05",
    "ripe": [],
-   "sig": "a065199c0924",
+   "sig": "44432d42f87d",
    "token_cap": 1000000,
    "tokens_today": 236373,
    "why": "整理待ちの記事 109 件（19 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
