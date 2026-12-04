@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T13:29:39+00:00",
+ "checked": "2026-12-04T14:18:08+00:00",
  "fired": {
   "at": "2026-12-04T12:39:49+00:00",
   "results": {
@@ -110,8 +110,14 @@
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:観葉植物"
+    "lib:SPY×FAMILY",
+    "lib:サッカー日本代表",
+    "lib:モンスターハンターワイルズ",
+    "lib:呪術廻戦",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:観葉植物",
+    "lib:鬼滅の刃"
    ],
    "last_batch": "2026-12-04T13:11:24+00:00",
    "last_error": {
@@ -121,11 +127,13 @@
    "need": true,
    "prog": 911,
    "prog_day": "2026-12-04",
-   "ripe": [],
-   "sig": "35781582df04",
+   "ripe": [
+    "FROM"
+   ],
+   "sig": "a2a71185c767",
    "token_cap": 1000000,
    "tokens_today": 905499,
-   "why": "整理待ちの記事 19 件（6 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
