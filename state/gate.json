@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-04T05:33:21+00:00",
+ "checked": "2026-12-04T05:41:34+00:00",
  "fired": {
-  "at": "2026-12-04T04:35:59+00:00",
+  "at": "2026-12-04T05:41:34+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -91,28 +91,24 @@
    "edit": 15
   },
   "2026-12-04": {
-   "edit": 8
+   "edit": 9
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-04T04:35:59+00:00",
+    "at": "2026-12-04T05:41:34+00:00",
     "attempts": 1,
     "day": "2026-12-04",
-    "prog": 313,
-    "resp": "cse_01W4x6f7gmNEXmW4U4dwVavB",
-    "sig": "ad76e5504e9d"
+    "prog": 436,
+    "resp": "",
+    "sig": "e689cbd2ca35"
    },
    "items": [
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
-    "gelato pique",
     "lib:BTS",
     "lib:King Gnu",
     "lib:Mrs. GREEN APPLE",
@@ -124,41 +120,35 @@
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-04T05:15:16+00:00",
+   "last_batch": "2026-12-04T05:37:53+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 393,
+   "prog": 436,
    "prog_day": "2026-12-04",
    "ripe": [
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
-    "dota2",
-    "gelato pique",
     "ぐでたま",
     "チェーンソーマン",
-    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "sig": "859f5aa9a625",
+   "sig": "e689cbd2ca35",
    "token_cap": 1000000,
-   "tokens_today": 497005,
-   "why": "整理待ちの記事 164 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 509862,
+   "why": "整理待ちの記事 121 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -419,11 +409,11 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 19,
-   "cr": 9607937,
-   "cw": 455840,
-   "in": 269,
-   "out": 40896,
+   "batches": 22,
+   "cr": 10531197,
+   "cw": 465374,
+   "in": 288,
+   "out": 44200,
    "runs": 9
   }
  }
