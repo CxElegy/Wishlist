@@ -1407,6 +1407,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cbgccdn.thecover.cn/newscontent-43c340c1-049d-49cd-b43b-91012bd3e3fe-1796368802912.png": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.4th.kr/news/thumbnail/202612/2123423_226670_056_v150.jpg": {
   "w": 300,
   "h": 225,
@@ -1528,12 +1534,6 @@
   "v": 3
  },
  "https://cdn.gamemeca.com/gmdata/0001/784/777/gm964061_pjh261203-1.webp": {
-  "w": 1200,
-  "h": 670,
-  "target": 1280,
-  "v": 3
- },
- "https://cdn.gamemeca.com/gmdata/0001/784/841/gm383105_thumb____.webp": {
   "w": 1200,
   "h": 670,
   "target": 1280,
@@ -7744,12 +7744,6 @@
  "https://www.bing.com/th?id=ONUT.Kc0tvDx9sTX90UehsSIjUg&pid=News&w=500": {
   "w": 500,
   "h": 374,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.Lgu6Bl5XFDNPvqWVy99CXw&pid=News&w=650": {
-  "w": 466,
-  "h": 700,
   "target": 720,
   "v": 3
  },
