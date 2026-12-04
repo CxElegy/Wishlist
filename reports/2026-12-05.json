@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "0e872aec10e7",
+ "edit_sig": "8f393187ea9e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -92,24 +92,24 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "スクウェア・エニックスはFFXIV新拡張のベンチマークソフトを12月7日17時に公開、トレーラーも公開した。",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "GAME Watch",
-     "title": "「FFXIV：白銀のワンダラー」ベンチマークソフトは12月7日17時。新アクションや装備が盛りだくさんのトレーラーも公開",
-     "url": "https://game.watch.impress.co.jp/docs/news/2162210.html"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 2,
-     "source": "GamesRadar+",
-     "title": "Final Fantasy 14 Evercold benchmark arrives in 3 days, giving us our first taste of the MMO's new character creation tools",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTGpXd3V0QWdnSlpZRGFlZ0VXSGU0NlBVSDBPS291Y3BIcGY1VGFmQ1lIaGtmTlh0UDZRQ2lxblVkdnEtQ1FnSEN4UkpnLUdES0twZmhQblFfUmsyVE53R3laV0tIaVoyTXdTZVRyTy1id1B2Y1JnVUw1REJMQ2dFNkR3MXpqWkEzT1p0bnowVlN4ay1BNWxsZTRYMG80cjlpNEVZMjlpVUdUZUlNMU5BR1lrWVJjdmJ1N1poLWt2dGdvUWVNbDNtcUY5X1BGU19TNHQ5eTREdmF0ZXFYajBXakg2V0RKVlpRazBpNjZBdDhfNXVvS0JKemhYR3Q?oc=5"
+     "event": {
+      "date": "2026-12-07",
+      "label": "ベンチマーク公開",
+      "time": "17:00"
+     },
+     "headline": "「FFXIV：白銀のワンダラー」ベンチマークソフトは12月7日17時。新アクションや装備が盛りだくさんのトレーラーも公開",
+     "highlight": "12月7日17時",
+     "image": "https://game.watch.impress.co.jp/img/gmw/list/2162/210/01.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://game.watch.impress.co.jp/docs/news/2162210.html",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -222,31 +222,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "The HBO series reveals three major changes from the books and movies that some fans may not like.",
+     "date": "2026-12-03",
+     "headline": "Harry Potter TV Show Reveals 3 Major Changes From Books & Movies Fans May Not Like",
+     "highlight": "3 Major Changes",
+     "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/HBO-Potter.jpg?resize=1200,630",
+     "image_via": "AI 挑选",
+     "url": "https://www.superherohype.com/tv/711839-harry-potter-tv-show-book-major-changes-revealed",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-03",
+     "headline": "Is Emma Watson in the HBO Harry Potter TV Series? Here’s What We Know",
+     "highlight": "",
+     "image": "https://gdm-universal-media.b-cdn.net/epicstream/01cca8f1-emma-watson-harry-potter-hermione.webp?width=1600&height=840",
+     "image_via": "og:image",
+     "url": "https://epicstream.com/article/is-emma-watson-in-hbos-harry-potter-tv-series",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "ScreenRant",
-     "title": "HBO’s Harry Potter Series Officially Makes Major Historical Wizard Disaster Canon 25 Years Later",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTNUN0JQWDF4dzBlRlFmWkM1UWd1cGx4N0w0RlpBd09aaTFMU1dyOVZfOW1tRWgxLTA1aHZ2am1GM1Y3cUJLZnU0UFJtOUJVakhOSHNZNF9MLTVWdnRBN3AtcjQ4TEkyVXhoWDFsNWdpUjlUZzhVNW05ZU1DQkVkRXRXLUdJSDJ2YnJ1TFpn?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 2,
-     "source": "Epicstream",
-     "title": "Is Emma Watson in the HBO Harry Potter TV Series? Here’s What We Know",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGREMFQ5bEljcDJybmFudGs5cVI5MTNDWjVJTVd4SEpXRV9ORjByeXN5ajZZcFJtdDNFUk9oSkdvMUE5NDVmSTkwOXZGdDFsVG94Zmd1S3hkUVN2X1BHVU1SY3Rrc21jNG9ZRGxIRXI3YlRVMUpGc0VYc3kwWFM1VVl3?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 3,
-     "source": "SuperHeroHype",
-     "title": "Harry Potter TV Show Reveals 3 Major Changes From Books & Movies Fans May Not Like",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdl95RXh4NFM5b2Q0NkZqbXB0R2FiUWJyNHNiS0pCZXVmQWpDSnFENE9ldmF1WjFVeTlHY1dnUXpTZ001SzctZlFVZlJwSzl3cWd3RVBiRHkwcUlaamE2bkl1dWdyUWZUdkNCYnpwel9nVGI4TFpYbFBHeFpfdFdZcmZSZ0VtQmlfMnZZVGRvT2tYUdIBlwFBVV95cUxNS1lVZVozWGVZa1dxaXpxNXRmNlFaUzQ5S2ZLMHBMWUwxaU1ydlFZZkZsdldidXBoYzgtV2xZM0R3WUsteWpFM1FTZTNiX0FabnlId0czM0ZCVG56WHAxMHUtRldsU0VrSm9qN2s3c3NwOEhqLXU1RUFfMkRrZW9xb3V5WndiUlZ1TUVXcXNVSnlqaWxldHYw?oc=5"
+     "headline": "HBO’s Harry Potter Series Officially Makes Major Historical Wizard Disaster Canon 25 Years Later",
+     "highlight": "",
+     "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/professor-dumbledore-checking-something-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://screenrant.com/harry-potter-hbo-wizarding-world-disaster-canon-soap-blizzard/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -541,17 +549,21 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "映画は興収45億円を突破し、Vaundyの「しわあわせ」を使った予告映像が公開された。",
      "date": "2026-12-04",
-     "n": 1,
+     "headline": "川口春奈主演「ママがもうこの世界にいなくても」興収45億円突破＆Vaundy「しわあわせ」に乗せた予告映像公開",
+     "highlight": "Vaundy「しわあわせ」",
+     "image": "https://vaundy.jp/og_image.png",
+     "image_via": "作品封面",
      "source": "ニコニコニュース",
-     "title": "川口春奈主演「ママがもうこの世界にいなくても」興収45億円突破＆Vaundy「しわあわせ」に乗せた予告映像公開",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yR1hFUDFGUWhvODhYVTZrckVaaDhuXzJmZ3d0SzZDSUgyTDFvbjVqNGxBTTMtWEFLeGJLcHlMNmJsVkJCRWo2SE5KMDlfRFl6U2N3aVM1SDlUZGxKSEptdTUyeExhR0h2YVBkbmpEQmcyVlk?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=nicovideo.jp&sz=128",
+     "url": "https://news.nicovideo.jp/watch/nw20087318?news_ref=search_search",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -607,31 +619,41 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "12月2日，《绝区零》3.4版本正式更新，当天冲上iOS畅销榜TOP1，《云·绝区零》也来到第3名。",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "Polygon",
-     "title": "Zenless Zone Zero fans get a first look at what’s coming in a future update",
-     "url": "https://www.polygon.com/zenless-zone-zero-new-agents-reveal/"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 2,
+     "headline": "绝区零×星穹铁道联动：卡芙卡知更鸟助阵登顶畅销榜",
+     "highlight": "登顶畅销榜",
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
+     "image_via": "作品封面",
      "source": "搜狐",
-     "title": "绝区零×星穹铁道联动：卡芙卡知更鸟助阵登顶畅销榜",
-     "url": "https://www.sohu.com/a/1110224331_122348420"
+     "source_icon": "https://statics.itc.cn/web/static/images/pic/sohu-logo/logo-144.png",
+     "url": "https://www.sohu.com/a/1110224331_122348420",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 3,
-     "source": "DoNews",
-     "title": "米哈游上线《绝区零》咔嚓留影mini相机盲盒",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CbEdVSUhmOWZ6UGRyUUZpVzRXUkdzQlROSTBNYms3SU1ZXzQtLWlrUXBLNWpEcmllN1g5MnBaWVN1MHJnTWtIZzBtbGZnYmh2aFVqd1hCWHo5QkZBMWc?oc=5"
+     "headline": "Zenless Zone Zero fans get a first look at what’s coming in a future update",
+     "highlight": "",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/zenless-zone-zero-hsr-robin-collab.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://www.polygon.com/zenless-zone-zero-new-agents-reveal/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "米哈游上线《绝区零》咔嚓留影mini相机盲盒",
+     "highlight": "",
+     "image": "https://www.donews.com/static/v2/images/code.png",
+     "image_via": "正文图（4 枚から）",
+     "url": "https://www.donews.com/news/detail/8/6791205.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",

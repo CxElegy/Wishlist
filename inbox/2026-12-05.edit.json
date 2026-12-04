@@ -205,6 +205,98 @@
   "三星手机": 16,
   "GTA 6": 15,
   "A2O LITE": 13,
-  "周杰伦": 4
- }
+  "周杰伦": 4,
+  "哈利波特剧集": 3,
+  "绝区零": 3,
+  "MMORPG 新作": 2,
+  "Vaundy": 1
+ },
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter TV Show Reveals 3 Major Changes From Books & Movies Fans May Not Like",
+   "highlight": "3 Major Changes",
+   "blurb": "The HBO series reveals three major changes from the books and movies that some fans may not like.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/HBO-Potter.jpg?resize=1200,630"
+  },
+  {
+   "headline": "Is Emma Watson in the HBO Harry Potter TV Series? Here’s What We Know",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "HBO’s Harry Potter Series Officially Makes Major Historical Wizard Disaster Canon 25 Years Later",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "绝区零×星穹铁道联动：卡芙卡知更鸟助阵登顶畅销榜",
+   "highlight": "登顶畅销榜",
+   "blurb": "12月2日，《绝区零》3.4版本正式更新，当天冲上iOS畅销榜TOP1，《云·绝区零》也来到第3名。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero fans get a first look at what’s coming in a future update",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "米哈游上线《绝区零》咔嚓留影mini相机盲盒",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "「FFXIV：白銀のワンダラー」ベンチマークソフトは12月7日17時。新アクションや装備が盛りだくさんのトレーラーも公開",
+   "highlight": "12月7日17時",
+   "blurb": "スクウェア・エニックスはFFXIV新拡張のベンチマークソフトを12月7日17時に公開、トレーラーも公開した。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "event": {
+    "date": "2026-12-07",
+    "label": "ベンチマーク公開",
+    "time": "17:00"
+   },
+   "image": "https://game.watch.impress.co.jp/img/gmw/list/2162/210/01.jpg"
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "川口春奈主演「ママがもうこの世界にいなくても」興収45億円突破＆Vaundy「しわあわせ」に乗せた予告映像公開",
+   "highlight": "Vaundy「しわあわせ」",
+   "blurb": "映画は興収45億円を突破し、Vaundyの「しわあわせ」を使った予告映像が公開された。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
