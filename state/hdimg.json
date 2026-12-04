@@ -1791,13 +1791,6 @@
   "k": null,
   "p": null
  },
- "https://cdn.s-journal.co.kr/news/photo/202612/45992_57331_1532.jpg": {
-  "w": 600,
-  "h": 422,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.392
- },
  "https://cdn.slist.kr/news/thumbnail/202612/787197_1201356_632_v150.jpg": {
   "target": 720,
   "v": 3,
@@ -3018,6 +3011,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iCHsr.img": {
   "w": 650,
   "h": 854,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iJMKR.img": {
+  "w": 960,
+  "h": 540,
   "target": 720,
   "v": 3
  },
@@ -5718,6 +5717,56 @@
   "k": null,
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000059-isd-000-1-view.jpg?exp=10800": {
+  "w": 800,
+  "h": 450,
+  "target": 720,
+  "v": 3,
+  "local": "pics/3f468958b130af62.webp",
+  "out": [
+   800,
+   450
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    5,
+    9,
+    16,
+    19,
+    10,
+    7,
+    12,
+    9,
+    6,
+    3,
+    2
+   ],
+   [
+    3,
+    4,
+    6,
+    7,
+    9,
+    15,
+    7,
+    19,
+    11,
+    6,
+    6,
+    7
+   ]
+  ],
+  "c": "#afaba8",
+  "k": [
+   0.01,
+   0.019,
+   0.825,
+   0.48
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -7423,12 +7472,6 @@
    0.794,
    0.874
   ]
- },
- "https://www.bing.com/th?id=ONUT.7ytinIicIZaJZBEoUQnH9g&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.889u-8VWT14BKF74jIsDhw&pid=News&w=1200": {
   "w": 700,
