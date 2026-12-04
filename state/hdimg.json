@@ -3415,6 +3415,12 @@
   "v": 3,
   "blur": 0.414
  },
+ "https://img.topics.smt.news.goo.ne.jp/picture/netkeizai/m_netkeizai-20767.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-164953.jpg": {
   "w": 640,
   "h": 480,
@@ -6078,7 +6084,7 @@
  "https://portal.auone.jp/media/thumbnails/2026/12/04/58760_w1200.webp": {
   "w": 1200,
   "h": 675,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/112568/38/112568-38-3990eb825c77712348e4c903f654eaac-1920x1005.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {

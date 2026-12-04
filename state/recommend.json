@@ -6,7 +6,6 @@
  },
  "images": {
   "http://www.popcornnews.net/news/articleView.html?idxno=142009": "https://cdn.popcornnews.net/news/thumbnail/202611/142009_168975_3526_v150.jpg",
-  "https://article.auone.jp/4b035f07-a943-49cd-876d-abc64f9e7639": "https://portal.auone.jp/media/thumbnails/2026/12/04/58760_w1200.webp",
   "https://bamsmackpow.com/first-spider-man-beyond-spider-verse-trailer-release-date-confirmed": "https://images2.minutemediacdn.com/image/upload/c_crop,x_146,y_0,w_623,h_350/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/308/01m8s0r8dpfg9kja0eyr.jpg",
   "https://biz.chosun.com/en/en-photo-ent/2026/12/01/XMVNVRPNIJDFXA54L7AHVBQWSQ/": "https://www.bing.com/th?id=ONUT._gRKuBkpvjUOpuqJvDBkcA&pid=News&w=572",
   "https://chan-bike.com/sale-items-for-dogs-and-cats-found-on-amazon-primesail": "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png",
@@ -46,6 +45,7 @@
   "https://t.co/b2J8rqMXUf": "https://i.ytimg.com/vi/1br3yRqroRc/maxresdefault.jpg",
   "https://t.co/bU5jY9jhSs": "https://pbs.twimg.com/media/HYnr3-MbwAAFeOu?format=webp&name=large",
   "https://topics.smt.docomo.ne.jp/amp/article/cocotte/trend/cocotte-656182": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-656182.jpg",
+  "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20767": "https://img.topics.smt.news.goo.ne.jp/picture/netkeizai/m_netkeizai-20767.jpg",
   "https://trilltrill.jp/articles/5231350": "https://media.trilltrill.jp/articles/5231350/featured-image.f2b10765c1ff53f21173fa1dd4413c4a?w=1200",
   "https://trilltrill.jp/articles/5234038": "https://media.trilltrill.jp/articles/5234038/featured-image.d234812061ac740a2fe0899c3934488c?w=1200",
   "https://tvobsessive.com/2026/12/03/from-s1e1-recap-long-days-journey-into-night-circles-of-hell/": "https://tvobsessive.com/wp-content/uploads/2026/12/from-s1e1-m.jpg",
@@ -997,35 +997,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-04",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/04/58760_w1200.webp",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "au Webポータル",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "飼い主も猫も沼る！ユニークで有能な「猫グッズ」3選",
-   "url": "https://article.auone.jp/4b035f07-a943-49cd-876d-abc64f9e7639",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-04",
    "hits": [
@@ -1056,6 +1027,35 @@
     "galaxy"
    ],
    "work": "三星手机"
+  },
+  {
+   "batch": 1,
+   "because": "猫用品",
+   "date": "2026-12-03",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/netkeizai/m_netkeizai-20767.jpg",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "ｄメニューニュース",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "犬猫生活、山王動物病院を事業承継 グループ3拠点目、中部初進出",
+   "url": "https://topics.smt.docomo.ne.jp/amp/article/netkeizai/business/netkeizai-20767",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 2,
@@ -1956,11 +1956,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1968,11 +1968,11 @@
    8
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [

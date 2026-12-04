@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "68328321e536",
+ "edit_sig": "3ea1e89e73ce",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -490,22 +490,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 7,
-     "source": "au Webポータル",
-     "title": "飼い主も猫も沼る！ユニークで有能な「猫グッズ」3選",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NcHhUVTk3cXNqRzVqbVF5ekdDeF9iZkZLTHlTNkllZjVBa1hjZXpBNDBQdnBkMjcyMUVQV3JDeWluX2d2eFFINm5iZjBSZ2tLOHZ2ZGJUc3hyTTE1WUZ6OExaSkZpNVNuaTBkREFB?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 8,
-     "source": "時事ドットコム",
-     "title": "シリーズ累計販売数1万個突破、高さを変えられるペット用食器台もセール対象に。楽天スーパーSALEで使える先着クーポンは店内 ...",
-     "url": "https://www.jiji.com/jc/article?k=000001278.000079792&g=prt"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -537,6 +521,16 @@
      "source": "PChome Online新聞",
      "source_icon": "https://www.google.com/s2/favicons?domain=news.pchome.com.tw&sz=128",
      "url": "https://news.pchome.com.tw/living/meganews/20261204/index-79634564298489335009.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "飼い主も猫も沼る！ユニークで有能な「猫グッズ」3選",
+     "highlight": "",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/12/04/58760_w1200.webp",
+     "image_via": "og:image",
+     "url": "https://article.auone.jp/4b035f07-a943-49cd-876d-abc64f9e7639",
      "weight": "normal"
     }
    ],
