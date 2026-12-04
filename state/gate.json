@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-04T14:22:30+00:00",
+ "changed": true,
+ "checked": "2026-12-04T15:18:28+00:00",
  "fired": {
   "at": "2026-12-04T14:22:30+00:00",
   "results": {
@@ -106,34 +106,27 @@
     "sig": "a2a71185c767"
    },
    "items": [
-    "FROM",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:SPY×FAMILY",
-    "lib:サッカー日本代表",
-    "lib:モンスターハンターワイルズ",
-    "lib:呪術廻戦",
+    "lib:F1",
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
     "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:観葉植物",
-    "lib:鬼滅の刃"
+    "lib:観葉植物"
    ],
-   "last_batch": "2026-12-04T13:11:24+00:00",
+   "last_batch": "2026-12-04T14:30:55+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 911,
+   "prog": 826,
    "prog_day": "2026-12-04",
-   "ripe": [
-    "FROM"
-   ],
-   "sig": "a2a71185c767",
+   "ripe": [],
+   "sig": "9435820dc5ba",
    "token_cap": 1000000,
-   "tokens_today": 905499,
-   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 954895,
+   "why": "整理待ちの記事 42 件（7 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -394,12 +387,12 @@
    "runs": 15
   },
   "2026-12-04": {
-   "batches": 40,
-   "cr": 21669197,
-   "cw": 819683,
-   "in": 564,
-   "out": 85252,
-   "runs": 15
+   "batches": 41,
+   "cr": 22026366,
+   "cw": 867564,
+   "in": 576,
+   "out": 86755,
+   "runs": 16
   }
  }
 }
