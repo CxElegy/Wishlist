@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "edit_sig": "4c0ae162d1ab",
+ "edit_sig": "48c7bb8802af",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -710,22 +710,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 6,
-     "source": "玩具人 TOY PEOPLE",
-     "title": "Lucasfilm Shake-Up: Kathleen Kennedy Steps Down, \"The Mandalorian\" Creator Dave Filoni and Lynwen Brennan Named Successors",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LWmx0cUtuLVdybDB2LXhoWXJwT251VDdSVmpMVmd1WDJlSURmNl9jM1NmYWpuTXYwcVpfNkg0S1E2WGJ4R0tVTlhhYjd1QkJo?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 7,
-     "source": "Looper",
-     "title": "Why Valin Hess From The Mandalorian Looks So Familiar",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3dHeHJXN3dpS2hiNnVjYzl5T1lXb1MtVWxHMHlUNVlaSE45MlRndC1HZmx2RWVkbndfdjkyZEd1YVZpRkRMZEFQZVR0MGVwb0dKWk5xZnhUUWJ4SXdRVWo2djd4TUZoNkE4YjlsSnVrNklmWUhra1UzMERucVhLX0NvbVYtdlZqcmJXZQ?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -746,6 +730,26 @@
      "image": "https://images.production.immediate.co.uk/volatile/sites/3/2026/10/behemoth-pedro-pascal-will-arnett-288bf50.jpg?resize=1200%2C630",
      "image_via": "og:image",
      "url": "https://www.radiotimes.com/movies/pedro-pascal-mandalorian-behemoth-connection-exclusive-newsupdate/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Lucasfilm Shake-Up: Kathleen Kennedy Steps Down, \"The Mandalorian\" Creator Dave Filoni and Lynwen Brennan Named Successors",
+     "highlight": "",
+     "image": "https://img.toy-people.com/member/176853084874.jpg",
+     "image_via": "og:image",
+     "url": "https://www.toy-people.com/en/?p=106821",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Why Valin Hess From The Mandalorian Looks So Familiar",
+     "highlight": "",
+     "image": "https://www.looper.com/img/gallery/why-valin-hess-from-the-mandalorian-looks-so-familiar/l-intro-1796135058.jpg",
+     "image_via": "og:image",
+     "url": "https://www.looper.com/294250/why-valin-hess-from-the-mandalorian-looks-so-familiar/",
      "weight": "normal"
     }
    ],
