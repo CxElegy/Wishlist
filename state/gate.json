@@ -1,10 +1,10 @@
 {
- "changed": false,
- "checked": "2026-12-04T18:18:05+00:00",
+ "changed": true,
+ "checked": "2026-12-04T18:30:53+00:00",
  "fired": {
-  "at": "2026-12-04T15:35:35+00:00",
+  "at": "2026-12-04T18:30:53+00:00",
   "results": {
-   "edit": "Claude を起こした（2 回目：前は動かなかった）",
+   "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
   }
  },
@@ -92,21 +92,44 @@
   },
   "2026-12-04": {
    "edit": 16
+  },
+  "2026-12-05": {
+   "edit": 1
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-04T15:35:35+00:00",
-    "attempts": 2,
-    "day": "2026-12-04",
-    "prog": 826,
-    "resp": "cse_01W4x6f92tMupj6XrR95PFau",
-    "sig": "faccbdd56ba4"
+    "at": "2026-12-04T18:30:53+00:00",
+    "attempts": 1,
+    "day": "2026-12-05",
+    "prog": 10,
+    "resp": "",
+    "sig": "42ac13c39c1a"
    },
    "items": [
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ"
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "The Mandalorian",
+    "Vaundy",
+    "gelato pique",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "日本顶级网球赛事",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-04T15:58:14+00:00",
    "last_error": {
@@ -116,35 +139,45 @@
    "need": true,
    "prog": 10,
    "prog_day": "2026-12-05",
-   "ripe": [],
-   "sig": "b57ca912d947",
-   "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 12 件（1 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
+   "ripe": [
     "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "FROM",
     "GTA 6",
-    "The Mandalorian",
+    "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
+    "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "sig": "42ac13c39c1a",
+   "token_cap": 1000000,
+   "tokens_today": 0,
+   "why": "整理待ちの記事 111 件（21 版面・AI 編集まで版面に載らない）"
+  },
+  "emblem": {
+   "claude": false,
+   "items": [
+    "BLEACH Mirrors High",
+    "チェーンソーマン",
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "FROM",
+    "GTA 6",
+    "あつ森",
+    "The Mandalorian",
+    "Astrae Oratio",
+    "绝区零",
+    "Vaundy",
+    "周杰伦",
+    "A2O LITE",
+    "ぐでたま"
+   ],
+   "need": true,
+   "sig": "5299e44ea2e3",
+   "waiting": [],
+   "why": "足りない 15 版面（Actions で Python が埋める）"
   },
   "photos": {
    "claude": true,
