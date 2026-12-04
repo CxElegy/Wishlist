@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-04T01:19:59+00:00",
+ "checked": "2026-12-04T01:42:17+00:00",
  "fired": {
   "at": "2026-12-04T01:19:59+00:00",
   "results": {
@@ -118,6 +118,7 @@
     "lib:呪術廻戦",
     "lib:大相撲",
     "lib:大谷翔平",
+    "lib:羽生善治",
     "lib:鬼滅の刃",
     "ぐでたま",
     "三星手机",
@@ -144,35 +145,34 @@
     "周杰伦",
     "漫威电影"
    ],
-   "sig": "c781668844ed",
+   "sig": "601f9fd3835c",
    "token_cap": 1000000,
    "tokens_today": 276982,
-   "why": "整理待ちの記事 163 件（21 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 175 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
     "The Mandalorian",
-    "绝区零",
-    "ぐでたま",
-    "周杰伦",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "e4b426d0ec08",
-   "waiting": [
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
     "Vaundy",
+    "dota2",
     "あつ森",
-    "チェーンソーマン"
+    "ぐでたま",
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 10 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
