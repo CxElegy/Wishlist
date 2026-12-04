@@ -350,57 +350,6 @@
    1.0
   ]
  },
- "http://wx1.sinaimg.cn/middle/008u3Tttly1ijls4y1axnj31jk111auo.jpg": {
-  "w": 2000,
-  "h": 1333,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/821ce8a74c833a29.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    1,
-    2,
-    3,
-    5,
-    11,
-    9,
-    19,
-    10,
-    7,
-    13,
-    10,
-    10
-   ],
-   [
-    3,
-    4,
-    6,
-    8,
-    8,
-    6,
-    11,
-    14,
-    12,
-    6,
-    7,
-    14
-   ]
-  ],
-  "c": "#63645d",
-  "k": null,
-  "p": [
-   0.251,
-   0.011,
-   0.641,
-   0.743
-  ]
- },
  "http://wx1.sinaimg.cn/middle/647c8fably1ijcqne1kxkj21480yg7je.jpg": {
   "target": 720,
   "v": 3,
@@ -1149,12 +1098,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.moguravr.com/uploads/2026/12/2b2b03c089a854f225a25a699bf99ca6-kix.uun16e5p2108.webp": {
-  "w": 955,
-  "h": 1350,
-  "target": 720,
-  "v": 3
- },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1184,13 +1127,6 @@
   "h": 439,
   "target": 720,
   "v": 3
- },
- "https://attach.setn.com/newsimages/2014/03/21/57392-PH.jpg": {
-  "w": 650,
-  "h": 432,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.418
  },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
@@ -1265,6 +1201,12 @@
   "w": 650,
   "h": 341,
   "target": 720,
+  "v": 3
+ },
+ "https://biz.chosun.com/resizer/v2/Z5PPG762UBA3JCAAS5BAESAWZQ.jpg?auth=387b7d6f6be15566bbba3b7fd8c254162b786807e4c26be58c711fc91d6dd24b&width=1200&height=630&smart=true": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://businessupturn.com/uploads/media/1796037427474-vl4y6s-hyxmhxewsaaooif.webp": {
@@ -2873,12 +2815,6 @@
   "target": 1280,
   "v": 3
  },
- "https://images2.minutemediacdn.com/image/upload/c_crop,x_146,y_0,w_623,h_350/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/308/01m8s0r8dpfg9kja0eyr.jpg": {
-  "w": 1440,
-  "h": 810,
-  "target": 720,
-  "v": 3
- },
  "https://images2.minutemediacdn.com/image/upload/c_crop,x_89,y_59,w_2363,h_1329/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/385/01m8s8djfkx7r1atwbab.jpg": {
   "w": 1440,
   "h": 810,
@@ -2930,6 +2866,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iCHsr.img": {
   "w": 650,
   "h": 854,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDiqi.img": {
+  "w": 623,
+  "h": 350,
   "target": 720,
   "v": 3
  },
@@ -3199,12 +3141,6 @@
    0.298,
    0.836
   ]
- },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2iPEiE.img": {
-  "w": 690,
-  "h": 1227,
-  "target": 1280,
-  "v": 3
  },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
@@ -5346,6 +5282,12 @@
   "target": 720,
   "v": 3
  },
+ "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
+  "w": 1280,
+  "h": 719,
+  "target": 720,
+  "v": 3
+ },
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-bis-certification-cover.webp": {
   "w": 1920,
   "h": 1080,
@@ -6473,12 +6415,6 @@
   "target": 1280,
   "v": 3
  },
- "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/06234004/EXVUi9OVAAAs9j7.jpg": {
   "w": 1200,
   "h": 630,
@@ -6837,6 +6773,12 @@
    0.689,
    0.558
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.AepYRbMx2cAlW_1L4qm6vg&pid=News&w=495": {
+  "w": 495,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Al7wpFaZdcBfowODehY3mQ&pid=News&w=330": {
   "w": 330,
@@ -7293,52 +7235,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.hd4KXYWcqvPaVRSiPPkJhA&pid=News&w=700": {
-  "w": 700,
-  "h": 391,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.494,
-  "local": "pics/a58ab7cef021f88b.webp",
-  "out": [
-   1280,
-   715
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    1,
-    1,
-    7,
-    7,
-    15,
-    9,
-    14,
-    17,
-    20,
-    5,
-    2
-   ],
-   [
-    0,
-    1,
-    5,
-    6,
-    18,
-    7,
-    26,
-    20,
-    10,
-    4,
-    1,
-    1
-   ]
-  ],
-  "c": "#788194",
-  "k": null,
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,
   "h": 700,
@@ -7668,6 +7564,12 @@
  "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-ban-2.jpg": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.diarypoint.com/media/82db449e-b322-4cba-b3c3-0198112914d2.jpg": {
+  "w": 1280,
+  "h": 719,
   "target": 720,
   "v": 3
  },
