@@ -141,6 +141,12 @@
   "target": 720,
   "v": 3
  },
+ "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b06f8bbb03153173bdd588c/1796484741271/https-%3Ageektyrant.com%3Anews%3Amarvel-unleashes-an-insane-final-avengers-doomsday-trailer-and-it-looks-freakin-awesome.jpg?format=1500w": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "http://wx1.sinaimg.cn/middle/006ZneWLly1ijqgw9zesgj31ll0viqv5.jpg": {
   "w": 2000,
   "h": 1094,
@@ -2260,6 +2266,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
   "w": 1508,
   "h": 1114,
@@ -2961,12 +2973,6 @@
  "https://images.thedirect.com/media/article_full/dave-filoni-grogu-future.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://images2.minutemediacdn.com/image/upload/c_crop,x_183,y_419,w_816,h_459/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/308/01m927j5pc95pv0kjwsp.jpg": {
-  "w": 1440,
-  "h": 810,
   "target": 1280,
   "v": 3
  },
@@ -5532,6 +5538,56 @@
   "k": null,
   "p": null
  },
+ "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35583232.jpg&M=1&s=Y&x=0&y=0&sw=1081&sh=721&sl=W&fw=800&exp=3600": {
+  "w": 799,
+  "h": 533,
+  "target": 720,
+  "v": 3,
+  "local": "pics/dd5445e8b13bcb6a.webp",
+  "out": [
+   799,
+   533
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    10,
+    12,
+    12,
+    7,
+    9,
+    7,
+    10,
+    8,
+    4,
+    3,
+    7,
+    12
+   ],
+   [
+    16,
+    14,
+    11,
+    12,
+    9,
+    7,
+    5,
+    5,
+    4,
+    5,
+    9,
+    3
+   ]
+  ],
+  "c": "#3e5345",
+  "k": null,
+  "p": [
+   0.059,
+   0.075,
+   0.916,
+   0.403
+  ]
+ },
  "https://photo.newsen.com/news_photo/2026/12/04/202612041254321510_1.jpg": {
   "w": 650,
   "h": 815,
@@ -7304,12 +7360,6 @@
  "https://www.bing.com/th?id=ONUT.btXCKg713oS2L43LKfV58Q&pid=News&w=700": {
   "w": 700,
   "h": 494,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.e-wkFeRcE25mFgrACCIBNA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
