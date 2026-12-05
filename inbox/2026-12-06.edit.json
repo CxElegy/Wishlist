@@ -210,6 +210,51 @@
   "GTA 6": 14,
   "三星手机": 8,
   "周杰伦": 7,
-  "ILLIT": 3
- }
+  "ILLIT": 3,
+  "チェーンソーマン": 3,
+  "哈利波特剧集": 3
+ },
+ "チェーンソーマン": [
+  {
+   "headline": "Chainsaw Man Unveils New Look At Denji, Makima, And Power Ahead Of Season 2",
+   "highlight": "Season 2",
+   "blurb": "Season 2 ahead, new looks at Denji, Makima and Power have been unveiled.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/vlcsnap-2026-06-19-18h47m18s948.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+   "headline": "12月3日は『チェンソーマン』の連載が始まった日",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "John Lithgow Joins HBO Harry Potter Series Without Watching Films",
+   "highlight": "",
+   "blurb": "John Lithgow says he has never watched the original Harry Potter films before playing Dumbledore in HBO's new series.",
+   "weight": "lead",
+   "refs": [
+    3,
+    2
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575"
+  },
+  {
+   "headline": "HBO Harry Potter Series Adds Josie Walker as Original Character",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
