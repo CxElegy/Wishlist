@@ -316,19 +316,20 @@
   "哈利波特剧集": 10,
   "绝区零": 11,
   "MMORPG 新作": 6,
-  "Vaundy": 2,
+  "Vaundy": 4,
   "ILLIT": 12,
   "あつ森": 3,
   "ぐでたま": 2,
   "FROM": 1,
   "猫用品": 3,
   "Astrae Oratio": 24,
-  "The Mandalorian": 3,
+  "The Mandalorian": 4,
   "チェーンソーマン": 4,
   "dota2": 11,
   "gelato pique": 2,
   "日本顶级网球赛事": 2,
-  "滑雪": 1
+  "滑雪": 3,
+  "星巴克马克杯": 2
  },
  "哈利波特剧集": [
   {
@@ -458,8 +459,10 @@
    "blurb": "映画は興収45億円を突破し、Vaundyの「しわあわせ」を使った予告映像が公開された。",
    "weight": "lead",
    "refs": [
-    1
-   ]
+    1,
+    3
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000009-eiga-000-1-view.jpg?pri=l&w=452&h=640&exp=10800"
   },
   {
    "headline": "『ROCK IN JAPAN FESTIVAL 2026』タイムテーブル発表 Vaundy、BUMP OF CHICKEN、Adoらがメインステージのトリに",
@@ -643,6 +646,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -748,5 +760,35 @@
    ]
   }
  ],
- "滑雪": []
+ "滑雪": [
+  {
+   "headline": "鳥取・大山町、スキー場を通年型リゾートへ",
+   "highlight": "通年型リゾート",
+   "blurb": "鳥取県大山町がスキー場を通年型リゾートへ転換する方針を示した。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Burton 50週年×SURF&SNOW 日本17座滑雪場打卡抽限定貼紙至2027年3月",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "「一目惚れして買いました」 スタバの“新作マグカップ“が高評価 「コーヒーを入れるとテンション上がります」「残っているのが謎なくらい可愛い」",
+   "highlight": "新作マグカップ",
+   "blurb": "スタバの新作マグカップが高評価。購入者から「コーヒーを入れるとテンション上がります」といった声が寄せられている。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }

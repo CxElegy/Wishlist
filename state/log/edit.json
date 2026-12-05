@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-04T02:50:38+00:00",
-"text": "2026-12-04 第 1 バッチを出刊：滑雪（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 4.1万・キャッシュ読み 59.6万・出力 2,207",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.63,
-"mem_total": 16868786176,
-"mem_free": 15929913344,
-"disk_used": 11203526656,
-"disk_free": 62606995456,
-"disk_total": 73810522112,
-"peak": 453664768
-},
-"batch": 1,
-"boards": [
-"滑雪"
-],
-"stories": 2,
-"left": 0,
-"edited": 19,
-"run": 1796351929.6179488,
-"tok": {
-"in": 19,
-"cw": 41230,
-"cr": 596183,
-"out": 2207,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 639639,
-"secs": 709,
-"run_tok": {
-"in": 19,
-"cw": 41230,
-"cr": 596183,
-"out": 2207,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-04T04:43:48+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2068,6 +2027,47 @@
 "cr": 736573,
 "out": 4298,
 "calls": 11,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-05T09:42:16+00:00",
+"text": "2026-12-05 第 1 バッチを出刊：The Mandalorian（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.4万・キャッシュ読み 56.2万・出力 2,984",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 1.03,
+"mem_total": 16868786176,
+"mem_free": 15672877056,
+"disk_used": 10425053184,
+"disk_free": 63385468928,
+"disk_total": 73810522112,
+"peak": 738426880
+},
+"batch": 1,
+"boards": [
+"The Mandalorian"
+],
+"stories": 4,
+"left": 0,
+"edited": 22,
+"run": 1796463310.0995374,
+"tok": {
+"in": 17,
+"cw": 43663,
+"cr": 561813,
+"out": 2984,
+"calls": 9,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 608477,
+"secs": 426,
+"run_tok": {
+"in": 17,
+"cw": 43663,
+"cr": 561813,
+"out": 2984,
+"calls": 9,
 "model": "claude-sonnet-5-5"
 }
 }

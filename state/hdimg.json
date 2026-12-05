@@ -2731,6 +2731,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 720,
+  "v": 3
+ },
  "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120409154151747_1.jpg": {
   "w": 1200,
   "h": 675,
@@ -3393,9 +3399,48 @@
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1501721241882034982/origin_1.jpg": {
   "w": 360,
   "h": 224,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "blur": 0.419
+  "blur": 0.543,
+  "local": "pics/153c7f1a64bbcb20.webp",
+  "out": [
+   1080,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    7,
+    5,
+    6,
+    8,
+    8,
+    9,
+    11,
+    11,
+    10,
+    8,
+    9
+   ],
+   [
+    2,
+    3,
+    2,
+    3,
+    3,
+    12,
+    13,
+    19,
+    20,
+    17,
+    5,
+    1
+   ]
+  ],
+  "c": "#8ca2c6",
+  "k": null,
+  "p": null
  },
  "https://img.kamigame.jp/ZJqHe6BfQ0z01etaH187sfZfsUkW6jP2K-l4hQrHK9_x4_OhkwFbg2Z9EAx2FJ9syP-wnEePBdSckTBcHyT-7OmUB9GwumXvJuynS1mnmKvuSQ": {
   "w": 512,
@@ -3579,12 +3624,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.413
- },
- "https://img6.donews.com/img/2025/04/29/img_pic_1745890151.jpg?x-oss-process=image/resize,w_1000": {
-  "w": 1000,
-  "h": 750,
-  "target": 1280,
-  "v": 3
  },
  "https://imgopt.asahi.com/ogp/AS20261128002059_comm.jpg": {
   "w": 640,
@@ -5356,6 +5395,62 @@
    0.733
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000009-eiga-000-1-view.jpg?pri=l&w=452&h=640&exp=10800": {
+  "w": 453,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.322,
+  "local": "pics/ad02a8dac8ef30b4.webp",
+  "out": [
+   453,
+   640
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    8,
+    10,
+    12,
+    12,
+    11,
+    10,
+    6,
+    9,
+    11,
+    6,
+    4,
+    1
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    7,
+    5,
+    9,
+    23,
+    18,
+    32
+   ]
+  ],
+  "c": "#ced5dd",
+  "k": [
+   0.043,
+   0.744,
+   0.755,
+   0.779
+  ],
+  "p": [
+   0.213,
+   0.417,
+   0.8,
+   0.73
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015004-tennisnet-000-3-view.jpg?exp=10800": {
   "w": 2200,
   "h": 1556,
@@ -5465,7 +5560,7 @@
  "https://ni.yam.com/20261205/jp-prt-51098-22-1-261205031822882-ec2542a2d062667a.webp": {
   "w": 1920,
   "h": 1008,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://ni.yam.com/20261205/pet-prt-44800-3735-1-261205005239332-b014df0a72ab6576.webp": {
@@ -6080,6 +6175,12 @@
  "https://snowbrains.com/wp-content/uploads/2026/11/IMG_8114.jpeg": {
   "w": 1320,
   "h": 1093,
+  "target": 1280,
+  "v": 3
+ },
+ "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 1280,
   "v": 3
  },
@@ -7834,6 +7935,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.donews.com/static/v2/images/code.png": {
+  "w": 1000,
+  "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.ehime-np.co.jp/media/images/news/20261202/img9356b0f7d1fd7abb.jpeg": {
   "w": 650,
   "h": 434,
@@ -7982,6 +8089,12 @@
   "w": 814,
   "h": 694,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
