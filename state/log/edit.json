@@ -1935,5 +1935,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 452007
+},
+{
+"at": "2026-12-05T00:13:01+00:00",
+"text": "2026-12-05 第 2 バッチを出刊：The Mandalorian（1 版面・2 本・残り 7 版面） · token 新規入力 6,385・キャッシュ読み 87.7万・出力 1,901",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.66,
+"mem_total": 16868786176,
+"mem_free": 15875440640,
+"disk_used": 10457174016,
+"disk_free": 63353348096,
+"disk_total": 73810522112,
+"peak": 476999680
+},
+"batch": 2,
+"boards": [
+"The Mandalorian"
+],
+"stories": 2,
+"left": 7,
+"edited": 16,
+"run": 1796427879.362003,
+"tok": {
+"in": 24,
+"cw": 6361,
+"cr": 877377,
+"out": 1901,
+"calls": 12,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 885663
 }
 ]

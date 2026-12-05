@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "a31fb122fdc6",
+ "edit_sig": "2a7355f9f98e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -601,31 +601,29 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "The final trailer for The Mandalorian and Grogu has arrived, promising an epic sci-fi adventure.",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "WDW News Today",
-     "title": "Mystery Figure Duos Featuring Mickey & Minnie, Mandalorian & Grogu and More Arrive at Disneyland Resort",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeXI0OE9hVTdjOFJ4bzNMemN4Z3RRNXp6M1FiNUNrdldqWlJIdHlZRV9SS244WjNWenh3LXMyQWU0WWI2dzREbVNkdmNCazE4TDB6S2JYSnJtV0JpYkl5SENmNmpVcE1vN1RYMXhRem5HWDU2WVNBSUxlME16T1hxLTlkY2ZDbk5jV2pNbnRxOFRXTXNRRXZhS2psWFpQOEtiQ1Y0RWtzZ1U4ZUo3cUtGMGxkZDZuN1RUU1NrZC1HMWhQOEU?oc=5"
+     "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
+     "highlight": "final trailer",
+     "image": "https://fox47.com/resources/media2/16x9/698/1320/157x77/90/7eb7df25-fa44-40d3-b590-89b6e1a19c5b-Screenshot20260417at10.53.28AM.png",
+     "image_via": "og:image",
+     "url": "https://fox47.com/entertainment/gallery/star-wars-the-mandalorian-and-grogu-final-trailer-promises-epic-adventure?photo=4",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "WMSN",
-     "title": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3IyU1h2aEh3NW5DYVR5ZjMwM1lOZFBXNkRBOFpGVENwTzI0dHpLZ0F5R1ZjZmNiNm1rcXRkcmt5ZXFOWDczNFpuR1c3UFJlOGVPd0JRdjRvR0gwOXlLYzYwc1hkLUp5cmhvS1ljREhjand2cU5EVVRFMjNZV3BlTWtpSzRsVFVUZnIyLTJyZlI2Tzg2aEdMTTlDcUhWb1NXZzctVHcwSmxqc2RUbktjb1pOYmtfVjhMLXlhMHJn?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 3,
-     "source": "Red Five on MSN",
-     "title": "Jon Favreau says he has no finale planned for The Mandalorian",
-     "url": "https://www.msn.com/en-us/news/other/jon-favreau-says-he-has-no-finale-planned-for-the-mandalorian/vi-AA2iSH7q"
+     "headline": "Jon Favreau says he has no finale planned for The Mandalorian",
+     "highlight": "no finale planned",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iSfhG.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/jon-favreau-says-he-has-no-finale-planned-for-the-mandalorian/vi-AA2iSH7q",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",

@@ -269,7 +269,8 @@
   "ぐでたま": 2,
   "FROM": 1,
   "猫用品": 1,
-  "Astrae Oratio": 3
+  "Astrae Oratio": 3,
+  "The Mandalorian": 3
  },
  "哈利波特剧集": [
   {
@@ -462,6 +463,26 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
+   "highlight": "final trailer",
+   "blurb": "The final trailer for The Mandalorian and Grogu has arrived, promising an epic sci-fi adventure.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Jon Favreau says he has no finale planned for The Mandalorian",
+   "highlight": "no finale planned",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
