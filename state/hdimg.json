@@ -147,12 +147,6 @@
   "target": 720,
   "v": 3
  },
- "http://www.celuvmedia.com/upimages/gisaimg/202612/1796381696_532095.jpg": {
-  "w": 800,
-  "h": 432,
-  "target": 720,
-  "v": 3
- },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
   "h": 711,
@@ -786,6 +780,62 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/006ZneWLly1ijqinp8v5uj327x13xu0x.jpg": {
+  "w": 2000,
+  "h": 999,
+  "target": 720,
+  "v": 3,
+  "local": "pics/bf3f92acb781a02f.webp",
+  "out": [
+   1280,
+   639
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    3,
+    4,
+    7,
+    3,
+    24,
+    34,
+    6,
+    4,
+    4,
+    4,
+    3
+   ],
+   [
+    5,
+    16,
+    22,
+    20,
+    15,
+    3,
+    2,
+    3,
+    4,
+    5,
+    3,
+    3
+   ]
+  ],
+  "c": "#6b5790",
+  "k": [
+   0.015,
+   0.039,
+   0.996,
+   0.982
+  ],
+  "p": [
+   0.419,
+   0.07,
+   0.631,
+   0.583
+  ]
+ },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ijnz8o3l0lj31ha0tuqv5.jpg": {
   "w": 1918,
   "h": 1074,
@@ -1330,6 +1380,12 @@
   "v": 3
  },
  "https://cdn.cwibc.co.id/media/images/2026/11/5LBLltnCIZ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
+  "w": 1200,
+  "h": 674,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.cwibc.co.id/media/images/2026/12/zz9Tj5WYEU.jpeg?location=1&width=1200&height=674&quality=80&watermark=1": {
   "w": 1200,
   "h": 674,
   "target": 1280,
@@ -2312,12 +2368,6 @@
   "v": 3
  },
  "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
-  "w": 1120,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://i.pcmag.com/imagery/articles/02R8O28DEI9wnNSxJPz8OIH-7.fit_lim.size_1200x630.v1796405736.jpg": {
   "w": 1120,
   "h": 630,
   "target": 720,
@@ -3744,6 +3794,12 @@
   "w": 1024,
   "h": 768,
   "target": 720,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/11/1302182_1.jpg": {
+  "w": 1024,
+  "h": 576,
+  "target": 1280,
   "v": 3
  },
  "https://news.dellows.jp/wp-content/uploads/2026/11/1345790_1.jpg": {
@@ -5506,6 +5562,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://q4.itc.cn/q_70/images03/20261205/30260e1950ee42ae9d2e6efdf2f617be.jpeg": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
  "https://q5.itc.cn/q_70/images03/20261203/fa560e9361634be7968931c5a8e28b01.jpeg": {
   "w": 690,
   "h": 4062,
@@ -6313,12 +6375,6 @@
   "target": 1280,
   "v": 3
  },
- "https://statics-prod.mirrordaily.news/images/675c0bc4-478a-49a9-8ad5-40512c8b1ce9.jpg": {
-  "w": 4096,
-  "h": 2730,
-  "target": 1280,
-  "v": 3
- },
  "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32848/3/large.jpg": {
   "w": 692,
   "h": 519,
@@ -7038,12 +7094,6 @@
    0.625
   ]
  },
- "https://www.bing.com/th?id=ONUT.UufYR1H9eylekPgZlkDGrw&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.VBCJWBBmza8ijszfrJRVFA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7317,6 +7367,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.r5ygUeLBzOnmzzj9iNIdwQ&pid=News&w=360": {
+  "w": 360,
+  "h": 640,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.rgWMUvjNrb3Sdr9Ut1yozg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7503,6 +7559,12 @@
   "w": 1920,
   "h": 1473,
   "target": 720,
+  "v": 3
+ },
+ "https://www.bntnews.co.kr/data/bnt/image/2026/12/04/bnt20261204000481.jpg": {
+  "w": 568,
+  "h": 1920,
+  "target": 1280,
   "v": 3
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026120446341318.jpg": {
@@ -7823,6 +7885,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.superdope.games/wp-content/uploads/2026/04/image-72.png": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-05T023301.519.png?resize=1200,630": {
   "w": 1200,
   "h": 630,
@@ -8094,6 +8162,62 @@
   "c": "#6e6c70",
   "k": null,
   "p": null
+ },
+ "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 720,
+  "v": 3,
+  "local": "pics/cb6ef75a540b250d.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    8,
+    8,
+    9,
+    10,
+    10,
+    11,
+    9,
+    8,
+    7,
+    8,
+    6
+   ],
+   [
+    0,
+    1,
+    27,
+    5,
+    6,
+    11,
+    9,
+    10,
+    22,
+    6,
+    2,
+    1
+   ]
+  ],
+  "c": "#a3c0bf",
+  "k": [
+   0.04,
+   0.173,
+   0.967,
+   0.756
+  ],
+  "p": [
+   0.056,
+   0.421,
+   0.959,
+   0.551
+  ]
  },
  "https://wx4.sinaimg.cn/orj480/008eBViFly1iji6ka82xkj30k00zk0ug.jpg": {
   "w": 720,
