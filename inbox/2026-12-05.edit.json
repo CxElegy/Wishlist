@@ -28,7 +28,8 @@
     23,
     65,
     68,
-    117
+    117,
+    118
    ]
   },
   {
@@ -63,7 +64,8 @@
    "refs": [
     48,
     115,
-    114
+    114,
+    125
    ]
   }
  ],
@@ -81,7 +83,10 @@
     12,
     13,
     28,
-    37
+    37,
+    47,
+    44,
+    40
    ],
    "image": "https://www.mymobileindia.com/wp-content/uploads/2026/12/image-2026-12-04T212755.687.webp"
   },
@@ -92,7 +97,8 @@
    "weight": "normal",
    "refs": [
     6,
-    25
+    25,
+    41
    ]
   },
   {
@@ -142,7 +148,8 @@
     19,
     21,
     22,
-    27
+    27,
+    42
    ]
   },
   {
@@ -214,7 +221,8 @@
    "weight": "normal",
    "refs": [
     40,
-    81
+    81,
+    92
    ]
   },
   {
@@ -284,7 +292,8 @@
     26,
     27,
     28,
-    31
+    31,
+    36
    ]
   },
   {
@@ -308,11 +317,11 @@
   }
  ],
  "_covered": {
-  "漫威电影": 117,
-  "三星手机": 39,
-  "GTA 6": 91,
+  "漫威电影": 126,
+  "三星手机": 47,
+  "GTA 6": 101,
   "A2O LITE": 19,
-  "周杰伦": 33,
+  "周杰伦": 38,
   "哈利波特剧集": 10,
   "绝区零": 11,
   "MMORPG 新作": 6,
@@ -324,8 +333,8 @@
   "猫用品": 3,
   "Astrae Oratio": 24,
   "The Mandalorian": 4,
-  "チェーンソーマン": 4,
-  "dota2": 11,
+  "チェーンソーマン": 10,
+  "dota2": 16,
   "gelato pique": 2,
   "日本顶级网球赛事": 2,
   "滑雪": 3,
@@ -697,6 +706,21 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "チェンソーマン レゼ篇 ポップアップストア 12月18日より順次開催!",
+   "highlight": "12月18日",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    5,
+    7
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "開催開始"
+   }
   }
  ],
  "dota2": [
@@ -735,6 +759,34 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  },
+  {
+   "headline": "The second act of the Dark Carnival has begun in Dota 2",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15,
+    16
+   ]
+  },
+  {
+   "headline": "Dota 2: Team Nemesis vs LEGION (BO3) - DreamLeague Group Stage",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "Dota 2 Tournament Calendar 2027: DreamLeague and ESL One",
+   "highlight": "2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],

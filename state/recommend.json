@@ -31,7 +31,7 @@
   "https://news.infoseek.co.jp/article/allabout_168690/": "https://media.image.infoseek.co.jp/isnews/photos/allabout/allabout_168690_0.jpg",
   "https://news.qq.com/rain/a/20261203A0F9V000": "https://www.bing.com/th?id=ONUT.Al7wpFaZdcBfowODehY3mQ&pid=News&w=330",
   "https://nlab.itmedia.co.jp/research/articles/4129929/2/": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796295660_4524785640481_1_m.jpg",
-  "https://note.com/luckanime/n/nb15e52443108?hl=en": "https://www.bing.com/th?id=ONUT.g9GlQjQrmBlelFB87FvzKw&pid=News&w=700",
+  "https://note.com/fair_yucca5651/n/n58f5e1932d4b": "https://www.bing.com/th?id=ONUT.UufYR1H9eylekPgZlkDGrw&pid=News&w=700",
   "https://note.com/moyacha/n/n981376cb1faf?hl=en": "https://www.bing.com/th?id=ONUT.a5Gp9dHTNIHR_ia6EFl7Mw&pid=News&w=700",
   "https://note.com/painomi_2026/n/nb2bd79856d75": "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700",
   "https://note.com/wild_orange/n/nf6a4400eb373": "https://www.bing.com/th?id=ONUT.AN9Z9u3Ta_qXAOhejisX4g&pid=News&w=700",
@@ -1049,6 +1049,27 @@
   },
   {
    "batch": 1,
+   "because": "チェーンソーマン",
+   "date": "2026-12-05",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.UufYR1H9eylekPgZlkDGrw&pid=News&w=700",
+   "kind": "board",
+   "liked": "劇場版「チェンソーマン レゼ篇」より「レゼ」プライズフィギュアが10月29日順次展開！デンジと夜の学校デートを楽しむ姿で立体化",
+   "score": 8,
+   "source": "note",
+   "taste": [
+    [
+     "作品:チェーンソーマン",
+     5
+    ]
+   ],
+   "title": "チェンソーマン最新情報まとめ！レゼ篇の新展開と続編「刺客篇」の最新情報に注目",
+   "url": "https://note.com/fair_yucca5651/n/n58f5e1932d4b",
+   "words": [],
+   "work": "チェーンソーマン"
+  },
+  {
+   "batch": 2,
    "because": "Astrae Oratio",
    "date": "2026-12-04",
    "hits": [],
@@ -1100,27 +1121,6 @@
     "galaxy"
    ],
    "work": "三星手机"
-  },
-  {
-   "batch": 2,
-   "because": "チェーンソーマン",
-   "date": "2026-12-04",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.g9GlQjQrmBlelFB87FvzKw&pid=News&w=700",
-   "kind": "board",
-   "liked": "劇場版「チェンソーマン レゼ篇」より「レゼ」プライズフィギュアが10月29日順次展開！デンジと夜の学校デートを楽しむ姿で立体化",
-   "score": 8,
-   "source": "note",
-   "taste": [
-    [
-     "作品:チェーンソーマン",
-     5
-    ]
-   ],
-   "title": "Wrath takes shape. Wrath of Chainsaw Man Case [Hard Case Version]",
-   "url": "https://note.com/luckanime/n/nb15e52443108?hl=en",
-   "words": [],
-   "work": "チェーンソーマン"
   },
   {
    "batch": 2,
@@ -2023,11 +2023,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -2035,15 +2035,15 @@
    8
   ],
   [
+   "作品:三星手机",
+   7
+  ],
+  [
    "galaxy",
    7
   ],
   [
    "三星 Galaxy",
-   7
-  ],
-  [
-   "作品:三星手机",
    7
   ]
  ]
