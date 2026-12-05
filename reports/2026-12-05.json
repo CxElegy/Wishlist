@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "b1f0bd0c1d8b",
+ "edit_sig": "46ecb6165251",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -144,35 +144,6 @@
     "bg": "#15131F",
     "fg": "#F3EEDF",
     "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "name": "滑雪",
-   "section": "运动",
-   "stories": [
-    {
-     "blurb": "日本スキー場開発の四半期決算は赤字が拡大した。",
-     "date": "2026-12-04",
-     "headline": "四半期決算◆日本スキー場開発、赤字拡大",
-     "highlight": "赤字拡大",
-     "image": "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg",
-     "image_via": "og:image",
-     "url": "https://www.shinmai.co.jp/news/article/gf01dc996ao6gaeo67bpdf3g",
-     "weight": "lead"
-    }
-   ],
-   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
-   "theme": {
-    "accent": "#D9412B",
-    "alt_accent": "#8EC5E8",
-    "alt_bg": "#14233A",
-    "alt_fg": "#F4F8FB",
-    "bg": "#F4F8FB",
-    "fg": "#14233A",
-    "font": "sans",
     "split": true
    }
   },
@@ -945,6 +916,31 @@
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-04",
+    "headline": "「奥只見丸山スキー場」が新潟県内トップで開幕 「極上のパウダースノー」を初滑りから満喫!",
+    "url": "https://www.msn.com/ja-jp/travel/outdoor-activities/%E5%A5%A5%E5%8F%AA%E8%A6%8B%E4%B8%B8%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E3%81%8C%E6%96%B0%E6%BD%9F%E7%9C%8C%E5%86%85%E3%83%88%E3%83%83%E3%83%97%E3%81%A7%E9%96%8B%E5%B9%95-%E6%A5%B5%E4%B8%8A%E3%81%AE%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC-%E3%82%92%E5%88%9D%E6%BB%91%E3%82%8A%E3%81%8B%E3%82%89%E6%BA%80%E5%96%AB/ar-AA2iOmSi"
+   },
+   "name": "滑雪",
+   "quiet": true,
+   "section": "运动",
+   "status": "",
+   "stories": [],
+   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
+   "theme": {
+    "accent": "#D9412B",
+    "alt_accent": "#8EC5E8",
+    "alt_bg": "#14233A",
+    "alt_fg": "#F4F8FB",
+    "bg": "#F4F8FB",
+    "fg": "#14233A",
+    "font": "sans",
     "split": true
    }
   },
