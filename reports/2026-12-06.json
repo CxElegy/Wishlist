@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "cf4618de2aa6",
+ "edit_sig": "dbf45df8a58d",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -113,45 +113,25 @@
   {
    "cover": null,
    "facts": [],
-   "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 1,
-     "source": "Dexerto",
-     "title": "25 best MMOs & MMORPGs in 2026",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43YkJyREM4UUJNUGE1TGtIU2ttblJRbHh1LTB0UUhfcnhDUF9SSDNlUHBfc0wxemg3bjVzX24zSGFjMVBwVnRKR290d1BiWWpZWXF6ODhWNjNPeFZObEVHdkYtN2wyRTdiN0J2dWhSNGRRVWlPOGZuX3RzVQ?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "近期上线 · 测试 · 新公布的网游",
-   "theme": {
-    "accent": "#E3B341",
-    "alt_accent": "#B794F6",
-    "alt_bg": "#2C2148",
-    "alt_fg": "#F3EEDF",
-    "bg": "#15131F",
-    "fg": "#F3EEDF",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "開業70周年を迎える万座温泉スキー場が、3シーズンぶりに全面滑走可能となり、12月19日に開幕する。",
      "date": "2026-12-05",
-     "n": 1,
-     "source": "dmksnowboard.com",
-     "title": "【万座温泉スキー場】3シーズンぶりに全面滑走可能へ！開業70周年を迎える2026-27シーズンは12月19日スタート",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SOEdoZkpLRVB0OHRZdVpjWFpXeUR6OV82UHo0Mm1QN2ptdHYzVXpJZHQzOFZORFZmNTAyQXVhSzJuVmV0bF95SmRDNXRwMTMwZVlSM0h5ZjBBUEl1aTd6Rmp4X1N1dmpjeXlPaHFpYnljQQ?oc=5"
+     "event": {
+      "date": "2026-12-19",
+      "label": "営業開始",
+      "place": "万座温泉スキー場"
+     },
+     "headline": "万座温泉スキー場 3シーズンぶりに全面滑走可能へ 2026-27シーズンは12月19日スタート",
+     "highlight": "12月19日スタート",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/manza-onsen-ski-resort-2026-27-opening.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/manza-onsen-ski-resort-2026-27-opening/",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -518,17 +498,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Jon Favreau and Dave Filoni confirmed at D23 that filming has begun on The Mandalorian feature and screened a mini tease.",
      "date": "2026-12-05",
-     "n": 1,
-     "source": "Red Five on MSN",
-     "title": "The Mandalorian movie could bring Star Wars back to theaters",
-     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-movie-could-bring-star-wars-back-to-theaters/vi-AA2iVuyo"
+     "headline": "The Mandalorian movie could bring Star Wars back to theaters",
+     "highlight": "filming has begun",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVOTb.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-movie-could-bring-star-wars-back-to-theaters/vi-AA2iVuyo",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -821,6 +803,31 @@
     "alt_fg": "#F4EEE4",
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-05",
+    "headline": "「FFXIV：白銀のワンダラー」ベンチマークソフトは12月7日17時。新アクションや装備が盛りだくさんのトレーラーも公開",
+    "url": "https://game.watch.impress.co.jp/docs/news/2162210.html"
+   },
+   "name": "MMORPG 新作",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "近期上线 · 测试 · 新公布的网游",
+   "theme": {
+    "accent": "#E3B341",
+    "alt_accent": "#B794F6",
+    "alt_bg": "#2C2148",
+    "alt_fg": "#F3EEDF",
+    "bg": "#15131F",
+    "fg": "#F3EEDF",
     "font": "serif",
     "split": true
    }

@@ -242,7 +242,10 @@
   "dota2": 5,
   "Astrae Oratio": 4,
   "A2O LITE": 3,
-  "绝区零": 3
+  "绝区零": 3,
+  "MMORPG 新作": 1,
+  "滑雪": 1,
+  "The Mandalorian": 1
  },
  "チェーンソーマン": [
   {
@@ -406,6 +409,34 @@
    "highlight": "",
    "blurb": "",
    "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "MMORPG 新作": [],
+ "滑雪": [
+  {
+   "headline": "万座温泉スキー場 3シーズンぶりに全面滑走可能へ 2026-27シーズンは12月19日スタート",
+   "highlight": "12月19日スタート",
+   "blurb": "開業70周年を迎える万座温泉スキー場が、3シーズンぶりに全面滑走可能となり、12月19日に開幕する。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-19",
+    "label": "営業開始",
+    "place": "万座温泉スキー場"
+   }
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian movie could bring Star Wars back to theaters",
+   "highlight": "filming has begun",
+   "blurb": "Jon Favreau and Dave Filoni confirmed at D23 that filming has begun on The Mandalorian feature and screened a mini tease.",
+   "weight": "lead",
    "refs": [
     1
    ]
