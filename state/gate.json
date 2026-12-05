@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-05T21:21:50+00:00",
+ "changed": true,
+ "checked": "2026-12-05T22:29:23+00:00",
  "fired": {
   "at": "2026-12-05T21:21:50+00:00",
   "results": {
@@ -112,35 +112,43 @@
     "sig": "017209e137cc"
    },
    "items": [
-    "MMORPG 新作",
+    "A2O LITE",
+    "GTA 6",
     "The Mandalorian",
+    "dota2",
     "gelato pique",
-    "lib:F1",
-    "lib:SPY×FAMILY",
-    "lib:サッカー日本代表",
-    "lib:呪術廻戦",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:観葉植物",
-    "lib:鬼滅の刃",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:京都",
+    "lib:原神",
+    "lib:温泉",
     "あつ森",
     "チェーンソーマン",
-    "滑雪"
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
-   "last_batch": "2026-12-05T19:52:11+00:00",
+   "last_batch": "2026-12-05T21:26:15+00:00",
    "last_error": {},
    "need": true,
-   "prog": 121,
+   "prog": 132,
    "prog_day": "2026-12-06",
    "ripe": [
-    "MMORPG 新作",
-    "The Mandalorian",
-    "滑雪"
+    "GTA 6",
+    "三星手机",
+    "漫威电影"
    ],
-   "sig": "017209e137cc",
+   "sig": "b85a024cff57",
    "token_cap": 1000000,
-   "tokens_today": 178223,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 222291,
+   "why": "整理待ちの記事 140 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -417,12 +425,12 @@
    "runs": 16
   },
   "2026-12-06": {
-   "batches": 9,
-   "cr": 4292252,
-   "cw": 159695,
-   "in": 115,
-   "out": 18413,
-   "runs": 3
+   "batches": 10,
+   "cr": 4784293,
+   "cw": 201759,
+   "in": 131,
+   "out": 20401,
+   "runs": 4
   }
  }
 }
