@@ -3566,6 +3566,12 @@
   "v": 3,
   "blur": 0.413
  },
+ "https://img6.donews.com/img/2023/03/08/img_pic_571678243954.png": {
+  "w": 2000,
+  "h": 200,
+  "target": 1280,
+  "v": 3
+ },
  "https://imgopt.asahi.com/ogp/AS20261128002059_comm.jpg": {
   "w": 640,
   "h": 335,
@@ -3865,6 +3871,12 @@
  "https://news.dellows.jp/wp-content/uploads/2026/12/1523652_1.jpg": {
   "w": 1200,
   "h": 560,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1528910_1.jpg": {
+  "w": 1200,
+  "h": 843,
   "target": 720,
   "v": 3
  },
@@ -7595,8 +7607,9 @@
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026120446341318.jpg": {
   "w": 690,
   "h": 460,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.376
  },
  "https://www.chosun.com/resizer/v2/HAYDAYLCGNSGCNJXMEZGMZTDGM.jpg?auth=5413185ab75c5b2cd99c9e28bcfcab1d5d30da686cc8c2ca0af85116cf252716&width=530&height=278&smart=true": {
   "w": 530,
@@ -7707,12 +7720,6 @@
   "w": 1280,
   "h": 719,
   "target": 720,
-  "v": 3
- },
- "https://www.donews.com/static/v2/images/code.png": {
-  "w": 1000,
-  "h": 1000,
-  "target": 1280,
   "v": 3
  },
  "https://www.ehime-np.co.jp/media/images/news/20261202/img9356b0f7d1fd7abb.jpeg": {

@@ -11,7 +11,8 @@
     24,
     26,
     14,
-    22
+    22,
+    41
    ],
    "image": "https://gdm-universal-media.b-cdn.net/epicstream/738718c2-doctor-doom.webp?width=1600&height=840"
   },
@@ -73,7 +74,8 @@
     9,
     14,
     12,
-    13
+    13,
+    28
    ],
    "image": "https://www.mymobileindia.com/wp-content/uploads/2026/12/image-2026-12-04T212755.687.webp"
   },
@@ -83,7 +85,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    25
    ]
   },
   {
@@ -104,7 +107,8 @@
    "refs": [
     5,
     8,
-    7
+    7,
+    26
    ]
   },
   {
@@ -126,7 +130,8 @@
     17,
     19,
     21,
-    22
+    22,
+    27
    ]
   },
   {
@@ -174,7 +179,9 @@
    "weight": "normal",
    "refs": [
     31,
-    16
+    16,
+    47,
+    52
    ]
   },
   {
@@ -255,21 +262,21 @@
   }
  ],
  "_covered": {
-  "漫威电影": 77,
-  "三星手机": 24,
-  "GTA 6": 41,
+  "漫威电影": 92,
+  "三星手机": 30,
+  "GTA 6": 54,
   "A2O LITE": 16,
   "周杰伦": 9,
   "哈利波特剧集": 7,
   "绝区零": 6,
   "MMORPG 新作": 2,
   "Vaundy": 2,
-  "ILLIT": 4,
+  "ILLIT": 8,
   "あつ森": 2,
   "ぐでたま": 2,
   "FROM": 1,
   "猫用品": 1,
-  "Astrae Oratio": 3,
+  "Astrae Oratio": 10,
   "The Mandalorian": 3,
   "チェーンソーマン": 3,
   "dota2": 2,
@@ -400,16 +407,19 @@
    "blurb": "ILLIT モカ、一部スケジュールから活動再開へ 事務所がコメント「体調に合わせて調整」",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    5,
+    6
    ],
    "image": "https://cdn.livedoor.jp/kstyle/b921eb5e89810693ea00f94130a9a46d_WI.jpg"
   },
   {
-   "headline": "아일릿, 빌보드 재팬 연간 차트 싹쓸이..‘핫 100’ 해외 가수 최고 순위",
-   "highlight": "",
+   "headline": "ILLIT、Billboard JAPAN年間チャートを席巻 海外アーティスト最高順位にランクイン",
+   "highlight": "年間チャートを席巻",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    7,
     3
    ]
   }
@@ -467,7 +477,8 @@
    "weight": "lead",
    "refs": [
     1,
-    3
+    3,
+    6
    ]
   },
   {
@@ -477,6 +488,20 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "韓国最大級のサブカルフェス「AGF 2026」で『アストラエ・オラティオ』を初公開",
+   "highlight": "AGF 2026",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    4,
+    5,
+    9,
+    7,
+    8
    ]
   }
  ],
