@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-05T14:07:34+00:00",
+ "checked": "2026-12-05T14:18:18+00:00",
  "fired": {
   "at": "2026-12-05T13:43:02+00:00",
   "results": {
@@ -109,10 +109,7 @@
     "sig": "c65f24137ecb"
    },
    "items": [
-    "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "dota2",
     "gelato pique",
@@ -126,30 +123,25 @@
     "lib:葬送のフリーレン",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "滑雪",
     "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-05T12:38:34+00:00",
+   "last_batch": "2026-12-05T14:13:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 518,
+   "prog": 546,
    "prog_day": "2026-12-05",
    "ripe": [
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "dota2",
-    "周杰伦",
     "漫威电影"
    ],
-   "sig": "115306174333",
+   "sig": "8607c4ad06c2",
    "token_cap": 1000000,
-   "tokens_today": 761988,
-   "why": "整理待ちの記事 145 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 809618,
+   "why": "整理待ちの記事 117 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -418,12 +410,12 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 33,
-   "cr": 11936055,
-   "cw": 702002,
-   "in": 336,
-   "out": 59650,
-   "runs": 14
+   "batches": 37,
+   "cr": 12572260,
+   "cw": 746856,
+   "in": 355,
+   "out": 62407,
+   "runs": 15
   }
  }
 }
