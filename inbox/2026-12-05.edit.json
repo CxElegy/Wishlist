@@ -271,7 +271,8 @@
   "猫用品": 1,
   "Astrae Oratio": 3,
   "The Mandalorian": 3,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "dota2": 2
  },
  "哈利波特剧集": [
   {
@@ -527,6 +528,18 @@
     "date": "2027-02-01",
     "label": "発売予定"
    }
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "DOTA2 梦幻联赛第30 季小组赛TR 对阵 CH 战报",
+   "highlight": "",
+   "blurb": "DOTA2 梦幻联赛第30 季小组赛 TR 对阵 CH 战报。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
   }
  ]
 }

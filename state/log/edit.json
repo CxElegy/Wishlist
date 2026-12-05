@@ -1934,134 +1934,38 @@
 "calls": 2,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 166372
+"tokens": 79455
 },
 {
-"at": "2026-12-04T23:55:26+00:00",
-"text": "2026-12-05 第 5 バッチを出刊：哈利波特剧集（1 版面・5 本・残り 10 版面） · token 新規入力 1,217・キャッシュ読み 16.7万・出力 692",
+"at": "2026-12-05T00:32:50+00:00",
+"text": "2026-12-05 第 5 バッチを出刊：dota2（1 版面・1 本・残り 4 版面） · token 新規入力 1,014・キャッシュ読み 23.9万・出力 680",
 "level": "ok",
 "res": {
 "cpu": 4,
-"load": 0.8,
+"load": 0.46,
 "mem_total": 16868786176,
-"mem_free": 15941181440,
-"disk_used": 10456379392,
-"disk_free": 63354142720,
+"mem_free": 15806115840,
+"disk_used": 10725605376,
+"disk_free": 63084916736,
 "disk_total": 73810522112,
-"peak": 441929728
+"peak": 598188032
 },
 "batch": 5,
 "boards": [
-"哈利波特剧集"
-],
-"stories": 5,
-"left": 10,
-"edited": 14,
-"run": 1796423977.1410315,
-"tok": {
-"in": 4,
-"cw": 1213,
-"cr": 166947,
-"out": 692,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 168856
-},
-{
-"at": "2026-12-04T23:58:43+00:00",
-"text": "2026-12-05 第 6 バッチを出刊：A2O LITE（1 版面・1 本・残り 9 版面） · token 新規入力 1,225・キャッシュ読み 17.0万・出力 523",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.61,
-"mem_total": 16868786176,
-"mem_free": 15946297344,
-"disk_used": 10459754496,
-"disk_free": 63350767616,
-"disk_total": 73810522112,
-"peak": 432070656
-},
-"batch": 6,
-"boards": [
-"A2O LITE"
+"dota2"
 ],
 "stories": 1,
-"left": 9,
-"edited": 14,
-"run": 1796423977.1410315,
+"left": 4,
+"edited": 18,
+"run": 1796427879.362003,
 "tok": {
-"in": 3,
-"cw": 1222,
-"cr": 169593,
-"out": 523,
-"calls": 2,
+"in": 6,
+"cw": 1008,
+"cr": 238658,
+"out": 680,
+"calls": 3,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 171341
-},
-{
-"at": "2026-12-05T00:03:49+00:00",
-"text": "2026-12-05 第 7 バッチを出刊：Astrae Oratio（1 版面・2 本・残り 8 版面） · token 新規入力 763・キャッシュ読み 17.2万・出力 772",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.65,
-"mem_total": 16868786176,
-"mem_free": 15785549824,
-"disk_used": 10463059968,
-"disk_free": 63347462144,
-"disk_total": 73810522112,
-"peak": 620519424
-},
-"batch": 7,
-"boards": [
-"Astrae Oratio"
-],
-"stories": 2,
-"left": 8,
-"edited": 15,
-"run": 1796423977.1410315,
-"tok": {
-"in": 4,
-"cw": 759,
-"cr": 171735,
-"out": 772,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 173270
-},
-{
-"at": "2026-12-05T00:11:02+00:00",
-"text": "2026-12-05 第 8 バッチを出刊：The Mandalorian（1 版面・3 本・残り 7 版面） · token 新規入力 1,125・キャッシュ読み 17.4万・出力 752",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.89,
-"mem_total": 16868786176,
-"mem_free": 15840538624,
-"disk_used": 10468687872,
-"disk_free": 63341834240,
-"disk_total": 73810522112,
-"peak": 507465728
-},
-"batch": 8,
-"boards": [
-"The Mandalorian"
-],
-"stories": 3,
-"left": 7,
-"edited": 16,
-"run": 1796423977.1410315,
-"tok": {
-"in": 4,
-"cw": 1121,
-"cr": 173545,
-"out": 752,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 175422
+"tokens": 240352
 }
 ]
