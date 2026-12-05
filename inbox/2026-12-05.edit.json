@@ -299,20 +299,20 @@
   "GTA 6": 79,
   "A2O LITE": 19,
   "周杰伦": 25,
-  "哈利波特剧集": 7,
-  "绝区零": 6,
-  "MMORPG 新作": 2,
+  "哈利波特剧集": 10,
+  "绝区零": 8,
+  "MMORPG 新作": 6,
   "Vaundy": 2,
   "ILLIT": 8,
-  "あつ森": 2,
+  "あつ森": 3,
   "ぐでたま": 2,
   "FROM": 1,
-  "猫用品": 1,
+  "猫用品": 3,
   "Astrae Oratio": 17,
   "The Mandalorian": 3,
   "チェーンソーマン": 3,
   "dota2": 11,
-  "gelato pique": 1,
+  "gelato pique": 2,
   "日本顶级网球赛事": 1,
   "滑雪": 1
  },
@@ -363,6 +363,20 @@
    "refs": [
     5
    ]
+  },
+  {
+   "headline": "HBO Max is counting down to Harry Potter's premiere in the most magical way",
+   "highlight": "premieres on Christmas",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
   }
  ],
  "绝区零": [
@@ -410,6 +424,17 @@
     "time": "17:00"
    },
    "image": "https://game.watch.impress.co.jp/img/gmw/list/2162/210/01.jpg"
+  },
+  {
+   "headline": "MMORPG「リネージュ クラシック」の正式サービスが開始! 2000年代初頭の「リネージュ」が現代に蘇る",
+   "highlight": "正式サービスが開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    5,
+    4
+   ]
   }
  ],
  "Vaundy": [
@@ -498,6 +523,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Amazon「犬用食器台」でベストセラー1位を獲得。高さと角度を調整できる犬猫用食器台、シリーズ累計販売数1万個突破",
+   "highlight": "累計販売数1万個突破",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ],
