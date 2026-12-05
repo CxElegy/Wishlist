@@ -1,50 +1,5 @@
 [
 {
-"at": "2026-12-04T01:42:00+00:00",
-"text": "2026-12-04 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy ほか 8（14 版面・37 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 179.0万・出力 5,183",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.59,
-"mem_total": 16868786176,
-"mem_free": 15801643008,
-"disk_used": 10433355776,
-"disk_free": 63377166336,
-"disk_total": 73810522112,
-"peak": 579424256
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"GTA 6",
-"MMORPG 新作",
-"Vaundy",
-"dota2",
-"gelato pique",
-"あつ森",
-"チェーンソーマン",
-"三星手机",
-"周杰伦",
-"漫威电影",
-"猫用品"
-],
-"stories": 37,
-"left": 0,
-"edited": 19,
-"run": null,
-"tok": {
-"in": 50,
-"cw": 54413,
-"cr": 1790496,
-"out": 5183,
-"calls": 24,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1850142
-},
-{
 "at": "2026-12-04T02:44:32+00:00",
 "text": "出刊に失敗：No module named 'requests'",
 "level": "error"
@@ -2047,5 +2002,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 76594
+},
+{
+"at": "2026-12-05T09:12:55+00:00",
+"text": "2026-12-05 第 6 バッチを出刊：三星手机（1 版面・9 本・残り 1 版面） · token 新規入力 1,617・キャッシュ読み 7.6万・出力 287",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.53,
+"mem_total": 16868786176,
+"mem_free": 15958306816,
+"disk_used": 10448474112,
+"disk_free": 63362048000,
+"disk_total": 73810522112,
+"peak": 436748288
+},
+"batch": 6,
+"boards": [
+"三星手机"
+],
+"stories": 9,
+"left": 1,
+"edited": 21,
+"run": 1796459658.0938778,
+"tok": {
+"in": 2,
+"cw": 1615,
+"cr": 75927,
+"out": 287,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 77831
 }
 ]
