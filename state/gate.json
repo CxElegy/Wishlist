@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-05T14:18:18+00:00",
+ "checked": "2026-12-05T15:18:06+00:00",
  "fired": {
   "at": "2026-12-05T13:43:02+00:00",
   "results": {
@@ -110,38 +110,31 @@
    },
    "items": [
     "FROM",
-    "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:【推しの子】",
-    "lib:スプラトゥーン3",
-    "lib:ポケットモンスター",
-    "lib:葬送のフリーレン",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ラーメン",
+    "lib:無印良品",
+    "lib:筋トレ",
     "チェーンソーマン",
     "三星手机",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-05T14:13:06+00:00",
+   "last_batch": "2026-12-05T14:39:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 546,
+   "prog": 489,
    "prog_day": "2026-12-05",
-   "ripe": [
-    "The Mandalorian",
-    "dota2",
-    "漫威电影"
-   ],
-   "sig": "8607c4ad06c2",
+   "ripe": [],
+   "sig": "52ece08dd015",
    "token_cap": 1000000,
-   "tokens_today": 809618,
-   "why": "整理待ちの記事 117 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 821284,
+   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -410,11 +403,11 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 37,
-   "cr": 12572260,
-   "cw": 746856,
-   "in": 355,
-   "out": 62407,
+   "batches": 40,
+   "cr": 13352509,
+   "cw": 755997,
+   "in": 374,
+   "out": 64913,
    "runs": 15
   }
  }
