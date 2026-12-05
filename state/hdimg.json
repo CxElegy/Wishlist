@@ -2493,12 +2493,6 @@
   "target": 720,
   "v": 3
  },
- "https://i.pcmag.com/imagery/articles/02R8O28DEI9wnNSxJPz8OIH-7.fit_lim.size_1200x630.v1796405736.jpg": {
-  "w": 1120,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://i.pcmag.com/imagery/articles/03umoDRCk45yY5HU7vt426B-1.fit_lim.size_1200x630.v1796157774.jpg": {
   "w": 1120,
   "h": 630,
@@ -7885,6 +7879,12 @@
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/samsung-galaxy-s27-ultra-camera-1-1.jpg": {
   "w": 1278,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.guinnessworldrecords.com/news/2026/12/images/gta-critically-acclaimed-header.jpg": {
+  "w": 1065,
+  "h": 600,
   "target": 720,
   "v": 3
  },
