@@ -49,7 +49,8 @@
     13,
     12,
     20,
-    55
+    55,
+    102
    ]
   },
   {
@@ -108,7 +109,10 @@
     5,
     8,
     7,
-    26
+    26,
+    31,
+    33,
+    34
    ]
   },
   {
@@ -150,6 +154,15 @@
    "weight": "normal",
    "refs": [
     24
+   ]
+  },
+  {
+   "headline": "Galaxy S27シリーズはProとUltraのみがシリコンカーボン採用か バッテリー仕様がリーク",
+   "highlight": "シリコンカーボン採用か",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    32
    ]
   }
  ],
@@ -251,6 +264,7 @@
    "weight": "normal",
    "refs": [
     1,
+    25,
     2,
     5,
     10,
@@ -280,11 +294,11 @@
   }
  ],
  "_covered": {
-  "漫威电影": 98,
-  "三星手机": 30,
-  "GTA 6": 67,
+  "漫威电影": 111,
+  "三星手机": 35,
+  "GTA 6": 79,
   "A2O LITE": 19,
-  "周杰伦": 18,
+  "周杰伦": 25,
   "哈利波特剧集": 7,
   "绝区零": 6,
   "MMORPG 新作": 2,
@@ -294,10 +308,10 @@
   "ぐでたま": 2,
   "FROM": 1,
   "猫用品": 1,
-  "Astrae Oratio": 10,
+  "Astrae Oratio": 17,
   "The Mandalorian": 3,
   "チェーンソーマン": 3,
-  "dota2": 5,
+  "dota2": 11,
   "gelato pique": 1,
   "日本顶级网球赛事": 1,
   "滑雪": 1
@@ -489,11 +503,13 @@
  ],
  "Astrae Oratio": [
   {
-   "headline": "Astrae Oratio Makes PC Demo Debut With New Boss And Six Playable Characters",
-   "highlight": "PC Demo Debut",
-   "blurb": "Astrae Oratio had its PC demo debut with a new boss and six playable characters.",
+   "headline": "PC版「アストラエ・オラティオ」は片手だけでも簡単操作。新プレイアブル6人の戦闘も体験",
+   "highlight": "新プレイアブル6人",
+   "blurb": "AGF2026で初公開されたPC版の試遊レポート。新ボス「デスマスク」戦と新キャラ6人を紹介。",
    "weight": "lead",
    "refs": [
+    14,
+    15,
     1,
     3,
     6
@@ -519,7 +535,8 @@
     5,
     9,
     7,
-    8
+    8,
+    17
    ]
   }
  ],
@@ -612,6 +629,15 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "#DOTA2# 最高同时在线再次突破100万，看来刀友也是挺喜欢PVE活动的",
+   "highlight": "突破100万",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
