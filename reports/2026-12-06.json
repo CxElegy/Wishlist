@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "7a3fb56d98c2",
+ "edit_sig": "c4a5d6e517fc",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -632,17 +632,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-05",
-     "n": 1,
-     "source": "蕃新聞",
-     "title": "聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsUnZUU1ljaVluNFM5Ry1USnYwVmVPa2RfMVd4emtaUm5mNEc2ZHlUZmtWS3c4a3ZBWk96WHYwOHZpSHVLaUlMSXZ1VGctd3dGQnc?oc=5"
+     "headline": "聖誕聚會恐引爆毛孩焦慮 獸醫盤點犬貓壓力警訊",
+     "highlight": "獸醫盤點犬貓壓力警訊",
+     "image": "https://ni.yam.com/20261205/b38a6dd0-486e-448b-8d6b-225edb4e5a88-ef49869bc6cd74be.webp",
+     "image_via": "og:image",
+     "url": "https://n.yam.com/Article/20261205199592",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
