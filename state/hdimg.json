@@ -186,12 +186,6 @@
   "target": 720,
   "v": 3
  },
- "http://www.celuvmedia.com/upimages/gisaimg/202612/1796381696_532095.jpg": {
-  "w": 800,
-  "h": 432,
-  "target": 720,
-  "v": 3
- },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
   "h": 711,
@@ -662,62 +656,6 @@
   "c": "#452923",
   "k": null,
   "p": null
- },
- "http://wx2.sinaimg.cn/middle/82d30882gy1ijo2axxnh5j20sc11s14f.jpg": {
-  "w": 1020,
-  "h": 1360,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/6a00432294b99662.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    4,
-    9,
-    10,
-    8,
-    10,
-    14,
-    12,
-    8,
-    7,
-    7,
-    7,
-    4
-   ],
-   [
-    5,
-    9,
-    7,
-    13,
-    12,
-    11,
-    10,
-    11,
-    10,
-    7,
-    3,
-    3
-   ]
-  ],
-  "c": "#968dbb",
-  "k": [
-   0.105,
-   0.076,
-   0.68,
-   0.427
-  ],
-  "p": [
-   0.437,
-   0.155,
-   0.605,
-   0.313
-  ]
  },
  "http://wx3.sinaimg.cn/middle/005XdLa2gy1ijive3nv4jj31qi267x6p.jpg": {
   "w": 2000,
@@ -1236,6 +1174,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.418
+ },
+ "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
+  "w": 618,
+  "h": 348,
+  "target": 720,
+  "v": 3
  },
  "https://attach.setn.com/newsimages/2026/11/28/5807011-PH.jpg": {
   "w": 800,
@@ -2161,12 +2105,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/orion-tour-bus-safety-meeting-2026.jpg": {
-  "w": 1920,
-  "h": 1280,
-  "target": 720,
   "v": 3
  },
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-518ae3fc174f4ebb96a954497d449022-20261202-05eeed.jpg": {
@@ -3508,6 +3446,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.ltn.com.tw/Upload/playing/page/2026/12/01/261201-32767-4-DunXQ.jpg": {
+  "w": 900,
+  "h": 600,
+  "target": 720,
+  "v": 3
+ },
  "https://img.particlenews.com/img/id/1i5vIc_1HdKSEMc00": {
   "w": 960,
   "h": 640,
@@ -3578,12 +3522,6 @@
   "v": 3,
   "blur": 0.414
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/netkeizai/m_netkeizai-20767.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-164953.jpg": {
   "w": 640,
   "h": 480,
@@ -3631,12 +3569,6 @@
  "https://imgopt.asahi.com/ogp/AS20261128002059_comm.jpg": {
   "w": 640,
   "h": 335,
-  "target": 720,
-  "v": 3
- },
- "https://imgpai.thepaper.cn/pphimage/20261205/9819a987-d91c-45a3-a6d0-988bc1a2e7fc.jpg": {
-  "w": 690,
-  "h": 920,
   "target": 720,
   "v": 3
  },
@@ -3928,6 +3860,12 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1523652_1.jpg": {
+  "w": 1200,
+  "h": 560,
+  "target": 720,
   "v": 3
  },
  "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A-2026-10-02T224032.517-952x1024.jpg": {
@@ -5490,12 +5428,6 @@
   "target": 720,
   "v": 3
  },
- "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
-  "w": 1280,
-  "h": 719,
-  "target": 720,
-  "v": 3
- },
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-bis-certification-cover.webp": {
   "w": 1920,
   "h": 1080,
@@ -5511,6 +5443,12 @@
  "https://pbs.twimg.com/media/HYrWHXpaQAAhKvZ?format=webp&name=large": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://people.com/thmb/-vf9DG12oECe4dsUohvckuxP77E=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/robbie-coltrane-hagrid-nick-frost-120426-213437dd41aa4f27ad0dfff829dd47d6.jpg": {
+  "w": 1500,
+  "h": 1000,
   "target": 720,
   "v": 3
  },
@@ -5677,6 +5615,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/79792/1284/79792-1284-893a6a4696d8abc9f0a4b630d8f28940-1933x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1903,
+  "h": 1260,
+  "target": 720,
+  "v": 3
+ },
  "https://predge.jp/wp-content/uploads/2026/11/predge2611-kawaba-01-1024x682.jpg": {
   "w": 1024,
   "h": 682,
@@ -5727,9 +5671,21 @@
   "target": 1280,
   "v": 3
  },
+ "https://q5.itc.cn/q_70/images03/20261205/1cd1bd82435748e49fd2120a106b4975.jpeg": {
+  "w": 1440,
+  "h": 2562,
+  "target": 1280,
+  "v": 3
+ },
  "https://q8.itc.cn/images01/20261129/b76a875343854220aa385c862a52cdf9.jpeg": {
   "w": 1116,
   "h": 567,
+  "target": 1280,
+  "v": 3
+ },
+ "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
+  "w": 1080,
+  "h": 1440,
   "target": 1280,
   "v": 3
  },
@@ -7115,6 +7071,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.HWdcgNxEvY7vdGEl1tjyZg&pid=News&w=700": {
+  "w": 700,
+  "h": 525,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7127,6 +7089,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.392
+ },
+ "https://www.bing.com/th?id=ONUT.MCfd_NH7NyHKd79kzQVFbg&pid=News&w=640": {
+  "w": 640,
+  "h": 470,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.OORHm9GlRq9sRjoVx9A48w&pid=News&w=1200": {
   "w": 700,
@@ -7422,6 +7390,12 @@
   "v": 3,
   "blur": 0.272
  },
+ "https://www.bing.com/th?id=ONUT.j3UJnRLmXWh8KO0c-73nFg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -7476,12 +7450,6 @@
  "https://www.bing.com/th?id=ONUT.jp_lupR4OmSyto8P-cuYtw&pid=News&w=360": {
   "w": 360,
   "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.lCvfGK8xEkKc1o27SOWaxA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7543,15 +7511,9 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.sA0GFb1hErXdROcx8XdY2w&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.r7X0jrzBqGbRzSBqirlEdw&pid=News&w=700": {
   "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.uPvea73ScIwQ3VyOuKZQnQ&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
+  "h": 393,
   "target": 720,
   "v": 3
  },
