@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-05T07:34:57+00:00",
+ "checked": "2026-12-05T08:18:18+00:00",
  "fired": {
   "at": "2026-12-05T07:22:28+00:00",
   "results": {
@@ -112,33 +112,30 @@
     "ILLIT",
     "The Mandalorian",
     "Vaundy",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:温泉",
-    "lib:生成AI",
-    "日本顶级网球赛事",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ポケモンGO",
+    "lib:原神",
+    "lib:羽生善治",
+    "lib:藤井風",
     "星巴克马克杯",
     "滑雪"
    ],
-   "last_batch": "2026-12-05T07:29:58+00:00",
+   "last_batch": "2026-12-05T07:36:15+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 392,
+   "prog": 401,
    "prog_day": "2026-12-05",
-   "ripe": [
-    "日本顶级网球赛事"
-   ],
-   "sig": "e4d0b7b7a0cc",
+   "ripe": [],
+   "sig": "933859f4ed34",
    "token_cap": 1000000,
-   "tokens_today": 563101,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 565290,
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -407,11 +404,11 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 22,
-   "cr": 9692716,
-   "cw": 515961,
-   "in": 268,
-   "out": 46872,
+   "batches": 23,
+   "cr": 9848687,
+   "cw": 517387,
+   "in": 272,
+   "out": 47631,
    "runs": 10
   }
  }
