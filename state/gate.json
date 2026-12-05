@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-05T09:27:12+00:00",
+ "checked": "2026-12-05T09:34:32+00:00",
  "fired": {
-  "at": "2026-12-05T08:33:23+00:00",
+  "at": "2026-12-05T09:34:32+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -94,19 +94,19 @@
    "edit": 16
   },
   "2026-12-05": {
-   "edit": 9
+   "edit": 10
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-05T08:33:23+00:00",
+    "at": "2026-12-05T09:34:32+00:00",
     "attempts": 1,
     "day": "2026-12-05",
-    "prog": 401,
-    "resp": "cse_01W4x6f4o8FokFihFxdiQt5Y",
-    "sig": "0e528fcac82f"
+    "prog": 453,
+    "resp": "",
+    "sig": "2b6a6c28b500"
    },
    "items": [
     "A2O LITE",
@@ -114,38 +114,28 @@
     "The Mandalorian",
     "Vaundy",
     "dota2",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ポケモンGO",
-    "lib:原神",
-    "lib:羽生善治",
-    "lib:藤井風",
     "チェーンソーマン",
     "星巴克马克杯",
-    "滑雪",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2026-12-05T09:12:55+00:00",
+   "last_batch": "2026-12-05T09:18:12+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 442,
+   "prog": 453,
    "prog_day": "2026-12-05",
    "ripe": [
     "The Mandalorian",
     "Vaundy",
     "星巴克马克杯",
-    "滑雪",
-    "绝区零"
+    "滑雪"
    ],
-   "sig": "65b2ad0c81bf",
+   "sig": "2b6a6c28b500",
    "token_cap": 1000000,
-   "tokens_today": 617749,
-   "why": "整理待ちの記事 113 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 618789,
+   "why": "整理待ちの記事 14 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -414,11 +404,11 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 29,
-   "cr": 10507718,
-   "cw": 565781,
-   "in": 291,
-   "out": 51677,
+   "batches": 30,
+   "cr": 10585260,
+   "cw": 566567,
+   "in": 293,
+   "out": 51929,
    "runs": 11
   }
  }
