@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-05T17:41:51+00:00",
+ "changed": true,
+ "checked": "2026-12-05T17:55:39+00:00",
  "fired": {
   "at": "2026-12-05T17:41:51+00:00",
   "results": {
@@ -118,27 +118,25 @@
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "gelato pique",
     "lib:FINAL FANTASY VII REBIRTH",
     "lib:世界最強の魔女、始めました",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-05T16:49:07+00:00",
+   "last_batch": "2026-12-05T17:45:52+00:00",
    "last_error": {},
    "need": true,
-   "prog": 71,
+   "prog": 73,
    "prog_day": "2026-12-06",
    "ripe": [
     "FROM",
-    "gelato pique",
     "猫用品"
    ],
-   "sig": "0fe457f27677",
+   "sig": "97f217b0da2f",
    "token_cap": 1000000,
-   "tokens_today": 67917,
-   "why": "整理待ちの記事 38 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 109687,
+   "why": "整理待ちの記事 36 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -415,12 +413,12 @@
    "runs": 16
   },
   "2026-12-06": {
-   "batches": 3,
-   "cr": 1511708,
-   "cw": 60053,
-   "in": 38,
-   "out": 7826,
-   "runs": 1
+   "batches": 4,
+   "cr": 1870962,
+   "cw": 100329,
+   "in": 50,
+   "out": 9308,
+   "runs": 2
   }
  }
 }
