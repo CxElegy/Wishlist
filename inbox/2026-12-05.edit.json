@@ -351,7 +351,7 @@
   "Astrae Oratio": 29,
   "The Mandalorian": 4,
   "チェーンソーマン": 10,
-  "dota2": 16,
+  "dota2": 20,
   "gelato pique": 2,
   "日本顶级网球赛事": 2,
   "滑雪": 3,
@@ -782,7 +782,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    19
    ]
   },
   {
@@ -810,7 +811,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    12,
+    18
    ]
   },
   {
@@ -820,6 +822,15 @@
    "weight": "normal",
    "refs": [
     14
+   ]
+  },
+  {
+   "headline": "Dota 2『BLAST SLAM X』で新ルール「ロックアウトドラフト」採用、使用＆バンしたヒーローが選択不可に",
+   "highlight": "ロックアウトドラフト",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
