@@ -23,7 +23,8 @@
    "weight": "lead",
    "refs": [
     4,
-    13
+    13,
+    19
    ],
    "image": "https://www.bing.com/th?id=ONUT.aBUSMCYELdJGf_gGRGhCxg&pid=News&w=700"
   },
@@ -151,6 +152,27 @@
    "refs": [
     7
    ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra tipped at €1,650, the same as iPhone 18 Pro Max",
+   "highlight": "€1,650",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ],
+   "price": {
+    "now": "€1,650"
+   }
+  },
+  {
+   "headline": "Samsung Galaxy S27 series launch: Design, Dynamic Island-like feature, specs, price and more",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
+   ]
   }
  ],
  "周杰伦": [
@@ -206,16 +228,19 @@
   }
  ],
  "_covered": {
-  "漫威电影": 16,
-  "GTA 6": 14,
-  "三星手机": 8,
+  "漫威电影": 24,
+  "GTA 6": 26,
+  "三星手机": 14,
   "周杰伦": 7,
   "ILLIT": 3,
   "チェーンソーマン": 3,
   "哈利波特剧集": 3,
   "gelato pique": 2,
   "FROM": 1,
-  "猫用品": 1
+  "猫用品": 1,
+  "dota2": 5,
+  "Astrae Oratio": 4,
+  "A2O LITE": 3
  },
  "チェーンソーマン": [
   {
@@ -293,6 +318,68 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Is a New Dota 2 Hero Coming After Dark Carnival Act II?",
+   "highlight": "",
+   "blurb": "Dark Carnival Act II の後に新ヒーローが来るのかを探る記事。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Dota 2 Cosmic Chaos: Rewards, Gameplay, Best Heroes and How It Compares to Past Events",
+   "highlight": "Cosmic Chaos",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Dota 2 May Have Revealed First Details of Half-Life 3",
+   "highlight": "Half-Life 3",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "Astrae Oratio: 92.6%のプレイヤーが続けたいと答える — Q1 2027にPC・スマホ同時リリース予定",
+   "highlight": "Q1 2027",
+   "blurb": "CBT参加者の92.6%が継続プレイを希望。2027年第1四半期にPCとスマホで同時リリース予定。",
+   "weight": "hero",
+   "refs": [
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "headline": "'파레이돌리아' vs '아스오라'…넥슨·엔씨 신작, 뭐가 다를까",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "[포토] A2O LITE, 볼하트에 심쿵",
+   "highlight": "",
+   "blurb": "A2O LITE のフォトニュース（볼하트）。",
+   "weight": "lead",
+   "refs": [
+    3
    ]
   }
  ]
