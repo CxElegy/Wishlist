@@ -1,36 +1,35 @@
 {
  "date": "2026-12-05",
- "edit_sig": "9450e6bb98e7",
+ "edit_sig": "650b79950f3f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Astrae Oratio had its PC demo debut with a new boss and six playable characters.",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "Noisy Pixel",
-     "title": "Astrae Oratio Makes PC Demo Debut With New Boss And Six Playable Characters",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fRy1UVlNfYTJqQ2puNHVvNnR6LV9Jdzg0ZEMwNTBWWFBNUE1oejNLanhIOGNhX0hqYUk2MGpmbFp6aGh2bTBXUHdYSDdhZkxJWVhxUDBrWGluOFNwaTFBT2VXYTlIS3J6S2kxakMzV0c4cnM?oc=5"
+     "headline": "Astrae Oratio Makes PC Demo Debut With New Boss And Six Playable Characters",
+     "highlight": "PC Demo Debut",
+     "image": "https://noisypixel.net/wp-content/uploads/2026/12/Astrae-Oratio.jpg",
+     "image_via": "og:image",
+     "url": "https://noisypixel.net/astrae-oratio-pc-demo-new-characters-boss/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-11-27",
-     "n": 2,
+     "headline": "Astrae Oratio Reveals Key Characters and Story Universe",
+     "highlight": "",
+     "image": null,
      "source": "NC",
-     "title": "Astrae Oratio Reveals Key Characters and Story Universe",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VM3hoTlBOZXBFbEZSSkpDNzhRSDh6Y0ZKM3J1LVk5bWhLdlE0bmVzS2lBeXFDb0VGalBXMVFIMWcwUmF3a1cxNXNrZ3JtUGpfYWFZa1lNRUlEUm5nc3QzTkEwX0R1MVFEeHZYbzdvSTc?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 3,
-     "source": "한국금융경제신문",
-     "title": "[AGF현장] 엔씨, ‘아스오라’ PC 첫 시연",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KeTZtb1ZVd1FWZXUzNVJnUXl2NUZld1QxUGpWOElxOGI2d0liMXJNZEJ1TzNvTGdIYWc1RFZFMTF6aUlUVW5IVG9yeDl1TTJOdDVZRUdwRFRldDNBeUtIYk05MFZGSWZNMTVSQ9IBcEFVX3lxTE45MXZpNVZ3eVctOWtMUEZ1V3JKRHBNdWRocTZnbFdJZW5uLTJab2JHWE11S1hGOEQ3N216V20yTzFua0ljYlZpSE42RS03T1ZEcldTRFE4cU5ZQnBCd3pEUm1yTmRJaTUyTXFaYm5FaVo?oc=5"
+     "source_icon": "https://assets.playnccdn.com/static-company/blog/img/icon-512.png",
+     "url": "https://about.nc.com/en/news/article/astraeoratio_update_260512",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",

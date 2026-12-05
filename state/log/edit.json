@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-03T15:31:04+00:00",
-"text": "2026-12-03 第 6 バッチを出刊：ILLIT（1 版面・4 本・残り 3 版面） · token 新規入力 1,140・キャッシュ読み 8.4万・出力 482",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.91,
-"mem_total": 16868655104,
-"mem_free": 15939145728,
-"disk_used": 10458808320,
-"disk_free": 63351713792,
-"disk_total": 73810522112,
-"peak": 438800384
-},
-"batch": 6,
-"boards": [
-"ILLIT"
-],
-"stories": 4,
-"left": 3,
-"edited": 21,
-"run": 1796308445.9996178,
-"tok": {
-"in": 2,
-"cw": 1138,
-"cr": 83775,
-"out": 482,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 85397
-},
-{
 "at": "2026-12-03T15:45:01+00:00",
 "text": "2026-12-03 第 1 バッチを出刊：The Mandalorian（1 版面・5 本・残り 2 版面） · token 新規入力 4.5万・キャッシュ読み 35.4万・出力 1,611",
 "level": "ok",
@@ -2063,5 +2031,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 171341
+},
+{
+"at": "2026-12-05T00:03:49+00:00",
+"text": "2026-12-05 第 7 バッチを出刊：Astrae Oratio（1 版面・2 本・残り 8 版面） · token 新規入力 763・キャッシュ読み 17.2万・出力 772",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.65,
+"mem_total": 16868786176,
+"mem_free": 15785549824,
+"disk_used": 10463059968,
+"disk_free": 63347462144,
+"disk_total": 73810522112,
+"peak": 620519424
+},
+"batch": 7,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 2,
+"left": 8,
+"edited": 15,
+"run": 1796423977.1410315,
+"tok": {
+"in": 4,
+"cw": 759,
+"cr": 171735,
+"out": 772,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 173270
 }
 ]
