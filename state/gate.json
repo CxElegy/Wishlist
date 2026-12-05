@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-05T17:55:39+00:00",
+ "checked": "2026-12-05T18:18:04+00:00",
  "fired": {
   "at": "2026-12-05T17:41:51+00:00",
   "results": {
@@ -114,29 +114,29 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "FROM",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:世界最強の魔女、始めました",
+    "lib:F1",
+    "lib:SPY×FAMILY",
+    "lib:サッカー日本代表",
+    "lib:呪術廻戦",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃",
     "滑雪",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-05T17:45:52+00:00",
+   "last_batch": "2026-12-05T18:00:43+00:00",
    "last_error": {},
    "need": true,
-   "prog": 73,
+   "prog": 77,
    "prog_day": "2026-12-06",
-   "ripe": [
-    "FROM",
-    "猫用品"
-   ],
-   "sig": "97f217b0da2f",
+   "ripe": [],
+   "sig": "8cd2e7eb94d8",
    "token_cap": 1000000,
-   "tokens_today": 109687,
-   "why": "整理待ちの記事 36 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 116311,
+   "why": "整理待ちの記事 94 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -413,11 +413,11 @@
    "runs": 16
   },
   "2026-12-06": {
-   "batches": 4,
-   "cr": 1870962,
-   "cw": 100329,
-   "in": 50,
-   "out": 9308,
+   "batches": 7,
+   "cr": 2513349,
+   "cw": 104841,
+   "in": 67,
+   "out": 11403,
    "runs": 2
   }
  }
