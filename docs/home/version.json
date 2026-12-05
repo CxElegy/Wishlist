@@ -1,14 +1,14 @@
 {
- "admin": "005a757debc3",
- "admin-ai": "55efb73ff7fb",
+ "admin": "2fa10e382a56",
+ "admin-ai": "592a649d887a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "4b00984c"
+   "0278c5f5"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "446f5b6d"
+   "7104eb9e"
   ]
  },
  "admin-boards": "50e52ed99e8b",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "adc3f1019f5d",
+ "admin-emblem": "037db7d41318",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "4957f34a"
+   "f176a2db"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "51bef6fa22bc",
+ "admin-now": "4601114296e0",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "43eccc63"
+   "d4fd93f2"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "37f8496b"
+   "e74e4e30"
   ]
  },
- "admin-system": "d6a25bbe76b7",
+ "admin-system": "a4dc4c1ddb61",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "139a9330"
+   "2672b5d1"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "974aec8a"
+   "cd12fb39"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "505d5391"
   ]
  },
- "index": "e3f521c923f7",
+ "index": "db60ba8a96d5",
  "index_marks": {
   "front": [
    "トップ",
-   "198a952d"
+   "f3b1dab5"
   ],
   "picks": [
    "気になるかも？",
@@ -109,7 +109,7 @@
   ],
   "w-130724c0": [
    "猫用品",
-   "6e36b697"
+   "d878a49f"
   ],
   "w-2309d720": [
    "ぐでたま",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "0504a404"
+   "b63a35d8"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "aed52b49"
+   "77a27207"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "f4d006b6"
   ]
  },
- "updated": "12.06 02:43",
+ "updated": "12.06 02:49",
  "wishlist": "015083066fb8"
 }

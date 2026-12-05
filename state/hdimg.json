@@ -2918,6 +2918,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iULl2.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV3Nf.img": {
   "w": 1280,
   "h": 720,
@@ -5233,9 +5239,9 @@
   "target": 720,
   "v": 3
  },
- "https://ocmsmedia.sfccn.com/vod-4310da/image/default/97C16BA779A24FE689D82F3F32B1B2D1-6-2.png": {
-  "w": 1024,
-  "h": 576,
+ "https://ocmsmedia.sfccn.com/vod-4310da/image/default/A752B29E205C490485F25BD28801CFF8-6-2.png": {
+  "w": 500,
+  "h": 281,
   "target": 720,
   "v": 3
  },
@@ -6670,12 +6676,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.2HtmW-ol4xrS0mULg-NPVg&pid=News&w=524": {
-  "w": 524,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -6890,6 +6890,12 @@
  "https://www.bing.com/th?id=ONUT.GmsNov4BSMvmdIsum6wxrQ&pid=News&w=700": {
   "w": 700,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HWdcgNxEvY7vdGEl1tjyZg&pid=News&w=700": {
+  "w": 700,
+  "h": 525,
   "target": 720,
   "v": 3
  },
