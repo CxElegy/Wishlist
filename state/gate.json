@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-04T23:43:54+00:00",
+ "changed": true,
+ "checked": "2026-12-05T00:18:03+00:00",
  "fired": {
   "at": "2026-12-04T23:43:54+00:00",
   "results": {
@@ -109,8 +109,6 @@
     "sig": "7357e18438cc"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
     "ILLIT",
     "The Mandalorian",
     "Vaundy",
@@ -123,42 +121,34 @@
     "lib:【推しの子】",
     "lib:スプラトゥーン3",
     "lib:ポケットモンスター",
-    "lib:ユニクロ",
+    "lib:葬送のフリーレン",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "日本顶级网球赛事",
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-04T23:30:34+00:00",
+   "last_batch": "2026-12-04T23:51:17+00:00",
    "last_error": {
     "at": "2026-12-04T04:43:48+00:00",
     "text": "出刊に失敗：No module named 'requests'"
    },
    "need": true,
-   "prog": 190,
+   "prog": 210,
    "prog_day": "2026-12-05",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "日本顶级网球赛事",
     "滑雪",
     "绝区零"
    ],
-   "sig": "7357e18438cc",
+   "sig": "979b3720619f",
    "token_cap": 1000000,
-   "tokens_today": 291873,
-   "why": "整理待ちの記事 133 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 335252,
+   "why": "整理待ちの記事 113 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -427,12 +417,12 @@
    "runs": 17
   },
   "2026-12-05": {
-   "batches": 8,
-   "cr": 4495562,
-   "cw": 264410,
-   "in": 123,
-   "out": 27340,
-   "runs": 5
+   "batches": 9,
+   "cr": 4904190,
+   "cw": 305942,
+   "in": 137,
+   "out": 29173,
+   "runs": 6
   }
  }
 }
