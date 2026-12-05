@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-03T23:45:12+00:00",
-"text": "2026-12-04 第 1 バッチを出刊：FROM（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 4.8万・キャッシュ読み 68.2万・出力 2,966",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.68,
-"mem_total": 16868786176,
-"mem_free": 15919734784,
-"disk_used": 10423808000,
-"disk_free": 63386714112,
-"disk_total": 73810522112,
-"peak": 462422016
-},
-"batch": 1,
-"boards": [
-"FROM"
-],
-"stories": 1,
-"left": 0,
-"edited": 18,
-"run": 1796341062.5740936,
-"tok": {
-"in": 21,
-"cw": 47541,
-"cr": 681884,
-"out": 2966,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 732412,
-"secs": 450,
-"run_tok": {
-"in": 21,
-"cw": 47541,
-"cr": 681884,
-"out": 2966,
-"calls": 11,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-04T01:30:55+00:00",
 "text": "2026-12-04 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy ほか 7（13 版面・35 本・残り 1 版面） · token 新規入力 4.8万・キャッシュ読み 50.5万・出力 2,899",
 "level": "ok",
@@ -2068,5 +2027,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 73893
+},
+{
+"at": "2026-12-05T09:01:23+00:00",
+"text": "2026-12-05 第 4 バッチを出刊：漫威电影（1 版面・5 本・残り 3 版面） · token 新規入力 1,582・キャッシュ読み 7.3万・出力 403",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.56,
+"mem_total": 16868786176,
+"mem_free": 15933747200,
+"disk_used": 10441732096,
+"disk_free": 63368790016,
+"disk_total": 73810522112,
+"peak": 450879488
+},
+"batch": 4,
+"boards": [
+"漫威电影"
+],
+"stories": 5,
+"left": 3,
+"edited": 21,
+"run": 1796459658.0938778,
+"tok": {
+"in": 2,
+"cw": 1580,
+"cr": 73290,
+"out": 403,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 75275
 }
 ]
