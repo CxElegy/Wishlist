@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "89222ec557a8",
+ "edit_sig": "90a9ee1fb45d",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -389,17 +389,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "元世界ランク4位の錦織圭が5日、有明コロシアムでジュニア選手たちとヒッティング練習を行った。",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭 有明でジュニアとヒッティング、エキシビション前日に軽快な動き披露＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/f14bf2198c8ad7b6c5fdc7e86fd518e2462b6696"
+     "headline": "錦織圭 有明でジュニアとヒッティング、エキシビション前日に軽快な動き披露＜男子テニス＞",
+     "highlight": "エキシビション前日",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015004-tennisnet-000-3-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/f14bf2198c8ad7b6c5fdc7e86fd518e2462b6696",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
