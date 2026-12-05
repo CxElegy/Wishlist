@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "ab19d28754e9",
+ "edit_sig": "3bf74f88d7f7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -691,15 +691,6 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 2,
-     "source": "山陽新聞",
-     "title": "『ROCK IN JAPAN FESTIVAL 2026』タイムテーブル発表 Vaundy、BUMP OF CHICKEN、Adoらがメインステージのトリに",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbTdYNEFRRVFleXU0alVOSjJmMjRfU3dLTDUwc25zaGxPeWZsUVJMMkRfTjJhajE3RGVwVmlFUXFiVzViU0lZRC1fcWpPZHZIN0hNcTJ2a2lpcU1KZ2JhZnUyaGtEcXZ6b203a1JqNnJlcUQ2TS15QmQ1VWFpdXlKUWNzejR3WFdPTmlmVmpYemJqbVk0NUhLem5zNDloS3lOYWdOSGQ0WDdkemZnQUtFUEJobXJGcnNBLUUtYWt5d08?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -713,6 +704,16 @@
      "source_icon": "https://www.google.com/s2/favicons?domain=nicovideo.jp&sz=128",
      "url": "https://news.nicovideo.jp/watch/nw20087318?news_ref=search_search",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "『ROCK IN JAPAN FESTIVAL 2026』タイムテーブル発表 Vaundy、BUMP OF CHICKEN、Adoらがメインステージのトリに",
+     "highlight": "メインステージのトリ",
+     "image": "https://static.sanyonews.jp/image/article/size1/9/0/f/2/90f2fac13399752a17edd8c356ff1d3e_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1939627?rct=oricon_music&kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3E",
+     "weight": "normal"
     }
    ],
    "subtitle": "演唱会",
