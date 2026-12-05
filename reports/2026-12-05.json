@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "686a3aefea82",
+ "edit_sig": "e29faaf1dfd9",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -189,27 +189,8 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 4,
-     "source": "ｄメニューニュース",
-     "title": "夕張 マウントレースイスキー場 5日オープン予定 安全祈願祭で無事故祈る",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS2hXLUNBNzFTcUI1T3p4WE5Ga0VTek15VzRseTZHMWRWWkhZY1JlRVk4RnBpNHRMc2FvNTdpQTRQWVNlZHhnRXg3elpoYXBwZy0tenpTWDBsUUdXUnJ4Rm04MV80YXNYMm1CMGExa2ZEY096ZW11NXZWaUhrcDdia1p30gGCAUFVX3lxTFBLaFctQ0E3MVNxQjVPenhYTkZrRVN6TXlXNGx5NkcxZFZaSFljUmVFWThGcGk0dExzYW81N2lBNFBZU2VkeGdFeDd6WmhhcHBnLS16elNYMGxRR1dScnhGbTgxXzRhc1gybUIwYTFrZkRjT3plbXU1dlZpSGtwN2JrWnc?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-02",
-     "headline": "湯沢町「かぐらスキー場」今シーズンの営業開始 週末の雪で滑走可能に【新潟】（UX新潟テレビ21）",
-     "highlight": "",
-     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000006-niigatatvv-000-1-view.jpg?exp=10800",
-     "image_via": "og:image",
-     "url": "https://news.yahoo.co.jp/articles/cd0a4549bbe7d0fee407541c5c741b6a0c49c30c",
-     "weight": "hero"
-    },
     {
      "blurb": "鳥取県大山町がスキー場を通年型リゾートへ転換する方針を示した。",
      "date": "2026-12-04",
@@ -228,6 +209,26 @@
      "image": "https://ni.yam.com/20261205/jp-prt-51098-22-1-261205031822882-ec2542a2d062667a.webp",
      "image_via": "og:image",
      "url": "https://n.yam.com/Article/20261205906515",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "夕張 マウントレースイスキー場 5日オープン予定 安全祈願祭で無事故祈る",
+     "highlight": "5日オープン予定",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1420856.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/amp/article/hokkaido/region/hokkaido-1420856",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "湯沢町「かぐらスキー場」今シーズンの営業開始 週末の雪で滑走可能に【新潟】",
+     "highlight": "営業開始",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-00000006-niigatatvv-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/cd0a4549bbe7d0fee407541c5c741b6a0c49c30c",
      "weight": "normal"
     }
    ],
