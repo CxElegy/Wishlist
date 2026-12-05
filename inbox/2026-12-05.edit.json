@@ -270,7 +270,8 @@
   "FROM": 1,
   "猫用品": 1,
   "Astrae Oratio": 3,
-  "The Mandalorian": 3
+  "The Mandalorian": 3,
+  "チェーンソーマン": 3
  },
  "哈利波特剧集": [
   {
@@ -484,6 +485,39 @@
    "refs": [
     3
    ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "『ハンターハンター』『嘘喰い』『チェンソーマン』Kindle版が「50％オフ」となる超お得なクーポンセール開催中！",
+   "highlight": "50％オフ",
+   "blurb": "Kindle版が50％オフとなるクーポンセールが開催中。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Chainsaw Man’s Bomb Devil Returns to Crunchyroll for Adorable New Exclusive Release",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "《鏈鋸人》Milky Boar Pochita 公仔 預計於2月左右登場!",
+   "highlight": "2月左右",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2027-02-01",
+    "label": "発売予定"
+   }
   }
  ]
 }

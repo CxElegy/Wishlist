@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "2a7355f9f98e",
+ "edit_sig": "2ae524a6a970",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -560,31 +560,43 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Kindle版が50％オフとなるクーポンセールが開催中。",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "コラボカフェ",
-     "title": "《鏈鋸人》Milky Boar Pochita 公仔 預計於2月左右登場!",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0lhSlpLbzFIR29LaDJON013NjFHYUI0TV9GVEhORkVxOGcxN3o0bFFIR1ZqTlRscjVUVGFlbFlOYjd0SXd5RVNpelc5VXRTUnExWFN0Rmxyaklkc0RFUjZYQlplcVMzTFNqQmprb2hjMm52ZlFadXRtdUY3X0tDOGtHbU5XWUFsVU5BUHlGSmV1N3VaZlliblVKc1Z4Z2FwN2dMOQ?oc=5"
+     "headline": "『ハンターハンター』『嘘喰い』『チェンソーマン』Kindle版が「50％オフ」となる超お得なクーポンセール開催中！",
+     "highlight": "50％オフ",
+     "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A-2026-10-02T224032.517-952x1024.jpg",
+     "image_via": "转载 news.denfaminicogamer.jp",
+     "url": "https://news.nicovideo.jp/watch/nw20089610?news_ref=search_search",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "Essential Japan",
-     "title": "Chainsaw Man’s Bomb Devil Returns to Crunchyroll for Adorable New Exclusive Release",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVlabDh1dl8zR1ZJRFJ0bkx4bWFwUFZEeGc4VV9WdlRMN0xzbDBBallPWXRDOWpsaklwbmtWNnZPU3BDa1luRWp1TkFKR0h1RWh3RTBNVnMydDQ4QjY3UVB0Qy1acDVtbjZuSWVUUGV2Y1dBR3JxNEhxOVZXNmhFTkZaX01PVkdHY1hmZnNDb1pHSnhMc0JOM0gyRGx1UHdIOXBGVENWQzF2NVJKc3FiajVlM3E3a1U?oc=5"
+     "headline": "Chainsaw Man’s Bomb Devil Returns to Crunchyroll for Adorable New Exclusive Release",
+     "highlight": "",
+     "image": "https://cdn.essential-japan.com/wp-content/uploads/2026/12/Chainsaw-Man-Bomb-Girl-16-Inch-Plush-0.webp",
+     "image_via": "og:image",
+     "url": "https://essential-japan.com/news/chainsaw-mans-bomb-devil-returns-to-crunchyroll-for-adorable-new-exclusive-release/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 3,
-     "source": "ニコニコニュース",
-     "title": "『ハンターハンター』『嘘喰い』『チェンソーマン』Kindle版が「50％オフ」となる超お得なクーポンセール開催中！『ワ",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tdGo3NDg5ZWtQeDRucmZZc3lLTy1IMDBHUXljSDBXbHJ4S2NLVkl0VkRWRjF4c19YczJsSGd1Nk13RWM2VXhDNHVqSHlJUXo3MF96ZmpCdnFqREVTd01MOVZQNVpuTmpWQjlzTUt5VUdwNVU?oc=5"
+     "event": {
+      "date": "2027-02-01",
+      "label": "発売予定"
+     },
+     "headline": "《鏈鋸人》Milky Boar Pochita 公仔 預計於2月左右登場!",
+     "highlight": "2月左右",
+     "image": "https://collabo-cafe.com/wp-content/uploads/chainsawman-prize-furyu-milky-boa-pochita-mascot-2027-featured.jpg",
+     "image_via": "og:image",
+     "url": "https://collabo-cafe.com/zh-hant/events/collabo/chainsawman-prize-furyu-milky-boa-pochita-mascot-2027/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
