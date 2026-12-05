@@ -141,11 +141,61 @@
   "target": 720,
   "v": 3
  },
- "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b06f8bbb03153173bdd588c/1796484741271/https-%3Ageektyrant.com%3Anews%3Amarvel-unleashes-an-insane-final-avengers-doomsday-trailer-and-it-looks-freakin-awesome.jpg?format=1500w": {
-  "w": 1920,
-  "h": 1080,
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ijqgw9zesgj31ll0viqv5.jpg": {
+  "w": 2000,
+  "h": 1094,
   "target": 720,
-  "v": 3
+  "v": 3,
+  "local": "pics/c664d206e864c549.webp",
+  "out": [
+   1280,
+   700
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    10,
+    8,
+    9,
+    7,
+    7,
+    9,
+    9,
+    6,
+    6,
+    10,
+    8,
+    9
+   ],
+   [
+    2,
+    4,
+    11,
+    6,
+    7,
+    13,
+    10,
+    4,
+    13,
+    8,
+    10,
+    11
+   ]
+  ],
+  "c": "#483666",
+  "k": [
+   0.351,
+   0.126,
+   0.993,
+   0.987
+  ],
+  "p": [
+   0.027,
+   0.096,
+   0.974,
+   0.944
+  ]
  },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
@@ -2210,12 +2260,6 @@
   "target": 1280,
   "v": 3
  },
- "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
   "w": 1508,
   "h": 1114,
@@ -2920,6 +2964,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images2.minutemediacdn.com/image/upload/c_crop,x_183,y_419,w_816,h_459/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/308/01m927j5pc95pv0kjwsp.jpg": {
+  "w": 1440,
+  "h": 810,
+  "target": 1280,
+  "v": 3
+ },
  "https://images2.minutemediacdn.com/image/upload/c_crop,x_89,y_59,w_2363,h_1329/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/385/01m8s8djfkx7r1atwbab.jpg": {
   "w": 1440,
   "h": 810,
@@ -3054,12 +3104,6 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iV3Nf.img": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iVOTb.img": {
@@ -3592,6 +3636,12 @@
   "w": 640,
   "h": 335,
   "target": 720,
+  "v": 3
+ },
+ "https://imgpai.thepaper.cn/pphimage/20261205/942f15df-c9e5-4fbb-88cf-b571f43f5243.jpg": {
+  "w": 900,
+  "h": 300,
+  "target": 1280,
   "v": 3
  },
  "https://imgpai.thepaper.cn/pphimage/20261205/e227d324-afd2-446b-807f-c7dbc326e63f.jpg": {
@@ -6928,52 +6978,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Al7wpFaZdcBfowODehY3mQ&pid=News&w=330": {
-  "w": 330,
-  "h": 330,
-  "target": 720,
-  "v": 3,
-  "blur": 0.53,
-  "local": "pics/8a1f4476660495bb.webp",
-  "out": [
-   720,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    7,
-    15,
-    16,
-    7,
-    10,
-    10,
-    10,
-    7,
-    7,
-    4,
-    5
-   ],
-   [
-    3,
-    5,
-    9,
-    12,
-    16,
-    10,
-    7,
-    5,
-    11,
-    8,
-    6,
-    8
-   ]
-  ],
-  "c": "#6b474b",
-  "k": null,
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.EmzUNxcp4yGN2AZhKNH_Aw&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7049,12 +7053,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.LmjG-RUL7HBBEOnVbNfeLA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7065,6 +7063,12 @@
  "https://www.bing.com/th?id=ONUT.Mc8RXOqg2tX7SvljBHaCQA&pid=News&w=700": {
   "w": 700,
   "h": 467,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.MuSnunnhkm3G-kDiiySMIw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -7189,12 +7193,6 @@
   "v": 3,
   "blur": 0.42
  },
- "https://www.bing.com/th?id=ONUT._M7KSOXApfgoIO0XmXPs5w&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7309,6 +7307,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.e-wkFeRcE25mFgrACCIBNA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7385,6 +7389,18 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.kG1NwGKEAEBpsyGGYZWQaw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.mDTgh4VCG3N_FUWY3ZRM5Q&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.mwPrmLU6KKTlEFhPvsci7g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7452,12 +7468,6 @@
  "https://www.bing.com/th?id=ONUT.r5ygUeLBzOnmzzj9iNIdwQ&pid=News&w=360": {
   "w": 360,
   "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.rgWMUvjNrb3Sdr9Ut1yozg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7918,12 +7928,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
   "w": 1672,
   "h": 941,
@@ -8293,6 +8297,62 @@
    0.421,
    0.959,
    0.551
+  ]
+ },
+ "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 720,
+  "v": 3,
+  "local": "pics/cadca34bafcd2253.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    2,
+    2,
+    19,
+    19,
+    6,
+    6,
+    13,
+    22,
+    5,
+    2,
+    2
+   ],
+   [
+    1,
+    10,
+    5,
+    5,
+    49,
+    5,
+    6,
+    4,
+    7,
+    5,
+    2,
+    1
+   ]
+  ],
+  "c": "#8c8ba5",
+  "k": [
+   0.278,
+   0.111,
+   0.722,
+   0.786
+  ],
+  "p": [
+   0.225,
+   0.3,
+   0.815,
+   0.49
   ]
  },
  "https://wx4.sinaimg.cn/orj480/008eBViFly1iji6ka82xkj30k00zk0ug.jpg": {
