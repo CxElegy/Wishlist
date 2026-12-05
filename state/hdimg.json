@@ -3080,57 +3080,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iUfru.img": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.517,
-  "local": "pics/fcc77ec822b996cd.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    10,
-    10,
-    14,
-    9,
-    11,
-    23,
-    6,
-    5,
-    2,
-    1,
-    2
-   ],
-   [
-    6,
-    10,
-    9,
-    7,
-    8,
-    8,
-    8,
-    10,
-    9,
-    9,
-    9,
-    7
-   ]
-  ],
-  "c": "#302679",
-  "k": null,
-  "p": [
-   0.43,
-   0.333,
-   0.578,
-   0.668
-  ]
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2imOar.img": {
   "w": 1280,
   "h": 720,
@@ -3628,6 +3577,12 @@
  "https://imgopt.asahi.com/ogp/AS20261128002059_comm.jpg": {
   "w": 640,
   "h": 335,
+  "target": 720,
+  "v": 3
+ },
+ "https://imgpai.thepaper.cn/pphimage/20261205/e227d324-afd2-446b-807f-c7dbc326e63f.jpg": {
+  "w": 900,
+  "h": 1200,
   "target": 720,
   "v": 3
  },
@@ -5786,12 +5741,6 @@
   "target": 720,
   "v": 3
  },
- "https://q2.itc.cn/q_70/images03/20261205/d35bfc04662b49b6b23a91b54ad20d96.jpeg": {
-  "w": 504,
-  "h": 898,
-  "target": 1280,
-  "v": 3
- },
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
   "h": 1064,
@@ -5814,6 +5763,12 @@
   "w": 1116,
   "h": 567,
   "target": 1280,
+  "v": 3
+ },
+ "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 720,
   "v": 3
  },
  "https://qooah.com/wp-content/uploads/2026/11/1239087212391270283.webp": {
@@ -7528,6 +7483,13 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
+  "w": 525,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.272
+ },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
   "h": 393,
@@ -8138,57 +8100,6 @@
   "h": 695,
   "target": 720,
   "v": 3
- },
- "https://www.thepaper.cn/_next/static/media/wechat.ebe50fdd.png": {
-  "w": 468,
-  "h": 528,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.483,
-  "local": "pics/06c20c63fbde8312.webp",
-  "out": [
-   1135,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    10,
-    11,
-    9,
-    8,
-    10,
-    10,
-    10,
-    9,
-    10,
-    10,
-    1
-   ],
-   [
-    3,
-    8,
-    9,
-    9,
-    9,
-    9,
-    10,
-    9,
-    8,
-    6,
-    14,
-    4
-   ]
-  ],
-  "c": "#adadad",
-  "k": [
-   0.057,
-   0.051,
-   0.932,
-   0.934
-  ],
-  "p": null
  },
  "https://www.thepinknews.com/wp-content/uploads/2026/11/child-actor-hbo-harry-potter-jk-rowling_37b25a.jpg": {
   "w": 1996,
