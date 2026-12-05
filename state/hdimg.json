@@ -2169,6 +2169,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/orion-tour-bus-safety-meeting-2026.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "target": 720,
+  "v": 3
+ },
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-518ae3fc174f4ebb96a954497d449022-20261202-05eeed.jpg": {
   "w": 1350,
   "h": 1350,
@@ -2744,8 +2750,53 @@
  "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg": {
   "w": 800,
   "h": 533,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.447,
+  "local": "pics/8403fe5f8e22b735.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    3,
+    21,
+    19,
+    6,
+    10,
+    8,
+    10,
+    9,
+    11,
+    2,
+    0
+   ],
+   [
+    5,
+    4,
+    10,
+    8,
+    9,
+    8,
+    8,
+    12,
+    13,
+    13,
+    4,
+    5
+   ]
+  ],
+  "c": "#bcd1e3",
+  "k": [
+   0.181,
+   0.139,
+   0.811,
+   0.896
+  ],
+  "p": null
  },
  "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026120409154151747_1.jpg": {
   "w": 1200,

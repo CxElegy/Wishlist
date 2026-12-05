@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "959fccb4ca37",
+ "edit_sig": "b1f0bd0c1d8b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -151,17 +151,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "日本スキー場開発の四半期決算は赤字が拡大した。",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "信濃毎日新聞デジタル",
-     "title": "四半期決算◆日本スキー場開発、赤字拡大",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQLUwtaXp6WERGbkdvaGg4MkQ1SVkxUlZHOXRRVkl3cmNVX3JRSFAxZmFOSVh6NVdiWmU3Q1JkZDZZeTd1MDZQMEVvS3RPMzBjYVBqYnBaM19OcGh3VTJMdEZQNUdGN3RMOV93bnEwNXo?oc=5"
+     "headline": "四半期決算◆日本スキー場開発、赤字拡大",
+     "highlight": "赤字拡大",
+     "image": "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg",
+     "image_via": "og:image",
+     "url": "https://www.shinmai.co.jp/news/article/gf01dc996ao6gaeo67bpdf3g",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
