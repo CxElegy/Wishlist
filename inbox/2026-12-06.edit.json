@@ -184,7 +184,8 @@
    "refs": [
     1,
     4,
-    7
+    7,
+    9
    ],
    "image": "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330"
   },
@@ -231,7 +232,7 @@
   "漫威电影": 24,
   "GTA 6": 26,
   "三星手机": 14,
-  "周杰伦": 7,
+  "周杰伦": 10,
   "ILLIT": 3,
   "チェーンソーマン": 3,
   "哈利波特剧集": 3,
@@ -240,7 +241,8 @@
   "猫用品": 1,
   "dota2": 5,
   "Astrae Oratio": 4,
-  "A2O LITE": 3
+  "A2O LITE": 3,
+  "绝区零": 3
  },
  "チェーンソーマン": [
   {
@@ -380,6 +382,32 @@
    "weight": "lead",
    "refs": [
     3
+   ],
+   "image": "https://isp.edailystatic.com/data/isp/image/2026/12/04/isp20261204000066.1280x.8.jpg"
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "『ゼンレスゾーンゼロ』Ver.3.4が12月2日リリース",
+   "highlight": "12月2日リリース",
+   "blurb": "Ver.3.4が12月2日に配信開始された。",
+   "weight": "hero",
+   "refs": [
+    3
+   ],
+   "event": {
+    "date": "2026-12-02",
+    "label": "リリース"
+   },
+   "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1302182_1.jpg"
+  },
+  {
+   "headline": "Zenless Zone Zero Spotlights Sunbringer in New Character Highlight Video",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "5da27ad3e617",
+ "edit_sig": "cf4618de2aa6",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -572,34 +572,8 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-05",
-     "n": 8,
-     "source": "新浪网",
-     "title": "我想起来了 我是周杰伦粉丝(⁎⁍̴̛ᴗ⁍̴̛⁎) ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EWHdtLUl3Yjc3Vk4xS2I4UmZSVmgtTUNzTm5SMU9qVi1yQUZSRjhQRUJ0bjluZDJ0UGN4R2ZvN3pMcFdZM2Nzb1ZVVHRvZjFub0VBMmtqZnVDVjFRUjE4ZU9vVQ?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 10,
-     "source": "腾讯新闻",
-     "title": "人称白巧克力，周杰伦眼中的自己，人类传球天花板！​",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XTVF1UFhoT1RIeTVmNXJKdTZ6bFM3ZUhHN0padmtCMVhJOWlOR1hhSmNVekRac2gxVG05UGFtZGJYSGxqM2o0U1h3ZWVDc2c1QmE0OVB3?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-05",
-     "headline": "多人强闯周杰伦演唱会，现场有人大喊：我们付钱了不用管，安保阻拦未果，目前警方介入处理。 #周杰伦 #演唱会 #安全第一 （来源：新闻晨报）",
-     "highlight": "",
-     "image": "https://q4.itc.cn/q_70/images03/20261205/30260e1950ee42ae9d2e6efdf2f617be.jpeg",
-     "image_via": "og:image",
-     "url": "https://m.sohu.com/a/1110794474_121443915/?pvid=000115_3w_a",
-     "weight": "hero"
-    },
     {
      "blurb": "广州天河体育中心周杰伦演唱会外场有人拉开围挡强闯，民警已介入处理。",
      "date": "2026-12-05",
@@ -619,6 +593,16 @@
      "image_via": "正文图（3 枚から）",
      "url": "https://yule.360.com/detail/5330290",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "孙燕姿、周杰伦的演唱会你看了吗？广州凭什么接住井喷的演出流量",
+     "highlight": "",
+     "image": "https://ocmsmedia.sfccn.com/vod-4310da/image/default/A752B29E205C490485F25BD28801CFF8-6-2.png",
+     "image_via": "JSON-LD",
+     "url": "https://www.21jingji.com/article/20261205/herald/b2b7432b30a227f0e6cd01f6ece05695.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
@@ -637,33 +621,31 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 1,
-     "source": "HappyGamer",
-     "title": "Zenless Zone Zero Spotlights Sunbringer in New Character Highlight Video",
-     "url": "https://happygamer.com/zenless-zone-zero-sunbringer-highlight-trailer-192323/"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 2,
-     "source": "GameWith",
-     "title": "ゼンレスゾーンゼロの評価とアプリ情報",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QSU5zUFhJUG93Yk1rMWVnamttZ3Q2VHdCVUtMMXNyUVRiRlo1RzQ5b01YQ0daamRUa21XSmJBTWNLc185U1E?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "Ver.3.4が12月2日に配信開始された。",
      "date": "2026-12-04",
+     "event": {
+      "date": "2026-12-02",
+      "label": "リリース"
+     },
      "headline": "『ゼンレスゾーンゼロ』Ver.3.4が12月2日リリース",
-     "highlight": "",
+     "highlight": "12月2日リリース",
      "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1302182_1.jpg",
      "image_via": "og:image",
      "url": "https://news.dellows.jp/1302182/",
      "weight": "hero"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "Zenless Zone Zero Spotlights Sunbringer in New Character Highlight Video",
+     "highlight": "",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-spotlights-sunbringer-in-new-character-highlight-video.jpg",
+     "image_via": "og:image",
+     "url": "https://happygamer.com/zenless-zone-zero-sunbringer-highlight-trailer-192323/",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
@@ -742,8 +724,8 @@
      "date": "2026-12-04",
      "headline": "[포토] A2O LITE, 볼하트에 심쿵",
      "highlight": "",
-     "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000066.800x.0.jpg",
-     "image_via": "og:image",
+     "image": "https://isp.edailystatic.com/data/isp/image/2026/12/04/isp20261204000066.1280x.8.jpg",
+     "image_via": "AI 挑选",
      "url": "https://isplus.com/article/view/isp202612040068",
      "weight": "lead"
     }
