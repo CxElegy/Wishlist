@@ -71,7 +71,6 @@
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
   "https://www.shinmai.co.jp/news/article/gf01dc996ao6gaeo67bpdf3g": "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg",
   "https://www.sina.cn/news/detail/5371454571151586.html": "http://wx1.sinaimg.cn/middle/008u3Tttly1ijls4y1axnj31jk111auo.jpg",
-  "https://www.sina.cn/news/detail/5372533336965884.html": "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg",
   "https://www.slist.kr/news/articleView.html?idxno=787201": "https://cdn.slist.kr/news/thumbnail/202612/787201_1201357_723_v150.jpg",
   "https://www.sportskeeda.com/pokemon/best-great-league-teams-pokemon-go-season-adventures-abound": "https://staticg.sportskeeda.com/editor/2026/12/ca72c-17961322750234-1920.jpg",
   "https://www.starnewskorea.com/zh/business-life/2026/11/30/2026113010310127570": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/11/2026113010310127570_1.jpg",
@@ -1210,27 +1209,6 @@
   },
   {
    "batch": 3,
-   "because": "周杰伦",
-   "date": "2026-12-04",
-   "hits": [],
-   "image": "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg",
-   "kind": "board",
-   "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
-   "score": 7,
-   "source": "新浪网",
-   "taste": [
-    [
-     "作品:周杰伦",
-     3
-    ]
-   ],
-   "title": "#周杰伦[超话]#周杰伦嘉年华II世界巡回演唱会时光机广州 歌单day1 ​",
-   "url": "https://www.sina.cn/news/detail/5372533336965884.html",
-   "words": [],
-   "work": "周杰伦"
-  },
-  {
-   "batch": 4,
    "because": "漫威电影",
    "date": "2026-12-04",
    "hits": [],
@@ -1335,7 +1313,7 @@
    "work": "ぐでたま"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "The Mandalorian",
    "date": "2026-12-03",
    "hits": [],
@@ -1434,7 +1412,7 @@
    "work": "滑雪"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "滑雪",
    "date": "2026-12-04",
    "hits": [],
@@ -1914,11 +1892,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1926,7 +1904,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
@@ -1934,7 +1912,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]

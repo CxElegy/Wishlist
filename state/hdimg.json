@@ -3572,6 +3572,12 @@
   "target": 720,
   "v": 3
  },
+ "https://imgpai.thepaper.cn/pphimage/20261205/e227d324-afd2-446b-807f-c7dbc326e63f.jpg": {
+  "w": 900,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://inews.gtimg.com/news_ls/OKh3UHaSdI9v5dsFX9xVtTgX4AJhD2TZB09uRGyVlbI4cAA/0": {
   "w": 3840,
   "h": 2160,
@@ -5665,57 +5671,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q3.itc.cn/q_70/images03/20261205/0492e8bc9bf244bba143dd24b7e68cf3.jpeg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.452,
-  "local": "pics/04a6490a7b90fce9.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    12,
-    11,
-    13,
-    16,
-    15,
-    14,
-    10,
-    9,
-    0,
-    0,
-    0
-   ],
-   [
-    6,
-    11,
-    3,
-    3,
-    3,
-    4,
-    3,
-    4,
-    5,
-    23,
-    29,
-    7
-   ]
-  ],
-  "c": "#3c3833",
-  "k": [
-   0.052,
-   0.046,
-   0.75,
-   0.933
-  ],
-  "p": null
- },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
   "w": 1240,
   "h": 930,
@@ -5737,18 +5692,6 @@
  "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
   "w": 1080,
   "h": 1440,
-  "target": 1280,
-  "v": 3
- },
- "https://q8.itc.cn/q_70/images03/20261205/e660eb44c90b4c42be401f6fb68f4b89.jpeg": {
-  "w": 1178,
-  "h": 1979,
-  "target": 1280,
-  "v": 3
- },
- "https://q9.itc.cn/q_70/images03/20261205/d2a1111680124a81b24fbb6fead95085.jpeg": {
-  "w": 890,
-  "h": 517,
   "target": 1280,
   "v": 3
  },
@@ -7451,6 +7394,13 @@
   "h": 411,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
+  "w": 525,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.272
  },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,

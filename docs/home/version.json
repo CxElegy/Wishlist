@@ -1,32 +1,32 @@
 {
- "admin": "9823f1ec6271",
- "admin-ai": "554aa66a4fb5",
+ "admin": "d3a76dddf565",
+ "admin-ai": "07b69fad0ea9",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "11ecabd0"
+   "8240d55f"
   ],
   "tokens": [
    "AI 編集のトークン",
    "07ca3131"
   ]
  },
- "admin-boards": "0c7442aa6ca8",
+ "admin-boards": "c9d449fe967f",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "eb737db7"
+   "c60547e5"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "6d37ae8c9bbd",
+ "admin-emblem": "aa155f25d767",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "57e8731a"
+   "348f45e9"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "c92fee370759",
+ "admin-now": "5b7645232d28",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "79f494ea"
+   "9c2fa3d0"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "0ad3c0cb"
   ]
  },
- "admin-system": "e04ed004335f",
+ "admin-system": "c2c08b898bc8",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "1051c642"
+   "243331c2"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "ed916b9e"
+   "454cd97c"
   ]
  },
  "admin_marks": {},
- "heat": "0c4c36ccc845",
+ "heat": "c1a100e054b2",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "51c4e91c"
+   "b6d07b85"
   ],
   "ranking": [
    "ランキング",
-   "42fb9389"
+   "5bf3ffb7"
   ]
  },
- "index": "b1d8d6c4e647",
+ "index": "02be4b42c172",
  "index_marks": {
   "front": [
    "トップ",
-   "adebb48b"
+   "c2242843"
   ],
   "picks": [
    "気になるかも？",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "da698a88"
+   "770bc286"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "163dbe77"
   ]
  },
- "updated": "12.05 11:50",
+ "updated": "12.05 11:57",
  "wishlist": "61a6dbd16b0f"
 }
