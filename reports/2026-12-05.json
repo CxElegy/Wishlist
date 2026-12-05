@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "edit_sig": "a6d040019e1f",
+ "edit_sig": "d98a635028b7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -366,33 +366,6 @@
     "fg": "#2A1A20",
     "font": "sans",
     "split": true
-   }
-  },
-  {
-   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
-   "facts": [],
-   "name": "日本顶级网球赛事",
-   "pending": [
-    {
-     "date": "2026-12-03",
-     "n": 1,
-     "source": "note",
-     "title": "【ジャパンオープン2026】錦織圭の引退セレモニーと初めてのアルカラス観戦",
-     "url": "https://note.com/painomi_2026/n/nb2bd79856d75"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "ATP・WTA ツアー 日本開催",
-   "theme": {
-    "accent": "#D7F03C",
-    "alt_accent": "#2E7D32",
-    "alt_bg": "#F5F7F2",
-    "alt_fg": "#1F4E79",
-    "bg": "#1F4E79",
-    "fg": "#F5F7F2",
-    "font": "sans",
-    "split": false
    }
   },
   {
@@ -996,6 +969,31 @@
     "fg": "#1E3932",
     "font": "serif",
     "split": true
+   }
+  },
+  {
+   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-03",
+    "headline": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
+    "url": "https://www.sanyonews.jp/article/2014298?rct=oricon_news&kw=%E7%A6%8F"
+   },
+   "name": "日本顶级网球赛事",
+   "quiet": true,
+   "section": "运动",
+   "status": "大阪 WTA250 10/17–25（周末：10/17–18 资格赛、10/24 半决赛、10/25 决赛）· 东京东丽 PPO 10/24–11/1",
+   "stories": [],
+   "subtitle": "ATP・WTA ツアー 日本開催",
+   "theme": {
+    "accent": "#D7F03C",
+    "alt_accent": "#2E7D32",
+    "alt_bg": "#F5F7F2",
+    "alt_fg": "#1F4E79",
+    "bg": "#1F4E79",
+    "fg": "#F5F7F2",
+    "font": "sans",
+    "split": false
    }
   }
  ],
