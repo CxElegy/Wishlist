@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-05T02:30:00+00:00",
+ "checked": "2026-12-05T02:43:36+00:00",
  "fired": {
-  "at": "2026-12-05T01:33:38+00:00",
+  "at": "2026-12-05T02:43:36+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -94,22 +94,24 @@
    "edit": 16
   },
   "2026-12-05": {
-   "edit": 5
+   "edit": 6
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-05T01:33:38+00:00",
+    "at": "2026-12-05T02:43:36+00:00",
     "attempts": 1,
     "day": "2026-12-05",
-    "prog": 233,
-    "resp": "cse_01W4x6f5KBHSvF8GQUmbKU5m",
-    "sig": "b983b39c572d"
+    "prog": 285,
+    "resp": "",
+    "sig": "b5414197b64b"
    },
    "items": [
     "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
     "MMORPG 新作",
     "gelato pique",
     "lib:ガンプラ",
@@ -121,7 +123,12 @@
     "lib:無印良品",
     "lib:筋トレ",
     "あつ森",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
+    "日本顶级网球赛事",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
@@ -133,35 +140,41 @@
    "need": true,
    "prog": 285,
    "prog_day": "2026-12-05",
-   "ripe": [],
-   "sig": "2d458024eb2c",
+   "ripe": [
+    "A2O LITE",
+    "GTA 6",
+    "周杰伦",
+    "漫威电影"
+   ],
+   "sig": "b5414197b64b",
    "token_cap": 1000000,
    "tokens_today": 404774,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 136 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
+   "items": [
+    "チェーンソーマン",
+    "漫威电影",
+    "GTA 6",
     "Astrae Oratio",
+    "周杰伦",
+    "A2O LITE"
+   ],
+   "need": true,
+   "sig": "a51374939562",
+   "waiting": [
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン",
-    "周杰伦",
     "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
