@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T20:41:04+00:00",
+ "checked": "2026-12-06T21:18:15+00:00",
  "fired": {
   "at": "2026-12-06T20:39:49+00:00",
   "results": {
@@ -121,31 +121,25 @@
     "The Mandalorian",
     "Vaundy",
     "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ブラッククローバー 第2期",
-    "lib:ラーメン",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:筋トレ",
-    "滑雪",
-    "猫用品",
+    "lib:ONE PIECE",
+    "lib:iPhone",
+    "lib:台風・天気",
+    "lib:東京ディズニーリゾート",
+    "lib:美術館の企画展",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:転生したら剣でした 第2期",
     "绝区零"
    ],
-   "last_batch": "2026-12-06T20:22:13+00:00",
+   "last_batch": "2026-12-06T20:47:27+00:00",
    "last_error": {},
    "need": true,
-   "prog": 119,
+   "prog": 131,
    "prog_day": "2026-12-07",
-   "ripe": [
-    "滑雪",
-    "猫用品"
-   ],
-   "sig": "03b30cb763aa",
+   "ripe": [],
+   "sig": "8a6c2c5e0b9b",
    "token_cap": 1000000,
-   "tokens_today": 134918,
-   "why": "整理待ちの記事 110 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 176822,
+   "why": "整理待ちの記事 84 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -430,12 +424,12 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 13,
-   "cr": 3075771,
-   "cw": 118119,
-   "in": 80,
-   "out": 16719,
-   "runs": 2
+   "batches": 14,
+   "cr": 3486064,
+   "cw": 158378,
+   "in": 94,
+   "out": 18350,
+   "runs": 3
   }
  }
 }
