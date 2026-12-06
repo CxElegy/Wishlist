@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-06T02:32:58+00:00",
+ "changed": true,
+ "checked": "2026-12-06T03:18:08+00:00",
  "fired": {
   "at": "2026-12-06T02:32:58+00:00",
   "results": {
@@ -112,38 +112,29 @@
     "sig": "ffe9e89327ff"
    },
    "items": [
-    "A2O LITE",
     "MMORPG 新作",
-    "The Mandalorian",
     "Vaundy",
     "gelato pique",
-    "lib:ONE PIECE",
-    "lib:生徒会にも穴はある！",
+    "lib:BTS",
+    "lib:Nintendo Switch 2",
+    "lib:【推しの子】",
+    "lib:スプラトゥーン3",
+    "lib:ポケットモンスター",
+    "lib:葬送のフリーレン",
     "lib:薬屋のひとりごと 第3期",
     "lib:転生したら剣でした 第2期",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-06T01:42:50+00:00",
+   "last_batch": "2026-12-06T02:50:33+00:00",
    "last_error": {},
    "need": true,
-   "prog": 225,
+   "prog": 235,
    "prog_day": "2026-12-06",
-   "ripe": [
-    "A2O LITE",
-    "The Mandalorian",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "绝区零"
-   ],
-   "sig": "ffe9e89327ff",
+   "ripe": [],
+   "sig": "83eaf5706845",
    "token_cap": 1000000,
-   "tokens_today": 375742,
-   "why": "整理待ちの記事 62 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 425471,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -420,12 +411,12 @@
    "runs": 16
   },
   "2026-12-06": {
-   "batches": 19,
-   "cr": 6869852,
-   "cw": 344999,
-   "in": 192,
-   "out": 30551,
-   "runs": 7
+   "batches": 21,
+   "cr": 7596091,
+   "cw": 391035,
+   "in": 213,
+   "out": 34223,
+   "runs": 8
   }
  }
 }
