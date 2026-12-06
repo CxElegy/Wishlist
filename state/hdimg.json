@@ -6357,6 +6357,57 @@
   "v": 3,
   "blur": 0.385
  },
+ "https://static.sanyonews.jp/image/article/size1/8/c/3/c/8c3c2428153280702f3ae70ceafe06bb_1.jpg": {
+  "w": 640,
+  "h": 563,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.425,
+  "local": "pics/faa514c702f30715.webp",
+  "out": [
+   1280,
+   1126
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    7,
+    9,
+    12,
+    12,
+    11,
+    8,
+    9,
+    6,
+    8,
+    6,
+    6
+   ],
+   [
+    2,
+    6,
+    14,
+    4,
+    1,
+    6,
+    9,
+    9,
+    11,
+    11,
+    12,
+    16
+   ]
+  ],
+  "c": "#9bafb1",
+  "k": [
+   0.186,
+   0.098,
+   0.825,
+   0.281
+  ],
+  "p": null
+ },
  "https://static.sanyonews.jp/image/article/size1/9/0/f/2/90f2fac13399752a17edd8c356ff1d3e_1.jpg": {
   "w": 640,
   "h": 640,
