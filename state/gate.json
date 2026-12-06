@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-06T05:22:58+00:00",
+ "checked": "2026-12-06T05:26:32+00:00",
  "fired": {
-  "at": "2026-12-06T03:33:00+00:00",
+  "at": "2026-12-06T05:26:32+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -97,19 +97,19 @@
    "edit": 14
   },
   "2026-12-06": {
-   "edit": 9
+   "edit": 10
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-06T03:33:00+00:00",
+    "at": "2026-12-06T05:26:32+00:00",
     "attempts": 1,
     "day": "2026-12-06",
-    "prog": 235,
-    "resp": "cse_01W4x6f8dZfKMgjHCSEvpnuU",
-    "sig": "0c6814f8de7e"
+    "prog": 258,
+    "resp": "",
+    "sig": "0d49636004d9"
    },
    "items": [
     "Vaundy",
@@ -136,10 +136,11 @@
    "prog": 258,
    "prog_day": "2026-12-06",
    "ripe": [
+    "Vaundy",
     "gelato pique",
     "猫用品"
    ],
-   "sig": "c19b297b0cdf",
+   "sig": "0d49636004d9",
    "token_cap": 1000000,
    "tokens_today": 472956,
    "why": "整理待ちの記事 108 件（17 版面・AI 編集まで版面に載らない）"
