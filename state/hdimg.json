@@ -197,6 +197,13 @@
   "target": 720,
   "v": 3
  },
+ "http://www.gameand.co.kr/news/photo/202612/16439_101125_952.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.328
+ },
  "http://wx1.sinaimg.cn/middle/006ZneWLly1ijqgw9zesgj31ll0viqv5.jpg": {
   "w": 2000,
   "h": 1094,
@@ -1569,6 +1576,57 @@
   "v": 3,
   "blur": 0.366
  },
+ "https://cdn.economytalk.kr/news/photo/202612/425720_234857_1417.jpg": {
+  "w": 600,
+  "h": 364,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.448,
+  "local": "pics/44fbf57fe94e554e.webp",
+  "out": [
+   1280,
+   777
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    8,
+    9,
+    8,
+    11,
+    11,
+    13,
+    12,
+    9,
+    5,
+    5,
+    3
+   ],
+   [
+    0,
+    0,
+    2,
+    4,
+    8,
+    10,
+    12,
+    13,
+    15,
+    12,
+    12,
+    13
+   ]
+  ],
+  "c": "#5e88b7",
+  "k": [
+   0.104,
+   0.282,
+   0.769,
+   0.921
+  ],
+  "p": null
+ },
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/Chainsaw-Man-Bomb-Girl-16-Inch-Plush-0.webp": {
   "w": 1280,
   "h": 720,
@@ -2411,6 +2469,12 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
@@ -6976,12 +7040,6 @@
   "target": 720,
   "v": 3
  },
- "https://udaipurkiran.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-prices-leak-ahead-of-february-2026-1232030.webp": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
-  "v": 3
- },
  "https://video.bsky.app/watch/did%3Aplc%3Abfsv7y5se2pppzza3qbmilsh/bafkreibeb2mczsux4vqhq54no7rjvop6tfdhudxseplhqn4cmx7zqaa3hy/thumbnail.jpg": {
   "w": 720,
   "h": 1280,
@@ -7999,6 +8057,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.376
+ },
+ "https://www.chosun.com/resizer/v2/GQYTGZJSGQYWEZJRGY2DAYRTGI.jpg?auth=33ac52bd02200d0d83e0fc8b384af05bce2a20c1387f17b688f5f8a34e3b4783&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.478,
+  "local": "pics/bc82ff9f0f9ccae3.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    4,
+    15,
+    12,
+    16,
+    11,
+    10,
+    12,
+    3,
+    3,
+    4,
+    3
+   ],
+   [
+    0,
+    1,
+    4,
+    11,
+    14,
+    18,
+    13,
+    11,
+    9,
+    6,
+    6,
+    6
+   ]
+  ],
+  "c": "#7d624c",
+  "k": [
+   0.325,
+   0.751,
+   0.384,
+   0.999
+  ],
+  "p": [
+   0.093,
+   0.099,
+   0.972,
+   1.0
+  ]
  },
  "https://www.chosun.com/resizer/v2/HAYDAYLCGNSGCNJXMEZGMZTDGM.jpg?auth=5413185ab75c5b2cd99c9e28bcfcab1d5d30da686cc8c2ca0af85116cf252716&width=530&height=278&smart=true": {
   "w": 530,

@@ -55,7 +55,9 @@
    "refs": [
     37,
     34,
-    27
+    27,
+    48,
+    46
    ]
   }
  ],
@@ -259,14 +261,25 @@
     5,
     6
    ]
+  },
+  {
+   "headline": "ILLIT Extends 'I'll Arrest You' Popularity With Five Music Show Wins",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    7,
+    9
+   ]
   }
  ],
  "_covered": {
-  "漫威电影": 44,
-  "GTA 6": 49,
+  "漫威电影": 53,
+  "GTA 6": 56,
   "三星手机": 24,
   "周杰伦": 17,
-  "ILLIT": 6,
+  "ILLIT": 9,
   "チェーンソーマン": 8,
   "哈利波特剧集": 5,
   "gelato pique": 4,
@@ -276,7 +289,7 @@
   "Astrae Oratio": 4,
   "A2O LITE": 5,
   "绝区零": 5,
-  "MMORPG 新作": 1,
+  "MMORPG 新作": 4,
   "滑雪": 2,
   "The Mandalorian": 2,
   "あつ森": 1,
@@ -488,7 +501,35 @@
    ]
   }
  ],
- "MMORPG 新作": [],
+ "MMORPG 新作": [
+  {
+   "headline": "흥행 빅4 MMORPG, 동시 반격! '템빨, 그래도 넘버1'",
+   "highlight": "",
+   "blurb": "흥행 상위 4개 MMORPG가 동시에 반격에 나선다는 소식.",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "[진단] 엔씨, 신작 10종으로 MMORPG ‘밖’ 이용자 잡는다",
+   "highlight": "신작 10종",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "“출시 첫날 계정 1,312명, 아직도 접속 중”…‘리니지2 레볼루션’ 10년의 기록 공개",
+   "highlight": "10년의 기록",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "滑雪": [
   {
    "headline": "万座温泉スキー場 3シーズンぶりに全面滑走可能へ 2026-27シーズンは12月19日スタート",
