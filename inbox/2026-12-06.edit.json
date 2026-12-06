@@ -268,18 +268,19 @@
   "周杰伦": 17,
   "ILLIT": 6,
   "チェーンソーマン": 8,
-  "哈利波特剧集": 3,
+  "哈利波特剧集": 5,
   "gelato pique": 4,
   "FROM": 1,
   "猫用品": 1,
   "dota2": 8,
   "Astrae Oratio": 4,
-  "A2O LITE": 3,
-  "绝区零": 3,
+  "A2O LITE": 5,
+  "绝区零": 5,
   "MMORPG 新作": 1,
   "滑雪": 1,
-  "The Mandalorian": 1,
-  "あつ森": 1
+  "The Mandalorian": 2,
+  "あつ森": 1,
+  "星巴克马克杯": 1
  },
  "チェーンソーマン": [
   {
@@ -322,6 +323,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "HBO Harry Potter Reveals First Look At The Only Actor Reprising Their Role From The Movies",
+   "refs": [
+    5
+   ],
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal"
   }
  ],
  "gelato pique": [
@@ -459,7 +469,8 @@
    "blurb": "Ver.3.4が12月2日に配信開始された。",
    "weight": "hero",
    "refs": [
-    3
+    3,
+    4
    ],
    "event": {
     "date": "2026-12-02",
@@ -503,6 +514,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "WIND AND SEA x The Mandalorian and Grogu Returns With 8 Pieces and a Grogu Blanket",
+   "refs": [
+    2
+   ],
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal"
   }
  ],
  "あつ森": [
@@ -515,6 +535,18 @@
     1
    ],
    "image": "https://static.sanyonews.jp/image/article/size1/8/c/3/c/8c3c2428153280702f3ae70ceafe06bb_1.jpg"
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "日本上陸30周年記念 懐かしの初代ロゴ復刻のボトルやマグが登場",
+   "highlight": "初代ロゴ復刻",
+   "blurb": "スタバ日本上陸30周年を記念し、初代ロゴを復刻したボトルやマグが登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://static.sanyonews.jp/image/article/size1/d/7/3/c/d73c345c83abc11ab0b62538379a29ee_1.jpg"
   }
  ]
 }

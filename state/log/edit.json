@@ -1,43 +1,5 @@
 [
 {
-"at": "2026-12-04T18:35:41+00:00",
-"text": "2026-12-05 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、dota2、三星手机、周杰伦 ほか 1（7 版面・17 本・残り 4 版面） · token 新規入力 5.1万・キャッシュ読み 51.2万・出力 4,670",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.43,
-"mem_total": 16868786176,
-"mem_free": 15611871232,
-"disk_used": 10419408896,
-"disk_free": 63391113216,
-"disk_total": 73810522112,
-"peak": 721039360
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"BLEACH Mirrors High",
-"GTA 6",
-"dota2",
-"三星手机",
-"周杰伦",
-"漫威电影"
-],
-"stories": 17,
-"left": 4,
-"edited": 5,
-"run": null,
-"tok": {
-"in": 15,
-"cw": 50828,
-"cr": 512374,
-"out": 4670,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 567887
-},
-{
 "at": "2026-12-04T18:42:17+00:00",
 "text": "2026-12-05 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、dota2、三星手机、周杰伦 ほか 1（7 版面・17 本・残り 4 版面） · token 新規入力 5.3万・キャッシュ読み 67.3万・出力 5,336",
 "level": "ok",
@@ -2136,5 +2098,41 @@
 "calls": 10,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-06T02:42:04+00:00",
+"text": "2026-12-06 第 1 バッチを出刊：A2O LITE、The Mandalorian、哈利波特剧集、星巴克马克杯、绝区零（5 版面・9 本・残り 1 版面） · token 新規入力 4.3万・キャッシュ読み 43.2万・出力 2,719",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.68,
+"mem_total": 16868786176,
+"mem_free": 15750971392,
+"disk_used": 10427265024,
+"disk_free": 63383257088,
+"disk_total": 73810522112,
+"peak": 660037632
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"The Mandalorian",
+"哈利波特剧集",
+"星巴克马克杯",
+"绝区零"
+],
+"stories": 9,
+"left": 1,
+"edited": 19,
+"run": 1796524420.2354305,
+"tok": {
+"in": 14,
+"cw": 43155,
+"cr": 432194,
+"out": 2719,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 478082
 }
 ]

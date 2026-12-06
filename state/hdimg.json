@@ -3123,6 +3123,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.thedirect.com/media/article_full/harrymovis.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://images2.minutemediacdn.com/image/upload/c_crop,x_89,y_59,w_2363,h_1329/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/385/01m8s8djfkx7r1atwbab.jpg": {
   "w": 1440,
   "h": 810,
@@ -6528,6 +6534,57 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/d/7/3/c/d73c345c83abc11ab0b62538379a29ee_1.jpg": {
+  "w": 640,
+  "h": 405,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.427,
+  "local": "pics/2991febe23f475e0.webp",
+  "out": [
+   1280,
+   810
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    4,
+    9,
+    12,
+    12,
+    17,
+    13,
+    8,
+    8,
+    9,
+    5,
+    1
+   ],
+   [
+    0,
+    0,
+    6,
+    3,
+    8,
+    12,
+    17,
+    22,
+    13,
+    12,
+    4,
+    4
+   ]
+  ],
+  "c": "#c5ae9b",
+  "k": [
+   0.126,
+   0.747,
+   0.207,
+   0.932
+  ],
+  "p": null
+ },
  "https://static.sanyonews.jp/image/article/size1/d/d/3/e/dd3e16fa11d27187f9d798ff4daf507d_1.jpg": {
   "w": 640,
   "h": 480,
@@ -6828,6 +6885,12 @@
    0.819
   ],
   "p": null
+ },
+ "https://stupiddope.com/wp-content/uploads/2026/12/norm-main-231.jpg": {
+  "w": 1000,
+  "h": 500,
+  "target": 720,
+  "v": 3
  },
  "https://sumahodigest.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-103414.jpg": {
   "w": 1849,
