@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "edit_sig": "6779d79811eb",
+ "edit_sig": "7fc6335150ab",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -464,43 +464,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-06",
-     "n": 5,
-     "source": "Samsung Magazine",
-     "title": "我使用三星手机和苹果手机都超过五年了。我应该选择哪一款呢？ Galaxy S27 Ultra 拥有， Apple 他追上来了吗？",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00YmVHbHR2NlRUNEF6WFIxYWtkZXRsWEhNNXBEeFg3azI5aDY4TUxqTTBSUW9KT3BzaGhVdU9ISEQ4RDh2YTU0aTFncVpydmFxMWg0ZkNhZHpuVGhhd0ptbnpsY3FYRzB2SGUwX1NhTU1UREx6ZDJ6SWp3?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 6,
-     "source": "スマホダイジェスト",
-     "title": "Galaxy S27 Proは国内ではドコモ専売の可能性 認証通過が確認",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03a3pHZndWY3VxcWxZV3RIN1BpYTd6ZTkyMWM4Um1rMllPWFplaWs3WlVuNkdNOFJCeGRPTTN6M05ZeWV4azBCbw?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 7,
-     "source": "Newspoint on MSN",
-     "title": "Samsung Galaxy S27 series launch planned for €1,650 with key upgrades",
-     "url": "https://www.msn.com/en-in/news/other/samsung-galaxy-s27-series-launch-planned-for-1650-with-key-upgrades/ar-AA2iYJo2"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 8,
-     "source": "凤凰网",
-     "title": "消息称，三星Galaxy S27系列可能将防窥升级为标配，其中三星G",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3cmQ0cmlBNEtzVkJNMktVWE9oNEtXOWRfNTRSTXZac1RHWU4tM0lpVkswV3hULTdxd1p6bnFLYUpGY0xNMlUtb2JRbDc?oc=5"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 9,
-     "source": "腾讯新闻",
-     "title": "三星Galaxy S27系列售价曝光 新增Pro版本Ultra或涨价",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZGl4OWRvMVFoY1JjRVUtOXZKMWMyX01MYnNsRE92NjhMSTAydlhsTVBBRUxCM2FBejRrb2VOeGNkZDdTODZ3cXhuVUxQNWdXS3NJOHVR?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -541,6 +504,26 @@
      "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/galaxy-s27-pro-expected-specs.jpg",
      "image_via": "og:image",
      "url": "https://www.geeky-gadgets.com/galaxy-s27-pro-vs-ultra-leaks-exynos-2700-zoom-s-pen/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "Galaxy S27 Proは国内ではドコモ専売の可能性 認証通過が確認",
+     "highlight": "ドコモ専売の可能性",
+     "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-125126.jpg",
+     "image_via": "og:image",
+     "url": "https://sumahodigest.com/?p=77948",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "Samsung Galaxy S27 series launch planned for €1,650 with key upgrades",
+     "highlight": "€1,650",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYwIK.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-in/news/other/samsung-galaxy-s27-series-launch-planned-for-1650-with-key-upgrades/ar-AA2iYJo2",
      "weight": "normal"
     }
    ],
@@ -850,7 +833,7 @@
      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
      "image_via": "作品封面",
      "source": "Howl.Link",
-     "source_icon": "https://www.youtube.com/s/desktop/f6267db2/img/favicon_144x144.png",
+     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/BG1EyuloLs",
      "weight": "lead"
     },
