@@ -231,6 +231,12 @@
   "k": null,
   "p": null
  },
+ "http://p0.qhimg.com/t11508c75c8e6c337e32375fd9b.jpg": {
+  "w": 1280,
+  "h": 662,
+  "target": 1280,
+  "v": 3
+ },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b0080149b81392ab94692cd/1795878055402/Kevin+Feige+Finally+Confirms+Which+Gambit+We%27re+Getting+in+AVENGERS-+DOOMSDAY.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -2529,6 +2535,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
   "w": 1508,
   "h": 1114,
@@ -3901,12 +3913,6 @@
   "target": 720,
   "v": 3
  },
- "https://imgpai.thepaper.cn/pphimage/20261205/942f15df-c9e5-4fbb-88cf-b571f43f5243.jpg": {
-  "w": 900,
-  "h": 300,
-  "target": 1280,
-  "v": 3
- },
  "https://imgpai.thepaper.cn/pphimage/20261205/e227d324-afd2-446b-807f-c7dbc326e63f.jpg": {
   "w": 900,
   "h": 1200,
@@ -3917,12 +3923,6 @@
   "w": 3840,
   "h": 2160,
   "target": 720,
-  "v": 3
- },
- "https://inews.gtimg.com/om_ls/OWpwdPGAt0vmFyFNOJwlyDOSa5HluabICXZCJmnomZMLsAA/0": {
-  "w": 704,
-  "h": 940,
-  "target": 1280,
   "v": 3
  },
  "https://inews.gtimg.com/om_ls/OpWp2jFAxL-_UnwbuYB8vlROxx-TSkrn6rCb5KIRbj7Q8AA_330330/0": {
@@ -4196,6 +4196,57 @@
   "h": 630,
   "target": 1280,
   "v": 3
+ },
+ "https://netaful.jp/wp-content/uploads/2026/12/51cSgpPQAPL._SL500_.jpg": {
+  "w": 368,
+  "h": 500,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.455,
+  "local": "pics/362b1513939ff3ef.webp",
+  "out": [
+   942,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    11,
+    10,
+    10,
+    11,
+    9,
+    11,
+    7,
+    7,
+    6,
+    4,
+    5
+   ],
+   [
+    3,
+    6,
+    12,
+    9,
+    10,
+    8,
+    7,
+    11,
+    10,
+    7,
+    6,
+    12
+   ]
+  ],
+  "c": "#7e8a50",
+  "k": [
+   0.014,
+   0.019,
+   0.986,
+   0.983
+  ],
+  "p": null
  },
  "https://news-images.tvbs.com.tw/api/v1/image/01a22079-cde2-7130-9eee-52e05ad024f7.jpg?t=16x9&wp=l,t&c=0,0,1920,1080&w=1200&h=675": {
   "w": 1200,
@@ -7233,12 +7284,6 @@
   "target": 720,
   "v": 3
  },
- "https://udaipurkiran.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-prices-leak-ahead-of-february-2026-1232030.webp": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
-  "v": 3
- },
  "https://video.bsky.app/watch/did%3Aplc%3Abfsv7y5se2pppzza3qbmilsh/bafkreibeb2mczsux4vqhq54no7rjvop6tfdhudxseplhqn4cmx7zqaa3hy/thumbnail.jpg": {
   "w": 720,
   "h": 1280,
@@ -8226,6 +8271,62 @@
   "h": 499,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.647,
+  "local": "pics/334c71f54050d507.webp",
+  "out": [
+   990,
+   990
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    9,
+    13,
+    6,
+    8,
+    6,
+    10,
+    20,
+    10,
+    3,
+    2,
+    3
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    2,
+    6,
+    13,
+    12,
+    14,
+    11,
+    18,
+    22
+   ]
+  ],
+  "c": "#702093",
+  "k": [
+   0.015,
+   0.837,
+   0.299,
+   1.0
+  ],
+  "p": [
+   0.503,
+   0.353,
+   0.721,
+   0.669
+  ]
  },
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/02/bnt20261202000027.jpg": {
   "w": 1920,
