@@ -161,6 +161,62 @@
   "v": 3,
   "blur": 0.328
  },
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ijqgw9zesgj31ll0viqv5.jpg": {
+  "w": 2000,
+  "h": 1094,
+  "target": 720,
+  "v": 3,
+  "local": "pics/c664d206e864c549.webp",
+  "out": [
+   1280,
+   700
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    10,
+    8,
+    9,
+    7,
+    7,
+    9,
+    9,
+    6,
+    6,
+    10,
+    8,
+    9
+   ],
+   [
+    2,
+    4,
+    11,
+    6,
+    7,
+    13,
+    10,
+    4,
+    13,
+    8,
+    10,
+    11
+   ]
+  ],
+  "c": "#483666",
+  "k": [
+   0.351,
+   0.126,
+   0.993,
+   0.987
+  ],
+  "p": [
+   0.027,
+   0.096,
+   0.974,
+   0.944
+  ]
+ },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
   "h": 711,
@@ -6884,6 +6940,12 @@
  "https://torso-jack.com/wp-content/uploads/2026/12/sub20.jpg": {
   "w": 500,
   "h": 625,
+  "target": 720,
+  "v": 3
+ },
+ "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
+  "w": 690,
+  "h": 690,
   "target": 720,
   "v": 3
  },
