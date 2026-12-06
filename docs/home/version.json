@@ -1,32 +1,32 @@
 {
- "admin": "d29c1d0fd002",
- "admin-ai": "7c51f728d085",
+ "admin": "2a1afdf812ed",
+ "admin-ai": "98b49190322e",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "3f6c223d"
+   "b78d3345"
   ],
   "tokens": [
    "AI 編集のトークン",
    "e35089ea"
   ]
  },
- "admin-boards": "f15d3c385442",
+ "admin-boards": "755f8c4fff4f",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "e9749d10"
+   "6cd84e89"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "8201d8001bb7",
+ "admin-emblem": "b1b9ccc29c85",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0172529d"
+   "49fdab5a"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "0e559fc488a4",
+ "admin-now": "4da440a79684",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "ef8ced5c"
+   "c2b4834f"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "4e4f97ac"
+   "93eba703"
   ],
   "term-panel": [
    "ライブログ",
-   "e66ae57e"
+   "836c5c3c"
   ]
  },
- "admin-system": "7282060a36b7",
+ "admin-system": "0a5cbd92ebcf",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "cbb95e09"
+   "acc8a0b1"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "e0711aa0"
+   "e7e7a170"
   ]
  },
  "admin_marks": {},
- "heat": "ce07ee851e61",
+ "heat": "266a8094ec7f",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "18ad1aba"
+   "2d4079a2"
   ],
   "ranking": [
    "ランキング",
-   "8f3f9205"
+   "03f27fc1"
   ]
  },
- "index": "7e49f943908c",
+ "index": "fe79c25e5d80",
  "index_marks": {
   "front": [
    "トップ",
-   "36ce9953"
+   "2e7b33b6"
   ],
   "picks": [
    "気になるかも？",
@@ -145,11 +145,11 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "895a395b"
+   "260d58c4"
   ],
   "w-9cb26dba": [
    "FROM",
-   "bb2322cc"
+   "66478c15"
   ],
   "w-b867582f": [
    "あつ森",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "b66a817d"
+   "e2d5a062"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "5dfbf92e"
+   "1f1c1a48"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -196,6 +196,6 @@
    "bde6748e"
   ]
  },
- "updated": "12.07 04:18",
+ "updated": "12.07 04:29",
  "wishlist": "6346b0bf4c6c"
 }
