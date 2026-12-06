@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T14:07:31+00:00",
+ "checked": "2026-12-06T14:18:11+00:00",
  "fired": {
   "at": "2026-12-06T13:49:07+00:00",
   "results": {
@@ -114,42 +114,33 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:原神",
-    "lib:温泉",
+    "lib:ポケモンGO",
+    "lib:ミャクミャク",
+    "lib:宮崎駿",
+    "lib:将棋",
+    "lib:恐竜",
+    "lib:生成AI",
+    "lib:羽生善治",
+    "lib:藤井風",
     "チェーンソーマン",
-    "三星手机",
     "周杰伦",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-06T12:44:15+00:00",
+   "last_batch": "2026-12-06T13:55:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 398,
+   "prog": 427,
    "prog_day": "2026-12-06",
-   "ripe": [
-    "GTA 6",
-    "三星手机",
-    "滑雪",
-    "漫威电影"
-   ],
-   "sig": "ce9f6eec5e46",
+   "ripe": [],
+   "sig": "2a5105608e51",
    "token_cap": 1000000,
-   "tokens_today": 820338,
-   "why": "整理待ちの記事 134 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 868112,
+   "why": "整理待ちの記事 113 件（18 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -426,12 +417,12 @@
    "runs": 16
   },
   "2026-12-06": {
-   "batches": 32,
-   "cr": 13116112,
-   "cw": 762408,
-   "in": 379,
-   "out": 57551,
-   "runs": 16
+   "batches": 33,
+   "cr": 13684851,
+   "cw": 807826,
+   "in": 396,
+   "out": 59890,
+   "runs": 17
   }
  }
 }
