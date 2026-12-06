@@ -1261,6 +1261,62 @@
   "target": 720,
   "v": 3
  },
+ "https://attach.setn.com/newsimages/2026/02/11/5451715-PH.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.464,
+  "local": "pics/c8f35dc3c4c7585a.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    3,
+    4,
+    6,
+    6,
+    4,
+    4,
+    5,
+    16,
+    32,
+    12,
+    3
+   ],
+   [
+    6,
+    17,
+    23,
+    22,
+    10,
+    3,
+    2,
+    3,
+    5,
+    2,
+    3,
+    2
+   ]
+  ],
+  "c": "#96897b",
+  "k": [
+   0.374,
+   0.704,
+   0.834,
+   0.818
+  ],
+  "p": [
+   0.665,
+   0.0,
+   0.936,
+   0.682
+  ]
+ },
  "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482718-header.jpg": {
   "w": 1600,
   "h": 900,
@@ -2148,6 +2204,12 @@
   "target": 720,
   "v": 3
  },
+ "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38843/headline/xm00.jpg": {
+  "w": 1280,
+  "h": 960,
+  "target": 1280,
+  "v": 3
+ },
  "https://d3h9qea4qy4169.cloudfront.net/16x9_7_b17f7953c2.png": {
   "w": 1920,
   "h": 1080,
@@ -2848,6 +2910,12 @@
    0.462
   ]
  },
+ "https://image.news.livedoor.com/newsimage/stf/a/c/ac542_1767_ead0734d_7eda0226.jpg": {
+  "w": 512,
+  "h": 512,
+  "target": 720,
+  "v": 3
+ },
  "https://image.news.livedoor.com/newsimage/stf/d/6/d6ccc_1847_4c3a826438d8589fd5c58ea77311102f.jpg": {
   "w": 1200,
   "h": 630,
@@ -3072,62 +3140,6 @@
   "h": 810,
   "target": 720,
   "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1W7zso.img": {
-  "w": 800,
-  "h": 602,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.46,
-  "local": "pics/f056c3bb26418fde.webp",
-  "out": [
-   1280,
-   963
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    4,
-    5,
-    6,
-    6,
-    4,
-    4,
-    5,
-    16,
-    31,
-    12,
-    3
-   ],
-   [
-    6,
-    6,
-    7,
-    26,
-    27,
-    11,
-    2,
-    2,
-    4,
-    3,
-    2,
-    2
-   ]
-  ],
-  "c": "#9a8978",
-  "k": [
-   0.467,
-   0.884,
-   0.518,
-   0.952
-  ],
-  "p": [
-   0.67,
-   0.175,
-   0.932,
-   0.66
-  ]
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24nddD.img": {
   "w": 1284,
@@ -3585,12 +3597,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-656182.jpg": {
-  "w": 512,
-  "h": 512,
-  "target": 720,
-  "v": 3
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/hokkaido/m_hokkaido-1420856.jpg": {
   "w": 640,
   "h": 426,
@@ -3853,12 +3859,6 @@
   "w": 1200,
   "h": 630,
   "target": 720,
-  "v": 3
- },
- "https://media.gamsgo.com/blog/4f20d427-5521-4a4c-b168-62c1314b304b.webp": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://media.gamsgo.com/blog/7b1debe4-f715-479c-bb2b-ace7f1e31281.webp": {
@@ -4208,6 +4208,57 @@
   ],
   "c": "#6e5a3e",
   "k": null,
+  "p": null
+ },
+ "https://news.walkerplus.com/article/1217373/13520718_615.jpg": {
+  "w": 615,
+  "h": 615,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.444,
+  "local": "pics/8399dd5b0afa240b.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    3,
+    12,
+    12,
+    10,
+    11,
+    12,
+    14,
+    13,
+    8,
+    3,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    8,
+    21,
+    21,
+    18,
+    17,
+    9,
+    3,
+    0,
+    0
+   ]
+  ],
+  "c": "#c0ab5a",
+  "k": [
+   0.203,
+   0.247,
+   0.85,
+   0.48
+  ],
   "p": null
  },
  "https://news.walkerplus.com/article/1254137/14292686_615.jpg": {
@@ -5417,6 +5468,12 @@
   "target": 720,
   "v": 3
  },
+ "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
+  "w": 1280,
+  "h": 719,
+  "target": 720,
+  "v": 3
+ },
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-bis-certification-cover.webp": {
   "w": 1920,
   "h": 1080,
@@ -5791,6 +5848,12 @@
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
   "h": 1064,
+  "target": 1280,
+  "v": 3
+ },
+ "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
+  "w": 1240,
+  "h": 930,
   "target": 1280,
   "v": 3
  },
@@ -6572,6 +6635,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/charlie-cox-on-the-rooftops-as-daredevil.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6827,6 +6896,12 @@
   "target": 720,
   "v": 3
  },
+ "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/06234004/EXVUi9OVAAAs9j7.jpg": {
   "w": 1200,
   "h": 630,
@@ -6863,12 +6938,51 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E3%82%AA%E3%83%BC%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%E3%82%AA%E3%82%A4%E3%83%AB%E4%BA%A4%E6%8F%9B%E9%87%8F%E3%82%8A%E5%A3%B2%E3%82%8A%E6%96%99%E9%87%91&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E9%9B%A8%E9%9B%B2%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC%E9%9B%A8%E9%9B%B2%E3%81%AE%E5%8B%95%E3%81%8D&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.388
+  "blur": 0.436,
+  "local": "pics/c31b7645cd815584.webp",
+  "out": [
+   1280,
+   740
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    9,
+    3,
+    4,
+    6,
+    7,
+    7,
+    13,
+    11,
+    7,
+    13,
+    11
+   ],
+   [
+    10,
+    8,
+    8,
+    5,
+    8,
+    10,
+    10,
+    9,
+    8,
+    9,
+    10,
+    7
+   ]
+  ],
+  "c": "#4b717d",
+  "k": null,
+  "p": null
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7488,13 +7602,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.42
- },
- "https://www.bing.com/th?id=ONUT._R3484T_zs27QMLRAzyMeQ&pid=News&w=323": {
-  "w": 323,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.374
  },
  "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200": {
   "w": 700,
