@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T22:36:55+00:00",
+ "checked": "2026-12-06T23:18:06+00:00",
  "fired": {
   "at": "2026-12-06T22:06:10+00:00",
   "results": {
@@ -115,8 +115,6 @@
     "sig": "af6eb5f9814e"
    },
    "items": [
-    "A2O LITE",
-    "BLEACH Mirrors High",
     "FROM",
     "ILLIT",
     "MMORPG 新作",
@@ -124,36 +122,29 @@
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:NBA",
-    "lib:ONE PIECE",
+    "lib:F1",
+    "lib:SPY×FAMILY",
     "lib:iPhone",
-    "lib:東京ディズニーリゾート",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:貸した魔力は【リボ払い】で強制徴収",
-    "lib:転生したら剣でした 第2期",
+    "lib:サッカー日本代表",
+    "lib:呪術廻戦",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃",
     "チェーンソーマン",
     "三星手机",
     "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2026-12-06T22:27:01+00:00",
+   "last_batch": "2026-12-06T23:14:08+00:00",
    "last_error": {},
    "need": true,
-   "prog": 142,
+   "prog": 156,
    "prog_day": "2026-12-07",
-   "ripe": [
-    "A2O LITE",
-    "BLEACH Mirrors High",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "616f77405861",
+   "ripe": [],
+   "sig": "deabae27d01a",
    "token_cap": 1000000,
-   "tokens_today": 228119,
-   "why": "整理待ちの記事 123 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 245251,
+   "why": "整理待ちの記事 111 件（19 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -438,11 +429,11 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 15,
-   "cr": 4521805,
-   "cw": 206973,
-   "in": 125,
-   "out": 21021,
+   "batches": 17,
+   "cr": 6611583,
+   "cw": 219124,
+   "in": 188,
+   "out": 25939,
    "runs": 4
   }
  }
