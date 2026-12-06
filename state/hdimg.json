@@ -3271,6 +3271,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWemF.img": {
+  "w": 1280,
+  "h": 854,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ioPVS.img": {
   "w": 1200,
   "h": 588,
@@ -7717,12 +7723,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.mDTgh4VCG3N_FUWY3ZRM5Q&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.mwPrmLU6KKTlEFhPvsci7g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -8253,6 +8253,12 @@
  "https://www.negitaku.org/wp-content/uploads/2026/12/dota2-lockout.jpg": {
   "w": 768,
   "h": 432,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },

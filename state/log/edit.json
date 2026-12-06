@@ -1,43 +1,5 @@
 [
 {
-"at": "2026-12-04T18:42:17+00:00",
-"text": "2026-12-05 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、dota2、三星手机、周杰伦 ほか 1（7 版面・17 本・残り 4 版面） · token 新規入力 5.3万・キャッシュ読み 67.3万・出力 5,336",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.31,
-"mem_total": 16868786176,
-"mem_free": 15686701056,
-"disk_used": 10428469248,
-"disk_free": 63382052864,
-"disk_total": 73810522112,
-"peak": 688824320
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"BLEACH Mirrors High",
-"GTA 6",
-"dota2",
-"三星手机",
-"周杰伦",
-"漫威电影"
-],
-"stories": 17,
-"left": 4,
-"edited": 5,
-"run": null,
-"tok": {
-"in": 19,
-"cw": 52482,
-"cr": 673089,
-"out": 5336,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 730926
-},
-{
 "at": "2026-12-04T18:45:50+00:00",
 "text": "2026-12-05 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy、dota2 ほか 5（11 版面・25 本・今日の整理待ちは全部終わり） · token 新規入力 5.7万・キャッシュ読み 100.6万・出力 7,558",
 "level": "ok",
@@ -2134,5 +2096,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 478082
+},
+{
+"at": "2026-12-06T02:50:33+00:00",
+"text": "2026-12-06 第 2 バッチを出刊：滑雪（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 2,888・キャッシュ読み 29.4万・出力 953",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.87,
+"mem_total": 16868786176,
+"mem_free": 15894261760,
+"disk_used": 10437525504,
+"disk_free": 63372996608,
+"disk_total": 73810522112,
+"peak": 475131904
+},
+"batch": 2,
+"boards": [
+"滑雪"
+],
+"stories": 2,
+"left": 0,
+"edited": 19,
+"run": 1796524420.2354305,
+"tok": {
+"in": 7,
+"cw": 2881,
+"cr": 294045,
+"out": 953,
+"calls": 4,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 297886,
+"secs": 1013,
+"run_tok": {
+"in": 21,
+"cw": 46036,
+"cr": 726239,
+"out": 3672,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

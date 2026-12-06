@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "1f4ac32da374",
+ "edit_sig": "7c91e746fc86",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -148,15 +148,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-05",
-     "n": 2,
-     "source": "タビリス on MSN",
-     "title": "リフト券「1万円以上」が倍増。全国主要スキー場リフト券価格調査2027",
-     "url": "https://www.msn.com/ja-jp/money/economy/%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8-1%E4%B8%87%E5%86%86%E4%BB%A5%E4%B8%8A-%E3%81%8C%E5%80%8D%E5%A2%97-%E5%85%A8%E5%9B%BD%E4%B8%BB%E8%A6%81%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8%E4%BE%A1%E6%A0%BC%E8%AA%BF%E6%9F%BB2027/ar-AA2iW5UC"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -173,6 +164,20 @@
      "image_via": "og:image",
      "url": "https://dmksnowboard.com/manza-onsen-ski-resort-2026-27-opening/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "リフト券「1万円以上」が倍増。全国主要スキー場リフト券価格調査2027",
+     "highlight": "1万円以上」が倍増",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iWemF.img",
+     "image_via": "MSN 接口",
+     "price": {
+      "now": "平均7,650円",
+      "off": "+7%"
+     },
+     "url": "https://www.msn.com/ja-jp/money/economy/%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8-1%E4%B8%87%E5%86%86%E4%BB%A5%E4%B8%8A-%E3%81%8C%E5%80%8D%E5%A2%97-%E5%85%A8%E5%9B%BD%E4%B8%BB%E8%A6%81%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8%E4%BE%A1%E6%A0%BC%E8%AA%BF%E6%9F%BB2027/ar-AA2iW5UC",
+     "weight": "normal"
     }
    ],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
