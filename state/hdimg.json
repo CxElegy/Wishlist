@@ -992,6 +992,57 @@
    1.0
   ]
  },
+ "http://wx4.sinaimg.cn/middle/0073J5Gsly1ijlw7qi8clj30u0140tmq.jpg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/e3488e5f08815030.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    1,
+    3,
+    11,
+    24,
+    11,
+    11,
+    10,
+    12,
+    5,
+    4,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    6,
+    9,
+    16,
+    23,
+    19,
+    15,
+    9,
+    1,
+    1
+   ]
+  ],
+  "c": "#bfaa98",
+  "k": null,
+  "p": [
+   0.373,
+   0.336,
+   0.726,
+   0.677
+  ]
+ },
  "http://wx4.sinaimg.cn/middle/647c8fably1ijjucwu2x9j208u06qdgq.jpg": {
   "w": 318,
   "h": 242,
@@ -2492,6 +2543,12 @@
   "w": 1080,
   "h": 1350,
   "target": 720,
+  "v": 3
+ },
+ "https://i.dawn.com/large/2026/12/02142210314fcc0.webp": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
@@ -4153,57 +4210,6 @@
   "k": null,
   "p": null
  },
- "https://news.walkerplus.com/article/1217373/13520718_615.jpg": {
-  "w": 615,
-  "h": 615,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.444,
-  "local": "pics/8399dd5b0afa240b.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    3,
-    12,
-    12,
-    10,
-    11,
-    12,
-    14,
-    13,
-    8,
-    3,
-    1
-   ],
-   [
-    0,
-    0,
-    1,
-    8,
-    21,
-    21,
-    18,
-    17,
-    9,
-    3,
-    0,
-    0
-   ]
-  ],
-  "c": "#c0ab5a",
-  "k": [
-   0.203,
-   0.247,
-   0.85,
-   0.48
-  ],
-  "p": null
- },
  "https://news.walkerplus.com/article/1254137/14292686_615.jpg": {
   "w": 615,
   "h": 589,
@@ -5411,15 +5417,15 @@
   "target": 720,
   "v": 3
  },
- "https://p2.bahamut.com.tw/B/2KU/91/df8c80910d9b50d7b4b2d97e7621asz5.JPG": {
-  "w": 1280,
-  "h": 719,
-  "target": 720,
-  "v": 3
- },
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-bis-certification-cover.webp": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://pbs.twimg.com/media/HYrWHXpaQAAhKvZ?format=webp&name=large": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -5785,12 +5791,6 @@
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
   "h": 1064,
-  "target": 1280,
-  "v": 3
- },
- "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
-  "w": 1240,
-  "h": 930,
   "target": 1280,
   "v": 3
  },
@@ -6827,12 +6827,6 @@
   "target": 720,
   "v": 3
  },
- "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/06234004/EXVUi9OVAAAs9j7.jpg": {
   "w": 1200,
   "h": 630,
@@ -6869,56 +6863,12 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=Apple%20Watch%20Suica%20%E4%BD%BF%E3%81%84%E6%96%B9%E8%A8%AD%E5%AE%9A&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E3%82%AA%E3%83%BC%E3%83%88%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%E3%82%AA%E3%82%A4%E3%83%AB%E4%BA%A4%E6%8F%9B%E9%87%8F%E3%82%8A%E5%A3%B2%E3%82%8A%E6%96%99%E9%87%91&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.546,
-  "local": "pics/7a14d3eec9cc9759.webp",
-  "out": [
-   1280,
-   740
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    4,
-    13,
-    16,
-    15,
-    15,
-    11,
-    5,
-    2,
-    7,
-    6,
-    6
-   ],
-   [
-    1,
-    1,
-    7,
-    18,
-    13,
-    4,
-    16,
-    11,
-    25,
-    1,
-    1,
-    1
-   ]
-  ],
-  "c": "#cbd2c4",
-  "k": [
-   0.139,
-   0.215,
-   0.873,
-   0.745
-  ],
-  "p": null
+  "blur": 0.388
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7152,57 +7102,6 @@
    0.765
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.4D7V1Ap8BNSzeykp8iMlLg&pid=News&w=700": {
-  "w": 700,
-  "h": 367,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.453,
-  "local": "pics/01bbc6f3a6f58a33.webp",
-  "out": [
-   1280,
-   671
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    6,
-    16,
-    14,
-    8,
-    6,
-    7,
-    9,
-    10,
-    8,
-    7,
-    6
-   ],
-   [
-    2,
-    8,
-    17,
-    11,
-    11,
-    8,
-    6,
-    7,
-    11,
-    9,
-    6,
-    4
-   ]
-  ],
-  "c": "#7a7054",
-  "k": null,
-  "p": [
-   0.0,
-   0.08,
-   0.975,
-   0.641
-  ]
  },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
@@ -8711,6 +8610,108 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png": {
+  "w": 400,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.551,
+  "local": "pics/56f8d9f2c1bb3612.webp",
+  "out": [
+   1200,
+   1200
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    6,
+    9,
+    11,
+    8,
+    9,
+    12,
+    13,
+    10,
+    7,
+    5,
+    5
+   ],
+   [
+    0,
+    10,
+    19,
+    14,
+    15,
+    15,
+    9,
+    6,
+    4,
+    5,
+    2,
+    0
+   ]
+  ],
+  "c": "#6e6c70",
+  "k": null,
+  "p": null
+ },
+ "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 720,
+  "v": 3,
+  "local": "pics/cb6ef75a540b250d.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    8,
+    8,
+    9,
+    10,
+    10,
+    11,
+    9,
+    8,
+    7,
+    8,
+    6
+   ],
+   [
+    0,
+    1,
+    27,
+    5,
+    6,
+    11,
+    9,
+    10,
+    22,
+    6,
+    2,
+    1
+   ]
+  ],
+  "c": "#a3c0bf",
+  "k": [
+   0.04,
+   0.173,
+   0.967,
+   0.756
+  ],
+  "p": [
+   0.056,
+   0.421,
+   0.959,
+   0.551
+  ]
  },
  "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
   "w": 720,
