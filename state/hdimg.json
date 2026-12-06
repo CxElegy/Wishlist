@@ -185,6 +185,52 @@
   "target": 720,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd20261205ac/200/w640h360/20261205/7327-2eeb227c4bd7e4f2707e64af2de0e3ba.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.477,
+  "local": "pics/8bc942901aed65c9.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    2,
+    3,
+    8,
+    11,
+    16,
+    26,
+    15,
+    8,
+    7,
+    2,
+    0
+   ],
+   [
+    1,
+    6,
+    8,
+    17,
+    17,
+    17,
+    19,
+    6,
+    3,
+    3,
+    2,
+    2
+   ]
+  ],
+  "c": "#1d1319",
+  "k": null,
+  "p": null
+ },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b0080149b81392ab94692cd/1795878055402/Kevin+Feige+Finally+Confirms+Which+Gambit+We%27re+Getting+in+AVENGERS-+DOOMSDAY.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -2026,21 +2072,27 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdnimage.dailian.co.kr/news/202612/news_1796514926884_1723623_m_1.jpg": {
+  "w": 1200,
+  "h": 1545,
+  "target": 720,
+  "v": 3
+ },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
   "target": 720,
   "v": 3
  },
- "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png": {
-  "w": 1456,
-  "h": 816,
-  "target": 720,
-  "v": 3
- },
  "https://charagoo.jp/wp-content/uploads/2026/12/D123631_01.webp": {
   "w": 1000,
   "h": 1000,
+  "target": 720,
+  "v": 3
+ },
+ "https://cimg.kgl-systems.io/camion/files/96321/thumbnail_wFyf.jpg?x=1280": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -2477,12 +2529,6 @@
   "target": 1280,
   "v": 3
  },
- "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
   "w": 1508,
   "h": 1114,
@@ -2714,12 +2760,6 @@
   "w": 1120,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://i.ytimg.com/vi/1br3yRqroRc/maxresdefault.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
   "v": 3
  },
  "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1": {
@@ -4559,6 +4599,52 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/28517/127165_615.jpg": {
+  "w": 615,
+  "h": 267,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.44,
+  "local": "pics/731f3f9f1dc87418.webp",
+  "out": [
+   1280,
+   556
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    8,
+    18,
+    12,
+    10,
+    14,
+    19,
+    14,
+    6,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    5,
+    15,
+    15,
+    16,
+    16,
+    16,
+    12,
+    3,
+    0
+   ]
+  ],
+  "c": "#e0d1cd",
+  "k": null,
+  "p": null
+ },
  "https://news.walkerplus.com/article/49501/266318_615.jpg": {
   "w": 615,
   "h": 775,
@@ -5574,6 +5660,56 @@
    0.655
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10179702-it_nlab-000-1-view.jpg?exp=10800": {
+  "w": 2200,
+  "h": 1826,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/d38fdeb72d40bce1.webp",
+  "out": [
+   1280,
+   1062
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    0,
+    0,
+    4,
+    4,
+    14,
+    30,
+    30,
+    10,
+    3,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    14,
+    28,
+    28,
+    10,
+    6,
+    6,
+    4,
+    1,
+    0
+   ]
+  ],
+  "c": "#2b4534",
+  "k": [
+   0.169,
+   0.183,
+   0.908,
+   0.855
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -5827,6 +5963,51 @@
    0.403
   ]
  },
+ "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/06/35586211.jpg&M=1&s=Y&x=0&y=0&sw=927&sh=618&exp=3600": {
+  "w": 927,
+  "h": 618,
+  "target": 720,
+  "v": 3,
+  "local": "pics/0da26930281c3b80.webp",
+  "out": [
+   927,
+   618
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    10,
+    3,
+    4,
+    7,
+    8,
+    11,
+    16,
+    11,
+    10,
+    6,
+    7,
+    7
+   ],
+   [
+    7,
+    11,
+    10,
+    9,
+    8,
+    5,
+    8,
+    10,
+    8,
+    7,
+    9,
+    8
+   ]
+  ],
+  "c": "#896a5c",
+  "k": null,
+  "p": null
+ },
  "https://photo.newsen.com/news_photo/2026/12/04/202612041254321510_1.jpg": {
   "w": 650,
   "h": 815,
@@ -6029,12 +6210,6 @@
   "w": 1900,
   "h": 1267,
   "target": 720,
-  "v": 3
- },
- "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796295660_4524785640481_1_m.jpg": {
-  "w": 1000,
-  "h": 1000,
-  "target": 1280,
   "v": 3
  },
  "https://resource02.ulifestyle.com.hk/ulcms/content/article/thumbnail/1280x720/2026/11/20261116133227_adb57af90b38e852807c034bac06462906ac4e66.jpg": {
@@ -6253,6 +6428,12 @@
   "target": 720,
   "v": 3
  },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-vs.-Plus-Unbox-6.jpg": {
+  "w": 1900,
+  "h": 1425,
+  "target": 720,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Privacy-Display-13.jpg": {
   "w": 1900,
   "h": 1425,
@@ -6304,12 +6485,6 @@
  "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg": {
   "w": 1080,
   "h": 1440,
-  "target": 1280,
-  "v": 3
- },
- "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
-  "w": 1920,
-  "h": 1080,
   "target": 1280,
   "v": 3
  },
@@ -7058,6 +7233,12 @@
   "target": 720,
   "v": 3
  },
+ "https://udaipurkiran.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-prices-leak-ahead-of-february-2026-1232030.webp": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://video.bsky.app/watch/did%3Aplc%3Abfsv7y5se2pppzza3qbmilsh/bafkreibeb2mczsux4vqhq54no7rjvop6tfdhudxseplhqn4cmx7zqaa3hy/thumbnail.jpg": {
   "w": 720,
   "h": 1280,
@@ -7482,12 +7663,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.MuSnunnhkm3G-kDiiySMIw&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.OORHm9GlRq9sRjoVx9A48w&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7723,6 +7898,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.cmomcpyuTHjfErFsJM1OJQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.dFEBnpDmoTAr86HG53JVvg&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7747,6 +7928,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.272
+ },
+ "https://www.bing.com/th?id=ONUT.j8yRVcJVaHf6jGWddtqrYg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.jc_EFMaL_19urM_t49R5MQ&pid=News&w=749": {
   "w": 700,
@@ -7802,12 +7989,6 @@
  "https://www.bing.com/th?id=ONUT.jp_lupR4OmSyto8P-cuYtw&pid=News&w=360": {
   "w": 360,
   "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.kG1NwGKEAEBpsyGGYZWQaw&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -7869,9 +8050,9 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.oeEzQ6WdTQcftz9LKdllLg&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.nstdrihIujRg4mTItgmwwQ&pid=News&w=700": {
   "w": 700,
-  "h": 466,
+  "h": 350,
   "target": 720,
   "v": 3
  },
@@ -7881,11 +8062,56 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.v8bLTSFUyGHV11V9W7tOXw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300": {
+  "w": 300,
+  "h": 249,
   "target": 720,
-  "v": 3
+  "v": 3,
+  "blur": 0.671,
+  "local": "pics/0dc7b3949a1d6480.webp",
+  "out": [
+   720,
+   598
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    4,
+    4,
+    14,
+    30,
+    30,
+    10,
+    3,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    13,
+    28,
+    28,
+    10,
+    7,
+    6,
+    4,
+    1,
+    0
+   ]
+  ],
+  "c": "#2b4533",
+  "k": [
+   0.182,
+   0.116,
+   0.845,
+   0.703
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
@@ -8000,62 +8226,6 @@
   "h": 499,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330": {
-  "w": 330,
-  "h": 330,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.647,
-  "local": "pics/334c71f54050d507.webp",
-  "out": [
-   990,
-   990
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    9,
-    13,
-    6,
-    8,
-    6,
-    10,
-    20,
-    10,
-    3,
-    2,
-    3
-   ],
-   [
-    0,
-    1,
-    0,
-    0,
-    2,
-    6,
-    13,
-    12,
-    14,
-    11,
-    18,
-    22
-   ]
-  ],
-  "c": "#702093",
-  "k": [
-   0.015,
-   0.837,
-   0.299,
-   1.0
-  ],
-  "p": [
-   0.503,
-   0.353,
-   0.721,
-   0.669
-  ]
  },
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/02/bnt20261202000027.jpg": {
   "w": 1920,
@@ -8400,12 +8570,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-Farben-in-Datenbank-Leak-enthuellt.jpg": {
   "w": 1672,
   "h": 941,
@@ -8713,62 +8877,6 @@
   "c": "#6e6c70",
   "k": null,
   "p": null
- },
- "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
-  "w": 720,
-  "h": 1280,
-  "target": 720,
-  "v": 3,
-  "local": "pics/cb6ef75a540b250d.webp",
-  "out": [
-   720,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    8,
-    8,
-    9,
-    10,
-    10,
-    11,
-    9,
-    8,
-    7,
-    8,
-    6
-   ],
-   [
-    0,
-    1,
-    27,
-    5,
-    6,
-    11,
-    9,
-    10,
-    22,
-    6,
-    2,
-    1
-   ]
-  ],
-  "c": "#a3c0bf",
-  "k": [
-   0.04,
-   0.173,
-   0.967,
-   0.756
-  ],
-  "p": [
-   0.056,
-   0.421,
-   0.959,
-   0.551
-  ]
  },
  "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
   "w": 720,
