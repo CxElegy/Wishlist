@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "edit_sig": "120fad3fc89b",
+ "edit_sig": "fe53c30225e2",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -248,29 +248,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-06",
-     "n": 4,
-     "source": "Koimoi",
-     "title": "Harry Potter: 3 Things HBO Is Changing In The New Harry Potter Series From The Movie",
-     "url": "https://www.koimoi.com/hollywood-news/harry-potter-x-things-hbo-is-changing-in-the-new-harry-potter-series-from-the-movie/"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 5,
-     "source": "Whitchurch Herald",
-     "title": "Star of new Harry Potter series confesses they've never seen the original films",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRVRrSHZFWEVhSWR4cEFXeEhyOXZ4dDViRXo5X3F4QXdHVVAtckNiNUVHVUVhMmRqazNUemh6ZnFPXzYyYUVLTGpvUXBOR1E4VUoyVUx5dmttSmZScVNVbkRMeHhMUC0zTDJtVWFKOGxJSi02NlFiSHJoZ080aWdMaHhyaGVNQmdScXluSGpvZ1VCTmtKUl9YQmNpMENEcVpLcDBsUTU1dmRGb01CSFpmcVJFcDlIN00?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 6,
-     "source": "IMDb",
-     "title": "Harry Potter TV Series Crew Hung Trans Pride Flag On Set; New TV Spot And Character Images Revealed",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QZldIZ21UUzQxRnh6bWc1V2otU1pOdlZFeFFYOHVNUGZFT00tTkx5Q29SOXU1V3J3RTVtQ3otV0l6eXhCV1hGdFByVy1ac2hyd1RpSHZxM3AwTHYwckhyUg?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -305,6 +282,26 @@
      "image": "https://s.yimg.com/lo/mysterio/api/a3e90233312c205c3564f36b320ce9e0f759038c26ac843dd983996e3bbb9fef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_video_180%2Fe3fb5cc1afdfb1104363521924da6f05.jpg",
      "image_via": "og:image",
      "url": "https://www.yahoo.com/entertainment/videos/watch-see-harry-potter-hbo-134500452.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "Harry Potter: 3 Things HBO Is Changing In The New Harry Potter Series From The Movie",
+     "highlight": "3 Things HBO Is Changing",
+     "image": "https://www.bing.com/th?id=ONUT.8hOz7xfLoMmUdw2lFDgLRA&pid=News&w=700",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.koimoi.com/hollywood-news/harry-potter-x-things-hbo-is-changing-in-the-new-harry-potter-series-from-the-movie/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-04",
+     "headline": "Harry Potter TV Series Crew Hung Trans Pride Flag On Set; New TV Spot And Character Images Revealed",
+     "highlight": "New TV Spot",
+     "image": "https://comicbookmovie.com/images/articles/banners/harry-potter-tv-series-crew-hung-trans-pride-flag-on-set-new-tv-spot-and-character-images-revealed-ab231322.jpg",
+     "image_via": "转载 comicbookmovie.com",
+     "url": "https://www.imdb.com/news/ni66139980/?ref_=nm_nwr_1",
      "weight": "normal"
     }
    ],
