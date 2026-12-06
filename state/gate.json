@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-06T09:18:25+00:00",
+ "checked": "2026-12-06T09:36:29+00:00",
  "fired": {
-  "at": "2026-12-06T08:18:46+00:00",
+  "at": "2026-12-06T09:36:29+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -97,27 +97,32 @@
    "edit": 14
   },
   "2026-12-06": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-06T08:18:46+00:00",
+    "at": "2026-12-06T09:36:29+00:00",
     "attempts": 1,
     "day": "2026-12-06",
-    "prog": 312,
-    "resp": "cse_01W4x6f5vRqc7sgZ29jQ856m",
-    "sig": "a1485faa8367"
+    "prog": 324,
+    "resp": "",
+    "sig": "78c142eb243b"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
     "あつ森",
+    "三星手机",
     "哈利波特剧集",
     "星巴克马克杯",
+    "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
@@ -126,23 +131,32 @@
    "need": true,
    "prog": 324,
    "prog_day": "2026-12-06",
-   "ripe": [],
-   "sig": "f25ca9f6fe12",
+   "ripe": [
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "哈利波特剧集",
+    "漫威电影"
+   ],
+   "sig": "78c142eb243b",
    "token_cap": 1000000,
    "tokens_today": 620316,
-   "why": "整理待ちの記事 11 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 41 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
+   "items": [
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
     "Astrae Oratio",
+    "A2O LITE"
+   ],
+   "need": true,
+   "sig": "89e4966946d3",
+   "waiting": [
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
@@ -150,11 +164,9 @@
     "ぐでたま",
     "チェーンソーマン",
     "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 10 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
