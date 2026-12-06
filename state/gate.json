@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T22:06:10+00:00",
+ "checked": "2026-12-06T22:29:16+00:00",
  "fired": {
   "at": "2026-12-06T22:06:10+00:00",
   "results": {
@@ -125,12 +125,13 @@
     "Vaundy",
     "dota2",
     "gelato pique",
+    "lib:BTS",
+    "lib:NBA",
     "lib:ONE PIECE",
     "lib:iPhone",
-    "lib:台風・天気",
     "lib:東京ディズニーリゾート",
-    "lib:美術館の企画展",
     "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収",
     "lib:転生したら剣でした 第2期",
     "チェーンソーマン",
     "三星手机",
@@ -151,35 +152,34 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "af6eb5f9814e",
+   "sig": "47baee7cdfa2",
    "token_cap": 1000000,
    "tokens_today": 176822,
-   "why": "整理待ちの記事 112 件（23 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 134 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "09c0f512564b",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "周杰伦"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
