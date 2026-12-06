@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-05T00:53:12+00:00",
-"text": "2026-12-05 第 7 バッチを出刊：gelato pique（1 版面・1 本・残り 2 版面） · token 新規入力 2,590・キャッシュ読み 43.5万・出力 901",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.72,
-"mem_total": 16868786176,
-"mem_free": 15929577472,
-"disk_used": 10758131712,
-"disk_free": 63052390400,
-"disk_total": 73810522112,
-"peak": 448462848
-},
-"batch": 7,
-"boards": [
-"gelato pique"
-],
-"stories": 1,
-"left": 2,
-"edited": 19,
-"run": 1796427879.362003,
-"tok": {
-"in": 14,
-"cw": 2576,
-"cr": 434767,
-"out": 901,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 275811
-},
-{
 "at": "2026-12-05T00:57:56+00:00",
 "text": "2026-12-05 第 11 バッチを出刊：日本顶级网球赛事（1 版面・0 本・残り 1 版面） · token 新規入力 695・キャッシュ読み 18.4万・出力 536",
 "level": "ok",
@@ -2201,5 +2169,50 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 636216
+},
+{
+"at": "2026-12-06T12:44:15+00:00",
+"text": "2026-12-06 第 1 バッチを出刊：BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作、The Mandalorian ほか 8（14 版面・47 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 65.3万・出力 3,024",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.39,
+"mem_total": 16868786176,
+"mem_free": 15847936000,
+"disk_used": 10429272064,
+"disk_free": 63381250048,
+"disk_total": 73810522112,
+"peak": 535515136
+},
+"batch": 1,
+"boards": [
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"MMORPG 新作",
+"The Mandalorian",
+"Vaundy",
+"あつ森",
+"ぐでたま",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"漫威电影",
+"猫用品"
+],
+"stories": 47,
+"left": 0,
+"edited": 21,
+"run": null,
+"tok": {
+"in": 19,
+"cw": 46421,
+"cr": 653372,
+"out": 3024,
+"calls": 10,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 702836
 }
 ]
