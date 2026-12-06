@@ -319,16 +319,16 @@
   "哈利波特剧集": 8,
   "gelato pique": 6,
   "FROM": 1,
-  "猫用品": 2,
+  "猫用品": 3,
   "dota2": 9,
   "Astrae Oratio": 13,
-  "A2O LITE": 5,
+  "A2O LITE": 7,
   "绝区零": 5,
-  "MMORPG 新作": 4,
+  "MMORPG 新作": 6,
   "滑雪": 4,
   "The Mandalorian": 2,
-  "あつ森": 1,
-  "星巴克马克杯": 1,
+  "あつ森": 3,
+  "星巴克马克杯": 3,
   "Vaundy": 1,
   "ぐでたま": 1
  },
@@ -486,6 +486,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "3女泌尿道感染驗出同種細菌！醫一問全回答「跟貓睡」養貓族注意5件事",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "dota2": [
@@ -576,6 +585,24 @@
     3
    ],
    "image": "https://isp.edailystatic.com/data/isp/image/2026/12/04/isp20261204000066.1280x.8.jpg"
+  },
+  {
+   "headline": "A2O LITE亮相Ralph Lauren活动 13岁OA让人想起〈Mr.Mr.〉时期Jessica",
+   "highlight": "Ralph Lauren",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "#겨울은 윈터다 #A2O LITE '세상에서 제일 바쁜 소녀들' #출연진은 완벽에 가깝다 '천천히 강렬하게' [주간 사진관]",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "绝区零": [
@@ -630,6 +657,24 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "[ZD e게임] 성장 재미 충실한 MMORPG…넥슨 '템빨: 오버기어드'",
+   "highlight": "템빨: 오버기어드",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "넥슨 엠버스 오브 더 언크라운드, MMORPG에서 ‘나’를 찾다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
@@ -710,6 +755,15 @@
     1
    ],
    "image": "https://static.sanyonews.jp/image/article/size1/8/c/3/c/8c3c2428153280702f3ae70ceafe06bb_1.jpg"
+  },
+  {
+   "headline": "【Amazonブラックフライデー】『ギターライフ レッスン1』が54%オフ。『あつ森』ゲーミングヘッドセットやワイヤレスホリパッドもお買い得",
+   "highlight": "54%オフ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ],
  "星巴克马克杯": [
@@ -722,6 +776,16 @@
     1
    ],
    "image": "https://static.sanyonews.jp/image/article/size1/d/7/3/c/d73c345c83abc11ab0b62538379a29ee_1.jpg"
+  },
+  {
+   "headline": "「一目惚れして購入」 スタバの“新作ペアマグカップ”が話題",
+   "highlight": "新作ペアマグカップ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3
+   ]
   }
  ],
  "Vaundy": [],

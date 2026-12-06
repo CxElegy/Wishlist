@@ -2081,12 +2081,18 @@
  "https://cdnimage.dailian.co.kr/news/202612/news_1796514926884_1723623_m_1.jpg": {
   "w": 1200,
   "h": 1545,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
+  "target": 720,
+  "v": 3
+ },
+ "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png": {
+  "w": 1456,
+  "h": 816,
   "target": 720,
   "v": 3
  },
@@ -2099,7 +2105,7 @@
  "https://cimg.kgl-systems.io/camion/files/96321/thumbnail_wFyf.jpg?x=1280": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cimg.kgl-systems.io/camion/files/famitsu/94367/ae7b21a59984f2669ebedf624913ee713.jpg?x=1280": {
@@ -4320,6 +4326,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://news.vocofm.com/wp-content/uploads/2026/12/a2olite.jpeg": {
+  "w": 597,
+  "h": 397,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/1005392/10038375_615.jpg": {
   "w": 615,
   "h": 482,
@@ -6029,7 +6041,7 @@
  "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/06/35586211.jpg&M=1&s=Y&x=0&y=0&sw=927&sh=618&exp=3600": {
   "w": 927,
   "h": 618,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/0da26930281c3b80.webp",
   "out": [
@@ -6599,6 +6611,12 @@
  "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg": {
   "w": 1080,
   "h": 1440,
+  "target": 1280,
+  "v": 3
+ },
+ "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 1280,
   "v": 3
  },
@@ -9053,6 +9071,62 @@
   "c": "#6e6c70",
   "k": null,
   "p": null
+ },
+ "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 720,
+  "v": 3,
+  "local": "pics/cb6ef75a540b250d.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    8,
+    8,
+    9,
+    10,
+    10,
+    11,
+    9,
+    8,
+    7,
+    8,
+    6
+   ],
+   [
+    0,
+    1,
+    27,
+    5,
+    6,
+    11,
+    9,
+    10,
+    22,
+    6,
+    2,
+    1
+   ]
+  ],
+  "c": "#a3c0bf",
+  "k": [
+   0.04,
+   0.173,
+   0.967,
+   0.756
+  ],
+  "p": [
+   0.056,
+   0.421,
+   0.959,
+   0.551
+  ]
  },
  "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
   "w": 720,
