@@ -2002,6 +2002,12 @@
   "target": 720,
   "v": 3
  },
+ "https://charagoo.jp/wp-content/uploads/2025/08/1000201881_1.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://charagoo.jp/wp-content/uploads/2026/05/a9d03dca-75b7-4bf6-bd54-ccc832f5dd36.webp": {
   "w": 1280,
   "h": 720,
@@ -4245,6 +4251,52 @@
   "h": 821,
   "target": 1280,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/1216593/13500416_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.43,
+  "local": "pics/d590df133907a390.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    7,
+    9,
+    10,
+    11,
+    10,
+    9,
+    8,
+    9,
+    8,
+    8,
+    5
+   ],
+   [
+    7,
+    9,
+    12,
+    12,
+    12,
+    7,
+    7,
+    9,
+    7,
+    6,
+    6,
+    7
+   ]
+  ],
+  "c": "#6e5a3e",
+  "k": null,
+  "p": null
  },
  "https://news.walkerplus.com/article/1217373/13520718_615.jpg": {
   "w": 615,
@@ -8163,6 +8215,12 @@
    0.827,
    1.0
   ]
+ },
+ "https://www.city.niimi.okayama.jp/kanko/cider_image_thumbnail/show?file_id=14425": {
+  "w": 1000,
+  "h": 600,
+  "target": 720,
+  "v": 3
  },
  "https://www.cnet.com/wp-content/uploads/sites/2/Grand-Theft-Auto-VI-box-art.jpg": {
   "w": 1920,
