@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "edit_sig": "fe53c30225e2",
+ "edit_sig": "ef4d76a63e92",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -141,24 +141,32 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "全国16スキー場で使える「NSDキッズプログラム」で、子ども向けシーズンパスが1800円に。",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "新見市ホームページ",
-     "title": "【２０２７】第５５回新見市長杯スキー大会・第２１回新見市長杯スノーボード大会 | イベント | にいみ公式観光ホームページ",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16TW8zTFY5QnREdTdKYjA5VXhKREtNblU0UVdGNGF5X21UaHNTZU5JUXVZbDZZOG1ISGdxQ0xTX2hRa3YtZFV1alhFNkZNYnBkT2lON1cyUzRVWnhxZllTSHJ3SEdFM0xGQmkydlp1NUpWMjYzbmlZ?oc=5"
+     "headline": "親子でお得に雪山デビュー！全国16スキー場で使える「NSDキッズプログラム」でシーズンパスが驚きの1800円に",
+     "highlight": "シーズンパスが驚きの1800円",
+     "image": "https://news.walkerplus.com/article/1453235/19086007_615.jpg",
+     "image_via": "og:image",
+     "price": {
+      "now": "¥1,800"
+     },
+     "url": "https://www.walkerplus.com/article/1453235/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "親子でお得に雪山デビュー！全国16スキー場で使える「NSDキッズプログラム」でシーズンパスが驚きの1800円に",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKOUdOcF93bDFKWTcyV0lvN2R3Tm4wdG9ob3dhVGs3dDFKYmp6MHMxWVdPeTlyODFNSzN4VFFZbEFzUzlSbEI5bExpWWxEMkJabzNqazhB0gFbQVVfeXFMTlFFNEZOTUlWWTRsMmwzUktWaERjd3ZnZWE0VV9KQy1HUDNtcHN3ZW9nREdhSGdTTGZXTUpQU1c5UHFnQkQ4WFJ3TkN1cEJpbTJlLUkyYmZfdjlnaw?oc=5"
+     "headline": "【２０２７】第５５回新見市長杯スキー大会・第２１回新見市長杯スノーボード大会",
+     "highlight": "",
+     "image": "https://www.city.niimi.okayama.jp/kanko/cider_image_thumbnail/show?file_id=14425",
+     "image_via": "og:image",
+     "url": "https://www.city.niimi.okayama.jp/kanko/event/event_detail/index/956",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -391,24 +399,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
-     "date": "2026-12-03",
-     "n": 1,
-     "source": "選挙ドットコム",
-     "title": "ペットが突然規制対象に？獣医師が解説する外来生物法と飼い主の責任",
-     "url": "https://go2senkyo.com/seijika/200828/posts/1599171"
-    },
-    {
+     "blurb": "夜鳴きや徘徊、トイレの失敗など愛猫の行動変化を老化と見分ける方法と、受診の目安、毎日のケアを解説。",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "Fustany",
-     "title": "猫の認知機能不全症候群とは？11歳から増える初期症状から食事・サプリ・環境づくりのコツまで徹底解説",
-     "url": "https://fustany.com/health/nekoninchishou-67413/"
+     "headline": "猫の認知機能不全症候群とは？11歳から増える初期症状から食事・サプリ・環境づくりのコツまで徹底解説",
+     "highlight": "11歳から増える初期症状",
+     "image": "https://tse1.mm.bing.net/th?q=%E3%81%82%E3%82%8A%E3%81%97%E3%82%83%E3%82%93%E6%95%B4%E5%BD%A2%E5%89%8D&w=474&h=274&c=7",
+     "image_via": "正文图（5 枚から）",
+     "url": "https://fustany.com/health/nekoninchishou-67413/",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -775,7 +778,7 @@
      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
      "image_via": "作品封面",
      "source": "Howl.Link",
-     "source_icon": "https://www.youtube.com/s/desktop/f6267db2/img/favicon_144x144.png",
+     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/BG1EyuloLs",
      "weight": "lead"
     },

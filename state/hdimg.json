@@ -4418,6 +4418,13 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/1453235/19086007_615.jpg": {
+  "w": 615,
+  "h": 462,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.386
+ },
  "https://news.walkerplus.com/article/1454947/19073017_615.jpg": {
   "w": 615,
   "h": 769,
@@ -6981,6 +6988,62 @@
   "target": 720,
   "v": 3
  },
+ "https://tse1.mm.bing.net/th?q=%E3%81%82%E3%82%8A%E3%81%97%E3%82%83%E3%82%93%E6%95%B4%E5%BD%A2%E5%89%8D&w=474&h=274&c=7": {
+  "w": 474,
+  "h": 274,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.573,
+  "local": "pics/d19a53c2b5bbbbe1.webp",
+  "out": [
+   1280,
+   740
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    6,
+    4,
+    3,
+    4,
+    5,
+    8,
+    15,
+    12,
+    12,
+    13,
+    12
+   ],
+   [
+    7,
+    7,
+    9,
+    8,
+    9,
+    11,
+    9,
+    8,
+    9,
+    9,
+    9,
+    5
+   ]
+  ],
+  "c": "#a6847a",
+  "k": [
+   0.0,
+   0.0,
+   0.638,
+   0.162
+  ],
+  "p": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ]
+ },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
   "h": 690,
@@ -7264,6 +7327,12 @@
    0.794,
    0.874
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.6yEmIETJ_p8x4Scm2BwYhg&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.8hOz7xfLoMmUdw2lFDgLRA&pid=News&w=700": {
   "w": 700,
@@ -7699,12 +7768,6 @@
  "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700": {
   "w": 700,
   "h": 366,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.h6gNWXCXnu2zLQ2iWSTvYw&pid=News&w=474": {
-  "w": 474,
-  "h": 667,
   "target": 720,
   "v": 3
  },
