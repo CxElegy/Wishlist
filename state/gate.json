@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T22:29:16+00:00",
+ "checked": "2026-12-06T22:36:55+00:00",
  "fired": {
   "at": "2026-12-06T22:06:10+00:00",
   "results": {
@@ -118,7 +118,6 @@
     "A2O LITE",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
@@ -140,22 +139,21 @@
     "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-06T20:47:27+00:00",
+   "last_batch": "2026-12-06T22:27:01+00:00",
    "last_error": {},
    "need": true,
-   "prog": 131,
+   "prog": 142,
    "prog_day": "2026-12-07",
    "ripe": [
     "A2O LITE",
     "BLEACH Mirrors High",
-    "GTA 6",
     "漫威电影",
     "绝区零"
    ],
-   "sig": "47baee7cdfa2",
+   "sig": "616f77405861",
    "token_cap": 1000000,
-   "tokens_today": 176822,
-   "why": "整理待ちの記事 134 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 228119,
+   "why": "整理待ちの記事 123 件（23 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -440,12 +438,12 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 14,
-   "cr": 3486064,
-   "cw": 158378,
-   "in": 94,
-   "out": 18350,
-   "runs": 3
+   "batches": 15,
+   "cr": 4521805,
+   "cw": 206973,
+   "in": 125,
+   "out": 21021,
+   "runs": 4
   }
  }
 }
