@@ -1,32 +1,32 @@
 {
- "admin": "d0bcfff84bec",
- "admin-ai": "93c4ba40926d",
+ "admin": "1a9978b58cd5",
+ "admin-ai": "3d51f3b04b3a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "2ea0282f"
+   "e77e458c"
   ],
   "tokens": [
    "AI 編集のトークン",
    "63ea8ce0"
   ]
  },
- "admin-boards": "a69b4c0f5719",
+ "admin-boards": "c95e0fb39bb2",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "69d07f62"
+   "d8998b2c"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "251c0480fb6c",
+ "admin-emblem": "4619c67ae5e9",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "51fcfad0"
+   "e94fc6f0"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "b6e42a299fc9",
+ "admin-now": "0829571aa579",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "6c7629a1"
+   "d89dbd7e"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "951d5509"
+   "8c90c4ef"
   ],
   "term-panel": [
    "ライブログ",
-   "e37de70f"
+   "6d63df6f"
   ]
  },
- "admin-system": "8ade49d7c731",
+ "admin-system": "c18ab5e46056",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "2a8a09da"
+   "1314b730"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "579e8e62"
+   "e733cac2"
   ]
  },
  "admin_marks": {},
- "heat": "52884909e21d",
+ "heat": "60c0f9d8089a",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "48912710"
+   "6680f2b4"
   ],
   "ranking": [
    "ランキング",
-   "019b7fa4"
+   "0f7a6aae"
   ]
  },
- "index": "97be3bb1a832",
+ "index": "ec2cc973bc35",
  "index_marks": {
   "front": [
    "トップ",
-   "5d3ac61a"
+   "d8426e30"
   ],
   "picks": [
    "気になるかも？",
@@ -109,7 +109,7 @@
   ],
   "w-130724c0": [
    "猫用品",
-   "068bed21"
+   "b00f6157"
   ],
   "w-2309d720": [
    "ぐでたま",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "27f35d0f"
+   "f8e1755c"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -137,7 +137,7 @@
   ],
   "w-6676e624": [
    "三星手机",
-   "32bfe095"
+   "1e9cf7e1"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "f55ba583"
+   "95f2546b"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "3e76bcd1"
   ]
  },
- "updated": "12.06 10:20",
+ "updated": "12.06 10:25",
  "wishlist": "015083066fb8"
 }
