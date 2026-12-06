@@ -7,10 +7,10 @@
  "images": {
   "https://3c.ltn.com.tw/news/68469": "https://img.ltn.com.tw/Upload/3c/page/2026/11/28/261128-68469-1.jpg",
   "https://biz.chosun.com/industry/car/2026/12/01/SAPFVRXVS5FX5BDUDZD4NVOUAY/": "https://biz.chosun.com/resizer/v2/Z5PPG762UBA3JCAAS5BAESAWZQ.jpg?auth=387b7d6f6be15566bbba3b7fd8c254162b786807e4c26be58c711fc91d6dd24b&width=1200&height=630&smart=true",
+  "https://chan-bike.com/sale-items-for-dogs-and-cats-found-on-amazon-primesail": "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png",
   "https://chejiahao.m.autohome.com.cn/info/26725879": "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png",
   "https://collabo-cafe.com/events/collabo/kurobas-fleece-roomwear-paseos-2026/": "https://collabo-cafe.com/wp-content/uploads/kurobas-fleece-roomwear-paseos-eyecatch.jpg",
   "https://finance.biggo.jp/news/5d2eed73-5383-4204-ab3a-9dcc0b380cfb": "https://img.biggo.com/cbs5FM33-xMxleoiK0Bc_OI6BYUf_JL3ZBANFZ_cKW4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzVkMmVlZDczLTUzODMtNDIwNC1hYjNhLTlkY2MwYjM4MGNmYl8xNzk2MTAxMTE4X2RlZmF1bHQuanBn.jpg",
-  "https://finance.yahoo.co.jp/news/detail/4fd0826b548edf5677c56163b4894baee90c9359": "https://s.yimg.jp/images/finance/common/image/ogp.png",
   "https://game.udn.com/game/story/122089/9920502": "https://www.bing.com/th?id=ONUT.x60L_JqGnQem0gmLnmA4gQ&pid=News&w=700",
   "https://gizmodo.com/just-do-your-own-avengers-doomsday-prep-2000849362": "https://www.bing.com/th?id=ONUT.kG1NwGKEAEBpsyGGYZWQaw&pid=News&w=700",
   "https://gnn.gamer.com.tw/detail.php?sn=316102": "https://p2.bahamut.com.tw/B/2KU/74/9127055ce08d513591b30bff5821cke5.JPG",
@@ -961,35 +961,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-05",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://s.yimg.jp/images/finance/common/image/ogp.png",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "Yahoo!ファイナンス",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た、動物たちの壮絶な“生と死のリアル”がスゴかった「日常に潜む危険も」",
-   "url": "https://finance.yahoo.co.jp/news/detail/4fd0826b548edf5677c56163b4894baee90c9359",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
    "because": "dota2",
    "date": "2026-12-05",
    "hits": [
@@ -1085,7 +1056,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "チェーンソーマン",
    "date": "2026-12-05",
    "hits": [],
@@ -1210,7 +1181,7 @@
    "work": "绝区零"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "ILLIT",
    "date": "2026-12-04",
    "hits": [],
@@ -1250,6 +1221,35 @@
    "url": "https://t.co/PHkxWlQQNt",
    "words": [],
    "work": "あつ森"
+  },
+  {
+   "batch": 3,
+   "because": "猫用品",
+   "date": "2026-12-04",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://chan-bike.com/wp-content/uploads/2026/12/moko0407_A_cheerful_red_toy_poodle_and_an_adorable_tabby_cat__c03ee8d3-fe65-4140-bd5c-0f27746e9c1a_3.png",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "ロードバイクはやめられない",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "【最大40％OFFも！】AmazonPrimeSAILで見つけた犬・猫用品のセール商品",
+   "url": "https://chan-bike.com/sale-items-for-dogs-and-cats-found-on-amazon-primesail",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 3,
@@ -2067,7 +2067,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
@@ -2075,7 +2075,7 @@
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]

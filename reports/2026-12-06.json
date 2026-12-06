@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "e3d41b8c380b",
+ "edit_sig": "39b806977f5b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -736,33 +736,6 @@
    }
   },
   {
-   "cover": "https://vaundy.jp/og_image.png",
-   "facts": [],
-   "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-05",
-     "n": 1,
-     "source": "https://mediadogs.jp/",
-     "title": "香港のClockenflap、今年は日本勢の出演なし 香港政府の「会場貸さず」圧力報道と否定、YOASOBI・櫻坂46・Vaundyら過去の日本勢",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtZlBhUkpxNVlacGc4dWlxemZELUxMR0htUUFNSDA1SXVKYmFYb2RSMjEwNnJpU04wbDJVLWZRRDlYcndxQ0xobU1GSnpXVC1GOENPenhHejJ0QkM4Y1k5SkZ6QmJRN1dMVW96ZWQwYjZTZHF0UEZBR2ducw?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "演唱会",
-   "theme": {
-    "accent": "#B9A6F2",
-    "alt_accent": "#5B43A8",
-    "alt_bg": "#F1EEF8",
-    "alt_fg": "#1C1826",
-    "bg": "#15131C",
-    "fg": "#EEEAF4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -959,15 +932,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-05",
-     "n": 2,
-     "source": "Yahoo!ファイナンス",
-     "title": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た、動物たちの壮絶な“生と死のリアル”がスゴかった「日常に潜む危険も」",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDRXZUVhR2VWOHRVUENWbGFnOUF4Q1hQSWpIMHVLdUx1SFprTUdCNTdzdVphWXV4U1dkVGdPdXl6REY5alE4bVkxTGE4aXg5SUthdlhhVkhkQXFPXzBGY2VGcEZIYjVERi1HaGVfSmhkZFFaOVRLRGYweVlybDcwb0hNcTlWSUU?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -979,6 +943,16 @@
      "image_via": "og:image",
      "url": "https://n.yam.com/Article/20261205199592",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た、動物たちの壮絶な“生と死のリアル”がスゴかった「日常に潜む危険も」",
+     "highlight": "",
+     "image": "https://s.yimg.jp/images/finance/common/image/ogp.png",
+     "image_via": "og:image",
+     "url": "https://finance.yahoo.co.jp/news/detail/4fd0826b548edf5677c56163b4894baee90c9359",
+     "weight": "normal"
     }
    ],
    "subtitle": "猫グッズ · 家里两只猫",
@@ -1099,6 +1073,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "https://vaundy.jp/og_image.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-05",
+    "headline": "川口春奈主演「ママがもうこの世界にいなくても」興収45億円突破＆Vaundy「しわあわせ」に乗せた予告映像公開",
+    "url": "https://news.nicovideo.jp/watch/nw20087318?news_ref=search_search"
+   },
+   "name": "Vaundy",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "演唱会",
+   "theme": {
+    "accent": "#B9A6F2",
+    "alt_accent": "#5B43A8",
+    "alt_bg": "#F1EEF8",
+    "alt_fg": "#1C1826",
+    "bg": "#15131C",
+    "fg": "#EEEAF4",
+    "font": "serif",
+    "split": true
    }
   }
  ],

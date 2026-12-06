@@ -284,7 +284,7 @@
   "哈利波特剧集": 5,
   "gelato pique": 6,
   "FROM": 1,
-  "猫用品": 1,
+  "猫用品": 2,
   "dota2": 8,
   "Astrae Oratio": 4,
   "A2O LITE": 5,
@@ -293,7 +293,8 @@
   "滑雪": 2,
   "The Mandalorian": 2,
   "あつ森": 1,
-  "星巴克马克杯": 1
+  "星巴克马克杯": 1,
+  "Vaundy": 1
  },
  "チェーンソーマン": [
   {
@@ -416,6 +417,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た、動物たちの壮絶な“生と死のリアル”がスゴかった「日常に潜む危険も」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ],
@@ -620,5 +630,6 @@
    ],
    "image": "https://static.sanyonews.jp/image/article/size1/d/7/3/c/d73c345c83abc11ab0b62538379a29ee_1.jpg"
   }
- ]
+ ],
+ "Vaundy": []
 }
