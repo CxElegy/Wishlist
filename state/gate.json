@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T14:18:11+00:00",
+ "checked": "2026-12-06T16:18:06+00:00",
  "fired": {
   "at": "2026-12-06T13:49:07+00:00",
   "results": {
@@ -112,12 +112,6 @@
     "sig": "ce9f6eec5e46"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "ILLIT",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
     "lib:ポケモンGO",
     "lib:ミャクミャク",
     "lib:宮崎駿",
@@ -125,22 +119,18 @@
     "lib:恐竜",
     "lib:生成AI",
     "lib:羽生善治",
-    "lib:藤井風",
-    "チェーンソーマン",
-    "周杰伦",
-    "星巴克马克杯",
-    "绝区零"
+    "lib:藤井風"
    ],
    "last_batch": "2026-12-06T13:55:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 427,
-   "prog_day": "2026-12-06",
+   "prog": 0,
+   "prog_day": "2026-12-07",
    "ripe": [],
-   "sig": "2a5105608e51",
+   "sig": "ead2ee416114",
    "token_cap": 1000000,
-   "tokens_today": 868112,
-   "why": "整理待ちの記事 113 件（18 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
