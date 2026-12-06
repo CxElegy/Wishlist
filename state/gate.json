@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-06T12:18:12+00:00",
+ "changed": true,
+ "checked": "2026-12-06T12:35:49+00:00",
  "fired": {
-  "at": "2026-12-06T10:37:22+00:00",
+  "at": "2026-12-06T12:35:49+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -97,21 +97,27 @@
    "edit": 14
   },
   "2026-12-06": {
-   "edit": 14
+   "edit": 15
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-06T10:37:22+00:00",
+    "at": "2026-12-06T12:35:49+00:00",
     "attempts": 1,
     "day": "2026-12-06",
-    "prog": 352,
-    "resp": "cse_01W4x6f98ZAuSyVi4fDvGpeq",
-    "sig": "d9831cb309fb"
+    "prog": 370,
+    "resp": "",
+    "sig": "18de474c3667"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "dota2",
+    "gelato pique",
     "lib:King Gnu",
     "lib:Mrs. GREEN APPLE",
     "lib:YOASOBI",
@@ -120,43 +126,55 @@
     "lib:京都",
     "lib:原神",
     "lib:温泉",
+    "チェーンソーマン",
     "三星手机",
-    "滑雪"
+    "周杰伦",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-06T10:55:10+00:00",
    "last_error": {},
    "need": true,
    "prog": 370,
    "prog_day": "2026-12-06",
-   "ripe": [],
-   "sig": "b9a20e383749",
+   "ripe": [
+    "GTA 6",
+    "ILLIT",
+    "三星手机",
+    "周杰伦",
+    "漫威电影"
+   ],
+   "sig": "18de474c3667",
    "token_cap": 1000000,
    "tokens_today": 770874,
-   "why": "整理待ちの記事 99 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 134 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
+   "items": [
+    "チェーンソーマン",
+    "dota2",
+    "漫威电影",
+    "GTA 6",
+    "绝区零",
     "Astrae Oratio",
+    "A2O LITE",
+    "周杰伦"
+   ],
+   "need": true,
+   "sig": "b1b74515040b",
+   "waiting": [
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "哈利波特剧集"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
