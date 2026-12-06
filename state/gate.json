@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-06T20:33:35+00:00",
+ "checked": "2026-12-06T20:39:49+00:00",
  "fired": {
-  "at": "2026-12-06T19:32:42+00:00",
+  "at": "2026-12-06T20:39:49+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -100,56 +100,44 @@
    "edit": 16
   },
   "2026-12-07": {
-   "edit": 2
+   "edit": 3
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-06T19:32:42+00:00",
+    "at": "2026-12-06T20:39:49+00:00",
     "attempts": 1,
     "day": "2026-12-07",
-    "prog": 64,
-    "resp": "cse_01W4x6f6EPprevfKLDvApPCm",
-    "sig": "29e5d712aac5"
+    "prog": 119,
+    "resp": "",
+    "sig": "7f962c44e26d"
    },
    "items": [
     "A2O LITE",
     "FROM",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
     "gelato pique",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:スプラトゥーン3",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:ユニクロ",
-    "lib:無印良品",
-    "lib:葬送のフリーレン",
-    "哈利波特剧集",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-06T20:13:12+00:00",
+   "last_batch": "2026-12-06T20:22:13+00:00",
    "last_error": {},
    "need": true,
-   "prog": 105,
+   "prog": 119,
    "prog_day": "2026-12-07",
    "ripe": [
-    "ILLIT",
-    "哈利波特剧集",
     "滑雪",
     "猫用品"
    ],
-   "sig": "6400606ea603",
+   "sig": "7f962c44e26d",
    "token_cap": 1000000,
-   "tokens_today": 132013,
-   "why": "整理待ちの記事 116 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 134918,
+   "why": "整理待ちの記事 14 件（9 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -434,11 +422,11 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 11,
-   "cr": 2833076,
-   "cw": 116216,
-   "in": 74,
-   "out": 15723,
+   "batches": 13,
+   "cr": 3075771,
+   "cw": 118119,
+   "in": 80,
+   "out": 16719,
    "runs": 2
   }
  }
