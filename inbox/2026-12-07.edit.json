@@ -192,6 +192,155 @@
   "周杰伦": 7,
   "漫威电影": 7,
   "绝区零": 6,
-  "ILLIT": 4
- }
+  "ILLIT": 4,
+  "dota2": 4,
+  "三星手机": 4,
+  "The Mandalorian": 3,
+  "哈利波特剧集": 3,
+  "A2O LITE": 2
+ },
+ "dota2": [
+  {
+   "headline": "29 分钟拿下第一局，Na'Vi 让 XG 在瑞士轮尝了苦头",
+   "highlight": "29 分钟拿下第一局",
+   "blurb": "DOTA2 梦幻联赛瑞士轮，Na'Vi 29 分钟拿下第一局，让 XG 吃了苦头。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "DOTA2 梦幻联赛第30 季：Tidebound 险胜 RISE",
+   "highlight": "Tidebound 险胜 RISE",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Faces Three-Way Squeeze Over Galaxy S27 Ultra Release Date",
+   "highlight": "Galaxy S27 Ultra Release Date",
+   "blurb": "Samsung's January Galaxy S27 Ultra launch faces pressure in 2027, squeezed between post-holiday sales, Mobile World Congress and rival launches.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
+   "highlight": "3,000-nits",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Paying extra for the Galaxy S27 Pro may not get you better zoom than the base model",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro vs. S27 Ultra: Leaked Specs Reveal a Surprising Camera Split",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
+   "highlight": "",
+   "blurb": "Pedro Pascal, dressed as the Mandalorian, surprised guests at Star Wars: Galaxy's Edge in Disneyland.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404"
+  },
+  {
+   "headline": "New Era, Familiar Bond: 'Star Wars: Starfighter' Teases Yet Another 'Mandalorian'-Style Duo",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Mandalore the Ultimate unites clans in the Mandalorian Crusade",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO Max Launches '25 Days of Hogwarts': How to Access Daily 'Harry Potter' Surprises Ahead of Series Premiere",
+   "highlight": "25 Days of Hogwarts",
+   "blurb": "HBO Max is celebrating the new Harry Potter TV series with 25 Days of Hogwarts, daily surprises ahead of the series premiere.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.yhNoNSIMX9a1iem27YEG2w&pid=News&w=700"
+  },
+  {
+   "headline": "Everything we know about the Harry Potter TV show on HBO",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Watch This Before You See The Harry Potter HBO TV Series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "[Photo] A2O LITE's Lada makes an angelic entrance",
+   "highlight": "",
+   "blurb": "A clothing brand held a photo call on the 4th to celebrate the opening of its store in Seoul's Seongdong district.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ],
+   "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg"
+  }
+ ]
 }

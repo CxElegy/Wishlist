@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "edit_sig": "37f9cf1efc52",
+ "edit_sig": "97468d57a448",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -189,31 +189,43 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "HBO Max is celebrating the new Harry Potter TV series with 25 Days of Hogwarts, daily surprises ahead of the series premiere.",
+     "date": "2026-12-01",
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "HBO Max Launches '25 Days of Hogwarts': How to Access Daily 'Harry Potter' Surprises Ahead of Series Premiere",
+     "highlight": "25 Days of Hogwarts",
+     "image": "https://www.bing.com/th?id=ONUT.yhNoNSIMX9a1iem27YEG2w&pid=News&w=700",
+     "image_via": "AI 挑选",
+     "url": "https://www.justjared.com/2026/12/01/harry-potter-25-days-of-hogwarts-hbo-max-how-to-participate/",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-01",
+     "headline": "Everything we know about the Harry Potter TV show on HBO",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/12/17/ron-harry-hermione-harry-potter-hbo.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/tv-movies/harry-potter-tv-show-release-date-trailer-cast-plot-2104182/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "Yahoo",
-     "title": "Watch This Before You See The Harry Potter HBO TV Series",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkpSODJOSmV6NXRLbk1GQUIzTUx3M2dvdmNUcXpkYWtlQmlVS1dPUHA3Z3NzN0gtOGZQRnFCR01iUUp3WWVNN0V5b21VZHFvTE5iSy1XVExjczYzMzNtVUVBNl9SRlh4bFY0NWYxMS1NWmZ4UmxhUDV4SFhRQUdkcmE3RzZEQjJSWm5sZQ?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 2,
-     "source": "Dexerto",
-     "title": "Everything we know about the Harry Potter TV show on HBO",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFJtTmtTM2JWbmZpcGdMUld3QVVWQk9yaGJyZzJZQ2c2UHpPTTlZa2JpVVZuRzg3TUdXYUdCaDh4M3dwNTF6VXJIT042b1pfOWdtYmlvZS04SWhiSFB2ZWc4QndpVzI1LUtCc21pRWVqMEx6UlNFd2ljVGFEY1RhOTB3VkdwbmJ6a1pmaXZQMkFNTmZHT2JHdGNB?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 3,
-     "source": "Just Jared",
-     "title": "HBO Max Launches ’25 Days of Hogwarts’: How to Access Daily ‘Harry Potter’ Surprises Ahead of Series Premiere",
-     "url": "https://www.justjared.com/2026/12/01/harry-potter-25-days-of-hogwarts-hbo-max-how-to-participate/"
+     "headline": "Watch This Before You See The Harry Potter HBO TV Series",
+     "highlight": "",
+     "image": "https://s.yimg.com/lo/mysterio/api/a3e90233312c205c3564f36b320ce9e0f759038c26ac843dd983996e3bbb9fef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_video_180%2Fe3fb5cc1afdfb1104363521924da6f05.jpg",
+     "image_via": "og:image",
+     "url": "https://www.yahoo.com/entertainment/videos/watch-see-harry-potter-hbo-134500452.html",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -317,38 +329,49 @@
    "cover": null,
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Samsung's January Galaxy S27 Ultra launch faces pressure in 2027, squeezed between post-holiday sales, Mobile World Congress and rival launches.",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "Geeky Gadgets",
-     "title": "Galaxy S27 Pro vs. S27 Ultra: Leaked Specs Reveal a Surprising Camera Split",
-     "url": "https://www.geeky-gadgets.com/galaxy-s27-pro-vs-ultra-leaks-exynos-2700-zoom-s-pen/"
+     "headline": "Samsung Faces Three-Way Squeeze Over Galaxy S27 Ultra Release Date",
+     "highlight": "Galaxy S27 Ultra Release Date",
+     "image": "https://www.bing.com/th?id=ONUT.sz_69joP77gXDnmEwf-ohw&pid=News&w=700",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.forbes.com/sites/ewanspence/2026/12/06/samsung-galaxy-s27-ultra-launch-window-apple-iphone-18-mwc/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 2,
-     "source": "Notebookcheck",
-     "title": "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
-     "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-leaks-point-to-a-3-000-nits-display-and-virtual-3x-zoom.1470083.0.html"
+     "headline": "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
+     "highlight": "3,000-nits",
+     "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung.-Galaxy-S27-Ultra-Infohaeppchen-wie-3000-nits-Display-und-virtueller-3x-Zoom.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.notebookcheck.net/Samsung-Galaxy-S27-Ultra-leaks-point-to-a-3-000-nits-display-and-virtual-3x-zoom.1470083.0.html",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 3,
-     "source": "Forbes",
-     "title": "Samsung Faces Three-Way Squeeze Over Galaxy S27 Ultra Release Date",
-     "url": "https://www.forbes.com/sites/ewanspence/2026/12/06/samsung-galaxy-s27-ultra-launch-window-apple-iphone-18-mwc/"
+     "headline": "Paying extra for the Galaxy S27 Pro may not get you better zoom than the base model",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iAXKr.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/paying-extra-for-the-galaxy-s27-pro-may-not-get-you-better-zoom-than-the-base-model/ar-AA2iYykY",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 4,
-     "source": "Digital Trends on MSN",
-     "title": "Paying extra for the Galaxy S27 Pro may not get you better zoom than the base model",
-     "url": "https://www.msn.com/en-us/news/other/paying-extra-for-the-galaxy-s27-pro-may-not-get-you-better-zoom-than-the-base-model/ar-AA2iYykY"
+     "headline": "Galaxy S27 Pro vs. S27 Ultra: Leaked Specs Reveal a Surprising Camera Split",
+     "highlight": "",
+     "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/galaxy-s27-pro-expected-specs.jpg",
+     "image_via": "og:image",
+     "url": "https://www.geeky-gadgets.com/galaxy-s27-pro-vs-ultra-leaks-exynos-2700-zoom-s-pen/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",
@@ -439,31 +462,39 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Pedro Pascal, dressed as the Mandalorian, surprised guests at Star Wars: Galaxy's Edge in Disneyland.",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "Red Five on MSN",
-     "title": "Mandalore the Ultimate unites clans in the Mandalorian Crusade",
-     "url": "https://www.msn.com/en-us/entertainment/general/mandalore-the-ultimate-unites-clans-in-the-mandalorian-crusade/vi-AA2iYbrW"
+     "headline": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/en-us/entertainment/celebrities/pedro-pascal-surprises-fans-as-the-mandalorian-at-disneyland/vi-AA2iXYX0",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 2,
-     "source": "Disney Fanatic",
-     "title": "New Era, Familiar Bond: ‘Star Wars: Starfighter’ Teases Yet Another ‘Mandalorian’-Style Duo",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU0tQRWd6TE5IU2FpaTV4bUdGa1c1bkVvcmotZEJ2RC16Ni1KT3dXeEhyeXBGeGg3NFUtWG9rVHhoRDVWNmo2dzZZTFNPdTZBV2w1Wjd2RkJkQVFCM25KdXkzTUd6b1doSDB5S2hKNk5Kb2NmVzVZaU5PSlpIckt3cVduYUhaMW9lMFFTelJfWHR3bWpMWkwtUnNVWU03TzJUajJUWWhXVU9uXzljeUFmVzVhWld5U00?oc=5"
+     "headline": "New Era, Familiar Bond: 'Star Wars: Starfighter' Teases Yet Another 'Mandalorian'-Style Duo",
+     "highlight": "",
+     "image": "https://www.disneyfanatic.com/wp-content/uploads/2026/12/27.jpg",
+     "image_via": "og:image",
+     "url": "https://www.disneyfanatic.com/star-wars-starfighter-is-already-repeating-one-of-the-franchises-biggest-mistakes-dr1/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 3,
-     "source": "Entertainment Weekly on MSN",
-     "title": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
-     "url": "https://www.msn.com/en-us/entertainment/celebrities/pedro-pascal-surprises-fans-as-the-mandalorian-at-disneyland/vi-AA2iXYX0"
+     "headline": "Mandalore the Ultimate unites clans in the Mandalorian Crusade",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXA8A.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/entertainment/general/mandalore-the-ultimate-unites-clans-in-the-mandalorian-crusade/vi-AA2iYbrW",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -590,38 +621,39 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "DOTA2 梦幻联赛瑞士轮，Na'Vi 29 分钟拿下第一局，让 XG 吃了苦头。",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "29 分钟拿下第一局，Na'Vi 让 XG 在瑞士轮尝了苦头|Na'Vi|XG|DOTA2|梦幻联赛_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NQWhQOUhCVWo1bmdRbjBFUmlnRkdFMUFqYzFOVGVlWWo2V2xRMzFaZGpMa05CYkJkTGh6UkV5aklIRzR6eTc0d213RFBNZDJsN0dfWGxBSnltVnVIRTVwNUtzTQ?oc=5"
+     "headline": "29 分钟拿下第一局，Na'Vi 让 XG 在瑞士轮尝了苦头",
+     "highlight": "29 分钟拿下第一局",
+     "image": "http://wx3.sinaimg.cn/middle/006kvRjAly1ijredhden6j313o0m71kx.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5373214511600665.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "DOTA2 梦幻联赛第30 季：Tidebound 险胜 RISE",
+     "highlight": "Tidebound 险胜 RISE",
+     "image": "http://wx4.sinaimg.cn/middle/006kvRjAly1ijrgi6n575j313m0m6kj9.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5373236923335399.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-03",
-     "n": 2,
-     "source": "Decrypt",
-     "title": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS3FtSFdXeEttYVBCeTVDcnZFX0xOMFdXaEZWSHF5YXM4WE9lWFNreUpLZW0yOGVONm9LLUEzckhXZkRKU2xzUzVzMFJ2MUI4bmZ3VWVBY1BaUlNoS0lLUkRUZjZOeVRpbmRVYmJ4UGU5UTgza2VSYk9nTV9wbk9ucUc5Tm9LSlpWaVQwQXFNQTh0Z1lx?oc=5"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 3,
-     "source": "新浪网",
-     "title": "恭喜阿龙队拿下#宝可梦S8# 第三天中导组的冠军！ 这把艾琳的小丑有点强啊！ #dota2# ​​​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoM2ItLXl3MUFkeWozUk5OMkF6VDRHQXp6SWZ5Ty0wUmJrMFRDVU5EZkV1N1lsQ1M4eTZKTVhyaTl2aXY0UW1fWUtZNnF5NFZSM0lfaHpiTG5nQWNWb1B1bmRGbw?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 4,
-     "source": "手机新浪网",
-     "title": "DOTA2 梦幻联赛第30 季：Tidebound 险胜 RISE|Tidebound|DOTA2|梦幻联赛|RISE",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NzZocnJqdEdabFFhQVNQMzUwc1dpcjRkaUttUC1tUTVZYkZHZVl1aktSYTg2RlEwcmU3OHhHQ2l3Z3ZqM0cxa1Z5UGZuQ1A4cjBjWmc2ZHhlZTRtSGxSNzZtMA?oc=5"
+     "headline": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
+     "highlight": "",
+     "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+     "image_via": "og:image",
+     "url": "https://decrypt.co/predict/dota-2-team-lynx-vs-huligani-bo3-dreamleague-group-stage--pw7ya",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
@@ -638,24 +670,19 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "A clothing brand held a photo call on the 4th to celebrate the opening of its store in Seoul's Seongdong district.",
      "date": "2026-12-04",
-     "n": 1,
-     "source": "일간스포츠",
-     "title": "[포토] A2O LITE 오아, 비주얼 오아!",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OZ3MyVUUzLTFtemExeHFsdHI1VVNkdERsRi1ESXFMejUzWE1SOE10c0NlcS1IQmRtckRWX1FNc0U1eXd0WTNrSlk4TjlvMzFwb2RRaG5Cd2dQaU0?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 2,
-     "source": "Chosunbiz",
-     "title": "[Photo] A2O LITE's Lada makes an angelic entrance",
-     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/04/NB7657S4MVCGZLMU4SVAY62MVA/"
+     "headline": "[Photo] A2O LITE's Lada makes an angelic entrance",
+     "highlight": "",
+     "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://biz.chosun.com/en/en-photo-ent/2026/12/04/NB7657S4MVCGZLMU4SVAY62MVA/",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
