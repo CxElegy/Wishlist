@@ -1667,6 +1667,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.gametoc.co.kr/news/photo/202612/113772_329700_5053.jpg": {
+  "w": 1280,
+  "h": 851,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.hk01.com/di/media/images/dw/20261125/1202321786931253248638057.png/mpsH0fVB5J13VZWxNHMp75z2dHLBPGB7b2TXnW9k150": {
   "w": 713,
   "h": 400,
@@ -2034,6 +2040,12 @@
   "w": 1400,
   "h": 934,
   "target": 720,
+  "v": 3
+ },
+ "https://charagoo.jp/wp-content/uploads/2026/05/a9d03dca-75b7-4bf6-bd54-ccc832f5dd36.webp": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://charagoo.jp/wp-content/uploads/2026/12/D123631_01.webp": {
@@ -3337,6 +3349,63 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXpwn.img": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iY6cm.img": {
+  "w": 640,
+  "h": 427,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.538,
+  "local": "pics/69238de6a485ec16.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    2,
+    3,
+    5,
+    6,
+    6,
+    8,
+    12,
+    21,
+    17,
+    11,
+    8
+   ],
+   [
+    8,
+    7,
+    8,
+    9,
+    8,
+    7,
+    9,
+    10,
+    11,
+    7,
+    8,
+    7
+   ]
+  ],
+  "c": "#7c645a",
+  "k": [
+   0.317,
+   0.717,
+   0.471,
+   0.785
+  ],
+  "p": null
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itotD.img": {
   "w": 600,
   "h": 338,
@@ -3497,6 +3566,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://img.biggo.com/Wre4OtUZZQNiXfwQbY7OOBEl-pAofZhfT72qAeTqvEo/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2Y4N2FiZjRkLTFhODgtNDc4Mi04YzY4LTAwNzlmYWQwOGIxOV8xNzk2NTU2NTQ2X2RlZmF1bHQud2VicA.jpg": {
+  "w": 1200,
+  "h": 1200,
+  "target": 1280,
   "v": 3
  },
  "https://img.cava.tw/cava2022/news/2026/12/02/1796251000_19556.jpg": {
@@ -3718,57 +3793,6 @@
   "h": 2160,
   "target": 720,
   "v": 3
- },
- "https://inews.gtimg.com/om_ls/O_cxZ8G4JDkjySOfMfxzatwd9hktgMB7UkZ_rrMbDsHugAA_330330/0": {
-  "w": 330,
-  "h": 330,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.74,
-  "local": "pics/8cb5acf910e798c2.webp",
-  "out": [
-   990,
-   990
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    9,
-    7,
-    12,
-    11,
-    6,
-    10,
-    6,
-    9,
-    6,
-    11,
-    7
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    12,
-    41,
-    43,
-    4,
-    0,
-    0,
-    0,
-    0
-   ]
-  ],
-  "c": "#293da7",
-  "k": [
-   0.015,
-   0.392,
-   0.974,
-   0.608
-  ],
-  "p": null
  },
  "https://inews.gtimg.com/om_ls/OpWp2jFAxL-_UnwbuYB8vlROxx-TSkrn6rCb5KIRbj7Q8AA_330330/0": {
   "w": 330,
@@ -4557,6 +4581,12 @@
    0.616
   ],
   "p": null
+ },
+ "https://news.walkerplus.com/article/66216/370928_615.jpg": {
+  "w": 615,
+  "h": 923,
+  "target": 1280,
+  "v": 3
  },
  "https://news.walkerplus.com/article/69154/387994_615.jpg": {
   "w": 615,
@@ -5405,6 +5435,12 @@
  "https://ninten-switch.com/wp-content/uploads/2026/11/atsumori-photo-event-2026-12-korea1.png": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://nippon.ismcdn.jp/mwimgs/7/2/1200wm/img_72cf821b0f68565d23e8d6aa3a61d4a3340099.jpg": {
+  "w": 1200,
+  "h": 674,
   "target": 1280,
   "v": 3
  },
@@ -7282,6 +7318,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.HWdcgNxEvY7vdGEl1tjyZg&pid=News&w=700": {
+  "w": 700,
+  "h": 525,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Hc6U0V3y8I07s2tx_Ci7bw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7727,12 +7769,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.uonKBhYz9w5U9qV_HPeHzA&pid=News&w=640": {
-  "w": 640,
-  "h": 427,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300": {
   "w": 300,
   "h": 249,
@@ -8170,12 +8206,6 @@
   "w": 634,
   "h": 382,
   "target": 720,
-  "v": 3
- },
- "https://www.fashion-press.net/img/news/152054/Ix4.jpg?1792029544": {
-  "w": 1000,
-  "h": 1000,
-  "target": 1280,
   "v": 3
  },
  "https://www.fashion-press.net/img/news/152099/Hc4.jpg?1792131831": {

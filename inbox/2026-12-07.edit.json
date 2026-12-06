@@ -197,7 +197,11 @@
   "三星手机": 4,
   "The Mandalorian": 3,
   "哈利波特剧集": 3,
-  "A2O LITE": 2
+  "A2O LITE": 2,
+  "gelato pique": 2,
+  "チェーンソーマン": 2,
+  "Astrae Oratio": 1,
+  "星巴克马克杯": 1
  },
  "dota2": [
   {
@@ -341,6 +345,62 @@
     1
    ],
    "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg"
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "【ジェラピケカフェ】冬限定フェア開催中! 焼きりんごのクレープやモカソフトなど注目スイーツ3選",
+   "highlight": "冬限定フェア開催中",
+   "blurb": "ジェラピケカフェで冬限定フェアを開催中。焼きりんごのクレープやモカソフトなど注目スイーツ 3 選。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXpwn.img"
+  },
+  {
+   "headline": "クリスマスプレゼントにジェラピケ!絶対に喜ばれる人気アイテム特集",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "チェンソーマンの一番くじ最新一覧｜発売予定とコンビニ取扱店舗",
+   "highlight": "一番くじ最新一覧",
+   "blurb": "チェンソーマンの一番くじの最新一覧と、発売予定・コンビニ取扱店舗のまとめ。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://charagoo.jp/wp-content/uploads/2026/05/a9d03dca-75b7-4bf6-bd54-ccc832f5dd36.webp"
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "[체험기] 아스트라에 오라티오 PC 버전 어때요?",
+   "highlight": "PC 버전",
+   "blurb": "아스트라에 오라티오 PC 버전 체험기.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cdn.gametoc.co.kr/news/photo/202612/113772_329700_5053.jpg"
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "「冬色、椿の赤、ネコさんに胸がキュン！」 スタバの“冬柄マグカップ”が大好評",
+   "highlight": "冬柄マグカップ",
+   "blurb": "スタバの冬柄マグカップが大好評。「もはやお茶碗並みの大きさ！」「たっぷり飲みたい人用」の声。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }
