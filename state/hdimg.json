@@ -2373,6 +2373,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://game.watch.impress.co.jp/img/gmw/list/2161/914/0.jpg": {
   "w": 1508,
   "h": 1114,
@@ -3677,6 +3683,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-164913.jpg": {
+  "w": 640,
+  "h": 480,
+  "target": 720,
+  "v": 3
+ },
  "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-164953.jpg": {
   "w": 640,
   "h": 480,
@@ -3733,12 +3745,6 @@
   "target": 720,
   "v": 3
  },
- "https://imgpai.thepaper.cn/pphimage/20261205/942f15df-c9e5-4fbb-88cf-b571f43f5243.jpg": {
-  "w": 900,
-  "h": 300,
-  "target": 1280,
-  "v": 3
- },
  "https://imgpai.thepaper.cn/pphimage/20261205/e227d324-afd2-446b-807f-c7dbc326e63f.jpg": {
   "w": 900,
   "h": 1200,
@@ -3749,12 +3755,6 @@
   "w": 3840,
   "h": 2160,
   "target": 720,
-  "v": 3
- },
- "https://inews.gtimg.com/news_ls/Ox-u7m73JiAWY9GAP-kWx8AOp9etBGJq8a7We2-HLt-xgAA/0": {
-  "w": 2560,
-  "h": 1440,
-  "target": 1280,
   "v": 3
  },
  "https://inews.gtimg.com/om_ls/OpWp2jFAxL-_UnwbuYB8vlROxx-TSkrn6rCb5KIRbj7Q8AA_330330/0": {
@@ -5643,6 +5643,56 @@
   "k": null,
   "p": null
  },
+ "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35583232.jpg&M=1&s=Y&x=0&y=0&sw=1081&sh=721&sl=W&fw=800&exp=3600": {
+  "w": 799,
+  "h": 533,
+  "target": 720,
+  "v": 3,
+  "local": "pics/dd5445e8b13bcb6a.webp",
+  "out": [
+   799,
+   533
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    10,
+    12,
+    12,
+    7,
+    9,
+    7,
+    10,
+    8,
+    4,
+    3,
+    7,
+    12
+   ],
+   [
+    16,
+    14,
+    11,
+    12,
+    9,
+    7,
+    5,
+    5,
+    4,
+    5,
+    9,
+    3
+   ]
+  ],
+  "c": "#3e5345",
+  "k": null,
+  "p": [
+   0.059,
+   0.075,
+   0.916,
+   0.403
+  ]
+ },
  "https://photo.newsen.com/news_photo/2026/12/04/202612041254321510_1.jpg": {
   "w": 650,
   "h": 815,
@@ -6669,12 +6719,6 @@
   "target": 1280,
   "v": 3
  },
- "https://stnn-data.s3.oss-cn-hongkong.aliyuncs.com/6ad5b37904dab14ed7491545/yyzx-831796449231682.png": {
-  "w": 1320,
-  "h": 743,
-  "target": 1280,
-  "v": 3
- },
  "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32848/3/large.jpg": {
   "w": 692,
   "h": 519,
@@ -6808,12 +6852,6 @@
  "https://tvobsessive.com/wp-content/uploads/2026/12/from-s1e1-m.jpg": {
   "w": 1613,
   "h": 796,
-  "target": 720,
-  "v": 3
- },
- "https://udaipurkiran.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-prices-leak-ahead-of-february-2026-1232030.webp": {
-  "w": 1200,
-  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -7766,6 +7804,62 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.647,
+  "local": "pics/334c71f54050d507.webp",
+  "out": [
+   990,
+   990
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    9,
+    13,
+    6,
+    8,
+    6,
+    10,
+    20,
+    10,
+    3,
+    2,
+    3
+   ],
+   [
+    0,
+    1,
+    0,
+    0,
+    2,
+    6,
+    13,
+    12,
+    14,
+    11,
+    18,
+    22
+   ]
+  ],
+  "c": "#702093",
+  "k": [
+   0.015,
+   0.837,
+   0.299,
+   1.0
+  ],
+  "p": [
+   0.503,
+   0.353,
+   0.721,
+   0.669
+  ]
+ },
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/02/bnt20261202000027.jpg": {
   "w": 1920,
   "h": 1473,
@@ -8528,6 +8622,58 @@
    0.818,
    0.319
   ]
+ },
+ "https://wx4.sinaimg.cn/wap360/001TBbECly1ijq50yjj1wj60go0af76d02.jpg": {
+  "w": 360,
+  "h": 225,
+  "target": 720,
+  "v": 3,
+  "blur": 0.515,
+  "local": "pics/3f585cd50b273c99.webp",
+  "out": [
+   720,
+   450
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    13,
+    16,
+    10,
+    9,
+    1,
+    16,
+    13,
+    9,
+    8,
+    2,
+    1,
+    1
+   ],
+   [
+    3,
+    4,
+    10,
+    12,
+    8,
+    21,
+    23,
+    3,
+    3,
+    5,
+    5,
+    3
+   ]
+  ],
+  "c": "#d1c3b9",
+  "k": [
+   0.044,
+   0.397,
+   0.35,
+   0.564
+  ],
+  "p": null
  },
  "https://yvpub-pctr.c.yimg.jp/dk/yvpub-bucket001-west/contents/yvpub-content-c5107fb3cab563f904aec69918eb1145/images/a42ca220-7882-4259-938f-6ec92e1ce860.jpg": {
   "w": 1920,
