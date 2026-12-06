@@ -1,6 +1,5 @@
 {
  "image_misses": {
-  "https://kabu-ir.com/article/522215499.html": "2026-12-06",
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": "2026-12-06",
   "https://lee.hpplus.jp/column/3818497/": "2026-12-06",
   "https://www.dealmoon.ca/post/3271875": "2026-12-06",
@@ -19,7 +18,6 @@
   "https://insidethemagic.net/2026/12/marvel-reportedly-moving-ahead-with-thor-5-without-taika-waititi-cj1/": "https://www.bing.com/th?id=ONUT.nstdrihIujRg4mTItgmwwQ&pid=News&w=700",
   "https://k.sina.com.cn/article_7811245066_m1d196240a03301dtav.html": "http://n.sinaimg.cn/sinakd20261205ac/200/w640h360/20261205/7327-2eeb227c4bd7e4f2707e64af2de0e3ba.jpg",
   "https://k.sina.com.cn/article_7879923935_m1d5ae18df02002vvga.html": "http://n.sinaimg.cn/sinakd20115/200/w640h360/20261205/3e2e-9199c1701eed8efd6513b2f48f7cc32f.jpg",
-  "https://kabu-ir.com/article/522215499.html": null,
   "https://kamigame.jp/%E3%82%B0%E3%83%A9%E3%83%96%E3%83%AB/page/445166172233576344.html": "https://img.kamigame.jp/ZJqHe6BfQ0z01etaH187sfZfsUkW6jP2K-l4hQrHK9_x4_OhkwFbg2Z9EAx2FJ9syP-wnEePBdSckTBcHyT-7OmUB9GwumXvJuynS1mnmKvuSQ",
   "https://kanstarpress.com/?p=209690": "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/Girls2.webp?fit=1200%2C675&ssl=1",
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": null,
@@ -40,6 +38,7 @@
   "https://playing.ltn.com.tw/article/32767": "https://img.ltn.com.tw/Upload/playing/page/2026/12/01/261201-32767-4-DunXQ.jpg",
   "https://realsound.jp/tech/2026/12/post-2600330.html": "https://realsound.jp/wp-content/uploads/2026/12/20261201-festino-99.jpeg",
   "https://samsungmagazine.eu/ja/2026/12/06/galaxy-s27-release/": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-vs.-Plus-Unbox-6.jpg",
+  "https://shikiho.toyokeizai.net/news/0/966822": "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp",
   "https://shira-treat.com/vaundy-shiwaawase-kouhaku/": "https://shira-treat.com/wp-content/uploads/2026/12/vaundy-shiwaawase-kouhaku-1200.webp",
   "https://socialbeta.com/campaign/29123": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg",
   "https://supertaste.tvbs.com.tw/food/362702": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg",
@@ -1615,21 +1614,6 @@
   {
    "batch": 6,
    "because": "滑雪",
-   "date": "2026-12-06",
-   "hits": [],
-   "image": null,
-   "kind": "board",
-   "score": 4,
-   "source": "https://kabu-ir.com/",
-   "taste": [],
-   "title": "日本スキー場開発、竜王スキーパークで辛ラーメン企画、前季約１万食販売",
-   "url": "https://kabu-ir.com/article/522215499.html",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 7,
-   "because": "滑雪",
    "date": "2026-12-04",
    "hits": [],
    "image": "https://image.shinmai.co.jp/web-image/fixedcut/gf01d3s5ud5jfhtmudo0hgpg_M.jpg",
@@ -1639,6 +1623,21 @@
    "taste": [],
    "title": "四半期決算◆日本スキー場開発、赤字拡大",
    "url": "https://www.shinmai.co.jp/news/article/gf01dc996ao6gaeo67bpdf3g",
+   "words": [],
+   "work": "滑雪"
+  },
+  {
+   "batch": 7,
+   "because": "滑雪",
+   "date": "2026-12-04",
+   "hits": [],
+   "image": "https://www.nikkei.com/nkd/disclosure/tdnr/20261008548007/thumbnail/?ttype=ogp",
+   "kind": "board",
+   "score": 4,
+   "source": "四季報オンライン",
+   "taste": [],
+   "title": "日本スキー場開発（6040）2027年7月期日本スキー場開発(株)月次速報開示",
+   "url": "https://shikiho.toyokeizai.net/news/0/966822",
    "words": [],
    "work": "滑雪"
   },
@@ -2101,11 +2100,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -2113,15 +2112,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "作品:三星手机",
    7
   ],
   [
    "三星 Galaxy",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]

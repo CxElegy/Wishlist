@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "d5ce10ab6cef",
+ "edit_sig": "5b4c84d5992f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -189,22 +189,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-06",
-     "n": 3,
-     "source": "au Webポータル",
-     "title": "【星野リゾート】北海道・トマムにゲレンデ直結の新拠点 - リフト券購入やレンタルを1棟に集約、ホテル内に医師常駐のクリニックも",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OejlVYzRQNlZlamNwcUZ0am5vN2VIS1FrdnI1b1c5UlV6OVpGd282Z0RkR0ZqV3F6czJlVlg1aHY3YUpiajYydmpYNVNRaTkzQUZNcGVqVTJ0eVI2Q0RWZ3dsQ1V0NDZjWmh0cmlR?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 4,
-     "source": "https://kabu-ir.com/",
-     "title": "日本スキー場開発、竜王スキーパークで辛ラーメン企画、前季約１万食販売",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qSXpNeGtoYWhQb0tET1N3SFFnTG5ncUtreEZyUEJNWGJheFhsNlR3Z2dUU09PbG1MLTlCS2FpUmRZMHJEaUZNQ2gxMnEyTDAxcFJ4Ng?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -234,6 +218,27 @@
       "off": "+7%"
      },
      "url": "https://www.msn.com/ja-jp/money/economy/%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8-1%E4%B8%87%E5%86%86%E4%BB%A5%E4%B8%8A-%E3%81%8C%E5%80%8D%E5%A2%97-%E5%85%A8%E5%9B%BD%E4%B8%BB%E8%A6%81%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%E3%83%AA%E3%83%95%E3%83%88%E5%88%B8%E4%BE%A1%E6%A0%BC%E8%AA%BF%E6%9F%BB2027/ar-AA2iW5UC",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "【星野リゾート】北海道・トマムにゲレンデ直結の新拠点 - リフト券購入やレンタルを1棟に集約、ホテル内に医師常駐のクリニックも",
+     "highlight": "",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/12/06/https___news_mynavi_jp_article_20261206-5466121__w600.webp",
+     "image_via": "og:image",
+     "url": "https://article.auone.jp/a4b665d2-7c03-418f-a793-ba8e33ddfa06",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "日本スキー場開発、竜王スキーパークで辛ラーメン企画、前季約１万食販売",
+     "highlight": "",
+     "image": null,
+     "source": "https://kabu-ir.com/",
+     "source_icon": "https://www.google.com/s2/favicons?domain=kabu-ir.com&sz=128",
+     "url": "https://kabu-ir.com/article/522215499.html",
      "weight": "normal"
     }
    ],
