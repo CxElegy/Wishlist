@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "edit_sig": "558697a706ee",
+ "edit_sig": "1e5831138a13",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -617,33 +617,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-06",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "ぐでたま【公式】🍥🕙 (@gudetama_sanrio) on X",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MVUI3ZFdHU09tN01SZ1ktVmR2NmN4YXdjYmRMajFHclJMeFVmS29YamlDVTlTOWNuQmVj?oc=5"
-    }
-   ],
-   "section": "好物",
-   "stories": [],
-   "subtitle": "Gudetama",
-   "theme": {
-    "accent": "#885D0C",
-    "alt_accent": "#EEB444",
-    "alt_bg": "#211C12",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7F2E9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
    "facts": [
     {
@@ -1158,6 +1131,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-05",
+    "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+    "url": "https://www.walkerplus.com/article/70253/image393796.html"
+   },
+   "name": "ぐでたま",
+   "quiet": true,
+   "section": "好物",
+   "status": "",
+   "stories": [],
+   "subtitle": "Gudetama",
+   "theme": {
+    "accent": "#885D0C",
+    "alt_accent": "#EEB444",
+    "alt_bg": "#211C12",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7F2E9",
+    "fg": "#1E1A18",
+    "font": "sans",
+    "split": true
    }
   },
   {
