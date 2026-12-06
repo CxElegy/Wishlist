@@ -992,57 +992,6 @@
    1.0
   ]
  },
- "http://wx4.sinaimg.cn/middle/0073J5Gsly1ijlw7qi8clj30u0140tmq.jpg": {
-  "w": 1080,
-  "h": 1440,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/e3488e5f08815030.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    7,
-    1,
-    3,
-    11,
-    24,
-    11,
-    11,
-    10,
-    12,
-    5,
-    4,
-    1
-   ],
-   [
-    1,
-    1,
-    1,
-    6,
-    9,
-    16,
-    23,
-    19,
-    15,
-    9,
-    1,
-    1
-   ]
-  ],
-  "c": "#bfaa98",
-  "k": null,
-  "p": [
-   0.373,
-   0.336,
-   0.726,
-   0.677
-  ]
- },
  "http://wx4.sinaimg.cn/middle/647c8fably1ijjucwu2x9j208u06qdgq.jpg": {
   "w": 318,
   "h": 242,
@@ -1212,6 +1161,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/156903/6b15a950de2af.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1254,62 +1209,6 @@
   "h": 348,
   "target": 720,
   "v": 3
- },
- "https://attach.setn.com/newsimages/2026/02/11/5451715-PH.jpg": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.464,
-  "local": "pics/c8f35dc3c4c7585a.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    3,
-    4,
-    6,
-    6,
-    4,
-    4,
-    5,
-    16,
-    32,
-    12,
-    3
-   ],
-   [
-    6,
-    17,
-    23,
-    22,
-    10,
-    3,
-    2,
-    3,
-    5,
-    2,
-    3,
-    2
-   ]
-  ],
-  "c": "#96897b",
-  "k": [
-   0.374,
-   0.704,
-   0.834,
-   0.818
-  ],
-  "p": [
-   0.665,
-   0.0,
-   0.936,
-   0.682
-  ]
  },
  "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482718-header.jpg": {
   "w": 1600,
@@ -2204,12 +2103,6 @@
   "target": 1280,
   "v": 3
  },
- "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://deadline.com/wp-content/uploads/2026/12/From-The-Body.jpg?w=1000": {
   "w": 1000,
   "h": 667,
@@ -2599,12 +2492,6 @@
   "w": 1080,
   "h": 1350,
   "target": 720,
-  "v": 3
- },
- "https://i.dawn.com/large/2026/12/02142210314fcc0.webp": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
   "v": 3
  },
  "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
@@ -3128,6 +3015,62 @@
   "h": 810,
   "target": 720,
   "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1W7zso.img": {
+  "w": 800,
+  "h": 602,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.46,
+  "local": "pics/f056c3bb26418fde.webp",
+  "out": [
+   1280,
+   963
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    4,
+    5,
+    6,
+    6,
+    4,
+    4,
+    5,
+    16,
+    31,
+    12,
+    3
+   ],
+   [
+    6,
+    6,
+    7,
+    26,
+    27,
+    11,
+    2,
+    2,
+    4,
+    3,
+    2,
+    2
+   ]
+  ],
+  "c": "#9a8978",
+  "k": [
+   0.467,
+   0.884,
+   0.518,
+   0.952
+  ],
+  "p": [
+   0.67,
+   0.175,
+   0.932,
+   0.66
+  ]
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA24nddD.img": {
   "w": 1284,
@@ -5480,12 +5423,6 @@
   "target": 720,
   "v": 3
  },
- "https://pbs.twimg.com/media/HYrWHXpaQAAhKvZ?format=webp&name=large": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://pbs.twimg.com/media/HYzCAWiaMAAw3iv?format=webp&name=large": {
   "w": 2048,
   "h": 2048,
@@ -6635,12 +6572,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/charlie-cox-on-the-rooftops-as-daredevil.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6896,6 +6827,12 @@
   "target": 720,
   "v": 3
  },
+ "https://supertaste-images.tvbs.com.tw/api/v1/images/01a22c056dfb70bf908772dee95fe945.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/06234004/EXVUi9OVAAAs9j7.jpg": {
   "w": 1200,
   "h": 630,
@@ -6932,13 +6869,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E6%A0%AA%E4%B8%BB%E5%84%AA%E5%BE%85%E6%A0%AA%E5%BC%8F%E6%8A%95%E8%B3%87%E5%88%9D%E5%BF%83%E8%80%85%E3%81%BE%E3%82%8B%E5%AD%90&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=Apple%20Watch%20Suica%20%E4%BD%BF%E3%81%84%E6%96%B9%E8%A8%AD%E5%AE%9A&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.487,
-  "local": "pics/3ad3a1f978359ec0.webp",
+  "blur": 0.546,
+  "local": "pics/7a14d3eec9cc9759.webp",
   "out": [
    1280,
    740
@@ -6947,46 +6884,41 @@
   "m": [
    [
     1,
-    6,
-    2,
+    4,
+    13,
+    16,
+    15,
+    15,
+    11,
     5,
-    6,
+    2,
     7,
     6,
-    4,
-    2,
-    21,
-    39,
-    2
+    6
    ],
    [
-    5,
-    5,
-    6,
-    0,
     1,
-    2,
     1,
-    0,
-    19,
-    40,
+    7,
+    18,
+    13,
+    4,
     16,
-    3
+    11,
+    25,
+    1,
+    1,
+    1
    ]
   ],
-  "c": "#e5e0dd",
+  "c": "#cbd2c4",
   "k": [
-   0.087,
-   0.193,
-   0.918,
-   0.825
+   0.139,
+   0.215,
+   0.873,
+   0.745
   ],
-  "p": [
-   0.753,
-   0.652,
-   0.947,
-   1.0
-  ]
+  "p": null
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7220,6 +7152,57 @@
    0.765
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.4D7V1Ap8BNSzeykp8iMlLg&pid=News&w=700": {
+  "w": 700,
+  "h": 367,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.453,
+  "local": "pics/01bbc6f3a6f58a33.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    16,
+    14,
+    8,
+    6,
+    7,
+    9,
+    10,
+    8,
+    7,
+    6
+   ],
+   [
+    2,
+    8,
+    17,
+    11,
+    11,
+    8,
+    6,
+    7,
+    11,
+    9,
+    6,
+    4
+   ]
+  ],
+  "c": "#7a7054",
+  "k": null,
+  "p": [
+   0.0,
+   0.08,
+   0.975,
+   0.641
+  ]
  },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
   "w": 700,
@@ -7606,6 +7589,13 @@
   "target": 1280,
   "v": 3,
   "blur": 0.42
+ },
+ "https://www.bing.com/th?id=ONUT._R3484T_zs27QMLRAzyMeQ&pid=News&w=323": {
+  "w": 323,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.374
  },
  "https://www.bing.com/th?id=ONUT._UmLHZWs-_4IR251Y--Nhg&pid=News&w=1200": {
   "w": 700,
@@ -8721,108 +8711,6 @@
   "h": 675,
   "target": 1280,
   "v": 3
- },
- "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png": {
-  "w": 400,
-  "h": 400,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.551,
-  "local": "pics/56f8d9f2c1bb3612.webp",
-  "out": [
-   1200,
-   1200
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    6,
-    9,
-    11,
-    8,
-    9,
-    12,
-    13,
-    10,
-    7,
-    5,
-    5
-   ],
-   [
-    0,
-    10,
-    19,
-    14,
-    15,
-    15,
-    9,
-    6,
-    4,
-    5,
-    2,
-    0
-   ]
-  ],
-  "c": "#6e6c70",
-  "k": null,
-  "p": null
- },
- "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
-  "w": 720,
-  "h": 1280,
-  "target": 720,
-  "v": 3,
-  "local": "pics/cb6ef75a540b250d.webp",
-  "out": [
-   720,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    8,
-    8,
-    9,
-    10,
-    10,
-    11,
-    9,
-    8,
-    7,
-    8,
-    6
-   ],
-   [
-    0,
-    1,
-    27,
-    5,
-    6,
-    11,
-    9,
-    10,
-    22,
-    6,
-    2,
-    1
-   ]
-  ],
-  "c": "#a3c0bf",
-  "k": [
-   0.04,
-   0.173,
-   0.967,
-   0.756
-  ],
-  "p": [
-   0.056,
-   0.421,
-   0.959,
-   0.551
-  ]
  },
  "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
   "w": 720,
