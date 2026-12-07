@@ -55,7 +55,8 @@
  ],
  "_covered": {
   "漫威电影": 25,
-  "哈利波特剧集": 19
+  "哈利波特剧集": 19,
+  "GTA 6": 15
  },
  "哈利波特剧集": [
   {
@@ -107,6 +108,54 @@
    "refs": [
     16,
     2
+   ]
+  }
+ ],
+ "GTA 6": [
+  {
+   "headline": "Rockstar’s Grand Theft Auto VI Has Sold Around 58.5 Million Units and Grossed $5 Billion by November’s End, GameDiscoverCo Data Shows",
+   "highlight": "58.5 Million Units",
+   "blurb": "GameDiscoverCo data puts GTA VI at around 58.5 million units and $5 billion grossed by the end of November. PC 版の公式発表は今回もなし。",
+   "weight": "lead",
+   "refs": [
+    13
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Uxg3pw_gu0lITGD73IcU2w&pid=News&w=700"
+  },
+  {
+   "headline": "GTA 6 Online Rumor Points To 100-Player Chaos And $40 Standalone Play",
+   "highlight": "100-Player",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "'GTA 6' illegal PC port now reportedly runs on handheld systems",
+   "highlight": "illegal PC port",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "GTA 6 Is Bigger Than Christmas (Music)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "《GTA 6》連小遊戲都藏著一座城市！玩家突破視角限制探索殭屍地圖 引發「自由城」DLC 猜測",
+   "highlight": "「自由城」DLC",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

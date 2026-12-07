@@ -2310,12 +2310,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i.rtings.com/assets/products/8r0X1gpO/samsung-hw-q930h/design-medium.jpg?format=auto": {
-  "w": 1000,
-  "h": 563,
-  "target": 1280,
-  "v": 3
- },
  "https://i0.wp.com/gazyekichi96.com/wp-content/uploads/2026/08/Exclusive-Samsung-Galaxy-S27-AH-999-scaled-1.png?fit=1920%2C1080&ssl=1": {
   "w": 1920,
   "h": 1080,
@@ -2571,6 +2565,12 @@
   "w": 1280,
   "h": 704,
   "target": 1280,
+  "v": 3
+ },
+ "https://images.hothardware.com/contentimages/newsitem/72278/content/16x9_2133x1200_highres-gta-6-online-leak-news.jpg": {
+  "w": 2133,
+  "h": 1200,
+  "target": 720,
   "v": 3
  },
  "https://images.inkl.com/s3/article/lead_image/24140702/steph-curry.png": {
@@ -3273,12 +3273,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.toy-people.com/member/179576390872.webp": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://img.toy-people.com/member/179619961027.jpg": {
   "w": 1200,
   "h": 649,
@@ -3295,6 +3289,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.toy-people.com/member/179665679166.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://img.turkiyetoday.com/images/2026/12/2/hbo-to-premiere-first-two-episodes-of-harry-potter-series-on-christmas-day-3233665_20261202111451.webp": {
@@ -3622,6 +3622,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1512567_1.jpg": {
+  "w": 1000,
+  "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
  "https://news.dellows.jp/wp-content/uploads/2026/12/1528910_1.jpg": {
   "w": 1200,
   "h": 843,
@@ -3797,12 +3803,6 @@
   "w": 615,
   "h": 589,
   "target": 720,
-  "v": 3
- },
- "https://news.walkerplus.com/article/126356/700368_615.jpg": {
-  "w": 615,
-  "h": 923,
-  "target": 1280,
   "v": 3
  },
  "https://news.walkerplus.com/article/130616/727260_615.jpg": {
@@ -4754,6 +4754,12 @@
   ],
   "p": null
  },
+ "https://newsimg.koreatimes.co.kr/2026/12/04/cf7bfbee-b3fd-4c90-8c30-5fa2a92d4b91.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
  "https://newsweekjapan.ismcdn.jp/mwimgs/c/c/1200x/img_cc35674d04b36c84a50faea962af26cd143391.jpg": {
   "w": 1200,
   "h": 675,
@@ -5492,6 +5498,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sm.mashable.com/t/mashable_sea/article/g/gta-6-ille/gta-6-illegal-pc-port-now-reportedly-runs-on-handheld-system_668h.1200.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg": {
   "w": 1080,
   "h": 1440,
@@ -5808,6 +5820,57 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/9/d/f/d/9dfd5ae6528f4c2faf83b90ab54dace0_1.jpg": {
+  "w": 594,
+  "h": 417,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.538,
+  "local": "pics/f6a5843ccb7a8366.webp",
+  "out": [
+   1280,
+   899
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    3,
+    4,
+    5,
+    4,
+    2,
+    3,
+    3,
+    12,
+    32,
+    18,
+    6
+   ],
+   [
+    1,
+    10,
+    18,
+    13,
+    9,
+    8,
+    6,
+    5,
+    5,
+    8,
+    9,
+    8
+   ]
+  ],
+  "c": "#e3c9ae",
+  "k": [
+   0.682,
+   0.056,
+   0.919,
+   0.691
+  ],
+  "p": null
+ },
  "https://static.sanyonews.jp/image/article/size1/a/c/7/9/ac79a8e767665830f3190ef45413e1ef_1.jpg": {
   "w": 535,
   "h": 640,
@@ -5950,6 +6013,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/charlie-cox-on-the-rooftops-as-daredevil.jpg?w=1600&h=900&fit=crop": {
@@ -6506,12 +6575,6 @@
   ],
   "p": null
  },
- "https://www.bgr.com/img/gallery/your-samsung-galaxy-phone-can-make-your-photos-look-more-natural-with-this-hidden-app/l-intro-1796229024.jpg": {
-  "w": 1600,
-  "h": 899,
-  "target": 1280,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.0K1fbad4lMdjmXT7Gc2CsQ&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6838,6 +6901,52 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Uxg3pw_gu0lITGD73IcU2w&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.524,
+  "local": "pics/6d9e69fe1e759166.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    10,
+    9,
+    10,
+    6,
+    7,
+    3,
+    6,
+    13,
+    9,
+    8,
+    14
+   ],
+   [
+    2,
+    1,
+    5,
+    8,
+    21,
+    27,
+    10,
+    9,
+    3,
+    1,
+    5,
+    7
+   ]
+  ],
+  "c": "#9a867e",
+  "k": null,
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.VBCJWBBmza8ijszfrJRVFA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6853,6 +6962,12 @@
  "https://www.bing.com/th?id=ONUT.WXuM10brOxqO9BUZowW0kw&pid=News&w=700": {
   "w": 700,
   "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Xc9o7mjTgfVb2A8Eshn1Rg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7952,6 +8067,52 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png": {
+  "w": 400,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.551,
+  "local": "pics/56f8d9f2c1bb3612.webp",
+  "out": [
+   1200,
+   1200
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    6,
+    9,
+    11,
+    8,
+    9,
+    12,
+    13,
+    10,
+    7,
+    5,
+    5
+   ],
+   [
+    0,
+    10,
+    19,
+    14,
+    15,
+    15,
+    9,
+    6,
+    4,
+    5,
+    2,
+    0
+   ]
+  ],
+  "c": "#6e6c70",
+  "k": null,
+  "p": null
  },
  "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijrd6d87s3j30k00zkq5a.jpg": {
   "w": 720,
