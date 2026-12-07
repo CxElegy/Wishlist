@@ -25,12 +25,12 @@
   "https://m.sohu.com/a/1108715706_121761735?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png",
   "https://mashable.com/article/mandalorian-season-2-release-date-spinoffs": "https://helios-i.mashable.com/imagery/articles/02r5eEipZUbmNmg78m6l82g/hero-image.fill.size_1200x675.v1623388569.jpg",
   "https://mediadogs.jp/2026/12/06/clockenflap-japanese-artists-hong-kong/": "https://mediadogs.jp/wp-content/uploads/2026/12/eyecatch-221.webp",
+  "https://n.yam.com/Article/20261205286383": "https://ni.yam.com/20261205/pet-prt-44800-3735-1-261205005239332-b014df0a72ab6576.webp",
   "https://n.yam.com/Article/20261207586051": "https://www.bing.com/th?id=ONUT.0K1fbad4lMdjmXT7Gc2CsQ&pid=News&w=700",
   "https://news.dellows.jp/1538042/": "https://news.dellows.jp/wp-content/uploads/2026/12/1538042_1.jpg",
   "https://news.infoseek.co.jp/amp/article/abematimes_10293642/": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10293642_0-enlarge.jpg",
   "https://news.infoseek.co.jp/article/prtimes_000000057_000018064/": "https://prtimes.jp/img/18064/57/resize/d18064-57-554e2abfcae72855185c-0.jpg",
   "https://news.infoseek.co.jp/article/stv_1502587031522885693/": "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1502587031522885693_0-enlarge.jpg",
-  "https://news.livedoor.com/topics/detail/32992876/": "https://image.news.livedoor.com/newsimage/stf/a/9/a9724_1557_f9d894ff1e7473ea40efb2535fe44150.jpg",
   "https://news.tv-asahi.co.jp/news_geinou/articles/900205848.html": "https://news.tv-asahi.co.jp/articles_img/900205848_1200.jpg",
   "https://news.yahoo.co.jp/articles/81dac34c36cd7b761d3baba4b2362f6ab07f2c70": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10179918-it_nlab-000-2-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4123291/4/": "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300",
@@ -1150,35 +1150,6 @@
   },
   {
    "batch": 2,
-   "because": "猫用品",
-   "date": "2026-12-06",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://image.news.livedoor.com/newsimage/stf/a/9/a9724_1557_f9d894ff1e7473ea40efb2535fe44150.jpg",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "ライブドアニュース",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "愛猫のアゴに謎のブツブツ。「何かの感染症⁉」慌てて病院に駆け込んだら (2026年12月6日掲載)",
-   "url": "https://news.livedoor.com/topics/detail/32992876/",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 2,
    "because": "チェーンソーマン",
    "date": "2026-12-05",
    "hits": [],
@@ -1199,7 +1170,7 @@
    "work": "チェーンソーマン"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "星巴克马克杯",
    "date": "2026-12-05",
    "hits": [],
@@ -1260,6 +1231,35 @@
    "url": "https://www.msn.com/en-au/news/other/makima-s-obsession-with-control-in-chainsaw-man/vi-AA2iVL8x",
    "words": [],
    "work": "チェーンソーマン"
+  },
+  {
+   "batch": 3,
+   "because": "猫用品",
+   "date": "2026-12-05",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://ni.yam.com/20261205/pet-prt-44800-3735-1-261205005239332-b014df0a72ab6576.webp",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "蕃新聞",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "日本貓奴住家調查：47.5%為貓改變房間用法 27.5%曾因空間放棄買貓用品",
+   "url": "https://n.yam.com/Article/20261205286383",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 3,
@@ -2067,11 +2067,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -2079,15 +2079,15 @@
    8
   ],
   [
-   "galaxy",
-   7
-  ],
-  [
    "三星 Galaxy",
    7
   ],
   [
    "作品:三星手机",
+   7
+  ],
+  [
+   "galaxy",
    7
   ]
  ]
