@@ -1200,6 +1200,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/156903/6b15a950de2af.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1482,6 +1488,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.digitaltoday.co.kr/news/photo/202612/720983_668170_2310.jpg": {
+  "w": 700,
+  "h": 394,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.349
+ },
  "https://cdn.duckhub.co.kr/news/photo/202612/2722_12225_3649.jpg": {
   "w": 600,
   "h": 338,
@@ -1582,6 +1595,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.411
+ },
+ "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 720,
+  "v": 3
  },
  "https://cdn.khgames.co.kr/news/photo/202611/310858_319533_431.jpg": {
   "w": 600,
@@ -2139,57 +2158,6 @@
   "h": 1080,
   "target": 1280,
   "v": 3
- },
- "https://d89889xojlqhy.cloudfront.net/upload/author/cc091607901ca4cfae73e0193358a6ee.png": {
-  "w": 700,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.512,
-  "local": "pics/45eeea4b86b3ab74.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    6,
-    7,
-    12,
-    14,
-    12,
-    15,
-    13,
-    9,
-    6,
-    6,
-    0
-   ],
-   [
-    0,
-    0,
-    0,
-    0,
-    12,
-    38,
-    35,
-    15,
-    0,
-    0,
-    0,
-    0
-   ]
-  ],
-  "c": "#d62023",
-  "k": [
-   0.091,
-   0.396,
-   0.927,
-   0.618
-  ],
-  "p": null
  },
  "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
   "w": 1200,
@@ -3345,12 +3313,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYwIK.img": {
-  "w": 640,
-  "h": 427,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2itotD.img": {
   "w": 600,
   "h": 338,
@@ -3569,62 +3531,6 @@
   "h": 1200,
   "target": 1280,
   "v": 3
- },
- "https://img.caixin.com/2026-12-07/179660820636257_560_373.jpg": {
-  "w": 560,
-  "h": 373,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.469,
-  "local": "pics/9cc2b16bd62196fe.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    8,
-    9,
-    13,
-    13,
-    11,
-    9,
-    8,
-    8,
-    7,
-    4,
-    3
-   ],
-   [
-    2,
-    3,
-    3,
-    5,
-    4,
-    10,
-    12,
-    12,
-    11,
-    14,
-    16,
-    9
-   ]
-  ],
-  "c": "#675c4f",
-  "k": [
-   0.686,
-   0.471,
-   0.912,
-   0.969
-  ],
-  "p": [
-   0.406,
-   0.067,
-   0.514,
-   0.288
-  ]
  },
  "https://img.cava.tw/cava2022/news/2026/12/02/1796251000_19556.jpg": {
   "w": 1200,
@@ -4016,6 +3922,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.386
+ },
+ "https://korepo.com/wp-content/uploads/2026/12/328525_1280.jpg": {
+  "w": 680,
+  "h": 366,
+  "target": 720,
+  "v": 3
  },
  "https://lalalausa.com/wp-content/uploads/2026/12/LALALA-20261202-04-v2.jpg": {
   "w": 800,
@@ -7018,6 +6930,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matt-murdock-wears-his-bright-red-costume-in-daredevil-art.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7165,13 +7083,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=VIVANT%20%E3%83%89%E3%83%A9%E3%83%A0%E5%AF%8C%E6%A0%84%E3%83%89%E3%83%A9%E3%83%A0%E5%88%9D%E3%82%81%E3%81%A6%E7%99%BA%E5%A3%B0&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E4%BC%8A%E8%97%A4%E3%81%8B%E3%81%9A%E3%81%88%E3%82%B7%E3%83%BC%E3%83%9E%E8%B5%B0%E8%A1%8C%E8%B7%9D%E9%9B%A2%E3%83%AC%E3%82%B9%E3%83%88%E3%82%A2&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.592,
-  "local": "pics/e624d5080c968bda.webp",
+  "blur": 0.56,
+  "local": "pics/5bfd391b8f8257d5.webp",
   "out": [
    1280,
    740
@@ -7179,42 +7097,37 @@
   "why": "看不清",
   "m": [
    [
+    6,
     5,
-    6,
+    11,
+    11,
+    14,
     9,
     12,
-    8,
-    7,
-    12,
+    10,
     9,
-    12,
-    6,
     7,
-    6
+    4,
+    3
    ],
    [
-    6,
-    11,
+    8,
+    16,
+    9,
     8,
     7,
+    3,
+    5,
     8,
-    8,
-    6,
-    6,
-    7,
-    12,
     13,
-    9
+    9,
+    9,
+    5
    ]
   ],
-  "c": "#656055",
+  "c": "#877d75",
   "k": null,
-  "p": [
-   0.325,
-   0.119,
-   0.732,
-   0.891
-  ]
+  "p": null
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7389,6 +7302,12 @@
  "https://www.androidheadlines.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-AM-AH-3.jpg": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Jan2023/20230126_kevin%20feige_gc.jpg?itok=Jmex2a7q": {
+  "w": 800,
+  "h": 567,
   "target": 720,
   "v": 3
  },
@@ -7904,12 +7823,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.fGUPwW-LzFOEOGdE6pRwYQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -8386,6 +8299,57 @@
    1.0
   ]
  },
+ "https://www.chosun.com/resizer/v2/HA3DGODGMJRWINBZG4ZTOYLDMQ.jpg?auth=7979a5a05e7252ae65449be29b5b14cf0658e788401e82ef3442b117b8385a82&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.469,
+  "local": "pics/f6d48b08115421a5.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    2,
+    19,
+    14,
+    19,
+    6,
+    9,
+    19,
+    6,
+    6,
+    0,
+    0
+   ],
+   [
+    2,
+    2,
+    4,
+    2,
+    10,
+    28,
+    24,
+    9,
+    7,
+    5,
+    4,
+    3
+   ]
+  ],
+  "c": "#4e453e",
+  "k": null,
+  "p": [
+   0.16,
+   0.304,
+   0.877,
+   0.832
+  ]
+ },
  "https://www.chosun.com/resizer/v2/HAYDAYLCGNSGCNJXMEZGMZTDGM.jpg?auth=5413185ab75c5b2cd99c9e28bcfcab1d5d30da686cc8c2ca0af85116cf252716&width=530&height=278&smart=true": {
   "w": 530,
   "h": 278,
@@ -8683,7 +8647,7 @@
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung.-Galaxy-S27-Ultra-Infohaeppchen-wie-3000-nits-Display-und-virtueller-3x-Zoom.jpeg": {
   "w": 1940,
   "h": 1091,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.pcgamesn.com/wp-content/sites/pcgamesn/2026/11/world-of-warcraft-forever-raid-logs-netease-wow-china-group-leaders.jpg": {
