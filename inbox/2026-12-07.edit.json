@@ -144,7 +144,8 @@
    "blurb": "「創作上演会: ナイトの初陣」イベントの攻略情報。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    11
    ]
   },
   {
@@ -251,23 +252,23 @@
   "GTA 6": 62,
   "周杰伦": 11,
   "漫威电影": 54,
-  "绝区零": 9,
+  "绝区零": 14,
   "ILLIT": 20,
-  "dota2": 11,
+  "dota2": 15,
   "三星手机": 25,
   "The Mandalorian": 5,
-  "哈利波特剧集": 11,
+  "哈利波特剧集": 17,
   "A2O LITE": 5,
   "gelato pique": 3,
   "チェーンソーマン": 7,
   "Astrae Oratio": 12,
   "星巴克马克杯": 1,
-  "滑雪": 5,
+  "滑雪": 9,
   "猫用品": 2,
   "BLEACH Mirrors High": 1,
   "Vaundy": 2,
   "FROM": 1,
-  "MMORPG 新作": 1
+  "MMORPG 新作": 4
  },
  "dota2": [
   {
@@ -278,7 +279,8 @@
    "refs": [
     1,
     8,
-    11
+    11,
+    14
    ]
   },
   {
@@ -289,7 +291,8 @@
    "refs": [
     4,
     6,
-    7
+    7,
+    15
    ]
   },
   {
@@ -439,7 +442,10 @@
    "blurb": "HBO Max is celebrating the new Harry Potter TV series with 25 Days of Hogwarts, daily surprises ahead of the series premiere.",
    "weight": "lead",
    "refs": [
-    3
+    3,
+    13,
+    12,
+    16
    ],
    "event": {
     "date": "2026-12-25",
@@ -647,6 +653,33 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "鹿島槍スキー場「ポケモンスノーアドベンチャー」12月12日からオープン！モンスターボール型テント「ゆきのほこら」も楽しめる",
+   "highlight": "12月12日からオープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "長野・白馬のスキー場で夜のゲレンデ雪遊び、ライトアップや昼のレジャーでファミリーや観光客も楽しめる滞在型リゾートに",
+   "highlight": "夜のゲレンデ雪遊び",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "オープン日はいつ？気になるスキー場オープン日まとめました",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "猫用品": [
@@ -710,6 +743,24 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "24年前のゲーム体験再び 「リネージュ クラシック」正式サービス開始",
+   "highlight": "正式サービス開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "엔씨 '리니지M' 한국·대만 매출 1위 질주...내달 中 출시 등 새 전성기 예고",
+   "highlight": "내달 中 출시",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
