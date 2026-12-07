@@ -66,7 +66,8 @@
   "チェーンソーマン": 3,
   "滑雪": 3,
   "Vaundy": 2,
-  "ILLIT": 1
+  "ILLIT": 1,
+  "绝区零": 2
  },
  "哈利波特剧集": [
   {
@@ -359,6 +360,17 @@
    "headline": "ILLIT「インスパイア公演」、3000席しか売れず…キャパ1万強会場",
    "highlight": "3000席しか売れず",
    "blurb": "ILLIT「インスパイア公演」は、1万席超の会場で3000席しか売れていないと報じられた。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "Zenless Zone Zero x Honkai Star Rail Crossover Puts Pom-Pom on a Hover Bus",
+   "highlight": "Crossover",
+   "blurb": "The official Zenless Zone Zero account teases a Honkai Star Rail crossover with Pom-Pom on a hover bus.",
    "weight": "lead",
    "refs": [
     1

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "529fbebcdc58",
+ "edit_sig": "c7ae60adf06c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -550,24 +550,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "The official Zenless Zone Zero account teases a Honkai Star Rail crossover with Pom-Pom on a hover bus.",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "HappyGamer",
-     "title": "Zenless Zone Zero x Honkai Star Rail Crossover Puts Pom-Pom on a Hover Bus",
-     "url": "https://happygamer.com/zzz-x-hsr-crossover-pom-pom-hover-bus-192942/"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 2,
-     "source": "新浪网",
-     "title": "挽昼 推：321l_1 #绝区零##绝区零3.4# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15am1GU1hxY1FoYTAzYXJtclM2M2J4ckxfeHNxVUIwTXVYTU5aZkJ3emdwbERvaUFqNkR2d2M3VXBGV1d1VVhwVTd4U1VZZm9Lb1FEeEdhckJyeTN0RWVIWk1naw?oc=5"
+     "headline": "Zenless Zone Zero x Honkai Star Rail Crossover Puts Pom-Pom on a Hover Bus",
+     "highlight": "Crossover",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-x-honkai-star-rail-crossover-puts-pom-pom-on-a-hover-bus.jpg",
+     "image_via": "og:image",
+     "url": "https://happygamer.com/zzz-x-hsr-crossover-pom-pom-hover-bus-192942/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
