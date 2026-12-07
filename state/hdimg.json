@@ -2488,6 +2488,12 @@
   "target": 720,
   "v": 3
  },
+ "https://i.dawn.com/large/2026/12/02142210314fcc0.webp": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
+ },
  "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
   "w": 1120,
   "h": 630,
@@ -6997,57 +7003,6 @@
   "h": 393,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.4D7V1Ap8BNSzeykp8iMlLg&pid=News&w=700": {
-  "w": 700,
-  "h": 367,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.453,
-  "local": "pics/01bbc6f3a6f58a33.webp",
-  "out": [
-   1280,
-   671
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    6,
-    16,
-    14,
-    8,
-    6,
-    7,
-    9,
-    10,
-    8,
-    7,
-    6
-   ],
-   [
-    2,
-    8,
-    17,
-    11,
-    11,
-    8,
-    6,
-    7,
-    11,
-    9,
-    6,
-    4
-   ]
-  ],
-  "c": "#7a7054",
-  "k": null,
-  "p": [
-   0.0,
-   0.08,
-   0.975,
-   0.641
-  ]
  },
  "https://www.bing.com/th?id=ONUT.5kc7HD38hE3zmBOfU7tY5w&pid=News&w=700": {
   "w": 700,
