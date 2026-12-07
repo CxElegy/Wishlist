@@ -979,6 +979,57 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/809865c3ly1ijswfa2990j229o19qu0y.jpg": {
+  "w": 2000,
+  "h": 1120,
+  "target": 720,
+  "v": 3,
+  "local": "pics/2aaa8201826b22aa.webp",
+  "out": [
+   1280,
+   717
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    11,
+    11,
+    9,
+    11,
+    12,
+    10,
+    8,
+    8,
+    7,
+    9,
+    5
+   ],
+   [
+    4,
+    10,
+    3,
+    11,
+    14,
+    13,
+    8,
+    7,
+    7,
+    7,
+    5,
+    12
+   ]
+  ],
+  "c": "#452924",
+  "k": [
+   0.154,
+   0.079,
+   0.295,
+   0.131
+  ],
+  "p": null
+ },
  "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg": {
   "w": 900,
   "h": 600,
@@ -2193,6 +2244,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/07120845/hbo-harry-potter-changing-dumbledore-story.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
   "w": 1600,
   "h": 900,
@@ -3046,57 +3103,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j3ett.img": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.503,
-  "local": "pics/ca4b0efec6d4d2a1.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    2,
-    26,
-    31,
-    6,
-    7,
-    8,
-    6,
-    9,
-    4
-   ],
-   [
-    0,
-    0,
-    18,
-    19,
-    17,
-    1,
-    2,
-    5,
-    8,
-    10,
-    10,
-    9
-   ]
-  ],
-  "c": "#2e2a23",
-  "k": null,
-  "p": [
-   0.28,
-   0.11,
-   0.54,
-   0.672
-  ]
- },
  "https://img-s.msn.cn/tenant/amp/entityid/AA1UvZOu.img": {
   "w": 400,
   "h": 300,
@@ -3366,6 +3372,12 @@
  "https://img.mydaily.co.kr/photos/2026/12/07/2026120720095182149_x.png": {
   "w": 1280,
   "h": 699,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.newspim.com/news/2026/12/04/261204131408980_w.jpg": {
+  "w": 1200,
+  "h": 735,
   "target": 720,
   "v": 3
  },
@@ -8107,6 +8119,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-ultra-s-camera-design-already-looks-familiar-on-this-upcoming-mid.jpg": {
+  "w": 903,
+  "h": 508,
+  "target": 720,
+  "v": 3
+ },
  "https://www.guinnessworldrecords.com/news/2026/12/images/gta-critically-acclaimed-header.jpg": {
   "w": 1065,
   "h": 600,
@@ -8529,6 +8547,114 @@
   ],
   "c": "#6e6c70",
   "k": null,
+  "p": null
+ },
+ "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijrd6d87s3j30k00zkq5a.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 720,
+  "v": 3,
+  "local": "pics/e60fbfe98f8a698c.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    4,
+    4,
+    4,
+    5,
+    5,
+    16,
+    27,
+    22,
+    4,
+    3,
+    3
+   ],
+   [
+    1,
+    7,
+    11,
+    3,
+    11,
+    11,
+    22,
+    24,
+    6,
+    1,
+    2,
+    1
+   ]
+  ],
+  "c": "#ada3a6",
+  "k": [
+   0.128,
+   0.034,
+   0.869,
+   0.893
+  ],
+  "p": [
+   0.0,
+   0.376,
+   0.924,
+   0.484
+  ]
+ },
+ "https://wx4.sinaimg.cn/wap360/005TgT6Zly1ijsmltb7adj30wh1ea7fb.jpg": {
+  "w": 233,
+  "h": 360,
+  "target": 720,
+  "v": 3,
+  "blur": 0.369,
+  "local": "pics/c211703885cec6e1.webp",
+  "out": [
+   233,
+   360
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    11,
+    11,
+    10,
+    8,
+    10,
+    9,
+    7,
+    8,
+    8,
+    8,
+    4
+   ],
+   [
+    4,
+    4,
+    6,
+    11,
+    11,
+    10,
+    7,
+    8,
+    5,
+    1,
+    5,
+    29
+   ]
+  ],
+  "c": "#a6a5aa",
+  "k": [
+   0.021,
+   0.083,
+   0.927,
+   0.95
+  ],
   "p": null
  }
 }

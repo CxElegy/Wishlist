@@ -64,11 +64,11 @@
  ],
  "_covered": {
   "漫威电影": 53,
-  "哈利波特剧集": 19,
-  "GTA 6": 15,
-  "三星手机": 5,
+  "哈利波特剧集": 31,
+  "GTA 6": 31,
+  "三星手机": 18,
   "周杰伦": 5,
-  "dota2": 4,
+  "dota2": 10,
   "Astrae Oratio": 3,
   "MMORPG 新作": 3,
   "The Mandalorian": 3,
@@ -78,7 +78,8 @@
   "ILLIT": 1,
   "绝区零": 2,
   "あつ森": 1,
-  "猫用品": 1
+  "猫用品": 1,
+  "A2O LITE": 6
  },
  "哈利波特剧集": [
   {
@@ -98,7 +99,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    13
+    13,
+    28,
+    22
    ]
   },
   {
@@ -110,7 +113,10 @@
     8,
     6,
     15,
-    5
+    5,
+    23,
+    25,
+    30
    ]
   },
   {
@@ -119,7 +125,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    29
    ]
   },
   {
@@ -129,7 +136,8 @@
    "weight": "normal",
    "refs": [
     16,
-    2
+    2,
+    26
    ]
   }
  ],
@@ -150,7 +158,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    12,
+    20
    ]
   },
   {
@@ -159,7 +168,10 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    10,
+    19,
+    24,
+    22
    ]
   },
   {
@@ -183,14 +195,19 @@
  ],
  "三星手机": [
   {
-   "headline": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
-   "highlight": "softer price bump for Ultra",
-   "blurb": "The leak doesn’t give a price for the Galaxy S27 Pro or Ultra, but notes Samsung wants to limit the increase. 日本の発売日・価格は未発表。",
+   "headline": "Galaxy S27シリーズの価格は小幅値上げにとどまる可能性、標準モデルは据え置きとのリーク",
+   "highlight": "標準モデルは据え置き",
+   "blurb": "Galaxy S27 の価格リークで、標準モデルと Plus は据え置き、Ultra のみ小幅値上げとの見方。",
    "weight": "lead",
    "refs": [
+    6,
+    9,
     5,
     1,
-    4
+    4,
+    7,
+    8,
+    14
    ],
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628"
   },
@@ -200,7 +217,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    10
+   ]
+  },
+  {
+   "headline": "三星新机“减配”？三星 Galaxy S27 Ultra遭曝光：双长焦或被砍",
+   "highlight": "双长焦或被砍",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17,
+    13
    ]
   }
  ],
@@ -259,7 +287,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    5,
+    9
+   ]
+  },
+  {
+   "headline": "【赛事战报】 12月8日 LGD vs PARIVISION DreamLeague S30 BO3 LGD 0:1 PARIVISION",
+   "highlight": "LGD 0:1 PARIVISION",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
@@ -397,6 +436,38 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "김윤아 \"어린 나이 아이돌 데뷔 반대했지만…A2O LITE는 달랐다\"",
+   "highlight": "A2O LITE는 달랐다",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "李秀满赴越南投资 为新男团a2osoul女团a2olite筹备三场音乐节",
+   "highlight": "三场音乐节",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "A2O LITE, 귀여운 소녀들의 무신사 나들이",
+   "highlight": "무신사",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    4,
+    5,
+    6
    ]
   }
  ]

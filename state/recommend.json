@@ -52,6 +52,7 @@
   "https://tver.jp/episodes/epgrykhwq2": null,
   "https://udn.com/news/story/7270/9913121": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35571331.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=853&exp=3600",
   "https://universe.oneone.com.tw/posts/7565": "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg",
+  "https://weibo.com/2/detail/5373205053441532?utm_source=star": "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijrd6d87s3j30k00zkq5a.jpg",
   "https://www.4gamers.com.tw/news/detail/83709/dan-houser-absurdaverse-open-world-game-full-scale-development-smilegate": "https://img.4gamers.com.tw/news-image/d6b26968-ac4e-491e-9422-a6acec7e5226.jpg",
   "https://www.androidpolice.com/samsung-says-clear-memory-for-speed-but-apps-launched-5x-slower/": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop",
   "https://www.asiae.co.kr/cn/article/2026120121320695815": "https://cphoto.asiae.co.kr/listimglink/1/2026120121210230763_1796127662.png",
@@ -66,7 +67,6 @@
   "https://www.msn.com/en-us/news/other/dont-be-fooled-by-the-galaxy-s27-flat-pricing-leak/ar-AA2j1lK6": "https://www.bing.com/th?id=ONUT.g5rsA6DjVUWC0J5pNUBRZw&pid=News&w=700",
   "https://www.msn.com/en-us/news/other/harry-potter-series-art-director-plans-being-drawn-up-for-season-3/ar-AA2j3jGX": "https://www.bing.com/th?id=ONUT.K99moZf7vHQDVgJ9C6LCQw&pid=News&w=700",
   "https://www.msn.com/en-us/technology/consumer-electronics/galaxy-s27-ultra-is-getting-a-brighter-display-than-its-predecessor/ar-AA2j2aiT": "https://www.bing.com/th?id=ONUT.jVfhH0RuMU3SLcmXhKy3-Q&pid=News&w=700",
-  "https://www.mydaily.co.kr/page/view/2026120720102778570": "https://img.mydaily.co.kr/photos/2026/12/07/2026120720095182149_x.png",
   "https://www.pocketgamer.com/miresi-invisible-future/closed-beta-applications-now-open/": "https://media.pocketgamer.com/artwork/na-37845-1796318109/smilegate-miresi-keyart.jpg",
   "https://www.roomie.tw/posts/172536": "https://media.loom-app.com/roomie/dist/images/2026/12/261205_gp_01.jpg?w=1200",
   "https://www.sanyonews.jp/article/2013528?kw=%EF%BF%BD": "https://static.sanyonews.jp/image/article/size1/9/d/f/d/9dfd5ae6528f4c2faf83b90ab54dace0_1.jpg",
@@ -1322,27 +1322,6 @@
   },
   {
    "batch": 4,
-   "because": "A2O LITE",
-   "date": "2026-12-07",
-   "hits": [],
-   "image": "https://img.mydaily.co.kr/photos/2026/12/07/2026120720095182149_x.png",
-   "kind": "board",
-   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
-   "score": 6,
-   "source": "마이데일리",
-   "taste": [
-    [
-     "作品:A2O LITE",
-     2
-    ]
-   ],
-   "title": "김윤아 \"어린 나이 아이돌 데뷔 반대했지만…A2O LITE는 달랐다\"",
-   "url": "https://www.mydaily.co.kr/page/view/2026120720102778570",
-   "words": [],
-   "work": "A2O LITE"
-  },
-  {
-   "batch": 4,
    "because": "漫威电影",
    "date": "2026-12-07",
    "hits": [],
@@ -1384,7 +1363,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "The Mandalorian",
    "date": "2026-12-07",
    "hits": [],
@@ -1485,6 +1464,27 @@
    ],
    "title": "Watch: A2O LITE Takes 12th Win For \"NEON\" On \"SHOW K-POP\"",
    "url": "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop",
+   "words": [],
+   "work": "A2O LITE"
+  },
+  {
+   "batch": 5,
+   "because": "A2O LITE",
+   "date": "2026-12-06",
+   "hits": [],
+   "image": "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijrd6d87s3j30k00zkq5a.jpg",
+   "kind": "board",
+   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
+   "score": 6,
+   "source": "微博",
+   "taste": [
+    [
+     "作品:A2O LITE",
+     2
+    ]
+   ],
+   "title": "好奇a2olite的站位安排 现呈现参差不齐状态",
+   "url": "https://weibo.com/2/detail/5373205053441532?utm_source=star",
    "words": [],
    "work": "A2O LITE"
   },
@@ -2048,11 +2048,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
