@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-07T11:28:11+00:00",
+ "checked": "2026-12-07T11:38:02+00:00",
  "fired": {
   "at": "2026-12-07T10:40:10+00:00",
   "results": {
@@ -117,39 +117,33 @@
    "items": [
     "A2O LITE",
     "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
+    "lib:BTS",
     "lib:King Gnu",
     "lib:Nintendo Switch 2",
     "lib:【推しの子】",
     "lib:スプラトゥーン3",
     "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
-    "lib:ユニクロ",
     "lib:葬送のフリーレン",
-    "チェーンソーマン",
     "周杰伦",
     "哈利波特剧集",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-07T11:16:45+00:00",
+   "last_batch": "2026-12-07T11:33:42+00:00",
    "last_error": {},
    "need": true,
-   "prog": 459,
+   "prog": 469,
    "prog_day": "2026-12-07",
    "ripe": [
-    "MMORPG 新作",
-    "The Mandalorian",
-    "チェーンソーマン",
     "周杰伦",
     "哈利波特剧集",
     "绝区零"
    ],
-   "sig": "86e3178d329b",
+   "sig": "bfb69c391aa2",
    "token_cap": 1000000,
-   "tokens_today": 580589,
-   "why": "整理待ちの記事 119 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 586329,
+   "why": "整理待ちの記事 109 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -434,11 +428,11 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 32,
-   "cr": 12791114,
-   "cw": 527398,
-   "in": 362,
-   "out": 52829,
+   "batches": 35,
+   "cr": 13213432,
+   "cw": 531313,
+   "in": 372,
+   "out": 54644,
    "runs": 10
   }
  }
