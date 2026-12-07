@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-07T03:23:14+00:00",
+ "changed": true,
+ "checked": "2026-12-07T04:28:24+00:00",
  "fired": {
   "at": "2026-12-07T03:22:03+00:00",
   "results": {
@@ -115,35 +115,52 @@
     "sig": "e78982e285d6"
    },
    "items": [
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:大谷翔平",
-    "lib:鬼滅の刃",
+    "lib:F1",
+    "lib:iPhone",
+    "lib:サッカー日本代表",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:京都",
+    "lib:大相撲",
+    "lib:東京ディズニーリゾート",
+    "lib:観葉植物",
     "チェーンソーマン",
+    "三星手机",
     "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-07T01:45:03+00:00",
+   "last_batch": "2026-12-07T03:39:31+00:00",
    "last_error": {},
    "need": true,
-   "prog": 203,
+   "prog": 213,
    "prog_day": "2026-12-07",
    "ripe": [
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "dota2",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "e78982e285d6",
+   "sig": "78774416771c",
    "token_cap": 1000000,
-   "tokens_today": 346027,
-   "why": "整理待ちの記事 104 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 395385,
+   "why": "整理待ちの記事 197 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -428,12 +445,12 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 19,
-   "cr": 8129289,
-   "cw": 313466,
-   "in": 232,
-   "out": 32329,
-   "runs": 6
+   "batches": 21,
+   "cr": 9270959,
+   "cw": 359908,
+   "in": 269,
+   "out": 35208,
+   "runs": 7
   }
  }
 }
