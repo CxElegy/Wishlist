@@ -57,7 +57,8 @@
   "漫威电影": 25,
   "哈利波特剧集": 19,
   "GTA 6": 15,
-  "三星手机": 5
+  "三星手机": 5,
+  "周杰伦": 5
  },
  "哈利波特剧集": [
   {
@@ -180,6 +181,27 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "周杰伦时隔十年重返广州开唱 连唱三场",
+   "highlight": "连唱三场",
+   "blurb": "12月4日至6日，周杰伦在广州天河体育中心连开三场演唱会，时隔十年重返广州。日本・大阪の公演情報はこの束にはなし。",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.W0zOaXMqAimxzqzuYVz8Yw&pid=News&w=330"
+  },
+  {
+   "headline": "「vivo X500 系列周杰倫限定禮盒」開箱！ 原來周杰倫設計了一個增距鏡專用收納袋",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ]

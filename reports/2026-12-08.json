@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "b9833af2eaaf",
+ "edit_sig": "c75c65b6170f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -557,45 +557,29 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
-     "date": "2026-12-07",
-     "n": 1,
-     "source": "LINE TODAY",
-     "title": "討論牆 | 周杰倫遭影射有私生子痛批造謠 女主角劉若雪突發律師聲明",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwb0VhdWhNSG8wVW9fSHJEaE41LXZfOUFmdFJ6bGt2VjRlTFBTQncxcU5KRXEtb3hXLTZhMllLd2RKcjRvTE5JMXZwVmM2QmNFRGlTTDlOVnNyTmZsVkJCWTBnM2g?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 2,
-     "source": "搜狐",
-     "title": "昆凌没选周杰伦",
-     "url": "https://www.sohu.com/a/1111594837_100167419"
-    },
-    {
+     "blurb": "12月4日至6日，周杰伦在广州天河体育中心连开三场演唱会，时隔十年重返广州。日本・大阪の公演情報はこの束にはなし。",
      "date": "2026-12-06",
-     "n": 3,
-     "source": "腾讯网",
-     "title": "周杰伦时隔十年重返广州开唱 连唱三场",
-     "url": "https://news.qq.com/rain/a/20261207A0DYS200"
+     "headline": "周杰伦时隔十年重返广州开唱 连唱三场",
+     "highlight": "连唱三场",
+     "image": "https://www.bing.com/th?id=ONUT.W0zOaXMqAimxzqzuYVz8Yw&pid=News&w=330",
+     "image_via": "AI 挑选",
+     "url": "https://news.qq.com/rain/a/20261207A0DYS200",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 4,
-     "source": "三立新聞",
-     "title": "「E奶辣模」為周杰倫瞎砸2萬元 自爆手控熱愛大肚男",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kTExCQnpQWTVsa3M1UXA1MzFkZUlIVUJkNXo2b0tXTnB2NGNvMkhtS0diNktOS2J6WnJmVmR3YWQtWThiZEg40gFLQVVfeXFMUHZJdFlHdDhpTDRyanFxTGY4YWdFTXE5c3dacDRiVVRGcERMYVZrb19SRWowZDVubFRxQUJHZm4zQzI5VWE0cmpnMW5v?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 5,
-     "source": "壹哥的科技生活",
-     "title": "「vivo X500 系列周杰倫限定禮盒」開箱！ 原來周杰倫設計了一個增距鏡專用收納袋",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zSXh2RS10ckV4SExUSGoyX1NpeHlfdDhaeTZOZ1Y3bERZWHNkQnYwaGc4dVFEQ0RUUW9jWFVHM3RUcXF0Ukl6UHZZOA?oc=5"
+     "headline": "「vivo X500 系列周杰倫限定禮盒」開箱！ 原來周杰倫設計了一個增距鏡專用收納袋",
+     "highlight": "",
+     "image": "https://onegeek1979.com/wp-content/uploads/2026/12/IMG_4282.png",
+     "image_via": "og:image",
+     "url": "https://onegeek1979.com/news/100821",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "周杰倫",
    "theme": {
     "accent": "#2F5F8F",
