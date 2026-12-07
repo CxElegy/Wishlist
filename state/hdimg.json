@@ -311,6 +311,62 @@
   "dead": true,
   "day": "2026-12-08"
  },
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ijrow4n4qfj32b613ru0x.jpg": {
+  "w": 2000,
+  "h": 956,
+  "target": 720,
+  "v": 3,
+  "local": "pics/7f43ba2b564bd546.webp",
+  "out": [
+   1280,
+   612
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    3,
+    4,
+    7,
+    4,
+    28,
+    31,
+    4,
+    5,
+    4,
+    4,
+    3
+   ],
+   [
+    5,
+    19,
+    21,
+    20,
+    11,
+    2,
+    1,
+    3,
+    6,
+    5,
+    4,
+    3
+   ]
+  ],
+  "c": "#77669a",
+  "k": [
+   0.008,
+   0.028,
+   0.994,
+   0.985
+  ],
+  "p": [
+   0.396,
+   0.027,
+   0.626,
+   0.649
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/006kvRjAly1ijo9b4xoucj31i90ughdt.jpg": {
   "w": 1953,
   "h": 1096,
@@ -361,6 +417,52 @@
    0.273,
    1.0
   ]
+ },
+ "http://wx2.sinaimg.cn/middle/006kvRjAly1ijpkkuft08j31480u6e81.jpg": {
+  "w": 1448,
+  "h": 1086,
+  "target": 720,
+  "v": 3,
+  "local": "pics/5661f9c7440326b9.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    8,
+    7,
+    8,
+    9,
+    9,
+    10,
+    9,
+    10,
+    7,
+    10,
+    9
+   ],
+   [
+    19,
+    9,
+    11,
+    5,
+    6,
+    8,
+    7,
+    6,
+    8,
+    4,
+    10,
+    7
+   ]
+  ],
+  "c": "#cad0d1",
+  "k": null,
+  "p": null
  },
  "http://wx2.sinaimg.cn/middle/006kvRjAly1ijpu0qxci3j312z0wmtzz.jpg": {
   "w": 1403,
@@ -2568,6 +2670,12 @@
   "v": 3
  },
  "https://images.highwise.com/stories/482206-1796303150569.jpg": {
+  "w": 1280,
+  "h": 704,
+  "target": 1280,
+  "v": 3
+ },
+ "https://images.highwise.com/stories/508549-1796651883003.jpg": {
   "w": 1280,
   "h": 704,
   "target": 1280,
@@ -7787,6 +7895,12 @@
   "w": 1440,
   "h": 810,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.hotspawn.com/wp-content/uploads/2026/08/IMG_4312-1.jpg": {
+  "w": 2250,
+  "h": 2250,
+  "target": 720,
   "v": 3
  },
  "https://www.hotspawn.com/wp-content/uploads/2026/12/dota-2-cosmic-chaos-event.jpg": {

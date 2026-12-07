@@ -58,7 +58,8 @@
   "哈利波特剧集": 19,
   "GTA 6": 15,
   "三星手机": 5,
-  "周杰伦": 5
+  "周杰伦": 5,
+  "dota2": 4
  },
  "哈利波特剧集": [
   {
@@ -202,6 +203,44 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 Hits 1.1 Million Concurrent Steam Players",
+   "highlight": "1.1 Million",
+   "blurb": "Dota 2 reached 1.1 million concurrent Steam players, per Wisevoter.",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "How to fix being stuck on endless confirming match in The Midway Madness event and regular Dota 2 matchmaking",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "How To Beat Midway Of Madness In Dota 2 [Best Tips And Tricks]",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "别只盯着胜负，这张图把DOTA2 梦幻联赛24 队晋级逻辑拆透了",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

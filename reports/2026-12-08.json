@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "c75c65b6170f",
+ "edit_sig": "778ff87f7471",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -630,38 +630,49 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Dota 2 reached 1.1 million concurrent Steam players, per Wisevoter.",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "Hotspawn",
-     "title": "How To Beat Midway Of Madness In Dota 2 [Best Tips And Tricks]",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdTdSNGFPYkJvV0p6aFNzY1RDU2VGWkxxUU9wdU5ub3V0UXRlY0hMQkh6TjNNUXBqT0x2SHBrc0NaaW45OUNWOXBhSDUyNHFoZjJ5SW8xRUw5YXUwWVNsM1NseE5aM1R4LW5QanQxMHFabDFGNUZpUWhBRm96cVZPZlRybFg3SGF2c24wUFpGdmx3Qm9Hbjh6RnVnZ2g?oc=5"
+     "headline": "Dota 2 Hits 1.1 Million Concurrent Steam Players",
+     "highlight": "1.1 Million",
+     "image": "https://images.highwise.com/stories/508549-1796651883003.jpg",
+     "image_via": "og:image",
+     "url": "https://wisevoter.com/world/2026/12/07/dota-2-concurrent-players-steam-peak",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-05",
-     "n": 2,
-     "source": "手机新浪网",
-     "title": "别只盯着胜负，这张图把DOTA2 梦幻联赛24 队晋级逻辑拆透了|DOTA2|梦幻联赛|瑞士轮_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NU0ZzTGF5Mk00TEdSWUs2cmdxXzB1R2p0RHd2V2FRZlBjS3RZcmY4ajVxVGlvN2xraVdaMG4zRnNRd2JtVkdTMjFwSFVnT0w3Ykx3dVpiRmNpOTNtaTI2c2Qtaw?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-03",
-     "n": 3,
-     "source": "escorenews.com",
-     "title": "How to fix being stuck on endless confirming match in The Midway Madness event and regular Dota 2 matchmaking",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVlRlR1VxN0VNNnhpNzJIaDBTdTYtbjZCMzdYUkJIV3NHRV9ObU9jSDRGLUViZ1JoVEVfZ3loTXl6cDBvMlRjQ1J4R3Mtc2NwVUdDSUJINXJPY2xZQV84RUViOUd0bzFhb0xiY2djazN2N01CbzhmZTdhV0RuMkZlRVRiTFlyM21acnlaLVlQSEc3c2E3b05QYmppd2hLcnh0NlFWZ0poSVU5MlZIeEQtTE9Ga1RjR1pmZGUzZGc0YXRIeWFvMTZkbE9vdWNlRXJ5T0Z2TlN5U2dvUmpibmJRUjAzN0R4bkh6Zi03Vw?oc=5"
+     "headline": "How to fix being stuck on endless confirming match in The Midway Madness event and regular Dota 2 matchmaking",
+     "highlight": "",
+     "image": "https://www.hotspawn.com/wp-content/uploads/2026/12/midway-of-madness-tips-and-tricks.jpg",
+     "image_via": "同一件事的别家报道 www.hotspawn.com",
+     "url": "https://escorenews.com/en/dota-2/article/83171-how-to-fix-being-stuck-on-endless-confirming-match-in-the-midway-madness-event-and-regular-dota-2-matchmaking",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 4,
-     "source": "Wisevoter",
-     "title": "Dota 2 Hits 1.1 Million Concurrent Steam Players",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbnBQbDlhMU1jY2RjVFF5UE5HNy15X09FUndvNHNrQThTSFpILWtNZXFNeFlpamNkTDNCeV8zNTdDN1ZWNUxITkFIRUd0bi1YOUZFZkxnWnpmM3FSb2RPLTlsOWVUYkcyR0dYTG1zemNGbUJ3eWJ2QUdadTJETy1GXw?oc=5"
+     "headline": "How To Beat Midway Of Madness In Dota 2 [Best Tips And Tricks]",
+     "highlight": "",
+     "image": "https://www.hotspawn.com/wp-content/uploads/2026/08/IMG_4312-1.jpg",
+     "image_via": "正文图（4 枚から）",
+     "url": "https://www.hotspawn.com/dota2/news/how-to-beat-midway-of-madness-in-dota-2-best-tips-and-tricks",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "别只盯着胜负，这张图把DOTA2 梦幻联赛24 队晋级逻辑拆透了",
+     "highlight": "",
+     "image": "http://wx2.sinaimg.cn/middle/006kvRjAly1ijpkkuft08j31480u6e81.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5372674584087760.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
