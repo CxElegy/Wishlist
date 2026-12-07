@@ -11,12 +11,6 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd20115/200/w640h360/20261205/b718-1bf2cd4d7016bd9a929b897538a6011e.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261128ac/200/w640h360/20261128/a823-cfa535b2ae17ee20d92a26be80ff8047.jpg": {
   "w": 640,
   "h": 360,
@@ -141,6 +135,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.411
+ },
+ "http://n.sinaimg.cn/sinakd20261206s/693/w640h853/20261206/03cd-35af10e60bc97659d3e21d9692c571df.jpg": {
+  "w": 640,
+  "h": 853,
+  "target": 1280,
+  "v": 3
  },
  "http://n.sinaimg.cn/sinakd20261206s/700/w540h960/20261206/70c5-d4cc0b8aa4383005cf770f27f6cd81a0.jpg": {
   "w": 540,
@@ -1194,12 +1194,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.finders.me/post/thumbnail/hmXYE6nzYHEWEHhIVw0QG.jpg?v=20260829": {
-  "w": 1024,
-  "h": 683,
-  "target": 720,
-  "v": 3
- },
  "https://assets.games.gg/dota_2_dark_carnival_act_2_og_8687983d8a_7e4e0fe486.webp": {
   "w": 1200,
   "h": 630,
@@ -2121,12 +2115,6 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://comicbookmovie.com/images/articles/banners/harry-potter-tv-series-crew-hung-trans-pride-flag-on-set-new-tv-spot-and-character-images-revealed-ab231322.jpg": {
-  "w": 1500,
-  "h": 844,
-  "target": 720,
   "v": 3
  },
  "https://content.api.news/v3/images/bin/0921b2c04ad763e51361d8f6ef698b26": {
@@ -3373,6 +3361,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j0EAb.img": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA1UvZOu.img": {
   "w": 400,
   "h": 300,
@@ -3930,12 +3924,6 @@
  "https://media.gamsgo.com/blog/7b1debe4-f715-479c-bb2b-ace7f1e31281.webp": {
   "w": 1200,
   "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://media.gamsgo.com/blog/8c867a6b-2bcb-4f1c-a0a1-ff5e1d76c55a.webp": {
-  "w": 1736,
-  "h": 906,
   "target": 720,
   "v": 3
  },
@@ -5475,6 +5463,57 @@
    0.855
   ],
   "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-00000026-isd-000-1-view.jpg?exp=10800": {
+  "w": 800,
+  "h": 562,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.467,
+  "local": "pics/1426be1242ba1b32.webp",
+  "out": [
+   1280,
+   899
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    0,
+    4,
+    5,
+    4,
+    14,
+    22,
+    25,
+    18,
+    5,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    5,
+    11,
+    11,
+    10,
+    10,
+    12,
+    9,
+    9,
+    8,
+    5,
+    9
+   ]
+  ],
+  "c": "#a098a2",
+  "k": null,
+  "p": [
+   0.343,
+   0.181,
+   0.653,
+   0.744
+  ]
  },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
@@ -7087,12 +7126,56 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E3%83%9F%E3%83%8B%E3%81%8A%E9%81%8D%E8%B7%AF%E3%81%8A%E7%A0%82%E8%B8%8F%E3%81%BF%E9%9C%8A%E5%A0%B4%E5%A4%A7%E5%B2%A9%E5%B1%B1%E6%97%A5%E7%9F%B3%E5%AF%BA&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E3%82%8A%E3%81%8F%E3%82%8A%E3%82%85%E3%81%86%E5%BC%95%E9%80%80%E6%8C%87%E5%B0%8E%E6%B3%95&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.385
+  "blur": 0.644,
+  "local": "pics/e2f26b5a4cf959c0.webp",
+  "out": [
+   1280,
+   740
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    1,
+    3,
+    3,
+    18,
+    22,
+    4,
+    13,
+    23,
+    3,
+    4,
+    3
+   ],
+   [
+    9,
+    15,
+    15,
+    5,
+    15,
+    15,
+    8,
+    4,
+    4,
+    4,
+    3,
+    2
+   ]
+  ],
+  "c": "#706d89",
+  "k": null,
+  "p": [
+   0.315,
+   0.0,
+   0.784,
+   0.764
+  ]
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7391,6 +7474,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.9-Iu4_QOzdvIsLkiheKUNA&pid=News&w=700": {
+  "w": 700,
+  "h": 474,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.98orNtuQQVhmPLYNJKDpBA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7441,6 +7530,12 @@
    0.689,
    0.558
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.AxqUhnAEV_VdKBpIXmfyag&pid=News&w=700": {
+  "w": 700,
+  "h": 474,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.ESef0V374BeuEePCkS1CDw&pid=News&w=654": {
   "w": 640,
@@ -7585,7 +7680,7 @@
    0.6
   ]
  },
- "https://www.bing.com/th?id=ONUT.IO5GoyVFpSZyQweBhH--2Q&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.M6upOk1P3jCLfsA2YE9IMA&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -7703,6 +7798,12 @@
  "https://www.bing.com/th?id=ONUT.PSk2XSsFqOe42pnW6THTyw&pid=News&w=700": {
   "w": 700,
   "h": 525,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.UlzfXrknSYRDBLcBjddaNg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7842,6 +7943,12 @@
  "https://www.bing.com/th?id=ONUT.btXCKg713oS2L43LKfV58Q&pid=News&w=700": {
   "w": 700,
   "h": 494,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.cmG3UGCuRCsuU4bOG9zmtQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8125,12 +8232,6 @@
    0.632
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.wVt56RsaDVrhWTf8O_R90Q&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wqkKEWOUclG42Isq0sls8A&pid=News&w=1200": {
   "w": 700,
@@ -8605,12 +8706,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.inside-games.jp/imgs/ogp_f/1815456.jpg": {
-  "w": 600,
-  "h": 399,
-  "target": 720,
-  "v": 3
- },
  "https://www.inside-games.jp/imgs/ogp_f/1816654.jpg": {
   "w": 600,
   "h": 450,
@@ -8627,6 +8722,12 @@
   "w": 1920,
   "h": 960,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.levelup.com/resizer/v2/SFU4CLTDZNHW3KBGFEY3CNOOSQ.jpg?auth=eb5ac2830ec455a844f811dec0247616942b04bb4217d8d1ee565d8675c44809&height=630&width=1200&quality=70&smart=true": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://www.looper.com/img/gallery/why-valin-hess-from-the-mandalorian-looks-so-familiar/l-intro-1796135058.jpg": {
