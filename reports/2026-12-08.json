@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "6210620ed5a1",
+ "edit_sig": "d3e7fd3df8db",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -416,31 +416,29 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-05",
-     "n": 1,
-     "source": "note",
-     "title": "I customized a Denji figure, so I put together some ways to enjoy Chainsaw Man",
-     "url": "https://note.com/gentle_peony9275/n/n13c02d317514?hl=en"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-03",
-     "n": 2,
-     "source": "迷誠品",
-     "title": "誠品R79｜劇場版《鏈鋸人 蕾潔篇》期間限定快閃店登場！日本系列周邊等你收藏⚡",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WW55VnJGYldKM2syZUFIVGw0WWZ1QVBzak4xT2pkT2E1Z29LbWFYR201bVZpSlZ5Y2lwU2wySjFfTkJ6R05oMGthX2JabTBQRWJNeHN0eDJub28?oc=5"
+     "headline": "劇場版《鏈鋸人 蕾潔篇》期間限定快閃店登場！日本系列周邊等你收藏",
+     "highlight": "期間限定快閃店",
+     "image": "https://meet.eslite.com/Content/Images/Post/1_20261203110255.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://meet.eslite.com/tw/tc/news/202612030003",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 3,
-     "source": "FuransuJapon",
-     "title": "Chainsaw Man Age Rating: Anime, Manga and Reze Movie",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qYlh1eTljRmxIZG5STWYtdzhhMUdMMF9ZQ1hob29IODZ4b3hydnBuazRBWk1ESnVRT0lwS1czRHV3cEtKcnpPUWFiU3FoVGJ3SEZwNkJORUxHaWtNb3BHS2Nn?oc=5"
+     "headline": "Chainsaw Man Age Rating: Anime, Manga and Reze Movie",
+     "highlight": "Age Rating",
+     "image": "https://furansujapon.com/wp-content/uploads/2026/12/chainsaw-man-age-conseille-power-denji.jpg",
+     "image_via": "og:image",
+     "url": "https://furansujapon.com/en/chainsaw-man-age-rating/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",

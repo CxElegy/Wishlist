@@ -62,7 +62,8 @@
   "dota2": 4,
   "Astrae Oratio": 3,
   "MMORPG 新作": 3,
-  "The Mandalorian": 3
+  "The Mandalorian": 3,
+  "チェーンソーマン": 3
  },
  "哈利波特剧集": [
   {
@@ -297,5 +298,26 @@
    ]
   }
  ],
- "The Mandalorian": []
+ "The Mandalorian": [],
+ "チェーンソーマン": [
+  {
+   "headline": "劇場版《鏈鋸人 蕾潔篇》期間限定快閃店登場！日本系列周邊等你收藏",
+   "highlight": "期間限定快閃店",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://meet.eslite.com/Content/Images/Post/1_20261203110255.jpg"
+  },
+  {
+   "headline": "Chainsaw Man Age Rating: Anime, Manga and Reze Movie",
+   "highlight": "Age Rating",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ]
 }
