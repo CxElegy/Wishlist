@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "476fcca15b25",
+ "edit_sig": "b9833af2eaaf",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -363,45 +363,29 @@
    "cover": null,
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "The leak doesn’t give a price for the Galaxy S27 Pro or Ultra, but notes Samsung wants to limit the increase. 日本の発売日・価格は未発表。",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "PhoneArena",
-     "title": "Only two of the Galaxy S27 series models may shock you with their prices",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlF5ay1aTTgxam5yUjRFOXdhdEVMVXdYLVF4cmh3MGQtZm1PanY3Z1VncHAzaDg4WGJhWVdzTHlMU05ZRm5uR1VBd3hNa0x3V2FDQ0VQb0cxR0gxTWpuUXR1dWpwMkZYVDdlYmMwTjh4TE1ySFZHT1R6bnV0Q1JoR0o2SFIyU3NhMjhFakhsbmhic2EwSHRFVXhmMWJ3TGdocVc2YVUxUWZFRWtTWjVWdF95MA?oc=5"
+     "headline": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+     "highlight": "softer price bump for Ultra",
+     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628",
+     "image_via": "AI 挑选",
+     "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 2,
-     "source": "PhoneArena",
-     "title": "After the Galaxy S27 Ultra, the Galaxy A58 could be next to ditch a familiar design element",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTb0JhcWkxTkNJS3ptcWQzM0FYWVVra3hWemM4ekg4bGRTWkZiQXl0cjNJbzk5ZkJpdEh4RDIyTXZSRVE0R0Q5ODBzQS1pZFdIOWlkYXVERDdsMFg0MXg0aUxZYUZ5eEd1cUFCVHhCdjR1YmtrVjAyQ0E3UGk?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 3,
-     "source": "Notebookcheck",
-     "title": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1pfX2xJb0JNbHRvcDVpLVpRNkdLdjVUcHpFODZfNzd5Y1dKcnVIMWVWcEpTU1pma3JqZzRKT1JKR3ZoU0RoZDE5NDJjdHBKbkJKa09PeEVBbmVBTGo5cF9INXdSV0pmVGZYT0RnZ1RDaElOU2tjeENFYXI5UkJUX2xNM2k4N1o2MGZ1ZTlLSjV4dENhWGpEV1FXMlVoWlh3OFVlYkRYd3ZDNTc0RWZz?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 4,
-     "source": "Samsung Magazine",
-     "title": "가격 유출 Galaxy S27 a S27 Ultra우리는 불쾌한 충격을 받게 될 것이다.",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Y21Wc0ZadjhPeEI1ZXN0NE13MGNBelJzNzUyQ2luVW5ydFQwX0RqUEpIbnZWTWxWRUR2TllHNjJJRjRjVlF1VUk4MWRObUM0STNzUHFPU2hhMmJMM28zQ3BTNm9vcHNUTUUtbF9lckU1S00?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 5,
-     "source": "9to5Google",
-     "title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
-     "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/"
+     "headline": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch",
+     "highlight": "Dynamic Island",
+     "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oneui9-dynamic-island.jpg",
+     "image_via": "og:image",
+     "url": "https://www.notebookcheck.net/First-look-at-Samsung-s-Dynamic-Island-ahead-of-Galaxy-S27-launch.1470963.0.html",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

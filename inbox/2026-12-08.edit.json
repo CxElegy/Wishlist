@@ -56,7 +56,8 @@
  "_covered": {
   "漫威电影": 25,
   "哈利波特剧集": 19,
-  "GTA 6": 15
+  "GTA 6": 15,
+  "三星手机": 5
  },
  "哈利波特剧集": [
   {
@@ -152,6 +153,29 @@
   {
    "headline": "《GTA 6》連小遊戲都藏著一座城市！玩家突破視角限制探索殭屍地圖 引發「自由城」DLC 猜測",
    "highlight": "「自由城」DLC",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+   "highlight": "softer price bump for Ultra",
+   "blurb": "The leak doesn’t give a price for the Galaxy S27 Pro or Ultra, but notes Samsung wants to limit the increase. 日本の発売日・価格は未発表。",
+   "weight": "lead",
+   "refs": [
+    5,
+    1,
+    4
+   ],
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628"
+  },
+  {
+   "headline": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch",
+   "highlight": "Dynamic Island",
    "blurb": "",
    "weight": "normal",
    "refs": [

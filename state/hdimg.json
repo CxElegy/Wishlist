@@ -883,6 +883,12 @@
   "target": 720,
   "v": 3
  },
+ "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://aeradot.ismcdn.jp/mwimgs/7/5/1200xm/img_75cfac5a20a684410b5e6125d6cf8ab564283.jpg": {
   "w": 440,
   "h": 450,
@@ -3664,6 +3670,57 @@
   "target": 720,
   "v": 3
  },
+ "https://news.livedoor.com/img/fb/news.png?v=20261201_2": {
+  "w": 600,
+  "h": 600,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.57,
+  "local": "pics/9b03a0a0a3599ca9.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    7,
+    15,
+    17,
+    16,
+    17,
+    15,
+    12,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    29,
+    45,
+    14,
+    11,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "c": "#f4f7f9",
+  "k": [
+   0.217,
+   0.365,
+   0.778,
+   0.643
+  ],
+  "p": null
+ },
  "https://news.tv-asahi.co.jp/articles_img/900205848_1200.jpg": {
   "w": 1200,
   "h": 675,
@@ -5820,57 +5877,6 @@
   "target": 720,
   "v": 3
  },
- "https://static.sanyonews.jp/image/article/size1/9/d/f/d/9dfd5ae6528f4c2faf83b90ab54dace0_1.jpg": {
-  "w": 594,
-  "h": 417,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.538,
-  "local": "pics/f6a5843ccb7a8366.webp",
-  "out": [
-   1280,
-   899
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    6,
-    3,
-    4,
-    5,
-    4,
-    2,
-    3,
-    3,
-    12,
-    32,
-    18,
-    6
-   ],
-   [
-    1,
-    10,
-    18,
-    13,
-    9,
-    8,
-    6,
-    5,
-    5,
-    8,
-    9,
-    8
-   ]
-  ],
-  "c": "#e3c9ae",
-  "k": [
-   0.682,
-   0.056,
-   0.919,
-   0.691
-  ],
-  "p": null
- },
  "https://static.sanyonews.jp/image/article/size1/a/c/7/9/ac79a8e767665830f3190ef45413e1ef_1.jpg": {
   "w": 535,
   "h": 640,
@@ -7809,6 +7815,12 @@
   "w": 1940,
   "h": 1091,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oneui9-dynamic-island.jpg": {
+  "w": 2160,
+  "h": 1440,
+  "target": 720,
   "v": 3
  },
  "https://www.sammyfans.com/wp-content/uploads/2026/10/galaxy-s27-pro-ultra-img-1000x600.webp": {
