@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-06T05:31:59+00:00",
-"text": "2026-12-06 第 1 バッチを出刊：gelato pique（1 版面・5 本・残り 2 版面） · token 新規入力 4.4万・キャッシュ読み 111.0万・出力 2,641",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.4,
-"mem_total": 16868786176,
-"mem_free": 15981056000,
-"disk_used": 10388283392,
-"disk_free": 63422238720,
-"disk_total": 73810522112,
-"peak": 398811136
-},
-"batch": 1,
-"boards": [
-"gelato pique"
-],
-"stories": 5,
-"left": 2,
-"edited": 19,
-"run": 1796534832.3743608,
-"tok": {
-"in": 34,
-"cw": 44426,
-"cr": 1110444,
-"out": 2641,
-"calls": 17,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1157545
-},
-{
 "at": "2026-12-06T05:36:38+00:00",
 "text": "2026-12-06 第 2 バッチを出刊：Vaundy（1 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 3,033・キャッシュ読み 30.0万・出力 965",
 "level": "ok",
@@ -2156,5 +2124,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 489897
+},
+{
+"at": "2026-12-07T19:19:29+00:00",
+"text": "2026-12-08 第 9 バッチを出刊：The Mandalorian（1 版面・0 本・残り 3 版面） · token 新規入力 1,874・キャッシュ読み 29.8万・出力 907",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.4,
+"mem_total": 16868765696,
+"mem_free": 15944749056,
+"disk_used": 10480852992,
+"disk_free": 63329669120,
+"disk_total": 73810522112,
+"peak": 447860736
+},
+"batch": 9,
+"boards": [
+"The Mandalorian"
+],
+"stories": 0,
+"left": 3,
+"edited": 9,
+"run": 1796669003.4681804,
+"tok": {
+"in": 6,
+"cw": 1868,
+"cr": 298193,
+"out": 907,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 300974
 }
 ]

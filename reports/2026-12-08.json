@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "7abdac3b0080",
+ "edit_sig": "6210620ed5a1",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -454,47 +454,6 @@
    }
   },
   {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 1,
-     "source": "Game Informer",
-     "title": "Star Wars Galactic Racer Adds Private Lobbies And DLC Mandalorian Vehicles In Today's Speed Legends Update",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYmRBUVBxajhBTGcxcVg3TS1POVU5TTBSRDlXY2duTEJXbllmMXpJVDltUE5zRWs4S0hRYjRINjdPRlY1cGQzb1lNTUpaSzFPandxblVrVEZjWXB4NlRHZlRueDZWa0tkYkVwaV9TM0N3djVSTDdqS0FCNDlYVEhrYWZSSTJNeHRqbDNuWkxMWldFaVpCN1pyYk81Ti1TMTljQk5jal9vejVUT2xzQm1GX2lDTDFKYXNoRlBOMg?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 2,
-     "source": "Bluesky",
-     "title": "A Grogu (and Mando's hand) drawing on toned tan paper from this day in 2020. #StarWars #TheMandalorian #Grogu",
-     "url": "https://bsky.app/profile/dmacalvert.bsky.social/post/3n3zcj6jqy22g"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 3,
-     "source": "IMDb",
-     "title": "The Mandalorian (2019)",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTlTUmYtWmVYZHljLW5rbDYwSk54OTB2MGNxdWU3X1NkeTlFVk5rTlc3dURwU2I1eE5FdU1NWWNmX1lwM2ZlRjlYMFQ5VklFbjMzV3VjR29zU0pDMVhrbkc3VkZJeUNyalRRb0JNelNFQ2VBV0V4N0l3Uk5KSnRNQTVpYXNRQQ?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "あつ森",
@@ -903,6 +862,31 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-07",
+    "headline": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
+    "url": "https://www.msn.com/en-us/entertainment/celebrities/pedro-pascal-surprises-fans-as-the-mandalorian-at-disneyland/vi-AA2iXYX0"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
+    "font": "serif",
     "split": true
    }
   }
