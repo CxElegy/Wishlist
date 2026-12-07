@@ -1,7 +1,8 @@
 {
  "image_misses": {
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": "2026-12-07",
-  "https://lee.hpplus.jp/column/3818497/": "2026-12-07"
+  "https://lee.hpplus.jp/column/3818497/": "2026-12-07",
+  "https://news.nicovideo.jp/watch/nw20087091": "2026-12-07"
  },
  "images": {
   "https://blockchain.news/ja/news/nvidia-space-computing-kyber-galaxy-geonemo-ja": "https://image.blockchain.news/features/45B7A801D37E36DC0019AE0310A0ED0160FBF51AC1E55381847ABA1D7FFAC0B0.jpg",
@@ -27,10 +28,10 @@
   "https://news.infoseek.co.jp/amp/article/abematimes_10293642/": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10293642_0-enlarge.jpg",
   "https://news.infoseek.co.jp/article/allabout_168690/": "https://media.image.infoseek.co.jp/isnews/photos/allabout/allabout_168690_0.jpg",
   "https://news.infoseek.co.jp/article/itmedia_nlab_4103220/": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4103220_0-enlarge.jpg",
+  "https://news.nicovideo.jp/watch/nw20087091": null,
   "https://news.tv-asahi.co.jp/news_geinou/articles/900205848.html": "https://news.tv-asahi.co.jp/articles_img/900205848_1200.jpg",
   "https://news.yahoo.co.jp/articles/81dac34c36cd7b761d3baba4b2362f6ab07f2c70": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10179918-it_nlab-000-2-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4123291/4/": "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300",
-  "https://note.com/dear_thyme3337/n/n6089b652e8b7": "https://www.bing.com/th?id=ONUT.uLDE3vdsm8RtZoiI7U5eZQ&pid=News&w=700",
   "https://note.com/kazama_iwao/n/n83d70c31a74e": "https://www.bing.com/th?id=ONUT.W9zRqkJcvXU7PNkLrptm1A&pid=News&w=471",
   "https://note.com/moyacha/n/n981376cb1faf?hl=en": "https://www.bing.com/th?id=ONUT.a5Gp9dHTNIHR_ia6EFl7Mw&pid=News&w=700",
   "https://note.com/painomi_2026/n/nb2bd79856d75": "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700",
@@ -1309,6 +1310,35 @@
   },
   {
    "batch": 4,
+   "because": "滑雪",
+   "date": "2026-12-04",
+   "hits": [
+    "动物 / 角色造型"
+   ],
+   "image": null,
+   "kind": "board",
+   "liked": "スタバ×ポケモン、どの商品が売れる？発売前に人気商品を予想",
+   "score": 8,
+   "source": "ニコニコニュース",
+   "taste": [
+    [
+     "动物 / 角色造型",
+     9
+    ],
+    [
+     "ポケモン",
+     2
+    ]
+   ],
+   "title": "鹿島槍スキー場「ポケモンスノーアドベンチャー」12月12日からオープン！モンスターボール型テント「ゆきのほこら」も楽しめる",
+   "url": "https://news.nicovideo.jp/watch/nw20087091",
+   "words": [
+    "ポケモン"
+   ],
+   "work": "滑雪"
+  },
+  {
+   "batch": 4,
    "because": "あつ森",
    "date": "2026-12-04",
    "hits": [],
@@ -1392,7 +1422,7 @@
    "work": "周杰伦"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "周杰伦",
    "date": "2026-12-06",
    "hits": [],
@@ -1497,7 +1527,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "ぐでたま",
    "date": "2026-12-06",
    "hits": [],
@@ -1602,7 +1632,7 @@
    "work": "Vaundy"
   },
   {
-   "batch": 6,
+   "batch": 7,
    "because": "滑雪",
    "date": "2026-12-07",
    "hits": [],
@@ -1613,21 +1643,6 @@
    "taste": [],
    "title": "長野・白馬のスキー場で夜のゲレンデ雪遊び、ライトアップや昼のレジャーでファミリーや観光客も楽しめる滞在型リゾートに",
    "url": "https://www.travelvoice.jp/20261207-160913",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 7,
-   "because": "滑雪",
-   "date": "2026-12-06",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.uLDE3vdsm8RtZoiI7U5eZQ&pid=News&w=700",
-   "kind": "board",
-   "score": 4,
-   "source": "note",
-   "taste": [],
-   "title": "オープン日はいつ？気になるスキー場オープン日まとめました",
-   "url": "https://note.com/dear_thyme3337/n/n6089b652e8b7",
    "words": [],
    "work": "滑雪"
   },
@@ -2095,7 +2110,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]

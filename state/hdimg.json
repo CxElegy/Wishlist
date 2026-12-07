@@ -1897,6 +1897,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.www.cineplay.co.kr/w1200/q100/f_jpg/article-images/2026-12-07/234de83d-4fe1-4d34-bcc2-fa2ded868e0b.jpg": {
+  "w": 1200,
+  "h": 1714,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.www.cineplay.co.kr/w1200/q75/f_jpg/article-images/2026-12-01/e019c0ac-433f-4376-a5dc-c308389f5f03.jpg": {
   "w": 1200,
   "h": 1200,
@@ -7159,13 +7165,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E5%9C%9F%E5%B1%8B%E5%A4%AA%E9%B3%B3%E3%83%9F%E3%83%8B%E3%83%89%E3%83%AC%E3%82%B9%E5%88%9D%E3%82%81%E3%81%A6%E6%8C%91%E6%88%A6&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=VIVANT%20%E3%83%89%E3%83%A9%E3%83%A0%E5%AF%8C%E6%A0%84%E3%83%89%E3%83%A9%E3%83%A0%E5%88%9D%E3%82%81%E3%81%A6%E7%99%BA%E5%A3%B0&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.445,
-  "local": "pics/c4e69c077c26894e.webp",
+  "blur": 0.592,
+  "local": "pics/e624d5080c968bda.webp",
   "out": [
    1280,
    740
@@ -7173,37 +7179,42 @@
   "why": "看不清",
   "m": [
    [
-    2,
     5,
-    5,
-    0,
+    6,
     9,
-    24,
-    21,
-    22,
-    9,
-    1,
-    1,
-    1
-   ],
-   [
-    4,
-    9,
-    9,
-    9,
+    12,
     8,
     7,
+    12,
+    9,
+    12,
+    6,
+    7,
+    6
+   ],
+   [
+    6,
+    11,
+    8,
+    7,
+    8,
+    8,
     6,
     6,
-    10,
-    11,
-    11,
-    11
+    7,
+    12,
+    13,
+    9
    ]
   ],
-  "c": "#7d6f6e",
+  "c": "#656055",
   "k": null,
-  "p": null
+  "p": [
+   0.325,
+   0.119,
+   0.732,
+   0.891
+  ]
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7378,12 +7389,6 @@
  "https://www.androidheadlines.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-AM-AH-3.jpg": {
   "w": 1600,
   "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Jan2023/20230126_kevin%20feige_gc.jpg?itok=Jmex2a7q": {
-  "w": 800,
-  "h": 567,
   "target": 720,
   "v": 3
  },
@@ -8083,12 +8088,6 @@
    0.372
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.uLDE3vdsm8RtZoiI7U5eZQ&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300": {
   "w": 300,
