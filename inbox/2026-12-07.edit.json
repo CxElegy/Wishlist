@@ -1,656 +1,657 @@
 {
- "GTA 6": [
-  {
-   "headline": "Take-Two打擊GTA 6非官方PC移植 下架文件首度提及PC版商業發行",
-   "highlight": "首度提及PC版商業發行",
-   "blurb": "Take-Two 針對 GTA 6 非官方 PC 移植發出下架通知，文件中首度提到 PC 版的商業發行。",
-   "weight": "lead",
-   "refs": [
-    1,
-    41
-   ]
+  "GTA 6": [
+    {
+      "headline": "Take-Two打擊GTA 6非官方PC移植 下架文件首度提及PC版商業發行",
+      "highlight": "首度提及PC版商業發行",
+      "blurb": "Take-Two 針對 GTA 6 非官方 PC 移植發出下架通知，文件中首度提到 PC 版的商業發行。",
+      "weight": "lead",
+      "refs": [
+        1,
+        41
+      ]
+    },
+    {
+      "headline": "GTA 6 Fans Should Keep an Eye on December 10",
+      "highlight": "December 10",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "headline": "GTA 6 Officially No Longer the #1 Highest-Rated Game of All Time",
+      "highlight": "No Longer the #1",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "headline": "Steam 11月營收首度年減！《GTA 6》上市吸走主機玩家，單月降到15.9億美元",
+      "highlight": "首度年減",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "headline": "《GTA6》太紅惹的禍？PS5上市6年竟全球鬧缺貨",
+      "highlight": "全球鬧缺貨",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        7
+      ]
+    }
+  ],
+  "周杰伦": [
+    {
+      "headline": "周杰倫廣州開唱首日爆衝突 大批歌迷強闖圍欄",
+      "highlight": "大批歌迷強闖圍欄",
+      "blurb": "嘉年華II世界巡迴演唱會廣州站 12 月 4 日起連開三日，首日有大批歌迷強闖圍欄，警方已介入調查。",
+      "weight": "lead",
+      "refs": [
+        3,
+        7,
+        10,
+        11
+      ],
+      "image": "https://hk.on.cc/hk/bkn/cnt/entertainment/20261207/photo/bkn-20261207000133466-1207_00862_001_06b.jpg?20261206172202"
+    },
+    {
+      "headline": "周杰伦一连三日天体开唱，多部门联动护航散场交通。",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "当周杰伦站在我面前唱《枫》。今晚点歌夯爆了。",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    }
+  ],
+  "漫威电影": [
+    {
+      "headline": "Avengers: Doomsday Watch Guide: It Opens December 18, Robert Downey Jr. Is Doctor Doom and Chris Evans Is Back as Steve Rogers",
+      "highlight": "It Opens December 18",
+      "blurb": "Avengers: Doomsday opens December 18, with Robert Downey Jr. as Doctor Doom and Chris Evans back as Steve Rogers.",
+      "weight": "lead",
+      "refs": [
+        1
+      ],
+      "event": {
+        "date": "2026-12-18",
+        "label": "北米公開"
+      },
+      "image": "https://cdn.totallythebomb.com/wp-content/uploads/2026/12/doomsday-featured-1200x630.jpg"
+    },
+    {
+      "headline": "Infinity Vision Explained: What It Is & How The New Avengers: Doomsday Format Compares To IMAX",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "headline": "Marvel Studios boss Kevin Feige thinks superhero film craze will never end",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "headline": "Avengers: Doomsday Officially Confirms All 6 Teams In The MCU Crossover",
+      "highlight": "All 6 Teams",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        8,
+        28,
+        26
+      ]
+    },
+    {
+      "headline": "Spider-Man And Daredevil’s Next Marvel Studios Team-Up Officially Revealed",
+      "highlight": "Officially Revealed",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        9
+      ]
+    }
+  ],
+  "绝区零": [
+    {
+      "headline": "【ゼンゼロ】イベント「創作上演会: ナイトの初陣（Opening Act: Enter the Knight）」（1）",
+      "highlight": "創作上演会: ナイトの初陣",
+      "blurb": "「創作上演会: ナイトの初陣」イベントの攻略情報。",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "【ゼンゼロ】ユージー性能リークと実装日・編成まとめ",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "ゼンゼロ セシリア最新リーク｜性能・素材・編成",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "headline": "米哈游通报：因编造涉《绝区零》的谣言，三人落网",
+      "highlight": "三人落网",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "headline": "ゼンゼロガチャ予定・最新リーク｜プロキシカレンダー",
+      "highlight": "最新リーク",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        7
+      ]
+    }
+  ],
+  "ILLIT": [
+    {
+      "headline": "ILLIT、LE SSERAFIM＆KATSEYEとの共演で感じた絆「短い時間で心をひとつに」【インタビュー】",
+      "highlight": "短い時間で心をひとつに",
+      "blurb": "ILLIT が LE SSERAFIM・KATSEYE との共演で感じた絆をインタビューで語った。",
+      "weight": "lead",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "headline": "ILLIT、BESTieおさえ「逮捕するよ」6冠目！20261206「インガ」",
+      "highlight": "6冠目",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "ILLITコミュニティの投稿 - 글릿~~!✨ 체포하겠어 활동 함께 해주셔서",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "KATSEYE and ILLIT Take Over Steph Curry's 2026 Spotify Wrapped Thanks to His Kids",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "headline": "ILLIT、日本の伝説雑誌『FRUiTS』とコラボ 日本ストリートカルチャーで“ILLITコア”表現",
+      "highlight": "『FRUiTS』とコラボ",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        7
+      ]
+    }
+  ],
+  "_covered": {
+    "GTA 6": 44,
+    "周杰伦": 11,
+    "漫威电影": 28,
+    "绝区零": 9,
+    "ILLIT": 12,
+    "dota2": 11,
+    "三星手机": 15,
+    "The Mandalorian": 5,
+    "哈利波特剧集": 11,
+    "A2O LITE": 5,
+    "gelato pique": 3,
+    "チェーンソーマン": 6,
+    "Astrae Oratio": 5,
+    "星巴克马克杯": 1,
+    "滑雪": 5,
+    "猫用品": 2,
+    "BLEACH Mirrors High": 1,
+    "Vaundy": 2,
+    "FROM": 1,
+    "MMORPG 新作": 1
   },
-  {
-   "headline": "GTA 6 Fans Should Keep an Eye on December 10",
-   "highlight": "December 10",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4
-   ]
-  },
-  {
-   "headline": "GTA 6 Officially No Longer the #1 Highest-Rated Game of All Time",
-   "highlight": "No Longer the #1",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    13
-   ]
-  },
-  {
-   "headline": "Steam 11月營收首度年減！《GTA 6》上市吸走主機玩家，單月降到15.9億美元",
-   "highlight": "首度年減",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    11
-   ]
-  },
-  {
-   "headline": "《GTA6》太紅惹的禍？PS5上市6年竟全球鬧缺貨",
-   "highlight": "全球鬧缺貨",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    7
-   ]
-  }
- ],
- "周杰伦": [
-  {
-   "headline": "周杰倫廣州開唱首日爆衝突 大批歌迷強闖圍欄",
-   "highlight": "大批歌迷強闖圍欄",
-   "blurb": "嘉年華II世界巡迴演唱會廣州站 12 月 4 日起連開三日，首日有大批歌迷強闖圍欄，警方已介入調查。",
-   "weight": "lead",
-   "refs": [
-    3,
-    7,
-    10,
-    11
-   ],
-   "image": "https://hk.on.cc/hk/bkn/cnt/entertainment/20261207/photo/bkn-20261207000133466-1207_00862_001_06b.jpg?20261206172202"
-  },
-  {
-   "headline": "周杰伦一连三日天体开唱，多部门联动护航散场交通。",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "当周杰伦站在我面前唱《枫》。今晚点歌夯爆了。",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  }
- ],
- "漫威电影": [
-  {
-   "headline": "Avengers: Doomsday Watch Guide: It Opens December 18, Robert Downey Jr. Is Doctor Doom and Chris Evans Is Back as Steve Rogers",
-   "highlight": "It Opens December 18",
-   "blurb": "Avengers: Doomsday opens December 18, with Robert Downey Jr. as Doctor Doom and Chris Evans back as Steve Rogers.",
-   "weight": "lead",
-   "refs": [
-    1
-   ],
-   "event": {
-    "date": "2026-12-18",
-    "label": "北米公開"
-   },
-   "image": "https://cdn.totallythebomb.com/wp-content/uploads/2026/12/doomsday-featured-1200x630.jpg"
-  },
-  {
-   "headline": "Infinity Vision Explained: What It Is & How The New Avengers: Doomsday Format Compares To IMAX",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
-   ]
-  },
-  {
-   "headline": "Marvel Studios boss Kevin Feige thinks superhero film craze will never end",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    7
-   ]
-  },
-  {
-   "headline": "Avengers: Doomsday Officially Confirms All 6 Teams In The MCU Crossover",
-   "highlight": "All 6 Teams",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    8,
-    28,
-    26
-   ]
-  },
-  {
-   "headline": "Spider-Man And Daredevil’s Next Marvel Studios Team-Up Officially Revealed",
-   "highlight": "Officially Revealed",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    9
-   ]
-  }
- ],
- "绝区零": [
-  {
-   "headline": "【ゼンゼロ】イベント「創作上演会: ナイトの初陣（Opening Act: Enter the Knight）」（1）",
-   "highlight": "創作上演会: ナイトの初陣",
-   "blurb": "「創作上演会: ナイトの初陣」イベントの攻略情報。",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "【ゼンゼロ】ユージー性能リークと実装日・編成まとめ",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "ゼンゼロ セシリア最新リーク｜性能・素材・編成",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
-   ]
-  },
-  {
-   "headline": "米哈游通报：因编造涉《绝区零》的谣言，三人落网",
-   "highlight": "三人落网",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    6
-   ]
-  },
-  {
-   "headline": "ゼンゼロガチャ予定・最新リーク｜プロキシカレンダー",
-   "highlight": "最新リーク",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    7
-   ]
-  }
- ],
- "ILLIT": [
-  {
-   "headline": "ILLIT、LE SSERAFIM＆KATSEYEとの共演で感じた絆「短い時間で心をひとつに」【インタビュー】",
-   "highlight": "短い時間で心をひとつに",
-   "blurb": "ILLIT が LE SSERAFIM・KATSEYE との共演で感じた絆をインタビューで語った。",
-   "weight": "lead",
-   "refs": [
-    4
-   ]
-  },
-  {
-   "headline": "ILLIT、BESTieおさえ「逮捕するよ」6冠目！20261206「インガ」",
-   "highlight": "6冠目",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "ILLITコミュニティの投稿 - 글릿~~!✨ 체포하겠어 활동 함께 해주셔서",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "KATSEYE and ILLIT Take Over Steph Curry's 2026 Spotify Wrapped Thanks to His Kids",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
-   ]
-  },
-  {
-   "headline": "ILLIT、日本の伝説雑誌『FRUiTS』とコラボ 日本ストリートカルチャーで“ILLITコア”表現",
-   "highlight": "『FRUiTS』とコラボ",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    7
-   ]
-  }
- ],
- "_covered": {
-  "GTA 6": 44,
-  "周杰伦": 11,
-  "漫威电影": 28,
-  "绝区零": 9,
-  "ILLIT": 12,
-  "dota2": 10,
-  "三星手机": 15,
-  "The Mandalorian": 5,
-  "哈利波特剧集": 11,
-  "A2O LITE": 5,
-  "gelato pique": 3,
-  "チェーンソーマン": 6,
-  "Astrae Oratio": 5,
-  "星巴克马克杯": 1,
-  "滑雪": 5,
-  "猫用品": 2,
-  "BLEACH Mirrors High": 1,
-  "Vaundy": 2,
-  "FROM": 1,
-  "MMORPG 新作": 1
- },
- "dota2": [
-  {
-   "headline": "29 分钟拿下第一局，Na'Vi 让 XG 在瑞士轮尝了苦头",
-   "highlight": "29 分钟拿下第一局",
-   "blurb": "DOTA2 梦幻联赛瑞士轮，Na'Vi 29 分钟拿下第一局，让 XG 吃了苦头。",
-   "weight": "lead",
-   "refs": [
-    1,
-    8
-   ]
-  },
-  {
-   "headline": "DOTA2 梦幻联赛第30 季：Tidebound 险胜 RISE",
-   "highlight": "Tidebound 险胜 RISE",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4,
-    6,
-    7
-   ]
-  },
-  {
-   "headline": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "Team Spirit迎来11周年：Dota 2三捧冠军盾 CS2年内斩获三冠",
-   "highlight": "11周年",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    5
-   ]
-  }
- ],
- "三星手机": [
-  {
-   "headline": "Samsung Faces Three-Way Squeeze Over Galaxy S27 Ultra Release Date",
-   "highlight": "Galaxy S27 Ultra Release Date",
-   "blurb": "Samsung's January Galaxy S27 Ultra launch faces pressure in 2027, squeezed between post-holiday sales, Mobile World Congress and rival launches.",
-   "weight": "lead",
-   "refs": [
-    3
-   ]
-  },
-  {
-   "headline": "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
-   "highlight": "3,000-nits",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "Paying extra for the Galaxy S27 Pro may not get you better zoom than the base model",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4
-   ]
-  },
-  {
-   "headline": "Galaxy S27 Pro vs. S27 Ultra: Leaked Specs Reveal a Surprising Camera Split",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "Galaxy S27 Proは国内ではドコモ専売の可能性 認証通過が確認",
-   "highlight": "ドコモ専売の可能性",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    6
-   ]
-  },
-  {
-   "headline": "Samsung Galaxy S27 series launch planned for €1,650 with key upgrades",
-   "highlight": "€1,650",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    7
-   ]
-  }
- ],
- "The Mandalorian": [
-  {
-   "headline": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
-   "highlight": "",
-   "blurb": "Pedro Pascal, dressed as the Mandalorian, surprised guests at Star Wars: Galaxy's Edge in Disneyland.",
-   "weight": "lead",
-   "refs": [
-    3
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404"
-  },
-  {
-   "headline": "New Era, Familiar Bond: 'Star Wars: Starfighter' Teases Yet Another 'Mandalorian'-Style Duo",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "Mandalore the Ultimate unites clans in the Mandalorian Crusade",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "WIND AND SEA x The Mandalorian and Grogu, eight pieces from the Mandalorian helmet to the Grogu blanket",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4
-   ]
-  },
-  {
-   "headline": "Moff Gideon armor rumors and Bo-Katan mythosaur in The Mandalorian",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    5
-   ]
-  }
- ],
- "哈利波特剧集": [
-  {
-   "headline": "HBO Max Launches '25 Days of Hogwarts': How to Access Daily 'Harry Potter' Surprises Ahead of Series Premiere",
-   "highlight": "25 Days of Hogwarts",
-   "blurb": "HBO Max is celebrating the new Harry Potter TV series with 25 Days of Hogwarts, daily surprises ahead of the series premiere.",
-   "weight": "lead",
-   "refs": [
-    3
-   ],
-   "event": {
-    "date": "2026-12-25",
-    "label": "放送開始"
-   },
-   "image": "https://www.bing.com/th?id=ONUT.yhNoNSIMX9a1iem27YEG2w&pid=News&w=700"
-  },
-  {
-   "headline": "Everything we know about the Harry Potter TV show on HBO",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "Watch This Before You See The Harry Potter HBO TV Series",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "Harry Potter: 3 Things HBO Is Changing In The New Harry Potter Series From The Movie",
-   "highlight": "3 Things HBO Is Changing",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4,
-    8,
-    10
-   ]
-  },
-  {
-   "headline": "Harry Potter TV Series Crew Hung Trans Pride Flag On Set; New TV Spot And Character Images Revealed",
-   "highlight": "New TV Spot",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    6
-   ]
-  }
- ],
- "A2O LITE": [
-  {
-   "headline": "[Photo] A2O LITE's Lada makes an angelic entrance",
-   "highlight": "",
-   "blurb": "A clothing brand held a photo call on the 4th to celebrate the opening of its store in Seoul's Seongdong district.",
-   "weight": "lead",
-   "refs": [
-    2,
-    1
-   ],
-   "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg"
-  }
- ],
- "gelato pique": [
-  {
-   "headline": "【ジェラピケカフェ】冬限定フェア開催中! 焼きりんごのクレープやモカソフトなど注目スイーツ3選",
-   "highlight": "冬限定フェア開催中",
-   "blurb": "ジェラピケカフェで冬限定フェアを開催中。焼きりんごのクレープやモカソフトなど注目スイーツ 3 選。",
-   "weight": "lead",
-   "refs": [
-    1
-   ],
-   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXpwn.img"
-  },
-  {
-   "headline": "クリスマスプレゼントにジェラピケ!絶対に喜ばれる人気アイテム特集",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "ジェラート ピケ カフェからPEANUTSコラボ10周年にちなんだアニバーサリーメニューが登場",
-   "highlight": "PEANUTSコラボ10周年",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
-   ]
-  }
- ],
- "チェーンソーマン": [
-  {
-   "headline": "チェンソーマンの一番くじ最新一覧｜発売予定とコンビニ取扱店舗",
-   "highlight": "一番くじ最新一覧",
-   "blurb": "チェンソーマンの一番くじの最新一覧と、発売予定・コンビニ取扱店舗のまとめ。",
-   "weight": "lead",
-   "refs": [
-    2
-   ],
-   "image": "https://charagoo.jp/wp-content/uploads/2026/05/a9d03dca-75b7-4bf6-bd54-ccc832f5dd36.webp"
-  },
-  {
-   "headline": "【USJ】デンジやパワーがパークで大暴れ！ツノ付きパーカーなどクールなグッズも充実のチェンソーマン初コラボ徹底レポ",
-   "highlight": "チェンソーマン初コラボ",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
-   ]
-  },
-  {
-   "headline": "まちぼうけ チェンソーマンの設置場所・発売日・ラインナップ",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    6
-   ]
-  }
- ],
- "Astrae Oratio": [
-  {
-   "headline": "[체험기] 아스트라에 오라티오 PC 버전 어때요?",
-   "highlight": "PC 버전",
-   "blurb": "아스트라에 오라티오 PC 버전 체험기.",
-   "weight": "lead",
-   "refs": [
-    1
-   ],
-   "image": "https://cdn.gametoc.co.kr/news/photo/202612/113772_329700_5053.jpg"
-  },
-  {
-   "headline": "“PC 버전 첫 공개, 미공개 캐릭터 6종과 신규 보스까지”…엔씨 ‘아스트라에 오라티오’, AGF 2026 참가",
-   "highlight": "PC 버전 첫 공개",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3,
-    2,
-    4,
-    5
-   ]
-  }
- ],
- "星巴克马克杯": [
-  {
-   "headline": "「冬色、椿の赤、ネコさんに胸がキュン！」 スタバの“冬柄マグカップ”が大好評",
-   "highlight": "冬柄マグカップ",
-   "blurb": "スタバの冬柄マグカップが大好評。「もはやお茶碗並みの大きさ！」「たっぷり飲みたい人用」の声。",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  }
- ],
- "滑雪": [
-  {
-   "headline": "親子でお得に雪山デビュー！全国16スキー場で使える「NSDキッズプログラム」でシーズンパスが驚きの1800円に",
-   "highlight": "シーズンパスが驚きの1800円",
-   "blurb": "全国16スキー場で使える「NSDキッズプログラム」で、子ども向けシーズンパスが1800円に。",
-   "weight": "lead",
-   "refs": [
-    2
-   ],
-   "price": {
-    "now": "¥1,800"
-   }
-  },
-  {
-   "headline": "【２０２７】第５５回新見市長杯スキー大会・第２１回新見市長杯スノーボード大会",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "星野リゾート ネコマ マウンテン 6年目の「起きたらゲレンデ」今季も登場",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    4
-   ]
-  }
- ],
- "猫用品": [
-  {
-   "headline": "猫の認知機能不全症候群とは？11歳から増える初期症状から食事・サプリ・環境づくりのコツまで徹底解説",
-   "highlight": "11歳から増える初期症状",
-   "blurb": "夜鳴きや徘徊、トイレの失敗など愛猫の行動変化を老化と見分ける方法と、受診の目安、毎日のケアを解説。",
-   "weight": "lead",
-   "refs": [
-    2
-   ]
-  }
- ],
- "BLEACH Mirrors High": [
-  {
-   "headline": "BLEACH Mirrors High Codes & How to Redeem Them",
-   "highlight": "Codes",
-   "blurb": "Guide to the available BLEACH Mirrors High codes and how to redeem them.",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  }
- ],
- "Vaundy": [
-  {
-   "headline": "Vaundy「しわあわせ」フル尺で使用した映画「ママせか」予告動画公開",
-   "highlight": "予告動画公開",
-   "blurb": "映画「ママせか」の予告動画で、Vaundyの「しわあわせ」がフル尺で使われている。",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  },
-  {
-   "headline": "『しわあわせ／Vaundy』（バンドスコア）がオンデマンド楽譜で発売",
-   "highlight": "バンドスコア",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
-  }
- ],
- "FROM": [
-  {
-   "headline": "When is season 5 of 'From' coming out? Where to watch, Netflix/MGM+ info",
-   "highlight": "season 5",
-   "blurb": "Decider rounds up what is known about the release timing and where to watch season 5 of From.",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  }
- ],
- "MMORPG 新作": [
-  {
-   "headline": "Indie MMO Spotlight: Sing A Song!",
-   "highlight": "",
-   "blurb": "",
-   "weight": "lead",
-   "refs": [
-    1
-   ]
-  }
- ]
+  "dota2": [
+    {
+      "headline": "29 分钟拿下第一局，Na'Vi 让 XG 在瑞士轮尝了苦头",
+      "highlight": "29 分钟拿下第一局",
+      "blurb": "DOTA2 梦幻联赛瑞士轮，Na'Vi 29 分钟拿下第一局，让 XG 吃了苦头。",
+      "weight": "lead",
+      "refs": [
+        1,
+        8,
+        11
+      ]
+    },
+    {
+      "headline": "DOTA2 梦幻联赛第30 季：Tidebound 险胜 RISE",
+      "highlight": "Tidebound 险胜 RISE",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "headline": "Dota 2: Team Lynx vs HULIGANI (BO3) - DreamLeague Group Stage",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "Team Spirit迎来11周年：Dota 2三捧冠军盾 CS2年内斩获三冠",
+      "highlight": "11周年",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        5
+      ]
+    }
+  ],
+  "三星手机": [
+    {
+      "headline": "Samsung Faces Three-Way Squeeze Over Galaxy S27 Ultra Release Date",
+      "highlight": "Galaxy S27 Ultra Release Date",
+      "blurb": "Samsung's January Galaxy S27 Ultra launch faces pressure in 2027, squeezed between post-holiday sales, Mobile World Congress and rival launches.",
+      "weight": "lead",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "headline": "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
+      "highlight": "3,000-nits",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "Paying extra for the Galaxy S27 Pro may not get you better zoom than the base model",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "headline": "Galaxy S27 Pro vs. S27 Ultra: Leaked Specs Reveal a Surprising Camera Split",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "Galaxy S27 Proは国内ではドコモ専売の可能性 認証通過が確認",
+      "highlight": "ドコモ専売の可能性",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "headline": "Samsung Galaxy S27 series launch planned for €1,650 with key upgrades",
+      "highlight": "€1,650",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        7
+      ]
+    }
+  ],
+  "The Mandalorian": [
+    {
+      "headline": "Pedro Pascal surprises fans as the Mandalorian at Disneyland",
+      "highlight": "",
+      "blurb": "Pedro Pascal, dressed as the Mandalorian, surprised guests at Star Wars: Galaxy's Edge in Disneyland.",
+      "weight": "lead",
+      "refs": [
+        3
+      ],
+      "image": "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404"
+    },
+    {
+      "headline": "New Era, Familiar Bond: 'Star Wars: Starfighter' Teases Yet Another 'Mandalorian'-Style Duo",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "Mandalore the Ultimate unites clans in the Mandalorian Crusade",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "WIND AND SEA x The Mandalorian and Grogu, eight pieces from the Mandalorian helmet to the Grogu blanket",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "headline": "Moff Gideon armor rumors and Bo-Katan mythosaur in The Mandalorian",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        5
+      ]
+    }
+  ],
+  "哈利波特剧集": [
+    {
+      "headline": "HBO Max Launches '25 Days of Hogwarts': How to Access Daily 'Harry Potter' Surprises Ahead of Series Premiere",
+      "highlight": "25 Days of Hogwarts",
+      "blurb": "HBO Max is celebrating the new Harry Potter TV series with 25 Days of Hogwarts, daily surprises ahead of the series premiere.",
+      "weight": "lead",
+      "refs": [
+        3
+      ],
+      "event": {
+        "date": "2026-12-25",
+        "label": "放送開始"
+      },
+      "image": "https://www.bing.com/th?id=ONUT.yhNoNSIMX9a1iem27YEG2w&pid=News&w=700"
+    },
+    {
+      "headline": "Everything we know about the Harry Potter TV show on HBO",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "Watch This Before You See The Harry Potter HBO TV Series",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "Harry Potter: 3 Things HBO Is Changing In The New Harry Potter Series From The Movie",
+      "highlight": "3 Things HBO Is Changing",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4,
+        8,
+        10
+      ]
+    },
+    {
+      "headline": "Harry Potter TV Series Crew Hung Trans Pride Flag On Set; New TV Spot And Character Images Revealed",
+      "highlight": "New TV Spot",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        6
+      ]
+    }
+  ],
+  "A2O LITE": [
+    {
+      "headline": "[Photo] A2O LITE's Lada makes an angelic entrance",
+      "highlight": "",
+      "blurb": "A clothing brand held a photo call on the 4th to celebrate the opening of its store in Seoul's Seongdong district.",
+      "weight": "lead",
+      "refs": [
+        2,
+        1
+      ],
+      "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg"
+    }
+  ],
+  "gelato pique": [
+    {
+      "headline": "【ジェラピケカフェ】冬限定フェア開催中! 焼きりんごのクレープやモカソフトなど注目スイーツ3選",
+      "highlight": "冬限定フェア開催中",
+      "blurb": "ジェラピケカフェで冬限定フェアを開催中。焼きりんごのクレープやモカソフトなど注目スイーツ 3 選。",
+      "weight": "lead",
+      "refs": [
+        1
+      ],
+      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iXpwn.img"
+    },
+    {
+      "headline": "クリスマスプレゼントにジェラピケ!絶対に喜ばれる人気アイテム特集",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "headline": "ジェラート ピケ カフェからPEANUTSコラボ10周年にちなんだアニバーサリーメニューが登場",
+      "highlight": "PEANUTSコラボ10周年",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3
+      ]
+    }
+  ],
+  "チェーンソーマン": [
+    {
+      "headline": "チェンソーマンの一番くじ最新一覧｜発売予定とコンビニ取扱店舗",
+      "highlight": "一番くじ最新一覧",
+      "blurb": "チェンソーマンの一番くじの最新一覧と、発売予定・コンビニ取扱店舗のまとめ。",
+      "weight": "lead",
+      "refs": [
+        2
+      ],
+      "image": "https://charagoo.jp/wp-content/uploads/2026/05/a9d03dca-75b7-4bf6-bd54-ccc832f5dd36.webp"
+    },
+    {
+      "headline": "【USJ】デンジやパワーがパークで大暴れ！ツノ付きパーカーなどクールなグッズも充実のチェンソーマン初コラボ徹底レポ",
+      "highlight": "チェンソーマン初コラボ",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "headline": "まちぼうけ チェンソーマンの設置場所・発売日・ラインナップ",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        6
+      ]
+    }
+  ],
+  "Astrae Oratio": [
+    {
+      "headline": "[체험기] 아스트라에 오라티오 PC 버전 어때요?",
+      "highlight": "PC 버전",
+      "blurb": "아스트라에 오라티오 PC 버전 체험기.",
+      "weight": "lead",
+      "refs": [
+        1
+      ],
+      "image": "https://cdn.gametoc.co.kr/news/photo/202612/113772_329700_5053.jpg"
+    },
+    {
+      "headline": "“PC 버전 첫 공개, 미공개 캐릭터 6종과 신규 보스까지”…엔씨 ‘아스트라에 오라티오’, AGF 2026 참가",
+      "highlight": "PC 버전 첫 공개",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        3,
+        2,
+        4,
+        5
+      ]
+    }
+  ],
+  "星巴克马克杯": [
+    {
+      "headline": "「冬色、椿の赤、ネコさんに胸がキュン！」 スタバの“冬柄マグカップ”が大好評",
+      "highlight": "冬柄マグカップ",
+      "blurb": "スタバの冬柄マグカップが大好評。「もはやお茶碗並みの大きさ！」「たっぷり飲みたい人用」の声。",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    }
+  ],
+  "滑雪": [
+    {
+      "headline": "親子でお得に雪山デビュー！全国16スキー場で使える「NSDキッズプログラム」でシーズンパスが驚きの1800円に",
+      "highlight": "シーズンパスが驚きの1800円",
+      "blurb": "全国16スキー場で使える「NSDキッズプログラム」で、子ども向けシーズンパスが1800円に。",
+      "weight": "lead",
+      "refs": [
+        2
+      ],
+      "price": {
+        "now": "¥1,800"
+      }
+    },
+    {
+      "headline": "【２０２７】第５５回新見市長杯スキー大会・第２１回新見市長杯スノーボード大会",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "星野リゾート ネコマ マウンテン 6年目の「起きたらゲレンデ」今季も登場",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        4
+      ]
+    }
+  ],
+  "猫用品": [
+    {
+      "headline": "猫の認知機能不全症候群とは？11歳から増える初期症状から食事・サプリ・環境づくりのコツまで徹底解説",
+      "highlight": "11歳から増える初期症状",
+      "blurb": "夜鳴きや徘徊、トイレの失敗など愛猫の行動変化を老化と見分ける方法と、受診の目安、毎日のケアを解説。",
+      "weight": "lead",
+      "refs": [
+        2
+      ]
+    }
+  ],
+  "BLEACH Mirrors High": [
+    {
+      "headline": "BLEACH Mirrors High Codes & How to Redeem Them",
+      "highlight": "Codes",
+      "blurb": "Guide to the available BLEACH Mirrors High codes and how to redeem them.",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    }
+  ],
+  "Vaundy": [
+    {
+      "headline": "Vaundy「しわあわせ」フル尺で使用した映画「ママせか」予告動画公開",
+      "highlight": "予告動画公開",
+      "blurb": "映画「ママせか」の予告動画で、Vaundyの「しわあわせ」がフル尺で使われている。",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "headline": "『しわあわせ／Vaundy』（バンドスコア）がオンデマンド楽譜で発売",
+      "highlight": "バンドスコア",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        2
+      ]
+    }
+  ],
+  "FROM": [
+    {
+      "headline": "When is season 5 of 'From' coming out? Where to watch, Netflix/MGM+ info",
+      "highlight": "season 5",
+      "blurb": "Decider rounds up what is known about the release timing and where to watch season 5 of From.",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    }
+  ],
+  "MMORPG 新作": [
+    {
+      "headline": "Indie MMO Spotlight: Sing A Song!",
+      "highlight": "",
+      "blurb": "",
+      "weight": "lead",
+      "refs": [
+        1
+      ]
+    }
+  ]
 }
