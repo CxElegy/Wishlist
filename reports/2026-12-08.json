@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "36eaa6c95062",
+ "edit_sig": "a4187e1d04b5",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -676,17 +676,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "TRILL",
-     "title": "【ダイソー】猫好きさんは、みんな集まれ！即ゲットしたい猫グッズ3選",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmVTJ3Y1VxaG54c1ZSQUlyRkRBVWRtLWhqSG5qVkEwT2ZfYUxzVVJUbk5qcWxpLXpUNkFxb3Y2NkhaZE1mcnpic1NTQy1uQlk?oc=5"
+     "headline": "【ダイソー】猫好きさんは、みんな集まれ！即ゲットしたい猫グッズ3選",
+     "highlight": "猫グッズ3選",
+     "image": "https://media.trilltrill.jp/articles/5246071/featured-image.35ac8d5c909348323be49cc540fcafcb?w=1200",
+     "image_via": "og:image",
+     "url": "https://trilltrill.jp/articles/5246071",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
