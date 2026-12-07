@@ -76,10 +76,12 @@
   "滑雪": 3,
   "Vaundy": 2,
   "ILLIT": 1,
-  "绝区零": 2,
+  "绝区零": 6,
   "あつ森": 1,
   "猫用品": 1,
-  "A2O LITE": 6
+  "A2O LITE": 6,
+  "gelato pique": 3,
+  "星巴克马克杯": 3
  },
  "哈利波特剧集": [
   {
@@ -425,6 +427,28 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "ゼンレスゾーンゼロ × GiGO 第3弾 12月5日より順次開催!",
+   "highlight": "12月5日より順次開催",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero Tea Party Event Runs December 9 to January 4",
+   "highlight": "December 9 to January 4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ],
+   "event": {
+    "date": "2026-12-09",
+    "label": "イベント開始"
+   }
   }
  ],
  "あつ森": [],
@@ -468,6 +492,64 @@
     4,
     5,
     6
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "Mrs. GREEN APPLE×ジェラート ピケ初コラボ！オリジナルキャラクター“グリベア”をデザインしたルームウェア＆雑貨が登場",
+   "highlight": "初コラボ",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "ジェラートピケと旭山動物園のスペシャルコラボが実現！動物モチーフの親子向けアイテムが登場",
+   "highlight": "旭山動物園",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ジェラピケ×セサミストリートのコラボアイテムが発売！渡辺直美も「かわいい」と大絶賛",
+   "highlight": "セサミストリート",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "出雲大社店限定！スタバがオシャレなご当地マグカップを発売",
+   "highlight": "出雲大社店限定",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "40cm10kg！スタバ“どでか”マグカップが登場",
+   "highlight": "40cm10kg",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "熊本のスターバックス発、パートナーの声を形にした限定マグカップを体験してきた",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

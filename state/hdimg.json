@@ -1904,6 +1904,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://collabo-cafe.com/wp-content/uploads/zenless-shop-tieup-gigo-vol3-2026-2027-featured.jpg": {
+  "w": 1200,
+  "h": 600,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -2323,6 +2329,12 @@
   "target": 720,
   "v": 3
  },
+ "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-tea-party-event-runs-december-9-to-january-4.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-x-honkai-star-rail-crossover-puts-pom-pom-on-a-hover-bus.jpg": {
   "w": 1200,
   "h": 675,
@@ -2474,12 +2486,6 @@
   "w": 1080,
   "h": 1350,
   "target": 720,
-  "v": 3
- },
- "https://i.dawn.com/large/2026/12/02142210314fcc0.webp": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
   "v": 3
  },
  "https://i.pcmag.com/imagery/articles/01qHe02L3ZeCrlof0jKNcc4-6.fit_lim.size_1200x630.v1795559882.png": {
@@ -4094,6 +4100,57 @@
   "v": 3,
   "blur": 0.385
  },
+ "https://news.walkerplus.com/article/1445517/18700633_615.jpg": {
+  "w": 615,
+  "h": 769,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.431,
+  "local": "pics/b6212f1895565df7.webp",
+  "out": [
+   1024,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    11,
+    12,
+    6,
+    9,
+    8,
+    9,
+    10,
+    8,
+    6,
+    8,
+    7,
+    6
+   ],
+   [
+    4,
+    7,
+    5,
+    7,
+    6,
+    9,
+    8,
+    14,
+    17,
+    7,
+    9,
+    8
+   ]
+  ],
+  "c": "#8f9471",
+  "k": null,
+  "p": [
+   0.503,
+   0.26,
+   0.841,
+   0.525
+  ]
+ },
  "https://news.walkerplus.com/article/1453235/19086007_615.jpg": {
   "w": 615,
   "h": 462,
@@ -4157,6 +4214,12 @@
  "https://news.walkerplus.com/article/184834/1101752_615.jpg": {
   "w": 615,
   "h": 412,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.walkerplus.com/article/198145/1195520_615.jpg": {
+  "w": 615,
+  "h": 410,
   "target": 720,
   "v": 3
  },
@@ -6935,6 +6998,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.4D7V1Ap8BNSzeykp8iMlLg&pid=News&w=700": {
+  "w": 700,
+  "h": 367,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.453,
+  "local": "pics/01bbc6f3a6f58a33.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    16,
+    14,
+    8,
+    6,
+    7,
+    9,
+    10,
+    8,
+    7,
+    6
+   ],
+   [
+    2,
+    8,
+    17,
+    11,
+    11,
+    8,
+    6,
+    7,
+    11,
+    9,
+    6,
+    4
+   ]
+  ],
+  "c": "#7a7054",
+  "k": null,
+  "p": [
+   0.0,
+   0.08,
+   0.975,
+   0.641
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.5kc7HD38hE3zmBOfU7tY5w&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7505,12 +7619,6 @@
   "blur": 0.272
  },
  "https://www.bing.com/th?id=ONUT.jVfhH0RuMU3SLcmXhKy3-Q&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.kPYwZeea4XbhUKcVgoWC1g&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
