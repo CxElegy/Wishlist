@@ -4159,12 +4159,6 @@
   "target": 1280,
   "v": 3
  },
- "https://news.dellows.jp/wp-content/uploads/2026/12/1546012_1.jpg": {
-  "w": 1200,
-  "h": 345,
-  "target": 720,
-  "v": 3
- },
  "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/6ad8624ee2267f6a6429548b92500fe5-1024x598.png": {
   "w": 1024,
   "h": 598,
@@ -7167,13 +7161,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E5%B1%B1%E7%94%B0%E5%84%AA%E8%83%8C%E4%B8%AD%E9%96%8B%E3%81%8D%E3%82%B3%E3%83%BC%E3%83%87%E3%82%AA%E3%83%BC%E3%82%AC%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B3%E3%83%83%E3%83%88%E3%83%B3%E3%83%AF%E3%83%B3%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%A6%E3%82%A7%E3%82%A2&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E5%AE%87%E6%B4%A5%E6%9C%A8%E9%BA%97%E8%8F%AF%E6%97%A5%E6%9C%AC%E5%B8%B0%E5%8C%96%E3%82%BD%E3%83%95%E3%83%88%E3%83%9C%E3%83%BC%E3%83%AB%E6%97%A5%E6%9C%AC%E4%BB%A3%E8%A1%A8%E7%9B%A3%E7%9D%A3&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.523,
-  "local": "pics/06dc4fbe40c6eee1.webp",
+  "blur": 0.583,
+  "local": "pics/38624dd87c709eae.webp",
   "out": [
    1280,
    740
@@ -7181,37 +7175,42 @@
   "why": "看不清",
   "m": [
    [
-    11,
-    13,
-    14,
-    8,
-    4,
-    6,
+    2,
+    2,
+    2,
+    5,
+    9,
+    34,
+    32,
     7,
-    8,
-    7,
-    6,
-    7,
-    8
+    3,
+    1,
+    1,
+    1
    ],
    [
-    12,
-    9,
-    9,
-    9,
-    7,
-    7,
-    8,
-    11,
-    9,
+    4,
+    19,
+    20,
+    18,
+    6,
+    5,
+    3,
     6,
     4,
-    7
+    5,
+    4,
+    5
    ]
   ],
-  "c": "#7a7565",
+  "c": "#a79c8a",
   "k": null,
-  "p": null
+  "p": [
+   0.348,
+   0.0,
+   0.646,
+   0.651
+  ]
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -8764,6 +8763,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2F5ZGDOVGLZFKZVGWAUHGXPM45GY?auth=2eb06f43fb08ed98236e80b36b926c6d1764c7c48323c98a39fc767101ab7667&quality=50&smart=true&width=1200&height=675": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://www.sponichi.co.jp/society/news/2026/12/03/jpeg/20261203s10042000094000p_view.webp": {
   "w": 667,
   "h": 480,
@@ -8848,6 +8853,12 @@
  "https://www.thepinknews.com/wp-content/uploads/2026/11/child-actor-hbo-harry-potter-jk-rowling_37b25a.jpg": {
   "w": 1996,
   "h": 1000,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.travelvoice.jp/wp-content/uploads/2026/10/765373fe-d842-498c-a400-4778e0a6890d.jpg": {
+  "w": 800,
+  "h": 523,
   "target": 720,
   "v": 3
  },
@@ -8989,6 +9000,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.zakzak.co.jp/resizer/v2/QT4NMEBGY5LGXOY644WIAHCKXY.jpg?auth=b7ca5d506c57e01700ce9a9910535b5c1b2fb828d91159d68de5a77c8cf2a19a&quality=50&focal=225%2C127&width=1200&height=675": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png": {
