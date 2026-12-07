@@ -33,6 +33,7 @@
   "https://news.dellows.jp/1538042/": "https://news.dellows.jp/wp-content/uploads/2026/12/1538042_1.jpg",
   "https://news.infoseek.co.jp/amp/article/abematimes_10293642/": "https://media.image.infoseek.co.jp/isnews/photos/abematimes/abematimes_10293642_0-enlarge.jpg",
   "https://news.infoseek.co.jp/article/prtimes_000000057_000018064/": "https://prtimes.jp/img/18064/57/resize/d18064-57-554e2abfcae72855185c-0.jpg",
+  "https://news.infoseek.co.jp/article/stv_1502587031522885693/": "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1502587031522885693_0-enlarge.jpg",
   "https://news.tv-asahi.co.jp/news_geinou/articles/900205848.html": "https://news.tv-asahi.co.jp/articles_img/900205848_1200.jpg",
   "https://news.yahoo.co.jp/articles/81dac34c36cd7b761d3baba4b2362f6ab07f2c70": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261202-10179918-it_nlab-000-2-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4123291/4/": "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300",
@@ -74,7 +75,6 @@
   "https://www.sina.cn/news/detail/5371490041069915.html": "http://wx4.sinaimg.cn/middle/0073J5Gsly1ijlw7qi8clj30u0140tmq.jpg",
   "https://www.sina.cn/news/detail/5373214511600665.html": "http://wx3.sinaimg.cn/middle/006kvRjAly1ijredhden6j313o0m71kx.jpg",
   "https://www.sina.cn/news/detail/5373307000194955.html": "http://wx2.sinaimg.cn/middle/006ZneWLly1ijrow4n4qfj32b613ru0x.jpg",
-  "https://www.ski-japan.or.jp/game/81938/": "https://www.ski-japan.or.jp/wp-content/uploads/1_20261129_ネット用レポート_BAワールドカップ_インスブルック_-1024x683.jpg",
   "https://www.sogi.com.tw/articles/xiaomi-18/6270286": "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38843/headline/xm00.jpg",
   "https://www.sohu.com/a/1111594837_100167419": "https://www.bing.com/th?id=ONUT.nKhBfgrIanjc8FLwfdZyxQ&pid=News&w=572",
   "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop": "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg",
@@ -1581,13 +1581,13 @@
    "because": "滑雪",
    "date": "2026-12-07",
    "hits": [],
-   "image": "https://www.ski-japan.or.jp/wp-content/uploads/1_20261129_ネット用レポート_BAワールドカップ_インスブルック_-1024x683.jpg",
+   "image": "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1502587031522885693_0-enlarge.jpg",
    "kind": "board",
    "score": 4,
-   "source": "全日本スキー・スノーボード連盟",
+   "source": "Infoseek",
    "taste": [],
-   "title": "【Report FISスノーボード・ビッグエア・ワールドカップ インスブルック（オーストリア）】村瀬が優勝、荻原が3位！開幕戦で男女そろって表彰台",
-   "url": "https://www.ski-japan.or.jp/game/81938/",
+   "title": "「年内にオープンできたら」 スキー場でリフトを取り付け 49台を12メートル間隔で配置 北海道稚内市",
+   "url": "https://news.infoseek.co.jp/article/stv_1502587031522885693/",
    "words": [],
    "work": "滑雪"
   },
@@ -2016,11 +2016,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -2028,7 +2028,7 @@
    8
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ],
   [
@@ -2036,7 +2036,7 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ]
  ]

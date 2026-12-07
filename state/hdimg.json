@@ -1567,6 +1567,13 @@
    0.475
   ]
  },
+ "https://cdn.mainichi.jp/vol1/2026/12/07/20261207pr200m020488000p/0.png?4": {
+  "w": 400,
+  "h": 300,
+  "target": 720,
+  "v": 3,
+  "blur": 0.314
+ },
  "https://cdn.slist.kr/news/thumbnail/202612/787197_1201356_632_v150.jpg": {
   "w": 300,
   "h": 420,
@@ -3607,6 +3614,12 @@
  "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2496554_0-enlarge.jpg": {
   "w": 640,
   "h": 416,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1502587031522885693_0-enlarge.jpg": {
+  "w": 800,
+  "h": 450,
   "target": 720,
   "v": 3
  },
@@ -8045,7 +8058,7 @@
  "https://www.ski-japan.or.jp/wp-content/uploads/1_20261129_ネット用レポート_BAワールドカップ_インスブルック_-1024x683.jpg": {
   "w": 1024,
   "h": 683,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.sponichi.co.jp/society/news/2026/12/03/jpeg/20261203s10042000094000p_view.webp": {

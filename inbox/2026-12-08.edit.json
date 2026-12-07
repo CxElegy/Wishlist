@@ -63,7 +63,8 @@
   "Astrae Oratio": 3,
   "MMORPG 新作": 3,
   "The Mandalorian": 3,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "滑雪": 3
  },
  "哈利波特剧集": [
   {
@@ -317,6 +318,26 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "【Report FISスノーボード・ビッグエア・ワールドカップ インスブルック（オーストリア）】村瀬が優勝、荻原が3位！",
+   "highlight": "村瀬が優勝、荻原が3位",
+   "blurb": "FISスノーボード・ビッグエア・ワールドカップ開幕戦（インスブルック）で村瀬が優勝、荻原が3位。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "愛犬が、冬の観光を変える。DogLife Travel、yukiyama・12のスキー場と実証プロジェクト始動",
+   "highlight": "12のスキー場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

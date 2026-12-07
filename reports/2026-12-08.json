@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "d3e7fd3df8db",
+ "edit_sig": "5c4f97b3f7f3",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -165,31 +165,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "FISスノーボード・ビッグエア・ワールドカップ開幕戦（インスブルック）で村瀬が優勝、荻原が3位。",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "全日本スキー・スノーボード連盟",
-     "title": "【Report FISスノーボード・ビッグエア・ワールドカップ インスブルック（オーストリア）】村瀬が優勝、荻原が3位！開幕戦で男女そろって表彰台",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOVENVblRXOUZibWl3bE42S3ZlSGMyM1FRQlh0N3E4SjA4V3ZKbExoeERXY2l3UXRfbXIwSHFJdlJxWmRFYWs1YzJlWkw4cTFM?oc=5"
+     "headline": "【Report FISスノーボード・ビッグエア・ワールドカップ インスブルック（オーストリア）】村瀬が優勝、荻原が3位！",
+     "highlight": "村瀬が優勝、荻原が3位",
+     "image": "https://www.ski-japan.or.jp/wp-content/uploads/1_20261129_ネット用レポート_BAワールドカップ_インスブルック_-1024x683.jpg",
+     "image_via": "正文图（5 枚から）",
+     "url": "https://www.ski-japan.or.jp/game/81938/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 2,
-     "source": "ニコニコニュース",
-     "title": "愛犬が、冬の観光を変える。DogLife Travel、yukiyama・12のスキー場と実証プロジェクト始動",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KeHNpWFhpbWQzbkdfbU1xQXUza2ljWTFDS09HSGhEWDc1OTloUllQZ3EteUJwUUhzaE14WFotU0ZneW51ZXcyNmplUUp0S2dkZHFLNFZxSnFoNy1jcWZDMGJGT1NWRVJBTldsTGpHbzhYcnltV1E?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 3,
-     "source": "一点资讯 on MSN",
-     "title": "百名Coser扮高达出现在神户滑雪场，吉翁联邦停战一起玩乐",
-     "url": "https://www.msn.com/zh-cn/entertainment/%E9%80%9A%E7%94%A8/%E7%99%BE%E5%90%8Dcoser%E6%89%AE%E9%AB%98%E8%BE%BE%E5%87%BA%E7%8E%B0%E5%9C%A8%E7%A5%9E%E6%88%B7%E6%BB%91%E9%9B%AA%E5%9C%BA-%E5%90%89%E7%BF%81%E8%81%94%E9%82%A6%E5%81%9C%E6%88%98%E4%B8%80%E8%B5%B7%E7%8E%A9%E4%B9%90/ar-AA2j0cHN"
+     "headline": "愛犬が、冬の観光を変える。DogLife Travel、yukiyama・12のスキー場と実証プロジェクト始動",
+     "highlight": "12のスキー場",
+     "image": "https://cdn.mainichi.jp/vol1/2026/12/07/20261207pr200m020488000p/0.png?4",
+     "image_via": "转载 mainichi.jp",
+     "url": "https://news.nicovideo.jp/watch/nw20097146?news_ref=top_newComments",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
