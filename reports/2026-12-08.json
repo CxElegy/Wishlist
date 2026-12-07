@@ -1,36 +1,46 @@
 {
  "date": "2026-12-08",
- "edit_sig": "778ff87f7471",
+ "edit_sig": "0e42845037b6",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Astrae Oratio developers are reportedly planning a simultaneous PC release. 発売日は未発表。",
      "date": "2026-12-07",
-     "n": 1,
+     "headline": "Astrae Oratio Developers Planning Simultaneous PC Release",
+     "highlight": "Simultaneous PC Release",
+     "image": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
+     "image_via": "作品封面",
      "source": "Final Weapon",
-     "title": "Astrae Oratio Developers Planning Simultaneous PC Release",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZnlvcVJXSTNSUnM1ZDRvSFhmVVRQVkpDMFFpZHZEUzRITjNGTHNoR1dBcUkwc25mc0FBeUUxYTh5ejZRT0ViOWxSek5BX2RWUTBPbmstY2NJaWtkZW10MXdfcnFFRERZNDhYcUJmakxlajk0VUpkZzBtTmJwUzFucmEwb0VVa1VSMXBTU2FPVzR3TVF4UFJPQg?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=finalweapon.net&sz=128",
+     "url": "https://finalweapon.net/2026/12/07/astrae-oratio-developers-planning-simultaneous-pc-release/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 2,
-     "source": "JUKSY 街星",
-     "title": "《阿索拉：星之祈願》PC版韓國 AGF 2026 首度公開！6名新角色、BOSS「死亡面具」現場試玩！",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xdG1WYnRTeWx6aE9PV0NKZ0VmZFh6S2VPRVNjZllaa2NuR0ZoVzVxOXgxZFI1TlRySlowZzFXQ1VaNXRZUVhBUWluTDM?oc=5"
+     "headline": "《阿索拉：星之祈願》PC版韓國 AGF 2026 首度公開！6名新角色、BOSS「死亡面具」現場試玩！",
+     "highlight": "PC版",
+     "image": "https://assets.juksy.com/files/articles/157020/6b16da1ff3eff.jpg",
+     "image_via": "og:image",
+     "url": "https://www.juksy.com/article/157020",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 3,
-     "source": "글로벌에픽",
-     "title": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DM0N5NDlwanZTam1rOFZIWXg4aU43MUwwcWFxclUxQUxqdVJHNDRxNXN1X0dSY0FKaFVheC1jTTVTcTRNY0pVRk5qNWNDRXJpT3o3ZElZSWoyZGxTYmZjeVpJWHdDMXAtb3E1Ni0xdk12RmltcFh0MDJ2NG4?oc=5"
+     "headline": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
+     "highlight": "1만8천명",
+     "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612071501570769904ee4ea3d05112222163195.jpg&nmt=29",
+     "image_via": "og:image",
+     "url": "https://www.globalepic.co.kr/view.php?ud=2026120715013821424ee4ea3d05_29",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",

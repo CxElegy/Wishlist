@@ -59,7 +59,8 @@
   "GTA 6": 15,
   "三星手机": 5,
   "周杰伦": 5,
-  "dota2": 4
+  "dota2": 4,
+  "Astrae Oratio": 3
  },
  "哈利波特剧集": [
   {
@@ -241,6 +242,35 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "Astrae Oratio Developers Planning Simultaneous PC Release",
+   "highlight": "Simultaneous PC Release",
+   "blurb": "Astrae Oratio developers are reportedly planning a simultaneous PC release. 発売日は未発表。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "《阿索拉：星之祈願》PC版韓國 AGF 2026 首度公開！6名新角色、BOSS「死亡面具」現場試玩！",
+   "highlight": "PC版",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
+   "highlight": "1만8천명",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
