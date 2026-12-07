@@ -3325,6 +3325,12 @@
   ],
   "p": null
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYQVh.img": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYk1c.img": {
   "w": 1284,
   "h": 856,
@@ -3579,13 +3585,13 @@
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1502447837010740926/origin_1.jpg": {
   "w": 360,
   "h": 248,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "blur": 0.551,
+  "blur": 0.685,
   "local": "pics/623355c93d237ae8.webp",
   "out": [
-   720,
-   496
+   1080,
+   744
   ],
   "why": "看不清",
   "m": [
@@ -3610,7 +3616,7 @@
     8,
     8,
     13,
-    13,
+    12,
     12,
     12,
     12,
@@ -3620,8 +3626,8 @@
   ],
   "c": "#8c8d88",
   "k": [
-   0.023,
-   0.768,
+   0.022,
+   0.771,
    0.128,
    0.939
   ],
@@ -5544,6 +5550,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://ni.yam.com/20261205/pet-prt-44800-3735-1-261205005239332-b014df0a72ab6576.webp": {
+  "w": 1448,
+  "h": 1086,
+  "target": 720,
+  "v": 3
+ },
  "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/0cb35c8d004a4878afb7ecb5af072d05.png": {
   "w": 1280,
   "h": 720,
@@ -7075,61 +7087,12 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E5%A4%A7%E6%9C%88%E3%81%BF%E3%82%84%E3%81%93%E5%B9%B4%E9%BD%A2&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E3%83%9F%E3%83%8B%E3%81%8A%E9%81%8D%E8%B7%AF%E3%81%8A%E7%A0%82%E8%B8%8F%E3%81%BF%E9%9C%8A%E5%A0%B4%E5%A4%A7%E5%B2%A9%E5%B1%B1%E6%97%A5%E7%9F%B3%E5%AF%BA&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.518,
-  "local": "pics/a2e1444b3a71ed2a.webp",
-  "out": [
-   1280,
-   740
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    12,
-    21,
-    20,
-    13,
-    5,
-    3,
-    2,
-    5,
-    15,
-    4
-   ],
-   [
-    12,
-    15,
-    13,
-    13,
-    12,
-    4,
-    3,
-    3,
-    5,
-    6,
-    3,
-    9
-   ]
-  ],
-  "c": "#afc4c3",
-  "k": [
-   0.795,
-   0.008,
-   0.93,
-   0.837
-  ],
-  "p": [
-   0.118,
-   0.0,
-   0.585,
-   0.871
-  ]
+  "blur": 0.385
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7421,6 +7384,12 @@
    0.794,
    0.874
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.6yEmIETJ_p8x4Scm2BwYhg&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.98orNtuQQVhmPLYNJKDpBA&pid=News&w=1200": {
   "w": 700,

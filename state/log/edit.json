@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-05T14:33:42+00:00",
-"text": "2026-12-05 第 6 バッチを出刊：dota2（1 版面・8 本・残り 1 版面） · token 新規入力 6,643・キャッシュ読み 54.2万・出力 1,664",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 1.06,
-"mem_total": 16868786176,
-"mem_free": 15941283840,
-"disk_used": 10462539776,
-"disk_free": 63347982336,
-"disk_total": 73810522112,
-"peak": 446840832
-},
-"batch": 6,
-"boards": [
-"dota2"
-],
-"stories": 8,
-"left": 1,
-"edited": 22,
-"run": 1796478229.489593,
-"tok": {
-"in": 13,
-"cw": 6630,
-"cr": 541828,
-"out": 1664,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 550135
-},
-{
 "at": "2026-12-05T14:39:06+00:00",
 "text": "2026-12-05 第 7 バッチを出刊：The Mandalorian（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 1,259・キャッシュ読み 16.4万・出力 492",
 "level": "ok",
@@ -2212,5 +2180,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 172959
+},
+{
+"at": "2026-12-07T04:56:23+00:00",
+"text": "2026-12-07 第 4 バッチを出刊：The Mandalorian（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 1,699・キャッシュ読み 17.4万・出力 777",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.34,
+"mem_total": 16868786176,
+"mem_free": 15723511808,
+"disk_used": 10451980288,
+"disk_free": 63358541824,
+"disk_total": 73810522112,
+"peak": 708435968
+},
+"batch": 4,
+"boards": [
+"The Mandalorian"
+],
+"stories": 5,
+"left": 0,
+"edited": 20,
+"run": 1796617937.523955,
+"tok": {
+"in": 4,
+"cw": 1695,
+"cr": 174052,
+"out": 777,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 176528,
+"secs": 1446,
+"run_tok": {
+"in": 27,
+"cw": 59194,
+"cr": 1025501,
+"out": 6454,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
