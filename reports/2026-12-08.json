@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "0e42845037b6",
+ "edit_sig": "7abdac3b0080",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -126,31 +126,29 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Indie throwback MMO Hollowed Oath has entered alpha, and its developers call the start a success.",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "Indie throwback MMO Hollowed Oath goes into alpha: ‘Could not have been a bigger success’",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHNSeWZIREJmV2M1RE9xM08weklKLTBEaXpiYXY1cFZfOFJLdHEtR0ZEOHJySUU4TXV2Znphb1N1V2t4dWlKQUlhUi1BNzZ0eHc2T0FUSGtfeEVaOW9xQXN6VEl0b3FLZ3JNSmNZYUJvNng2TGF5SkYwT2U1T092N1U4SjBmRnRSMWhVc3VfbG82LVFWOEdGdXlZWVB5dmMyTUtJNkdvOVNOMk1nVEZua0dqVkhFN2FncF9iZDBwTQ?oc=5"
+     "headline": "Indie throwback MMO Hollowed Oath goes into alpha: ‘Could not have been a bigger success’",
+     "highlight": "goes into alpha",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/hollowed-oath.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://massivelyop.com/2026/12/07/indie-throwback-mmo-hollowed-oath-goes-into-alpha-could-not-have-been-a-bigger-success/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 2,
-     "source": "다나와 DPG",
-     "title": "10년 맞은 넷마블 '리니지2 레볼루션', MMORPG 수준을 끌어올리다",
-     "url": "https://dpg.danawa.com/news/view?boardSeq=60&listSeq=6087200"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 3,
-     "source": "Massively Overpowered",
-     "title": "Early access cozy MMO Loftia preps its Frosted Skies update for next week",
-     "url": "https://massivelyop.com/2026/12/07/early-access-cozy-mmo-loftia-preps-its-frosted-skies-update-for-next-week/"
+     "headline": "Early access cozy MMO Loftia preps its Frosted Skies update for next week",
+     "highlight": "Frosted Skies",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/loftia-winter.jpg",
+     "image_via": "og:image",
+     "url": "https://massivelyop.com/2026/12/07/early-access-cozy-mmo-loftia-preps-its-frosted-skies-update-for-next-week/",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

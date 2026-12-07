@@ -60,7 +60,8 @@
   "三星手机": 5,
   "周杰伦": 5,
   "dota2": 4,
-  "Astrae Oratio": 3
+  "Astrae Oratio": 3,
+  "MMORPG 新作": 3
  },
  "哈利波特剧集": [
   {
@@ -267,6 +268,27 @@
   {
    "headline": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
    "highlight": "1만8천명",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "Indie throwback MMO Hollowed Oath goes into alpha: ‘Could not have been a bigger success’",
+   "highlight": "goes into alpha",
+   "blurb": "Indie throwback MMO Hollowed Oath has entered alpha, and its developers call the start a success.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://massivelyop.com/wp-content/uploads/2026/12/hollowed-oath.jpg"
+  },
+  {
+   "headline": "Early access cozy MMO Loftia preps its Frosted Skies update for next week",
+   "highlight": "Frosted Skies",
    "blurb": "",
    "weight": "normal",
    "refs": [
