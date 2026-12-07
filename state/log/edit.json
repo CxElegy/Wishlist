@@ -1,56 +1,5 @@
 [
 {
-"at": "2026-12-06T10:55:10+00:00",
-"text": "2026-12-06 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 14（20 版面・60 本・今日の整理待ちは全部終わり） · token 新規入力 4.9万・キャッシュ読み 58.4万・出力 2,974",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.96,
-"mem_total": 16868786176,
-"mem_free": 15746916352,
-"disk_used": 10438750208,
-"disk_free": 63371771904,
-"disk_total": 73810522112,
-"peak": 653594624
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"The Mandalorian",
-"Vaundy",
-"dota2",
-"gelato pique",
-"あつ森",
-"ぐでたま",
-"チェーンソーマン",
-"周杰伦",
-"哈利波特剧集",
-"星巴克马克杯",
-"漫威电影",
-"猫用品",
-"绝区零"
-],
-"stories": 60,
-"left": 0,
-"edited": 21,
-"run": null,
-"tok": {
-"in": 17,
-"cw": 49001,
-"cr": 584224,
-"out": 2974,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 636216
-},
-{
 "at": "2026-12-06T12:44:15+00:00",
 "text": "2026-12-06 第 1 バッチを出刊：BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作、The Mandalorian ほか 8（14 版面・47 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 65.3万・出力 3,024",
 "level": "ok",
@@ -2120,5 +2069,37 @@
 "calls": 86,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-07T21:42:05+00:00",
+"text": "2026-12-08 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 8 版面） · token 新規入力 4.5万・キャッシュ読み 35.6万・出力 1,522",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.45,
+"mem_total": 16868765696,
+"mem_free": 15915098112,
+"disk_used": 10442162176,
+"disk_free": 63368359936,
+"disk_total": 73810522112,
+"peak": 490643456
+},
+"batch": 1,
+"boards": [
+"漫威电影"
+],
+"stories": 5,
+"left": 8,
+"edited": 16,
+"run": 1796679450.577614,
+"tok": {
+"in": 12,
+"cw": 44576,
+"cr": 356468,
+"out": 1522,
+"calls": 6,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 402578
 }
 ]
