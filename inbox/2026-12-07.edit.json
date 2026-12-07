@@ -9,7 +9,8 @@
     1,
     41,
     75,
-    84
+    84,
+    93
    ]
   },
   {
@@ -124,17 +125,20 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    103
    ]
   },
   {
-   "headline": "Marvel Studios boss Kevin Feige thinks superhero film craze will never end",
-   "highlight": "",
+   "headline": "Kevin Feige Confirms Avengers: Secret Wars Is Now Filming - And Will Keep Its Release Date",
+   "highlight": "Now Filming",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7,
-    88
+    92,
+    97,
+    99,
+    94
    ]
   },
   {
@@ -233,7 +237,8 @@
     2,
     13,
     14,
-    23
+    23,
+    25
    ]
   },
   {
@@ -277,22 +282,45 @@
     19,
     20
    ]
+  },
+  {
+   "headline": "NCT WISH、ILLIT、12月21日放送「CDTVライブ!ライブ!クリスマス年間ランキングFes.」出演決定",
+   "highlight": "出演決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    29,
+    28
+   ],
+   "event": {
+    "date": "2026-12-21",
+    "label": "放送"
+   }
+  },
+  {
+   "headline": "ILLIT、ATEEZ、CORTISらもランクイン！「The Year on TikTok 2026 in Music」を発表",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    24
+   ]
   }
  ],
  "_covered": {
-  "GTA 6": 89,
+  "GTA 6": 102,
   "周杰伦": 20,
-  "漫威电影": 89,
+  "漫威电影": 107,
   "绝区零": 17,
-  "ILLIT": 23,
+  "ILLIT": 29,
   "dota2": 18,
-  "三星手机": 55,
+  "三星手机": 65,
   "The Mandalorian": 10,
-  "哈利波特剧集": 28,
+  "哈利波特剧集": 36,
   "A2O LITE": 5,
   "gelato pique": 3,
   "チェーンソーマン": 13,
-  "Astrae Oratio": 32,
+  "Astrae Oratio": 39,
   "星巴克马克杯": 1,
   "滑雪": 14,
   "猫用品": 4,
@@ -383,7 +411,9 @@
     32,
     33,
     46,
-    47
+    47,
+    62,
+    65
    ]
   },
   {
@@ -416,11 +446,12 @@
    ]
   },
   {
-   "headline": "Samsung Galaxy S27 series launch planned for €1,650 with key upgrades",
-   "highlight": "€1,650",
+   "headline": "「Galaxy S27」価格リーク。値上げ不可避、無印モデルも20万円に迫る",
+   "highlight": "値上げ不可避",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    64,
     7,
     22,
     54,
@@ -428,7 +459,13 @@
     43,
     52,
     49,
-    51
+    51,
+    56,
+    57,
+    58,
+    59,
+    61,
+    63
    ]
   },
   {
@@ -452,7 +489,8 @@
    "refs": [
     39,
     35,
-    36
+    36,
+    60
    ]
   }
  ],
@@ -518,7 +556,9 @@
     21,
     23,
     24,
-    25
+    25,
+    33,
+    32
    ],
    "event": {
     "date": "2026-12-25",
@@ -534,7 +574,9 @@
    "refs": [
     2,
     18,
-    28
+    28,
+    30,
+    31
    ]
   },
   {
@@ -556,7 +598,8 @@
     4,
     8,
     10,
-    28
+    28,
+    35
    ]
   },
   {
@@ -575,7 +618,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    26
+    26,
+    36
    ]
   }
  ],
@@ -711,7 +755,10 @@
     8,
     10,
     26,
-    30
+    30,
+    33,
+    35,
+    39
    ]
   },
   {
@@ -762,7 +809,11 @@
     28,
     31,
     29,
-    25
+    25,
+    34,
+    37,
+    38,
+    36
    ]
   }
  ],
