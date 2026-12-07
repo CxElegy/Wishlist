@@ -1,32 +1,32 @@
 {
- "admin": "eb7c96b05210",
- "admin-ai": "57c20cabdcb3",
+ "admin": "b5777d2ceef2",
+ "admin-ai": "596bc2534ef7",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "a2383bfe"
+   "b3b0273f"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "a2d5aa55"
+   "64a90446"
   ]
  },
- "admin-boards": "1c61a80858f8",
+ "admin-boards": "9dc46619bce5",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "b4f21f5d"
+   "f3940c49"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "f2c4217e83af",
+ "admin-emblem": "3927fc5610d4",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "a593c8ab"
+   "dbd31a40"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "238b42714209",
+ "admin-now": "938087dcd8ce",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "8b57c29e"
+   "64bc7d2a"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "2b54cbf2"
+   "c139a3bb"
   ],
   "term-panel": [
    "ライブログ",
-   "14da0086"
+   "364fb6c8"
   ]
  },
- "admin-system": "edf2d040f1fd",
+ "admin-system": "1a1365bb3cb7",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "233e129c"
+   "f46b1564"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "a89c1eb8"
+   "d5e02fd6"
   ]
  },
  "admin_marks": {},
- "heat": "57b9e43233e9",
+ "heat": "5db573a46961",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "c241ca6c"
+   "76cbbb61"
   ],
   "ranking": [
    "ランキング",
-   "3cd5a27c"
+   "913ec137"
   ]
  },
- "index": "366eb27693a8",
+ "index": "d84631bcb5b0",
  "index_marks": {
   "front": [
    "トップ",
-   "cfda35b7"
+   "155400a6"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "86bafa17"
+   "1de1fdd8"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -196,6 +196,6 @@
    "956498cf"
   ]
  },
- "updated": "12.08 03:43",
+ "updated": "12.08 03:50",
  "wishlist": "08687ce069d2"
 }

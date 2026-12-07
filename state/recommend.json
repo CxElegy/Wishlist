@@ -54,12 +54,12 @@
   "https://www.asiae.co.kr/cn/article/2026120121320695815": "https://cphoto.asiae.co.kr/listimglink/1/2026120121210230763_1796127662.png",
   "https://www.at-s.com/media/articles/anime/eikyushimei-onegaishimasu-tv-anime-announcement/": "https://www.bing.com/th?id=ONUT.btXCKg713oS2L43LKfV58Q&pid=News&w=700",
   "https://www.bgr.com/2333685/samsung-galaxy-hidden-camera-assistant-app-make-photos-natural/": "https://www.bgr.com/img/gallery/your-samsung-galaxy-phone-can-make-your-photos-look-more-natural-with-this-hidden-app/l-intro-1796229024.jpg",
-  "https://www.comingsoon.net/movies/news/2239284-moon-knight-avengers-doomsday-secret-wars-inclusion-likely": "https://www.bing.com/th?id=ONUT.eNFNXTRjOhPnxYvbCmGJlQ&pid=News&w=700",
   "https://www.crank-in.net/trend/gallery/item/195249/1": "https://www.crank-in.net/img/db/267122011171351_1200.jpg",
   "https://www.divephotoguide.com/underwater-photography-scuba-ocean-news/marelux-announces-new-flagship-apollo-iii-3-0-strobe": "https://www.divephotoguide.com/images/lightboximage/orig/1796169588.jpg",
   "https://www.gamemeca.com/view.php?gid=1784978": "https://www.bing.com/th?id=ONUT.WXuM10brOxqO9BUZowW0kw&pid=News&w=700",
   "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/": "https://www.bing.com/th?id=ONUT.9p80NTmIqMdXeoQuBtKdzA&pid=News&w=700",
   "https://www.hotspawn.com/dota2/news/how-to-beat-midway-of-madness-in-dota-2-best-tips-and-tricks": "https://www.hotspawn.com/wp-content/uploads/2026/12/midway-of-madness-tips-and-tricks.jpg",
+  "https://www.imdb.com/news/ni66144478/?ref_=nwc_art_perm": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/0520c56d-a075-4cfe-9a23-373d83399747.png?crop=0px%2C12px%2C1417px%2C793px&resize=1440%2C810",
   "https://www.imdb.com/title/tt8111088/mediaviewer/rm3678088705/?ref_=ttch_ph_1_2": null,
   "https://www.msn.com/en-au/news/other/makima-s-obsession-with-control-in-chainsaw-man/vi-AA2iVL8x": "https://www.bing.com/th?id=ONUT.r5ygUeLBzOnmzzj9iNIdwQ&pid=News&w=360",
   "https://www.msn.com/en-in/entertainment/tv/harry-potter-s1-final-trailer-makers-tease-first-glimpse-of-voldemort-with-janet-mcteer-more/ar-AA2j2pgk": "https://www.bing.com/th?id=ONUT.wAekzLhz4NqaFt_gCpEFJw&pid=News&w=700",
@@ -1306,6 +1306,27 @@
   },
   {
    "batch": 4,
+   "because": "漫威电影",
+   "date": "2026-12-07",
+   "hits": [],
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/0520c56d-a075-4cfe-9a23-373d83399747.png?crop=0px%2C12px%2C1417px%2C793px&resize=1440%2C810",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "IMDb",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "The Simpsons Movie Sequel Lands New Title And Release Date — Watch Avengers: Doomsday-Themed Teaser",
+   "url": "https://www.imdb.com/news/ni66144478/?ref_=nwc_art_perm",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 4,
    "because": "The Mandalorian",
    "date": "2026-12-07",
    "hits": [],
@@ -1364,27 +1385,6 @@
    ],
    "title": "Harrison Ford’s Hilarious Response to AVENGERS: DOOMSDAY Red Hulk Rumors Is Pure Harrison Ford",
    "url": "https://geektyrant.com/news/harrison-fords-hilarious-response-to-avengers-doomsday-red-hulk-rumors-is-pure-harrison-ford",
-   "words": [],
-   "work": "漫威电影"
-  },
-  {
-   "batch": 4,
-   "because": "漫威电影",
-   "date": "2026-12-07",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.eNFNXTRjOhPnxYvbCmGJlQ&pid=News&w=700",
-   "kind": "board",
-   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
-   "score": 6,
-   "source": "ComingSoon.net",
-   "taste": [
-    [
-     "作品:漫威电影",
-     2
-    ]
-   ],
-   "title": "Moon Knight’s Avengers: Doomsday & Secret Wars Inclusion Is Seeming Likely, Here’s Why",
-   "url": "https://www.comingsoon.net/movies/news/2239284-moon-knight-avengers-doomsday-secret-wars-inclusion-likely",
    "words": [],
    "work": "漫威电影"
   },
@@ -2032,11 +2032,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -2044,15 +2044,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "三星 Galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]
