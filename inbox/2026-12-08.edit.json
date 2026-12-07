@@ -54,6 +54,60 @@
   }
  ],
  "_covered": {
-  "漫威电影": 25
- }
+  "漫威电影": 25,
+  "哈利波特剧集": 19
+ },
+ "哈利波特剧集": [
+  {
+   "headline": "What time does HBO's Harry Potter come out? 3 a.m. ET on Christmas Day, with two episodes",
+   "highlight": "3 a.m. ET on Christmas Day",
+   "blurb": "HBO's Harry Potter series premieres December 25 at 3 a.m. ET with two episodes at once. 日本の配信プラットフォームはこの束では未確認。",
+   "weight": "lead",
+   "refs": [
+    19,
+    11
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.L1dL6dihfSI-5trI4lghmg&pid=News&w=700"
+  },
+  {
+   "headline": "'Harry Potter' S1 final trailer: Makers tease first glimpse of Voldemort, with Janet McTeer, more",
+   "highlight": "final trailer",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  },
+  {
+   "headline": "Inside HBO's Harry Potter Reboot: A Set Visit Report From Hogwarts",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    6,
+    15,
+    5
+   ]
+  },
+  {
+   "headline": "J.K. Rowling Praises HBO's Harry Potter Adaptation: 'Sets Are Closer to My Original Conception'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "HBO’s Harry Potter Is Officially Changing Dumbledore’s Storyline From Original Book",
+   "highlight": "Changing Dumbledore’s Storyline",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    2
+   ]
+  }
+ ]
 }

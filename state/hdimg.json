@@ -2060,6 +2060,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/07120845/hbo-harry-potter-changing-dumbledore-story.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://gagadget.com/media/cache/bb/2c/bb2c57f71ef8908e450c91037f05a799.webp": {
   "w": 1600,
   "h": 900,
@@ -2892,6 +2898,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2izeoF.img": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j2DXU.img": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -5970,6 +5982,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/janet-mcteer-as-minerva-mcgonagall-burning-a-letter-in-harry-potter-and-the-philosopher-s-stone.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6079,6 +6097,12 @@
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hp-ex.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -6694,6 +6718,57 @@
    0.6
   ]
  },
+ "https://www.bing.com/th?id=ONUT.L1dL6dihfSI-5trI4lghmg&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.493,
+  "local": "pics/cd432e71e5e98d99.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    8,
+    12,
+    21,
+    9,
+    23,
+    3,
+    3,
+    3,
+    1,
+    4,
+    4
+   ],
+   [
+    6,
+    10,
+    22,
+    29,
+    12,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  ],
+  "c": "#524a46",
+  "k": null,
+  "p": [
+   0.202,
+   0.019,
+   0.755,
+   0.527
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.MB9aLpPKWKnu8iYvhQJmLA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6982,12 +7057,6 @@
  "https://www.bing.com/th?id=ONUT.r5ygUeLBzOnmzzj9iNIdwQ&pid=News&w=360": {
   "w": 360,
   "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.wAekzLhz4NqaFt_gCpEFJw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
