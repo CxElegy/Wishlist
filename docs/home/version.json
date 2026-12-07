@@ -1,32 +1,32 @@
 {
- "admin": "d29c1d0fd002",
- "admin-ai": "633c21912afb",
+ "admin": "61292d6299e6",
+ "admin-ai": "6520982615fb",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "37ed8552"
+   "45d10635"
   ],
   "tokens": [
    "AI 編集のトークン",
    "d6798072"
   ]
  },
- "admin-boards": "7a042e3153d3",
+ "admin-boards": "5d57926e678b",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "e2dc749c"
+   "1bdf3a94"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "e225679f6c57",
+ "admin-emblem": "12a986715bca",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "f6cc3084"
+   "336433bd"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "f9a7fc996664",
+ "admin-now": "8a2ddbf52233",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "70e06e30"
+   "b07e8f38"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "c139a3bb"
+   "141e247d"
   ],
   "term-panel": [
    "ライブログ",
-   "dba411c6"
+   "2f3c566d"
   ]
  },
- "admin-system": "95c9626d9795",
+ "admin-system": "279faadf1b8c",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "cf6566b2"
+   "f37bd604"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "d457ef4e"
+   "ca3ada71"
   ]
  },
  "admin_marks": {},
- "heat": "631544df1a34",
+ "heat": "2cc57647894b",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "7e3d82c5"
+   "b7b3acb4"
   ],
   "ranking": [
    "ランキング",
-   "4c05391b"
+   "56dcf095"
   ]
  },
- "index": "348afdc0d775",
+ "index": "b5a2e37bf318",
  "index_marks": {
   "front": [
    "トップ",
-   "ec0fc454"
+   "9029f629"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "2dee92ff"
+   "6366c7e5"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -133,7 +133,7 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "1c6a60ef"
+   "62853402"
   ],
   "w-6676e624": [
    "三星手机",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "4c526395"
+   "4dec1d2d"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "693a428f"
+   "abc46933"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -185,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "88861e67"
+   "4760e97a"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "483241ec"
   ]
  },
- "updated": "12.08 06:19",
- "wishlist": "eb058a74237c"
+ "updated": "12.08 06:33",
+ "wishlist": "0ed6d000ca81"
 }
