@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "ae77c0b862b7",
+ "edit_sig": "529fbebcdc58",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -677,17 +677,21 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "ILLIT「インスパイア公演」は、1万席超の会場で3000席しか売れていないと報じられた。",
      "date": "2026-12-07",
-     "n": 1,
+     "headline": "ILLIT「インスパイア公演」、3000席しか売れず…キャパ1万強会場",
+     "highlight": "3000席しか売れず",
+     "image": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
+     "image_via": "作品封面",
      "source": "デバク",
-     "title": "ILLIT「インスパイア公演」、3000席しか売れず…キャパ1万強会場",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tVkhSTVZuNnMwa0NkYURIcWdNZWZXczgyd0ZWbEs0TGVXQ3dMbWFKU3dObzlLZ3NsVTl5cDBFdjBMd2kzUUxHNE81NUpZNEhDWHBTVlR5UmdHOWt4MzhpN0pNVUQ?oc=5"
+     "source_icon": "https://daebak.tokyo/wp-content/uploads/2017/05/cropped-74be16979710d4c4e7c6647856088456-2-192x192.png",
+     "url": "https://daebak.tokyo/2026/12/07/illit-inspire-arena-2/",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
