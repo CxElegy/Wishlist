@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-06T23:18:06+00:00",
+ "checked": "2026-12-07T00:18:10+00:00",
  "fired": {
   "at": "2026-12-06T22:06:10+00:00",
   "results": {
@@ -140,11 +140,17 @@
    "need": true,
    "prog": 156,
    "prog_day": "2026-12-07",
-   "ripe": [],
-   "sig": "deabae27d01a",
+   "ripe": [
+    "FROM",
+    "MMORPG 新作",
+    "The Mandalorian",
+    "Vaundy",
+    "gelato pique"
+   ],
+   "sig": "a0d8d04b8501",
    "token_cap": 1000000,
    "tokens_today": 245251,
-   "why": "整理待ちの記事 111 件（19 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 111 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
