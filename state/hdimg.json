@@ -1051,6 +1051,12 @@
   ],
   "p": null
  },
+ "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg": {
+  "w": 900,
+  "h": 600,
+  "target": 720,
+  "v": 3
+ },
  "https://aeradot.ismcdn.jp/mwimgs/7/5/1200xm/img_75cfac5a20a684410b5e6125d6cf8ab564283.jpg": {
   "w": 440,
   "h": 450,
@@ -1160,12 +1166,6 @@
   "w": 1200,
   "h": 628,
   "target": 720,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/156966/6b1654222451c.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
   "v": 3
  },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
@@ -2454,12 +2454,6 @@
   "target": 720,
   "v": 3
  },
- "https://helios-i.mashable.com/imagery/articles/02r5eEipZUbmNmg78m6l82g/hero-image.fill.size_1200x675.v1623388569.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://hermes.media.transform.aol.com/73cd53a27e9ebe1d20fa0ff0bc8d43345ff45f88/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/9817f76c-5148-3f95-b9df-1dd08a9a9acc/1456832c-3d88-495c-92e3-c9ab41148e97.webp": {
   "w": 1200,
   "h": 675,
@@ -3461,6 +3455,12 @@
    0.298,
    0.836
   ]
+ },
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2iXdkj.img": {
+  "w": 690,
+  "h": 1227,
+  "target": 1280,
+  "v": 3
  },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
@@ -5610,6 +5610,12 @@
   "v": 3,
   "blur": 0.388
  },
+ "https://p2.bahamut.com.tw/B/2KU/07/35fa65b7d5b48727fcf9979fbc2082z5.JPG": {
+  "w": 1199,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/34/505baa8b0c3c091ca91d98532821boq5.JPG": {
   "w": 1200,
   "h": 1200,
@@ -6969,12 +6975,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matt-murdock-wears-his-bright-red-costume-in-daredevil-art.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/professor-dumbledore-checking-something-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7092,12 +7092,6 @@
   "target": 1280,
   "v": 3
  },
- "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2020/12/24110007/4fb39ec0cd220d08b7e746ae80fcc885.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/11/28130615/344abd0b2e6359cef023a330754f9c2f.jpg": {
   "w": 1200,
   "h": 630,
@@ -7122,13 +7116,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E7%8E%8B%E6%9E%97%E5%A4%8F%E8%83%8C%E4%B8%AD%E8%B0%B7%E9%96%93&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%E6%9E%95%E3%82%AB%E3%83%90%E3%83%BC&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.465,
-  "local": "pics/4b1be5345b3e8871.webp",
+  "blur": 0.527,
+  "local": "pics/39bfa69136f3ecd1.webp",
   "out": [
    1280,
    740
@@ -7136,47 +7130,42 @@
   "why": "看不清",
   "m": [
    [
+    7,
+    28,
+    27,
+    10,
+    7,
+    2,
+    5,
     4,
+    3,
+    1,
     2,
-    13,
-    12,
-    13,
-    12,
-    7,
-    8,
-    15,
-    7,
-    2,
-    2
+    3
    ],
    [
-    14,
-    8,
-    10,
-    8,
-    10,
-    10,
+    4,
     7,
     4,
-    4,
     6,
-    8,
-    10
+    3,
+    13,
+    18,
+    14,
+    15,
+    9,
+    5,
+    3
    ]
   ],
-  "c": "#c3a194",
+  "c": "#71757e",
   "k": [
-   0.04,
-   0.809,
-   0.109,
-   0.965
+   0.101,
+   0.134,
+   0.854,
+   0.919
   ],
-  "p": [
-   0.0,
-   0.0,
-   0.893,
-   1.0
-  ]
+  "p": null
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7493,12 +7482,6 @@
    0.874
   ]
  },
- "https://www.bing.com/th?id=ONUT.98WOjSzi9qtEunUsA6gfNw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.98orNtuQQVhmPLYNJKDpBA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7549,6 +7532,12 @@
    0.689,
    0.558
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.9eqNIVpcidOgxH7953hMYQ&pid=News&w=700": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.EmzUNxcp4yGN2AZhKNH_Aw&pid=News&w=700": {
   "w": 700,
@@ -7802,7 +7791,19 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.WUvZotpviVTzZBMZeAgAEQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.WXuM10brOxqO9BUZowW0kw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.XGiZPvpEtSihNs8I5YJ5jw&pid=News&w=700": {
   "w": 700,
   "h": 466,
   "target": 720,
@@ -7929,6 +7930,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.cGNDsk1RuMlNLyJcaTvANA&pid=News&w=700": {
+  "w": 700,
+  "h": 465,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.fJd2o_0i8X7DlHomkJSpKA&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7947,6 +7954,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.272
+ },
+ "https://www.bing.com/th?id=ONUT.jVfhH0RuMU3SLcmXhKy3-Q&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.mwPrmLU6KKTlEFhPvsci7g&pid=News&w=1200": {
   "w": 700,
@@ -8060,12 +8073,6 @@
  "https://www.bing.com/th?id=ONUT.r5ygUeLBzOnmzzj9iNIdwQ&pid=News&w=360": {
   "w": 360,
   "h": 640,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.uAhtauFFnA0lAdUJdEfZHA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8974,68 +8981,12 @@
   "target": 1280,
   "v": 3
  },
- "https://wx1.sinaimg.cn/orj480/006ldIwVly1ijpe04omw8j30k00zkdhv.jpg": {
+ "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijrd6d87s3j30k00zkq5a.jpg": {
   "w": 720,
   "h": 1280,
   "target": 720,
   "v": 3,
-  "local": "pics/cb6ef75a540b250d.webp",
-  "out": [
-   720,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    8,
-    8,
-    9,
-    10,
-    10,
-    11,
-    9,
-    8,
-    7,
-    8,
-    6
-   ],
-   [
-    0,
-    1,
-    27,
-    5,
-    6,
-    11,
-    9,
-    10,
-    22,
-    6,
-    2,
-    1
-   ]
-  ],
-  "c": "#a3c0bf",
-  "k": [
-   0.04,
-   0.173,
-   0.967,
-   0.756
-  ],
-  "p": [
-   0.056,
-   0.421,
-   0.959,
-   0.551
-  ]
- },
- "https://wx2.sinaimg.cn/orj480/005F5tkigy1ijq3d2uygzj30k00zkmz0.jpg": {
-  "w": 720,
-  "h": 1280,
-  "target": 720,
-  "v": 3,
-  "local": "pics/cadca34bafcd2253.webp",
+  "local": "pics/e60fbfe98f8a698c.webp",
   "out": [
    720,
    1280
@@ -9045,45 +8996,45 @@
   "m": [
    [
     2,
-    2,
-    2,
-    19,
-    19,
-    6,
-    6,
-    13,
-    22,
-    5,
-    2,
-    2
-   ],
-   [
-    1,
-    10,
-    5,
-    5,
-    49,
-    5,
-    6,
     4,
-    7,
+    4,
+    4,
     5,
+    5,
+    16,
+    27,
+    22,
+    4,
+    3,
+    3
+   ],
+   [
+    1,
+    7,
+    11,
+    3,
+    11,
+    11,
+    22,
+    24,
+    6,
+    1,
     2,
     1
    ]
   ],
-  "c": "#8c8ba5",
+  "c": "#ada3a6",
   "k": [
-   0.278,
-   0.111,
-   0.722,
-   0.786
+   0.128,
+   0.034,
+   0.869,
+   0.893
   ],
   "p": [
-   0.225,
-   0.3,
-   0.815,
-   0.49
+   0.0,
+   0.376,
+   0.924,
+   0.484
   ]
  },
  "https://wx4.sinaimg.cn/orj480/008eBViFly1iji6ka82xkj30k00zk0ug.jpg": {
