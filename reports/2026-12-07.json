@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "edit_sig": "e43aef1da426",
+ "edit_sig": "ac4920a77d15",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -145,17 +145,20 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 1,
+     "headline": "Indie MMO Spotlight: Sing A Song!",
+     "highlight": "",
+     "image": null,
      "source": "MMORPG.com",
-     "title": "Indie MMO Spotlight: Sing A Song!",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZUFJRzBJRzYxWlBOSUhXMzVMOUFtOFhROVNqVG9NQUdhVGhLX3h6eG40clc3VzFZV1k5c2VuUDA1cTRiSFRlanBLYk9CZXIzZFRGQ0tLekVPczN6Q2swNEEyN0N3OW1JNWoyWWh5eHpoWGZ0Yzc4emlDdU1YS2pGdC05NUNNdFNITUE?oc=5"
+     "source_icon": null,
+     "url": "https://www.mmorpg.com/columns/indie-mmo-spotlight-sing-a-song-2000139430?amp=true",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -478,7 +481,7 @@
      "date": "2026-12-04",
      "headline": "猫の認知機能不全症候群とは？11歳から増える初期症状から食事・サプリ・環境づくりのコツまで徹底解説",
      "highlight": "11歳から増える初期症状",
-     "image": "https://tse1.mm.bing.net/th?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E9%9B%A8%E9%9B%B2%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC%E9%9B%A8%E9%9B%B2%E3%81%AE%E5%8B%95%E3%81%8D&w=474&h=274&c=7",
+     "image": "https://tse1.mm.bing.net/th?q=%E4%B8%8A%E5%8E%9F%E5%A4%9A%E9%A6%99%E5%AD%90%E7%BE%8E%E5%AE%B9%E5%AE%B6%E8%BB%A2%E8%BA%AB%E6%88%90%E5%8A%9F&w=474&h=274&c=7",
      "image_via": "正文图（5 枚から）",
      "url": "https://fustany.com/health/nekoninchishou-67413/",
      "weight": "lead"
@@ -591,16 +594,6 @@
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-05",
-     "headline": "画像9 / 15＞ジェラート ピケ カフェからPEANUTSコラボ10周年にちなんだアニバーサリーメニューが登場",
-     "highlight": "",
-     "image": "https://news.walkerplus.com/article/1454947/19073017_615.jpg",
-     "image_via": "og:image",
-     "url": "https://www.walkerplus.com/article/1454947/image19073022.html",
-     "weight": "hero"
-    },
-    {
      "blurb": "ジェラピケカフェで冬限定フェアを開催中。焼きりんごのクレープやモカソフトなど注目スイーツ 3 選。",
      "date": "2026-12-06",
      "headline": "【ジェラピケカフェ】冬限定フェア開催中! 焼きりんごのクレープやモカソフトなど注目スイーツ3選",
@@ -618,6 +611,16 @@
      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iY6cm.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/ja-jp/lifestyle/other/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%81%AB%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%94%E3%82%B1-%E7%B5%B6%E5%AF%BE%E3%81%AB%E5%96%9C%E3%81%B0%E3%82%8C%E3%82%8B%E4%BA%BA%E6%B0%97%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E7%89%B9%E9%9B%86/ar-AA2iXOPX",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "ジェラート ピケ カフェからPEANUTSコラボ10周年にちなんだアニバーサリーメニューが登場",
+     "highlight": "PEANUTSコラボ10周年",
+     "image": "https://news.walkerplus.com/article/1454947/19073017_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1454947/image19073022.html",
      "weight": "normal"
     }
    ],
@@ -701,22 +704,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-06",
-     "n": 4,
-     "source": "selecta bisso",
-     "title": "WIND AND SEA x The Mandalorian and Grogu, eight pieces from the Mandalorian helmet to the Grogu blanket",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRm5ETS13V0FGSnY4M083X3h4WGFCc2hCRWV6X0E5MnVRWENJWldhOE1OLXdpaVF1MnFvYjF5NVA1Zktlb1IxWFl6eEFtbDJqWW5SbWt2eFFfYkV5X3ZaemZaTlF2X2t6U3N1cjhEanJ5dEpBS0d6a2VkQUhzUEZiUElrc2tiUEg4N1oyaTRVcE5CWXF5Skx1OTNrQlVSSGVBcjI1eUZLb1c0Z190ZjJJTjBaQzcyUG85UmxuVThnbU1HYnJQalV5YkRkcWNDbkE?oc=5"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 5,
-     "source": "Red Five on MSN",
-     "title": "Moff Gideon armor rumors and Bo-Katan mythosaur in The Mandalorian",
-     "url": "https://www.msn.com/en-us/entertainment/tv/moff-gideon-armor-rumors-and-bo-katan-mythosaur-in-the-mandalorian/vi-AA2iYGAZ"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -748,6 +735,26 @@
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/en-us/entertainment/general/mandalore-the-ultimate-unites-clans-in-the-mandalorian-crusade/vi-AA2iYbrW",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "WIND AND SEA x The Mandalorian and Grogu, eight pieces from the Mandalorian helmet to the Grogu blanket",
+     "highlight": "",
+     "image": "https://selectabisso.com/wp-content/uploads/2026/12/B501FEE9-78C6-4FE1-92CF-E09B0E818D89-450x600.jpg",
+     "image_via": "正文图",
+     "url": "https://selectabisso.com/en/Wind-and-Sea-x-The-Mandalorian-and-Grogu%3A-Eight-pieces-from-the-Mandalorian-helmet-to-the-Grogu-blanket/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "Moff Gideon armor rumors and Bo-Katan mythosaur in The Mandalorian",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYQVh.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/entertainment/tv/moff-gideon-armor-rumors-and-bo-katan-mythosaur-in-the-mandalorian/vi-AA2iYGAZ",
+     "weight": "normal"
     }
    ],
    "subtitle": "ザ・マンダロリアン",
@@ -766,24 +773,29 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "映画「ママせか」の予告動画で、Vaundyの「しわあわせ」がフル尺で使われている。",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "Vaundy「しわあわせ」フル尺で使用した映画「ママせか」予告動画公開 (音楽ナタリー)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZlpzaW1meHhLb0dPQTZuRVdITDRxMEc1cmxVcC1lcHJobFlpeW9yV0Y3cGJEU1RxdE5yZXVJaUhSZFl5MzYwcl9EWUdmdjQ2bTB2eU9CejJBTlhWaTAwb3U3UU1WMFBpeTZES213eVZ3S3JRNWtDY2ZablJhNm1YSUo5VGthQzVNcGUtejJ3?oc=5"
+     "headline": "Vaundy「しわあわせ」フル尺で使用した映画「ママせか」予告動画公開",
+     "highlight": "予告動画公開",
+     "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ42yLOnE8dljveMFbkmTFNUwwuRYf4Numh-p59DElCRh5wY3rOVgfJOm3Uxz8czqStD7o9G1TZN7WEfAc3e5r5qnkT-UeN4f_K2EIK7O3aUa8Y6ELaD36NqXmDK3qyXTWqQ==",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/df78c90e4ce58a6daa1b493e0dec0234b7827b6c/images/000",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "ドリームニュース",
-     "title": "楽譜出版社フェアリーよりオンデマンド楽譜『雲を抜け風下へ私だけ／ヨルシカ』『咲き誇れ／YOASOBI』『しわあわせ／Vaundy』（バンドスコア）が発売",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kY3FqYkpTa1llWlRJTTVnNGk2YVNJX1Q3TXlkaHhJYjFoMGJZWnVHcWNwOWlHX3o5cERJYzNOWDhuTEpPWEtMYzJ5WEl0NUJlSTJ3?oc=5"
+     "headline": "『しわあわせ／Vaundy』（バンドスコア）がオンデマンド楽譜で発売",
+     "highlight": "バンドスコア",
+     "image": "https://www.dreamnews.jp/press/0000370974/images/bodyimage1",
+     "image_via": "og:image",
+     "url": "https://www.dreamnews.jp/press/0000370974",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -898,10 +910,9 @@
      "date": "2026-11-30",
      "headline": "ゼンゼロガチャ予定・最新リーク｜プロキシカレンダー",
      "highlight": "最新リーク",
-     "image": null,
-     "source": "GamsGo",
-     "source_icon": null,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tTWM5UzVEMGZWUHkzWTF4MDVuTWE5WmRQMDJNaGxpQ3djYmtFZFNaYUpRRW42cWJJeVppRUJNNVM3bDVNd0NRbkJtZDdJanRLa0g0QnM0ZV9aVDBRMlZJLQ?oc=5",
+     "image": "https://media.gamsgo.com/blog/8c867a6b-2bcb-4f1c-a0a1-ff5e1d76c55a.webp",
+     "image_via": "og:image",
+     "url": "https://www.gamsgo.com/ja/blog/zzz-upcoming-banners",
      "weight": "normal"
     }
    ],
@@ -1047,17 +1058,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Decider rounds up what is known about the release timing and where to watch season 5 of From.",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "Decider on MSN",
-     "title": "When is season 5 of ‘From’ coming out? Where to watch, Netflix/MGM+ info",
-     "url": "https://www.msn.com/en-us/entertainment/tv/when-is-season-5-of-from-coming-out-where-to-watch-netflix-mgm-info/ar-AA2iYfvm"
+     "headline": "When is season 5 of 'From' coming out? Where to watch, Netflix/MGM+ info",
+     "highlight": "season 5",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iYk1c.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/entertainment/tv/when-is-season-5-of-from-coming-out-where-to-watch-netflix-mgm-info/ar-AA2iYfvm",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
