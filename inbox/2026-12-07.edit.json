@@ -85,7 +85,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    22,
+    23
    ]
   },
   {
@@ -181,17 +183,23 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    20
    ]
   },
   {
-   "headline": "米哈游通报：因编造涉《绝区零》的谣言，三人落网",
-   "highlight": "三人落网",
+   "headline": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」予告番組を12月11日20：30から配信。「ゼンレスゾーンゼロ」コラボのコンテンツを紹介",
+   "highlight": "12月11日20：30",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
-   ]
+    18
+   ],
+   "event": {
+    "date": "2026-12-11",
+    "label": "予告番組",
+    "time": "20:30"
+   }
   },
   {
    "headline": "『ゼンゼロ』より「エレン・ジョー」がストリート衣装で1/8フィギュア化",
@@ -309,15 +317,15 @@
  ],
  "_covered": {
   "GTA 6": 102,
-  "周杰伦": 20,
+  "周杰伦": 23,
   "漫威电影": 107,
-  "绝区零": 17,
+  "绝区零": 20,
   "ILLIT": 29,
   "dota2": 18,
   "三星手机": 65,
   "The Mandalorian": 10,
   "哈利波特剧集": 36,
-  "A2O LITE": 5,
+  "A2O LITE": 8,
   "gelato pique": 3,
   "チェーンソーマン": 13,
   "Astrae Oratio": 39,
@@ -327,7 +335,7 @@
   "BLEACH Mirrors High": 1,
   "Vaundy": 2,
   "FROM": 1,
-  "MMORPG 新作": 11
+  "MMORPG 新作": 14
  },
  "dota2": [
   {
@@ -634,6 +642,15 @@
     1
    ],
    "image": "https://isplus.com/data/isp/image/2026/12/04/isp20261204000074.800x.0.jpg"
+  },
+  {
+   "headline": "IVE、Hearts2Hearts、KiiiKiii、ALPHA DRIVE ONE、A2O LITEら出演！大型K-POP授賞式｢第41回 ゴールデンディスクアワード｣ABEMAでハノイから無料生中継決定",
+   "highlight": "ABEMAでハノイから無料生中継",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "gelato pique": [
