@@ -3999,6 +3999,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://media.trilltrill.jp/articles/5234038/featured-image.d234812061ac740a2fe0899c3934488c?w=1200": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://media.trilltrill.jp/articles/5235699/description-image.671f3965e352072dd011377ac23bfa13": {
   "w": 615,
   "h": 626,
@@ -4041,6 +4047,13 @@
   "h": 800,
   "target": 1280,
   "v": 3
+ },
+ "https://n.sinaimg.cn/games/crawl/45/w550h295/20261207/133f-97fbe6893a48763ab2261e69d43613c0.png": {
+  "w": 550,
+  "h": 295,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.291
  },
  "https://netaful.jp/wp-content/uploads/2026/12/51cSgpPQAPL._SL500_.jpg": {
   "w": 368,
@@ -7126,13 +7139,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E7%9F%A2%E6%B2%A2%E6%B0%B8%E5%90%89%20BORDER%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%E3%83%9C%E3%83%BC%E3%83%80%E3%83%AC%E3%82%B9&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=A.B.C-Z%20%E5%A1%9A%E7%94%B0%E5%83%9A%E4%B8%80%E6%B4%BB%E5%8B%95%E4%BC%91%E6%AD%A2%E7%99%BA%E8%A1%A8&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.592,
-  "local": "pics/c96d15d0a29eaaa7.webp",
+  "blur": 0.547,
+  "local": "pics/f6d9537854b59ea0.webp",
   "out": [
    1280,
    740
@@ -7140,41 +7153,36 @@
   "why": "看不清",
   "m": [
    [
-    3,
+    0,
+    0,
     4,
-    23,
-    6,
-    15,
-    16,
-    8,
-    5,
-    6,
-    6,
-    5,
-    4
+    9,
+    25,
+    14,
+    18,
+    19,
+    4,
+    4,
+    3,
+    0
    ],
    [
-    4,
-    6,
-    5,
-    5,
-    6,
-    7,
     7,
     6,
+    6,
+    7,
+    14,
+    10,
     8,
-    18,
-    18,
-    11
+    11,
+    9,
+    7,
+    7,
+    7
    ]
   ],
-  "c": "#4e230e",
-  "k": [
-   0.218,
-   0.793,
-   0.782,
-   0.956
-  ],
+  "c": "#74768b",
+  "k": null,
   "p": null
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {

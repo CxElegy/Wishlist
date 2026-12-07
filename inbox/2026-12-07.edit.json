@@ -70,7 +70,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    16
    ]
   },
   {
@@ -80,6 +81,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "周杰伦爸我回来了曾被退稿，收进范特西自己唱",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
@@ -206,7 +216,8 @@
    "refs": [
     2,
     13,
-    14
+    14,
+    23
    ]
   },
   {
@@ -224,7 +235,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    22
    ]
   },
   {
@@ -253,11 +265,11 @@
  ],
  "_covered": {
   "GTA 6": 74,
-  "周杰伦": 14,
+  "周杰伦": 17,
   "漫威电影": 79,
   "绝区零": 14,
-  "ILLIT": 20,
-  "dota2": 15,
+  "ILLIT": 23,
+  "dota2": 18,
   "三星手机": 34,
   "The Mandalorian": 7,
   "哈利波特剧集": 25,
@@ -271,7 +283,7 @@
   "BLEACH Mirrors High": 1,
   "Vaundy": 2,
   "FROM": 1,
-  "MMORPG 新作": 4
+  "MMORPG 新作": 7
  },
  "dota2": [
   {
@@ -314,6 +326,15 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "DOTA2在线人数峰值突破100万",
+   "highlight": "突破100万",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
    ]
   }
  ],
@@ -843,6 +864,24 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "【リネM】今後日本はアプデペースを上げる。「リネージュM」日本開発チーム長インタビュー",
+   "highlight": "アプデペースを上げる",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "獨立開發奇幻MMORPG《露莫莉亞Lumoria》iOS 公測開跑",
+   "highlight": "iOS 公測開跑",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ]
