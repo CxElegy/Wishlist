@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-07T00:40:31+00:00",
+ "changed": true,
+ "checked": "2026-12-07T01:31:54+00:00",
  "fired": {
   "at": "2026-12-07T00:23:21+00:00",
   "results": {
@@ -115,13 +115,11 @@
     "sig": "a0d8d04b8501"
    },
    "items": [
-    "FROM",
+    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "Vaundy",
     "dota2",
-    "gelato pique",
     "lib:F1",
     "lib:SPY×FAMILY",
     "lib:iPhone",
@@ -132,25 +130,30 @@
     "lib:鬼滅の刃",
     "チェーンソーマン",
     "三星手机",
+    "周杰伦",
     "哈利波特剧集",
-    "滑雪"
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
-   "last_batch": "2026-12-06T23:14:08+00:00",
+   "last_batch": "2026-12-07T00:36:07+00:00",
    "last_error": {},
    "need": true,
-   "prog": 156,
+   "prog": 163,
    "prog_day": "2026-12-07",
    "ripe": [
-    "FROM",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique"
+    "GTA 6",
+    "ILLIT",
+    "三星手机",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "a0d8d04b8501",
+   "sig": "e6c56a05f377",
    "token_cap": 1000000,
-   "tokens_today": 245251,
-   "why": "整理待ちの記事 111 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 292774,
+   "why": "整理待ちの記事 144 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -435,12 +438,12 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 17,
-   "cr": 6611583,
-   "cw": 219124,
-   "in": 188,
-   "out": 25939,
-   "runs": 4
+   "batches": 18,
+   "cr": 7387572,
+   "cw": 263258,
+   "in": 211,
+   "out": 29305,
+   "runs": 5
   }
  }
 }
