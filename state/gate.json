@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-07T16:05:08+00:00",
+ "checked": "2026-12-07T16:17:58+00:00",
  "fired": {
   "at": "2026-12-07T15:41:45+00:00",
   "results": {
@@ -115,22 +115,22 @@
     "sig": "c039cde0d70a"
    },
    "items": [
-    "lib:ポケモンGO",
-    "lib:宇宙・ロケット",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:生成AI",
-    "lib:羽生善治",
-    "lib:藤井風"
+    "lib:Mrs. GREEN APPLE",
+    "lib:SPY×FAMILY",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃"
    ],
-   "last_batch": "2026-12-07T14:44:52+00:00",
+   "last_batch": "2026-12-07T15:50:57+00:00",
    "last_error": {},
    "need": true,
-   "prog": 8,
+   "prog": 13,
    "prog_day": "2026-12-08",
    "ripe": [],
-   "sig": "c07c7eb0f8db",
+   "sig": "446d4325f05c",
    "token_cap": 1000000,
    "tokens_today": 0,
    "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
@@ -418,12 +418,12 @@
    "runs": 17
   },
   "2026-12-07": {
-   "batches": 40,
-   "cr": 16471685,
-   "cw": 678148,
-   "in": 461,
-   "out": 66170,
-   "runs": 13
+   "batches": 41,
+   "cr": 16766902,
+   "cw": 724374,
+   "in": 471,
+   "out": 68065,
+   "runs": 14
   }
  }
 }
