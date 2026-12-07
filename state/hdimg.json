@@ -1168,6 +1168,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/156966/6b1654222451c.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -3456,12 +3462,6 @@
    0.836
   ]
  },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2iXdkj.img": {
-  "w": 690,
-  "h": 1227,
-  "target": 1280,
-  "v": 3
- },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
   "h": 405,
@@ -5610,12 +5610,6 @@
   "v": 3,
   "blur": 0.388
  },
- "https://p2.bahamut.com.tw/B/2KU/07/35fa65b7d5b48727fcf9979fbc2082z5.JPG": {
-  "w": 1199,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://p2.bahamut.com.tw/B/2KU/34/505baa8b0c3c091ca91d98532821boq5.JPG": {
   "w": 1200,
   "h": 1200,
@@ -6975,6 +6969,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/matt-murdock-wears-his-bright-red-costume-in-daredevil-art.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/professor-dumbledore-checking-something-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7116,13 +7116,13 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%E6%9E%95%E3%82%AB%E3%83%90%E3%83%BC&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E4%B8%AD%E5%85%83%E6%97%A5%E8%8A%BD%E9%A6%99%E7%AC%AC1%E5%AD%90%E5%A6%8A%E5%A8%A0%E5%85%83%E4%B9%83%E6%9C%A8%E5%9D%8246%20%E7%B5%90%E5%A9%9A&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.527,
-  "local": "pics/39bfa69136f3ecd1.webp",
+  "blur": 0.5,
+  "local": "pics/0bedc3b3eae9463c.webp",
   "out": [
    1280,
    740
@@ -7130,42 +7130,47 @@
   "why": "看不清",
   "m": [
    [
-    7,
-    28,
+    1,
+    4,
     27,
-    10,
-    7,
-    2,
+    27,
+    8,
+    8,
     5,
     4,
-    3,
     1,
-    2,
-    3
+    4,
+    8,
+    2
    ],
    [
     4,
-    7,
-    4,
-    6,
-    3,
-    13,
-    18,
-    14,
-    15,
-    9,
     5,
-    3
+    8,
+    6,
+    5,
+    4,
+    5,
+    8,
+    15,
+    17,
+    14,
+    9
    ]
   ],
-  "c": "#71757e",
+  "c": "#9c8276",
   "k": [
-   0.101,
-   0.134,
-   0.854,
-   0.919
+   0.017,
+   0.192,
+   0.99,
+   0.988
   ],
-  "p": null
+  "p": [
+   0.0,
+   0.0,
+   0.84,
+   1.0
+  ]
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
