@@ -1316,6 +1316,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://biz.chosun.com/resizer/v2/FQLNHIKYJZBFZEWW656EQFNO7M.png?auth=b08cd2923b71667f08c022da89c886e696472e80f40a6e254fd2fb34b008bb78&width=1200&height=630&smart=true": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://biz.chosun.com/resizer/v2/GBSWGNBSMQ4DCYJTGM4TGNBRMY.jpg?auth=7007120432daebb56b3bf9086e359cf5d93c29bc116ef775346bbbd1485226a9&width=572&height=300&smart=true": {
   "w": 572,
   "h": 300,
@@ -2596,6 +2602,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://i0.wp.com/gazyekichi96.com/wp-content/uploads/2026/08/Exclusive-Samsung-Galaxy-S27-AH-999-scaled-1.png?fit=1920%2C1080&ssl=1": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/05de0e258d5302e1193cd2863d9d6e64.webp?fit=1200%2C800&ssl=1": {
   "w": 1200,
   "h": 800,
@@ -3130,12 +3142,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iAXKr.img": {
-  "w": 2000,
-  "h": 1200,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iAavP.img": {
   "w": 1200,
   "h": 630,
@@ -3415,56 +3421,11 @@
    0.836
   ]
  },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2j0xrh.img": {
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2iZNTP.img": {
   "w": 640,
-  "h": 429,
+  "h": 1078,
   "target": 1280,
-  "v": 3,
-  "blur": 0.678,
-  "local": "pics/4720ad2c4d96b0e2.webp",
-  "out": [
-   1280,
-   858
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    7,
-    8,
-    9,
-    8,
-    8,
-    12,
-    11,
-    10,
-    9,
-    6,
-    6
-   ],
-   [
-    5,
-    4,
-    8,
-    11,
-    15,
-    13,
-    8,
-    9,
-    8,
-    7,
-    7,
-    6
-   ]
-  ],
-  "c": "#484036",
-  "k": null,
-  "p": [
-   0.784,
-   0.431,
-   0.954,
-   0.739
-  ]
+  "v": 3
  },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
@@ -7194,12 +7155,56 @@
   "target": 720,
   "v": 3
  },
- "https://tse1.mm.bing.net/th?q=GACKT%20%E4%BB%AE%E6%83%B3%E9%80%9A%E8%B2%A8%20SPINDLE%20%E6%9A%B4%E8%90%BD&w=474&h=274&c=7": {
+ "https://tse1.mm.bing.net/th?q=%E3%83%9E%E3%83%9E%E3%83%81%E3%83%A3%E3%83%AA%E5%A5%B3%E5%AD%90%E7%AB%B6%E8%BC%AA%E9%89%84%E4%BA%BA%E9%AB%98%E6%9D%BE%E7%BE%8E%E4%BB%A3%E5%AD%90&w=474&h=274&c=7": {
   "w": 474,
   "h": 274,
   "target": 1280,
   "v": 3,
-  "blur": 0.413
+  "blur": 0.56,
+  "local": "pics/bb0c3ee70fccc39b.webp",
+  "out": [
+   1280,
+   740
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    5,
+    5,
+    38,
+    22,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    2
+   ],
+   [
+    17,
+    22,
+    16,
+    2,
+    3,
+    5,
+    6,
+    4,
+    6,
+    7,
+    6,
+    6
+   ]
+  ],
+  "c": "#bebab8",
+  "k": null,
+  "p": [
+   0.212,
+   0.0,
+   0.416,
+   0.45
+  ]
  },
  "https://tu.duoduocdn.com/uploads/news/day_261206/202612062341568433.jpg": {
   "w": 690,
@@ -7248,6 +7253,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/07/1796635255757_s27-17966335162181187561407-602-0-1649-2000-crop-17966335280671267002269.jpeg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://woman-asset.tvbs.com.tw/images/2026/11/20261127171826-oMS3pweq.webp": {
@@ -7445,6 +7456,12 @@
   "w": 1600,
   "h": 899,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.6ZwfG3U1TYFPmHq3OwBrKg&pid=News&w=1200": {
@@ -8085,57 +8102,6 @@
   "h": 640,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.sz_69joP77gXDnmEwf-ohw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.584,
-  "local": "pics/a3784a09f310de5a.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    4,
-    3,
-    6,
-    15,
-    17,
-    14,
-    8,
-    8,
-    8,
-    8,
-    5
-   ],
-   [
-    5,
-    16,
-    27,
-    26,
-    12,
-    2,
-    1,
-    1,
-    1,
-    1,
-    4,
-    4
-   ]
-  ],
-  "c": "#8b83ce",
-  "k": [
-   0.332,
-   0.106,
-   0.632,
-   0.372
-  ],
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.wVLSKtCbow8pj59yEvb88A&pid=News&w=300": {
   "w": 300,
