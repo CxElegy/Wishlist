@@ -74,17 +74,17 @@
  "_covered": {
   "漫威电影": 105,
   "哈利波特剧集": 37,
-  "GTA 6": 46,
-  "三星手机": 24,
+  "GTA 6": 57,
+  "三星手机": 33,
   "周杰伦": 7,
   "dota2": 13,
-  "Astrae Oratio": 5,
+  "Astrae Oratio": 10,
   "MMORPG 新作": 5,
   "The Mandalorian": 3,
   "チェーンソーマン": 3,
-  "滑雪": 3,
-  "Vaundy": 2,
-  "ILLIT": 9,
+  "滑雪": 6,
+  "Vaundy": 5,
+  "ILLIT": 14,
   "绝区零": 6,
   "あつ森": 1,
   "猫用品": 3,
@@ -175,7 +175,8 @@
    "weight": "normal",
    "refs": [
     12,
-    20
+    20,
+    48
    ]
   },
   {
@@ -227,7 +228,9 @@
     14,
     20,
     22,
-    23
+    23,
+    32,
+    33
    ],
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628"
   },
@@ -259,6 +262,16 @@
    "weight": "normal",
    "refs": [
     21
+   ]
+  },
+  {
+   "headline": "サムスン Galaxy S27 Pro 日本ではSnapdragonチップが搭載される予定",
+   "highlight": "Snapdragon",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    27,
+    26
    ]
   }
  ],
@@ -354,13 +367,17 @@
    ]
   },
   {
-   "headline": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
-   "highlight": "1만8천명",
+   "headline": "韓国AGF2026の「アストラエ・オラティオ」ブースには3日間で約1万8,000人が来場",
+   "highlight": "約1万8,000人",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    6,
     3,
-    4
+    4,
+    10,
+    7,
+    9
    ]
   },
   {
@@ -443,6 +460,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "「日本最南端のスキー場」35年の歴史に幕 苦渋の決断と、未来への一歩",
+   "highlight": "35年の歴史に幕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "Vaundy": [
@@ -453,6 +479,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "幾田りら、母校・日芸での対談で同級生・Vaundyの第一印象を明かす「髪の毛がフワフワな人が…」",
+   "highlight": "第一印象",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -477,7 +512,10 @@
     4,
     6,
     7,
-    8
+    8,
+    11,
+    12,
+    13
    ]
   },
   {

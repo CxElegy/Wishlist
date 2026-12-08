@@ -1657,13 +1657,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn.webeconomy.co.kr/news/photo/202612/2406201_1217998_5157.jpg": {
-  "w": 600,
-  "h": 338,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.381
- },
  "https://cdn.www.cineplay.co.kr/w1200/q75/f_jpg/article-images/2026-12-01/e019c0ac-433f-4376-a5dc-c308389f5f03.jpg": {
   "w": 1200,
   "h": 1200,
@@ -2091,7 +2084,7 @@
  "https://fnn.ismcdn.jp/mwimgs/4/3/1200/img_43bdf4426a405cfe5e62cdf897a83703131258.jpg": {
   "w": 1200,
   "h": 669,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://fox47.com/resources/media2/16x9/698/1320/157x77/90/7eb7df25-fa44-40d3-b590-89b6e1a19c5b-Screenshot20260417at10.53.28AM.png": {
@@ -3574,6 +3567,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.image.infoseek.co.jp/isnews/photos/stv/stv_1502587031522885693_0-enlarge.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 720,
+  "v": 3
+ },
  "https://media.loom-app.com/roomie/dist/images/2026/12/261205_gp_01.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -5038,7 +5037,7 @@
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261208-01112080-encount-000-1-view.jpg?exp=10800": {
   "w": 1200,
   "h": 800,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/dcdcee9b302098a5.webp",
   "out": [
@@ -5876,6 +5875,12 @@
   "w": 1434,
   "h": 948,
   "target": 720,
+  "v": 3
+ },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/11/Galaxy-S27-Ultra-cover.png": {
+  "w": 1556,
+  "h": 1011,
+  "target": 1280,
   "v": 3
  },
  "https://selectabisso.com/wp-content/uploads/2026/12/B501FEE9-78C6-4FE1-92CF-E09B0E818D89-450x600.jpg": {
