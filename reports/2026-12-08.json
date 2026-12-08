@@ -1,27 +1,11 @@
 {
  "date": "2026-12-08",
- "edit_sig": "47d427e1d53e",
+ "edit_sig": "b6c193cd9d5f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 11,
-     "source": "소비자경제",
-     "title": "\"헤드셋 벗기 아쉬웠다\"...엔씨, AGF 2026서 '아스트라에 오라티오' 시연 성황리 마쳐",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nNVBvem8wV3dhQ2FYSE54aG5IY3ZtS3FhVkN2QTdLbUZTYzBGeUl6WE1kMFBldExLQjd5QkZuQWt1bFhCLXNuNDJueDMtdy00ZUk5OXFWU1Uzam1Cc2cxQTVfdUZkYUlRWlE?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 12,
-     "source": "GNN 新聞網",
-     "title": "《阿索拉：星之祈願》AGF 說明會現場報導遊戲總監分享CBT 玩家回饋與改善方向《Astrae Oratio》",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83TXc5LUlkUUtDZzZzb3U4UWRGdmk5YkgzQzFnN2V0bW5pcjROcHZmUEc0VnNxa1AzYTRLUVpGY0VsMEY2cWVycmR6cXotVWtsQXZ4RWdxSkw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -81,24 +65,29 @@
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
    "facts": [],
    "name": "BLEACH Mirrors High",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "『BLEACH Mirrors High』で初の季節イベント「冬のプレゼント大作戦！」が開催された。",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "Rewards Updated! \"Arena Season 7\" Is Here! | BLEACH Mirrors High Database",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQdzVjUGVueDdtZm1BWlVwOU13ZWxacFk0ajBOZHA5Q1p2cDU1Ums5RGRUUWJLMlozVFV3?oc=5"
+     "headline": "『BLEACH Mirrors High』初の季節イベント「冬のプレゼント大作戦！」開催！",
+     "highlight": "冬のプレゼント大作戦",
+     "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/15255/rectangle/66953.png?t=1796725027",
+     "image_via": "og:image",
+     "url": "https://gamewith.jp/gamedb/15255/articles/66953",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-08",
-     "n": 2,
-     "source": "GameWith",
-     "title": "『BLEACH Mirrors High』初の季節イベント「冬のプレゼント大作戦！」開催！",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mRHF2QmRrRVQ2dUd3TjdqV2cxOWFPQXdpRkRWbWh5S2l3SEhqalItanJnY0ZlSGludDZHQkxTTHFZdFRtTVNUUmRaZ3FTaDd4V3JsaV8zS1hMSE0?oc=5"
+     "headline": "Rewards Updated! \"Arena Season 7\" Is Here!",
+     "highlight": "Arena Season 7",
+     "image": "https://bleachmh.com/embed.php?news=123&v=4cfe93b596",
+     "image_via": "og:image",
+     "url": "https://t.co/L0g0y6EMOP",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "死神 新作手游",
    "theme": {
     "accent": "#9A550E",
@@ -678,15 +667,6 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 5,
-     "source": "파이낸셜뉴스",
-     "title": "'체인소 맨'에 왜 열광했나…성공한 애니서 찾는 콘텐츠 법칙",
-     "url": "https://www.fnnews.com/news/202612081501527597"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -707,6 +687,16 @@
      "image": "https://furansujapon.com/wp-content/uploads/2026/12/chainsaw-man-age-conseille-power-denji.jpg",
      "image_via": "og:image",
      "url": "https://furansujapon.com/en/chainsaw-man-age-rating/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "'체인소 맨'에 왜 열광했나…성공한 애니서 찾는 콘텐츠 법칙",
+     "highlight": "",
+     "image": "https://image.fnnews.com/resource/media/image/2026/12/08/202612081501210959_e.jpg",
+     "image_via": "og:image",
+     "url": "https://www.fnnews.com/news/202612081501527597",
      "weight": "normal"
     }
    ],
@@ -967,15 +957,6 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 11,
-     "source": "新浪网",
-     "title": "12 个一位收官，NEON 把六代纪录写进了这张图里|A2O LITE|BIGBANG|ILLIT|NEON|SHOW K-POP_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QRWswNkRzN2xPNzlZQkJaaUxjZkY0TUdfbkFCSFhXZ0lFcXhScXU1RFo3a29LTmtnWjB2Umc4dHhJN1ZKNmVrYWRESjQxZkxNYW9sZXo2WE54OFRSY195c2JJbw?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
