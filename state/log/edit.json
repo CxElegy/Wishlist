@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-06T16:55:28+00:00",
-"text": "2026-12-07 第 4 バッチを出刊：Astrae Oratio、gelato pique、チェーンソーマン、星巴克马克杯（4 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 5,598・キャッシュ読み 36.0万・出力 1,847",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.44,
-"mem_total": 16868786176,
-"mem_free": 15636025344,
-"disk_used": 10446921728,
-"disk_free": 63363600384,
-"disk_total": 73810522112,
-"peak": 752189440
-},
-"batch": 4,
-"boards": [
-"Astrae Oratio",
-"gelato pique",
-"チェーンソーマン",
-"星巴克马克杯"
-],
-"stories": 5,
-"left": 0,
-"edited": 14,
-"run": 1796574776.5387263,
-"tok": {
-"in": 7,
-"cw": 5591,
-"cr": 360089,
-"out": 1847,
-"calls": 4,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 367534,
-"secs": 1352,
-"run_tok": {
-"in": 39,
-"cw": 64930,
-"cr": 1571092,
-"out": 10659,
-"calls": 21,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-06T19:39:01+00:00",
 "text": "2026-12-07 第 1 バッチを出刊：GTA 6（1 版面・5 本・残り 8 版面） · token 新規入力 4.4万・キャッシュ読み 42.3万・出力 1,761",
 "level": "ok",
@@ -2109,6 +2065,47 @@
 "cr": 674146,
 "out": 3323,
 "calls": 10,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-08T01:41:48+00:00",
+"text": "2026-12-08 第 1 バッチを出刊：Astrae Oratio（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 42.5万・出力 2,612",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.55,
+"mem_total": 16868749312,
+"mem_free": 15754764288,
+"disk_used": 10441732096,
+"disk_free": 63368790016,
+"disk_total": 73810522112,
+"peak": 787447808
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 4,
+"left": 0,
+"edited": 22,
+"run": 1796693760.4817126,
+"tok": {
+"in": 14,
+"cw": 43457,
+"cr": 424501,
+"out": 2612,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 470584,
+"secs": 348,
+"run_tok": {
+"in": 14,
+"cw": 43457,
+"cr": 424501,
+"out": 2612,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 }
 }

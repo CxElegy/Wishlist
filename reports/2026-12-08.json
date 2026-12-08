@@ -1,27 +1,11 @@
 {
  "date": "2026-12-08",
- "edit_sig": "65f480b8a8ba",
+ "edit_sig": "53ef1c775485",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 4,
-     "source": "JUKSY 街星",
-     "title": "《阿索拉：星之祈願》韓國 AGF 三天吸引1.8萬人！試玩排隊逾4小時，周邊連3天全數售罄！",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wVHpEbUNQdGRfTXVwV2dLS3RjaXJJMUhIQlZLdmtKanVOY3haT3lxVmlGZVBvNnVXcXNrRFlfZzM1YzV6LW5DZkdldEg?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 5,
-     "source": "電ファミニコゲーマー",
-     "title": "画像ページ[19/19] 『アストラエ・オラティオ』ディレクターに聞いた、国で違う“愛されキャラ”",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90QlRKUEYyVGhSVWdLLXY2UW5BeDJDMjhscDRPQ3lmUHQ3enpoNFlud2V6R1VwX0tzd1ZqVDJXS2hnYjBJOUhPWE1TV19YYmt6YmZtOTEzSzdfUjdRWjZDUU1XT05sZFlCMW1BUUFtdnhmMGs0Vk5yUVJ3?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -47,11 +31,21 @@
     {
      "blurb": "",
      "date": "2026-12-07",
-     "headline": "엔씨, ‘아스트라에 오라티오’ AGF 2026 사흘간 1만8천명 방문",
-     "highlight": "1만8천명",
+     "headline": "《阿索拉：星之祈願》韓國 AGF 三天吸引1.8萬人！試玩排隊逾4小時，周邊連3天全數售罄！",
+     "highlight": "",
      "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612071501570769904ee4ea3d05112222163195.jpg&nmt=29",
      "image_via": "og:image",
-     "url": "https://www.globalepic.co.kr/view.php?ud=2026120715013821424ee4ea3d05_29",
+     "url": "https://www.juksy.com/article/157031",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "『アストラエ・オラティオ』ディレクターに聞いた、国で違う“愛されキャラ”",
+     "highlight": "",
+     "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/831.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://news.denfaminicogamer.jp/kikakuthetower/261207a/attachment/831",
      "weight": "normal"
     }
    ],
@@ -140,22 +134,6 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-02",
-     "n": 4,
-     "source": "Dexerto",
-     "title": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2ViVHdqS3VuRFpRY1NtWGtScW5xSkw5MHZkQWxmcWN5N0E2SnZsRWY0NXNsT3B6a0hldWx5MXFCTGc0Wk5ucG9GV0t3QmhEOUlWVG8yc1VIUGVwa0hIeUN5ckU1MEU3N0g3b0VuSHhxUk8tV2tCTUt2dnRJcUNnTDhyZG1BVE0zXzhScGtVaFpReWk2VWJxdg?oc=5"
-    },
-    {
-     "date": "2026-12-01",
-     "n": 5,
-     "source": "라이센스뉴스",
-     "title": "[게임 Pick] 컴투스 '도원암귀' 15일 日 출시 확정…카카오게임즈 '오딘Q: 발키리스쿨' 티저 공개",
-     "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212375"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -176,6 +154,16 @@
      "image": "https://massivelyop.com/wp-content/uploads/2026/12/loftia-winter.jpg",
      "image_via": "og:image",
      "url": "https://massivelyop.com/2026/12/07/early-access-cozy-mmo-loftia-preps-its-frosted-skies-update-for-next-week/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2021/01/everything-we-know-about-league-of-legends-mmo-rpg-riot-games-release-date-regions-more.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/league-of-legends/league-of-legends-riot-mmo-regions-classes-1488806/",
      "weight": "normal"
     }
    ],
@@ -480,17 +468,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "三立新聞",
-     "title": "超可愛《無力蛋》三麗鷗新食物角色 蛋黃哥人氣急上升♥",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14RWlHbFMza2trY3FLeXcxNGJfVjhYNDBQdTM1aG9vS1J1VEZXV3hXbUx4d3dJR0JzNXo5UFdKS3RnUEtxbUE?oc=5"
+     "headline": "超可愛《無力蛋》三麗鷗新食物角色 蛋黃哥人氣急上升♥",
+     "highlight": "",
+     "image": "https://attach.setn.com/newsimages/2014/05/09/78724-PH.jpg",
+     "image_via": "og:image",
+     "url": "https://www.setn.com/news/22762",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
@@ -601,22 +591,6 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 6,
-     "source": "新浪网",
-     "title": "孙燕姿VS周杰伦 只分享不评价",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12cVgycGNSQWRpaG9Vei1uTGROaWZrVXVIcGllQ2pKTURoM09CZVcxT3c0QUM3b1N0eUJYT0I2bFRUaFYxSmw3ekk4WWdNa29NT1U3RjhCaVpEd0lIaGxxcGE4QQ?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 7,
-     "source": "新浪网",
-     "title": "Iike_周杰伦：",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52U0hvcko4MTN0V2FROVh1SVJsdHQ5Z0tWMk5FcDkyZGdZb1FwNlZGamQzV1FvZW1yTDkyTWhzcTVrOHNDMTVmU0RfSlY4ZkZHTlVacXpTcVNEZHdRVjFkcDg2RQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -887,22 +861,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 2,
-     "source": "Stock Titan",
-     "title": "Oil-Dri's co-packaged cat litter sales rose 52%, even as net income fell 12%.",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcWhDUzdIQ2ctZUFmU05RMzQ3RU5BUmVtS2UyZHJ3OGgybHZXdkNPczZIRXBPcTZGMGNqMUotNHl0VjIwRVJaaUlia1d0eVZsNTFSXzR6UC1qRWJpcTU5RHBQcVhvN2I3RjJ3c2NxX0hjc0RlOXBubS0xcnY4Y1hlMW9uN2VkbnA1WGNoYU95RUE4Y3dQZlltbEhaUkZpTWNUTHc?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 3,
-     "source": "ファッションプレス",
-     "title": "シェラトン都ホテル大阪「猫のお茶会」いちごアフタヌーンティー、“白猫が覗く”タルト＆肉球ムース",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdnBFRExQV1pycmF3cmw0UXhRcFVWVVBRZHpDZE1RRUszQlpQNmNKRE9NazhMemlMU2c0cVFhOWVBcUVveWdTRTY4elZsYnNYUUVR?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -914,6 +872,16 @@
      "image_via": "og:image",
      "url": "https://trilltrill.jp/articles/5246071",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-03",
+     "headline": "シェラトン都ホテル大阪「猫のお茶会」いちごアフタヌーンティー、“白猫が覗く”タルト＆肉球ムース",
+     "highlight": "猫のお茶会",
+     "image": "https://www.fashion-press.net/img/news/154244/top.jpg?1796284463",
+     "image_via": "og:image",
+     "url": "https://www.fashion-press.net/news/154244",
+     "weight": "normal"
     }
    ],
    "subtitle": "猫グッズ · 家里两只猫",
@@ -978,33 +946,6 @@
    }
   },
   {
-   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
-   "facts": [],
-   "name": "日本顶级网球赛事",
-   "pending": [
-    {
-     "date": "2026-12-04",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "画像1 / 29＞テニスウェア姿の限定ペコちゃん缶も！40回大会を迎えた「東レPPOテニス2025」は記念グッズやフード、体験型コンテンツもめじろ押し",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zMi00eXJ6eDFONEg4QTlLb3RjQ0I5N0U3YmRFS3l6djdjc244cWVRUlcyb1lMbGNUa1RVNHFieEdZWm1rUFBEd3Qta2NMcDdHdlhuRHhsVTdSaDFQbkx0ZXhwd2RUTmg0cFBnUVhn?oc=5"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "ATP・WTA ツアー 日本開催",
-   "theme": {
-    "accent": "#D7F03C",
-    "alt_accent": "#2E7D32",
-    "alt_bg": "#F5F7F2",
-    "alt_fg": "#1F4E79",
-    "bg": "#1F4E79",
-    "fg": "#F5F7F2",
-    "font": "sans",
-    "split": false
-   }
-  },
-  {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
    "facts": [],
    "last": {
@@ -1052,6 +993,31 @@
     "fg": "#ECE7DC",
     "font": "serif",
     "split": true
+   }
+  },
+  {
+   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-05",
+    "headline": "錦織圭 有明でジュニアとヒッティング、エキシビション前日に軽快な動き披露＜男子テニス＞",
+    "url": "https://news.yahoo.co.jp/articles/f14bf2198c8ad7b6c5fdc7e86fd518e2462b6696"
+   },
+   "name": "日本顶级网球赛事",
+   "quiet": true,
+   "section": "运动",
+   "status": "大阪 WTA250 10/17–25（周末：10/17–18 资格赛、10/24 半决赛、10/25 决赛）· 东京东丽 PPO 10/24–11/1",
+   "stories": [],
+   "subtitle": "ATP・WTA ツアー 日本開催",
+   "theme": {
+    "accent": "#D7F03C",
+    "alt_accent": "#2E7D32",
+    "alt_bg": "#F5F7F2",
+    "alt_fg": "#1F4E79",
+    "bg": "#1F4E79",
+    "fg": "#F5F7F2",
+    "font": "sans",
+    "split": false
    }
   },
   {

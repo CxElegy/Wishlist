@@ -71,10 +71,10 @@
   "哈利波特剧集": 37,
   "GTA 6": 46,
   "三星手机": 24,
-  "周杰伦": 5,
+  "周杰伦": 7,
   "dota2": 13,
-  "Astrae Oratio": 3,
-  "MMORPG 新作": 3,
+  "Astrae Oratio": 5,
+  "MMORPG 新作": 5,
   "The Mandalorian": 3,
   "チェーンソーマン": 3,
   "滑雪": 3,
@@ -82,11 +82,13 @@
   "ILLIT": 9,
   "绝区零": 6,
   "あつ森": 1,
-  "猫用品": 1,
+  "猫用品": 3,
   "A2O LITE": 6,
   "gelato pique": 3,
   "星巴克马克杯": 3,
-  "FROM": 1
+  "FROM": 1,
+  "ぐでたま": 1,
+  "日本顶级网球赛事": 1
  },
  "哈利波特剧集": [
   {
@@ -352,7 +354,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    4
+   ]
+  },
+  {
+   "headline": "『アストラエ・オラティオ』ディレクターに聞いた、国で違う“愛されキャラ”",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
@@ -374,6 +386,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -507,6 +528,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "シェラトン都ホテル大阪「猫のお茶会」いちごアフタヌーンティー、“白猫が覗く”タルト＆肉球ムース",
+   "highlight": "猫のお茶会",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "A2O LITE": [
@@ -599,5 +629,17 @@
    ]
   }
  ],
- "FROM": []
+ "FROM": [],
+ "ぐでたま": [
+  {
+   "headline": "超可愛《無力蛋》三麗鷗新食物角色 蛋黃哥人氣急上升♥",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "日本顶级网球赛事": []
 }
