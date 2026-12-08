@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-08T06:18:14+00:00",
+ "checked": "2026-12-08T08:18:20+00:00",
  "fired": {
   "at": "2026-12-08T05:38:21+00:00",
   "results": {
@@ -121,6 +121,14 @@
     "MMORPG 新作",
     "Vaundy",
     "dota2",
+    "lib:Mrs. GREEN APPLE",
+    "lib:SPY×FAMILY",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:大谷翔平",
+    "lib:鬼滅の刃",
     "滑雪",
     "绝区零"
    ],
@@ -129,11 +137,15 @@
    "need": true,
    "prog": 436,
    "prog_day": "2026-12-08",
-   "ripe": [],
-   "sig": "16943737e52f",
+   "ripe": [
+    "MMORPG 新作",
+    "dota2",
+    "绝区零"
+   ],
+   "sig": "4e273b6460b0",
    "token_cap": 1000000,
    "tokens_today": 499647,
-   "why": "整理待ちの記事 7 件（5 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
