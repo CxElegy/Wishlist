@@ -1011,6 +1011,18 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/157020/6b16da1ff3eff.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets.juksy.com/files/articles/157079/6b1776806b58a.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2025/01/doctorstrange-clea1821546493036964964.jpg": {
   "w": 1024,
   "h": 576,
@@ -1703,12 +1715,6 @@
   "target": 720,
   "v": 3
  },
- "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=202612071501570769904ee4ea3d05112222163195.jpg&nmt=29": {
-  "w": 1400,
-  "h": 933,
-  "target": 720,
-  "v": 3
- },
  "https://charagoo.jp/wp-content/uploads/2025/08/1000201881_1.jpg": {
   "w": 1200,
   "h": 1200,
@@ -2215,6 +2221,12 @@
  "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-x-honkai-star-rail-crossover-puts-pom-pom-on-a-hover-bus.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://hawk.live/storage/images/posts/bex-abilities-25565.jpg": {
+  "w": 1200,
+  "h": 628,
   "target": 1280,
   "v": 3
  },
@@ -3635,6 +3647,12 @@
   "v": 3
  },
  "https://mezha.net/eng/wp-content/mezha-og-r205/kd_image_generate/eng/3761090-23aebc978096.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://mezha.net/jp/wp-content/mezha-og-r205/kd_image_generate/jp/2632206-0055c983e603.jpg": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -5397,7 +5415,7 @@
  "https://pinnews.com.tw/wp-content/uploads/2026/12/pinnews-155667-QoXfxG.jpg": {
   "w": 1200,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200": {
@@ -5851,19 +5869,13 @@
  "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-v6-concept-black-front-sky-blue-rear.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://sammyguru.com/wp-content/uploads/2026/12/one-ui-9-5-beta-2-camera-3x-zoom-flag-b4eb373e.jpg": {
   "w": 1920,
   "h": 1080,
   "target": 1280,
-  "v": 3
- },
- "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-6.jpg": {
-  "w": 1900,
-  "h": 1425,
-  "target": 720,
   "v": 3
  },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Ultra-recenze-5.jpg": {
@@ -5899,6 +5911,12 @@
  "https://selectabisso.com/wp-content/uploads/2026/12/B501FEE9-78C6-4FE1-92CF-E09B0E818D89-450x600.jpg": {
   "w": 450,
   "h": 600,
+  "target": 720,
+  "v": 3
+ },
+ "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg": {
+  "w": 616,
+  "h": 353,
   "target": 720,
   "v": 3
  },
@@ -6361,6 +6379,13 @@
    0.932
   ],
   "p": null
+ },
+ "https://static.sanyonews.jp/image/article/size1/d/c/f/5/dcf55eaa8654730e4a8ee3bd59cda670_1.jpg": {
+  "w": 640,
+  "h": 480,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.406
  },
  "https://static.sanyonews.jp/image/article/size1/d/d/3/e/dd3e16fa11d27187f9d798ff4daf507d_1.jpg": {
   "w": 640,
@@ -7305,12 +7330,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.RGsPsDpCStfKdP8h1cP5Hw&pid=News&w=448": {
-  "w": 448,
-  "h": 560,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.SznReJrUdPJ4RKGAepv7Kg&pid=News&w=550": {
   "w": 550,
   "h": 553,
@@ -7553,19 +7572,18 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.fKRdN4Vy4WRGMsb3qFjbEA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,
   "h": 700,
   "target": 1280,
   "v": 3,
   "blur": 0.272
- },
- "https://www.bing.com/th?id=ONUT.lsOoeGwhwjj8n0oDFB6jmQ&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.4
  },
  "https://www.bing.com/th?id=ONUT.mwPrmLU6KKTlEFhPvsci7g&pid=News&w=1200": {
   "w": 700,

@@ -42,9 +42,9 @@
   "https://playing.ltn.com.tw/article/32767": "https://img.ltn.com.tw/Upload/playing/page/2026/12/01/261201-32767-4-DunXQ.jpg",
   "https://realsound.jp/2026/12/post-2606411.html": "https://realsound.jp/wp-content/uploads/2026/12/20261207-kayashima-99.jpeg",
   "https://realsound.jp/tech/2026/12/post-2600330.html": "https://realsound.jp/wp-content/uploads/2026/12/20261201-festino-99.jpeg",
-  "https://samsungmagazine.eu/ja/2026/12/08/galaxy-s27-fcc/": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-6.jpg",
   "https://socialbeta.com/campaign/29123": "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg",
   "https://sporked.com/article/starbucks-just-dropped-the-cutest-cloudy-cups-mugs/": "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg",
+  "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg",
   "https://t.co/63BYOH7Q9z": "https://pbs.twimg.com/media/HYzCAWiaMAAw3iv?format=webp&name=large",
   "https://t.co/L0g0y6EMOP": "https://bleachmh.com/embed.php?news=123&v=4cfe93b596",
   "https://t.co/gq04EJZzxl": null,
@@ -68,7 +68,7 @@
   "https://www.itmedia.co.jp/mobile/amp/2612/03/news063.html": "https://image.itmedia.co.jp/mobile/articles/2612/03/cover_news063.jpg",
   "https://www.juksy.com/article/156999": "https://assets.juksy.com/files/articles/156999/6b16b4bd52d21.png",
   "https://www.msn.cn/zh-cn/entertainment/tv/%E9%82%93%E5%B8%83%E5%88%A9%E5%A4%9A%E5%BD%93%E4%BE%A6%E6%8E%A2-%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%89%A7%E9%9B%86%E6%96%B0%E5%A2%9E%E5%8F%A4%E7%81%B5%E9%98%81%E6%8E%A2%E6%A1%88%E5%89%A7%E6%83%85/ar-AA2j5p7A": "https://www.bing.com/th?id=ONUT.SznReJrUdPJ4RKGAepv7Kg&pid=News&w=550",
-  "https://www.msn.com/en-us/gaming/general/contributor-in-praise-of-lucia-caminos-the-latina-protagonist-baddie-of-grand-theft-auto-vi/ar-AA2j4bkn": "https://www.bing.com/th?id=ONUT.RGsPsDpCStfKdP8h1cP5Hw&pid=News&w=448",
+  "https://www.msn.com/en-us/news/other/the-galaxy-s27-ultras-design-is-getting-roasted-and-i-can-see-why/ar-AA2j6wB8": "https://www.bing.com/th?id=ONUT.fKRdN4Vy4WRGMsb3qFjbEA&pid=News&w=700",
   "https://www.notebookcheck.net/FCC-filings-offer-clues-to-which-chips-will-power-the-Galaxy-S27-series.1471618.0.html": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Galaxy-S27-Ultra-Samsung-confirms-Triple-Cam-Galaxy-S27-Pro-with-disappointing-Telephoto.jpg",
   "https://www.pocketgamer.com/miresi-invisible-future/closed-beta-applications-now-open/": "https://media.pocketgamer.com/artwork/na-37845-1796318109/smilegate-miresi-keyart.jpg",
   "https://www.roomie.tw/posts/172536": "https://media.loom-app.com/roomie/dist/images/2026/12/261205_gp_01.jpg?w=1200",
@@ -80,6 +80,7 @@
   "https://www.sina.cn/news/detail/5373847796974328.html": "https://q6.itc.cn/q_70/images03/20261208/f678e0b64a664e02bbb6e47d16f864b2.jpeg",
   "https://www.sogi.com.tw/articles/xiaomi-18/6270286": "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38843/headline/xm00.jpg",
   "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop": "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg",
+  "https://www.techbang.com/posts/135441-time-magazine-top-10-games-2026-gta-6": "https://cdn2.techbang.com/system/excerpt_images/135441/original/c9f5855e5227b1d8c5539a6c7850249a.jpg?1796635617",
   "https://www.technice.com.tw/issues/semicon/332696/": "https://www.technice.com.tw/wp-content/uploads/2026/12/驍龍晶片與LPDDR記憶體科技特寫.png",
   "https://www.techradar.com/pro/samsung-p9-portable-ssd-review": null,
   "https://www.topspeed.com/gta-6s-driving-mechanics-real-racing/": "https://www.bing.com/th?id=ONUT.s9alCbp1kZ4AYK5hO5TElw&pid=News&w=700",
@@ -933,36 +934,24 @@
   },
   {
    "batch": 1,
-   "because": "三星手机",
+   "because": "GTA 6",
    "date": "2026-12-08",
-   "hits": [
-    "三星 Galaxy"
-   ],
-   "image": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-6.jpg",
+   "hits": [],
+   "image": "https://cdn2.techbang.com/system/excerpt_images/135441/original/c9f5855e5227b1d8c5539a6c7850249a.jpg?1796635617",
    "kind": "board",
-   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
    "score": 8,
-   "source": "Samsung Magazine",
+   "source": "T客邦",
    "taste": [
     [
-     "galaxy",
-     7
-    ],
-    [
-     "三星 Galaxy",
-     7
-    ],
-    [
-     "作品:三星手机",
-     7
+     "作品:GTA 6",
+     6
     ]
    ],
-   "title": "電話 Galaxy S27 最も重要な認証を取得しました。チップと寸法が明らかになります。",
-   "url": "https://samsungmagazine.eu/ja/2026/12/08/galaxy-s27-fcc/",
-   "words": [
-    "galaxy"
-   ],
-   "work": "三星手机"
+   "title": "《GTA 6》不負眾望拿下年度第一！TIME評選2026最佳遊戲Top 10：漫威、惡靈古堡、007都上榜了",
+   "url": "https://www.techbang.com/posts/135441-time-magazine-top-10-games-2026-gta-6",
+   "words": [],
+   "work": "GTA 6"
   },
   {
    "batch": 1,
@@ -1020,6 +1009,39 @@
   },
   {
    "batch": 1,
+   "because": "三星手机",
+   "date": "2026-12-08",
+   "hits": [
+    "三星 Galaxy"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.fKRdN4Vy4WRGMsb3qFjbEA&pid=News&w=700",
+   "kind": "board",
+   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "score": 8,
+   "source": "PhoneArena on MSN",
+   "taste": [
+    [
+     "galaxy",
+     7
+    ],
+    [
+     "三星 Galaxy",
+     7
+    ],
+    [
+     "作品:三星手机",
+     7
+    ]
+   ],
+   "title": "The Galaxy S27 Ultra's design is getting roasted, and I can see why",
+   "url": "https://www.msn.com/en-us/news/other/the-galaxy-s27-ultras-design-is-getting-roasted-and-i-can-see-why/ar-AA2j6wB8",
+   "words": [
+    "galaxy"
+   ],
+   "work": "三星手机"
+  },
+  {
+   "batch": 1,
    "because": "チェーンソーマン",
    "date": "2026-12-07",
    "hits": [],
@@ -1038,27 +1060,6 @@
    "url": "https://www.fnnews.com/news/202612081501527597",
    "words": [],
    "work": "チェーンソーマン"
-  },
-  {
-   "batch": 1,
-   "because": "GTA 6",
-   "date": "2026-12-07",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.RGsPsDpCStfKdP8h1cP5Hw&pid=News&w=448",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "Los Angeles Times on MSN",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "Contributor: In praise of Lucia Caminos, the Latina protagonist baddie of 'Grand Theft Auto VI'",
-   "url": "https://www.msn.com/en-us/gaming/general/contributor-in-praise-of-lucia-caminos-the-latina-protagonist-baddie-of-grand-theft-auto-vi/ar-AA2j4bkn",
-   "words": [],
-   "work": "GTA 6"
   },
   {
    "batch": 2,
@@ -1554,6 +1555,27 @@
   {
    "batch": 6,
    "because": "dota2",
+   "date": "2026-12-07",
+   "hits": [],
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg",
+   "kind": "board",
+   "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
+   "score": 5,
+   "source": "Steam 官方公告",
+   "taste": [
+    [
+     "作品:dota2",
+     1
+    ]
+   ],
+   "title": "Dota 2 Update - 12/7/2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589435",
+   "words": [],
+   "work": "dota2"
+  },
+  {
+   "batch": 6,
+   "because": "dota2",
    "date": "2026-12-06",
    "hits": [],
    "image": "http://wx3.sinaimg.cn/middle/006kvRjAly1ijredhden6j313o0m71kx.jpg",
@@ -1573,7 +1595,7 @@
    "work": "dota2"
   },
   {
-   "batch": 6,
+   "batch": 7,
    "because": "滑雪",
    "date": "2026-12-08",
    "hits": [],
@@ -2043,11 +2065,11 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]
