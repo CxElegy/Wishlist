@@ -605,6 +605,62 @@
   "dead": true,
   "day": "2026-12-09"
  },
+ "http://wx4.sinaimg.cn/middle/008eZAxIly1ijshik55guj311y0lcdug.jpg": {
+  "w": 1366,
+  "h": 768,
+  "target": 720,
+  "v": 3,
+  "local": "pics/a8315c5ceb781fc0.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    6,
+    6,
+    9,
+    5,
+    7,
+    16,
+    14,
+    9,
+    7,
+    10,
+    7,
+    6
+   ],
+   [
+    1,
+    6,
+    5,
+    3,
+    3,
+    4,
+    13,
+    13,
+    16,
+    16,
+    17,
+    4
+   ]
+  ],
+  "c": "#797082",
+  "k": [
+   0.13,
+   0.413,
+   0.877,
+   0.914
+  ],
+  "p": [
+   0.66,
+   0.168,
+   0.871,
+   0.344
+  ]
+ },
  "http://wx4.sinaimg.cn/middle/647c8fably1ijjucwu2x9j208u06qdgq.jpg": {
   "w": 318,
   "h": 242,
@@ -656,6 +712,12 @@
    0.529
   ],
   "p": null
+ },
+ "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg": {
+  "w": 900,
+  "h": 600,
+  "target": 720,
+  "v": 3
  },
  "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628": {
   "w": 1200,
@@ -1751,6 +1813,12 @@
  "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://danamic-media.danamic.org/danamic-production/2026/12/09004603/pitch-fae712d9-hp-great-hall-link_6a7499849b7d490d8f73c29d896fc137.webp": {
+  "w": 1920,
+  "h": 1081,
   "target": 720,
   "v": 3
  },
@@ -3181,7 +3249,7 @@
  "https://img.tenasia.co.kr/photo/202612/BF.46672719.1.jpg": {
   "w": 1200,
   "h": 1200,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/cat_benesse/m_cat_benesse-100839.jpg": {
@@ -5202,6 +5270,13 @@
   "target": 720,
   "v": 3
  },
+ "https://pimg.mk.co.kr/news/cms/202612/08/news-p.v1.20261208.79e3e1d7654c40019268549e5b873d3f_R.jpg": {
+  "w": 700,
+  "h": 343,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.301
+ },
  "https://pinnews.com.tw/wp-content/uploads/2026/12/gaming-neon-chair-gta6-pc-news-20261206.jpg": {
   "w": 1200,
   "h": 800,
@@ -5211,6 +5286,12 @@
  "https://pinnews.com.tw/wp-content/uploads/2026/12/pinnews-155667-QoXfxG.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://pixelkin.org/wp-content/uploads/2026/12/runescape-remastered-scaled.jpg": {
+  "w": 2560,
+  "h": 1440,
   "target": 1280,
   "v": 3
  },
@@ -6727,12 +6808,6 @@
    0.558
   ]
  },
- "https://www.bing.com/th?id=ONUT.BfdWmFeK4dayQnc8IlgZcA&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C5aIsU0nfaqx_0SQjoFCTg&pid=News&w=700": {
   "w": 700,
   "h": 367,
@@ -7671,6 +7746,12 @@
  "https://www.negitaku.org/wp-content/uploads/2026/12/dota2-lockout.jpg": {
   "w": 768,
   "h": 432,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.newsinstar.com/data/photos/20261249/art_17963554920891_b06df5.jpg": {
+  "w": 680,
+  "h": 383,
   "target": 720,
   "v": 3
  },

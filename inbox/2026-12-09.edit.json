@@ -29,7 +29,8 @@
     8,
     11,
     5,
-    6
+    6,
+    31
    ]
   },
   {
@@ -61,7 +62,10 @@
    "refs": [
     7,
     11,
-    19
+    19,
+    30,
+    31,
+    32
    ],
    "image": "https://images.digitalfoundry.net/804c082ba32c4/1280x720.jpg"
   },
@@ -135,7 +139,9 @@
     5,
     1,
     4,
-    10
+    10,
+    18,
+    16
    ],
    "image": "https://deadline.com/wp-content/uploads/2026/12/dominic-mclaughlin-harry-potter.jpg?w=1024"
   },
@@ -209,16 +215,18 @@
   }
  ],
  "_covered": {
-  "漫威电影": 28,
-  "GTA 6": 19,
+  "漫威电影": 41,
+  "GTA 6": 35,
   "周杰伦": 15,
-  "哈利波特剧集": 15,
+  "哈利波特剧集": 19,
   "三星手机": 6,
   "绝区零": 6,
   "dota2": 3,
   "あつ森": 3,
   "gelato pique": 2,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "A2O LITE": 16,
+  "MMORPG 新作": 3
  },
  "绝区零": [
   {
@@ -285,5 +293,56 @@
    "image": "https://www.moviecollection.jp/wp/wp-content/uploads/2026/12/sub27-888x500.jpg?tw_img_top"
   }
  ],
- "Vaundy": []
+ "Vaundy": [],
+ "A2O LITE": [
+  {
+   "headline": "성리·리센느·A2O LITE, 11월 '아티스트탑텐 K-팝 장르 브랜드' 영예",
+   "highlight": "아티스트탑텐",
+   "blurb": "A2O LITE が 11月の「アーティストトップテン K-POP ジャンルブランド」に選ばれた。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://img.tenasia.co.kr/photo/202612/BF.46672719.1.jpg"
+  },
+  {
+   "headline": "트와이스 지효·TXT·리센느·A2O LITE…'디 어워즈 2027' 인천 개최",
+   "highlight": "디 어워즈 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "A2O LITE, 한 프레임에 담긴 아홉 가지 매력 (무신사 스탠다드 서울숲 랜드마크 스토어 오픈)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "Iconic MMO RuneScape launches massive year-long Remastered Journey",
+   "highlight": "year-long Remastered Journey",
+   "blurb": "RuneScape が1年がかりの「Remastered Journey」を開始した。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://pixelkin.org/wp-content/uploads/2026/12/runescape-remastered-scaled.jpg"
+  },
+  {
+   "headline": "모바일 MMORPG 시대 연 넷마블 ‘리니지2 레볼루션’ 10주년",
+   "highlight": "10주년",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }
