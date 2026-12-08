@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-08T18:37:38+00:00",
+ "checked": "2026-12-08T19:12:58+00:00",
  "fired": {
   "at": "2026-12-08T18:39:04+00:00",
   "results": {
@@ -121,11 +121,11 @@
     "sig": "41abe26bec2f"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
+    "FROM",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
+    "dota2",
     "lib:ガンプラ",
     "lib:キャンプ",
     "lib:コーヒー",
@@ -134,23 +134,18 @@
     "lib:温泉",
     "lib:無印良品",
     "lib:筋トレ",
-    "滑雪",
-    "猫用品"
+    "あつ森"
    ],
-   "last_batch": "2026-12-08T17:48:11+00:00",
+   "last_batch": "2026-12-08T18:52:21+00:00",
    "last_error": {},
    "need": true,
-   "prog": 106,
+   "prog": 169,
    "prog_day": "2026-12-09",
-   "ripe": [
-    "MMORPG 新作",
-    "滑雪",
-    "猫用品"
-   ],
-   "sig": "a19b53a5f782",
+   "ripe": [],
+   "sig": "ced0fd7d4b86",
    "token_cap": 1000000,
-   "tokens_today": 72041,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 183634,
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -451,12 +446,12 @@
    "runs": 12
   },
   "2026-12-09": {
-   "batches": 2,
-   "cr": 972647,
-   "cw": 64167,
-   "in": 25,
-   "out": 7849,
-   "runs": 1
+   "batches": 4,
+   "cr": 2413744,
+   "cw": 167084,
+   "in": 67,
+   "out": 16483,
+   "runs": 3
   }
  }
 }
