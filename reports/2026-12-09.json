@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "5bab3a7eed17",
+ "edit_sig": "a66f7b9ba911",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -689,22 +689,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-07",
-     "n": 4,
-     "source": "Players",
-     "title": "EPL Masters IV: Play-In Stage for Dota 2 Starts Tomorrow",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZU1KZFNyYkVXVXk2ZE9ULTM5WFB1MFJFMDdHV1hTU2RQaTdPdWJ6TFJtanhNS2ZKVkRidFFITGVadFFGc0sxVUJWRzFTSm5WREJNSXcxekMzMEM1TmdwUTBrQXVuVUhNZERmdl9OLVI4Ym9fWXoyRk0yYm14N0JVcXVud3FGYktXLS0xNGwycFjSAZgBQVVfeXFMTUF3QzhyUmlWck45UTZ5TW5ESkJUYzc0R2wxdU9CMG9jVjhOZlpKc2dHZzA3d2xwMWp0SjhERkFoOUV6ZGt5QzRuV2ZFRzdxQ3o0MlJHQmtOWGgzMWNxclF5eTRoY0tlOVExVmRUcU5ZaVh6MnlBNm9ZdURUN1Z4WVJDQWpxd0tXeFJuWVVsdjFtSlppV2lsalY?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 5,
-     "source": "Hawk Live",
-     "title": "How to Spawn Roshan in Dota 2 (Lobby Command)",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aRXZseW9TdU5hYW9ldm1uYi1tczVRY3N3Ry1hZXlwNF8wN1BsNXF4RFc4V203MXFHM09zV241ZndEVkt4NW44OHFOeTRabVlOYlIyQXdyNW9BMXFud2dGeFhidw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -725,6 +709,16 @@
      "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/MatXpDbujkaAEzg.jpg",
      "image_via": "JSON-LD",
      "url": "http://news.17173.com/content/12082026/130821400.shtml",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "EPL Masters IV: Play-In Stage for Dota 2 Starts Tomorrow",
+     "highlight": "Starts Tomorrow",
+     "image": "https://players.com.ua/wp-content/uploads/2026/12/Kinoposter-EPL-Masters-IV-m-ready.png",
+     "image_via": "og:image",
+     "url": "https://players.com.ua/en/news/epl-masters-iv-play-in-stage-for-dota-2-starts-tomorrow/",
      "weight": "normal"
     }
    ],
@@ -850,17 +844,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Season 5 of FROM has wrapped production.",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "CTV News",
-     "title": "Season 5 of FROM wraps production",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW9acmFKYkZCaldDbXhrZWtZRjRqTHYzZHRYOGhVc2RPMVRjT2ExYy1EMjM4RHlfTDlMVWFEaHFYdVNRZDlGT2k2akVrb21aVTlsUi1oYWxKUXhaTEl6V1ZVWnNJWE5xcjBzY3phaExoQXU5TVkwcTZtWS12dHhfanItN2EzaFk4Yks0?oc=5"
+     "headline": "Season 5 of FROM wraps production",
+     "highlight": "wraps production",
+     "image": "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-08-2026%2Ft_b0067125f3004f0eb9e96401ee1679df_name_ATV12082026_FROM_frame_5762.jpeg?smart=true&auth=78e06ee58c536c0ed729b2dc2f7b11ce63ae29467ea16ff38eda93e0d934c949&width=1200&height=630",
+     "image_via": "AI 挑选",
+     "url": "https://www.ctvnews.ca/atlantic/video/2026/12/08/season-5-of-from-wraps-production/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",

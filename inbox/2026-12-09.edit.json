@@ -278,7 +278,7 @@
   "哈利波特剧集": 29,
   "三星手机": 9,
   "绝区零": 15,
-  "dota2": 3,
+  "dota2": 5,
   "あつ森": 4,
   "gelato pique": 2,
   "Vaundy": 1,
@@ -288,7 +288,8 @@
   "猫用品": 1,
   "Astrae Oratio": 2,
   "The Mandalorian": 2,
-  "ILLIT": 1
+  "ILLIT": 1,
+  "FROM": 1
  },
  "绝区零": [
   {
@@ -349,6 +350,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "EPL Masters IV: Play-In Stage for Dota 2 Starts Tomorrow",
+   "highlight": "Starts Tomorrow",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -481,6 +491,18 @@
     1
    ],
    "image": "https://korepo.com/wp-content/uploads/2026/12/4a9cdf3e7cb66461ddc6e7037368bfb3.jpg"
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "Season 5 of FROM wraps production",
+   "highlight": "wraps production",
+   "blurb": "Season 5 of FROM has wrapped production.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-08-2026%2Ft_b0067125f3004f0eb9e96401ee1679df_name_ATV12082026_FROM_frame_5762.jpeg?smart=true&auth=78e06ee58c536c0ed729b2dc2f7b11ce63ae29467ea16ff38eda93e0d934c949&width=1200&height=630"
   }
  ]
 }

@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-07T11:28:08+00:00",
-"text": "2026-12-07 第 7 バッチを出刊：The Mandalorian（1 版面・5 本・残り 4 版面） · token 新規入力 1,344・キャッシュ読み 17.0万・出力 508",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.9,
-"mem_total": 16868765696,
-"mem_free": 15805681664,
-"disk_used": 10470064128,
-"disk_free": 63340457984,
-"disk_total": 73810522112,
-"peak": 618491904
-},
-"batch": 7,
-"boards": [
-"The Mandalorian"
-],
-"stories": 5,
-"left": 4,
-"edited": 20,
-"run": 1796640064.2775424,
-"tok": {
-"in": 4,
-"cw": 1340,
-"cr": 169704,
-"out": 508,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 171556
-},
-{
 "at": "2026-12-07T11:33:42+00:00",
 "text": "2026-12-07 第 8 バッチを出刊：チェーンソーマン（1 版面・6 本・残り 3 版面） · token 新規入力 1,123・キャッシュ読み 8.6万・出力 457",
 "level": "ok",
@@ -2162,5 +2130,48 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 712493
+},
+{
+"at": "2026-12-08T22:46:13+00:00",
+"text": "2026-12-09 第 1 バッチを出刊：BLEACH Mirrors High、FROM、GTA 6、dota2、gelato pique、あつ森 ほか 6（12 版面・25 本・今日の整理待ちは全部終わり） · token 新規入力 5.3万・キャッシュ読み 98.1万・出力 4,490",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.62,
+"mem_total": 16868749312,
+"mem_free": 16076464128,
+"disk_used": 10445963264,
+"disk_free": 63364558848,
+"disk_total": 73810522112,
+"peak": 469852160
+},
+"batch": 1,
+"boards": [
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"dota2",
+"gelato pique",
+"あつ森",
+"ぐでたま",
+"チェーンソーマン",
+"哈利波特剧集",
+"滑雪",
+"漫威电影",
+"绝区零"
+],
+"stories": 25,
+"left": 0,
+"edited": 18,
+"run": null,
+"tok": {
+"in": 27,
+"cw": 52999,
+"cr": 980942,
+"out": 4490,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1038458
 }
 ]
