@@ -1,32 +1,32 @@
 {
- "admin": "d29c1d0fd002",
- "admin-ai": "31b1f13afb02",
+ "admin": "a77dba776852",
+ "admin-ai": "1b5c71dd44e5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "133f3c35"
+   "36a1533a"
   ],
   "tokens": [
    "AI 編集のトークン",
    "225aadb0"
   ]
  },
- "admin-boards": "3e59b25a94df",
+ "admin-boards": "0a0183b55ce0",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "99b57f80"
+   "aa52c6b7"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "aeed95169624",
+ "admin-emblem": "b968b4cfd4d5",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0c7eb6bd"
+   "e06d2228"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "6ee0e933b8d8",
+ "admin-now": "9671ba32ee90",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "bf18f0eb"
+   "ca1dede3"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "d050fcb8"
+   "6ded286a"
   ],
   "term-panel": [
    "ライブログ",
-   "14f79d2e"
+   "f50061c9"
   ]
  },
- "admin-system": "e1ba028d161a",
+ "admin-system": "d32d0e730471",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0c6d57e6"
+   "a80cff94"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "7fd347f1"
+   "74189e6d"
   ]
  },
  "admin_marks": {},
- "heat": "6349ad720ffc",
+ "heat": "bc0d5f582fe4",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "5ebb2463"
+   "6da405c2"
   ],
   "ranking": [
    "ランキング",
-   "93c43faf"
+   "fe63403c"
   ]
  },
- "index": "6632da5e0865",
+ "index": "bc4cd619b161",
  "index_marks": {
   "front": [
    "トップ",
-   "abb40e00"
+   "35546f3e"
   ],
   "picks": [
    "気になるかも？",
@@ -145,11 +145,11 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "00fc321e"
+   "f4400652"
   ],
   "w-9cb26dba": [
    "FROM",
-   "d56d5058"
+   "ed4641d7"
   ],
   "w-b867582f": [
    "あつ森",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "2bd0d0eb"
+   "4dc44d58"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "d1f01f69"
   ]
  },
- "updated": "12.08 12:18",
+ "updated": "12.08 12:32",
  "wishlist": "1269a980debc"
 }
