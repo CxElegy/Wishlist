@@ -1,10 +1,10 @@
 {
- "admin": "850626a0462c",
- "admin-ai": "1d04b47539ab",
+ "admin": "832be4b253b0",
+ "admin-ai": "30a9743aa47e",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "43403aa6"
+   "6bf76b53"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "05e311290c6a",
+ "admin-emblem": "676232d0c5a9",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "c051bdbc"
+   "18fe5153"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "7661d0cc3fd2",
+ "admin-now": "761c443974ce",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "f5b805fb"
+   "930cabc6"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "b657e78e"
   ]
  },
- "admin-system": "de87fcbf9f4f",
+ "admin-system": "9a1f740313e7",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "d1e94329"
+   "0fa1b208"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "2b8ccde6"
+   "46cb5d2b"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "93c43faf"
   ]
  },
- "index": "700ec3bdd78d",
+ "index": "8e0b8e49b884",
  "index_marks": {
   "front": [
    "トップ",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "63e9bc5d"
+   "8316a07e"
   ],
   "w-130724c0": [
    "猫用品",
@@ -196,6 +196,6 @@
    "d1f01f69"
   ]
  },
- "updated": "12.08 09:42",
+ "updated": "12.08 09:50",
  "wishlist": "1269a980debc"
 }
