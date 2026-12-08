@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-08T08:23:28+00:00",
+ "changed": true,
+ "checked": "2026-12-08T08:51:36+00:00",
  "fired": {
   "at": "2026-12-08T08:23:28+00:00",
   "results": {
@@ -118,34 +118,51 @@
     "sig": "4e273b6460b0"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
     "lib:Mrs. GREEN APPLE",
     "lib:SPY×FAMILY",
     "lib:YOASOBI",
+    "lib:スプラトゥーン3",
     "lib:ゼルダの伝説",
     "lib:原神",
     "lib:呪術廻戦",
-    "lib:大谷翔平",
     "lib:鬼滅の刃",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
     "滑雪",
+    "漫威电影",
+    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-08T05:50:53+00:00",
+   "last_batch": "2026-12-08T08:29:34+00:00",
    "last_error": {},
    "need": true,
-   "prog": 436,
+   "prog": 438,
    "prog_day": "2026-12-08",
    "ripe": [
+    "GTA 6",
     "MMORPG 新作",
-    "dota2",
+    "Vaundy",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "绝区零"
    ],
-   "sig": "4e273b6460b0",
+   "sig": "aff3c2acbc71",
    "token_cap": 1000000,
-   "tokens_today": 499647,
-   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 546909,
+   "why": "整理待ちの記事 167 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -438,12 +455,12 @@
    "runs": 14
   },
   "2026-12-08": {
-   "batches": 29,
-   "cr": 13935997,
-   "cw": 449656,
-   "in": 321,
-   "out": 49670,
-   "runs": 8
+   "batches": 30,
+   "cr": 14925543,
+   "cw": 494001,
+   "in": 352,
+   "out": 52556,
+   "runs": 9
   }
  }
 }
