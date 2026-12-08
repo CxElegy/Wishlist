@@ -89,7 +89,7 @@
  "_covered": {
   "漫威电影": 130,
   "哈利波特剧集": 41,
-  "GTA 6": 68,
+  "GTA 6": 79,
   "三星手机": 54,
   "周杰伦": 10,
   "dota2": 15,
@@ -180,7 +180,9 @@
    "blurb": "GameDiscoverCo data puts GTA VI at around 58.5 million units and $5 billion grossed by the end of November. PC 版の公式発表は今回もなし。",
    "weight": "lead",
    "refs": [
-    13
+    13,
+    78,
+    73
    ],
    "image": "https://www.bing.com/th?id=ONUT.Uxg3pw_gu0lITGD73IcU2w&pid=News&w=700"
   },
@@ -205,7 +207,8 @@
     19,
     24,
     22,
-    38
+    38,
+    69
    ]
   },
   {
@@ -214,7 +217,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    58
+    58,
+    70
    ]
   },
   {
@@ -224,6 +228,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "'GTA 6' on PC update: What we know about when it releases",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    72
    ]
   }
  ],
