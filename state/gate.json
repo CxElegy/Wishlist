@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-08T12:38:21+00:00",
+ "changed": true,
+ "checked": "2026-12-08T13:18:04+00:00",
  "fired": {
   "at": "2026-12-08T12:38:21+00:00",
   "results": {
@@ -118,37 +118,28 @@
     "sig": "4fc9ee302df2"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
     "Vaundy",
     "gelato pique",
-    "lib:ポケモンGO",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Nintendo Switch 2",
+    "lib:【推しの子】",
+    "lib:ポケットモンスター",
     "lib:ミャクミャク",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:羽生善治",
-    "lib:藤井風",
-    "lib:観葉植物",
-    "チェーンソーマン",
+    "lib:モンスターハンターワイルズ",
+    "lib:葬送のフリーレン",
     "哈利波特剧集"
    ],
-   "last_batch": "2026-12-08T11:55:22+00:00",
+   "last_batch": "2026-12-08T12:45:26+00:00",
    "last_error": {},
    "need": true,
-   "prog": 600,
+   "prog": 613,
    "prog_day": "2026-12-08",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "チェーンソーマン"
-   ],
-   "sig": "4fc9ee302df2",
+   "ripe": [],
+   "sig": "1625e4ad5c75",
    "token_cap": 1000000,
-   "tokens_today": 663393,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 706567,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -441,12 +432,12 @@
    "runs": 14
   },
   "2026-12-08": {
-   "batches": 41,
-   "cr": 21687147,
-   "cw": 593815,
-   "in": 530,
-   "out": 69048,
-   "runs": 10
+   "batches": 42,
+   "cr": 22039340,
+   "cw": 635205,
+   "in": 542,
+   "out": 70820,
+   "runs": 11
   }
  }
 }
