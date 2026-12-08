@@ -44,6 +44,7 @@
   "https://t.co/gq04EJZzxl": "https://images-fe.ssl-images-amazon.com/images/G/09/prime/yourprime/yourprime-client-fallback._V314779227_.png",
   "https://t.co/niLZqFpWh2": "https://i.ytimg.com/vi/JnUBe3VRcc4/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLAJ1KSKtuyRvlbKEKInfRdQUkDjtQ",
   "https://t.co/zZEzwaGTcm": "https://pbs.twimg.com/media/HYho7fgbwAA0_fF?format=webp&name=large",
+  "https://thedirect.com/article/spider-man-marvel-2027-movie-tv": "https://images.thedirect.com/media/article_full/spi27.jpg",
   "https://timeline.sohu.com/news/rzW41PlZSG": "https://n1.itc.cn/img7/adapt/wb/sohulife/2026/12/02/179622164066227260_664_2000.JPEG",
   "https://today.line.me/tw/v3/article/Op3ma1v?view=topic&referral=TOPIC-SuperHero": "https://today-obs.line-scdn.net/0hSnA35jYxDEF8ShExzZtzFkQcADBPLBZIXi9LLl9IB3ZSZkhFFXlfIgsaAm1ZfB4UXC4RdQkdVSRXc0wXSA/w1200",
   "https://topics.smt.docomo.ne.jp/amp/article/cocotte/trend/cocotte-656182": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-656182.jpg",
@@ -1302,6 +1303,27 @@
   },
   {
    "batch": 4,
+   "because": "漫威电影",
+   "date": "2026-12-08",
+   "hits": [],
+   "image": "https://images.thedirect.com/media/article_full/spi27.jpg",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "The Direct",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "Spider-Man Is The Clear Star Of Marvel’s 2027 Movie & TV Release Slate",
+   "url": "https://thedirect.com/article/spider-man-marvel-2027-movie-tv",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 4,
    "because": "哈利波特剧集",
    "date": "2026-12-08",
    "hits": [],
@@ -1364,7 +1386,7 @@
    "work": "A2O LITE"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "The Mandalorian",
    "date": "2026-12-07",
    "hits": [],
@@ -1469,7 +1491,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "FROM",
    "date": "2026-12-08",
    "hits": [],
@@ -1961,11 +1983,11 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
