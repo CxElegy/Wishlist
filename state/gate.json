@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-08T21:18:05+00:00",
+ "changed": true,
+ "checked": "2026-12-08T21:25:33+00:00",
  "fired": {
-  "at": "2026-12-08T18:39:04+00:00",
+  "at": "2026-12-08T21:25:33+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,19 +106,19 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 2
+   "edit": 3
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-08T18:39:04+00:00",
+    "at": "2026-12-08T21:25:33+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 106,
-    "resp": "cse_01W4x6f69pEzN9oo1CDvLMts",
-    "sig": "41abe26bec2f"
+    "prog": 169,
+    "resp": "",
+    "sig": "edb9b5bed21d"
    },
    "items": [
     "Astrae Oratio",
@@ -141,11 +141,13 @@
    "need": true,
    "prog": 169,
    "prog_day": "2026-12-09",
-   "ripe": [],
-   "sig": "ced0fd7d4b86",
+   "ripe": [
+    "Astrae Oratio"
+   ],
+   "sig": "edb9b5bed21d",
    "token_cap": 1000000,
    "tokens_today": 183634,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
