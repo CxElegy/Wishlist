@@ -110,18 +110,18 @@
   "哈利波特剧集": 45,
   "GTA 6": 90,
   "三星手机": 75,
-  "周杰伦": 14,
+  "周杰伦": 18,
   "dota2": 22,
   "Astrae Oratio": 10,
-  "MMORPG 新作": 12,
+  "MMORPG 新作": 16,
   "The Mandalorian": 3,
   "チェーンソーマン": 4,
-  "滑雪": 9,
+  "滑雪": 12,
   "Vaundy": 8,
   "ILLIT": 27,
-  "绝区零": 8,
+  "绝区零": 12,
   "あつ森": 1,
-  "猫用品": 3,
+  "猫用品": 6,
   "A2O LITE": 10,
   "gelato pique": 3,
   "星巴克马克杯": 3,
@@ -391,6 +391,16 @@
  ],
  "周杰伦": [
   {
+   "headline": "周杰伦郑州演唱会官宣定档",
+   "highlight": "官宣定档",
+   "blurb": "周杰伦2027《双截棍 郑州》嘉年华演唱会审批通过，官方宣布定档。",
+   "weight": "hero",
+   "refs": [
+    17,
+    15
+   ]
+  },
+  {
    "headline": "周杰伦时隔十年重返广州开唱 连唱三场",
    "highlight": "连唱三场",
    "blurb": "12月4日至6日，周杰伦在广州天河体育中心连开三场演唱会，时隔十年重返广州。日本・大阪の公演情報はこの束にはなし。",
@@ -580,7 +590,10 @@
    "refs": [
     9,
     10,
-    8
+    8,
+    14,
+    13,
+    16
    ]
   },
   {
@@ -661,6 +674,33 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "異例の高温・雨…プレオープンしたものの雪不足で滑走できず・影響各所に 山形・米沢市天元台高原スキー場",
+   "highlight": "雪不足",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "【12月19日オープン】平スキー場＆だいらスノーパーク｜2026–27シーズンのご案内",
+   "highlight": "12月19日オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "奥大山スキー場で雪崩が発生し4人が亡くなった事故から16年 慰霊献花式で一人一人が再発防止を誓う",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
    ]
   }
  ],
@@ -754,7 +794,8 @@
    "blurb": "The official Zenless Zone Zero account teases a Honkai Star Rail crossover with Pom-Pom on a hover bus.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
@@ -778,6 +819,15 @@
     "date": "2026-12-09",
     "label": "イベント開始"
    }
+  },
+  {
+   "headline": "《絕區零》animate Gratte 聯名12/9台北、香港開跑！12款杯墊與主題餐飲一次看！",
+   "highlight": "12/9",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
   }
  ],
  "あつ森": [],
@@ -798,6 +848,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "愛猫から“信頼されている”と感じる？ 飼い主さんの体験談＆獣医師解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],

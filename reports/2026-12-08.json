@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "79ff8a3734c0",
+ "edit_sig": "47d427e1d53e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -184,36 +184,6 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 13,
-     "source": "뉴스탭",
-     "title": "무협 MMORPG ‘천상비M2’ PC·모바일 동시 출시",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zb204TjdsbXB6SThwaVJTOVJQajgzYlU3MW5ZVkEzQWNTSlNhc2VfV1RpZ25jbE9oNFpRX3RZQ2V2TXJWS25qOXVIVG5tVGFMbVE0cjJPUHhOWWh3QU5ma0xicEM2bTUycGwtRA?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 14,
-     "source": "게임메카",
-     "title": "プレイスタイルで能力値が成長、MMORPG「天聖碑M2」正式リリース",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rWk5NRklIVkRlUjlkdzJKS1ljTVA5MXNQYWw5a0hFMjkxRlYwQXJ5MVlzNnVYb0ZFZi04NE1ZTzdCOFpCVVdJVmZPM2U0WDJhVnNkWUVyX3VYZw?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 15,
-     "source": "컨슈머타임스",
-     "title": "넷마블 '블레이드·소울 레볼루션' 8주년…성장 구조 바꾼 서버 '환골탈태' 출시",
-     "url": "https://www.cstimes.com/news/articleView.html?idxno=731055"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 16,
-     "source": "게임메카",
-     "title": "플레이에 따라 능력치 성장, MMORPG '천상비M2' 정식 출시",
-     "url": "https://www.gamemeca.com/view.php?gid=1785101"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -263,29 +233,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 10,
-     "source": "日テレNEWS NNN",
-     "title": "奥大山スキー場で雪崩が発生し4人が亡くなった事故から16年 慰霊献花式で一人一人が再発防止を誓う 鳥取県江府町",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnZjN2Y2MWhUMEVIc2cyM1pIMVdfZVpnWnU2ckNFQTVCVVB1aVlYYms4RFRobG1LTHNFNkpTRTF5RTJmNnVaT3JoUnhFMGxxMHc4X09LRHhrWl9WOUJ1dkZiMkgyTnhTU1llWXdBaTlRdWRJVkRiVG90NDFhb01mSWVHUHE5Zzg?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 11,
-     "source": "さど観光ナビ",
-     "title": "【12月19日オープン】平スキー場＆だいらスノーパーク｜2026–27シーズンのご案内",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fZGlwNkw2ck1Ia3I5bmthX2QzaHdwZHhUT3lrQTdRd0V2NjJmSzFGM2dhc0JhSUN6MHlqRU9uZ3pPWnl4S0hWZHhMNTV2ZHp5VjRNLVh6RQ?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 12,
-     "source": "tenki.jp",
-     "title": "異例の高温・雨…プレオープンしたものの雪不足で滑走できず・影響各所に 山形・米沢市天元台高原スキー場",
-     "url": "https://tenki.jp/news/fnn/981817c2-1d1a-40d1-81b8-80c84699d882.html"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -336,6 +283,36 @@
      "image": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c52b8990-a14b-4319-af44-82f313ac6f4d.jpg",
      "image_via": "og:image",
      "url": "https://www.travelvoice.jp/20261203-160944",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "異例の高温・雨…プレオープンしたものの雪不足で滑走できず・影響各所に 山形・米沢市天元台高原スキー場",
+     "highlight": "雪不足",
+     "image": "https://fnn.ismcdn.jp/mwimgs/9/2/-/img_922eee9d4abf2bd2c07a296948bbd86320792.jpg",
+     "image_via": "og:image",
+     "url": "https://tenki.jp/news/fnn/981817c2-1d1a-40d1-81b8-80c84699d882.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "【12月19日オープン】平スキー場＆だいらスノーパーク｜2026–27シーズンのご案内",
+     "highlight": "12月19日オープン",
+     "image": "https://www.visitsado.com/media/images/common/ogp_jp.jpg",
+     "image_via": "og:image",
+     "url": "https://www.visitsado.com/information/31020/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "奥大山スキー場で雪崩が発生し4人が亡くなった事故から16年 慰霊献花式で一人一人が再発防止を誓う",
+     "highlight": "",
+     "image": "https://image.gallery.play.jp/nkt-news/articles/7d5613028efe4318aa76815faa6ee2c9/502b7ea1-9104-43c1-98a5-56e00c81a1e4.jpg?w=1200",
+     "image_via": "og:image",
+     "url": "https://news.ntv.co.jp/n/nkt/category/society/nk0e74260fe28d45da897a90bae3d5e513",
      "weight": "normal"
     }
    ],
@@ -799,42 +776,16 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 16,
-     "source": "udn 女子漾",
-     "title": "周杰倫的名字竟變成「很多蛋」？台灣人玩台語諧音梗太有才！",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kNDdmOGlycFRtbEl6Mnk0SXJnREJ0VjR0RlVrbkt6OFh3TW9kakFJY1o2bHY5Y1FkNHREdi1NOUxaRnItR3ptbGFWa3NxOC03UzRoU3NlTGtrMjNB?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 18,
-     "source": "新浪网",
-     "title": "周杰伦广州站连唱听妈妈的话最长的电影开不了口",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tWmxPN01BTGtSeXZyNXowMkEzSEc4Q3g4bzV1Q1NIcFFtQW9ETDZUUklzaG5SNWZFbkUyd1JfRlpNVjlEZThRZFgtNVRuSTYtLWtFSC0ydTJuSjB6UnVhcFNNb1F3RTFZeFIwZkxEMWhvcnc?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "周杰伦2027《双截棍 郑州》嘉年华演唱会审批通过，官方宣布定档。",
      "date": "2026-12-08",
-     "headline": "周杰伦2027《双截棍 郑州》嘉年华演唱会定档官宣",
-     "highlight": "",
+     "headline": "周杰伦郑州演唱会官宣定档",
+     "highlight": "官宣定档",
      "image": "https://x0.ifengimg.com/res/2026/C2708BE43B475687AC901ACDB2230D4954A5EF74_size73_w870_h492.jpg",
      "image_via": "同一件事的别家报道 feng.ifeng.com",
      "url": "https://www.zhengguannews.cn/news/512729.html",
-     "weight": "hero"
-    },
-    {
-     "blurb": "",
-     "date": "2026-12-08",
-     "headline": "审批通过！周杰伦郑州演唱会官宣定档",
-     "highlight": "",
-     "image": "https://x0.ifengimg.com/res/2026/8CD3CD4539080F8554E357554F6FA9F3F7E91797_size81_w960_h481.png",
-     "image_via": "正文图（3 枚から）",
-     "url": "https://feng.ifeng.com/c/8ygVzpkaCXq",
      "weight": "hero"
     },
     {
@@ -846,6 +797,16 @@
      "image_via": "AI 挑选",
      "url": "https://news.qq.com/rain/a/20261207A0DYS200",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-06",
+     "headline": "「vivo X500 系列周杰倫限定禮盒」開箱！ 原來周杰倫設計了一個增距鏡專用收納袋",
+     "highlight": "",
+     "image": "https://onegeek1979.com/wp-content/uploads/2026/12/IMG_4282.png",
+     "image_via": "og:image",
+     "url": "https://onegeek1979.com/news/100821",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
@@ -864,41 +825,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 10,
-     "source": "게임메카",
-     "title": "젠레스 존 제로 3.4 업데이트, 붕괴: 스타레일 콜라보 S급 에이전트 로빈 무료 지급",
-     "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_androidfree&gid=1785120"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 11,
-     "source": "Howl.Link",
-     "title": "#ZenlessZoneZero サンブリンガー - 当麻ゆうのうごイラ - pixiv",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE44cDFJcVhWOThiN1doZjg3STYtVzBjTzIzNEdCamo3MVRXY3hTblBBTng3ZmswcWVCbUc0?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 12,
-     "source": "news.qq.com",
-     "title": "绝区零3.4卡池流水登顶！挽昼力压王者拿下畅销榜第一？！",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tUGZnaDBzXzJUWG5RSS1tZUZ4RmEybTh2MURrMnBOVGNpelZYNnJvdjM4ZmI3VXJYS0dfMG04TlA0b21SdmFQTzNYb2IxUVZKaE1kZXdR?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-07",
-     "headline": "《絕區零》animate Gratte 聯名12/9台北、香港開跑！12款杯墊與主題餐飲一次看！",
-     "highlight": "",
-     "image": "https://assets.juksy.com/files/articles/157079/6b1776806b58a.png",
-     "image_via": "og:image",
-     "url": "https://www.juksy.com/article/157079",
-     "weight": "hero"
-    },
     {
      "blurb": "The official Zenless Zone Zero account teases a Honkai Star Rail crossover with Pom-Pom on a hover bus.",
      "date": "2026-12-06",
@@ -931,6 +859,16 @@
      "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-tea-party-event-runs-december-9-to-january-4.jpg",
      "image_via": "og:image",
      "url": "https://happygamer.com/zenless-zone-zero-tea-party-event-december-9-rewards-192930/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "《絕區零》animate Gratte 聯名12/9台北、香港開跑！12款杯墊與主題餐飲一次看！",
+     "highlight": "12/9",
+     "image": "https://assets.juksy.com/files/articles/157079/6b1776806b58a.png",
+     "image_via": "og:image",
+     "url": "https://www.juksy.com/article/157079",
      "weight": "normal"
     }
    ],
@@ -1158,29 +1096,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-01",
-     "n": 4,
-     "source": "ライブドアニュース",
-     "title": "猫の『お気に入りの爪とぎ』を飼い主が使ってみた結果…まさかの反応に爆笑の声続出「縄張り意識よしっ！」「おもしろすぎるｗ」",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92M1llanhNSWtEY3pmVUtyUG56N2NLakh0akVIUEMzMHpKRGFOc0JydzQ5bWFVNS1IZ21NV1RiT01SUlI3ODVIQWpMc1V4VE1Ya3dMYWhGYktSdi1VSTFn?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 5,
-     "source": "Ingredients Network",
-     "title": "Contaminants in cat food: How to keep them under control",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOci14TGNUMnFjd3JUMXJJLUtKR2x1RXZLNkdaOEtMMV8xRHdvR0o3RFlSeDI2dXpRY2FJVlNSeVVxU3NGU20xU2lTdDdkb0Q1TXBUOG5PVUx0OXZVOGRZanpjaGw0Y1ZCcjRmS29mdXNlRTlPc2xCcEU1Q2hRODRxNGVncHREZ2Z6TXJkR3RqaHpMRXBUX1pSWmZScDRfaEk?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 6,
-     "source": "ｄメニューニュース",
-     "title": "愛猫から“信頼されている”と感じる？ 飼い主さんの体験談＆獣医師解説（ねこのきもち WEB MAGAZINE）",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeGR3LVF4YjhremVrZ2FBRXhEdGFZb29QdEM2OXhrQXNBTHVOQUFwekd2QUxxRGxxaDctZTl5RTlKLXc4eDFZRld6UnpCejNuWDFlcjBNVDhEcVpOSEhpbDBNS2xQYnh2V3dxdG5JdFE0RzNlLVNydHljTnBMc2VRbg?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -1201,6 +1116,16 @@
      "image": "https://www.fashion-press.net/img/news/154244/top.jpg?1796284463",
      "image_via": "og:image",
      "url": "https://www.fashion-press.net/news/154244",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "愛猫から“信頼されている”と感じる？ 飼い主さんの体験談＆獣医師解説",
+     "highlight": "",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cat_benesse/m_cat_benesse-100839.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/cat_benesse/life/cat_benesse-100839",
      "weight": "normal"
     }
    ],

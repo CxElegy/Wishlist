@@ -74,12 +74,6 @@
   "v": 3,
   "blur": 0.411
  },
- "http://n.sinaimg.cn/sinakd20261206s/693/w640h853/20261206/03cd-35af10e60bc97659d3e21d9692c571df.jpg": {
-  "w": 640,
-  "h": 853,
-  "target": 1280,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261206s/700/w540h960/20261206/70c5-d4cc0b8aa4383005cf770f27f6cd81a0.jpg": {
   "w": 540,
   "h": 960,
@@ -1892,6 +1886,12 @@
   "target": 720,
   "v": 3
  },
+ "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/08113300/jp-prt-68296-126-1-261208033258277.jpeg": {
+  "w": 1950,
+  "h": 1300,
+  "target": 720,
+  "v": 3
+ },
  "https://d2l930y2yx77uc.cloudfront.net/production/social_images/721d6186e00e70c129e446d549202e841d6cac02.png": {
   "w": 1280,
   "h": 670,
@@ -2113,6 +2113,12 @@
   "w": 1200,
   "h": 669,
   "target": 1280,
+  "v": 3
+ },
+ "https://fnn.ismcdn.jp/mwimgs/9/2/-/img_922eee9d4abf2bd2c07a296948bbd86320792.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
   "v": 3
  },
  "https://fox47.com/resources/media2/16x9/698/1320/157x77/90/7eb7df25-fa44-40d3-b590-89b6e1a19c5b-Screenshot20260417at10.53.28AM.png": {
@@ -3276,8 +3282,9 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/cat_benesse/m_cat_benesse-100839.jpg": {
   "w": 560,
   "h": 560,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.371
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-656182.jpg": {
   "w": 512,
@@ -5193,6 +5200,12 @@
   "target": 720,
   "v": 3
  },
+ "https://onegeek1979.com/wp-content/uploads/2026/12/IMG_4282.png": {
+  "w": 2560,
+  "h": 1920,
+  "target": 720,
+  "v": 3
+ },
  "https://otakuma.net/wp/wp-content/uploads/2026/12/lineage_classic_01.jpg": {
   "w": 800,
   "h": 600,
@@ -5607,6 +5620,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.365
+ },
+ "https://q2.itc.cn/q_70/images03/20261207/4bc248a13c784bff93fae61acc1c8e95.jpeg": {
+  "w": 6240,
+  "h": 4160,
+  "target": 720,
+  "v": 3
  },
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
@@ -8659,12 +8678,6 @@
    0.95
   ],
   "p": null
- },
- "https://x0.ifengimg.com/res/2026/8CD3CD4539080F8554E357554F6FA9F3F7E91797_size81_w960_h481.png": {
-  "w": 960,
-  "h": 481,
-  "target": 1280,
-  "v": 3
  },
  "https://x0.ifengimg.com/res/2026/C2708BE43B475687AC901ACDB2230D4954A5EF74_size73_w870_h492.jpg": {
   "w": 870,
