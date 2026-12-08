@@ -1,29 +1,24 @@
 {
  "date": "2026-12-09",
- "edit_sig": "9addd7f134b4",
+ "edit_sig": "d45c9fdb8044",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-08",
-     "n": 1,
-     "source": "게임동아",
-     "title": "[동영상] 엔씨 아스오라, AGF에서 굿즈 뭐 팔았을까?",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWUWJ5ZndfRGhKc2ZvSEIyVUZyR1JiUDJESGlYcmthZjZ4cF9TY1RweEhuWUU3aXBOUUwwOFVhM2NfUHZn?oc=5"
-    },
-    {
+     "blurb": "엔씨가 AGF 2026에서 '아스트라에 오라티오' 시연존 운영을 마쳤고, 현장 굿즈 판매 영상도 공개됐다.",
      "date": "2026-12-07",
-     "n": 2,
-     "source": "소비자경제",
-     "title": "\"헤드셋 쓰고 몰입 완료\"...엔씨, AGF 2026서 '아스트라에 오라티오' 시연존 운영 마쳐",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TWS1MRFBrZTRvMThKMmNsRVg1RE5ibW05emF2UDVabFd6dUlJNW9fUkIyWnZzendqcWhBTHpYb1lxSm5Zb2hMbUpjZ1pUTXdxV3NpYWpyVzBqaWVQUUlMOFh0cmljOGdROWN3?oc=5"
+     "headline": "헤드셋 쓰고 몰입 완료...엔씨, AGF 2026서 '아스트라에 오라티오' 시연존 운영 마쳐",
+     "highlight": "AGF 2026서",
+     "image": "https://game.donga.com/media/__sized__/images/2026/12/8/ac043c78f3864a87-thumbnail-960x540-70.jpg",
+     "image_via": "og:image（其它来源）",
+     "url": "https://www.dailycnc.com/news/articleView.html?idxno=245990",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
