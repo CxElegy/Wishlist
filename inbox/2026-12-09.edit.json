@@ -275,7 +275,8 @@
   "滑雪": 1,
   "猫用品": 1,
   "Astrae Oratio": 2,
-  "The Mandalorian": 2
+  "The Mandalorian": 2,
+  "ILLIT": 1
  },
  "绝区零": [
   {
@@ -446,6 +447,17 @@
    "price": {
     "now": "¥19,800"
    }
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT、「CDTVライブ！ライブ！クリスマス年間ランキングFes.」に出演決定！",
+   "highlight": "出演決定",
+   "blurb": "「FNS歌謡祭」「NHK紅白歌合戦」に続き3年連続出演。「You’re Under Arrest」「It’s Me」がApple Music「トップ100」で女性アーティスト最高位の3位・4位。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }

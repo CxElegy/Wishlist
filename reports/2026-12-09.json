@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "f029b25ff711",
+ "edit_sig": "82786784064f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -310,17 +310,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "「FNS歌謡祭」「NHK紅白歌合戦」に続き3年連続出演。「You’re Under Arrest」「It’s Me」がApple Music「トップ100」で女性アーティスト最高位の3位・4位。",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "korepo.com",
-     "title": "ILLIT、「CDTVライブ！ライブ！クリスマス年間ランキングFes.」に出演決定！ 「FNS歌謡祭」「NHK紅白歌合戦」に続き、3年連続出演 「You’re Under Arrest」「It’s Me」の2曲がApple Music「トップ100」ランキングで女性アーティスト最高位の3位・4位にランクイン！ | K-POP、韓国",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRmxJcVAyM2taaUZ4WXJ5Y0lUUW1TejRfWEd5TkgxUVpydlhVUlZWZ01jRnlVZnY4YkdVdEE2WWpPNmFLVlEyMlNVcw?oc=5"
+     "headline": "ILLIT、「CDTVライブ！ライブ！クリスマス年間ランキングFes.」に出演決定！",
+     "highlight": "出演決定",
+     "image": "https://korepo.com/wp-content/uploads/2026/12/4a9cdf3e7cb66461ddc6e7037368bfb3.jpg",
+     "image_via": "og:image",
+     "url": "https://korepo.com/archives/1740285",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
