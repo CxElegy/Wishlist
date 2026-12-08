@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "edit_sig": "91fe05bffe94",
+ "edit_sig": "22c109a16ccc",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -219,29 +219,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 7,
-     "source": "報新聞 Mega News",
-     "title": "白馬岩岳12月18日開季 首推雪上摩托車之旅、新增優先搭乘「金卡」",
-     "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQRmJCWkpXVDg0MFhzSy1fN1FyUVVCSy1xTVU5LWVSVEU0bldkOExQQXlfbjk3am0zR0tIajlMUzk3R0JpSHUzUXcwVzJjeWRZWHduXzZrbXI1aElxTF85VkJ6WnhUMjE3MzJFMFU2UHJEejYycTJPNk5iMy1aQzJmYXVaSXJqcjg1Q1k2REc0RWZnZ3NUWWtTbG1IbW4xYURQQWxzdF9XMlp5RjNjV3h3NXJCUG1FRWRDSVNwak1YeG9iSm1hbld3eDBUbFVpTWl5RFB2cFJyXy1QR2x2NUVIXy16T002R1lyUTd4aDJBUEttcG16d2pOS2J3ZDhJZm9ocDV0UEY5cjRjcUl5VVFscmtuLXVhcVhCV1RPV2dKTFZUTGtuS0cxZG5oMTJjSlpuSWRCR3A3ZkNudG10cEVkZ1JEa3R6OWxycmFNakVBVHVqNExqellTX05xajFrNThD?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 8,
-     "source": "Infoseek",
-     "title": "白馬岩岳マウンテンリゾートに「スノーモービルツアー」が初登場12月18日より2026-2027ウィンターシーズン営業を開始！",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fenMyYk5SMWJLbFltcDBFcGVYYXZOQmNnMmIxZDJ4LUdpVkpRSkRFeXZJaXNvcHQ2eGJEalBKZ1JUTW9BcXFnLTEwdFRHOElJU1Zqcko5cFlhYXFpNHpQeXVBdDlxdlB5QktaRC1KNi04UQ?oc=5"
-    },
-    {
-     "date": "2026-12-03",
-     "n": 9,
-     "source": "トラベルボイス",
-     "title": "星野リゾート トマム、今冬の新サービスを続々展開、ゲレンデ直結の新拠点や医師常駐のクリニック、道民向け割引も",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42aVE3Q0VOdi1hbXFRV3BmTGl5d1ptXzFJUDNIQlVMWW5lNUFkd2VURjNjTi1qQ0t0VUs0R1E1VTdWQmhDTWFaYTJBT0cxNHh4VlZPRw?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -272,6 +249,26 @@
      "image": "https://fnn.ismcdn.jp/mwimgs/4/3/1200/img_43bdf4426a405cfe5e62cdf897a83703131258.jpg",
      "image_via": "og:image",
      "url": "https://www.fnn.jp/articles/-/1156584",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "白馬岩岳マウンテンリゾートに「スノーモービルツアー」が初登場 12月18日より2026-2027ウィンターシーズン営業を開始",
+     "highlight": "12月18日",
+     "image": "https://prtimes.jp/img/68296/126/resize/d68296-126-fb98314624d867261d89-0.jpg",
+     "image_via": "正文图（2 枚から）",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000126_000068296/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-03",
+     "headline": "星野リゾート トマム、今冬の新サービスを続々展開、ゲレンデ直結の新拠点や医師常駐のクリニック、道民向け割引も",
+     "highlight": "",
+     "image": "https://www.travelvoice.jp/wp-content/uploads/2026/12/c52b8990-a14b-4319-af44-82f313ac6f4d.jpg",
+     "image_via": "og:image",
+     "url": "https://www.travelvoice.jp/20261203-160944",
      "weight": "normal"
     }
    ],

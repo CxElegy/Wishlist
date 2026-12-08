@@ -963,12 +963,6 @@
   "target": 720,
   "v": 3
  },
- "https://ascii.jp/img/2026/12/03/4560257/xl/5f81cc7da4768409.jpg?20200122": {
-  "w": 1200,
-  "h": 797,
-  "target": 1280,
-  "v": 3
- },
  "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-02-10-pm-2961-1796325108563.jpg?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
@@ -2794,6 +2788,12 @@
   "w": 1423,
   "h": 800,
   "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iKLn8.img": {
+  "w": 1204,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iO0HQ.img": {
@@ -5586,8 +5586,9 @@
  "https://prtimes.jp/img/68296/126/resize/d68296-126-fb98314624d867261d89-0.jpg": {
   "w": 650,
   "h": 488,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.365
  },
  "https://q2.itc.cn/q_70/images03/20261207/4bc248a13c784bff93fae61acc1c8e95.jpeg": {
   "w": 6240,
@@ -8454,6 +8455,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.414
+ },
+ "https://www.travelvoice.jp/wp-content/uploads/2026/12/c52b8990-a14b-4319-af44-82f313ac6f4d.jpg": {
+  "w": 800,
+  "h": 534,
+  "target": 720,
+  "v": 3
  },
  "https://www.uhb.jp/news/data/64002/image.jpg?v=1796129192": {
   "w": 480,
