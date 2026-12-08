@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-08T22:31:09+00:00",
+ "checked": "2026-12-08T22:36:27+00:00",
  "fired": {
-  "at": "2026-12-08T21:25:33+00:00",
+  "at": "2026-12-08T22:36:27+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,19 +106,19 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 3
+   "edit": 4
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-08T21:25:33+00:00",
+    "at": "2026-12-08T22:36:27+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 169,
-    "resp": "cse_01W4x6f8RStifCHGH2YEFZq9",
-    "sig": "edb9b5bed21d"
+    "prog": 182,
+    "resp": "",
+    "sig": "a3a203d5e7cc"
    },
    "items": [
     "A2O LITE",
@@ -152,12 +152,15 @@
    "prog": 182,
    "prog_day": "2026-12-09",
    "ripe": [
+    "FROM",
     "GTA 6",
+    "dota2",
+    "あつ森",
     "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "sig": "2f469ed46fa1",
+   "sig": "a3a203d5e7cc",
    "token_cap": 1000000,
    "tokens_today": 232915,
    "why": "整理待ちの記事 177 件（24 版面・AI 編集まで版面に載らない）"
