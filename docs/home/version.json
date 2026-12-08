@@ -1,32 +1,32 @@
 {
- "admin": "31fbd23e2150",
- "admin-ai": "3a4a1c6971c0",
+ "admin": "60a2691cecd2",
+ "admin-ai": "6b8592b7dae5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "64ee8b36"
+   "0cf5f253"
   ],
   "tokens": [
    "AI 編集のトークン",
    "00a70aaf"
   ]
  },
- "admin-boards": "6854ad52dda0",
+ "admin-boards": "3e59b25a94df",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "1be7f713"
+   "99b57f80"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "f64f1a72a32e",
+ "admin-emblem": "7464d5cdc0d5",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "7262d960"
+   "9e9acdce"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "d8662830ef6d",
+ "admin-now": "252713145dce",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "f25e5f7d"
+   "d86a2c28"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "141e247d"
+   "d050fcb8"
   ],
   "term-panel": [
    "ライブログ",
-   "a546d2ce"
+   "e4f093df"
   ]
  },
- "admin-system": "c688a50dea6f",
+ "admin-system": "3a0f0eb18ab5",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "1345d753"
+   "7c234fc2"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "8242dfda"
+   "a79807e9"
   ]
  },
  "admin_marks": {},
- "heat": "fc59dec97fad",
+ "heat": "6349ad720ffc",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "6102b7ea"
+   "5ebb2463"
   ],
   "ranking": [
    "ランキング",
-   "c9a8f6a2"
+   "93c43faf"
   ]
  },
- "index": "afbb5d2ff568",
+ "index": "f636759e3081",
  "index_marks": {
   "front": [
    "トップ",
-   "abb40e00"
+   "c74684bf"
   ],
   "picks": [
    "気になるかも？",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "d56d5058"
+   "ed4641d7"
   ],
   "w-b867582f": [
    "あつ森",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "4c526395"
+   "6df8b90a"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "d1f01f69"
   ]
  },
- "updated": "12.08 09:26",
+ "updated": "12.08 09:31",
  "wishlist": "1269a980debc"
 }
