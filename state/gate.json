@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-08T17:35:22+00:00",
+ "checked": "2026-12-08T18:39:04+00:00",
  "fired": {
-  "at": "2026-12-08T17:35:22+00:00",
+  "at": "2026-12-08T18:39:04+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,38 +106,29 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 1
+   "edit": 2
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-08T17:35:22+00:00",
+    "at": "2026-12-08T18:39:04+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 0,
-    "resp": "cse_01W4x6f7JbMzGD4P9MkiSHJo",
-    "sig": "16af0e1e0b47"
+    "prog": 106,
+    "resp": "",
+    "sig": "41abe26bec2f"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
+    "FROM",
     "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "Vaundy",
     "dota2",
-    "gelato pique",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Nintendo Switch 2",
-    "lib:iPhone",
-    "lib:【推しの子】",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:葬送のフリーレン",
     "あつ森",
     "三星手机",
     "周杰伦",
@@ -147,27 +138,27 @@
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-08T14:48:57+00:00",
+   "last_batch": "2026-12-08T17:48:11+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 106,
    "prog_day": "2026-12-09",
    "ripe": [
+    "A2O LITE",
     "GTA 6",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "あつ森",
+    "MMORPG 新作",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
+    "滑雪",
     "漫威电影",
+    "猫用品",
     "绝区零"
    ],
-   "sig": "16af0e1e0b47",
+   "sig": "41abe26bec2f",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 203 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 72041,
+   "why": "整理待ちの記事 71 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -176,23 +167,23 @@
     "チェーンソーマン",
     "dota2",
     "哈利波特剧集",
-    "漫威电影",
+    "FROM",
     "GTA 6",
     "あつ森",
     "The Mandalorian",
     "Astrae Oratio",
     "绝区零",
     "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "8d1e9f565103",
-   "waiting": [
-    "FROM",
-    "ぐでたま",
+    "A2O LITE",
     "周杰伦"
    ],
-   "why": "足りない 12 版面（Actions で Python が埋める）・失敗 3 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "c949e4f69ae0",
+   "waiting": [
+    "ぐでたま",
+    "漫威电影"
+   ],
+   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 2 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -467,6 +458,14 @@
    "in": 576,
    "out": 76399,
    "runs": 12
+  },
+  "2026-12-09": {
+   "batches": 2,
+   "cr": 972647,
+   "cw": 64167,
+   "in": 25,
+   "out": 7849,
+   "runs": 1
   }
  }
 }
