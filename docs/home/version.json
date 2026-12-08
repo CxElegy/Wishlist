@@ -1,32 +1,32 @@
 {
- "admin": "832be4b253b0",
- "admin-ai": "1caefc958636",
+ "admin": "6f929b2a6ebf",
+ "admin-ai": "b869ee9b0dc6",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "ac3c159c"
+   "17f7f13b"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "10b24f1c"
+   "850abf82"
   ]
  },
- "admin-boards": "bd44932493bc",
+ "admin-boards": "cf3d875ceef8",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "19004e6c"
+   "2368f663"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "3078adce80da",
+ "admin-emblem": "a03ce14bfd48",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "e225efb6"
+   "abb8d55c"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "d4cb532f7ca8",
+ "admin-now": "8fc7dfd68e86",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "9a907451"
+   "e4f606e4"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "db41743a"
+   "57698814"
   ]
  },
- "admin-system": "10e969963b28",
+ "admin-system": "41a0b617e8db",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "e56007ce"
+   "cd22bf4e"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "e3f0370b"
+   "4dbbe821"
   ]
  },
  "admin_marks": {},
- "heat": "9b9f9073188f",
+ "heat": "6d795b06a0b5",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "47ca58d1"
+   "83f8fcd0"
   ],
   "ranking": [
    "ランキング",
-   "721332f8"
+   "d9f4aa79"
   ]
  },
- "index": "10f5cb1988c5",
+ "index": "caa2df3f8e2a",
  "index_marks": {
   "front": [
    "トップ",
-   "fd49e0ee"
+   "abb40e00"
   ],
   "picks": [
    "気になるかも？",
@@ -129,7 +129,7 @@
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "8a42ee0a"
+   "c91b517f"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "d20b15ef"
+   "87c5b32f"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "d1f01f69"
   ]
  },
- "updated": "12.08 14:45",
+ "updated": "12.08 14:50",
  "wishlist": "47ff8b1b3964"
 }

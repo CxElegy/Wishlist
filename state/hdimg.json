@@ -3229,7 +3229,7 @@
  "https://img.newspim.com/news/2026/12/04/261204131408980_w.jpg": {
   "w": 1200,
   "h": 735,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://img.particlenews.com/img/id/1i5vIc_1HdKSEMc00": {
@@ -5192,6 +5192,12 @@
   "target": 720,
   "v": 3
  },
+ "https://onegeek1979.com/wp-content/uploads/2026/12/IMG_4282.png": {
+  "w": 2560,
+  "h": 1920,
+  "target": 720,
+  "v": 3
+ },
  "https://otakuma.net/wp/wp-content/uploads/2026/12/lineage_classic_01.jpg": {
   "w": 800,
   "h": 600,
@@ -5615,12 +5621,6 @@
  "https://q5.itc.cn/q_70/images03/20261203/fa560e9361634be7968931c5a8e28b01.jpeg": {
   "w": 690,
   "h": 4062,
-  "target": 1280,
-  "v": 3
- },
- "https://q6.itc.cn/q_70/images03/20261208/f678e0b64a664e02bbb6e47d16f864b2.jpeg": {
-  "w": 831,
-  "h": 335,
   "target": 1280,
   "v": 3
  },
@@ -7569,6 +7569,12 @@
    0.492
   ]
  },
+ "https://www.bing.com/th?id=ONUT.duI82vy7N3CUI9djxq3YkA&pid=News&w=700": {
+  "w": 700,
+  "h": 282,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,
   "h": 700,
@@ -7582,12 +7588,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.378
- },
- "https://www.bing.com/th?id=ONUT.nKhBfgrIanjc8FLwfdZyxQ&pid=News&w=572": {
-  "w": 572,
-  "h": 472,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
