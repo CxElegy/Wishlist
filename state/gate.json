@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-08T05:38:21+00:00",
+ "changed": true,
+ "checked": "2026-12-08T06:18:14+00:00",
  "fired": {
   "at": "2026-12-08T05:38:21+00:00",
   "results": {
@@ -118,39 +118,22 @@
     "sig": "d5ca63d6d41e"
    },
    "items": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:牧野植物園",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-08T04:48:10+00:00",
+   "last_batch": "2026-12-08T05:50:53+00:00",
    "last_error": {},
    "need": true,
-   "prog": 390,
+   "prog": 436,
    "prog_day": "2026-12-08",
-   "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
-   ],
-   "sig": "d5ca63d6d41e",
+   "ripe": [],
+   "sig": "16943737e52f",
    "token_cap": 1000000,
-   "tokens_today": 446230,
-   "why": "整理待ちの記事 56 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 499647,
+   "why": "整理待ちの記事 7 件（5 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -443,12 +426,12 @@
    "runs": 14
   },
   "2026-12-08": {
-   "batches": 27,
-   "cr": 13216422,
-   "cw": 400073,
-   "in": 300,
-   "out": 45857,
-   "runs": 7
+   "batches": 29,
+   "cr": 13935997,
+   "cw": 449656,
+   "in": 321,
+   "out": 49670,
+   "runs": 8
   }
  }
 }
