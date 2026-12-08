@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-08T15:31:33+00:00",
+ "checked": "2026-12-08T16:18:05+00:00",
  "fired": {
   "at": "2026-12-08T14:38:44+00:00",
   "results": {
@@ -118,9 +118,6 @@
     "sig": "8a2d7830e2d9"
    },
    "items": [
-    "MMORPG 新作",
-    "Vaundy",
-    "gelato pique",
     "lib:BTS",
     "lib:King Gnu",
     "lib:Nintendo Switch 2",
@@ -128,25 +125,18 @@
     "lib:【推しの子】",
     "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
-    "lib:葬送のフリーレン",
-    "あつ森",
-    "滑雪",
-    "猫用品",
-    "绝区零"
+    "lib:葬送のフリーレン"
    ],
    "last_batch": "2026-12-08T14:48:57+00:00",
    "last_error": {},
    "need": true,
-   "prog": 617,
-   "prog_day": "2026-12-08",
-   "ripe": [
-    "Vaundy",
-    "gelato pique"
-   ],
-   "sig": "8d714305cbf8",
+   "prog": 0,
+   "prog_day": "2026-12-09",
+   "ripe": [],
+   "sig": "567c20be11c0",
    "token_cap": 1000000,
-   "tokens_today": 770437,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
