@@ -274,7 +274,8 @@
   "MMORPG 新作": 3,
   "滑雪": 1,
   "猫用品": 1,
-  "Astrae Oratio": 2
+  "Astrae Oratio": 2,
+  "The Mandalorian": 2
  },
  "绝区零": [
   {
@@ -431,6 +432,20 @@
     2,
     1
    ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "GROGU/ FLIGHT CAP ¥19,800、MANDALORIAN/ HELMET CAP ¥22,000",
+   "highlight": "¥19,800",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "price": {
+    "now": "¥19,800"
+   }
   }
  ]
 }

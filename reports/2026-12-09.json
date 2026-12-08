@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "d45c9fdb8044",
+ "edit_sig": "f029b25ff711",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -445,24 +445,22 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-08",
-     "n": 1,
-     "source": "Bluesky",
-     "title": "What's the difference between Boba Fett & the time machine operated by Marty McFly? One is a Mandalorian while the other is a manned DeLorean.",
-     "url": "https://bsky.app/profile/altspaceforce.altgov.info/post/3n45vsumuvc2o"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-04",
-     "n": 2,
-     "source": "smartmag.jp",
-     "title": "GROGU/ FLIGHT CAP ¥19,800、MANDALORIAN/ HELMET CAP ¥22,000",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pLWIzMy1HTHNOblppSlduRFhiZEVPaTBfblA2OGhibWxlRGpWa2pXUllEYWtha0pvWGlWRVZGUnhIdTUxVVFyUkJ6b3NNY2l3LUtXUnpMOWV2NDFT?oc=5"
+     "headline": "GROGU/ FLIGHT CAP ¥19,800、MANDALORIAN/ HELMET CAP ¥22,000",
+     "highlight": "¥19,800",
+     "image": "https://smartmag.jp/official/wp-content/uploads/2026/12/866dc3911765bffa3bc44b74a1ad530e-scaled.jpg",
+     "image_via": "og:image",
+     "price": {
+      "now": "¥19,800"
+     },
+     "url": "https://smartmag.jp/archives/141120/3-52x-100-2/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
