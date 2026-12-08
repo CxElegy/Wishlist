@@ -25,7 +25,9 @@
     122,
     123,
     147,
-    151
+    151,
+    165,
+    161
    ],
    "image": "Marvel Studios Head Feige on AI: \"We Haven't Figured It Out Yet\""
   },
@@ -38,7 +40,8 @@
     150,
     137,
     138,
-    144
+    144,
+    163
    ]
   },
   {
@@ -101,28 +104,29 @@
     130,
     127,
     139,
-    141
+    141,
+    166
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 152,
-  "哈利波特剧集": 45,
-  "GTA 6": 90,
-  "三星手机": 75,
-  "周杰伦": 18,
+  "漫威电影": 174,
+  "哈利波特剧集": 50,
+  "GTA 6": 106,
+  "三星手机": 91,
+  "周杰伦": 38,
   "dota2": 22,
-  "Astrae Oratio": 12,
+  "Astrae Oratio": 17,
   "MMORPG 新作": 16,
   "The Mandalorian": 3,
   "チェーンソーマン": 5,
   "滑雪": 12,
   "Vaundy": 8,
-  "ILLIT": 27,
+  "ILLIT": 30,
   "绝区零": 12,
   "あつ森": 1,
   "猫用品": 6,
-  "A2O LITE": 11,
+  "A2O LITE": 15,
   "gelato pique": 3,
   "星巴克马克杯": 3,
   "FROM": 1,
@@ -139,7 +143,8 @@
    "refs": [
     19,
     11,
-    38
+    38,
+    49
    ],
    "image": "https://www.bing.com/th?id=ONUT.L1dL6dihfSI-5trI4lghmg&pid=News&w=700"
   },
@@ -193,6 +198,18 @@
     26,
     43
    ]
+  },
+  {
+   "headline": "The Harry Potter showrunner has finally broken her silence on the JK Rowling controversy",
+   "highlight": "showrunner",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    48,
+    46,
+    50,
+    47
+   ]
   }
  ],
  "GTA 6": [
@@ -208,6 +225,20 @@
     83
    ],
    "image": "https://www.bing.com/th?id=ONUT.Uxg3pw_gu0lITGD73IcU2w&pid=News&w=700"
+  },
+  {
+   "headline": "GTA 6 Latest Patch Released, Addresses Autosave Issues and Critical Mission Progression Bugs",
+   "highlight": "Latest Patch Released",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    96,
+    106,
+    105,
+    104,
+    100,
+    94
+   ]
   },
   {
    "headline": "GTA 6 Online Rumor Points To 100-Player Chaos And $40 Standalone Play",
@@ -297,11 +328,15 @@
    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?resize=1200,628"
   },
   {
-   "headline": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch",
-   "highlight": "Dynamic Island",
+   "headline": "Samsung、Galaxy S27向けにDynamic Island風の機能をテスト",
+   "highlight": "Dynamic Island風",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    82,
+    83,
+    81,
+    86,
     3,
     10,
     19,
@@ -323,11 +358,14 @@
    ]
   },
   {
-   "headline": "Right on Time: Galaxy S27 Ultra Receives FCC Approval Ahead of Launch",
-   "highlight": "FCC Approval",
+   "headline": "Galaxy S27シリーズがFCC認証を通過か、Snapdragon搭載やWi-Fi 7対応など新情報",
+   "highlight": "FCC認証を通過",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    78,
+    77,
+    88,
     21,
     40,
     42,
@@ -337,7 +375,8 @@
     65,
     67,
     66,
-    60
+    60,
+    76
    ]
   },
   {
@@ -399,6 +438,34 @@
    "refs": [
     17,
     15
+   ]
+  },
+  {
+   "headline": "周杰伦声援梁杰财：请别再伤害在异乡努力生活的人",
+   "highlight": "请别再伤害在异乡努力生活的人",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19,
+    27,
+    36,
+    20,
+    35,
+    21,
+    22,
+    28,
+    23,
+    24,
+    25,
+    38,
+    26,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    34
    ]
   },
   {
@@ -543,7 +610,11 @@
     10,
     7,
     9,
-    11
+    11,
+    16,
+    13,
+    14,
+    15
    ]
   },
   {
@@ -553,6 +624,15 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "『アストラエ・オラティオ』エリート“巫女”「有栖川撫子」が公開！ 渋谷クラン「秀凛学院次期幹部会」が順次お披露目へ",
+   "highlight": "有栖川撫子",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
@@ -768,7 +848,8 @@
     23,
     25,
     24,
-    20
+    20,
+    28
    ]
   },
   {
@@ -796,6 +877,15 @@
    "weight": "normal",
    "refs": [
     26
+   ]
+  },
+  {
+   "headline": "ILLIT「Magnetic」、Spotify累計9億回再生突破 K-POPグループのデビュー曲として最速記録",
+   "highlight": "Spotify累計9億回再生突破",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30
    ]
   }
  ],
@@ -904,7 +994,11 @@
     7,
     8,
     9,
-    10
+    10,
+    12,
+    13,
+    14,
+    15
    ]
   }
  ],
