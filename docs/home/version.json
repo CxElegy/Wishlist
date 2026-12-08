@@ -1,6 +1,6 @@
 {
  "admin": "3a3d01091f2e",
- "admin-ai": "d3c70aa9c08e",
+ "admin-ai": "785825c1609d",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
@@ -8,7 +8,7 @@
   ],
   "tokens": [
    "AI 編集のトークン",
-   "8dcb85e4"
+   "9120e1e0"
   ]
  },
  "admin-boards": "a3c7b8dbd0ef",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "c451bdcac1a9",
+ "admin-emblem": "15188782e1fa",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "07a56686"
+   "52bab04e"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,7 +43,7 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "217ca1f4e4fd",
+ "admin-now": "31b96ff755c0",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "1bdb32f0"
+   "8148dfd3"
   ]
  },
- "admin-system": "04aabe3d7b44",
+ "admin-system": "42f741b7829a",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "b512c79e"
+   "ce855c32"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "6b514886"
+   "e1672031"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "eefd8b86"
   ]
  },
- "index": "11bceccbf2d7",
+ "index": "d013b425b932",
  "index_marks": {
   "front": [
    "トップ",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "debf990c"
+   "81a4f997"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "0d2fa2b9"
   ]
  },
- "updated": "12.08 23:34",
+ "updated": "12.08 23:39",
  "wishlist": "b66ab988ae12"
 }
