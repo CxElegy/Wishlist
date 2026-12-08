@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-08T09:18:03+00:00",
+ "checked": "2026-12-08T10:18:06+00:00",
  "fired": {
   "at": "2026-12-08T08:23:28+00:00",
   "results": {
@@ -122,34 +122,26 @@
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "ILLIT",
-    "Vaundy",
     "dota2",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
+    "lib:F1",
+    "lib:NBA",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "チェーンソーマン",
-    "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-08T09:14:31+00:00",
+   "last_batch": "2026-12-08T09:23:37+00:00",
    "last_error": {},
    "need": true,
-   "prog": 494,
+   "prog": 508,
    "prog_day": "2026-12-08",
-   "ripe": [
-    "Vaundy",
-    "滑雪"
-   ],
-   "sig": "36fd9d1d1348",
+   "ripe": [],
+   "sig": "9893cd7b83ac",
    "token_cap": 1000000,
-   "tokens_today": 589265,
-   "why": "整理待ちの記事 111 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 598874,
+   "why": "整理待ちの記事 69 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -442,11 +434,11 @@
    "runs": 14
   },
   "2026-12-08": {
-   "batches": 37,
-   "cr": 19016789,
-   "cw": 527360,
-   "in": 464,
-   "out": 61441,
+   "batches": 39,
+   "cr": 20343212,
+   "cw": 534826,
+   "in": 495,
+   "out": 63553,
    "runs": 9
   }
  }
