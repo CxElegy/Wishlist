@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-08T22:36:27+00:00",
+ "checked": "2026-12-08T23:18:13+00:00",
  "fired": {
   "at": "2026-12-08T22:36:27+00:00",
   "results": {
@@ -123,47 +123,32 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "FROM",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
-    "あつ森",
+    "lib:ブラッククローバー 第2期",
+    "lib:ミャクミャク",
+    "lib:宇宙・ロケット",
+    "lib:宮崎駿",
+    "lib:将棋",
+    "lib:恐竜",
+    "lib:星野源",
+    "lib:生成AI",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-08T21:42:09+00:00",
+   "last_batch": "2026-12-08T22:46:13+00:00",
    "last_error": {},
    "need": true,
-   "prog": 182,
+   "prog": 258,
    "prog_day": "2026-12-09",
-   "ripe": [
-    "FROM",
-    "GTA 6",
-    "dota2",
-    "あつ森",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "a3a203d5e7cc",
+   "ripe": [],
+   "sig": "1ab1b34b5ae2",
    "token_cap": 1000000,
-   "tokens_today": 232915,
-   "why": "整理待ちの記事 177 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 344633,
+   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -464,12 +449,12 @@
    "runs": 12
   },
   "2026-12-09": {
-   "batches": 8,
-   "cr": 3412275,
-   "cw": 212548,
-   "in": 96,
-   "out": 20271,
-   "runs": 4
+   "batches": 10,
+   "cr": 5051508,
+   "cw": 316365,
+   "in": 142,
+   "out": 28126,
+   "runs": 6
   }
  }
 }
