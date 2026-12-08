@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-07T10:49:15+00:00",
-"text": "2026-12-07 第 1 バッチを出刊：三星手机（1 版面・8 本・残り 10 版面） · token 新規入力 4.5万・キャッシュ読み 50.0万・出力 2,302",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.59,
-"mem_total": 16868765696,
-"mem_free": 15723520000,
-"disk_used": 10440912896,
-"disk_free": 63369609216,
-"disk_total": 73810522112,
-"peak": 695128064
-},
-"batch": 1,
-"boards": [
-"三星手机"
-],
-"stories": 8,
-"left": 10,
-"edited": 20,
-"run": 1796640064.2775424,
-"tok": {
-"in": 16,
-"cw": 45099,
-"cr": 499650,
-"out": 2302,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 547067
-},
-{
 "at": "2026-12-07T10:59:39+00:00",
 "text": "2026-12-07 第 2 バッチを出刊：GTA 6（1 版面・5 本・残り 9 版面） · token 新規入力 3,050・キャッシュ読み 30.1万・出力 1,460",
 "level": "ok",
@@ -2123,5 +2091,51 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 613599
+},
+{
+"at": "2026-12-08T18:52:21+00:00",
+"text": "2026-12-09 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy、gelato pique ほか 9（15 版面・35 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 87.9万・出力 5,298",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.42,
+"mem_total": 16868749312,
+"mem_free": 16004308992,
+"disk_used": 10453508096,
+"disk_free": 63357014016,
+"disk_total": 73810522112,
+"peak": 946253824
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"BLEACH Mirrors High",
+"GTA 6",
+"MMORPG 新作",
+"Vaundy",
+"gelato pique",
+"ぐでたま",
+"チェーンソーマン",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"滑雪",
+"漫威电影",
+"猫用品",
+"绝区零"
+],
+"stories": 35,
+"left": 0,
+"edited": 14,
+"run": null,
+"tok": {
+"in": 25,
+"cw": 54316,
+"cr": 879452,
+"out": 5298,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 939091
 }
 ]

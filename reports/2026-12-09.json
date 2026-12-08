@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "777ea103e15b",
+ "edit_sig": "9addd7f134b4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -148,17 +148,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "エルニーニョの影響で日本は暖冬、スキー場は降雪を待ちわびている。",
      "date": "2026-12-07",
-     "n": 1,
-     "source": "联合早报",
-     "title": "厄尔尼诺带来暖冬 日本滑雪场苦盼降雪",
-     "url": "https://www.zaobao.com.sg/news/world/story20261208-10124794"
+     "headline": "厄尔尼诺带来暖冬 日本滑雪场苦盼降雪",
+     "highlight": "暖冬",
+     "image": "https://cassette.sphdigital.com.sg/image/zaobao/042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c",
+     "image_via": "AI 挑选",
+     "url": "https://www.zaobao.com.sg/news/world/story20261208-10124794",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -340,29 +342,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 7,
-     "source": "BigGo Finance",
-     "title": "Samsung's Own 'Dynamic Island' Surfaces in Next OS Beta, May Debut on Galaxy S27",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NDJBZnNlazd6Y3AzN3FHUmY1YzNnM215VnJ1cXdyT2JyOUNKM3lJcEZ1dFNWa0xBYmFHWXk2dzBvZXVJMjU0V250a2NtcENhVWlTTVR5bnl3YTFEcy1qbjQ0aTBfTlNKZHpqWjd1N085RzlIOEE?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 8,
-     "source": "Samsung Magazine",
-     "title": "手机 Galaxy S27 已获得最重要的认证。芯片和尺寸信息已公布。",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGQTQ5LUIzYTA3RHFjTnFVc2Jxc1NndHRkTVI2YW9SUXN2VFVSWXJzVmtCN3lpaXhOZnVIUzV0ajZMNldRd2xSU0cxRzU3OC1TZ3NMaUxJRmE3UnBPMFBucHlRdFY3RW91U2Fj?oc=5"
-    },
-    {
-     "date": "2026-12-02",
-     "n": 9,
-     "source": "Smartprix",
-     "title": "The Galaxy S27 Could Debut In A New Light Pink Shade (And Three Familiar Colors)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDBWcTRXa3RJM096eVQ4Q2ZtTUN0bXlLNkNGMGp0SDdiSjUzWDV6TmtpNk9BV3FENkNGRDVnM2FaOEJIS3NheGhac0NINHN1MDRrX1VxWXVwaERPRVhpcEY1NDk1bmhiNnFpQzh5dm9VdWV4M19CU29pUUIwYW0xYzVoSUx0ZHdjSUlleWtleGZfSXVJcy1DZ0ZHRVAwUDdfYzhieXFkYlpwbHMyekxwRA?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -393,6 +372,36 @@
      "image": "https://foro3d.com/2026/diciembre/imagenes/samsung-galaxy-s27-pro-el-cuarto-hermano-que-llega-para-llenar-el-huec.webp",
      "image_via": "og:image",
      "url": "https://foro3d.com/en/2026/diciembre/samsung-galaxy-s27-pro-el-cuarto-hermano-que-llega-para-llenar-el-huec.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "Samsung's Own 'Dynamic Island' Surfaces in Next OS Beta, May Debut on Galaxy S27",
+     "highlight": "Dynamic Island",
+     "image": "https://img.biggo.com/AiC4WhROTCKJyVBQ3H7S3qywCigyG6HZlvr9An6xnfE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ViNTVjMTc1LWU4NTctNDE1Mi04NzllLTY2MmY5NzQ3MWI4NF8xNzk2NzI5NTEyX2RlZmF1bHQuanBn.jpg",
+     "image_via": "og:image",
+     "url": "https://finance.biggo.com/news/eb55c175-e857-4152-879e-662f97471b84",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-02",
+     "headline": "The Galaxy S27 Could Debut In A New Light Pink Shade (And Three Familiar Colors)",
+     "highlight": "Light Pink",
+     "image": "https://cdn1.smartprix.com/bytes-wpu/rx-w1200-ejpg/2026/04/29-2-scaled.webp",
+     "image_via": "og:image",
+     "url": "https://www.smartprix.com/bytes/the-galaxy-s27-could-debut-in-a-new-light-pink-shade-and-three-familiar-colors/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "手机 Galaxy S27 已获得最重要的认证。芯片和尺寸信息已公布。",
+     "highlight": "最重要的认证",
+     "image": "https://samsungmagazine.eu/wp-content/uploads/2026/11/Galaxy-S27-Ultra-cover.png",
+     "image_via": "JSON-LD",
+     "url": "https://samsungmagazine.eu/zh-CN/2026/12/08/galaxy-s27-fcc/",
      "weight": "normal"
     }
    ],
@@ -502,29 +511,6 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 16,
-     "source": "虎扑",
-     "title": "47岁周杰伦和50岁黄晓明在泰国酒吧喝酒 一个白净紧实一个黑壮魁梧",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3Znh2NkFpa3ExUDRQTzFqVTl5dS00QXNhaFNhYnY4Sk9zUFpnMmhhdVFPa19NVHUwckRkWVpibEFpSDcwcFJDakFVOA?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 17,
-     "source": "三立新聞",
-     "title": "浪子回頭！聽周杰倫《稻香》重拾書本小混混翻身基中榜首| 星聞",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9pWlR4Vm1yM0wzbnNQclRkRkYtNmtHRmx1bjZvbnBRRjQxaUpWaTJRWDl3ckhycFdoUVQ0VW5OVlFFNDlrSkE?oc=5"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 18,
-     "source": "新浪网",
-     "title": "周杰伦音乐资讯",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01OW14TndYSEl4S0V5YWI3ZThRZFl0SHlfMTlGOHFjekM3elJ6Uk1DUVA3V0YwVG80UldwelNxcUdpcS1lN1NLSjFJcnNYSGJ5am5tczhMajN0eUphMVRFWU83dw?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -536,6 +522,26 @@
      "image_via": "AI 挑选",
      "url": "https://today.line.me/tw/v3/article/60mEVG9",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-07",
+     "headline": "浪子回頭！聽周杰倫《稻香》重拾書本小混混翻身基中榜首",
+     "highlight": "",
+     "image": "https://attach.setn.com/newsimages/2014/07/19/113425-PH.jpg",
+     "image_via": "og:image",
+     "url": "https://www.setn.com/news/31718",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "47岁周杰伦和50岁黄晓明在泰国酒吧喝酒",
+     "highlight": "",
+     "image": "https://i5.hoopchina.com.cn/CA7EC43906DC31BD65FE746628419F4B_w_1080_h_1352_.jpg?x-oss-process=image/resize,w_800/format,webp",
+     "image_via": "正文图（2 枚から）",
+     "url": "https://bbs.hupu.com/644507218.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
@@ -554,37 +560,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 7,
-     "source": "note",
-     "title": "[Zenless Zone Zero] They were so cute last time, so I bought more Bangboo merchandise",
-     "url": "https://note.com/forlux723/n/ncb506ef62fc5?hl=en"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-07",
-     "headline": "『ゼンゼロ』南宮羽がちっちゃかわいいデフォルメフィギュア「ねんどろいど」に登場！Amazonで予約受付中！",
-     "highlight": "",
-     "image": "https://hobby.dengeki.com/ss/hobby/2026/12/ah49aer8-1_Dsa55VW6xaCxqf6TRuAfCqHIk15aNNsT_bRH9saDgyd2JuUHITqBbZczDCVZDQJ51.jpg",
-     "image_via": "og:image",
-     "url": "https://hobby.dengeki.com/news/3258171/",
-     "weight": "hero"
-    },
-    {
-     "blurb": "",
-     "date": "2026-12-04",
-     "headline": "【スタレリーク】Ver.4.7〜5.Xまとめ｜新キャラ・復刻・ゼンゼロコラボ",
-     "highlight": "",
-     "image": "https://static.gamsgocdn.com/image/df78cadcf0b2401aaf76979cff3117c4.webp",
-     "image_via": "og:image",
-     "url": "https://www.gamsgo.com/ja/blog/hsr-leaks",
-     "weight": "hero"
-    },
     {
      "blurb": "A Version 3.4 combat event poked fun at male characters who launched before popular female ones; the team has apologized.",
      "date": "2026-12-08",
@@ -729,17 +706,22 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "ニトリの猫用爪切りお助けエプロン。袋から手足だけ出せる抱っこ型で2990円。",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "LIMO on MSN",
-     "title": "【ニトリ】猫の爪切りを手伝う! 猫用爪切りお助けエプロン 2990円は袋から手足だけ出せる抱っこ型",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%83%8B%E3%83%88%E3%83%AA-%E7%8C%AB%E3%81%AE%E7%88%AA%E5%88%87%E3%82%8A%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%86-%E7%8C%AB%E7%94%A8%E7%88%AA%E5%88%87%E3%82%8A%E3%81%8A%E5%8A%A9%E3%81%91%E3%82%A8%E3%83%97%E3%83%AD%E3%83%B3-2990%E5%86%86%E3%81%AF%E8%A2%8B%E3%81%8B%E3%82%89%E6%89%8B%E8%B6%B3%E3%81%A0%E3%81%91%E5%87%BA%E3%81%9B%E3%82%8B%E6%8A%B1%E3%81%A3%E3%81%93%E5%9E%8B/ar-AA2j79hd"
+     "headline": "【ニトリ】猫の爪切りを手伝う! 猫用爪切りお助けエプロン 2990円は袋から手足だけ出せる抱っこ型",
+     "highlight": "2990円",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j76O8.img",
+     "image_via": "AI 挑选",
+     "price": {
+      "now": "¥2,990"
+     },
+     "url": "https://www.msn.com/ja-jp/news/other/%E3%83%8B%E3%83%88%E3%83%AA-%E7%8C%AB%E3%81%AE%E7%88%AA%E5%88%87%E3%82%8A%E3%82%92%E6%89%8B%E4%BC%9D%E3%81%86-%E7%8C%AB%E7%94%A8%E7%88%AA%E5%88%87%E3%82%8A%E3%81%8A%E5%8A%A9%E3%81%91%E3%82%A8%E3%83%97%E3%83%AD%E3%83%B3-2990%E5%86%86%E3%81%AF%E8%A2%8B%E3%81%8B%E3%82%89%E6%89%8B%E8%B6%B3%E3%81%A0%E3%81%91%E5%87%BA%E3%81%9B%E3%82%8B%E6%8A%B1%E3%81%A3%E3%81%93%E5%9E%8B/ar-AA2j79hd",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",

@@ -124,6 +124,24 @@
     4
    ],
    "image": "https://today-obs.line-scdn.net/0hu1PCQB7bKh5tOjdhWyxVSVVsJm9eXDAXTw8wKB86dSlDFj0YVwh5fUpoJDJJCWtKTQwwcBo7JChFAjpJUA/w1200"
+  },
+  {
+   "headline": "浪子回頭！聽周杰倫《稻香》重拾書本小混混翻身基中榜首",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
+  },
+  {
+   "headline": "47岁周杰伦和50岁黄晓明在泰国酒吧喝酒",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -212,21 +230,50 @@
    "refs": [
     6
    ]
+  },
+  {
+   "headline": "Samsung's Own 'Dynamic Island' Surfaces in Next OS Beta, May Debut on Galaxy S27",
+   "highlight": "Dynamic Island",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "The Galaxy S27 Could Debut In A New Light Pink Shade (And Three Familiar Colors)",
+   "highlight": "Light Pink",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "手机 Galaxy S27 已获得最重要的认证。芯片和尺寸信息已公布。",
+   "highlight": "最重要的认证",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "_covered": {
   "漫威电影": 41,
   "GTA 6": 35,
-  "周杰伦": 15,
+  "周杰伦": 18,
   "哈利波特剧集": 19,
-  "三星手机": 6,
-  "绝区零": 6,
+  "三星手机": 9,
+  "绝区零": 9,
   "dota2": 3,
   "あつ森": 3,
   "gelato pique": 2,
   "Vaundy": 1,
   "A2O LITE": 16,
-  "MMORPG 新作": 3
+  "MMORPG 新作": 3,
+  "滑雪": 1,
+  "猫用品": 1
  },
  "绝区零": [
   {
@@ -246,7 +293,8 @@
    "weight": "normal",
    "refs": [
     1,
-    3
+    3,
+    8
    ]
   },
   {
@@ -343,6 +391,33 @@
    "refs": [
     2
    ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "厄尔尼诺带来暖冬 日本滑雪场苦盼降雪",
+   "highlight": "暖冬",
+   "blurb": "エルニーニョの影響で日本は暖冬、スキー場は降雪を待ちわびている。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cassette.sphdigital.com.sg/image/zaobao/042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c"
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "【ニトリ】猫の爪切りを手伝う! 猫用爪切りお助けエプロン 2990円は袋から手足だけ出せる抱っこ型",
+   "highlight": "2990円",
+   "blurb": "ニトリの猫用爪切りお助けエプロン。袋から手足だけ出せる抱っこ型で2990円。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "price": {
+    "now": "¥2,990"
+   },
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j76O8.img"
   }
  ]
 }
