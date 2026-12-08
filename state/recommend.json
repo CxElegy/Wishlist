@@ -78,8 +78,8 @@
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
   "https://www.sina.cn/news/detail/5373214511600665.html": "http://wx3.sinaimg.cn/middle/006kvRjAly1ijredhden6j313o0m71kx.jpg",
   "https://www.sina.cn/news/detail/5373556231768614.html": "http://wx4.sinaimg.cn/middle/008eZAxIly1ijshik55guj311y0lcdug.jpg",
+  "https://www.sina.cn/news/detail/5373847796974328.html": "https://q6.itc.cn/q_70/images03/20261208/f678e0b64a664e02bbb6e47d16f864b2.jpeg",
   "https://www.sogi.com.tw/articles/xiaomi-18/6270286": "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/38843/headline/xm00.jpg",
-  "https://www.sohu.com/a/1111594837_100167419": "https://www.bing.com/th?id=ONUT.nKhBfgrIanjc8FLwfdZyxQ&pid=News&w=572",
   "https://www.soompi.com/article/1894802wpp/watch-a2o-lite-takes-12th-win-for-neon-on-show-k-pop": "https://0.soompi.io/wp-content/uploads/2026/12/07194836/a2o-lite-show-kpop.jpg",
   "https://www.technice.com.tw/issues/semicon/332696/": "https://www.technice.com.tw/wp-content/uploads/2026/12/驍龍晶片與LPDDR記憶體科技特寫.png",
   "https://www.techradar.com/pro/samsung-p9-portable-ssd-review": null,
@@ -1218,6 +1218,27 @@
   {
    "batch": 3,
    "because": "周杰伦",
+   "date": "2026-12-08",
+   "hits": [],
+   "image": "https://q6.itc.cn/q_70/images03/20261208/f678e0b64a664e02bbb6e47d16f864b2.jpeg",
+   "kind": "board",
+   "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
+   "score": 7,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:周杰伦",
+     3
+    ]
+   ],
+   "title": "39 岁驾校教练年会抽中周杰伦内场票，多年粉丝心愿终圆|周杰伦|徐先生|门票|演唱会_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5373847796974328.html",
+   "words": [],
+   "work": "周杰伦"
+  },
+  {
+   "batch": 3,
+   "because": "周杰伦",
    "date": "2026-12-07",
    "hits": [],
    "image": "http://n.sinaimg.cn/sinakd20261206s/693/w640h853/20261206/03cd-35af10e60bc97659d3e21d9692c571df.jpg",
@@ -1233,27 +1254,6 @@
    ],
    "title": "今晚周杰伦演唱会挤爆了天河",
    "url": "https://k.sina.com.cn/article_7879923704_1d5ae17f8020022msk.html",
-   "words": [],
-   "work": "周杰伦"
-  },
-  {
-   "batch": 3,
-   "because": "周杰伦",
-   "date": "2026-12-07",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.nKhBfgrIanjc8FLwfdZyxQ&pid=News&w=572",
-   "kind": "board",
-   "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
-   "score": 7,
-   "source": "搜狐",
-   "taste": [
-    [
-     "作品:周杰伦",
-     3
-    ]
-   ],
-   "title": "昆凌没选周杰伦",
-   "url": "https://www.sohu.com/a/1111594837_100167419",
    "words": [],
    "work": "周杰伦"
   },
@@ -2002,7 +2002,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
@@ -2010,7 +2010,7 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]
