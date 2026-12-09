@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-09T17:35:28+00:00",
+ "checked": "2026-12-09T18:40:35+00:00",
  "fired": {
   "at": "2026-12-09T17:35:28+00:00",
   "results": {
@@ -124,81 +124,54 @@
     "sig": "d999d7d2a2fe"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "GTA 6",
     "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "lib:Ado",
-    "lib:F1",
-    "lib:NBA",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:コーヒー",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ラーメン",
+    "lib:京都",
+    "lib:原神",
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
+    "lib:観葉植物",
+    "あつ森"
    ],
-   "last_batch": "2026-12-09T12:23:21+00:00",
+   "last_batch": "2026-12-09T17:57:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 122,
    "prog_day": "2026-12-10",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "BLEACH Mirrors High"
    ],
-   "sig": "d999d7d2a2fe",
+   "sig": "4a54f9b8b5c8",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 213 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 79430,
+   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
     "FROM",
     "GTA 6",
-    "あつ森",
     "The Mandalorian",
-    "Astrae Oratio",
-    "绝区零",
-    "ぐでたま",
     "Vaundy",
-    "A2O LITE",
-    "周杰伦"
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "f871cb127146",
-   "waiting": [],
-   "why": "足りない 15 版面（Actions で Python が埋める）"
+   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -481,6 +454,14 @@
    "in": 625,
    "out": 107058,
    "runs": 22
+  },
+  "2026-12-10": {
+   "batches": 3,
+   "cr": 2369423,
+   "cw": 68466,
+   "in": 55,
+   "out": 10909,
+   "runs": 1
   }
  }
 }
