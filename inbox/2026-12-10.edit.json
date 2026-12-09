@@ -9,7 +9,11 @@
   "绝区零": 5,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "猫用品": 3,
+  "gelato pique": 2,
+  "A2O LITE": 1,
+  "星巴克马克杯": 1
  },
  "漫威电影": [
   {
@@ -337,6 +341,47 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "猫壱、コードレス自動給水器「こもれびのせせらぎ」を12月9日発売",
+   "highlight": "12月9日発売",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1598421_1-1-1024x1024.jpg"
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "ジェラート ピケ カフェ、ベア耳マシュマロの「モコモコピケ カフェラテ」“淡いブルー”の紅茶ラテも",
+   "highlight": "モコモコピケ カフェラテ",
+   "blurb": "ベアの耳のマシュマロをのせた新メニューが12月11日から登場。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "event": {
+    "date": "2026-12-11",
+    "label": "発売日"
+   },
+   "image": "https://www.fashion-press.net/img/news/154485/top.jpg?1796801835"
+  }
+ ],
+ "A2O LITE": [],
+ "星巴克马克杯": [
+  {
+   "headline": "「6個まとめ買い」 スタバの“マグカップ”が人気 「義母に贈ったら喜んでくれました」",
+   "highlight": "6個まとめ買い",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]
