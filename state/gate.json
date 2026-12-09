@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-09T02:17:59+00:00",
+ "changed": false,
+ "checked": "2026-12-09T02:22:24+00:00",
  "fired": {
-  "at": "2026-12-09T00:35:09+00:00",
+  "at": "2026-12-09T02:22:24+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,19 +106,19 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 5
+   "edit": 6
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-09T00:35:09+00:00",
+    "at": "2026-12-09T02:22:24+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 258,
-    "resp": "cse_01W4x6f6a6F8Lj8LYoWyLJ5u",
-    "sig": "ae5fb6ecc244"
+    "prog": 335,
+    "resp": "",
+    "sig": "0c60e99cb2a9"
    },
    "items": [
     "Astrae Oratio",
