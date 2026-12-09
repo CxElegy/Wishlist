@@ -1,10 +1,10 @@
 {
- "changed": true,
- "checked": "2026-12-09T18:40:35+00:00",
+ "changed": false,
+ "checked": "2026-12-09T18:44:08+00:00",
  "fired": {
-  "at": "2026-12-09T17:35:28+00:00",
+  "at": "2026-12-09T18:44:08+00:00",
   "results": {
-   "edit": "Claude を起こした（2 回目：前は動かなかった）",
+   "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
   }
  },
@@ -109,19 +109,19 @@
    "edit": 11
   },
   "2026-12-10": {
-   "edit": 2
+   "edit": 3
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-09T17:35:28+00:00",
-    "attempts": 2,
+    "at": "2026-12-09T18:44:08+00:00",
+    "attempts": 1,
     "day": "2026-12-10",
-    "prog": 0,
-    "resp": "cse_01W4x6f85dHh7SS4ibSFFQqd",
-    "sig": "d999d7d2a2fe"
+    "prog": 122,
+    "resp": "",
+    "sig": "4a54f9b8b5c8"
    },
    "items": [
     "BLEACH Mirrors High",
