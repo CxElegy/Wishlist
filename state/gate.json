@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-09T03:18:16+00:00",
+ "checked": "2026-12-09T03:38:15+00:00",
  "fired": {
-  "at": "2026-12-09T02:22:24+00:00",
+  "at": "2026-12-09T03:38:15+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,21 +106,28 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 6
+   "edit": 7
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-09T02:22:24+00:00",
+    "at": "2026-12-09T03:38:15+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 335,
-    "resp": "cse_01W4x6f6H4KKRYRdidCoCQtv",
-    "sig": "0c60e99cb2a9"
+    "prog": 349,
+    "resp": "",
+    "sig": "76d0128d2a0d"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "The Mandalorian",
+    "dota2",
     "lib:ポケモンGO",
     "lib:ミャクミャク",
     "lib:宮崎駿",
@@ -129,7 +136,13 @@
     "lib:生成AI",
     "lib:羽生善治",
     "lib:藤井風",
+    "ぐでたま",
     "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "绝区零"
    ],
    "last_batch": "2026-12-09T02:27:20+00:00",
@@ -137,35 +150,45 @@
    "need": true,
    "prog": 349,
    "prog_day": "2026-12-09",
-   "ripe": [],
-   "sig": "b3372baec500",
-   "token_cap": 1000000,
-   "tokens_today": 453628,
-   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
+   "ripe": [
     "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "FROM",
     "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
+    "ILLIT",
     "チェーンソーマン",
+    "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "sig": "76d0128d2a0d",
+   "token_cap": 1000000,
+   "tokens_today": 453628,
+   "why": "整理待ちの記事 190 件（23 版面・AI 編集まで版面に載らない）"
+  },
+  "emblem": {
+   "claude": false,
+   "items": [
+    "チェーンソーマン",
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
+    "Astrae Oratio",
+    "The Mandalorian",
+    "绝区零",
+    "ぐでたま",
+    "A2O LITE",
+    "周杰伦"
+   ],
+   "need": true,
+   "sig": "7cb9533e4d5a",
+   "waiting": [
+    "BLEACH Mirrors High",
+    "FROM",
+    "Vaundy",
+    "あつ森"
+   ],
+   "why": "足りない 11 版面（Actions で Python が埋める）・失敗 4 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
