@@ -427,7 +427,7 @@
   "猫用品": 2,
   "Astrae Oratio": 14,
   "The Mandalorian": 5,
-  "ILLIT": 16,
+  "ILLIT": 19,
   "FROM": 1,
   "チェーンソーマン": 11,
   "ぐでたま": 1,
@@ -792,7 +792,8 @@
    "refs": [
     1,
     8,
-    15
+    15,
+    18
    ],
    "image": "https://korepo.com/wp-content/uploads/2026/12/4a9cdf3e7cb66461ddc6e7037368bfb3.jpg"
   },
@@ -830,6 +831,15 @@
    "weight": "normal",
    "refs": [
     12
+   ]
+  },
+  {
+   "headline": "Watch: ILLIT Snags 7th Win For “You’re Under Arrest” On “Show Champion”",
+   "highlight": "7th Win",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
