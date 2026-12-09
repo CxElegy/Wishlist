@@ -425,7 +425,7 @@
   "MMORPG 新作": 16,
   "滑雪": 8,
   "猫用品": 2,
-  "Astrae Oratio": 10,
+  "Astrae Oratio": 14,
   "The Mandalorian": 5,
   "ILLIT": 16,
   "FROM": 1,
@@ -716,7 +716,10 @@
     6,
     10,
     7,
-    9
+    9,
+    12,
+    13,
+    14
    ]
   },
   {
@@ -735,6 +738,15 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  },
+  {
+   "headline": "디나미스 원 '아스오라', 글로벌 시상식 '포켓 게이머' 기대작 후보 올라",
+   "highlight": "기대작 후보",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
