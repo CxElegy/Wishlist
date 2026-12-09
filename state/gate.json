@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-09T18:44:08+00:00",
+ "changed": true,
+ "checked": "2026-12-09T19:17:49+00:00",
  "fired": {
   "at": "2026-12-09T18:44:08+00:00",
   "results": {
@@ -124,7 +124,6 @@
     "sig": "4a54f9b8b5c8"
    },
    "items": [
-    "BLEACH Mirrors High",
     "MMORPG 新作",
     "lib:コーヒー",
     "lib:ユニバーサル・スタジオ・ジャパン",
@@ -136,18 +135,16 @@
     "lib:観葉植物",
     "あつ森"
    ],
-   "last_batch": "2026-12-09T17:57:32+00:00",
+   "last_batch": "2026-12-09T18:48:44+00:00",
    "last_error": {},
    "need": true,
-   "prog": 122,
+   "prog": 123,
    "prog_day": "2026-12-10",
-   "ripe": [
-    "BLEACH Mirrors High"
-   ],
-   "sig": "4a54f9b8b5c8",
+   "ripe": [],
+   "sig": "1a85dc561493",
    "token_cap": 1000000,
-   "tokens_today": 79430,
-   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 123009,
+   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -456,12 +453,12 @@
    "runs": 22
   },
   "2026-12-10": {
-   "batches": 3,
-   "cr": 2369423,
-   "cw": 68466,
-   "in": 55,
-   "out": 10909,
-   "runs": 1
+   "batches": 4,
+   "cr": 2784810,
+   "cw": 110329,
+   "in": 69,
+   "out": 12611,
+   "runs": 2
   }
  }
 }
