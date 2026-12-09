@@ -1,11 +1,11 @@
 {
  "_covered": {
-  "漫威电影": 48,
-  "GTA 6": 40,
-  "哈利波特剧集": 18,
+  "漫威电影": 52,
+  "GTA 6": 48,
+  "哈利波特剧集": 21,
   "三星手机": 22,
   "周杰伦": 12,
-  "dota2": 5,
+  "dota2": 9,
   "绝区零": 5,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
@@ -16,7 +16,8 @@
   "星巴克马克杯": 1,
   "BLEACH Mirrors High": 1,
   "ぐでたま": 6,
-  "滑雪": 3
+  "滑雪": 3,
+  "MMORPG 新作": 1
  },
  "漫威电影": [
   {
@@ -32,7 +33,8 @@
     8,
     40,
     33,
-    34
+    34,
+    51
    ],
    "image": "https://www.bing.com/th?id=ONUT.wlDQXV2k0AG8nBgdTeUmqA&pid=News&w=700"
   },
@@ -106,6 +108,15 @@
     39,
     37
    ]
+  },
+  {
+   "headline": "Joe Russo Talks About the Details Behind Dedicating AVENGERS: DOOMSDAY to the Late, Great Patrick Stewart",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    52
+   ]
   }
  ],
  "GTA 6": [
@@ -145,7 +156,8 @@
    "weight": "normal",
    "refs": [
     12,
-    31
+    31,
+    41
    ]
   },
   {
@@ -185,7 +197,10 @@
    "weight": "normal",
    "refs": [
     3,
-    7
+    7,
+    19,
+    20,
+    21
    ]
   },
   {
@@ -345,6 +360,29 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "DOTA2 对线崩了有多快？XG 这场30 分钟就输了第一局",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    9
+   ]
+  },
+  {
+   "headline": "DO KONCA vs Xtreme Gaming Live Score on 2026-12-11 of Dota 2 DreamLeague Season 30",
+   "highlight": "2026-12-11",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ],
+   "event": {
+    "date": "2026-12-11",
+    "label": "試合"
+   }
   }
  ],
  "绝区零": [],
@@ -571,6 +609,18 @@
    "refs": [
     3
    ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "End-of-year Eleven: The healthiest MMORPGs on the market right now",
+   "highlight": "",
+   "blurb": "Massively Overpowered picks the healthiest MMORPGs on the market as the year ends.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg"
   }
  ]
 }
