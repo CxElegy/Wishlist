@@ -24,6 +24,12 @@
   "target": 720,
   "v": 3
  },
+ "http://p0.qhimg.com/t11508c75c8140bdadc7aff5de5.jpg": {
+  "w": 1242,
+  "h": 1460,
+  "target": 1280,
+  "v": 3
+ },
  "http://p0.qhimg.com/t11508c75c8e6c337e32375fd9b.jpg": {
   "w": 1280,
   "h": 662,
@@ -2473,12 +2479,6 @@
   "v": 3,
   "blur": 0.396
  },
- "https://i5.hoopchina.com.cn/bbs-editor-web/17966969412287.jpg": {
-  "w": 1080,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -3873,12 +3873,6 @@
   "w": 880,
   "h": 290,
   "target": 1280,
-  "v": 3
- },
- "https://media.chineseherald.co.nz/GettyImages-670398210-431369e690.jpg": {
-  "w": 724,
-  "h": 483,
-  "target": 720,
   "v": 3
  },
  "https://media.gamsgo.com/blog/7b1debe4-f715-479c-bb2b-ace7f1e31281.webp": {
@@ -5276,6 +5270,56 @@
    0.789,
    0.481
   ]
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00010004-minyu-000-1-view.jpg?exp=10800": {
+  "w": 720,
+  "h": 405,
+  "target": 720,
+  "v": 3,
+  "local": "pics/6a0ee70fe8f3d2dd.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    3,
+    3,
+    7,
+    5,
+    6,
+    7,
+    17,
+    14,
+    11,
+    14,
+    10
+   ],
+   [
+    5,
+    7,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    5,
+    22,
+    30,
+    13
+   ]
+  ],
+  "c": "#d1dfd8",
+  "k": [
+   0.025,
+   0.054,
+   0.985,
+   0.957
+  ],
+  "p": null
  },
  "https://newsimg.koreatimes.co.kr/2026/12/04/cf7bfbee-b3fd-4c90-8c30-5fa2a92d4b91.jpg": {
   "w": 1920,
@@ -6682,6 +6726,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/hogwarts-professors-in-in-harry-potter-and-the-philosopher-s-stone.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/janet-mcteer-as-minerva-mcgonagall-burning-a-letter-in-harry-potter-and-the-philosopher-s-stone.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7115,6 +7165,12 @@
   "v": 3,
   "blur": 0.401
  },
+ "https://www.bing.com/th?id=ONUT.-ptXslHDSrUskYiWxXy-1Q&pid=News&w=694": {
+  "w": 694,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.0K1fbad4lMdjmXT7Gc2CsQ&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7366,6 +7422,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Szm67n6r3WNfm7Cpw8TwyQ&pid=News&w=700": {
+  "w": 700,
+  "h": 291,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.U76AtvemC-wNb0AZI_FqPg&pid=News&w=700": {
   "w": 700,
   "h": 385,
@@ -7612,12 +7674,6 @@
    0.956,
    1.0
   ]
- },
- "https://www.bing.com/th?id=ONUT.vNKFSS728WgD4THfBu3vpQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
