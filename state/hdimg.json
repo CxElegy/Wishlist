@@ -898,12 +898,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
-  "w": 1280,
-  "h": 669,
-  "target": 720,
-  "v": 3
- },
  "https://attach.setn.com/newsimages/2014/03/21/57392-PH.jpg": {
   "w": 650,
   "h": 432,
@@ -1024,6 +1018,62 @@
    0.085,
    0.733,
    1.0
+  ]
+ },
+ "https://biz.chosun.com/resizer/v2/GM4WENDBGA2DGYRQMIYDKNRSGM.jpg?auth=d7ab4a29748a81473af5a88be05a3008614393435e08b2bfa80a769175f2d925&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.471,
+  "local": "pics/bbfdc9f41fb50aa4.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    27,
+    31,
+    6,
+    6,
+    5,
+    7,
+    5,
+    2,
+    3,
+    2
+   ],
+   [
+    5,
+    8,
+    23,
+    23,
+    14,
+    6,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3
+   ]
+  ],
+  "c": "#454e44",
+  "k": [
+   0.372,
+   0.128,
+   0.644,
+   0.298
+  ],
+  "p": [
+   0.38,
+   0.429,
+   0.683,
+   0.6
   ]
  },
  "https://biz.chosun.com/resizer/v2/MQ3GMZRUMUZTKNTDMEZDKZRSGU.jpg?auth=96b29cb52a2717da4ebe781734cba011e48d997c7e578b7f398b37c124ccf548&width=650&height=341&smart=true": {
@@ -3010,6 +3060,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9CD8.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja0V3.img": {
   "w": 1191,
   "h": 1200,
@@ -4056,6 +4112,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.354
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/11/1302180_1.jpg": {
+  "w": 1024,
+  "h": 576,
+  "target": 720,
+  "v": 3
  },
  "https://news.dellows.jp/wp-content/uploads/2026/11/1302182_1.jpg": {
   "w": 1024,
@@ -6180,6 +6242,12 @@
   "target": 720,
   "v": 3
  },
+ "https://smartmag.jp/official/wp-content/uploads/2026/12/866dc3911765bffa3bc44b74a1ad530e-scaled.jpg": {
+  "w": 2048,
+  "h": 2560,
+  "target": 720,
+  "v": 3
+ },
  "https://socialbeta.oss-cn-hangzhou.aliyuncs.com/upload/24325-Vu3kcK3ySDY7wXY1.jpg": {
   "w": 1080,
   "h": 1440,
@@ -6772,6 +6840,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.toiimg.com/thumb/msid-136550863,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://static.tweaktown.com/news/1/1/115128_1_these-gta-6-online-leaks-cant-be-trusted-but-do-raise-key-question_full.png?v=1796539231": {
   "w": 1500,
   "h": 844,
@@ -6884,12 +6958,6 @@
   "w": 780,
   "h": 1170,
   "target": 1280,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/marvel-s-nova-flying.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/vlcsnap-2026-06-19-18h47m18s948.jpg?w=1600&h=900&fit=crop": {
@@ -8365,12 +8433,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Clip-Reveals-Channing-Tatums-New-Accent-Avengers-X-Mens-First-Meeting.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-05T023301.519.png?resize=1200,630": {
   "w": 1200,
   "h": 630,
@@ -8384,12 +8446,6 @@
   "v": 3
  },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Thor-5.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/X-Men-Director-Names-3-Iconic-Comic-Runs-He-Keeps-Revisiting-Ahead-of-MCU-Reboot-Movie.jpg?resize=1200,630": {
   "w": 1200,
   "h": 630,
   "target": 720,
