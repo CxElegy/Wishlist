@@ -890,12 +890,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
-  "w": 1280,
-  "h": 669,
-  "target": 1280,
-  "v": 3
- },
  "https://attach.setn.com/newsimages/2014/03/21/57392-PH.jpg": {
   "w": 650,
   "h": 432,
@@ -1276,6 +1270,12 @@
   "v": 3,
   "blur": 0.411
  },
+ "https://cdn.iwate-np.co.jp/media-static/article/199202/thumbnail/sw4b0-tm6b189b1f_154911540.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
   "w": 600,
   "h": 422,
@@ -1633,6 +1633,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cf-images.assettype.com/outlookindia/2026-12-09/td6xfmft/arabella-stanton-dominic-mclaughlin-alastair-stout-11200x675.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
@@ -1804,57 +1810,6 @@
   "target": 720,
   "v": 3
  },
- "https://cphoto.asiae.co.kr/listimglink/1/2026120616285835952_1796542138.jpg": {
-  "w": 745,
-  "h": 429,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.558,
-  "local": "pics/1df4f4d6fb4c60ef.webp",
-  "out": [
-   1280,
-   737
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    6,
-    3,
-    4,
-    4,
-    14,
-    25,
-    22,
-    6,
-    3,
-    5,
-    4,
-    4
-   ],
-   [
-    4,
-    4,
-    6,
-    6,
-    10,
-    11,
-    12,
-    12,
-    12,
-    11,
-    8,
-    4
-   ]
-  ],
-  "c": "#31372a",
-  "k": [
-   0.423,
-   0.203,
-   0.525,
-   0.547
-  ],
-  "p": null
- },
  "https://culturecues.co.uk/wp-content/uploads/2026/12/HP-1024x577.webp": {
   "w": 1024,
   "h": 577,
@@ -1864,12 +1819,6 @@
  "https://d.ibtimes.com.au/en/full/1897492/ab-project-lights-hongdae-streets-slick-neon-dance.jpg?w=1600&h=900&q=88&f=eb83a92bbba6969452dfbd97ef42695f": {
   "w": 1600,
   "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/08113300/jp-prt-68296-126-1-261208033258277.jpeg": {
-  "w": 1950,
-  "h": 1300,
   "target": 720,
   "v": 3
  },
@@ -1900,12 +1849,6 @@
  "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://danamic-media.danamic.org/danamic-production/2026/12/09004603/pitch-fae712d9-hp-great-hall-link_6a7499849b7d490d8f73c29d896fc137.webp": {
-  "w": 1920,
-  "h": 1081,
   "target": 720,
   "v": 3
  },
@@ -2013,6 +1956,12 @@
   "w": 1350,
   "h": 1350,
   "target": 1280,
+  "v": 3
+ },
+ "https://dushi.singtao.ca/toronto/wp-content/uploads/dushi_toronto/../master_sandbox/2026/12/1_8_35.jpg": {
+  "w": 1000,
+  "h": 564,
+  "target": 720,
   "v": 3
  },
  "https://dw-media.dotdotnews.com/dams/product/image/202612/05/6b141473e4b08bfc210341a71.jpg": {
@@ -2466,19 +2415,6 @@
   "target": 720,
   "v": 3
  },
- "https://i3.gamebiz.jp/media/d95407bb-1e86-459c-b7ac-3351976f6fb8.jpeg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.396
- },
- "https://i5.hoopchina.com.cn/bbs-editor-web/17966969412287.jpg": {
-  "w": 1080,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -2535,12 +2471,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://image.hkhl.hk/f/1200p0/0x0/100/none/e2d7bf728faa94960de2604dfea72e9d/2026-12/vt4_0.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/1/5/15a05_1604_3a2086c2_77d1b895.jpg": {
@@ -3978,6 +3908,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://motoryokoblog.com/wp-content/uploads/2026/12/261208_Vaundy_ライブ倍率_fv.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://n.sinaimg.cn/games/crawl/45/w550h295/20261207/133f-97fbe6893a48763ab2261e69d43613c0.png": {
   "w": 550,
   "h": 295,
@@ -4043,6 +3979,18 @@
   "v": 3,
   "blur": 0.354
  },
+ "https://news.dellows.jp/wp-content/uploads/2026/10/689801_1.jpg": {
+  "w": 1024,
+  "h": 576,
+  "target": 1280,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/11/1302180_1.jpg": {
+  "w": 1024,
+  "h": 576,
+  "target": 1280,
+  "v": 3
+ },
  "https://news.dellows.jp/wp-content/uploads/2026/11/1302182_1.jpg": {
   "w": 1024,
   "h": 576,
@@ -4058,6 +4006,12 @@
  "https://news.dellows.jp/wp-content/uploads/2026/12/1528910_1.jpg": {
   "w": 1200,
   "h": 843,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1598421_1.jpg": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -5330,6 +5284,56 @@
    0.054,
    0.985,
    0.957
+  ],
+  "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-10181168-it_nlab-000-1-view.jpg?exp=10800": {
+  "w": 2200,
+  "h": 1826,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/cb6f4c689ea9dba1.webp",
+  "out": [
+   1280,
+   1062
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    0,
+    0,
+    4,
+    4,
+    14,
+    30,
+    30,
+    10,
+    3,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    2,
+    14,
+    28,
+    28,
+    10,
+    6,
+    6,
+    4,
+    1,
+    0
+   ]
+  ],
+  "c": "#2b4534",
+  "k": [
+   0.169,
+   0.183,
+   0.908,
+   0.855
   ],
   "p": null
  },
@@ -7201,9 +7205,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.0K1fbad4lMdjmXT7Gc2CsQ&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.5Rp24GnFpTaLRiNqhUveOw&pid=News&w=700": {
   "w": 700,
-  "h": 393,
+  "h": 476,
   "target": 720,
   "v": 3
  },
@@ -7452,12 +7456,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Szm67n6r3WNfm7Cpw8TwyQ&pid=News&w=700": {
-  "w": 700,
-  "h": 291,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.U76AtvemC-wNb0AZI_FqPg&pid=News&w=700": {
   "w": 700,
   "h": 385,
@@ -7641,9 +7639,9 @@
    0.492
   ]
  },
- "https://www.bing.com/th?id=ONUT.gqW7_ZbGOxUVbKGItAryWQ&pid=News&w=427": {
-  "w": 427,
-  "h": 700,
+ "https://www.bing.com/th?id=ONUT.fEbW3UPB9oAfmOYpbHVYIQ&pid=News&w=700": {
+  "w": 700,
+  "h": 366,
   "target": 720,
   "v": 3
  },
@@ -7653,6 +7651,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.272
+ },
+ "https://www.bing.com/th?id=ONUT.mjy1CQr_Wg-Kw90xOmdPRg&pid=News&w=476": {
+  "w": 476,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
@@ -7703,6 +7707,62 @@
    0.0,
    0.956,
    1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.pfFGSJnqjdv4LmkgoDP6xw&pid=News&w=375": {
+  "w": 375,
+  "h": 325,
+  "target": 720,
+  "v": 3,
+  "blur": 0.466,
+  "local": "pics/49a0c12779ef823a.webp",
+  "out": [
+   720,
+   624
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    2,
+    2,
+    7,
+    13,
+    22,
+    15,
+    14,
+    9,
+    13,
+    1,
+    1
+   ],
+   [
+    7,
+    5,
+    5,
+    12,
+    10,
+    11,
+    7,
+    7,
+    8,
+    11,
+    11,
+    7
+   ]
+  ],
+  "c": "#9a7673",
+  "k": [
+   0.449,
+   0.356,
+   0.551,
+   0.471
+  ],
+  "p": [
+   0.238,
+   0.021,
+   0.835,
+   0.952
   ]
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
@@ -7766,12 +7826,6 @@
  "https://www.bing.com/th?id=ONUT.zd2wKbYE1QaILqrVJlWHxg&pid=News&w=700": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.zr4y-0ks_U7XQSzlI3fGsg&pid=News&w=636": {
-  "w": 636,
-  "h": 357,
   "target": 720,
   "v": 3
  },
@@ -8150,18 +8204,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-clumping-cat-litter-set-840-market-analysis-forecast-size-trends-and-insights-1796761284.webp": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://www.ingredientsnetwork.com/47/pdcnewsitem/13/03/29/cat-food-iStock-%20bymuratdeniz-2264912757.png": {
-  "w": 770,
-  "h": 400,
-  "target": 720,
-  "v": 3
- },
  "https://www.inside-games.jp/imgs/ogp_f/1816654.jpg": {
   "w": 600,
   "h": 450,
@@ -8301,12 +8343,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Clip-Reveals-Channing-Tatums-New-Accent-Avengers-X-Mens-First-Meeting.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-05T023301.519.png?resize=1200,630": {
   "w": 1200,
   "h": 630,
@@ -8320,12 +8356,6 @@
   "v": 3
  },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Thor-5.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/X-Men-Director-Names-3-Iconic-Comic-Runs-He-Keeps-Revisiting-Ahead-of-MCU-Reboot-Movie.jpg?resize=1200,630": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -8411,6 +8441,12 @@
   "w": 800,
   "h": 534,
   "target": 720,
+  "v": 3
+ },
+ "https://www.tvinsider.com/wp-content/uploads/2026/12/the-simpsons-vs-future.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.uhb.jp/news/data/64002/image.jpg?v=1796129192": {
