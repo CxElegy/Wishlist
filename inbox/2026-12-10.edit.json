@@ -4,7 +4,12 @@
   "GTA 6": 25,
   "哈利波特剧集": 14,
   "三星手机": 13,
-  "周杰伦": 9
+  "周杰伦": 9,
+  "dota2": 5,
+  "绝区零": 5,
+  "The Mandalorian": 4,
+  "Astrae Oratio": 3,
+  "チェーンソーマン": 3
  },
  "漫威电影": [
   {
@@ -248,6 +253,90 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
+   "highlight": "nine hidden heroes",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "DOTA2 迷乱奇境古董合成攻略：29 个英雄一图流",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "绝区零": [],
+ "The Mandalorian": [
+  {
+   "headline": "This Is The Way to See STAR WARS: THE MANDALORIAN AND GROGU at Alamo Drafthouse",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Luke Skywalker Saves Mando and Grogu! | LEGO Star Wars: The Mandalorian | Star Wars Kids",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "‘Astrae Oratio’ Targets Q1 ’27 Launch, Game Director Q&A",
+   "highlight": "Q1 ’27 Launch",
+   "blurb": "Astrae Oratio targets a Q1 2027 launch, per a game director Q&A.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/07/HOOcGk_a8AAE-x8.jpg?resize=1920%2C1349&ssl=1"
+  },
+  {
+   "headline": "비바람도 막지 못한 팬심, 엔씨 '아스오라' AGF서 4시간 대기",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "Chainsaw Man’s Most Popular Opening Inspires 4 New Exclusive 2027 Releases",
+   "highlight": "4 New Exclusive 2027 Releases",
+   "blurb": "Chainsaw Man's most popular opening inspires four new exclusive releases set for 2027.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cdn.essential-japan.com/wp-content/uploads/2025/10/chainsaw-man-film-music-vinyl-release-1.webp"
+  },
+  {
+   "headline": "MAPPA Expo 15th Anniversary: Chainsaw Man, AOT & More",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
