@@ -888,12 +888,6 @@
   "k": null,
   "p": null
  },
- "https://attach.setn.com/newsimages/2014/07/19/113425-PH.jpg": {
-  "w": 650,
-  "h": 432,
-  "target": 720,
-  "v": 3
- },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -1715,6 +1709,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cimg.kgl-systems.io/camion/files/96650/ogp_oftK.png?x=1280": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://cimg.kgl-systems.io/camion/files/famitsu/94367/ae7b21a59984f2669ebedf624913ee713.jpg?x=1280": {
   "w": 1280,
   "h": 720,
@@ -1914,6 +1914,12 @@
   "w": 1200,
   "h": 800,
   "target": 720,
+  "v": 3
+ },
+ "https://digg.com/entertainment/flk9reml/opengraph-image?6a9dc854e855d953": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://digital-style.jp/wp-content/uploads/2026/12/heading-picture-galaxy-zfold-8-1024x576.jpg": {
@@ -2461,19 +2467,6 @@
   "target": 720,
   "v": 3
  },
- "https://i3.gamebiz.jp/media/d95407bb-1e86-459c-b7ac-3351976f6fb8.jpeg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.396
- },
- "https://i5.hoopchina.com.cn/bbs-editor-web/17966969412287.jpg": {
-  "w": 1080,
-  "h": 1920,
-  "target": 720,
-  "v": 3
- },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -2995,12 +2988,6 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9CD8.img": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja0V3.img": {
@@ -3688,6 +3675,62 @@
   "k": null,
   "p": null
  },
+ "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
+  "w": 330,
+  "h": 330,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.686,
+  "local": "pics/020415fd456e3eed.webp",
+  "out": [
+   990,
+   990
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    16,
+    24,
+    11,
+    5,
+    9,
+    5,
+    9,
+    11,
+    4,
+    2,
+    1
+   ],
+   [
+    1,
+    5,
+    5,
+    5,
+    6,
+    12,
+    14,
+    12,
+    12,
+    10,
+    10,
+    9
+   ]
+  ],
+  "c": "#514243",
+  "k": [
+   0.106,
+   0.266,
+   0.229,
+   0.395
+  ],
+  "p": [
+   0.261,
+   0.092,
+   0.742,
+   0.814
+  ]
+ },
  "https://inews.gtimg.com/om_ls/OpWp2jFAxL-_UnwbuYB8vlROxx-TSkrn6rCb5KIRbj7Q8AA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3946,6 +3989,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.gamsgo.com/blog/0721c387-40e9-45e2-81ed-7c4ee259cc6d.webp": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.gamsgo.com/blog/7b1debe4-f715-479c-bb2b-ace7f1e31281.webp": {
   "w": 1200,
   "h": 630,
@@ -3998,6 +4047,12 @@
  "https://media.vogue.com.tw/photos/6b17a41b01f375961b91441f/16:9/w_1280,c_limit/FotoJet%20-%202026-12-08T143043.218.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.vogue.com.tw/photos/6b195b6b0bad9a2f13a7266a/16:9/w_1280,c_limit/%E6%A2%81%E5%82%91%E8%B2%A1.jpg": {
+  "w": 1120,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -5912,6 +5967,12 @@
   "v": 3,
   "blur": 0.365
  },
+ "https://q0.itc.cn/images01/20261209/2b183d8873be49f798484f20fb4d7fcd.jpeg": {
+  "w": 1242,
+  "h": 735,
+  "target": 1280,
+  "v": 3
+ },
  "https://q3.itc.cn/q_70/images03/20261202/020a06331d914dd2b5fba076e0e917af.png": {
   "w": 830,
   "h": 1064,
@@ -5945,6 +6006,12 @@
  "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fgizchina.com%2Fimages%2F2026-12%2Fsamsung-galaxy-s27-ultra-1-1536x864-6b12a47d4e11b.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://r2-media.wdwnt.com/2026/12/WDW-DHS-Galaxys-Edge-Mandalorian-Shirts-December-2026-3feat.jpeg": {
+  "w": 1920,
+  "h": 1440,
   "target": 720,
   "v": 3
  },
@@ -7327,19 +7394,13 @@
   "v": 3,
   "blur": 0.401
  },
- "https://www.bing.com/th?id=ONUT.5Rp24GnFpTaLRiNqhUveOw&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.1wmFY7t3su5dAt5_m2EVkQ&pid=News&w=700": {
   "w": 700,
-  "h": 476,
+  "h": 466,
   "target": 720,
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.8t3sAwGeoL-3llUVwZE6Tg&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -7395,12 +7456,6 @@
    0.689,
    0.558
   ]
- },
- "https://www.bing.com/th?id=ONUT.Boqck56e8O37EYAdflgtqQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.C5aIsU0nfaqx_0SQjoFCTg&pid=News&w=700": {
   "w": 700,
@@ -7596,6 +7651,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.TQItwmuEhDw-jkFiAwYXFA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.Uxg3pw_gu0lITGD73IcU2w&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7779,18 +7840,18 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.gqW7_ZbGOxUVbKGItAryWQ&pid=News&w=427": {
-  "w": 427,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,
   "h": 700,
   "target": 1280,
   "v": 3,
   "blur": 0.272
+ },
+ "https://www.bing.com/th?id=ONUT.oQTRY7H0To58ex0xSbPKmA&pid=News&w=700": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
@@ -7844,12 +7905,6 @@
   ]
  },
  "https://www.bing.com/th?id=ONUT.oiyRDN815nm_eogokstgwg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.uosV1OaUuq7GO3CaKpJ6ng&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -7912,12 +7967,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.377
- },
- "https://www.bing.com/th?id=ONUT.zd2wKbYE1QaILqrVJlWHxg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330": {
   "w": 330,
