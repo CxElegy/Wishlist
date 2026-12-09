@@ -2394,12 +2394,6 @@
   "target": 720,
   "v": 3
  },
- "https://i.pcmag.com/imagery/articles/04VpOVOOyqKQXNtsPV52WSK-1.fit_lim.size_1200x630.v1795019002.jpg": {
-  "w": 1120,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://i.pcmag.com/imagery/articles/04khulWHUThQY4ayr3X2lJy-1.fit_lim.size_1200x630.v1796400913.jpg": {
   "w": 1120,
   "h": 630,
@@ -6998,6 +6992,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.385
+ },
+ "https://variety.com/wp-content/uploads/2026/11/GTA-6-1.jpg?w=1000&h=563&crop=1": {
+  "w": 1000,
+  "h": 563,
+  "target": 720,
+  "v": 3
  },
  "https://video.bsky.app/watch/did%3Aplc%3Abfsv7y5se2pppzza3qbmilsh/bafkreibeb2mczsux4vqhq54no7rjvop6tfdhudxseplhqn4cmx7zqaa3hy/thumbnail.jpg": {
   "w": 720,
