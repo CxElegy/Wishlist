@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "196328bf71bc",
+ "edit_sig": "b4b0bcff00c0",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -281,36 +281,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 15,
-     "source": "X",
-     "title": "Harry Potter Series Final Trailer Sparks Book vs Film Debate",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NamY3aHQ1czE1RzI0RGg0eDdXWW1uNWlKRHZKQTcxVWUyU2JieURGNUhaN3pfSk5lNURaSjVTUDQ2SHdSaEtEbDVhZHB5Z3ZVZ21nRE5IVQ?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 16,
-     "source": "Collider",
-     "title": "HBO’s ‘Harry Potter’ Is Officially Expanding a Fan-Favorite Role",
-     "url": "https://collider.com/harry-potter-hbo-nick-frost-hagrid-more-screentime/"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 17,
-     "source": "The News International",
-     "title": "These 'Harry Potter' TV series stars have never met J.K. Rowling",
-     "url": "https://www.thenews.com.pk/latest/1427017-these-harry-potter-tv-series-stars-have-never-met-jk-rowling"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 18,
-     "source": "JUKSY 街星",
-     "title": "HBO影集《哈利波特－神秘的魔法石》最新預告釋出！12/25全球首播首日一次上線2集！",
-     "url": "https://www.juksy.com/article/157328"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -356,11 +326,15 @@
     {
      "blurb": "",
      "date": "2026-12-09",
-     "headline": "哈利波特影集上映時間",
-     "highlight": "上映時間",
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "HBO影集《哈利波特－神秘的魔法石》最新預告釋出！12/25全球首播首日一次上線2集！",
+     "highlight": "12/25全球首播",
      "image": "https://www.stylemaster.com.tw/wp-content/uploads/2026/12/jkdsgjkldsjgkld.jpg",
      "image_via": "正文图",
-     "url": "https://www.stylemaster.com.tw/tag/%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E5%BD%B1%E9%9B%86%E4%B8%8A%E6%98%A0%E6%99%82%E9%96%93/",
+     "url": "https://www.juksy.com/article/157328",
      "weight": "normal"
     }
    ],
@@ -672,10 +646,9 @@
      "date": "2026-12-07",
      "headline": "チェンソーマンが東急グループとコラボ！デンジたちとホテルに閉じ込められる…!?",
      "highlight": "東急グループとコラボ",
-     "image": null,
-     "source": "ウォーカープラス",
-     "source_icon": null,
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WajBaZjZLRVZva2p2d1JPZWsyREtmazN1OXQ1RjNHUmJtd0pWZFR3OFhCemYxUDBzSjBnQnN2Y3NOYlJzMGg2YXowSExfWURJdUEzcXhuU3ZHVllITVpvTmpoQktzQnFGa3FLNUVn?oc=5",
+     "image": "https://news.walkerplus.com/article/1142795/11888484_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1142795/image11908996.html",
      "weight": "normal"
     }
    ],
