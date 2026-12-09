@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-08T17:48:11+00:00",
-"text": "2026-12-09 第 2 バッチを出刊：绝区零（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 5,897・キャッシュ読み 44.8万・出力 2,508",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.32,
-"mem_total": 16868749312,
-"mem_free": 16011956224,
-"disk_used": 10454032384,
-"disk_free": 63356489728,
-"disk_total": 73810522112,
-"peak": 524017664
-},
-"batch": 2,
-"boards": [
-"绝区零"
-],
-"stories": 3,
-"left": 0,
-"edited": 10,
-"run": 1796751365.7162397,
-"tok": {
-"in": 10,
-"cw": 5887,
-"cr": 447993,
-"out": 2508,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 456398,
-"secs": 726,
-"run_tok": {
-"in": 25,
-"cw": 64167,
-"cr": 972647,
-"out": 7849,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-08T18:44:01+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy、gelato pique ほか 4（10 版面・21 本・残り 5 版面） · token 新規入力 4.9万・キャッシュ読み 56.2万・出力 3,336",
 "level": "ok",
@@ -2196,5 +2155,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 765221
+},
+{
+"at": "2026-12-09T21:52:17+00:00",
+"text": "2026-12-10 第 2 バッチを出刊：あつ森（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 1,292・キャッシュ読み 23.1万・出力 994",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.67,
+"mem_total": 16868741120,
+"mem_free": 16057409536,
+"disk_used": 10442530816,
+"disk_free": 63367991296,
+"disk_total": 73810522112,
+"peak": 477863936
+},
+"batch": 2,
+"boards": [
+"あつ森"
+],
+"stories": 1,
+"left": 0,
+"edited": 19,
+"run": 1796852573.667014,
+"tok": {
+"in": 6,
+"cw": 1286,
+"cr": 231001,
+"out": 994,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 233287,
+"secs": 564,
+"run_tok": {
+"in": 27,
+"cw": 48513,
+"cr": 945963,
+"out": 4005,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
