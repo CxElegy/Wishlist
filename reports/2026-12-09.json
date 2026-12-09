@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "f591acaec2b8",
+ "edit_sig": "a60eb85e6254",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1110,17 +1110,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "全豪オープンの主催者は9日、シングルス出場選手を発表。世界ランキング17位の大坂なおみ（29）がエントリーした。",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "スポーツ報知 on MSN",
-     "title": "大坂なおみ 全豪オープンにエントリー、3度目の大会制覇、4大大会5度目の優勝を目指す",
-     "url": "https://www.msn.com/ja-jp/sports/tennis/%E5%A4%A7%E5%9D%82%E3%81%AA%E3%81%8A%E3%81%BF-%E5%85%A8%E8%B1%AA%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%AB%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC-%EF%BC%93%E5%BA%A6%E7%9B%AE%E3%81%AE%E5%A4%A7%E4%BC%9A%E5%88%B6%E8%A6%87-%EF%BC%94%E5%A4%A7%E5%A4%A7%E4%BC%9A%EF%BC%95%E5%BA%A6%E7%9B%AE%E3%81%AE%E5%84%AA%E5%8B%9D%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99/ar-AA2jaiDU"
+     "headline": "大坂なおみ 全豪オープンにエントリー、3度目の大会制覇、4大大会5度目の優勝を目指す",
+     "highlight": "全豪オープンにエントリー",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja0V3.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/ja-jp/sports/tennis/%E5%A4%A7%E5%9D%82%E3%81%AA%E3%81%8A%E3%81%BF-%E5%85%A8%E8%B1%AA%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%AB%E3%82%A8%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC-%EF%BC%93%E5%BA%A6%E7%9B%AE%E3%81%AE%E5%A4%A7%E4%BC%9A%E5%88%B6%E8%A6%87-%EF%BC%94%E5%A4%A7%E5%A4%A7%E4%BC%9A%EF%BC%95%E5%BA%A6%E7%9B%AE%E3%81%AE%E5%84%AA%E5%8B%9D%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99/ar-AA2jaiDU",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
