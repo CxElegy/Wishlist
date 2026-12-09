@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-09T08:23:07+00:00",
+ "changed": true,
+ "checked": "2026-12-09T09:30:39+00:00",
  "fired": {
   "at": "2026-12-09T08:23:07+00:00",
   "results": {
@@ -125,7 +125,8 @@
     "Astrae Oratio",
     "ILLIT",
     "The Mandalorian",
-    "dota2",
+    "Vaundy",
+    "gelato pique",
     "lib:BTS",
     "lib:King Gnu",
     "lib:Nintendo Switch 2",
@@ -135,23 +136,29 @@
     "lib:世界最強の魔女、始めました",
     "lib:葬送のフリーレン",
     "ぐでたま",
-    "日本顶级网球赛事"
+    "日本顶级网球赛事",
+    "星巴克马克杯",
+    "滑雪",
+    "猫用品",
+    "绝区零"
    ],
-   "last_batch": "2026-12-09T05:49:51+00:00",
+   "last_batch": "2026-12-09T09:16:03+00:00",
    "last_error": {},
    "need": true,
-   "prog": 502,
+   "prog": 576,
    "prog_day": "2026-12-09",
    "ripe": [
+    "A2O LITE",
     "Astrae Oratio",
-    "The Mandalorian",
-    "dota2",
-    "ぐでたま"
+    "ILLIT",
+    "ぐでたま",
+    "日本顶级网球赛事",
+    "绝区零"
    ],
-   "sig": "ad6d6e6b5e78",
+   "sig": "6495c985aed7",
    "token_cap": 1000000,
-   "tokens_today": 620772,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 688929,
+   "why": "整理待ちの記事 118 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -452,12 +459,12 @@
    "runs": 12
   },
   "2026-12-09": {
-   "batches": 22,
-   "cr": 9207640,
-   "cw": 571836,
-   "in": 258,
-   "out": 48678,
-   "runs": 11
+   "batches": 32,
+   "cr": 11061808,
+   "cw": 633205,
+   "in": 306,
+   "out": 55418,
+   "runs": 12
   }
  }
 }
