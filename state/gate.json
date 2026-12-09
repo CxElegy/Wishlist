@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-09T16:22:09+00:00",
+ "changed": true,
+ "checked": "2026-12-09T16:23:13+00:00",
  "fired": {
   "at": "2026-12-09T16:22:09+00:00",
   "results": {
@@ -138,20 +138,11 @@
    "need": true,
    "prog": 0,
    "prog_day": "2026-12-10",
-   "ripe": [
-    "lib:Ado",
-    "lib:F1",
-    "lib:NBA",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平"
-   ],
-   "sig": "1245dd3323f1",
+   "ripe": [],
+   "sig": "e600a5358ef9",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
