@@ -782,12 +782,6 @@
   "target": 1280,
   "v": 3
  },
- "https://apicms.thestar.com.my/uploads/images/2026/12/09/4253613.jpeg": {
-  "w": 1000,
-  "h": 656,
-  "target": 1280,
-  "v": 3
- },
  "https://ascii.jp/img/2026/12/02/4559781/xl/76bbc46c9cb6f0fc.jpg": {
   "w": 1200,
   "h": 800,
@@ -948,6 +942,12 @@
   "c": "#f9ecdd",
   "k": null,
   "p": null
+ },
+ "https://attach.setn.com/newsimages/2014/07/19/113425-PH.jpg": {
+  "w": 650,
+  "h": 432,
+  "target": 720,
+  "v": 3
  },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
@@ -1876,6 +1876,12 @@
  "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://danamic-media.danamic.org/danamic-production/2026/12/09004603/pitch-fae712d9-hp-great-hall-link_6a7499849b7d490d8f73c29d896fc137.webp": {
+  "w": 1920,
+  "h": 1081,
   "target": 720,
   "v": 3
  },
@@ -3077,12 +3083,6 @@
    0.298,
    0.836
   ]
- },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2iVxbZ.img": {
-  "w": 690,
-  "h": 1227,
-  "target": 1280,
-  "v": 3
  },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
@@ -7404,12 +7404,6 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.vxXo4uAFG_tm69kDfrIZBA&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
   "h": 378,
@@ -8014,6 +8008,12 @@
   "v": 3
  },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Thor-5.jpg?resize=1200,630": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/X-Men-Director-Names-3-Iconic-Comic-Runs-He-Keeps-Revisiting-Ahead-of-MCU-Reboot-Movie.jpg?resize=1200,630": {
   "w": 1200,
   "h": 630,
   "target": 720,

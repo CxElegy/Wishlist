@@ -7,7 +7,8 @@
    "weight": "lead",
    "refs": [
     4,
-    43
+    43,
+    90
    ],
    "image": "https://imgix.bustle.com/uploads/image/2026/12/8/ea34691d/avengers-doomsday-2.jpg?w=374&h=249&fit=crop&crop=faces&dpr=2"
   },
@@ -17,7 +18,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    10,
+    84
    ]
   },
   {
@@ -36,7 +38,9 @@
     68,
     46,
     67,
-    22
+    22,
+    88,
+    82
    ]
   },
   {
@@ -132,7 +136,15 @@
     5,
     15,
     1,
-    4
+    4,
+    20,
+    22,
+    19,
+    21,
+    23,
+    26,
+    24,
+    25
    ],
    "image": "https://today-obs.line-scdn.net/0hu1PCQB7bKh5tOjdhWyxVSVVsJm9eXDAXTw8wKB86dSlDFj0YVwh5fUpoJDJJCWtKTQwwcBo7JChFAjpJUA/w1200"
   },
@@ -146,12 +158,13 @@
    ]
   },
   {
-   "headline": "47岁周杰伦和50岁黄晓明在泰国酒吧喝酒",
-   "highlight": "",
+   "headline": "Fans gate-crash Jay Chou’s concert in Guangzhou",
+   "highlight": "gate-crash",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    16
+    28,
+    27
    ]
   }
  ],
@@ -170,7 +183,9 @@
     4,
     10,
     18,
-    16
+    16,
+    32,
+    30
    ],
    "image": "https://deadline.com/wp-content/uploads/2026/12/dominic-mclaughlin-harry-potter.jpg?w=1024"
   },
@@ -189,7 +204,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    34
    ]
   },
   {
@@ -221,9 +237,20 @@
    "refs": [
     4,
     2,
-    3
+    3,
+    12,
+    13
    ],
    "image": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-6.jpg"
+  },
+  {
+   "headline": "Galaxy S27とS27+は国内も価格据え置きか。Galaxy S27 Ultraは小幅な値上げへ",
+   "highlight": "価格据え置き",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
   },
   {
    "headline": "Samsung Galaxy S27: From price to release date, all the rumours to know",
@@ -231,7 +258,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    14
    ]
   },
   {
@@ -267,18 +295,19 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    8
+    8,
+    10
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 72,
+  "漫威电影": 90,
   "GTA 6": 52,
-  "周杰伦": 18,
-  "哈利波特剧集": 29,
-  "三星手机": 9,
+  "周杰伦": 30,
+  "哈利波特剧集": 34,
+  "三星手机": 14,
   "绝区零": 15,
-  "dota2": 5,
+  "dota2": 8,
   "あつ森": 4,
   "gelato pique": 2,
   "Vaundy": 1,
@@ -358,7 +387,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    6,
+    7
    ]
   }
  ],
