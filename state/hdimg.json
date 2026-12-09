@@ -50,6 +50,62 @@
   "v": 3,
   "blur": 0.328
  },
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ijv2t9vi75j30er09on0o.jpg": {
+  "w": 531,
+  "h": 348,
+  "target": 720,
+  "v": 3,
+  "local": "pics/4ba9ea2530bfe690.webp",
+  "out": [
+   531,
+   348
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    2,
+    5,
+    2,
+    4,
+    13,
+    27,
+    27,
+    8,
+    4,
+    3,
+    2
+   ],
+   [
+    2,
+    2,
+    6,
+    8,
+    17,
+    18,
+    17,
+    8,
+    5,
+    6,
+    5,
+    5
+   ]
+  ],
+  "c": "#939491",
+  "k": [
+   0.817,
+   0.932,
+   0.989,
+   0.984
+  ],
+  "p": [
+   0.398,
+   0.196,
+   0.761,
+   0.962
+  ]
+ },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijmrtft4hwj30z90jre4r.jpg": {
   "w": 1269,
   "h": 711,
@@ -856,12 +912,6 @@
   "v": 3
  },
  "https://assets.juksy.com/files/articles/157079/6b1776806b58a.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/157251/6b196eb5e874d.png": {
   "w": 1200,
   "h": 628,
   "target": 720,
@@ -1910,6 +1960,12 @@
   "w": 1024,
   "h": 577,
   "target": 1280,
+  "v": 3
+ },
+ "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
+  "w": 1024,
+  "h": 536,
+  "target": 720,
   "v": 3
  },
  "https://d2l930y2yx77uc.cloudfront.net/production/social_images/721d6186e00e70c129e446d549202e841d6cac02.png": {
@@ -8065,6 +8121,12 @@
   "w": 1920,
   "h": 1080,
   "target": 720,
+  "v": 3
+ },
+ "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/hp_f21382.jpg?resize=1200,630": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-08-2026%2Ft_b0067125f3004f0eb9e96401ee1679df_name_ATV12082026_FROM_frame_5762.jpeg?smart=true&auth=78e06ee58c536c0ed729b2dc2f7b11ce63ae29467ea16ff38eda93e0d934c949&width=1200&height=630": {
