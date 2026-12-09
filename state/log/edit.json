@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-08T12:45:26+00:00",
-"text": "2026-12-08 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、チェーンソーマン（4 版面・12 本・今日の整理待ちは全部終わり） · token 新規入力 4.1万・キャッシュ読み 35.2万・出力 1,772",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.67,
-"mem_total": 16868749312,
-"mem_free": 15878287360,
-"disk_used": 10442874880,
-"disk_free": 63367647232,
-"disk_total": 73810522112,
-"peak": 689688576
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"チェーンソーマン"
-],
-"stories": 12,
-"left": 0,
-"edited": 23,
-"run": 1796733543.2474031,
-"tok": {
-"in": 12,
-"cw": 41390,
-"cr": 352193,
-"out": 1772,
-"calls": 6,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 395367,
-"secs": 383,
-"run_tok": {
-"in": 12,
-"cw": 41390,
-"cr": 352193,
-"out": 1772,
-"calls": 6,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-08T14:48:57+00:00",
 "text": "2026-12-08 第 1 バッチを出刊：ILLIT（1 版面・6 本・今日の整理待ちは全部終わり） · token 新規入力 5.8万・キャッシュ読み 128.5万・出力 5,579",
 "level": "ok",
@@ -2212,5 +2168,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 179691
+},
+{
+"at": "2026-12-09T21:10:31+00:00",
+"text": "2026-12-10 第 7 バッチを出刊：周杰伦（1 版面・3 本・残り 1 版面） · token 新規入力 1,930・キャッシュ読み 18.1万・出力 643",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.55,
+"mem_total": 16868741120,
+"mem_free": 16093270016,
+"disk_used": 10468208640,
+"disk_free": 63342313472,
+"disk_total": 73810522112,
+"peak": 462139392
+},
+"batch": 7,
+"boards": [
+"周杰伦"
+],
+"stories": 3,
+"left": 1,
+"edited": 16,
+"run": 1796848513.3904202,
+"tok": {
+"in": 4,
+"cw": 1926,
+"cr": 181064,
+"out": 643,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 183637
 }
 ]
