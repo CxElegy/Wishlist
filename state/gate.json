@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-09T00:18:18+00:00",
+ "checked": "2026-12-09T00:35:09+00:00",
  "fired": {
-  "at": "2026-12-08T22:36:27+00:00",
+  "at": "2026-12-09T00:35:09+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -106,27 +106,29 @@
    "edit": 12
   },
   "2026-12-09": {
-   "edit": 4
+   "edit": 5
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-08T22:36:27+00:00",
+    "at": "2026-12-09T00:35:09+00:00",
     "attempts": 1,
     "day": "2026-12-09",
-    "prog": 182,
-    "resp": "cse_01W4x6f72J61VkWQyc8RDMs6",
-    "sig": "a3a203d5e7cc"
+    "prog": 258,
+    "resp": "",
+    "sig": "ae5fb6ecc244"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
+    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "lib:F1",
     "lib:NBA",
     "lib:サッカー日本代表",
@@ -135,44 +137,61 @@
     "lib:宇宙・ロケット",
     "lib:将棋",
     "lib:生成AI",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
-    "猫用品"
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-08T22:46:13+00:00",
    "last_error": {},
    "need": true,
    "prog": 258,
    "prog_day": "2026-12-09",
-   "ripe": [],
-   "sig": "8c064abe48b4",
+   "ripe": [
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "dota2",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影"
+   ],
+   "sig": "ae5fb6ecc244",
    "token_cap": 1000000,
    "tokens_today": 344633,
-   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 179 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
+   "items": [
+    "チェーンソーマン",
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
+    "The Mandalorian",
+    "绝区零",
     "A2O LITE",
+    "周杰伦"
+   ],
+   "need": true,
+   "sig": "2f8f375a2db8",
+   "waiting": [
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
-    "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "ぐでたま"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
