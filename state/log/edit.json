@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-07T11:59:51+00:00",
-"text": "2026-12-07 第 1 バッチを出刊：绝区零（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 50.1万・出力 2,619",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.92,
-"mem_total": 16868765696,
-"mem_free": 15623208960,
-"disk_used": 10441875456,
-"disk_free": 63368646656,
-"disk_total": 73810522112,
-"peak": 784171008
-},
-"batch": 1,
-"boards": [
-"绝区零"
-],
-"stories": 5,
-"left": 0,
-"edited": 20,
-"run": 1796644337.9541826,
-"tok": {
-"in": 16,
-"cw": 43082,
-"cr": 500502,
-"out": 2619,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 546219,
-"secs": 453,
-"run_tok": {
-"in": 16,
-"cw": 43082,
-"cr": 500502,
-"out": 2619,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-07T13:44:02+00:00",
 "text": "2026-12-07 第 1 バッチを出刊：Astrae Oratio、GTA 6、ILLIT、三星手机、哈利波特剧集、漫威电影（6 版面・38 本・残り 4 版面） · token 新規入力 5.2万・キャッシュ読み 93.4万・出力 4,195",
 "level": "ok",
@@ -2188,6 +2147,50 @@
 "cr": 919278,
 "out": 5256,
 "calls": 13,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-09T02:27:20+00:00",
+"text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、The Mandalorian、Vaundy、猫用品（4 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 4.5万・キャッシュ読み 64.5万・出力 2,845",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.77,
+"mem_total": 16868745216,
+"mem_free": 16041070592,
+"disk_used": 10442772480,
+"disk_free": 63367749632,
+"disk_total": 73810522112,
+"peak": 495665152
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"The Mandalorian",
+"Vaundy",
+"猫用品"
+],
+"stories": 5,
+"left": 0,
+"edited": 18,
+"run": 1796782983.4821136,
+"tok": {
+"in": 19,
+"cw": 44942,
+"cr": 644789,
+"out": 2845,
+"calls": 10,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 692595,
+"secs": 257,
+"run_tok": {
+"in": 19,
+"cw": 44942,
+"cr": 644789,
+"out": 2845,
+"calls": 10,
 "model": "claude-sonnet-5-5"
 }
 }

@@ -1,27 +1,11 @@
 {
  "date": "2026-12-09",
- "edit_sig": "46a6440ab2d1",
+ "edit_sig": "dbdc9429e939",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 3,
-     "source": "Insider Gaming",
-     "title": "Astrae Oratio Release Window Teased By Developers in New Q&A",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtMk81RnoybzVmZld4Z083LVRpeGFQUDZEVnNDY3pZSGZMdXhhbXpwZVNnSXNUOWhkYVBtVDhNZDZBZXp2WVlaZTVHTTg2WEVSMGVfaW1zVE9kejZUcVZ3WEtTa0NLQV9GUk94RWlTRXJ4RXp0SWp6Xw?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 4,
-     "source": "JUKSY 街星",
-     "title": "《阿索拉：星之祈願》公開改版！AP規則與資源全面調整！",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0OERwb0NCX25xcEFoSmRLRkhZVC1LVS1GZkR5dlctOS1ZOWNTT1J3aERzbktIQVZwQ3FWWWZLaVdnaXJGNzRBSXBER04?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -33,6 +17,16 @@
      "image_via": "og:image（其它来源）",
      "url": "https://www.dailycnc.com/news/articleView.html?idxno=245990",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "Astrae Oratio Release Window Teased By Developers in New Q&A",
+     "highlight": "Release Window Teased",
+     "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-204426-1024x615.png",
+     "image_via": "og:image",
+     "url": "https://insider-gaming.com/astrae-oratio-release-window-revealed-dev/",
+     "weight": "normal"
     }
    ],
    "subtitle": "アストラエ・オラティオ",
@@ -546,24 +540,18 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 3,
-     "source": "Red Five on MSN",
-     "title": "D23 teaser for The Mandalorian movie shows Din Djarin and Grogu",
-     "url": "https://www.msn.com/en-us/news/other/d23-teaser-for-the-mandalorian-movie-shows-din-djarin-and-grogu/vi-AA2iVuyo"
-    },
-    {
-     "date": "2026-12-07",
-     "n": 4,
-     "source": "Traxion.GG",
-     "title": "Star Wars: Galactic Racer adds free podracers and paid DLC inspired by The Mandalorian and Solo: A Star Wars Story",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdnhHMzNhaWVMbnFlRFMtQ1VBd1BTbmtYSlZIV3BhbnR0WTJOT3ZGRE1TbFl6TDVMUF9jcmRIUEczUmpBcWx5Z1hxUmxEdk8zRzdFdWRWejl3Q3lzbUUtTGI1SnIwYWFoU1JxaHdicHNlTDh2eDAxeWNfYlN2cXdmNjFGYWlwR1dwcUwyZjNYMA?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
+    {
+     "blurb": "Jon Favreau and Dave Filoni confirmed at D23 that filming has begun on The Mandalorian feature and screened a mini tease.",
+     "date": "2026-12-08",
+     "headline": "D23 teaser for The Mandalorian movie shows Din Djarin and Grogu",
+     "highlight": "D23 teaser",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j6pJL.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/d23-teaser-for-the-mandalorian-movie-shows-din-djarin-and-grogu/vi-AA2iVuyo",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-12-04",
@@ -575,7 +563,7 @@
       "now": "¥19,800"
      },
      "url": "https://smartmag.jp/archives/141120/3-52x-100-2/",
-     "weight": "lead"
+     "weight": "normal"
     }
    ],
    "subtitle": "ザ・マンダロリアン",
@@ -586,33 +574,6 @@
     "alt_fg": "#1B1D20",
     "bg": "#14161A",
     "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://vaundy.jp/og_image.png",
-   "facts": [],
-   "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 2,
-     "source": "産経ニュース",
-     "title": "Vaundy「napori」（権利元：SDR／2020年5月27日配信開始）※ジャケ写は「napori」収録アルバム『strobo』",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU0tvcFZVTW5FNUJFUE5NOVVydEUtTG9nRm9CNEF2cXk3ZzdpOENsZU5tQUhZNVJScWpBQ210WW10M2l5RDJ4bk5pdWJvRFI2MjZjVU84eWo3Rk1kMTl6dU9pTmhFaHFlNnhNa3g1dWoyUS01OF9ieHBhb2RFN080SmZfQ2g3aHhicUcwdmxLRGJzZXNkdUFwR0ZOR3NvNm5TbUE?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "演唱会",
-   "theme": {
-    "accent": "#B9A6F2",
-    "alt_accent": "#5B43A8",
-    "alt_bg": "#F1EEF8",
-    "alt_fg": "#1C1826",
-    "bg": "#15131C",
-    "fg": "#EEEAF4",
     "font": "serif",
     "split": true
    }
@@ -856,15 +817,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 2,
-     "source": "IndexBox",
-     "title": "Clumping Cat Litter Set Market To 2035: Premium Demand and Online Channels Fuel Expansion - News and Statistics",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlQwVnhCTGFfanJGZ0VFMjRWdlhXM3pGVzVnQ0ItUzZsNHJpNzMtaGtJYVNpak5MZVQyelZfN0h1RU85bmtqWFltOF92UmNnTUNMZF9QMlhjd2cwZ1d5VThfSDcyUnpaZy1PNzZibmpHM1NjWXdid0xLdDhwOURVdXp2Wkw0UlVPWkZrWnhFalU2b3ZoYXBBZE5LcGVIRnVVQzBRN0VkUFRqOVhzUzcxUERqR0IzVlZuS0lRWg?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -1044,6 +996,31 @@
     "bg": "#F7EFE9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://vaundy.jp/og_image.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-08",
+    "headline": "Vaundyのチケット倍率・当落2027・2028｜千葉追加公演の結果・一般発売・取り方",
+    "url": "https://lignea.co.jp/vaundy-ticket/"
+   },
+   "name": "Vaundy",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "演唱会",
+   "theme": {
+    "accent": "#B9A6F2",
+    "alt_accent": "#5B43A8",
+    "alt_bg": "#F1EEF8",
+    "alt_fg": "#1C1826",
+    "bg": "#15131C",
+    "fg": "#EEEAF4",
+    "font": "serif",
     "split": true
    }
   }

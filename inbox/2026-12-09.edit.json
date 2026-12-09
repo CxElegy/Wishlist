@@ -315,13 +315,13 @@
   "dota2": 8,
   "あつ森": 4,
   "gelato pique": 2,
-  "Vaundy": 1,
+  "Vaundy": 2,
   "A2O LITE": 20,
   "MMORPG 新作": 6,
   "滑雪": 4,
-  "猫用品": 1,
-  "Astrae Oratio": 2,
-  "The Mandalorian": 2,
+  "猫用品": 2,
+  "Astrae Oratio": 4,
+  "The Mandalorian": 4,
   "ILLIT": 7,
   "FROM": 1
  },
@@ -539,14 +539,32 @@
     2,
     1
    ]
+  },
+  {
+   "headline": "Astrae Oratio Release Window Teased By Developers in New Q&A",
+   "highlight": "Release Window Teased",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "The Mandalorian": [
   {
+   "headline": "D23 teaser for The Mandalorian movie shows Din Djarin and Grogu",
+   "highlight": "D23 teaser",
+   "blurb": "Jon Favreau and Dave Filoni confirmed at D23 that filming has begun on The Mandalorian feature and screened a mini tease.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
    "headline": "GROGU/ FLIGHT CAP ¥19,800、MANDALORIAN/ HELMET CAP ¥22,000",
    "highlight": "¥19,800",
    "blurb": "",
-   "weight": "lead",
+   "weight": "normal",
    "refs": [
     2
    ],
