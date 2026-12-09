@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-09T15:42:39+00:00",
+ "checked": "2026-12-09T16:18:04+00:00",
  "fired": {
   "at": "2026-12-09T11:31:01+00:00",
   "results": {
@@ -121,14 +121,6 @@
     "sig": "157c6e6d0391"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
     "lib:Ado",
     "lib:F1",
     "lib:NBA",
@@ -136,27 +128,14 @@
     "lib:キャンプ",
     "lib:サッカー日本代表",
     "lib:大相撲",
-    "lib:大谷翔平",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:大谷翔平"
    ],
    "last_batch": "2026-12-09T12:23:21+00:00",
    "last_error": {},
    "need": true,
-   "prog": 633,
-   "prog_day": "2026-12-09",
+   "prog": 0,
+   "prog_day": "2026-12-10",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
     "lib:Ado",
     "lib:F1",
     "lib:NBA",
@@ -164,19 +143,12 @@
     "lib:キャンプ",
     "lib:サッカー日本代表",
     "lib:大相撲",
-    "lib:大谷翔平",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:大谷翔平"
    ],
-   "sig": "0ae7f0d5ad68",
+   "sig": "1245dd3323f1",
    "token_cap": 1000000,
-   "tokens_today": 1288175,
-   "why": "整理待ちの記事 170 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
