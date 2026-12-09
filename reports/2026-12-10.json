@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "eee68e36ace7",
+ "edit_sig": "a6ac4d9f0e71",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -171,31 +171,43 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "白馬乗鞍温泉スキー場とDogLife Travelが、冬のペットツーリズム創出に向けた共同実証を行う。",
      "date": "2026-12-09",
-     "n": 1,
-     "source": "www.haveagood-holiday.com",
-     "title": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTVcwbFp0bmgtby1SNTR1dUxmaTZUYU0zM0k5TE9JQW1kSDFhSGZkcWxoTzhHLWFXWmpfQS05cHQzYlh4Y0lldmlpWDhQRzNjc1NmMHRDTVJUV3dBMnhyOWRoZVVUZDM0Rl91V21hZ09fZmJ5WnpZcExDUGExcDhMQVk1YnV1alM5NWstRjJBN3BHTU9YTmpIWHdIRUZXcXU4bFY3OHd3?oc=5"
+     "headline": "白馬乗鞍温泉スキー場とDogLife Travel、冬のペットツーリズム創出へ共同実証",
+     "highlight": "ペットツーリズム",
+     "image": "https://prcdn.freetls.fastly.net/release_image/184646/13/184646-13-ecb8124c17306a6773e32d8e1b72e63f-1782x513.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "转载 prtimes.jp",
+     "url": "https://news.livedoor.com/pr_topics/detail/33020287/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-09",
-     "n": 2,
-     "source": "ライブドアニュース",
-     "title": "白馬乗鞍温泉スキー場とDogLife Travel、冬のペットツーリズム創出へ共同実証 (2026年12月9日掲載)",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6Tkw1RFUyLWlRSkNpLWxEaVZWUnpLMThHczNETWhNOFFBb0VLM2x5M0N3SlRUMV9mby12bTNQemhrRVBKMDZKRXM2TzAzUjc3aURYNXl6ZnJGY2loY2NuQjZB?oc=5"
+     "event": {
+      "date": "2026-12-18",
+      "label": "開幕"
+     },
+     "headline": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
+     "highlight": "12 月 18 日開幕",
+     "image": "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.haveagood-holiday.com/zh-TW/articles/hakuba-iwatake-snowmobile-tour-2026-2027-winter-season",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 3,
-     "source": "レッツエンジョイ東京",
-     "title": "恩原高原スキー場 オープン｜レッツエンジョイ東京",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TeTctc1BSSFp1bWNPWlI3T2FMU0hhMFRmSkE3ZVJ3VXNJUnNZcU9sLWc4TU9GMTZ2YWtQVlducUxYNTZ3Wkw4Y01LVGRDbXlTVWc?oc=5"
+     "headline": "恩原高原スキー場 オープン",
+     "highlight": "オープン",
+     "image": "https://rstatic.enjoytokyo.jp/assets/images/event_draft/e3/2095482/img_1.jpg?1796619650&p=t&w=1200",
+     "image_via": "og:image",
+     "url": "https://www.enjoytokyo.jp/event/2095482/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",

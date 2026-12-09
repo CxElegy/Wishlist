@@ -54,10 +54,10 @@
   "https://www.androidpolice.com/samsung-says-clear-memory-for-speed-but-apps-launched-5x-slower/": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop",
   "https://www.asiae.co.kr/en/article/2026120616351684709": "https://cphoto.asiae.co.kr/listimglink/1/2026120616285835952_1796542138.jpg",
   "https://www.at-s.com/media/articles/anime/toushin-tenseiki-anime-adaptation-2027/": null,
+  "https://www.chineseherald.co.nz/news/travel/korea-japan-unusually-warm-winter-closes-ski-resorts/": "https://media.chineseherald.co.nz/GettyImages-670398210-431369e690.jpg",
   "https://www.digitaltrends.com/phones/new-galaxy-phones-could-be-closer-than-you-think-if-samsungs-january-event-is-any-clue/": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Samsung-First-Look_.jpg?resize=1200%2C630&ssl=1",
   "https://www.gamersheroes.com/gaming-news/timelooping-open-world-roguelike-erosion-launching-april-2/": "https://www.gamersheroes.com/wp-content/uploads/2026/12/Timelooping-Open-World-Roguelike-Erosion-Launching-April-2-Gamers-Heroes.jpeg",
   "https://www.geektown.co.uk/2026/12/08/remembering-frank-miller-the-comic-book-legend-who-helped-shape-modern-superhero-film-tv/": "https://www.geektown.co.uk/wp-content/uploads/2026/12/frankm.jpg",
-  "https://www.haveagood-holiday.com/zh-TW/articles/hakuba-iwatake-snowmobile-tour-2026-2027-winter-season": "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg",
   "https://www.indulgexpress.com/entertainment/ott/2026/Dec/09/lacy-predicts-kai-cenats-marvel-partnership-could-transform-movie-promotions-for-streamers": "https://www.bing.com/th?id=ONUT.BH7HK_WOoLaPwJUtdzIWGw&pid=News&w=700",
   "https://www.japaholic.com/tw/article/detail/945181": "https://www.japaholic.com/storage/files/article_images/ODMyMDI2MTIwNTIxMDI1ODIz.jpg",
   "https://www.koreatimes.co.kr/amp/business/companies/20261204/samsung-lg-to-showcase-humanoid-robots-at-ces-2027-with-different-focus": "https://newsimg.koreatimes.co.kr/2026/12/04/cf7bfbee-b3fd-4c90-8c30-5fa2a92d4b91.jpg",
@@ -1457,21 +1457,6 @@
   {
    "batch": 5,
    "because": "滑雪",
-   "date": "2026-12-09",
-   "hits": [],
-   "image": "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg",
-   "kind": "board",
-   "score": 4,
-   "source": "www.haveagood-holiday.com",
-   "taste": [],
-   "title": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
-   "url": "https://www.haveagood-holiday.com/zh-TW/articles/hakuba-iwatake-snowmobile-tour-2026-2027-winter-season",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 6,
-   "because": "滑雪",
    "date": "2026-12-08",
    "hits": [],
    "image": "https://img.sportsbull.jp/raw/2026120820390378d0ec.jpg",
@@ -1481,6 +1466,21 @@
    "taste": [],
    "title": "スノボ金の戸塚優斗「夢のようなバイクを頂きました」と感激投稿 新車価格約５００万の赤いモンスター級マシン ＳＮＳ「めっちゃ似合ってます」「カッコイイ！」",
    "url": "https://sportsbull.jp/p/2472047/",
+   "words": [],
+   "work": "滑雪"
+  },
+  {
+   "batch": 6,
+   "because": "滑雪",
+   "date": "2026-12-08",
+   "hits": [],
+   "image": "https://media.chineseherald.co.nz/GettyImages-670398210-431369e690.jpg",
+   "kind": "board",
+   "score": 4,
+   "source": "新西兰中文先驱网",
+   "taste": [],
+   "title": "韩国日本遭遇异常暖冬 滑雪场被迫关闭 假期计划和商业活动受影响",
+   "url": "https://www.chineseherald.co.nz/news/travel/korea-japan-unusually-warm-winter-closes-ski-resorts/",
    "words": [],
    "work": "滑雪"
   },
@@ -1892,7 +1892,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
@@ -1900,7 +1900,7 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]

@@ -15,7 +15,8 @@
   "A2O LITE": 1,
   "星巴克马克杯": 1,
   "BLEACH Mirrors High": 1,
-  "ぐでたま": 6
+  "ぐでたま": 6,
+  "滑雪": 3
  },
  "漫威电影": [
   {
@@ -536,6 +537,39 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "白馬乗鞍温泉スキー場とDogLife Travel、冬のペットツーリズム創出へ共同実証",
+   "highlight": "ペットツーリズム",
+   "blurb": "白馬乗鞍温泉スキー場とDogLife Travelが、冬のペットツーリズム創出に向けた共同実証を行う。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
+   "highlight": "12 月 18 日開幕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "開幕"
+   }
+  },
+  {
+   "headline": "恩原高原スキー場 オープン",
+   "highlight": "オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
