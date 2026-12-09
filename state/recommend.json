@@ -15,7 +15,6 @@
   "https://gnn.gamer.com.tw/detail.php?sn=316016": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3779470/37361c877838ca72b224a48dedea0a8beadf4818/header.jpg",
   "https://gnn.gamer.com.tw/detail.php?sn=316204": "https://p2.bahamut.com.tw/B/2KU/37/aed2cb1b83ff75836ed4ae420221dm95.WEBP",
   "https://ipmnewsroom.org/three-teens-arrested-in-connection-with-halloween-mass-shooting-near-iwu/": "https://ipmnewsroom.org/wp-content/uploads/2026/12/halloweenmasshooting.webp",
-  "https://jp.iface.com/blogs/news/newitem-10251": "https://jp.iface.com/cdn/shop/articles/blogs-news-newitem-10251-chainsawman26-site-830.jpg?v=1792468649&width=1024",
   "https://kamigame.jp/%E3%83%84%E3%82%A4%E3%82%B9%E3%83%86/page/272833405421360743.html": "https://lh3.googleusercontent.com/-5cyvl4x-hrjXHgLryzB06gQ-kl5uZCtmDjpyLQjQGOnedER8E7VA8OINaEek_KrJynUjg-s3WCqMxNIY-cMe3wbmgutlTNO-kHHHTfpjHkRxA=s0",
   "https://kbench.com/?q=node/284000": "https://www.bing.com/th?id=ONUT.OZqm3F8XrM14nabYyfjl5w&pid=News&w=700",
   "https://lee.hpplus.jp/column/3457347/?utm_source=news.yahoo.co.jp&utm_medium=referral&utm_campaign=lee_ynews.261124.4": null,
@@ -31,6 +30,7 @@
   "https://news.yahoo.co.jp/articles/f3c7a5290d59b0d0a6ee043e3b1b78a8e79df81c": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-23136824-jnn-000-1-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4129132/amp/": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796283459_4524785565562_7_m.jpg",
   "https://note.com/forlux723/n/ncb506ef62fc5?hl=en": "https://www.bing.com/th?id=ONUT.C5aIsU0nfaqx_0SQjoFCTg&pid=News&w=700",
+  "https://note.com/kazama_iwao/n/n83d70c31a74e": "https://www.bing.com/th?id=ONUT.W9zRqkJcvXU7PNkLrptm1A&pid=News&w=471",
   "https://note.com/mute_poppy4805/n/n325ef6209b0b": "https://www.bing.com/th?id=ONUT.O2sw100RuOwyzJ_kG13f4A&pid=News&w=700",
   "https://realsound.jp/2026/12/post-2606411.html": "https://realsound.jp/wp-content/uploads/2026/12/20261207-kayashima-99.jpeg",
   "https://realsound.jp/tech/2026/12/post-2600330.html": "https://realsound.jp/wp-content/uploads/2026/12/20261201-festino-99.jpeg",
@@ -945,27 +945,6 @@
   },
   {
    "batch": 1,
-   "because": "チェーンソーマン",
-   "date": "2026-12-09",
-   "hits": [],
-   "image": "https://jp.iface.com/cdn/shop/articles/blogs-news-newitem-10251-chainsawman26-site-830.jpg?v=1792468649&width=1024",
-   "kind": "board",
-   "liked": "劇場版「チェンソーマン レゼ篇」より「レゼ」プライズフィギュアが10月29日順次展開！デンジと夜の学校デートを楽しむ姿で立体化",
-   "score": 8,
-   "source": "jp.iface.com",
-   "taste": [
-    [
-     "作品:チェーンソーマン",
-     5
-    ]
-   ],
-   "title": "iFaceから劇場版『チェンソーマン レゼ篇』デザインのモバイルアクセサリーが新登場",
-   "url": "https://jp.iface.com/blogs/news/newitem-10251",
-   "words": [],
-   "work": "チェーンソーマン"
-  },
-  {
-   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-08",
    "hits": [],
@@ -1061,7 +1040,7 @@
    "work": "ILLIT"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-08",
    "hits": [],
@@ -1190,7 +1169,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "三星手机",
    "date": "2026-12-08",
    "hits": [
@@ -1307,7 +1286,7 @@
    "work": "あつ森"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "绝区零",
    "date": "2026-12-06",
    "hits": [],
@@ -1347,6 +1326,27 @@
    "url": "https://www.gamemeca.com/view.php?gid=1784978",
    "words": [],
    "work": "Astrae Oratio"
+  },
+  {
+   "batch": 4,
+   "because": "チェーンソーマン",
+   "date": "2026-12-05",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.W9zRqkJcvXU7PNkLrptm1A&pid=News&w=471",
+   "kind": "board",
+   "liked": "劇場版「チェンソーマン レゼ篇」より「レゼ」プライズフィギュアが10月29日順次展開！デンジと夜の学校デートを楽しむ姿で立体化",
+   "score": 8,
+   "source": "note",
+   "taste": [
+    [
+     "作品:チェーンソーマン",
+     5
+    ]
+   ],
+   "title": "2023-07-28 09:00｜チェンソーマン 二部になってますます意味不明やし、デンジへの美人局芸？近…",
+   "url": "https://note.com/kazama_iwao/n/n83d70c31a74e",
+   "words": [],
+   "work": "チェーンソーマン"
   },
   {
    "batch": 4,
@@ -1998,11 +1998,11 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]

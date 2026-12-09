@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-07T13:54:51+00:00",
-"text": "2026-12-07 第 2 バッチを出刊：A2O LITE（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 9,364・キャッシュ読み 145.5万・出力 3,124",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.53,
-"mem_total": 16868765696,
-"mem_free": 15746531328,
-"disk_used": 10453458944,
-"disk_free": 63357063168,
-"disk_total": 73810522112,
-"peak": 659705856
-},
-"batch": 2,
-"boards": [
-"A2O LITE"
-],
-"stories": 2,
-"left": 0,
-"edited": 20,
-"run": 1796650529.3393123,
-"tok": {
-"in": 34,
-"cw": 9330,
-"cr": 1455477,
-"out": 3124,
-"calls": 17,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1467965,
-"secs": 1162,
-"run_tok": {
-"in": 61,
-"cw": 60879,
-"cr": 2389006,
-"out": 7319,
-"calls": 31,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-07T14:44:52+00:00",
 "text": "2026-12-07 第 1 バッチを出刊：猫用品（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.2万・キャッシュ読み 28.2万・出力 1,147",
 "level": "ok",
@@ -2196,5 +2155,50 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 488625
+},
+{
+"at": "2026-12-09T03:52:04+00:00",
+"text": "2026-12-09 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、ILLIT、Vaundy ほか 8（14 版面・43 本・今日の整理待ちは全部終わり） · token 新規入力 5.2万・キャッシュ読み 90.7万・出力 4,661",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.63,
+"mem_total": 16868745216,
+"mem_free": 16002207744,
+"disk_used": 10453942272,
+"disk_free": 63356579840,
+"disk_total": 73810522112,
+"peak": 548368384
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"Vaundy",
+"gelato pique",
+"あつ森",
+"チェーンソーマン",
+"三星手机",
+"周杰伦",
+"漫威电影",
+"猫用品",
+"绝区零"
+],
+"stories": 43,
+"left": 0,
+"edited": 19,
+"run": null,
+"tok": {
+"in": 25,
+"cw": 52234,
+"cr": 906543,
+"out": 4661,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 963463
 }
 ]

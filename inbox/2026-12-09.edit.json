@@ -278,7 +278,9 @@
     2,
     3,
     12,
-    13
+    13,
+    19,
+    15
    ],
    "image": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Plus-Ultra-Unbox-6.jpg"
   },
@@ -337,6 +339,16 @@
     8,
     10
    ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra design leaks match the Vivo S70",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    20
+   ]
   }
  ],
  "_covered": {
@@ -344,20 +356,21 @@
   "GTA 6": 81,
   "周杰伦": 53,
   "哈利波特剧集": 34,
-  "三星手机": 14,
-  "绝区零": 15,
+  "三星手机": 20,
+  "绝区零": 20,
   "dota2": 8,
   "あつ森": 4,
   "gelato pique": 2,
   "Vaundy": 2,
-  "A2O LITE": 20,
+  "A2O LITE": 23,
   "MMORPG 新作": 6,
   "滑雪": 4,
   "猫用品": 2,
   "Astrae Oratio": 4,
   "The Mandalorian": 4,
-  "ILLIT": 7,
-  "FROM": 1
+  "ILLIT": 14,
+  "FROM": 1,
+  "チェーンソーマン": 5
  },
  "绝区零": [
   {
@@ -397,6 +410,15 @@
    "weight": "normal",
    "refs": [
     10
+   ]
+  },
+  {
+   "headline": "【Google Play(12/9)】『ゼンレスゾーンゼロ』が首位キープ",
+   "highlight": "首位キープ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18
    ]
   }
  ],
@@ -615,20 +637,26 @@
    "blurb": "「FNS歌謡祭」「NHK紅白歌合戦」に続き3年連続出演。「You’re Under Arrest」「It’s Me」がApple Music「トップ100」で女性アーティスト最高位の3位・4位。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    8
    ],
    "image": "https://korepo.com/wp-content/uploads/2026/12/4a9cdf3e7cb66461ddc6e7037368bfb3.jpg"
   },
   {
-   "headline": "아일릿, 빌보드서 제대로 터졌다…올해 K팝 걸그룹 최장 차트인",
+   "headline": "「ILLIT」、ビルボードに5週連続でランクイン…ことしのK-POPガールズグループで最長記録",
    "highlight": "최장 차트인",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    14,
     7,
     5,
     6,
-    4
+    4,
+    9,
+    10,
+    11,
+    13
    ]
   },
   {
@@ -638,6 +666,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "ILLIT・WONHEE＆IROHA、オードリー春日と予想不能な爆笑バトルぼっ発 流行を学ぶ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
    ]
   }
  ],
@@ -651,6 +688,44 @@
     1
    ],
    "image": "https://www.ctvnews.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-08-2026%2Ft_b0067125f3004f0eb9e96401ee1679df_name_ATV12082026_FROM_frame_5762.jpeg?smart=true&auth=78e06ee58c536c0ed729b2dc2f7b11ce63ae29467ea16ff38eda93e0d934c949&width=1200&height=630"
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "iFaceから劇場版『チェンソーマン レゼ篇』デザインのモバイルアクセサリーが新登場",
+   "highlight": "新登場",
+   "blurb": "劇場版『チェンソーマン レゼ篇』デザインのモバイルアクセサリーが発売。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "New Chainsaw Man Figures Based on ‘Kick Back’ Anime Opening",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Officially Brings Back Power’s Best Alternate Outfits for 6 New 2027 Releases",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "映画『チェンソーマン レゼ篇』の視聴方法！動画配信サービス、あらすじを解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ]
 }
