@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-09T02:22:24+00:00",
+ "changed": true,
+ "checked": "2026-12-09T03:18:16+00:00",
  "fired": {
   "at": "2026-12-09T02:22:24+00:00",
   "results": {
@@ -121,36 +121,27 @@
     "sig": "0c60e99cb2a9"
    },
    "items": [
-    "Astrae Oratio",
-    "The Mandalorian",
-    "Vaundy",
-    "lib:F1",
-    "lib:NBA",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:大相撲",
-    "lib:宇宙・ロケット",
-    "lib:東京ディズニーリゾート",
-    "lib:観葉植物",
+    "lib:ポケモンGO",
+    "lib:ミャクミャク",
+    "lib:宮崎駿",
+    "lib:将棋",
+    "lib:恐竜",
+    "lib:生成AI",
+    "lib:羽生善治",
+    "lib:藤井風",
     "チェーンソーマン",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-09T00:51:24+00:00",
+   "last_batch": "2026-12-09T02:27:20+00:00",
    "last_error": {},
    "need": true,
-   "prog": 335,
+   "prog": 349,
    "prog_day": "2026-12-09",
-   "ripe": [
-    "Astrae Oratio",
-    "The Mandalorian",
-    "Vaundy",
-    "猫用品"
-   ],
-   "sig": "0c60e99cb2a9",
+   "ripe": [],
+   "sig": "b3372baec500",
    "token_cap": 1000000,
-   "tokens_today": 405822,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 453628,
+   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -451,12 +442,12 @@
    "runs": 12
   },
   "2026-12-09": {
-   "batches": 12,
-   "cr": 5970786,
-   "cw": 372273,
-   "in": 167,
-   "out": 33382,
-   "runs": 7
+   "batches": 13,
+   "cr": 6615575,
+   "cw": 417215,
+   "in": 186,
+   "out": 36227,
+   "runs": 8
   }
  }
 }
