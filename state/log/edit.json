@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-07T22:03:29+00:00",
-"text": "2026-12-08 第 3 バッチを出刊：星巴克马克杯（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 2,834・キャッシュ読み 34.9万・出力 1,696",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.45,
-"mem_total": 16868765696,
-"mem_free": 15626678272,
-"disk_used": 10460233728,
-"disk_free": 63350288384,
-"disk_total": 73810522112,
-"peak": 770977792
-},
-"batch": 3,
-"boards": [
-"星巴克马克杯"
-],
-"stories": 3,
-"left": 0,
-"edited": 19,
-"run": 1796679450.577614,
-"tok": {
-"in": 8,
-"cw": 2826,
-"cr": 348966,
-"out": 1696,
-"calls": 4,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 353496,
-"secs": 1559,
-"run_tok": {
-"in": 46,
-"cw": 59876,
-"cr": 1822775,
-"out": 6973,
-"calls": 24,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-07T22:42:21+00:00",
 "text": "2026-12-08 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、The Mandalorian、Vaundy ほか 10（16 版面・40 本・今日の整理待ちは全部終わり） · token 新規入力 4.8万・キャッシュ読み 28.5万・出力 1,093",
 "level": "ok",
@@ -2169,5 +2128,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 93662
+},
+{
+"at": "2026-12-09T09:29:37+00:00",
+"text": "2026-12-09 第 14 バッチを出刊：ILLIT（1 版面・4 本・残り 2 版面） · token 新規入力 862・キャッシュ読み 9.3万・出力 256",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.62,
+"mem_total": 16868741120,
+"mem_free": 16095014912,
+"disk_used": 10494390272,
+"disk_free": 63316131840,
+"disk_total": 73810522112,
+"peak": 453599232
+},
+"batch": 14,
+"boards": [
+"ILLIT"
+],
+"stories": 4,
+"left": 2,
+"edited": 19,
+"run": 1796804630.789759,
+"tok": {
+"in": 2,
+"cw": 860,
+"cr": 93399,
+"out": 256,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 94517
 }
 ]
