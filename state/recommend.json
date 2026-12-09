@@ -64,8 +64,8 @@
   "https://www.koreatimes.co.kr/amp/business/companies/20261204/samsung-lg-to-showcase-humanoid-robots-at-ces-2027-with-different-focus": "https://newsimg.koreatimes.co.kr/2026/12/04/cf7bfbee-b3fd-4c90-8c30-5fa2a92d4b91.jpg",
   "https://www.ksw-news.com/news/articleView.html?idxno=3074136": "https://www.bing.com/th?id=ONUT.ZFe3cRhOVX5TEiyifjWIzg&pid=News&w=478",
   "https://www.mk.co.kr/jp/business/12226103": "https://pimg.mk.co.kr/news/cms/202612/04/news-p.v1.20261204.109880ed488c4ebb99b6b6be401cd359_R.jpg",
+  "https://www.msn.com/en-in/news/other/harry-potter-series-final-trailer-whats-familiar-and-what-fans-missed-in-the-films/ar-AA2jaIk8": "https://www.bing.com/th?id=ONUT.Boqck56e8O37EYAdflgtqQ&pid=News&w=700",
   "https://www.msn.com/en-ph/entertainment/movies/marvel-studios-president-kevin-feige-doom-was-always-part-of-avengers-plan-even-with-kang/ar-AA2jbGxQ": "https://www.bing.com/th?id=ONUT.8t3sAwGeoL-3llUVwZE6Tg&pid=News&w=700",
-  "https://www.msn.com/en-us/entertainment/celebrities/jk-rowling-yet-to-meet-key-harry-potter-cast-on-hbo-series/ar-AA2jbJrH": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jbGUI.img",
   "https://www.msn.com/en-us/technology/consumer-electronics/the-galaxy-s27-line-up-is-as-good-as-confirmed/ar-AA2jbut8": "https://www.bing.com/th?id=ONUT.oiyRDN815nm_eogokstgwg&pid=News&w=700",
   "https://www.msn.com/en-us/technology/consumer-electronics/the-galaxy-s27-s-problem-there-s-nowhere-left-to-go/ar-AA2j7ods": "https://www.bing.com/th?id=ONUT.zd2wKbYE1QaILqrVJlWHxg&pid=News&w=700",
   "https://www.msn.com/ko-kr/entertainment/music/%EC%95%84%EC%9D%BC%EB%A6%BF-%EB%B9%8C%EB%B3%B4%EB%93%9C%EC%84%9C-%EC%A0%9C%EB%8C%80%EB%A1%9C-%ED%84%B0%EC%A1%8C%EB%8B%A4-%EC%98%AC%ED%95%B4-k%ED%8C%9D-%EA%B1%B8%EA%B7%B8%EB%A3%B9-%EC%B5%9C%EC%9E%A5-%EC%B0%A8%ED%8A%B8%EC%9D%B8/ar-AA2j9g3H": "https://www.bing.com/th?id=ONUT.MEhQBNZ3vfdszDx3VsdYfw&pid=News&w=700",
@@ -1392,27 +1392,6 @@
   },
   {
    "batch": 4,
-   "because": "哈利波特剧集",
-   "date": "2026-12-09",
-   "hits": [],
-   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jbGUI.img",
-   "kind": "board",
-   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
-   "score": 6,
-   "source": "Deadline on MSN",
-   "taste": [
-    [
-     "作品:哈利波特剧集",
-     2
-    ]
-   ],
-   "title": "JK Rowling yet to meet key Harry Potter cast on HBO series",
-   "url": "https://www.msn.com/en-us/entertainment/celebrities/jk-rowling-yet-to-meet-key-harry-potter-cast-on-hbo-series/ar-AA2jbJrH",
-   "words": [],
-   "work": "哈利波特剧集"
-  },
-  {
-   "batch": 5,
    "because": "漫威电影",
    "date": "2026-12-09",
    "hits": [],
@@ -1450,6 +1429,27 @@
    ],
    "title": "HBO Harry Potter and the Philosopher’s Stone Final Trailer: 10 Hidden Details You’ve Missed From The First Watch",
    "url": "https://www.koimoi.com/television/hbo-harry-potter-and-the-philosophers-stone-final-trailer-10-hidden-details-youve-missed-from-the-first-watch/",
+   "words": [],
+   "work": "哈利波特剧集"
+  },
+  {
+   "batch": 5,
+   "because": "哈利波特剧集",
+   "date": "2026-12-09",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.Boqck56e8O37EYAdflgtqQ&pid=News&w=700",
+   "kind": "board",
+   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
+   "score": 6,
+   "source": "India Today on MSN",
+   "taste": [
+    [
+     "作品:哈利波特剧集",
+     2
+    ]
+   ],
+   "title": "Harry Potter series final trailer: What's familiar and what fans missed in the films",
+   "url": "https://www.msn.com/en-in/news/other/harry-potter-series-final-trailer-whats-familiar-and-what-fans-missed-in-the-films/ar-AA2jaIk8",
    "words": [],
    "work": "哈利波特剧集"
   },
@@ -2057,15 +2057,15 @@
    8
   ],
   [
+   "三星 Galaxy",
+   7
+  ],
+  [
    "galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "三星 Galaxy",
    7
   ]
  ]
