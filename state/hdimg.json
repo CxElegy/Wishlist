@@ -1271,12 +1271,6 @@
   "v": 3,
   "blur": 0.411
  },
- "https://cdn.iwate-np.co.jp/media-static/article/199202/thumbnail/sw4b0-tm6b189b1f_154911540.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
   "w": 600,
   "h": 422,
@@ -8351,6 +8345,12 @@
  "https://www.mymobileindia.com/wp-content/uploads/2026/12/image-2026-12-04T212755.687.webp": {
   "w": 814,
   "h": 694,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.nbs-tv.co.jp/news/data/31220/c_image1.jpg?v=1796810248": {
+  "w": 941,
+  "h": 530,
   "target": 1280,
   "v": 3
  },

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "f5c2a36e5beb",
+ "edit_sig": "ca72b4fa587c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -183,29 +183,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 9,
-     "source": "Dellows News",
-     "title": "白馬乗鞍温泉スキー場、愛犬との雪山旅行を共同実証",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yaDQ1Znk0RmpxUjNudkc2OGRxZi1rSFlVZUdZMHNRX2ZNdzdibGRNa0t3Wl93amhFSDlOWjFQaFdUMDlfTGVJ?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 10,
-     "source": "岩手日報",
-     "title": "盛岡市がスキー場を2026年度廃止へ 今季は営業せず 来場者減少や施設老朽化が影響",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ObkdxR1VST20yVlB4OXdxeFpmeG9aU01BLXVFUm9mQVFjaTk0ZGZYWjRwMFZNclhtM1dUcWt2YkZGU3pEeFhCaDBNbVVseTM2WmhMLUhaSE9JZUxBNUszRw?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 11,
-     "source": "NBS 長野放送",
-     "title": "白馬エリア最北のスキー場が連携 「HAKUBA NORTH」の統一名称で誘客 白馬乗鞍温泉と白馬コルチナ 隣接ホテルもリニューアル 12月12日以降、順次オープン予定 長野・小谷村",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xem9UZDlIcjVSUkt3V2F4YnNEaEZtQ1ROaWpWZlBZSmlQaFJRQzF1VnAyZnh0QWV0ZkZSRnB6d054VHl0U1FuSmFUOHYyTHRJSDZpZURObThoQkU4dkE?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -250,12 +227,16 @@
     },
     {
      "blurb": "",
-     "date": "2026-12-08",
-     "headline": "スノボ金の戸塚優斗「夢のようなバイクを頂きました」と感激投稿",
-     "highlight": "",
-     "image": "https://img.sportsbull.jp/raw/2026120820390378d0ec.jpg",
-     "image_via": "og:image",
-     "url": "https://sportsbull.jp/p/2472047/",
+     "date": "2026-12-09",
+     "event": {
+      "date": "2026-12-12",
+      "label": "順次オープン"
+     },
+     "headline": "白馬エリア最北のスキー場が連携 「HAKUBA NORTH」の統一名称で誘客 白馬乗鞍温泉と白馬コルチナ 12月12日以降、順次オープン予定",
+     "highlight": "HAKUBA NORTH",
+     "image": "https://www.nbs-tv.co.jp/news/data/31220/c_image1.jpg?v=1796810248",
+     "image_via": "正文图",
+     "url": "https://www.nbs-tv.co.jp/news/articles/?cid=31220",
      "weight": "normal"
     }
    ],
