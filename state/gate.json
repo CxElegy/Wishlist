@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-09T12:31:25+00:00",
+ "checked": "2026-12-09T12:40:14+00:00",
  "fired": {
   "at": "2026-12-09T11:31:01+00:00",
   "results": {
@@ -124,38 +124,34 @@
     "A2O LITE",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "gelato pique",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ユニクロ",
-    "lib:呪術廻戦",
-    "lib:無印良品",
-    "lib:鬼滅の刃",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ラーメン",
+    "lib:台風・天気",
+    "lib:温泉",
+    "lib:筋トレ",
     "星巴克马克杯",
-    "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-09T12:13:52+00:00",
+   "last_batch": "2026-12-09T12:23:21+00:00",
    "last_error": {},
    "need": true,
-   "prog": 685,
+   "prog": 699,
    "prog_day": "2026-12-09",
    "ripe": [
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "gelato pique",
     "星巴克马克杯",
-    "滑雪",
     "猫用品"
    ],
-   "sig": "167409922b05",
+   "sig": "fd271a461002",
    "token_cap": 1000000,
-   "tokens_today": 1149397,
-   "why": "整理待ちの記事 111 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 1288175,
+   "why": "整理待ちの記事 101 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -456,12 +452,12 @@
    "runs": 12
   },
   "2026-12-09": {
-   "batches": 46,
-   "cr": 19545006,
-   "cw": 1057073,
-   "in": 533,
-   "out": 91791,
-   "runs": 20
+   "batches": 48,
+   "cr": 23203096,
+   "cw": 1180492,
+   "in": 625,
+   "out": 107058,
+   "runs": 22
   }
  }
 }
