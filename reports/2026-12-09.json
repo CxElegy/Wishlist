@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "edit_sig": "1ca35d037132",
+ "edit_sig": "b43404c9af96",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -202,36 +202,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 5,
-     "source": "スポーツブル",
-     "title": "スノボ金の戸塚優斗「夢のようなバイクを頂きました」と感激投稿 新車価格約５００万の赤いモンスター級マシン ＳＮＳ「めっちゃ似合ってます」「カッコイイ！」",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lZThncmU2Uzg3QmJKdlNwZ2h5OXlqVTYyRjdIeDFORy1VVm9UQWFOWllETl9idmhKcEl3UUx1dWNScFpSM1Zj?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 6,
-     "source": "4Gamer.net",
-     "title": "「HYPERyuki: Snowboard Syndicate」の体験版が配信開始。豪快なエアトリックを繰り出せるスノーボードゲームが2027年第1四半期に発売へ",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51anZPU0pCb2lhTnk3ck9iOU1zaHJoZjNhUUQwRWNkd3VZU3M3QkU4Zk4taW5BSE1iVFktNWNZc1Z1UjV2RE1Fc283MVYzeFJ0Y2VCVmpuWS02VmV3U3EtZE5icw?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 7,
-     "source": "Yahoo!ニュース",
-     "title": "「箕輪スキー場」オープン延期 福島・猪苗代、雨続き…積雪不足に",
-     "url": "https://news.yahoo.co.jp/articles/f2d1434633743280fbca3b1674cfac5d9fef27ef"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 8,
-     "source": "domingo.ne.jp",
-     "title": "【2026-2027年版】札幌・小樽近郊のスキー場15選！日帰りやナイターで楽しめる人気ゲレンデ",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xTk1iYUkyaTRPV1lQaHdjb3ZIUGdaRXd5eURydWJfeXBFY2Vxa3BSZEcxWm9qRkdYTEQ3X0dQQy12TGxXaXkxcWFn?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -252,6 +222,36 @@
      "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/gojira-el-nino-ski-resort.png",
      "image_via": "og:image",
      "url": "https://dmksnowboard.com/godzilla-el-nino-japan-ski-resort-winter-2027/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "「箕輪スキー場」オープン延期 福島・猪苗代、雨続き…積雪不足に",
+     "highlight": "オープン延期",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261209-00010004-minyu-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/f2d1434633743280fbca3b1674cfac5d9fef27ef",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-09",
+     "headline": "「HYPERyuki: Snowboard Syndicate」の体験版が配信開始。2027年第1四半期に発売へ",
+     "highlight": "体験版が配信開始",
+     "image": "https://www.4gamer.net/games/989/G098945/20261209010/SS/001.jpg",
+     "image_via": "og:image",
+     "url": "https://www.4gamer.net/games/989/G098945/20261209010/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "スノボ金の戸塚優斗「夢のようなバイクを頂きました」と感激投稿",
+     "highlight": "",
+     "image": "https://img.sportsbull.jp/raw/2026120820390378d0ec.jpg",
+     "image_via": "og:image",
+     "url": "https://sportsbull.jp/p/2472047/",
      "weight": "normal"
     }
    ],
