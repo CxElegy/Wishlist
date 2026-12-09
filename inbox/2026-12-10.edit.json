@@ -3,7 +3,7 @@
   "漫威电影": 48,
   "GTA 6": 40,
   "哈利波特剧集": 14,
-  "三星手机": 13,
+  "三星手机": 22,
   "周杰伦": 9,
   "dota2": 5,
   "绝区零": 5,
@@ -213,7 +213,8 @@
    "weight": "lead",
    "refs": [
     7,
-    1
+    1,
+    19
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-073916.jpg"
   },
@@ -246,7 +247,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    22
    ]
   },
   {
@@ -257,6 +259,27 @@
    "refs": [
     2,
     3
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27、大幅なスペックダウンへ",
+   "highlight": "大幅なスペックダウン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    14,
+    15,
+    17
+   ]
+  },
+  {
+   "headline": "Samsung May Already Be Testing a Galaxy S28 Battery Bigger Than S27 Ultra’s",
+   "highlight": "Galaxy S28 Battery",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
    ]
   }
  ],
