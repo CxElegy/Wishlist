@@ -9,7 +9,7 @@
   "绝区零": 5,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
-  "チェーンソーマン": 3,
+  "チェーンソーマン": 8,
   "猫用品": 3,
   "gelato pique": 2,
   "A2O LITE": 1,
@@ -385,10 +385,20 @@
  ],
  "チェーンソーマン": [
   {
+   "headline": "『チェンソーマン 刺客篇』制作決定！興収96億円突破の『レゼ篇』に続く新作",
+   "highlight": "刺客篇』制作決定",
+   "blurb": "『レゼ篇』に続く新作『刺客篇』の制作が決定し、クァンシら新たな刺客たちの姿が解禁された。",
+   "weight": "lead",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
    "headline": "Chainsaw Man’s Most Popular Opening Inspires 4 New Exclusive 2027 Releases",
    "highlight": "4 New Exclusive 2027 Releases",
-   "blurb": "Chainsaw Man's most popular opening inspires four new exclusive releases set for 2027.",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     1
    ],
@@ -401,6 +411,25 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "Prime 1 Studio captures both Reze’s soft charm and explosive fury in a stunning new 1/4 scale Chainsaw Man figure",
+   "highlight": "1/4 scale",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    8
+   ]
+  },
+  {
+   "headline": "チェンソーマンが東急グループとコラボ！デンジたちとホテルに閉じ込められる…!?",
+   "highlight": "東急グループとコラボ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
