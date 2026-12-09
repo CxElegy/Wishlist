@@ -1,32 +1,32 @@
 {
- "admin": "16ca90e86725",
- "admin-ai": "74f5de043b7c",
+ "admin": "ebf982d9e0cd",
+ "admin-ai": "68fe1d5879b1",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "2bc20cdc"
+   "2a0f3527"
   ],
   "tokens": [
    "AI 編集のトークン",
    "54b30dcf"
   ]
  },
- "admin-boards": "eed0a69118f5",
+ "admin-boards": "9938e7aebe56",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "8b2d702c"
+   "effceea1"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "3b460ea04635",
+ "admin-emblem": "cfa728264ef6",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "352ad2a9"
+   "a5c021cb"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "0ad9357e805d",
+ "admin-now": "9a40d6e46e6a",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "98f4b24d"
+   "3c64154f"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "f88c44d1"
+   "b5c1327a"
   ],
   "term-panel": [
    "ライブログ",
-   "c8af09af"
+   "41acb320"
   ]
  },
- "admin-system": "be6b4c11b862",
+ "admin-system": "cb5ac26b97cc",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "34c42289"
+   "aeb79d9a"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "d5c1248e"
+   "174aabd0"
   ]
  },
  "admin_marks": {},
- "heat": "3d8cfd685f6c",
+ "heat": "f2e641f37618",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "5a6ea6e2"
+   "dea6384d"
   ],
   "ranking": [
    "ランキング",
-   "d785e833"
+   "e03f8c91"
   ]
  },
- "index": "b988c26edb2b",
+ "index": "91c35736c87f",
  "index_marks": {
   "front": [
    "トップ",
-   "7063e542"
+   "62c3ebfe"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "2e46904c"
+   "96ec9eed"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "2575bb7c"
+   "699ad33d"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "1549a4ec"
+   "472b8d9f"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "f18b1e10"
+   "1f98c617"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "ee702be8"
   ]
  },
- "updated": "12.09 12:23",
+ "updated": "12.09 12:33",
  "wishlist": "a880088968fc"
 }
