@@ -782,6 +782,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://apicms.thestar.com.my/uploads/images/2026/12/09/4253613.jpeg": {
+  "w": 1000,
+  "h": 656,
+  "target": 1280,
+  "v": 3
+ },
  "https://ascii.jp/img/2026/12/02/4559781/xl/76bbc46c9cb6f0fc.jpg": {
   "w": 1200,
   "h": 800,
@@ -942,12 +948,6 @@
   "c": "#f9ecdd",
   "k": null,
   "p": null
- },
- "https://attach.setn.com/newsimages/2014/07/19/113425-PH.jpg": {
-  "w": 650,
-  "h": 432,
-  "target": 720,
-  "v": 3
  },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
@@ -1786,6 +1786,57 @@
   "target": 720,
   "v": 3
  },
+ "https://cphoto.asiae.co.kr/listimglink/1/2026120121210230763_1796127662.png": {
+  "w": 745,
+  "h": 621,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.45,
+  "local": "pics/f989e4427bb197a0.webp",
+  "out": [
+   1280,
+   1067
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    6,
+    9,
+    12,
+    13,
+    9,
+    8,
+    8,
+    9,
+    9,
+    6,
+    6
+   ],
+   [
+    5,
+    10,
+    8,
+    7,
+    3,
+    5,
+    7,
+    10,
+    10,
+    13,
+    13,
+    8
+   ]
+  ],
+  "c": "#927463",
+  "k": [
+   0.403,
+   0.091,
+   0.692,
+   0.219
+  ],
+  "p": null
+ },
  "https://culturecues.co.uk/wp-content/uploads/2026/12/HP-1024x577.webp": {
   "w": 1024,
   "h": 577,
@@ -1795,12 +1846,6 @@
  "https://d.ibtimes.com.au/en/full/1897492/ab-project-lights-hongdae-streets-slick-neon-dance.jpg?w=1600&h=900&q=88&f=eb83a92bbba6969452dfbd97ef42695f": {
   "w": 1600,
   "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/08113300/jp-prt-68296-126-1-261208033258277.jpeg": {
-  "w": 1950,
-  "h": 1300,
   "target": 720,
   "v": 3
  },
@@ -1831,12 +1876,6 @@
  "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://danamic-media.danamic.org/danamic-production/2026/12/09004603/pitch-fae712d9-hp-great-hall-link_6a7499849b7d490d8f73c29d896fc137.webp": {
-  "w": 1920,
-  "h": 1081,
   "target": 720,
   "v": 3
  },
@@ -1874,6 +1913,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/gojira-el-nino-ski-resort.png": {
+  "w": 1672,
+  "h": 941,
+  "target": 720,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-skypark-direct-bus-ueno-2026.jpg": {
@@ -2085,6 +2130,12 @@
   "w": 1921,
   "h": 1080,
   "target": 720,
+  "v": 3
+ },
+ "https://gazlog.jp/wp-content/uploads/2026/11/image-71.png": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
   "v": 3
  },
  "https://gdm-universal-media.b-cdn.net/epicstream/01cca8f1-emma-watson-harry-potter-hermione.webp?width=1600&height=840": {
@@ -2397,6 +2448,12 @@
   "target": 720,
   "v": 3
  },
+ "https://i5.hoopchina.com.cn/bbs-editor-web/17966969412287.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "target": 1280,
+  "v": 3
+ },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -2632,12 +2689,6 @@
   "w": 1200,
   "h": 685,
   "target": 1280,
-  "v": 3
- },
- "https://images-fe.ssl-images-amazon.com/images/G/09/prime/yourprime/yourprime-client-fallback._V314779227_.png": {
-  "w": 436,
-  "h": 508,
-  "target": 720,
   "v": 3
  },
  "https://images.chinatimes.com/newsphoto/2026-12-03/1600/B07A00_P_06_02.jpg": {
@@ -3026,6 +3077,12 @@
    0.298,
    0.836
   ]
+ },
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2iVxbZ.img": {
+  "w": 690,
+  "h": 1227,
+  "target": 1280,
+  "v": 3
  },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
@@ -3772,6 +3829,12 @@
   "w": 880,
   "h": 290,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.chineseherald.co.nz/GettyImages-670398210-431369e690.jpg": {
+  "w": 724,
+  "h": 483,
+  "target": 720,
   "v": 3
  },
  "https://media.gamsgo.com/blog/7b1debe4-f715-479c-bb2b-ace7f1e31281.webp": {
@@ -5883,12 +5946,6 @@
   "target": 720,
   "v": 3
  },
- "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/capsule_616x353.jpg": {
-  "w": 616,
-  "h": 353,
-  "target": 720,
-  "v": 3
- },
  "https://sm.ign.com/ign_nordic/cover/a/avengers-t/avengers-the-kang-dynasty_k69y.jpg": {
   "w": 1024,
   "h": 1024,
@@ -6411,6 +6468,12 @@
   "v": 3
  },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/the-mandalorian.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/hogwarts-professors-in-in-harry-potter-and-the-philosopher-s-stone.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 1280,
@@ -7081,6 +7144,12 @@
    0.755,
    0.527
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.MEhQBNZ3vfdszDx3VsdYfw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.O2sw100RuOwyzJ_kG13f4A&pid=News&w=700": {
   "w": 700,
@@ -7945,12 +8014,6 @@
   "v": 3
  },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Thor-5.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/X-Men-Director-Names-3-Iconic-Comic-Runs-He-Keeps-Revisiting-Ahead-of-MCU-Reboot-Movie.jpg?resize=1200,630": {
   "w": 1200,
   "h": 630,
   "target": 720,
