@@ -1,10 +1,10 @@
 {
- "admin": "a2d2e989bc70",
- "admin-ai": "a5fb73e998d1",
+ "admin": "90ed191ac1b1",
+ "admin-ai": "632c2344bc94",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "0455ef34"
+   "df1e32bc"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "e8592ffade7f",
+ "admin-emblem": "012dca5535ec",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0e4e533b"
+   "5670138c"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "8acf1fc7f709",
+ "admin-now": "b5e076b23527",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "47bce563"
+   "4a20663a"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "683211f0"
   ]
  },
- "admin-system": "97a76a3f911c",
+ "admin-system": "bf5a2373076f",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "08a0b822"
+   "97620420"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "e22e3a6f"
+   "ccef18a1"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "e3291bcb"
   ]
  },
- "index": "641f98145a4c",
+ "index": "d3864898b9ff",
  "index_marks": {
   "front": [
    "トップ",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "d39e4c99"
+   "206ca4b8"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -196,6 +196,6 @@
    "32875cbc"
   ]
  },
- "updated": "12.10 05:43",
+ "updated": "12.10 05:52",
  "wishlist": "20b2dbc5101a"
 }
