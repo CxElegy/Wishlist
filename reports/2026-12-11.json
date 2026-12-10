@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "c106b191d9cc",
+ "edit_sig": "2fc31e183871",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -328,24 +328,23 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "12月28日放送の音楽特番の第一弾出演者としてILLITが発表された。",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "Kstyle",
-     "title": "TXTからILLIT、CORTISまで豪華集結！12月28日放送「発表！今年イチバン聴いた歌」第一弾出演アーティスト解禁",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSW1WZkVRc0x3eE1kUzQ4Q3h6ZVZ1WG5XV3V2djRJTUl4V1RObHh2RTdZLVJTc2tiTmNzWmIyRVpKN2ZWRWFZeHpTZmNvSDh1b3ZwZlcwdmVQRVR4?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 2,
-     "source": "매일경제",
-     "title": "ILLIT Tops Music Charts as WONHEE Comes Under Fire for Spontaneous Exclamation on 'Running Man'... 'Careless' vs. 'Too Harsh a Standard'",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83OV9acmZQRDZyY0hIUGRzMENEel9HN293T3hNTmlOLWRuOGRUeFdNYnNPY1hmZ2lHd1NBRElmOHhfSXN3ZURVNVo3a2RXMG5EMWtnWg?oc=5"
+     "event": {
+      "date": "2026-12-28",
+      "label": "放送"
+     },
+     "headline": "TXTからILLIT、CORTISまで豪華集結！12月28日放送「発表！今年イチバン聴いた歌」第一弾出演アーティスト解禁",
+     "highlight": "12月28日放送",
+     "image": "https://cdn.livedoor.jp/kstyle/2e1e087e465878e5eeb5d5b99e4b6b3d_WI.jpg",
+     "image_via": "og:image",
+     "url": "https://kstyle.com/article.ksn?articleNo=2287452",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -588,7 +587,7 @@
      "highlight": "Ver.3.4",
      "image": null,
      "source": "Howl.Link",
-     "source_icon": "https://www.youtube.com/s/desktop/edd99d59/img/favicon_144x144.png",
+     "source_icon": "https://www.youtube.com/s/desktop/4651cc8e/img/favicon_144x144.png",
      "url": "https://t.co/SNMhGbCxPK",
      "weight": "normal"
     }
