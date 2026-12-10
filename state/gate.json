@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-10T09:18:14+00:00",
+ "checked": "2026-12-10T09:37:32+00:00",
  "fired": {
-  "at": "2026-12-10T07:41:02+00:00",
+  "at": "2026-12-10T09:37:32+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -109,23 +109,30 @@
    "edit": 11
   },
   "2026-12-10": {
-   "edit": 11
+   "edit": 12
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-10T07:41:02+00:00",
+    "at": "2026-12-10T09:37:32+00:00",
     "attempts": 1,
     "day": "2026-12-10",
-    "prog": 413,
-    "resp": "cse_01W4x6f8PR7JxjejSutZsEik",
-    "sig": "6b474dbb35c6"
+    "prog": 466,
+    "resp": "",
+    "sig": "b739ae00f636"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
+    "gelato pique",
     "lib:コーヒー",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:ラーメン",
@@ -134,43 +141,61 @@
     "lib:東京ディズニーリゾート",
     "lib:筋トレ",
     "lib:観葉植物",
+    "ぐでたま",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
-    "猫用品"
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
    "prog": 466,
    "prog_day": "2026-12-10",
-   "ripe": [],
-   "sig": "aeeb67a62a4b",
+   "ripe": [
+    "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "dota2",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影"
+   ],
+   "sig": "b739ae00f636",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 103 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 165 件（26 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
+   "items": [
     "チェーンソーマン",
-    "周杰伦",
+    "dota2",
     "哈利波特剧集",
     "漫威电影",
-    "绝区零"
+    "GTA 6",
+    "绝区零",
+    "The Mandalorian",
+    "Astrae Oratio",
+    "ぐでたま",
+    "A2O LITE",
+    "周杰伦"
    ],
-   "why": "失敗 15 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "fa1d98d44cf2",
+   "waiting": [
+    "BLEACH Mirrors High",
+    "FROM",
+    "Vaundy",
+    "あつ森"
+   ],
+   "why": "足りない 11 版面（Actions で Python が埋める）・失敗 4 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
