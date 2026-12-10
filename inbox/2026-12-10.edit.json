@@ -1,11 +1,11 @@
 {
  "_covered": {
-  "漫威电影": 85,
-  "GTA 6": 106,
+  "漫威电影": 101,
+  "GTA 6": 119,
   "哈利波特剧集": 29,
-  "三星手机": 44,
+  "三星手机": 57,
   "周杰伦": 41,
-  "dota2": 22,
+  "dota2": 29,
   "绝区零": 9,
   "The Mandalorian": 5,
   "Astrae Oratio": 6,
@@ -17,7 +17,7 @@
   "BLEACH Mirrors High": 1,
   "ぐでたま": 6,
   "滑雪": 8,
-  "MMORPG 新作": 3,
+  "MMORPG 新作": 13,
   "あつ森": 1,
   "Vaundy": 1,
   "ILLIT": 18,
@@ -43,7 +43,9 @@
     60,
     74,
     23,
-    85
+    85,
+    90,
+    91
    ],
    "image": "https://www.bing.com/th?id=ONUT.wlDQXV2k0AG8nBgdTeUmqA&pid=News&w=700"
   },
@@ -54,7 +56,10 @@
    "weight": "normal",
    "refs": [
     16,
-    6
+    6,
+    88,
+    96,
+    97
    ]
   },
   {
@@ -152,7 +157,8 @@
    "weight": "normal",
    "refs": [
     66,
-    55
+    55,
+    99
    ]
   },
   {
@@ -162,6 +168,24 @@
    "weight": "normal",
    "refs": [
     72
+   ]
+  },
+  {
+   "headline": "Major MCU Disney+ Hero Seemingly Confirmed For Avengers: Doomsday Return After 3 Years Absence",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    86
+   ]
+  },
+  {
+   "headline": "Chris Hemsworth reveals how one conversation with Joe Russo changed Thor's entire Avengers: Doomsday journey",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    89
    ]
   }
  ],
@@ -226,7 +250,9 @@
     72,
     90,
     102,
-    103
+    103,
+    115,
+    111
    ]
   },
   {
@@ -252,7 +278,8 @@
     65,
     69,
     87,
-    88
+    88,
+    116
    ]
   },
   {
@@ -261,7 +288,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    63
+    63,
+    107
    ]
   },
   {
@@ -363,7 +391,9 @@
     19,
     30,
     41,
-    42
+    42,
+    55,
+    46
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-073916.jpg"
   },
@@ -388,7 +418,8 @@
     10,
     11,
     8,
-    24
+    24,
+    50
    ]
   },
   {
@@ -399,7 +430,9 @@
    "refs": [
     5,
     22,
-    35
+    35,
+    52,
+    51
    ]
   },
   {
@@ -421,7 +454,12 @@
     38,
     39,
     40,
-    43
+    43,
+    48,
+    53,
+    45,
+    56,
+    57
    ]
   },
   {
@@ -433,7 +471,9 @@
     16,
     14,
     15,
-    17
+    17,
+    47,
+    54
    ]
   },
   {
@@ -444,7 +484,8 @@
    "refs": [
     20,
     27,
-    33
+    33,
+    49
    ]
   }
  ],
@@ -539,7 +580,12 @@
     21,
     14,
     18,
-    20
+    20,
+    25,
+    24,
+    27,
+    28,
+    29
    ],
    "image": "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700"
   },
@@ -569,7 +615,8 @@
    "weight": "normal",
    "refs": [
     6,
-    9
+    9,
+    23
    ]
   },
   {
@@ -949,6 +996,22 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "原作の世界観そのまま、新作MMORPG「ダークエデンR」リリース",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9,
+    13,
+    6,
+    7,
+    8,
+    11,
+    12
    ]
   }
  ],
