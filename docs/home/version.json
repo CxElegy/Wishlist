@@ -1,6 +1,6 @@
 {
  "admin": "7d622e63936e",
- "admin-ai": "f1dfc0b9a4a6",
+ "admin-ai": "2e4770c31a20",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
@@ -8,7 +8,7 @@
   ],
   "tokens": [
    "AI 編集のトークン",
-   "6e6c93c7"
+   "bdc2d6af"
   ]
  },
  "admin-boards": "46754602fb7c",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "550b2ffa4f3c",
+ "admin-emblem": "3ffedc3ad1b1",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "4cdf6f39"
+   "33ccd6df"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,7 +43,7 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "16089654db9d",
+ "admin-now": "34b54a58aa11",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "902148eb"
+   "35caa9f2"
   ]
  },
- "admin-system": "80808e406460",
+ "admin-system": "123195d36303",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "00e33312"
+   "de6a65fa"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "fdcc9b89"
+   "cf34168f"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "a489c0d1"
   ]
  },
- "index": "2c047fef6286",
+ "index": "aa7df9c43aeb",
  "index_marks": {
   "front": [
    "トップ",
@@ -181,7 +181,7 @@
   ],
   "w-da15ac21": [
    "Vaundy",
-   "942a29d3"
+   "5aec10ff"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
@@ -196,6 +196,6 @@
    "e3643b58"
   ]
  },
- "updated": "12.10 10:41",
+ "updated": "12.10 10:45",
  "wishlist": "20b2dbc5101a"
 }
