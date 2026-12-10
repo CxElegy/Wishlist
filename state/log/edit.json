@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-08T18:44:01+00:00",
-"text": "2026-12-09 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy、gelato pique ほか 4（10 版面・21 本・残り 5 版面） · token 新規入力 4.9万・キャッシュ読み 56.2万・出力 3,336",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.65,
-"mem_total": 16868749312,
-"mem_free": 15855767552,
-"disk_used": 10442674176,
-"disk_free": 63367847936,
-"disk_total": 73810522112,
-"peak": 702586880
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"BLEACH Mirrors High",
-"GTA 6",
-"MMORPG 新作",
-"Vaundy",
-"gelato pique",
-"ぐでたま",
-"チェーンソーマン",
-"哈利波特剧集",
-"漫威电影"
-],
-"stories": 21,
-"left": 5,
-"edited": 12,
-"run": null,
-"tok": {
-"in": 17,
-"cw": 48601,
-"cr": 561645,
-"out": 3336,
-"calls": 9,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 613599
-},
-{
 "at": "2026-12-08T18:52:21+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、GTA 6、MMORPG 新作、Vaundy、gelato pique ほか 9（15 版面・35 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 87.9万・出力 5,298",
 "level": "ok",
@@ -2196,5 +2155,37 @@
 "calls": 14,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-10T00:41:15+00:00",
+"text": "2026-12-10 第 1 バッチを出刊：漫威电影（1 版面・11 本・残り 9 版面） · token 新規入力 4.4万・キャッシュ読み 48.7万・出力 1,881",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.48,
+"mem_total": 16868720640,
+"mem_free": 16063340544,
+"disk_used": 10439208960,
+"disk_free": 63371313152,
+"disk_total": 73810522112,
+"peak": 475754496
+},
+"batch": 1,
+"boards": [
+"漫威电影"
+],
+"stories": 11,
+"left": 9,
+"edited": 19,
+"run": 1796862909.7926083,
+"tok": {
+"in": 16,
+"cw": 44191,
+"cr": 487469,
+"out": 1881,
+"calls": 8,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 533557
 }
 ]
