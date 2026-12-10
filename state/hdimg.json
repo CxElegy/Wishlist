@@ -505,62 +505,6 @@
   "dead": true,
   "day": "2026-12-11"
  },
- "http://wx2.sinaimg.cn/middle/008KoXdrly1ijsoay5r33j30v40v4n4l.jpg": {
-  "w": 1120,
-  "h": 1120,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/ce25c5b77f06d55b.webp",
-  "out": [
-   1120,
-   1120
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    8,
-    9,
-    7,
-    10,
-    11,
-    9,
-    11,
-    8,
-    9,
-    7,
-    7,
-    6
-   ],
-   [
-    28,
-    30,
-    20,
-    5,
-    2,
-    2,
-    2,
-    3,
-    3,
-    2,
-    2,
-    1
-   ]
-  ],
-  "c": "#948d8f",
-  "k": [
-   0.014,
-   0.104,
-   0.986,
-   0.517
-  ],
-  "p": [
-   0.169,
-   0.416,
-   0.886,
-   1.0
-  ]
- },
  "http://wx2.sinaimg.cn/middle/008x561Qgy1ijqdieeiqlj31zb3i2hdt.jpg": {
   "w": 2000,
   "h": 3536,
@@ -910,6 +854,12 @@
   "w": 1200,
   "h": 628,
   "target": 720,
+  "v": 3
+ },
+ "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
+  "w": 1086,
+  "h": 880,
+  "target": 1280,
   "v": 3
  },
  "https://assets.st-note.com/production/uploads/images/344256567/rectangle_large_type_2_284eb3cd99b73840ddbfd0eb6d5d1aba.png?fit=bounds&quality=85&width=1280": {
@@ -1968,6 +1918,12 @@
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
+  "w": 4582,
+  "h": 3124,
   "target": 720,
   "v": 3
  },
@@ -3339,12 +3295,6 @@
   "w": 1280,
   "h": 853,
   "target": 1280,
-  "v": 3
- },
- "https://img.webike-cdn.net/@news/wp-content/uploads/2026/12/kijima_c_eye.jpg": {
-  "w": 1200,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://img.youtube.com/vi/myeIHe2A4B0/hqdefault.jpg": {
@@ -5711,6 +5661,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/83e8e0ed3f98e20d7aa0113071902b635937a6157c949dc46fac296eae29c2b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbounding_into_comics_671%2F49588ae3754588fa1eb838b1364c6d25.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/a3e90233312c205c3564f36b320ce9e0f759038c26ac843dd983996e3bbb9fef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_video_180%2Fe3fb5cc1afdfb1104363521924da6f05.jpg": {
   "w": 1200,
   "h": 675,
@@ -7216,8 +7172,53 @@
  "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700": {
   "w": 700,
   "h": 466,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.531,
+  "local": "pics/12404c9546aaf8b2.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    3,
+    4,
+    15,
+    24,
+    24,
+    18,
+    5,
+    4,
+    0,
+    2
+   ],
+   [
+    3,
+    11,
+    13,
+    14,
+    16,
+    13,
+    3,
+    1,
+    2,
+    7,
+    8,
+    8
+   ]
+  ],
+  "c": "#2f291d",
+  "k": null,
+  "p": [
+   0.296,
+   0.0,
+   0.721,
+   0.926
+  ]
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
@@ -7420,12 +7421,6 @@
    0.972,
    1.0
   ]
- },
- "https://www.chosun.com/resizer/v2/GY3GGNJYMQ3TQNZUGE3DMYRXMY.jpg?auth=a2f57ef0ea47aa2f6dfb3c9e345e6651748a20c1e700a1f7e1fd82d16543fe3b&width=1200&height=630&smart=true": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
  },
  "https://www.chosun.com/resizer/v2/HA3DGODGMJRWINBZG4ZTOYLDMQ.jpg?auth=7979a5a05e7252ae65449be29b5b14cf0658e788401e82ef3442b117b8385a82&width=650&height=341&smart=true": {
   "w": 650,
@@ -7858,6 +7853,12 @@
  "https://www.stylemaster.com.tw/wp-content/uploads/2026/12/jkdsgjkldsjgkld.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Rogers.jpg?resize=1200,630": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
