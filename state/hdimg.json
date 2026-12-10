@@ -505,6 +505,62 @@
   "dead": true,
   "day": "2026-12-11"
  },
+ "http://wx2.sinaimg.cn/middle/008KoXdrly1ijsoay5r33j30v40v4n4l.jpg": {
+  "w": 1120,
+  "h": 1120,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/ce25c5b77f06d55b.webp",
+  "out": [
+   1120,
+   1120
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    8,
+    9,
+    7,
+    10,
+    11,
+    9,
+    11,
+    8,
+    9,
+    7,
+    7,
+    6
+   ],
+   [
+    28,
+    30,
+    20,
+    5,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ]
+  ],
+  "c": "#948d8f",
+  "k": [
+   0.014,
+   0.104,
+   0.986,
+   0.517
+  ],
+  "p": [
+   0.169,
+   0.416,
+   0.886,
+   1.0
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/008x561Qgy1ijqdieeiqlj31zb3i2hdt.jpg": {
   "w": 2000,
   "h": 3536,
@@ -877,6 +933,12 @@
  "https://assets.st-note.com/production/uploads/images/347696831/rectangle_large_type_2_2a200122c78a2843a3126eb2c2f6c1a3.png?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
+  "target": 720,
+  "v": 3
+ },
+ "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -1915,6 +1977,12 @@
   ],
   "p": null
  },
+ "https://d.gamenguide.com/en/full/1726686/gta-6-ultimate-edition.jpg": {
+  "w": 3840,
+  "h": 2160,
+  "target": 1280,
+  "v": 3
+ },
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
@@ -2277,6 +2345,12 @@
   "target": 720,
   "v": 3
  },
+ "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://hermes.media.transform.aol.com/73cd53a27e9ebe1d20fa0ff0bc8d43345ff45f88/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/04/9817f76c-5148-3f95-b9df-1dd08a9a9acc/1456832c-3d88-495c-92e3-c9ab41148e97.webp": {
   "w": 1200,
   "h": 675,
@@ -2418,6 +2492,12 @@
   "w": 1000,
   "h": 500,
   "target": 1280,
+  "v": 3
+ },
+ "https://image.cmoney.tw/attachment/blog/1796832000/3837a45d-764a-4207-ad16-deb2be8818fd.jpg": {
+  "w": 820,
+  "h": 360,
+  "target": 720,
   "v": 3
  },
  "https://image.fnnews.com/resource/media/image/2026/12/08/202612081501210959_e.jpg": {
@@ -6178,12 +6258,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/08/samsung-galaxy-and-google-pixel-phones-highlighting-missing-one-ui-features.png?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-quick-settings.JPG?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6781,6 +6855,12 @@
    0.527
   ]
  },
+ "https://www.bing.com/th?id=ONUT.M4zOMUlOPyOFNAxSgeGmMw&pid=News&w=700": {
+  "w": 700,
+  "h": 467,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.PSk2XSsFqOe42pnW6THTyw&pid=News&w=700": {
   "w": 700,
   "h": 525,
@@ -6985,6 +7065,57 @@
    0.716,
    0.433
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.WneS3YEsSGiEQOp53Cy3_Q&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.52,
+  "local": "pics/e50516985694285b.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    3,
+    3,
+    8,
+    5,
+    11,
+    11,
+    20,
+    25,
+    7,
+    2,
+    2
+   ],
+   [
+    1,
+    5,
+    8,
+    13,
+    13,
+    15,
+    8,
+    8,
+    8,
+    7,
+    8,
+    6
+   ]
+  ],
+  "c": "#a59fbd",
+  "k": [
+   0.332,
+   0.265,
+   0.778,
+   0.753
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.aBUSMCYELdJGf_gGRGhCxg&pid=News&w=700": {
   "w": 700,
@@ -7421,6 +7552,12 @@
    0.972,
    1.0
   ]
+ },
+ "https://www.chosun.com/resizer/v2/GY3GGNJYMQ3TQNZUGE3DMYRXMY.jpg?auth=a2f57ef0ea47aa2f6dfb3c9e345e6651748a20c1e700a1f7e1fd82d16543fe3b&width=1200&height=630&smart=true": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
  },
  "https://www.chosun.com/resizer/v2/HA3DGODGMJRWINBZG4ZTOYLDMQ.jpg?auth=7979a5a05e7252ae65449be29b5b14cf0658e788401e82ef3442b117b8385a82&width=650&height=341&smart=true": {
   "w": 650,

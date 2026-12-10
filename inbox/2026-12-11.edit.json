@@ -53,6 +53,57 @@
   }
  ],
  "_covered": {
-  "漫威电影": 23
- }
+  "漫威电影": 23,
+  "GTA 6": 17
+ },
+ "GTA 6": [
+  {
+   "headline": "'GTA VI' blows away entertainment box office sales records, according to Rockstar Games",
+   "highlight": "blows away entertainment box office sales records",
+   "blurb": "Rockstar Games says GTA VI has broken entertainment sales records.",
+   "weight": "lead",
+   "refs": [
+    7
+   ],
+   "image": "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png"
+  },
+  {
+   "headline": "The ‘GTA 6 Online’ Release Date Is Further Than You Think, Says Report",
+   "highlight": "Further Than You Think",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17,
+    4
+   ]
+  },
+  {
+   "headline": "GTA6 PC版發售戰火升溫！洩漏、AI移植與DMCA逼迫最快落在2027年首季",
+   "highlight": "2027年首季",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    8
+   ]
+  },
+  {
+   "headline": "Iraq bans Grand Theft Auto VI to protect ‘public morals’",
+   "highlight": "Iraq bans",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
+  },
+  {
+   "headline": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+   "highlight": "350,000",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
+ ]
 }
