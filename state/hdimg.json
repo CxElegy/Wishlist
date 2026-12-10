@@ -3553,12 +3553,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.toy-people.com/member/179684145480_1200.png": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://img.turkiyetoday.com/images/2026/12/2/hbo-to-premiere-first-two-episodes-of-harry-potter-series-on-christmas-day-3233665_20261202111451.webp": {
   "w": 1280,
   "h": 853,
@@ -5605,56 +5599,6 @@
   ],
   "p": null
  },
- "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02784593/title-1796865497927.jpeg?exp=10800": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3,
-  "local": "pics/99dd8ee899e08e94.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    3,
-    3,
-    4,
-    4,
-    3,
-    12,
-    26,
-    22,
-    11,
-    7,
-    4,
-    1
-   ],
-   [
-    6,
-    8,
-    10,
-    15,
-    16,
-    14,
-    12,
-    5,
-    5,
-    3,
-    3,
-    3
-   ]
-  ],
-  "c": "#a99e95",
-  "k": [
-   0.511,
-   0.356,
-   0.643,
-   0.525
-  ],
-  "p": null
- },
  "https://newsweekjapan.ismcdn.jp/mwimgs/c/c/1200x/img_cc35674d04b36c84a50faea962af26cd143391.jpg": {
   "w": 1200,
   "h": 675,
@@ -7356,13 +7300,13 @@
   "v": 3,
   "blur": 0.401
  },
- "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.0FP0EjGCdlV55gBAPeXLKQ&pid=News&w=700": {
   "w": 700,
-  "h": 393,
+  "h": 466,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.6PLoZmtplEoVvtze2X2sHw&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -7829,12 +7773,6 @@
    0.492
   ]
  },
- "https://www.bing.com/th?id=ONUT.eRMkmQsOjXW4PaZIMy78qw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.fEbW3UPB9oAfmOYpbHVYIQ&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -8281,6 +8219,12 @@
  "https://www.cnet.com/wp-content/uploads/sites/2/Grand-Theft-Auto-VI-box-art.jpg": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.companionlife.co.uk/wp-content/uploads/2026/12/FELIWAY-30-YEARS-Web-banners-Amazon-2.jpg": {
+  "w": 800,
+  "h": 419,
   "target": 720,
   "v": 3
  },
