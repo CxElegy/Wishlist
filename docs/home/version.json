@@ -1,32 +1,32 @@
 {
- "admin": "98f0c955fbe1",
- "admin-ai": "83b7c645f2dd",
+ "admin": "0ca6e5f48726",
+ "admin-ai": "68d264615989",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "f01757cd"
+   "c763faf2"
   ],
   "tokens": [
    "AI 編集のトークン",
    "7bd10418"
   ]
  },
- "admin-boards": "4ad129d817cd",
+ "admin-boards": "6ec04bfd1d8a",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "d884fdfe"
+   "74adcb8f"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "2a99f8decbea",
+ "admin-emblem": "80f8374db2f0",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "2595ef95"
+   "8534097e"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "276b4c29604b",
+ "admin-now": "4fe94dd0f563",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "32c516e3"
+   "5af3ae50"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "349ccd11"
+   "cc55af6d"
   ],
   "term-panel": [
    "ライブログ",
-   "c300b940"
+   "bdc3b095"
   ]
  },
- "admin-system": "92603fc3f195",
+ "admin-system": "b4439b594864",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0c611e29"
+   "94b5e4a3"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "7a5d3d5c"
+   "d9c27903"
   ]
  },
  "admin_marks": {},
- "heat": "46e1a5dfdfdd",
+ "heat": "99464ce3d2dd",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "ea79f7d2"
+   "fc33bdfc"
   ],
   "ranking": [
    "ランキング",
-   "7d34129e"
+   "fd24e541"
   ]
  },
- "index": "af7bea128e06",
+ "index": "6ae6ac49617d",
  "index_marks": {
   "front": [
    "トップ",
-   "42e8d9e7"
+   "5afb9866"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "3b8a606a"
+   "39ee14cb"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "cf6cb307"
+   "3cc809a5"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -141,7 +141,7 @@
   ],
   "w-79b3c280": [
    "滑雪",
-   "203c02e4"
+   "e4037866"
   ],
   "w-7a894105": [
    "周杰伦",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "3932e9de"
+   "11c54ebc"
   ],
   "w-b867582f": [
    "あつ森",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "7d0ba1e7"
+   "e275f0a4"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -196,6 +196,6 @@
    "bcb9ea2a"
   ]
  },
- "updated": "12.11 07:26",
+ "updated": "12.11 07:32",
  "wishlist": "b999520bdab6"
 }

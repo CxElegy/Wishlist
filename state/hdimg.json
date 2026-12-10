@@ -663,57 +663,6 @@
   "k": null,
   "p": null
  },
- "http://wx4.sinaimg.cn/middle/006ZneWLly1ijw7xuygmoj32fo0yrqv5.jpg": {
-  "w": 2000,
-  "h": 793,
-  "target": 720,
-  "v": 3,
-  "local": "pics/d664b4d53e545cee.webp",
-  "out": [
-   1280,
-   508
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    17,
-    5,
-    5,
-    3,
-    10,
-    15,
-    10,
-    4,
-    14,
-    6,
-    6,
-    5
-   ],
-   [
-    4,
-    11,
-    10,
-    7,
-    8,
-    7,
-    6,
-    9,
-    8,
-    9,
-    9,
-    12
-   ]
-  ],
-  "c": "#161919",
-  "k": [
-   0.013,
-   0.039,
-   0.994,
-   0.981
-  ],
-  "p": null
- },
  "http://wx4.sinaimg.cn/middle/006kvRjAgy1ijuv5evdwfj31te10o7gw.jpg": {
   "w": 2000,
   "h": 1121,
@@ -1488,12 +1437,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cdn.gametoc.co.kr/news/photo/202612/113869_329880_3320.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.gamevu.co.kr/news/photo/202612/62883_106117_118.jpg": {
   "w": 600,
   "h": 404,
@@ -2169,12 +2112,6 @@
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
-  "target": 720,
-  "v": 3
- },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
-  "w": 4582,
-  "h": 3124,
   "target": 720,
   "v": 3
  },
@@ -4713,6 +4650,59 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/50773/274537_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.438,
+  "local": "pics/eed49deb722fe7c9.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    6,
+    13,
+    11,
+    8,
+    11,
+    16,
+    11,
+    9,
+    5,
+    4,
+    3
+   ],
+   [
+    3,
+    9,
+    10,
+    9,
+    9,
+    9,
+    11,
+    11,
+    11,
+    11,
+    5,
+    4
+   ]
+  ],
+  "c": "#966b4f",
+  "k": null,
+  "p": null
+ },
+ "https://news.walkerplus.com/article/56484/311454_615.jpg": {
+  "w": 615,
+  "h": 403,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.399
+ },
  "https://news.walkerplus.com/article/56657/312478_615.jpg": {
   "w": 615,
   "h": 608,
@@ -4763,6 +4753,12 @@
    0.576
   ],
   "p": null
+ },
+ "https://news.walkerplus.com/article/63163/351953_615.jpg": {
+  "w": 615,
+  "h": 854,
+  "target": 1280,
+  "v": 3
  },
  "https://news.walkerplus.com/article/68792/385520_615.jpg": {
   "w": 615,
@@ -5760,6 +5756,12 @@
   "target": 720,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/145975/10/145975-10-471db3bcab06bb6aeef5074a0398314e-2560x1920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1680,
+  "h": 1260,
+  "target": 1280,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/175731/70/175731-70-36fee6c6d7a6c32bb1b55f4e2f094e2a-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1280,
   "h": 720,
@@ -5827,12 +5829,6 @@
   "w": 1903,
   "h": 1260,
   "target": 1280,
-  "v": 3
- },
- "https://prtimes.jp/img/18505/4696/resize/d18505-4696-f78ca1ad6eedf02b7df7-0.jpg": {
-  "w": 650,
-  "h": 434,
-  "target": 720,
   "v": 3
  },
  "https://prtimes.jp/img/68296/126/resize/d68296-126-fb98314624d867261d89-0.jpg": {
@@ -6537,6 +6533,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6832,6 +6834,12 @@
   "v": 3,
   "blur": 0.401
  },
+ "https://www.bing.com/th?id=ONUT.13MSD4PCOgtk1wxyLmfrPA&pid=News&w=512": {
+  "w": 512,
+  "h": 384,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.1todhAt7OXEJEZ-hC8d8aQ&pid=News&w=700": {
   "w": 700,
   "h": 392,
@@ -6890,6 +6898,12 @@
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.7u9CpzkFth7KeiN8Rw7GUQ&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -7344,12 +7358,6 @@
    0.492
   ]
  },
- "https://www.bing.com/th?id=ONUT.b1WKljoxAFaM9QIi2CwfnQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.fEbW3UPB9oAfmOYpbHVYIQ&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7419,6 +7427,12 @@
    0.312,
    0.633
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.iqoIfTHHze2hJB0qbBJFzQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
