@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "d94d2940821c",
+ "edit_sig": "fa0febd3d868",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -102,31 +102,39 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "中国吉林省で2026～27年のスキーシーズンが開幕。第10回吉林氷雪産業国際博覧会も新形式で同時に始まった。",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "Record China on MSN",
-     "title": "スキーにグルメ、文化体験も、冬の観光が活況＝吉林省",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%82%B9%E3%82%AD%E3%83%BC%E3%81%AB%E3%82%B0%E3%83%AB%E3%83%A1-%E6%96%87%E5%8C%96%E4%BD%93%E9%A8%93%E3%82%82-%E5%86%AC%E3%81%AE%E8%A6%B3%E5%85%89%E3%81%8C%E6%B4%BB%E6%B3%81-%E5%90%89%E6%9E%97%E7%9C%81/ar-AA2jgrq3"
+     "headline": "スキーにグルメ、文化体験も、冬の観光が活況＝吉林省",
+     "highlight": "冬の観光が活況",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jgDmY.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/ja-jp/news/other/%E3%82%B9%E3%82%AD%E3%83%BC%E3%81%AB%E3%82%B0%E3%83%AB%E3%83%A1-%E6%96%87%E5%8C%96%E4%BD%93%E9%A8%93%E3%82%82-%E5%86%AC%E3%81%AE%E8%A6%B3%E5%85%89%E3%81%8C%E6%B4%BB%E6%B3%81-%E5%90%89%E6%9E%97%E7%9C%81/ar-AA2jgrq3",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-10",
-     "n": 2,
-     "source": "Dellows News",
-     "title": "ラグジュアリーカード、スキー場4施設で冬季限定優待を展開へ",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8tcEotMVJBRE5YOEFFakNaODhUblYwZmZkYVRNdTVTNW4xM3pHQURIOGxMWWE1RkMtVUtsZGNHWlZpOWNwV2ow?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-09",
-     "n": 3,
-     "source": "ｄメニューニュース",
-     "title": "雫石町内3つのスキー場が合同安全祈願祭 高温傾向で麓に雪なく今後の降雪に期待 岩手県（岩手めんこいテレビ）",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmtuRTh6VUY4dFp2ZEVMdlBSd3ZCNV9HeXNrcTExamd6TDNHek1nVzFjOGh0TXl2ZzdDZmJXMlJ5dTA2dmdMamlDSFhZTU41cGhBN3RFYUpLUzhuQWxvVGVrRXFVWTNjU09ORjFmQWdkT05MNXRKMVQ4ajJYeUpSODZR?oc=5"
+     "headline": "雫石町内3つのスキー場が合同安全祈願祭 高温傾向で麓に雪なく今後の降雪に期待",
+     "highlight": "麓に雪なく",
+     "image": "https://fnn.ismcdn.jp/mwimgs/f/e/1200/img_fe06d0370d339cff63d560eb76f6b40a190209.jpg",
+     "image_via": "转载 www.fnn.jp",
+     "url": "https://topics.smt.docomo.ne.jp/amp/article/menkoi_tv/region/menkoi_tv-29241",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "ラグジュアリーカード、スキー場4施設で冬季限定優待を展開へ",
+     "highlight": "冬季限定優待",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1617057_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1617057/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
