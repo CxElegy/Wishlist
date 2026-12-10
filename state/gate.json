@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-10T04:28:54+00:00",
+ "checked": "2026-12-10T04:34:11+00:00",
  "fired": {
-  "at": "2026-12-10T03:33:18+00:00",
+  "at": "2026-12-10T04:34:11+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -109,26 +109,24 @@
    "edit": 11
   },
   "2026-12-10": {
-   "edit": 8
+   "edit": 9
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-10T03:33:18+00:00",
+    "at": "2026-12-10T04:34:11+00:00",
     "attempts": 1,
     "day": "2026-12-10",
-    "prog": 303,
-    "resp": "cse_01W4x6f6TaajcDq7Nvmem6J8",
-    "sig": "974543d8244b"
+    "prog": 363,
+    "resp": "",
+    "sig": "90719094ea8a"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
@@ -141,36 +139,28 @@
     "lib:ポケモンGO",
     "lib:ユニクロ",
     "lib:無印良品",
-    "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品"
    ],
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 303,
+   "prog": 363,
    "prog_day": "2026-12-10",
    "ripe": [
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "dota2",
-    "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品"
    ],
-   "sig": "865d813d1a2e",
+   "sig": "90719094ea8a",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 192 件（24 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 132 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
