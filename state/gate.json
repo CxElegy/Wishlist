@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-10T01:44:38+00:00",
+ "checked": "2026-12-10T02:18:15+00:00",
  "fired": {
   "at": "2026-12-10T01:44:38+00:00",
   "results": {
@@ -126,29 +126,26 @@
    "items": [
     "FROM",
     "ILLIT",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "滑雪",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:Nintendo Switch 2",
+    "lib:YOASOBI",
+    "lib:ポケモンGO",
+    "lib:ユニクロ",
+    "lib:無印良品",
     "猫用品"
    ],
-   "last_batch": "2026-12-10T01:39:28+00:00",
+   "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 294,
+   "prog": 303,
    "prog_day": "2026-12-10",
-   "ripe": [
-    "滑雪"
-   ],
-   "sig": "121597900663",
+   "ripe": [],
+   "sig": "e4a35a4c07d9",
    "token_cap": 1000000,
-   "tokens_today": 318191,
-   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 359554,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -457,12 +454,12 @@
    "runs": 22
   },
   "2026-12-10": {
-   "batches": 25,
-   "cr": 7981871,
-   "cw": 282974,
-   "in": 201,
-   "out": 35016,
-   "runs": 5
+   "batches": 26,
+   "cr": 8266046,
+   "cw": 323276,
+   "in": 211,
+   "out": 36067,
+   "runs": 6
   }
  }
 }
