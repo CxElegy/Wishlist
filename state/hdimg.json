@@ -1926,6 +1926,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/05/img_20261205170837_401f46e6.jpeg": {
+  "w": 1200,
+  "h": 676,
+  "target": 1280,
+  "v": 3
+ },
  "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120413174500221021ad998911175213108.jpg&nmt=26": {
   "w": 1400,
   "h": 934,
@@ -8201,61 +8207,112 @@
   "target": 1280,
   "v": 3
  },
- "https://wx2.sinaimg.cn/wap360/007zme8Qgy1ijtjxnt1evj30qo0xcn38.jpg": {
-  "w": 288,
-  "h": 360,
+ "https://wx1.sinaimg.cn/orj480/0087IREIgy1ijunfu0mxlj30xi18pk3l.jpg": {
+  "w": 1206,
+  "h": 1609,
   "target": 720,
   "v": 3,
-  "blur": 0.403,
-  "local": "pics/693c7488fe2045db.webp",
+  "local": "pics/e187225bbdc7f7ed.webp",
   "out": [
-   288,
-   360
+   959,
+   1280
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
+    2,
+    2,
     3,
+    4,
+    9,
+    14,
+    15,
+    12,
+    12,
+    13,
+    11,
+    4
+   ],
+   [
+    9,
+    14,
+    14,
+    13,
+    14,
     7,
-    7,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  ],
+  "c": "#756869",
+  "k": null,
+  "p": [
+   0.174,
+   0.0,
+   1.0,
+   0.968
+  ]
+ },
+ "https://wx2.sinaimg.cn/wap360/007zme8Qgy1ijtjxnt1evj30qo0xcn38.jpg": {
+  "w": 288,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.536,
+  "local": "pics/693c7488fe2045db.webp",
+  "out": [
+   864,
+   1080
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    10,
+    8,
     10,
     9,
     9,
     10,
     10,
-    11,
-    11,
     10,
+    9,
+    8,
     3
    ],
    [
     10,
-    12,
-    16,
+    13,
+    17,
     12,
     5,
+    4,
+    6,
+    4,
+    3,
     5,
-    6,
-    4,
-    4,
-    6,
-    14,
+    15,
     5
    ]
   ],
-  "c": "#5d433a",
+  "c": "#5d4239",
   "k": [
-   0.044,
-   0.031,
-   0.97,
+   0.028,
+   0.029,
+   0.972,
    0.942
   ],
   "p": [
-   0.279,
-   0.352,
-   0.888,
-   0.994
+   0.252,
+   0.294,
+   0.893,
+   1.0
   ]
  },
  "https://wx4.sinaimg.cn/wap360/005TgT6Zly1ijsmltb7adj30wh1ea7fb.jpg": {

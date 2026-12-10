@@ -1,14 +1,14 @@
 {
- "admin": "d8f71db2cc92",
- "admin-ai": "5fc06af039c4",
+ "admin": "d29c1d0fd002",
+ "admin-ai": "b07db489f8f2",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "a90a2117"
+   "dbe4abbb"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "ba692907"
+   "758d994b"
   ]
  },
  "admin-boards": "9aafde6a5da8",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "489d2f28ba38",
+ "admin-emblem": "1c2526aa35e3",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "97861c24"
+   "df554f45"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "8b6cf8abbc73",
+ "admin-now": "d4fe72f547fd",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "716a581f"
+   "c8f08b9c"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "33efde90"
+   "611a4689"
   ]
  },
- "admin-system": "1727dd205917",
+ "admin-system": "9e180e809521",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "14ae19fe"
+   "44f88dc2"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "7fa82715"
+   "c3670ff7"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "44c5b5b8"
   ]
  },
- "index": "dd38f2ad4b60",
+ "index": "897178a17841",
  "index_marks": {
   "front": [
    "トップ",
-   "2570887f"
+   "7fcd34e3"
   ],
   "picks": [
    "気になるかも？",
@@ -129,7 +129,7 @@
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "14c9270d"
+   "07f336bc"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "e962c7d3"
+   "cdca39dc"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "805feb64"
   ]
  },
- "updated": "12.11 02:53",
+ "updated": "12.11 02:55",
  "wishlist": "e0ad2f05f569"
 }
