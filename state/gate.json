@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-10T17:41:57+00:00",
+ "checked": "2026-12-10T18:18:10+00:00",
  "fired": {
   "at": "2026-12-10T17:40:33+00:00",
   "results": {
@@ -127,36 +127,27 @@
     "sig": "9eb9d2db7b60"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
     "ILLIT",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:原神",
-    "あつ森",
-    "哈利波特剧集",
-    "绝区零"
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ラーメン",
+    "lib:東京ディズニーリゾート",
+    "lib:無印良品",
+    "lib:筋トレ",
+    "lib:観葉植物",
+    "哈利波特剧集"
    ],
-   "last_batch": "2026-12-10T17:16:48+00:00",
+   "last_batch": "2026-12-10T17:46:55+00:00",
    "last_error": {},
    "need": true,
-   "prog": 72,
+   "prog": 85,
    "prog_day": "2026-12-11",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "あつ森",
-    "绝区零"
-   ],
-   "sig": "1a883c70dce4",
+   "ripe": [],
+   "sig": "84fe7f17b147",
    "token_cap": 1000000,
-   "tokens_today": 73278,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 117776,
+   "why": "整理待ちの記事 99 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -473,12 +464,12 @@
    "runs": 6
   },
   "2026-12-11": {
-   "batches": 7,
-   "cr": 1938855,
-   "cw": 63848,
-   "in": 47,
-   "out": 9383,
-   "runs": 1
+   "batches": 8,
+   "cr": 2435739,
+   "cw": 106319,
+   "in": 63,
+   "out": 11394,
+   "runs": 2
   }
  }
 }
