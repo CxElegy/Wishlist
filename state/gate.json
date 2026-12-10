@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-10T12:22:27+00:00",
+ "changed": true,
+ "checked": "2026-12-10T13:18:10+00:00",
  "fired": {
   "at": "2026-12-10T12:22:27+00:00",
   "results": {
@@ -125,8 +125,6 @@
    },
    "items": [
     "A2O LITE",
-    "Astrae Oratio",
-    "ILLIT",
     "The Mandalorian",
     "Vaundy",
     "gelato pique",
@@ -140,30 +138,20 @@
     "lib:観葉植物",
     "ぐでたま",
     "チェーンソーマン",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "猫用品",
-    "绝区零"
+    "滑雪"
    ],
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 539,
+   "prog": 560,
    "prog_day": "2026-12-10",
    "ripe": [
-    "Astrae Oratio",
-    "ILLIT",
-    "Vaundy",
-    "周杰伦",
-    "哈利波特剧集",
-    "猫用品",
-    "绝区零"
+    "Vaundy"
    ],
-   "sig": "3e96c8285145",
+   "sig": "f1bea49e4c5a",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 127 件（21 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
