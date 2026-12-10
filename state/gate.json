@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-10T17:33:55+00:00",
+ "checked": "2026-12-10T17:40:33+00:00",
  "fired": {
-  "at": "2026-12-10T16:32:11+00:00",
+  "at": "2026-12-10T17:40:33+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -112,32 +112,25 @@
    "edit": 16
   },
   "2026-12-11": {
-   "edit": 1
+   "edit": 2
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-10T16:32:11+00:00",
+    "at": "2026-12-10T17:40:33+00:00",
     "attempts": 1,
     "day": "2026-12-11",
-    "prog": 0,
-    "resp": "cse_01W4x6f88Uw83Nxk2ekrPtWQ",
-    "sig": "4c3e7628a680"
+    "prog": 72,
+    "resp": "",
+    "sig": "9eb9d2db7b60"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
     "ILLIT",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
     "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
     "あつ森",
     "哈利波特剧集",
     "绝区零"
@@ -145,7 +138,7 @@
    "last_batch": "2026-12-10T17:16:48+00:00",
    "last_error": {},
    "need": true,
-   "prog": 65,
+   "prog": 72,
    "prog_day": "2026-12-11",
    "ripe": [
     "A2O LITE",
@@ -153,10 +146,10 @@
     "あつ森",
     "绝区零"
    ],
-   "sig": "c8b2691f6172",
+   "sig": "9eb9d2db7b60",
    "token_cap": 1000000,
    "tokens_today": 73278,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 20 件（7 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
