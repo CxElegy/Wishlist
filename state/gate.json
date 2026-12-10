@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-10T20:34:57+00:00",
+ "changed": true,
+ "checked": "2026-12-10T21:18:16+00:00",
  "fired": {
   "at": "2026-12-10T20:34:57+00:00",
   "results": {
@@ -128,30 +128,27 @@
    },
    "items": [
     "Astrae Oratio",
-    "ILLIT",
     "MMORPG 新作",
     "gelato pique",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:東京ディズニーリゾート",
-    "lib:温泉",
-    "lib:筋トレ",
-    "lib:観葉植物"
+    "lib:F1",
+    "lib:NBA",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:生成AI"
    ],
-   "last_batch": "2026-12-10T19:48:47+00:00",
+   "last_batch": "2026-12-10T20:40:12+00:00",
    "last_error": {},
    "need": true,
-   "prog": 152,
+   "prog": 162,
    "prog_day": "2026-12-11",
-   "ripe": [
-    "ILLIT"
-   ],
-   "sig": "75ad8337a8f1",
+   "ripe": [],
+   "sig": "6f8f89f87585",
    "token_cap": 1000000,
-   "tokens_today": 177935,
-   "why": "整理待ちの記事 103 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 225377,
+   "why": "整理待ちの記事 101 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -468,12 +465,12 @@
    "runs": 6
   },
   "2026-12-11": {
-   "batches": 10,
-   "cr": 3597453,
-   "cw": 161456,
-   "in": 94,
-   "out": 16385,
-   "runs": 3
+   "batches": 11,
+   "cr": 3970035,
+   "cw": 207301,
+   "in": 106,
+   "out": 17970,
+   "runs": 4
   }
  }
 }
