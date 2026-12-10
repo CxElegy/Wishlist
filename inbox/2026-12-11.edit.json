@@ -10,7 +10,9 @@
     14,
     15,
     8,
-    10
+    10,
+    41,
+    39
    ],
    "image": "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700"
   },
@@ -48,22 +50,27 @@
    "weight": "normal",
    "refs": [
     17,
-    23
+    23,
+    36,
+    37,
+    25,
+    38
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 23,
-  "GTA 6": 17,
-  "dota2": 7,
-  "三星手机": 6,
+  "漫威电影": 43,
+  "GTA 6": 32,
+  "dota2": 14,
+  "三星手机": 13,
   "周杰伦": 5,
-  "チェーンソーマン": 3,
+  "チェーンソーマン": 8,
   "滑雪": 3,
   "Astrae Oratio": 1,
   "A2O LITE": 2,
   "あつ森": 1,
-  "绝区零": 1
+  "绝区零": 4,
+  "哈利波特剧集": 7
  },
  "GTA 6": [
   {
@@ -83,7 +90,12 @@
    "weight": "normal",
    "refs": [
     17,
-    4
+    4,
+    30,
+    31,
+    19,
+    28,
+    32
    ]
   },
   {
@@ -125,7 +137,13 @@
     1,
     7,
     6,
-    2
+    2,
+    11,
+    8,
+    10,
+    9,
+    13,
+    14
    ],
    "image": "https://cdn.rdy.gg/cdn/bex_and_bog_42385877f9.png"
   },
@@ -148,7 +166,9 @@
    "weight": "lead",
    "refs": [
     4,
-    2
+    2,
+    8,
+    7
    ],
    "image": "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Galaxy-S2731.jpg"
   },
@@ -177,6 +197,26 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 storage downgrade might not happen",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    11,
+    9
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra Leak Reveals Pixel-Style Camera Bar & Huge Battery",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -211,14 +251,25 @@
  ],
  "チェーンソーマン": [
   {
-   "headline": "‘체인소 맨’ 성우 보려 구름떼처럼 몰려",
+   "headline": "『チェンソーマン』声優を見ようとファン殺到",
    "highlight": "",
    "blurb": "체인소 맨 성우 팬 이벤트에 구름떼처럼 몰린 팬들, 덴지 역 성우가 숨소리 연기와 작품에서 배운 것을 이야기했다.",
    "weight": "lead",
    "refs": [
-    1
+    5,
+    1,
+    4
    ],
    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jhfWf.img"
+  },
+  {
+   "headline": "劇場版『チェンソーマン レゼ篇』主題歌に米津玄師×宇多田ヒカルの最強タッグ！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "滑雪": [
@@ -274,5 +325,67 @@
   }
  ],
  "あつ森": [],
- "绝区零": []
+ "绝区零": [
+  {
+   "headline": "ゼンレスゾーンゼロ｜3人1キャラで戦う「虚狩り・サンブリンガー」は何がすごい？Ver.3.4",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "【ゼンレスゾーンゼロ】Ver.3.4 メインストーリーシーズン3「ついには長き、日の終わり」part1",
+   "highlight": "Ver.3.4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "First-Ever Harry Potter TV Series Set For Christmas Day Debut",
+   "highlight": "Christmas Day Debut",
+   "blurb": "HBO's Harry Potter series is set to premiere on Christmas Day 2026, according to reports.",
+   "weight": "hero",
+   "refs": [
+    1,
+    6
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
+  },
+  {
+   "headline": "Nick Frost Says HBO’s Harry Potter Gives Hagrid More Screen Time",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Lionel Messi Joins Gryffindor in ‘Harry Potter’ Ad and Jokes About Flying",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "パーパ・エッシードゥ、ドラマ版ハリー・ポッターでスネイプを演じる英国俳優の素顔",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  }
+ ]
 }
