@@ -1,50 +1,5 @@
 [
 {
-"at": "2026-12-09T00:51:24+00:00",
-"text": "2026-12-09 第 2 バッチを出刊：A2O LITE、GTA 6、ILLIT、MMORPG 新作、滑雪（5 版面・18 本・今日の整理待ちは全部終わり） · token 新規入力 5,228・キャッシュ読み 24.4万・出力 1,895",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.39,
-"mem_total": 16868745216,
-"mem_free": 16006889472,
-"disk_used": 10451767296,
-"disk_free": 63358754816,
-"disk_total": 73810522112,
-"peak": 531816448
-},
-"batch": 2,
-"boards": [
-"A2O LITE",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"滑雪"
-],
-"stories": 18,
-"left": 0,
-"edited": 18,
-"run": 1796776595.3378785,
-"tok": {
-"in": 6,
-"cw": 5222,
-"cr": 243762,
-"out": 1895,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 250885,
-"secs": 889,
-"run_tok": {
-"in": 25,
-"cw": 55908,
-"cr": 919278,
-"out": 5256,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-09T02:27:20+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、The Mandalorian、Vaundy、猫用品（4 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 4.5万・キャッシュ読み 64.5万・出力 2,845",
 "level": "ok",
@@ -2131,5 +2086,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 175403
+},
+{
+"at": "2026-12-10T01:34:16+00:00",
+"text": "2026-12-10 第 10 バッチを出刊：gelato pique（1 版面・2 本・残り 2 版面） · token 新規入力 1,159・キャッシュ読み 17.6万・出力 657",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.36,
+"mem_total": 16868720640,
+"mem_free": 16080711680,
+"disk_used": 10474057728,
+"disk_free": 63336464384,
+"disk_total": 73810522112,
+"peak": 475488256
+},
+"batch": 10,
+"boards": [
+"gelato pique"
+],
+"stories": 2,
+"left": 2,
+"edited": 19,
+"run": 1796862909.7926083,
+"tok": {
+"in": 4,
+"cw": 1155,
+"cr": 175835,
+"out": 657,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 177651
 }
 ]
