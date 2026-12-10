@@ -964,6 +964,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.playnccdn.com/purple/resources/share/nc.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/344256567/rectangle_large_type_2_284eb3cd99b73840ddbfd0eb6d5d1aba.png?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
@@ -4097,6 +4103,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1599395_1.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://news.dellows.jp/wp-content/uploads/2026/12/1617057_1.jpg": {
   "w": 1200,
   "h": 900,
@@ -4145,6 +4157,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.404
+ },
+ "https://news.walkerplus.com/article/1006798/10051123_615.jpg": {
+  "w": 615,
+  "h": 462,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/1018080/10157455_615.jpg": {
   "w": 615,
@@ -4340,6 +4358,58 @@
   "h": 456,
   "target": 720,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/1296185/15377947_615.jpg": {
+  "w": 615,
+  "h": 420,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.walkerplus.com/article/1301078/15509573_615.jpg": {
+  "w": 615,
+  "h": 526,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.467,
+  "local": "pics/1288260a2465f43f.webp",
+  "out": [
+   1280,
+   1095
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    1,
+    3,
+    22,
+    14,
+    12,
+    26,
+    14,
+    0,
+    0,
+    8
+   ],
+   [
+    12,
+    10,
+    16,
+    12,
+    3,
+    3,
+    4,
+    4,
+    2,
+    18,
+    14,
+    3
+   ]
+  ],
+  "c": "#e9e7e8",
+  "k": null,
+  "p": null
  },
  "https://news.walkerplus.com/article/1317098/15915699_615.jpg": {
   "w": 615,
@@ -5816,6 +5886,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://prtimes.jp/img/18505/4696/resize/d18505-4696-f78ca1ad6eedf02b7df7-0.jpg": {
+  "w": 650,
+  "h": 434,
+  "target": 720,
+  "v": 3
+ },
  "https://prtimes.jp/img/68296/126/resize/d68296-126-fb98314624d867261d89-0.jpg": {
   "w": 650,
   "h": 488,
@@ -5898,6 +5974,12 @@
  "https://s.eximg.jp/exnews/feed/Nijimen/b5/Nijimen_0000000000676528/Nijimen_0000000000676528_1.jpg": {
   "w": 1120,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/1ff7d06cfe6bf24d0df20bcc8a90969283ffa8f378862a7e922375fd24865c97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.people.time.com%2Fb0a564d8ae318bc1bbbf5e2b5949511e.jpg": {
+  "w": 1200,
+  "h": 677,
   "target": 720,
   "v": 3
  },
@@ -6411,6 +6493,12 @@
   "v": 3
  },
  "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-flip-smartphone-a-hand-showing-memory-device-care-tool.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/2630d201-89e8-4e19-a55f-ae3465e69439-1.jpeg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 1280,

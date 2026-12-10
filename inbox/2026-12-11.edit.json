@@ -64,18 +64,19 @@
  "_covered": {
   "漫威电影": 61,
   "GTA 6": 46,
-  "dota2": 14,
+  "dota2": 17,
   "三星手机": 22,
   "周杰伦": 5,
-  "チェーンソーマン": 8,
+  "チェーンソーマン": 12,
   "滑雪": 3,
-  "Astrae Oratio": 1,
+  "Astrae Oratio": 4,
   "A2O LITE": 2,
   "あつ森": 1,
   "绝区零": 9,
-  "哈利波特剧集": 7,
+  "哈利波特剧集": 11,
   "ILLIT": 2,
-  "MMORPG 新作": 4
+  "MMORPG 新作": 4,
+  "gelato pique": 4
  },
  "GTA 6": [
   {
@@ -149,7 +150,8 @@
     10,
     9,
     13,
-    14
+    14,
+    15
    ],
    "image": "https://cdn.rdy.gg/cdn/bex_and_bog_42385877f9.png"
   },
@@ -280,6 +282,16 @@
    "refs": [
     7
    ]
+  },
+  {
+   "headline": "Chainsaw Man Officially Confirms December Anime Return With New Tease",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    12
+   ]
   }
  ],
  "滑雪": [
@@ -320,6 +332,16 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "【韓国NC】NCがメインスポンサーを務めた韓国最大級のサブカルチャーフェスティバル「AGF 2026」が閉幕",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3
    ]
   }
  ],
@@ -382,7 +404,8 @@
    "weight": "hero",
    "refs": [
     1,
-    6
+    6,
+    11
    ],
    "event": {
     "date": "2026-12-25",
@@ -415,6 +438,17 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "Harry Potter’s Dominic McLaughlin Says He’s Bringing a ‘More Cheeky, Not Sassy’ Version of Harry to the New Series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    9,
+    10
    ]
   }
  ],
@@ -459,6 +493,44 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "ジェラピケ×ドラゴンクエストで癒しレベルMAX ふわもこルームウェアをAmazonでチェック",
+   "highlight": "ドラゴンクエスト",
+   "blurb": "ジェラート ピケ×ドラゴンクエストのふわもこルームウェアがAmazonで買える。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "【スタバ新作】ふわふわ・もこもこ！見た目もかわいい“ジェラピケ”コラボの新ビバレッジ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "モコモコピケラテ、ジェラート ピケ カフェ全店で発売へ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "「ジェラート ピケ」初のクリスマスケーキが登場！セブン-イレブンで予約しよう",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
