@@ -3166,12 +3166,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jgl6K.img": {
-  "w": 1280,
-  "h": 718,
-  "target": 1280,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jhfWf.img": {
   "w": 1800,
   "h": 1200,
@@ -3363,6 +3357,13 @@
   "c": "#c58aba",
   "k": null,
   "p": null
+ },
+ "https://img.gamewith.jp/img/c63cf0c416c1db0a49ab465e9100a79b.png": {
+  "w": 608,
+  "h": 342,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.407
  },
  "https://img.huffingtonpost.com/asset/6b18cd7d1600003d4fba2a1a.png?ops=1200_630": {
   "w": 1200,
@@ -6824,6 +6825,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.401
+ },
+ "https://www.bing.com/th?id=ONUT.1todhAt7OXEJEZ-hC8d8aQ&pid=News&w=700": {
+  "w": 700,
+  "h": 392,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.43,
+  "local": "pics/96686082b3972ae2.webp",
+  "out": [
+   1280,
+   717
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    10,
+    16,
+    11,
+    9,
+    13,
+    7,
+    8,
+    9,
+    9,
+    4,
+    1
+   ],
+   [
+    2,
+    4,
+    7,
+    9,
+    15,
+    17,
+    12,
+    9,
+    8,
+    6,
+    5,
+    5
+   ]
+  ],
+  "c": "#1b2126",
+  "k": null,
+  "p": [
+   0.366,
+   0.351,
+   0.63,
+   0.534
+  ]
  },
  "https://www.bing.com/th?id=ONUT.3R-Jfwu7F4VqUs5fb-jGfg&pid=News&w=466": {
   "w": 466,
