@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-10T11:05:49+00:00",
+ "checked": "2026-12-10T12:17:57+00:00",
  "fired": {
   "at": "2026-12-10T11:05:49+00:00",
   "results": {
@@ -126,12 +126,9 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "gelato pique",
     "lib:Ado",
     "lib:コーヒー",
@@ -143,37 +140,30 @@
     "lib:観葉植物",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 480,
+   "prog": 539,
    "prog_day": "2026-12-10",
    "ripe": [
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "三星手机",
     "周杰伦",
     "哈利波特剧集",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "sig": "5e49838d880b",
+   "sig": "3e96c8285145",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 186 件（26 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 127 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
