@@ -1,7 +1,7 @@
 {
  "_covered": {
   "漫威电影": 68,
-  "GTA 6": 48,
+  "GTA 6": 63,
   "哈利波特剧集": 21,
   "三星手机": 22,
   "周杰伦": 12,
@@ -161,7 +161,8 @@
    "weight": "normal",
    "refs": [
     1,
-    11
+    11,
+    60
    ]
   },
   {
@@ -191,6 +192,33 @@
    "weight": "normal",
    "refs": [
     32
+   ]
+  },
+  {
+   "headline": "TGA 2026遊戲大獎登場！GTA 6角逐8獎 直播時間、投票方式一次看",
+   "highlight": "角逐8獎",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    54
+   ]
+  },
+  {
+   "headline": "攜手Xbox，三星電視免主機就能直接玩《GTA 6》",
+   "highlight": "三星電視免主機",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    51
+   ]
+  },
+  {
+   "headline": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently",
+   "highlight": "Chapter 2 Originally Started Very Differently",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    63
    ]
   }
  ],
