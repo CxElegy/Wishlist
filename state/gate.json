@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-10T08:18:05+00:00",
+ "checked": "2026-12-10T08:27:30+00:00",
  "fired": {
   "at": "2026-12-10T07:41:02+00:00",
   "results": {
@@ -124,9 +124,7 @@
     "sig": "6b474dbb35c6"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
@@ -140,7 +138,6 @@
     "lib:大相撲",
     "lib:大谷翔平",
     "lib:羽生善治",
-    "三星手机",
     "哈利波特剧集",
     "漫威电影",
     "猫用品"
@@ -148,22 +145,19 @@
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 422,
+   "prog": 443,
    "prog_day": "2026-12-10",
    "ripe": [
-    "A2O LITE",
     "Astrae Oratio",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "gelato pique",
-    "三星手机",
     "漫威电影"
    ],
-   "sig": "c59b71ddd34e",
+   "sig": "6cc3957176c0",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 139 件（20 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 118 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
