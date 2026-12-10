@@ -1,14 +1,14 @@
 {
- "admin": "45bde0791341",
- "admin-ai": "b72b073f908b",
+ "admin": "86c92fdfa0dc",
+ "admin-ai": "a52853a946ea",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "0400ba6f"
+   "479f1834"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "68b9fd8b"
+   "56c4dc6e"
   ]
  },
  "admin-boards": "9aafde6a5da8",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "b92f7d312820",
+ "admin-emblem": "0d8aa1e24670",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "3243e4c7"
+   "5ed425ac"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "96ca3770d0d5",
+ "admin-now": "5b6ee2a12915",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "22632773"
+   "3030666a"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "f6147cd3"
+   "425f8506"
   ]
  },
- "admin-system": "2595d9124093",
+ "admin-system": "e364c0a5c6cf",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "87642914"
+   "a596661d"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "4a0ec270"
+   "a715047a"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "041bcd00"
   ]
  },
- "index": "2f60dae4d59b",
+ "index": "ff0d497c3d17",
  "index_marks": {
   "front": [
    "トップ",
-   "219d04e5"
+   "5aa1a04f"
   ],
   "picks": [
    "気になるかも？",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "d6f6fd06"
+   "8e467cd1"
   ],
   "w-130724c0": [
    "猫用品",
@@ -196,6 +196,6 @@
    "805feb64"
   ]
  },
- "updated": "12.11 01:55",
+ "updated": "12.11 02:00",
  "wishlist": "ca9d83a88bc0"
 }

@@ -54,7 +54,8 @@
  ],
  "_covered": {
   "漫威电影": 23,
-  "GTA 6": 17
+  "GTA 6": 17,
+  "dota2": 7
  },
  "GTA 6": [
   {
@@ -103,6 +104,31 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 Adds Bex & Bogg, a Two-in-One Hero, and a Brutal Insanity Mode",
+   "highlight": "Bex & Bogg",
+   "blurb": "Bex & Bogg join Dota 2 as its 128th hero, alongside a brutal Insanity mode and new Antique recipes in Midway of Madness.",
+   "weight": "lead",
+   "refs": [
+    1,
+    7,
+    6,
+    2
+   ],
+   "image": "https://cdn.rdy.gg/cdn/bex_and_bog_42385877f9.png"
+  },
+  {
+   "headline": "通关 N5 解锁小丑不朽套装，肉山宝宝信使也换了新造型",
+   "highlight": "通关 N5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    3
    ]
   }
  ]

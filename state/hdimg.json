@@ -617,6 +617,52 @@
    0.529
   ]
  },
+ "http://wx3.sinaimg.cn/middle/006kvRjAly1ijvfgbnbdqj30hy0vdnes.jpg": {
+  "w": 646,
+  "h": 1129,
+  "target": 720,
+  "v": 3,
+  "local": "pics/a482ba23988c3285.webp",
+  "out": [
+   646,
+   1129
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    0,
+    4,
+    16,
+    16,
+    12,
+    10,
+    11,
+    7,
+    5,
+    13,
+    4,
+    1
+   ],
+   [
+    4,
+    7,
+    14,
+    17,
+    8,
+    4,
+    9,
+    11,
+    6,
+    6,
+    12,
+    2
+   ]
+  ],
+  "c": "#281f2a",
+  "k": null,
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/006kvRjAgy1ijuv5evdwfj31te10o7gw.jpg": {
   "w": 2000,
   "h": 1121,
@@ -1535,6 +1581,12 @@
   "target": 720,
   "v": 3,
   "blur": 0.314
+ },
+ "https://cdn.rdy.gg/cdn/bex_and_bog_42385877f9.png": {
+  "w": 2560,
+  "h": 1440,
+  "target": 1280,
+  "v": 3
  },
  "https://cdn.slist.kr/news/thumbnail/202612/787197_1201356_632_v150.jpg": {
   "w": 300,
@@ -6258,6 +6310,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/08/samsung-galaxy-and-google-pixel-phones-highlighting-missing-one-ui-features.png?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-quick-settings.JPG?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7065,57 +7123,6 @@
    0.716,
    0.433
   ]
- },
- "https://www.bing.com/th?id=ONUT.WneS3YEsSGiEQOp53Cy3_Q&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.52,
-  "local": "pics/e50516985694285b.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    3,
-    3,
-    8,
-    5,
-    11,
-    11,
-    20,
-    25,
-    7,
-    2,
-    2
-   ],
-   [
-    1,
-    5,
-    8,
-    13,
-    13,
-    15,
-    8,
-    8,
-    8,
-    7,
-    8,
-    6
-   ]
-  ],
-  "c": "#a59fbd",
-  "k": [
-   0.332,
-   0.265,
-   0.778,
-   0.753
-  ],
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.aBUSMCYELdJGf_gGRGhCxg&pid=News&w=700": {
   "w": 700,
