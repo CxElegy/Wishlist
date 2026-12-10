@@ -19,7 +19,7 @@
   "滑雪": 8,
   "MMORPG 新作": 13,
   "あつ森": 1,
-  "Vaundy": 3,
+  "Vaundy": 1,
   "ILLIT": 21,
   "FROM": 1
  },
@@ -343,7 +343,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    8
+    8,
+    31
    ]
   },
   {
@@ -523,7 +524,6 @@
     39,
     42,
     43,
-    44,
     45
    ],
    "image": "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg"
@@ -748,6 +748,17 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "아스트라에 오라티오 \"지역마다 선호 캐릭터 나뉜다\"",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8,
+    9
    ]
   }
  ],
@@ -1114,15 +1125,6 @@
     14,
     18,
     20
-   ]
-  },
-  {
-   "headline": "「最低だなと思った」“年上”日本人メンバーに頬をつねられ真顔に…ILLITの不仲説、ウォンヒが釈明",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    21
    ]
   }
  ],
