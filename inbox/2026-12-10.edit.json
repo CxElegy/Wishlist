@@ -504,13 +504,12 @@
     12,
     10,
     11,
-    14,
-    18,
     16,
     17,
-    19,
-    20,
-    21
+    21,
+    14,
+    18,
+    20
    ],
    "image": "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700"
   },
@@ -520,7 +519,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    19
    ]
   },
   {
@@ -557,7 +557,7 @@
   },
   {
    "headline": "Dota 2 DreamLeague S30季後賽開打 Yandex連勝14局、NAVI再掃TI冠軍Spirit",
-   "highlight": "Yandex連勝14局",
+   "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
