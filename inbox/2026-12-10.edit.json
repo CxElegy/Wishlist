@@ -8,7 +8,7 @@
     "dota2": 22,
     "绝区零": 9,
     "The Mandalorian": 4,
-    "Astrae Oratio": 3,
+    "Astrae Oratio": 6,
     "チェーンソーマン": 20,
     "猫用品": 7,
     "gelato pique": 4,
@@ -627,7 +627,9 @@
       "weight": "lead",
       "refs": [
         2,
-        1
+        1,
+        4,
+        6
       ],
       "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/07/HOOcGk_a8AAE-x8.jpg?resize=1920%2C1349&ssl=1"
     },
@@ -637,7 +639,8 @@
       "blurb": "",
       "weight": "normal",
       "refs": [
-        3
+        3,
+        5
       ]
     }
   ],
