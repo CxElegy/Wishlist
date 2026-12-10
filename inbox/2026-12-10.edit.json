@@ -2,15 +2,15 @@
  "_covered": {
   "漫威电影": 101,
   "GTA 6": 119,
-  "哈利波特剧集": 29,
+  "哈利波特剧集": 33,
   "三星手机": 57,
-  "周杰伦": 41,
+  "周杰伦": 46,
   "dota2": 29,
-  "绝区零": 9,
+  "绝区零": 12,
   "The Mandalorian": 5,
-  "Astrae Oratio": 6,
+  "Astrae Oratio": 9,
   "チェーンソーマン": 20,
-  "猫用品": 7,
+  "猫用品": 10,
   "gelato pique": 6,
   "A2O LITE": 12,
   "星巴克马克杯": 1,
@@ -19,8 +19,8 @@
   "滑雪": 8,
   "MMORPG 新作": 13,
   "あつ森": 1,
-  "Vaundy": 1,
-  "ILLIT": 18,
+  "Vaundy": 3,
+  "ILLIT": 21,
   "FROM": 1
  },
  "漫威电影": [
@@ -333,7 +333,8 @@
     19,
     20,
     21,
-    27
+    27,
+    33
    ]
   },
   {
@@ -353,7 +354,8 @@
    "refs": [
     23,
     18,
-    10
+    10,
+    31
    ],
    "event": {
     "date": "2026-12-25",
@@ -376,6 +378,15 @@
    "weight": "normal",
    "refs": [
     25
+   ]
+  },
+  {
+   "headline": "Harry Potter: Nick Frost Reveals the Exact Moment Dominic McLaughlin Won Him Over",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30
    ]
   }
  ],
@@ -509,7 +520,11 @@
     25,
     34,
     36,
-    39
+    39,
+    42,
+    43,
+    44,
+    45
    ],
    "image": "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg"
   },
@@ -651,6 +666,24 @@
    "refs": [
     9
    ]
+  },
+  {
+   "headline": "ついに虚狩りのサンブリンガー実装！新属性と三位一体の掟破りの戦い方で敵を圧倒！スタレコラボも実装の『ゼンレスゾーンゼロ(ゼンゼロ)』Ver.3.4",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "《絕區零》快閃活動本週登場！羅斯凱利法街景搬進西門町 限定周邊、免費好禮一次公開",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
   }
  ],
  "The Mandalorian": [
@@ -703,7 +736,18 @@
    "weight": "normal",
    "refs": [
     3,
-    5
+    5,
+    8,
+    9
+   ]
+  },
+  {
+   "headline": "아스트라에 오라티오 \"지역마다 선호 캐릭터 나뉜다\"",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
@@ -792,7 +836,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    8
    ]
   },
   {
@@ -1035,6 +1080,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "モナキ、DAMカラオケのデビュー部門1位「激動を重ねてまた激動」総合1位はVaundy「怪獣の花唄」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ],
  "ILLIT": [
@@ -1058,7 +1112,17 @@
     12,
     13,
     14,
-    18
+    18,
+    20
+   ]
+  },
+  {
+   "headline": "「最低だなと思った」“年上”日本人メンバーに頬をつねられ真顔に…ILLITの不仲説、ウォンヒが釈明",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21
    ]
   }
  ],
