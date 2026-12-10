@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "2649b3ad117e",
+ "edit_sig": "5c6de78369d4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -406,47 +406,37 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-10",
-     "n": 1,
-     "source": "新浪网",
-     "title": "腾讯音乐月活流失6400万，周杰伦难救QQ音乐",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZ3FDb0UwMDAtUVZaaF81Q2dRb29FMVFUOXExRXZwWEVLaVdkUkNZZHpldy1NMlpoNVBVaUVMWVc4c3B0ZWotT0ppbzEzVHRVdHZ1RTNnU1VQd21zOXR2aF9qYWJWd05qWVFvRHR3U2dZNUE?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 2,
-     "source": "新浪网",
-     "title": "2026 最受欢迎台湾歌手榜，周杰伦依旧稳坐第一|Spotify|周杰伦|五月天|蔡依林_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2TDhRclZqWXVOU1FLR0ZBRllpSkh3bXBRc0VYdElsRHc2al9DQUZ0cmlCTWZEV0Q5Q09SQllMb3RUMHp3ZmlPMExZc1NISEdHT09GYmprTkJCaXh6dVJlbFM3bw?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 4,
-     "source": "腾讯新闻",
-     "title": "没有人会喜欢看广告，除非，它是林俊杰、周杰伦、杨千嬅等人的歌",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ndmJkX25YVm1TcFg2ZzF4RDdzak9pNkJjb0dYLUVhckQtVDVhdlRpOEhraGUyWFk4US1LWjZCM0wzaTdFZXotZ3NSaTlqYS1jb3c0V1RR?oc=5"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 5,
-     "source": "腾讯新闻",
-     "title": "周杰伦 时隔十年重返广州开唱，首场献唱粤语歌，全场大合唱气氛超好",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtY3dlSzNYTmlIejZmOEJMNjhNdHV1d1daWm5Qb2g5T0pDZFdpSTJicmNOOHhCWUJzZ2xZMWRBNVotRWJKUzdqZndVT0ozTHdfdnNnWXhB?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "周杰伦2026-2027世界巡回演唱会新增一站，时间表更新。",
      "date": "2026-12-10",
-     "headline": "新增一站！周杰伦2026-2027世界巡回演唱会时间表！ #周杰伦日常##周杰伦[超话]# ​",
-     "highlight": "",
+     "headline": "新增一站！周杰伦2026-2027世界巡回演唱会时间表！",
+     "highlight": "新增一站",
      "image": "http://wx4.sinaimg.cn/middle/6e48db9egy1ijvoxw7m7sj21b62e0npd.jpg",
      "image_via": "正文图（本站保存）",
      "url": "https://www.sina.cn/news/detail/5374561287668003.html",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "2026 最受欢迎台湾歌手榜，周杰伦依旧稳坐第一",
+     "highlight": "稳坐第一",
+     "image": "http://wx3.sinaimg.cn/middle/001n9vYZly1ijvuj740w6j619i1kwb2a02.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5374611212470056.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-05",
+     "headline": "周杰伦 时隔十年重返广州开唱，首场献唱粤语歌，全场大合唱气氛超好",
+     "highlight": "时隔十年重返广州",
+     "image": "https://inews.gtimg.com/om_ls/Ok6ct27uG3PBsgdVu3Cjdjf_yy806aX2ScrVYIAtEOzXEAA/0",
+     "image_via": "og:image",
+     "url": "https://news.qq.com/rain/a/20261205V0B6A000",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
