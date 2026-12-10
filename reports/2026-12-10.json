@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "330b80523871",
+ "edit_sig": "1e12e237bb34",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -143,22 +143,6 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 2,
-     "source": "GameMeca",
-     "title": "VFive Games、新作『Droiyan M』ティザー公開",
-     "url": "https://www.gamemeca.com/ja/view.php?gid=1785252"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 3,
-     "source": "Appliv Games",
-     "title": "スマホMMORPGのおすすめ無料アプリ25選【2026年9月】 -",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xVTZlN0FFNG1yaEs0b09SQnAzM25mdHNldUQ3bEVLQ3VLWXllYnhsRGU3N3ptY1FVMTNkT09HM3dqQVdDVURXSEhmSms0VmRtZmd3?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -170,6 +154,16 @@
      "image_via": "AI 挑选",
      "url": "https://massivelyop.com/2026/12/09/end-of-year-eleven-the-healthiest-mmorpgs-on-the-market-right-now/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-09",
+     "headline": "VFive Games、新作『Droiyan M』ティザー公開",
+     "highlight": "",
+     "image": "https://cdn.gamemeca.com/gmdata/0001/785/252/gm122262_thumb_M_.webp",
+     "image_via": "og:image",
+     "url": "https://www.gamemeca.com/ja/view.php?gid=1785252",
+     "weight": "normal"
     }
    ],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
