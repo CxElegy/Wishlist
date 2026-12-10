@@ -12,7 +12,10 @@
     8,
     10,
     41,
-    39
+    39,
+    51,
+    46,
+    55
    ],
    "image": "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700"
   },
@@ -59,19 +62,20 @@
   }
  ],
  "_covered": {
-  "漫威电影": 43,
-  "GTA 6": 32,
+  "漫威电影": 61,
+  "GTA 6": 46,
   "dota2": 14,
-  "三星手机": 13,
+  "三星手机": 22,
   "周杰伦": 5,
   "チェーンソーマン": 8,
   "滑雪": 3,
   "Astrae Oratio": 1,
   "A2O LITE": 2,
   "あつ森": 1,
-  "绝区零": 4,
+  "绝区零": 9,
   "哈利波特剧集": 7,
-  "ILLIT": 2
+  "ILLIT": 2,
+  "MMORPG 新作": 4
  },
  "GTA 6": [
   {
@@ -115,7 +119,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    16
+    16,
+    42
    ]
   },
   {
@@ -208,7 +213,11 @@
    "refs": [
     10,
     11,
-    9
+    9,
+    15,
+    16,
+    17,
+    19
    ]
   },
   {
@@ -345,6 +354,24 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "젠레스 존 제로×GiGO 캠페인 제3탄",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "《絕區零》撤資謠言背後的網軍產業鏈曝光！論壇導流、AI 生成誤導標題，3 名涉案人士遭警方查獲",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -404,6 +431,35 @@
     "date": "2026-12-28",
     "label": "放送"
    }
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "ウインライト、3D MMORPG『エレメンタルナイツオンラインR』のSteam版をリリース",
+   "highlight": "Steam版をリリース",
+   "blurb": "3D MMORPG『エレメンタルナイツオンラインR』のSteam版がリリースされた。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "플레이웍스, 원작 감성 계승한 '다크에덴R' 정식 출시",
+   "highlight": "정식 출시",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "세시소프트, 정통 무협 MMORPG '천상비M2' 정식 출시",
+   "highlight": "정식 출시",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ]
 }

@@ -976,6 +976,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
+  "w": 1280,
+  "h": 669,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/347696831/rectangle_large_type_2_2a200122c78a2843a3126eb2c2f6c1a3.png?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 670,
@@ -1450,6 +1456,12 @@
   "v": 3,
   "blur": 0.411
  },
+ "https://cdn.ipnn.co.kr/news/photo/202612/418603_81213_34.jpg": {
+  "w": 960,
+  "h": 540,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
   "w": 600,
   "h": 422,
@@ -1758,6 +1770,12 @@
    0.903,
    0.54
   ]
+ },
+ "https://cdn.sounova.com/upload/CW_ofN97pQ1qitpXgSWFL.webp": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
  },
  "https://cdn.techm.kr/news/thumbnail/202612/158061_227193_3022_v150.jpg": {
   "w": 300,
@@ -2112,6 +2130,12 @@
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
+  "w": 4582,
+  "h": 3124,
   "target": 720,
   "v": 3
  },
@@ -2614,6 +2638,13 @@
   "target": 720,
   "v": 3
  },
+ "https://i3.gamebiz.jp/media/13c3df17-be3f-43cd-9e42-580c601b7140.jpg": {
+  "w": 800,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.356
+ },
  "https://i3.ytimg.com/vi/fGxGla6G60M/hqdefault.jpg": {
   "w": 480,
   "h": 360,
@@ -3070,6 +3101,12 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9Sba.img": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja0V3.img": {
@@ -4650,52 +4687,6 @@
   ],
   "p": null
  },
- "https://news.walkerplus.com/article/50773/274537_615.jpg": {
-  "w": 615,
-  "h": 410,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.438,
-  "local": "pics/eed49deb722fe7c9.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    6,
-    13,
-    11,
-    8,
-    11,
-    16,
-    11,
-    9,
-    5,
-    4,
-    3
-   ],
-   [
-    3,
-    9,
-    10,
-    9,
-    9,
-    9,
-    11,
-    11,
-    11,
-    11,
-    5,
-    4
-   ]
-  ],
-  "c": "#966b4f",
-  "k": null,
-  "p": null
- },
  "https://news.walkerplus.com/article/56484/311454_615.jpg": {
   "w": 615,
   "h": 403,
@@ -4753,12 +4744,6 @@
    0.576
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/63163/351953_615.jpg": {
-  "w": 615,
-  "h": 854,
-  "target": 1280,
-  "v": 3
  },
  "https://news.walkerplus.com/article/68792/385520_615.jpg": {
   "w": 615,
@@ -6531,12 +6516,6 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
