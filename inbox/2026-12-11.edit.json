@@ -76,7 +76,8 @@
   "哈利波特剧集": 11,
   "ILLIT": 2,
   "MMORPG 新作": 4,
-  "gelato pique": 4
+  "gelato pique": 4,
+  "ぐでたま": 3
  },
  "GTA 6": [
   {
@@ -531,6 +532,35 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "店頭が“ぐでたま”だらけ！ローソン春の新商品続々登場",
+   "highlight": "ローソン春の新商品",
+   "blurb": "ローソンの店頭に、ぐでたまの春の新商品が続々と並ぶ。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "“ぐでたま”を丸かじり！コラボメニュー満載の期間限定カフェがオープン",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "“ぐでたま哲学キャンディ”第二弾が登場！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
