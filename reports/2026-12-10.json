@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "26b2c27a4c79",
+ "edit_sig": "40ab89fc1d34",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -936,49 +936,28 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 10,
-     "source": "Forbes",
-     "title": "New ‘Dota 2’ Hero Bex & Bogg Makes Enemies Attack Their Own Team",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2hGemxQa1F3SGtzaVJOazdvemk5a1NXQkFkSkMwSVFycWdUNGNYcnR1VGZXOG9hOEc1WmlKWDJVZjZ5LVR0VUkzenlOT0VKSmdwcjlPWm5QOUl6TUZ3WFplMkN0V0s3Qkd3Z083ZlVta0wtSWl1M0VvaWttSWEyMlBSX2NndFRCSFRYci1wU2ctWU9tM2dBNUtoaWQ5Q3hWbjJVSkZVejB4M1ZWMHMzTzNOWQ?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 11,
-     "source": "escorenews.com",
-     "title": "Bex and Bogg duo added to Dota 2 as a new hero with unique Madness mechanic",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXAwQ2lwdzFNOFBBclN3ZzRTcWl3WlNpdC12SXRWVmdnTktUNlM3MFpweHlXOUl6UWhoOTBkMU5jM3dqLWxaZ2psV0pFeXk1bE9DRExGRUs5MTJOVjktSjBVdVJMN2VCY3hXakMzU19YekZkRjVLa1BZRUpRc3ZLU2ZPMlI1M2haRnZrWjFuYUVnX3hzX3dEZno2UC1VVkxUcWg4ektUQWRKX2J4a3J6QXFOUHZKMmE4WmNV?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 12,
-     "source": "GosuGamers",
-     "title": "Dota 2 reveals Bex & Bogg as newest hero",
-     "url": "https://www.gosugamers.net/dota2/news/79585-dota-2-reveals-bex-bogg-as-newest-hero"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 13,
-     "source": "腾讯视频",
-     "title": "DOTA2〔全场最佳〕重庆major第五日，秘密VP两大魔王之间的较量，让人赏心",
-     "url": "https://v.qq.com/x/page/l08322k6k2g.html"
-    }
-   ],
    "section": "游戏",
    "stories": [
+    {
+     "blurb": "Bex and her best friend Bogg Shuggoth the World Devourer arrive as the newest hero, with a Madness mechanic that makes enemies attack their own team.",
+     "date": "2026-12-09",
+     "headline": "Dota 2 reveals Bex & Bogg as newest hero",
+     "highlight": "Bex & Bogg",
+     "image": "https://static.gosugamers.net/4d/ac/b1/387a9441931651af784aca76ca0dd440338ab58c5852fdb1b785232280.webp",
+     "image_via": "og:image",
+     "url": "https://www.gosugamers.net/dota2/news/79585-dota-2-reveals-bex-bogg-as-newest-hero",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-12-09",
      "headline": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
      "highlight": "nine hidden heroes",
-     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796325005",
-     "image_via": "作品封面",
+     "image": null,
      "source": "escorenews.com",
      "source_icon": "https://www.google.com/s2/favicons?domain=escorenews.com&sz=128",
      "url": "https://escorenews.com/en/dota-2/article/83307-who-are-nine-hidden-heroes-in-midway-of-madness-when-new-heroes-unlock-in-dota-2-pve-mode",
-     "weight": "lead"
+     "weight": "normal"
     },
     {
      "blurb": "",

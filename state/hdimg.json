@@ -1867,12 +1867,6 @@
   "target": 720,
   "v": 3
  },
- "https://cimg.kgl-systems.io/camion/files/96066/ogp_qurN.jpg?x=1280": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://cimg.kgl-systems.io/camion/files/96321/thumbnail_wFyf.jpg?x=1280": {
   "w": 1280,
   "h": 720,
@@ -6428,6 +6422,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.gosugamers.net/4d/ac/b1/387a9441931651af784aca76ca0dd440338ab58c5852fdb1b785232280.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://static.gosugamers.net/74/c7/1a/8ec0875717e22e35b2ff7d24b4626a65938e74100c7eac6ece8d0456e0.webp": {
   "w": 1200,
   "h": 675,
@@ -7847,6 +7847,57 @@
   "h": 366,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.hBhRSUoQf3pBbAOWsvJ3rw&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.426,
+  "local": "pics/224b06025508221a.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    2,
+    10,
+    7,
+    6,
+    1,
+    16,
+    15,
+    18,
+    16,
+    8,
+    1
+   ],
+   [
+    2,
+    6,
+    5,
+    7,
+    8,
+    5,
+    15,
+    15,
+    8,
+    18,
+    7,
+    5
+   ]
+  ],
+  "c": "#6f706e",
+  "k": [
+   0.505,
+   0.066,
+   0.879,
+   0.864
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,

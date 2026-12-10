@@ -5,7 +5,7 @@
   "哈利波特剧集": 21,
   "三星手机": 30,
   "周杰伦": 21,
-  "dota2": 9,
+  "dota2": 13,
   "绝区零": 5,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
@@ -426,10 +426,21 @@
  ],
  "dota2": [
   {
+   "headline": "Dota 2 reveals Bex & Bogg as newest hero",
+   "highlight": "Bex & Bogg",
+   "blurb": "Bex and her best friend Bogg Shuggoth the World Devourer arrive as the newest hero, with a Madness mechanic that makes enemies attack their own team.",
+   "weight": "lead",
+   "refs": [
+    12,
+    10,
+    11
+   ]
+  },
+  {
    "headline": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
    "highlight": "nine hidden heroes",
    "blurb": "",
-   "weight": "lead",
+   "weight": "normal",
    "refs": [
     5
    ]
