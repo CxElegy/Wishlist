@@ -11,7 +11,7 @@
     "Astrae Oratio": 6,
     "チェーンソーマン": 20,
     "猫用品": 7,
-    "gelato pique": 4,
+    "gelato pique": 6,
     "A2O LITE": 12,
     "星巴克马克杯": 1,
     "BLEACH Mirrors High": 1,
@@ -750,7 +750,8 @@
       "weight": "lead",
       "refs": [
         1,
-        2
+        2,
+        5
       ],
       "event": {
         "date": "2026-12-11",
@@ -764,7 +765,8 @@
       "blurb": "",
       "weight": "normal",
       "refs": [
-        3
+        3,
+        6
       ]
     }
   ],
