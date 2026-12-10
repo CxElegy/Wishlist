@@ -2,21 +2,21 @@
  "_covered": {
   "漫威电影": 78,
   "GTA 6": 79,
-  "哈利波特剧集": 25,
-  "三星手机": 30,
+  "哈利波特剧集": 29,
+  "三星手机": 37,
   "周杰伦": 32,
-  "dota2": 13,
+  "dota2": 22,
   "绝区零": 9,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
   "チェーンソーマン": 20,
-  "猫用品": 3,
+  "猫用品": 7,
   "gelato pique": 4,
   "A2O LITE": 5,
   "星巴克马克杯": 1,
   "BLEACH Mirrors High": 1,
   "ぐでたま": 6,
-  "滑雪": 4,
+  "滑雪": 8,
   "MMORPG 新作": 1,
   "あつ森": 1,
   "Vaundy": 1,
@@ -286,7 +286,8 @@
     7,
     19,
     20,
-    21
+    21,
+    27
    ]
   },
   {
@@ -377,7 +378,8 @@
    "weight": "normal",
    "refs": [
     5,
-    22
+    22,
+    35
    ]
   },
   {
@@ -392,7 +394,9 @@
     25,
     26,
     28,
-    29
+    29,
+    31,
+    32
    ]
   },
   {
@@ -414,7 +418,8 @@
    "weight": "normal",
    "refs": [
     20,
-    27
+    27,
+    33
    ]
   }
  ],
@@ -497,7 +502,14 @@
    "refs": [
     12,
     10,
-    11
+    11,
+    14,
+    18,
+    16,
+    17,
+    19,
+    20,
+    21
    ],
    "image": "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700"
   },
@@ -541,6 +553,15 @@
     "date": "2026-12-11",
     "label": "試合"
    }
+  },
+  {
+   "headline": "Dota 2 DreamLeague S30季後賽開打 Yandex連勝14局、NAVI再掃TI冠軍Spirit",
+   "highlight": "Yandex連勝14局",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
   }
  ],
  "绝区零": [
@@ -674,6 +695,24 @@
     2
    ],
    "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1598421_1-1-1024x1024.jpg"
+  },
+  {
+   "headline": "いなば猫用フード、農水省の検査で「かび毒」が上限値の2倍超を検出",
+   "highlight": "上限値の2倍超",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "上百隻貓咪試吃研發！肉球世界「雲朵泥幼貓杯」獨家技術開啟幼貓營養新篇章",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "gelato pique": [
@@ -814,6 +853,25 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "苗場スキー場で安全祈願祭とゴンドラの救助訓練 18日のオープン控え",
+   "highlight": "18日のオープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    5
+   ]
+  },
+  {
+   "headline": "全国56スキー場が脱炭素・サステナブル化を推進するアライアンスに加盟",
+   "highlight": "56スキー場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
