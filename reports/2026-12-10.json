@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "67700e03a733",
+ "edit_sig": "a64e2663fa02",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -747,15 +747,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 5,
-     "source": "ANI News",
-     "title": "'The Mandalorian and Grogu' to arrive on OTT platform, to stream from September 2",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQamNKUFcyU2duYUZaNFRuTm5WZFFFMk9QLTR0Y2lBSEtXT2ZiT3VUcnBGb0daQkhTemJnQXZVaFNMellMV3RVVjAwX3UwdV9XTVBDTEtndGpkWDNPa3VkZUxXcldkZEVsXzk2RHc2eUhyYUhPNlIxdjlWcl9lUVAzRmloa3VqUFcwU2M5M0tmMWlZWlNZZ2ZCLXpoNkRWZUY5eGFTZGNBQTV4VzVWM1lEcGNLRWQxRFVtbDhTT2hDaE9wcDNGMnpDS1d4MlFiLWJhSk1jcmJFVmF6R1MyUFFGUWYyRlVBZw?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -777,6 +768,17 @@
      "source": "Jedi News",
      "source_icon": "https://www.jedinews.com/wp-content/uploads/2020/02/cropped-New_JediNews_Watermark_250-192x192.png",
      "url": "https://www.jedinews.com/film-music-tv/articles/luke-skywalker-saves-mando-and-grogu-lego-star-wars-the-mandalorian-star-wars-kids/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-09",
+     "headline": "'The Mandalorian and Grogu' to arrive on OTT platform, to stream from September 2",
+     "highlight": "",
+     "image": null,
+     "source": "ANI News",
+     "source_icon": null,
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQamNKUFcyU2duYUZaNFRuTm5WZFFFMk9QLTR0Y2lBSEtXT2ZiT3VUcnBGb0daQkhTemJnQXZVaFNMellMV3RVVjAwX3UwdV9XTVBDTEtndGpkWDNPa3VkZUxXcldkZEVsXzk2RHc2eUhyYUhPNlIxdjlWcl9lUVAzRmloa3VqUFcwU2M5M0tmMWlZWlNZZ2ZCLXpoNkRWZUY5eGFTZGNBQTV4VzVWM1lEcGNLRWQxRFVtbDhTT2hDaE9wcDNGMnpDS1d4MlFiLWJhSk1jcmJFVmF6R1MyUFFGUWYyRlVBZw?oc=5",
      "weight": "normal"
     }
    ],
