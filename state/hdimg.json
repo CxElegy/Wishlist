@@ -18,21 +18,9 @@
   "v": 3,
   "blur": 0.411
  },
- "http://n.sinaimg.cn/sinakd20261205ac/533/w480h853/20261205/cc84-acd64886fa0cf2dcfd20987b0dfb4e03.jpg": {
-  "w": 480,
-  "h": 853,
-  "target": 1280,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261206s/700/w540h960/20261206/70c5-d4cc0b8aa4383005cf770f27f6cd81a0.jpg": {
   "w": 540,
   "h": 960,
-  "target": 720,
-  "v": 3
- },
- "http://n.sinaimg.cn/sinakd20261208s/460/w540h720/20261208/3c85-73c8331383ec9805c7f1fce548dfdc3c.jpg": {
-  "w": 540,
-  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -45,12 +33,6 @@
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b06f8bbb03153173bdd588c/1796484741271/https-%3Ageektyrant.com%3Anews%3Amarvel-unleashes-an-insane-final-avengers-doomsday-trailer-and-it-looks-freakin-awesome.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "http://tu.duoduocdn.com/uploads/day_220926/m_63314fc54ec6e.jpg": {
-  "w": 480,
-  "h": 480,
   "target": 720,
   "v": 3
  },
@@ -1099,6 +1081,12 @@
   "k": null,
   "p": null
  },
+ "https://attach.setn.com/newsimages/2019/08/22/2088229-PH.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 720,
+  "v": 3
+ },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -1259,6 +1247,13 @@
    0.612,
    0.529
   ]
+ },
+ "https://cdn.app-liv.jp/v1/400x0/filters:no_upscale()/r/cms/assets/images/2026/11/2d52dcfb-4c94-44cc-99d4-889e13a4b669.png": {
+  "w": 400,
+  "h": 211,
+  "target": 720,
+  "v": 3,
+  "blur": 0.405
  },
  "https://cdn.artkoreatv.com/news/thumbnail/202612/105970_340516_4217_v150.jpg": {
   "w": 300,
@@ -1455,6 +1450,18 @@
  "https://cdn.gamemeca.com/gmdata/0001/785/010/gm321807_thumb__AGF_.webp": {
   "w": 1200,
   "h": 670,
+  "target": 720,
+  "v": 3
+ },
+ "https://cdn.gamemeca.com/gmdata/0001/785/252/gm122262_thumb_M_.webp": {
+  "w": 1200,
+  "h": 670,
+  "target": 720,
+  "v": 3
+ },
+ "https://cdn.gameple.co.kr/news/photo/202612/217219_251950_2029.jpg": {
+  "w": 800,
+  "h": 562,
   "target": 720,
   "v": 3
  },
@@ -1846,6 +1853,12 @@
  "https://cdn.totallythebomb.com/wp-content/uploads/2026/12/doomsday-featured-1200x630.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.upmedia.mg/upfile/img/2026/1207/202612071902161261.webp": {
+  "w": 1200,
+  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -2573,6 +2586,12 @@
   "target": 720,
   "v": 3
  },
+ "https://i3.ytimg.com/vi/fGxGla6G60M/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -2823,6 +2842,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://images.thedirect.com/media/article_full/1000014980.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://images.thedirect.com/media/article_full/20261203_064620.jpg": {
@@ -3085,6 +3110,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcUtp.img": {
+  "w": 2234,
+  "h": 3000,
+  "target": 720,
+  "v": 3
+ },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
   "h": 405,
@@ -3237,6 +3268,52 @@
    0.629
   ]
  },
+ "https://img.gamewith.jp/article/thumbnail/gamearticle/7776/rectangle/67056.png?t=1796887619": {
+  "w": 600,
+  "h": 315,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.647,
+  "local": "pics/69d3d89c1cfb530a.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    8,
+    13,
+    14,
+    5,
+    7,
+    10,
+    5,
+    12,
+    8,
+    6,
+    6
+   ],
+   [
+    5,
+    6,
+    7,
+    12,
+    15,
+    17,
+    12,
+    9,
+    5,
+    4,
+    4,
+    4
+   ]
+  ],
+  "c": "#c58aba",
+  "k": null,
+  "p": null
+ },
  "https://img.huffingtonpost.com/asset/6b18cd7d1600003d4fba2a1a.png?ops=1200_630": {
   "w": 1200,
   "h": 630,
@@ -3350,12 +3427,6 @@
   "w": 1200,
   "h": 735,
   "target": 1280,
-  "v": 3
- },
- "https://img.sportsbull.jp/raw/2026120820390378d0ec.jpg": {
-  "w": 960,
-  "h": 692,
-  "target": 720,
   "v": 3
  },
  "https://img.tenasia.co.kr/photo/202612/BF.46672719.1.jpg": {
@@ -3607,12 +3678,6 @@
   "w": 900,
   "h": 1200,
   "target": 720,
-  "v": 3
- },
- "https://inews.gtimg.com/news_ls/OFwrRDAM5uReRiTbEUFY_inTvLXzcevTsTDmJ6jP0XYxcAA/0": {
-  "w": 1920,
-  "h": 1080,
-  "target": 1280,
   "v": 3
  },
  "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
@@ -4036,6 +4101,12 @@
   "w": 1024,
   "h": 1024,
   "target": 1280,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1617440_1.jpg": {
+  "w": 1000,
+  "h": 667,
+  "target": 720,
   "v": 3
  },
  "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/6ad8624ee2267f6a6429548b92500fe5-1024x598.png": {
@@ -5534,51 +5605,6 @@
   ],
   "p": null
  },
- "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00100894-nekomag-000-1-view.jpg?exp=10800": {
-  "w": 560,
-  "h": 560,
-  "target": 720,
-  "v": 3,
-  "local": "pics/c1403c3fdb3583c4.webp",
-  "out": [
-   560,
-   560
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    5,
-    34,
-    23,
-    5,
-    5,
-    6,
-    4,
-    2,
-    2,
-    5,
-    4,
-    5
-   ],
-   [
-    6,
-    7,
-    14,
-    39,
-    16,
-    5,
-    2,
-    1,
-    2,
-    3,
-    3,
-    3
-   ]
-  ],
-  "c": "#ab9179",
-  "k": null,
-  "p": null
- },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02784593/title-1796865497927.jpeg?exp=10800": {
   "w": 1920,
   "h": 1080,
@@ -6041,6 +6067,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://q6.itc.cn/images01/20261209/97e28aaf537447b087d09cc092ae7681.png": {
+  "w": 1120,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://q8.itc.cn/q_70/images01/20261204/b2893199cf3f47ccba398b2c0d583665.jpeg": {
   "w": 1080,
   "h": 1440,
@@ -6258,12 +6290,6 @@
   "w": 1556,
   "h": 1011,
   "target": 1280,
-  "v": 3
- },
- "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/946731966_18111586547576616_800611399370726648_n.jpg?stp=c604.0.1815.1814a_dst-jpg_e35_s640x640_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qMjxUj7paSEQ7kNvwHFt-2X&_nc_oc=AdoW2qj1qFX4SM5uxm8NBKdGv0JdCF2jQAMGNhkxZwVSD3pqMDuTwWEo-t9cYeweeFU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=Aq_JAuiI4elWAXqonXo5_g&_nc_ss=7b70f&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXax9Z97Plls0Q4zzV3SItclIAd-K-WVqtP_yr23ZOYOA&oe=6B1DE2EE": {
-  "w": 640,
-  "h": 640,
-  "target": 720,
   "v": 3
  },
  "https://selectabisso.com/wp-content/uploads/2026/12/B501FEE9-78C6-4FE1-92CF-E09B0E818D89-450x600.jpg": {
@@ -7330,12 +7356,6 @@
   "v": 3,
   "blur": 0.401
  },
- "https://www.bing.com/th?id=ONUT.5V0Ut-ceqlWHG3QsEzEE3Q&pid=News&w=636": {
-  "w": 636,
-  "h": 357,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7467,9 +7487,9 @@
    0.6
   ]
  },
- "https://www.bing.com/th?id=ONUT.IZBNicMcvlsIZfQzT4YS9g&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.IRxAgk6_3KVtd0cUALTIdg&pid=News&w=700": {
   "w": 700,
-  "h": 393,
+  "h": 387,
   "target": 720,
   "v": 3
  },
@@ -7809,6 +7829,12 @@
    0.492
   ]
  },
+ "https://www.bing.com/th?id=ONUT.eRMkmQsOjXW4PaZIMy78qw&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.fEbW3UPB9oAfmOYpbHVYIQ&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7882,12 +7908,6 @@
  "https://www.bing.com/th?id=ONUT.jPyygpDbUQh0PYrVtQm1Kw&pid=News&w=700": {
   "w": 700,
   "h": 525,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.kJ6P_M7MIp9vGMGj8Azrrw&pid=News&w=600": {
-  "w": 600,
-  "h": 338,
   "target": 720,
   "v": 3
  },
@@ -8421,6 +8441,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.hotspawn.com/wp-content/uploads/2026/12/bex-and-bogg-dota-2.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://www.hotspawn.com/wp-content/uploads/2026/12/dota-2-cosmic-chaos-event.jpg": {
   "w": 1200,
   "h": 675,
@@ -8705,6 +8731,12 @@
  "https://www.visitsado.com/media/images/common/ogp_jp.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.wowkorea.jp/img/news/107/537049/453531_1280W.webp": {
+  "w": 1280,
+  "h": 960,
   "target": 720,
   "v": 3
  },
