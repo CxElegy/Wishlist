@@ -1,972 +1,930 @@
 {
-  "_covered": {
-    "漫威电影": 78,
-    "GTA 6": 92,
-    "哈利波特剧集": 29,
-    "三星手机": 37,
-    "周杰伦": 41,
-    "dota2": 22,
-    "绝区零": 9,
-    "The Mandalorian": 4,
-    "Astrae Oratio": 3,
-    "チェーンソーマン": 20,
-    "猫用品": 7,
-    "gelato pique": 4,
-    "A2O LITE": 12,
-    "星巴克马克杯": 1,
-    "BLEACH Mirrors High": 1,
-    "ぐでたま": 6,
-    "滑雪": 8,
-    "MMORPG 新作": 1,
-    "あつ森": 1,
-    "Vaundy": 1,
-    "ILLIT": 18,
-    "FROM": 1
+ "_covered": {
+  "漫威电影": 78,
+  "GTA 6": 92,
+  "哈利波特剧集": 29,
+  "三星手机": 37,
+  "周杰伦": 41,
+  "dota2": 22,
+  "绝区零": 9,
+  "The Mandalorian": 4,
+  "Astrae Oratio": 3,
+  "チェーンソーマン": 20,
+  "猫用品": 7,
+  "gelato pique": 4,
+  "A2O LITE": 5,
+  "星巴克马克杯": 1,
+  "BLEACH Mirrors High": 1,
+  "ぐでたま": 6,
+  "滑雪": 8,
+  "MMORPG 新作": 1,
+  "あつ森": 1,
+  "Vaundy": 1,
+  "ILLIT": 11,
+  "FROM": 1
+ },
+ "漫威电影": [
+  {
+   "headline": "Avengers: Doomsday directors urge fans to 'keep the secrets'",
+   "highlight": "keep the secrets",
+   "blurb": "The Russo brothers wrote a letter asking moviegoers not to spoil Avengers: Doomsday, which opens Dec. 18.",
+   "weight": "lead",
+   "refs": [
+    12,
+    22,
+    24,
+    15,
+    8,
+    40,
+    33,
+    34,
+    51,
+    59,
+    60,
+    74,
+    23
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wlDQXV2k0AG8nBgdTeUmqA&pid=News&w=700"
   },
-  "漫威电影": [
-    {
-      "headline": "Avengers: Doomsday directors urge fans to 'keep the secrets'",
-      "highlight": "keep the secrets",
-      "blurb": "The Russo brothers wrote a letter asking moviegoers not to spoil Avengers: Doomsday, which opens Dec. 18.",
-      "weight": "lead",
-      "refs": [
-        12,
-        22,
-        24,
-        15,
-        8,
-        40,
-        33,
-        34,
-        51,
-        59,
-        60,
-        74,
-        23
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.wlDQXV2k0AG8nBgdTeUmqA&pid=News&w=700"
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ breaks South Korean pre-sale record ahead of world first premiere",
-      "highlight": "South Korean pre-sale record",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        16,
-        6
-      ]
-    },
-    {
-      "headline": "Two Marvel stars tease Wolverine and Spider-Man will appear in Avengers: Doomsday",
-      "highlight": "Wolverine and Spider-Man",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        20
-      ]
-    },
-    {
-      "headline": "Kevin Feige says Marvel didn’t use AI to make Avengers: Doomsday",
-      "highlight": "didn’t use AI",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        17
-      ]
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ star Simu Liu hints at cast tensions after shocking red carpet ‘snub’ from Robert Downey Jr.",
-      "highlight": "red carpet ‘snub’",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        11,
-        3,
-        26,
-        21,
-        28,
-        63,
-        69,
-        71,
-        70
-      ]
-    },
-    {
-      "headline": "The MCU’s Year-Long Hiatus Between Doomsday and Secret Wars, Explained",
-      "highlight": "Year-Long Hiatus",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        30,
-        46
-      ]
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ Hype Jumps Another Level With Opening Around the Corner",
-      "highlight": "Hype Jumps",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        45,
-        77
-      ]
-    },
-    {
-      "headline": "Fans (And Me) Can’t Get Enough Of Robert Downey Jr. Schooling Gwyneth Paltrow On The MCU",
-      "highlight": "Schooling Gwyneth Paltrow",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        27,
-        39,
-        37
-      ]
-    },
-    {
-      "headline": "Joe Russo Talks About the Details Behind Dedicating AVENGERS: DOOMSDAY to the Late, Great Patrick Stewart",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        52
-      ]
-    },
-    {
-      "headline": "Kai Cenat Streaming 15-Movie ROAD TO DOOMSDAY Marathon",
-      "highlight": "ROAD TO DOOMSDAY Marathon",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        67,
-        68
-      ]
-    },
-    {
-      "headline": "Elizabeth Olsen Reportedly Has a Bigger Avengers: Secret Wars Role Than Anyone Expected",
-      "highlight": "Bigger Avengers: Secret Wars Role",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        66,
-        55
-      ]
-    },
-    {
-      "headline": "日本『アベンジャーズ：ドゥームズデイ』ZOZOTOWN限定コラボ26款登場！ドゥーム博士Tシャツ予約開始",
-      "highlight": "ZOZOTOWN限定",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        72
-      ]
-    }
-  ],
-  "GTA 6": [
-    {
-      "headline": "《GTA6》PC版要來了？Rockstar在Steam後台突現逾30多筆神祕測試項目",
-      "highlight": "PC版要來了",
-      "blurb": "Rockstar在Steam後台突然出現30多筆神祕測試項目，外界推測與《GTA6》PC版有關。",
-      "weight": "lead",
-      "refs": [
-        5,
-        73
-      ],
-      "image": "https://img.4gamers.com.tw/news-image/144acd2c-aa39-4021-90ba-545e77dc128c.jpg"
-    },
-    {
-      "headline": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
-      "highlight": "Update 930.087.001",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1,
-        11,
-        60
-      ]
-    },
-    {
-      "headline": "Iraq bans Grand Theft Auto 6 over 'harmful' content",
-      "highlight": "Iraq bans",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        19
-      ]
-    },
-    {
-      "headline": "Adam Silver Addresses Grand Theft Auto VI Impact on NBA as New Video Game Sets Records",
-      "highlight": "Sets Records",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        12,
-        31,
-        41,
-        68,
-        71,
-        80,
-        82
-      ]
-    },
-    {
-      "headline": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
-      "highlight": "Summer 2027 Or Later",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        32,
-        72,
-        90
-      ]
-    },
-    {
-      "headline": "TGA 2026遊戲大獎登場！GTA 6角逐8獎 直播時間、投票方式一次看",
-      "highlight": "角逐8獎",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        54,
-        66,
-        67,
-        83
-      ]
-    },
-    {
-      "headline": "攜手Xbox，三星電視免主機就能直接玩《GTA 6》",
-      "highlight": "三星電視免主機",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        51,
-        65,
-        69,
-        87,
-        88
-      ]
-    },
-    {
-      "headline": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently",
-      "highlight": "Chapter 2 Originally Started Very Differently",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        63
-      ]
-    },
-    {
-      "headline": "AI 盜版移植《俠盜獵車手 VI》流竄 母公司緊急向 GitHub 發函下架",
-      "highlight": "緊急向 GitHub 發函下架",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        70
-      ]
-    }
-  ],
-  "哈利波特剧集": [
-    {
-      "headline": "《哈利波特》新剧官宣引进中国大陆！独家版权被拿下",
-      "highlight": "引进中国大陆",
-      "blurb": "腾讯视频宣布拿下HBO原创剧集《哈利·波特与魔法石》在中国大陆地区的独家播出版权。",
-      "weight": "lead",
-      "refs": [
-        14
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330"
-    },
-    {
-      "headline": "HBO Confirms Harry Potter Yearly Release Plan Is Officially in Trouble",
-      "highlight": "Yearly Release Plan",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        13
-      ]
-    },
-    {
-      "headline": "Lionel Messi Stars in HBO Harry Potter Advert",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        7,
-        19,
-        20,
-        21,
-        27
-      ]
-    },
-    {
-      "headline": "HBO's Harry Potter Unveils First-Ever Look at the Quidditch Pitch With Massive Star",
-      "highlight": "Quidditch Pitch",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        8
-      ]
-    },
-    {
-      "headline": "HBO版『ハリー・ポッター』公式予告編公開！ピーブズやフラッフィー、クィディッチの新映像が解禁",
-      "highlight": "公式予告編公開",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        23,
-        18,
-        10
-      ],
-      "event": {
-        "date": "2026-12-25",
-        "label": "放送開始"
-      }
-    },
-    {
-      "headline": "新ドラマ「ハリー・ポッター」のハーマイオニー、先輩エマ・ワトソンからはまだ連絡なし「いつか会いたい」",
-      "highlight": "エマ・ワトソンからはまだ連絡なし",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        22
-      ]
-    },
-    {
-      "headline": "HBO’s ‘Harry Potter’ Series Officially Pays Tribute to Dame Maggie Smith",
-      "highlight": "Tribute to Dame Maggie Smith",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        25
-      ]
-    }
-  ],
-  "三星手机": [
-    {
-      "headline": "Galaxy S27 Ultraで3倍光学望遠が廃止、2億画素センサーの「クロップ代替案」に賛否両論",
-      "highlight": "3倍光学望遠が廃止",
-      "blurb": "Galaxy S27 Ultraでは3倍光学望遠が廃止され、2億画素センサーのクロップで代替する案に賛否が出ている。",
-      "weight": "lead",
-      "refs": [
-        7,
-        1,
-        19,
-        30
-      ],
-      "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-073916.jpg"
-    },
-    {
-      "headline": "三星Galaxy S27系列发布时间曝光，或明年2月",
-      "highlight": "或明年2月",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    },
-    {
-      "headline": "Galaxy S27 Ultra Price Leak: Why Samsung’s Next Flagship Could Cost €1,650",
-      "highlight": "€1,650",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        12,
-        4,
-        6,
-        10,
-        11,
-        8,
-        24
-      ]
-    },
-    {
-      "headline": "Samsung Galaxy S27, S27+, S27 Pro and S27 Ultra Clear URSEC Certification; Cases Reveal Size Differences",
-      "highlight": "Clear URSEC Certification",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5,
-        22,
-        35
-      ]
-    },
-    {
-      "headline": "Galaxy S27で128GBモデルが復活か、メモリ高騰が背景とのリーク",
-      "highlight": "128GBモデルが復活か",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        23,
-        2,
-        3,
-        25,
-        26,
-        28,
-        29,
-        31,
-        32
-      ]
-    },
-    {
-      "headline": "Samsung Galaxy S27、大幅なスペックダウンへ",
-      "highlight": "大幅なスペックダウン",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        16,
-        14,
-        15,
-        17
-      ]
-    },
-    {
-      "headline": "Samsung May Already Be Testing a Galaxy S28 Battery Bigger Than S27 Ultra’s",
-      "highlight": "Galaxy S28 Battery",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        20,
-        27,
-        33
-      ]
-    }
-  ],
-  "周杰伦": [
-    {
-      "headline": "42 歲華裔廚師紐約地鐵遭毆身亡！天王周杰倫 16 字罕見發聲",
-      "highlight": "周杰倫 16 字罕見發聲",
-      "blurb": "周杰倫在 Instagram 悼念遇襲身亡的華裔廚師梁傑財，並附上家屬募捐連結。",
-      "weight": "lead",
-      "refs": [
-        1,
-        5,
-        4,
-        6,
-        7,
-        8,
-        2,
-        10,
-        14,
-        22,
-        25,
-        34,
-        36,
-        39
-      ],
-      "image": "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg"
-    },
-    {
-      "headline": "時隔二十年，周杰伦《纽约地铁》因梁杰财遇刺悲剧火了",
-      "highlight": "《纽约地铁》",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        15,
-        33,
-        35
-      ]
-    },
-    {
-      "headline": "拓海回來了！周杰倫重現駕駛《頭文字D》經典「豆腐號」",
-      "highlight": "豆腐號",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    },
-    {
-      "headline": "周杰伦广州演唱会，多人打开围挡强行闯入，警方已介入处理",
-      "highlight": "警方已介入处理",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        20,
-        18,
-        21,
-        41
-      ]
-    },
-    {
-      "headline": "多人强闯周杰伦演唱会绕过人脸检票",
-      "highlight": "绕过人脸检票",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        16
-      ]
-    },
-    {
-      "headline": "周杰伦郑州演唱会通过审批！主题：双截棍",
-      "highlight": "郑州演唱会通过审批",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        30
-      ]
-    }
-  ],
-  "dota2": [
-    {
-      "headline": "Dota 2 reveals Bex & Bogg as newest hero",
-      "highlight": "Bex & Bogg",
-      "blurb": "Bex and her best friend Bogg Shuggoth the World Devourer arrive as the newest hero, with a Madness mechanic that makes enemies attack their own team.",
-      "weight": "lead",
-      "refs": [
-        12,
-        10,
-        11,
-        16,
-        17,
-        21,
-        14,
-        18,
-        20
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700"
-    },
-    {
-      "headline": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
-      "highlight": "nine hidden heroes",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5,
-        19
-      ]
-    },
-    {
-      "headline": "DOTA2 迷乱奇境古董合成攻略：29 个英雄一图流",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "DOTA2 对线崩了有多快？XG 这场30 分钟就输了第一局",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6,
-        9
-      ]
-    },
-    {
-      "headline": "DO KONCA vs Xtreme Gaming Live Score on 2026-12-11 of Dota 2 DreamLeague Season 30",
-      "highlight": "2026-12-11",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        8
-      ],
-      "event": {
-        "date": "2026-12-11",
-        "label": "試合"
-      }
-    },
-    {
-      "headline": "Dota 2 DreamLeague S30季後賽開打 Yandex連勝14局、NAVI再掃TI冠軍Spirit",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        15
-      ]
-    }
-  ],
-  "绝区零": [
-    {
-      "headline": "PS5『ゼンレスゾーンゼロ』51 Ver.3.4「ついには長き、日の終わり」",
-      "highlight": "Ver.3.4",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    }
-  ],
-  "The Mandalorian": [
-    {
-      "headline": "This Is The Way to See STAR WARS: THE MANDALORIAN AND GROGU at Alamo Drafthouse",
-      "highlight": "",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Luke Skywalker Saves Mando and Grogu! | LEGO Star Wars: The Mandalorian | Star Wars Kids",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    }
-  ],
-  "Astrae Oratio": [
-    {
-      "headline": "‘Astrae Oratio’ Targets Q1 ’27 Launch, Game Director Q&A",
-      "highlight": "Q1 ’27 Launch",
-      "blurb": "Astrae Oratio targets a Q1 2027 launch, per a game director Q&A.",
-      "weight": "lead",
-      "refs": [
-        2,
-        1
-      ],
-      "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/07/HOOcGk_a8AAE-x8.jpg?resize=1920%2C1349&ssl=1"
-    },
-    {
-      "headline": "비바람도 막지 못한 팬심, 엔씨 '아스오라' AGF서 4시간 대기",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    }
-  ],
-  "チェーンソーマン": [
-    {
-      "headline": "『チェンソーマン 刺客篇』制作決定！興収96億円突破の『レゼ篇』に続く新作",
-      "highlight": "刺客篇』制作決定",
-      "blurb": "『レゼ篇』に続く新作『刺客篇』の制作が決定し、クァンシら新たな刺客たちの姿が解禁された。",
-      "weight": "lead",
-      "refs": [
-        5,
-        6
-      ]
-    },
-    {
-      "headline": "Chainsaw Man’s Most Popular Opening Inspires 4 New Exclusive 2027 Releases",
-      "highlight": "4 New Exclusive 2027 Releases",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ],
-      "image": "https://cdn.essential-japan.com/wp-content/uploads/2025/10/chainsaw-man-film-music-vinyl-release-1.webp"
-    },
-    {
-      "headline": "MAPPA Expo 15th Anniversary: Chainsaw Man, AOT & More",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Prime 1 Studio captures both Reze’s soft charm and explosive fury in a stunning new 1/4 scale Chainsaw Man figure",
-      "highlight": "1/4 scale",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4,
-        8
-      ]
-    },
-    {
-      "headline": "チェンソーマンが東急グループとコラボ！デンジたちとホテルに閉じ込められる…!?",
-      "highlight": "東急グループとコラボ",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7
-      ]
-    },
-    {
-      "headline": "SEGAプライズ『チェンソーマン』ハイプレミアムフィギュア‐デンジ‐オープニングVer.が登場！",
-      "highlight": "ハイプレミアムフィギュア",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        10,
-        15,
-        17,
-        11,
-        13,
-        16,
-        18,
-        9,
-        12,
-        14
-      ]
-    }
-  ],
-  "猫用品": [
-    {
-      "headline": "猫壱、コードレス自動給水器「こもれびのせせらぎ」を12月9日発売",
-      "highlight": "12月9日発売",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        2
-      ],
-      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1598421_1-1-1024x1024.jpg"
-    },
-    {
-      "headline": "いなば猫用フード、農水省の検査で「かび毒」が上限値の2倍超を検出",
-      "highlight": "上限値の2倍超",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7
-      ]
-    },
-    {
-      "headline": "上百隻貓咪試吃研發！肉球世界「雲朵泥幼貓杯」獨家技術開啟幼貓營養新篇章",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    }
-  ],
-  "gelato pique": [
-    {
-      "headline": "ジェラート ピケ カフェ、ベア耳マシュマロの「モコモコピケ カフェラテ」“淡いブルー”の紅茶ラテも",
-      "highlight": "モコモコピケ カフェラテ",
-      "blurb": "ベアの耳のマシュマロをのせた新メニューが12月11日から登場。",
-      "weight": "lead",
-      "refs": [
-        1,
-        2
-      ],
-      "event": {
-        "date": "2026-12-11",
-        "label": "発売日"
-      },
-      "image": "https://www.fashion-press.net/img/news/154485/top.jpg?1796801835"
-    },
-    {
-      "headline": "スヌーピー×ジェラピケの新作コラボアイテムが登場！おうち時間を幸せにするルームウェアをももクロが着こなす",
-      "highlight": "スヌーピー×ジェラピケの新作コラボ",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    }
-  ],
-  "A2O LITE": [
-    {
-      "headline": "베스티, 13년 전 노래로 써클차트 1위…A2O·A2O LITE 2관왕, 머무르 5관왕",
-      "highlight": "써클차트 1위",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        6,
-        7
-      ]
-    },
-    {
-      "headline": "「A2O SOUL」＆「A2O LITE」24人同時デビューに世界観まで…イ・スマンはなぜ“大型新人”を選択したのか？",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    }
-  ],
-  "星巴克马克杯": [
-    {
-      "headline": "「6個まとめ買い」 スタバの“マグカップ”が人気 「義母に贈ったら喜んでくれました」",
-      "highlight": "6個まとめ買い",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "BLEACH Mirrors High": [
-    {
-      "headline": "『BLEACH ミラハイ』クリスマス衣装の日番谷＆ルキア登場",
-      "highlight": "クリスマス衣装",
-      "blurb": "『BLEACH Mirrors High』にクリスマス衣装の日番谷冬獅郎と朽木ルキアが登場。",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://cimg.kgl-systems.io/camion/files/96650/ogp_oftK.png?x=1280"
-    }
-  ],
-  "ぐでたま": [
-    {
-      "headline": "ぐでたまふぇすてぃばる！ゆる～い“卵キャラ”がピューロランドをジャック",
-      "highlight": "ピューロランドをジャック",
-      "blurb": "サンリオピューロランドで「ぐでたまふぇすてぃばる」が開催。ゆる～い卵キャラが園内を彩る。",
-      "weight": "lead",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "ぐでたまがすすめるクラシック音楽とは？コンピCD発売",
-      "highlight": "コンピCD発売",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "テーマはトロピカルリゾート！なんばパークス「ぐでたま」コラボカフェ",
-      "highlight": "トロピカルリゾート",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    },
-    {
-      "headline": "ブルボンから「ぐでたま」をデザインした「ぐでたまのおもち」新発売",
-      "highlight": "ぐでたまのおもち",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "ぐでたまのアニメがYouTubeで復活！“売れた理由”や“出禁騒動”を本人が語りまくる",
-      "highlight": "YouTubeで復活",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    }
-  ],
-  "滑雪": [
-    {
-      "headline": "白馬乗鞍温泉スキー場とDogLife Travel、冬のペットツーリズム創出へ共同実証",
-      "highlight": "ペットツーリズム",
-      "blurb": "白馬乗鞍温泉スキー場とDogLife Travelが、冬のペットツーリズム創出に向けた共同実証を行う。",
-      "weight": "lead",
-      "refs": [
-        2,
-        4
-      ]
-    },
-    {
-      "headline": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
-      "highlight": "12 月 18 日開幕",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ],
-      "event": {
-        "date": "2026-12-18",
-        "label": "開幕"
-      }
-    },
-    {
-      "headline": "恩原高原スキー場 オープン",
-      "highlight": "オープン",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "苗場スキー場で安全祈願祭とゴンドラの救助訓練 18日のオープン控え",
-      "highlight": "18日のオープン",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        8,
-        5
-      ]
-    },
-    {
-      "headline": "全国56スキー場が脱炭素・サステナブル化を推進するアライアンスに加盟",
-      "highlight": "56スキー場",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7
-      ]
-    }
-  ],
-  "MMORPG 新作": [
-    {
-      "headline": "End-of-year Eleven: The healthiest MMORPGs on the market right now",
-      "highlight": "",
-      "blurb": "Massively Overpowered picks the healthiest MMORPGs on the market as the year ends.",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg"
-    }
-  ],
-  "あつ森": [
-    {
-      "headline": "衝撃の大発見！今までずっと「秘密基地の入り口の鍵」が閉まっていたお話（笑）",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "Vaundy": [
-    {
-      "headline": "【オリコン】Ayumu Imazu「結び」で自身初の1位 Vaundy「しわあわせ」5年半を経て初TOP5【ストリーミング上位動向】",
-      "highlight": "初TOP5",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "ILLIT": [
-    {
-      "headline": "アイリット「逮捕しちゃうぞ」音楽番組7冠…活動終了後も人気堅調",
-      "highlight": "音楽番組7冠",
-      "blurb": "活動終了後も「逮捕しちゃうぞ」で音楽番組7冠を達成。ビルボード200には5週連続でランクイン。",
-      "weight": "lead",
-      "refs": [
-        10,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        16,
-        17,
-        12,
-        13,
-        14,
-        18
-      ]
-    }
-  ],
-  "FROM": [
-    {
-      "headline": "MGM+’s Acclaimed Sci-Fi Horror Series Officially Takes Over Netflix",
-      "highlight": "Takes Over Netflix",
-      "blurb": "Both of the first two seasons of MGM+'s acclaimed sci-fi horror series From are among the most-watched shows on Netflix.",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    }
-  ]
+  {
+   "headline": "‘Avengers: Doomsday’ breaks South Korean pre-sale record ahead of world first premiere",
+   "highlight": "South Korean pre-sale record",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    6
+   ]
+  },
+  {
+   "headline": "Two Marvel stars tease Wolverine and Spider-Man will appear in Avengers: Doomsday",
+   "highlight": "Wolverine and Spider-Man",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "Kevin Feige says Marvel didn’t use AI to make Avengers: Doomsday",
+   "highlight": "didn’t use AI",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
+  },
+  {
+   "headline": "‘Avengers: Doomsday’ star Simu Liu hints at cast tensions after shocking red carpet ‘snub’ from Robert Downey Jr.",
+   "highlight": "red carpet ‘snub’",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    3,
+    26,
+    21,
+    28,
+    63,
+    69,
+    71,
+    70
+   ]
+  },
+  {
+   "headline": "The MCU’s Year-Long Hiatus Between Doomsday and Secret Wars, Explained",
+   "highlight": "Year-Long Hiatus",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30,
+    46
+   ]
+  },
+  {
+   "headline": "‘Avengers: Doomsday’ Hype Jumps Another Level With Opening Around the Corner",
+   "highlight": "Hype Jumps",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    45,
+    77
+   ]
+  },
+  {
+   "headline": "Fans (And Me) Can’t Get Enough Of Robert Downey Jr. Schooling Gwyneth Paltrow On The MCU",
+   "highlight": "Schooling Gwyneth Paltrow",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    27,
+    39,
+    37
+   ]
+  },
+  {
+   "headline": "Joe Russo Talks About the Details Behind Dedicating AVENGERS: DOOMSDAY to the Late, Great Patrick Stewart",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    52
+   ]
+  },
+  {
+   "headline": "Kai Cenat Streaming 15-Movie ROAD TO DOOMSDAY Marathon",
+   "highlight": "ROAD TO DOOMSDAY Marathon",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    67,
+    68
+   ]
+  },
+  {
+   "headline": "Elizabeth Olsen Reportedly Has a Bigger Avengers: Secret Wars Role Than Anyone Expected",
+   "highlight": "Bigger Avengers: Secret Wars Role",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    66,
+    55
+   ]
+  },
+  {
+   "headline": "日本『アベンジャーズ：ドゥームズデイ』ZOZOTOWN限定コラボ26款登場！ドゥーム博士Tシャツ予約開始",
+   "highlight": "ZOZOTOWN限定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    72
+   ]
+  }
+ ],
+ "GTA 6": [
+  {
+   "headline": "《GTA6》PC版要來了？Rockstar在Steam後台突現逾30多筆神祕測試項目",
+   "highlight": "PC版要來了",
+   "blurb": "Rockstar在Steam後台突然出現30多筆神祕測試項目，外界推測與《GTA6》PC版有關。",
+   "weight": "lead",
+   "refs": [
+    5,
+    73
+   ],
+   "image": "https://img.4gamers.com.tw/news-image/144acd2c-aa39-4021-90ba-545e77dc128c.jpg"
+  },
+  {
+   "headline": "'GTA 6' Update 930.087.001: Everything that was fixed on Dec. 8",
+   "highlight": "Update 930.087.001",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    11,
+    60
+   ]
+  },
+  {
+   "headline": "Iraq bans Grand Theft Auto 6 over 'harmful' content",
+   "highlight": "Iraq bans",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19
+   ]
+  },
+  {
+   "headline": "Adam Silver Addresses Grand Theft Auto VI Impact on NBA as New Video Game Sets Records",
+   "highlight": "Sets Records",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    31,
+    41,
+    68,
+    71,
+    80,
+    82
+   ]
+  },
+  {
+   "headline": "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
+   "highlight": "Summer 2027 Or Later",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    32,
+    72,
+    90
+   ]
+  },
+  {
+   "headline": "TGA 2026遊戲大獎登場！GTA 6角逐8獎 直播時間、投票方式一次看",
+   "highlight": "角逐8獎",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    54,
+    66,
+    67,
+    83
+   ]
+  },
+  {
+   "headline": "攜手Xbox，三星電視免主機就能直接玩《GTA 6》",
+   "highlight": "三星電視免主機",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    51,
+    65,
+    69,
+    87,
+    88
+   ]
+  },
+  {
+   "headline": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently",
+   "highlight": "Chapter 2 Originally Started Very Differently",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    63
+   ]
+  },
+  {
+   "headline": "AI 盜版移植《俠盜獵車手 VI》流竄 母公司緊急向 GitHub 發函下架",
+   "highlight": "緊急向 GitHub 發函下架",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    70
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "《哈利波特》新剧官宣引进中国大陆！独家版权被拿下",
+   "highlight": "引进中国大陆",
+   "blurb": "腾讯视频宣布拿下HBO原创剧集《哈利·波特与魔法石》在中国大陆地区的独家播出版权。",
+   "weight": "lead",
+   "refs": [
+    14
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330"
+  },
+  {
+   "headline": "HBO Confirms Harry Potter Yearly Release Plan Is Officially in Trouble",
+   "highlight": "Yearly Release Plan",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  },
+  {
+   "headline": "Lionel Messi Stars in HBO Harry Potter Advert",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    7,
+    19,
+    20,
+    21,
+    27
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Unveils First-Ever Look at the Quidditch Pitch With Massive Star",
+   "highlight": "Quidditch Pitch",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "HBO版『ハリー・ポッター』公式予告編公開！ピーブズやフラッフィー、クィディッチの新映像が解禁",
+   "highlight": "公式予告編公開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    23,
+    18,
+    10
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
+  },
+  {
+   "headline": "新ドラマ「ハリー・ポッター」のハーマイオニー、先輩エマ・ワトソンからはまだ連絡なし「いつか会いたい」",
+   "highlight": "エマ・ワトソンからはまだ連絡なし",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
+   ]
+  },
+  {
+   "headline": "HBO’s ‘Harry Potter’ Series Officially Pays Tribute to Dame Maggie Smith",
+   "highlight": "Tribute to Dame Maggie Smith",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27 Ultraで3倍光学望遠が廃止、2億画素センサーの「クロップ代替案」に賛否両論",
+   "highlight": "3倍光学望遠が廃止",
+   "blurb": "Galaxy S27 Ultraでは3倍光学望遠が廃止され、2億画素センサーのクロップで代替する案に賛否が出ている。",
+   "weight": "lead",
+   "refs": [
+    7,
+    1,
+    19,
+    30
+   ],
+   "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-073916.jpg"
+  },
+  {
+   "headline": "三星Galaxy S27系列发布时间曝光，或明年2月",
+   "highlight": "或明年2月",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra Price Leak: Why Samsung’s Next Flagship Could Cost €1,650",
+   "highlight": "€1,650",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    4,
+    6,
+    10,
+    11,
+    8,
+    24
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27, S27+, S27 Pro and S27 Ultra Clear URSEC Certification; Cases Reveal Size Differences",
+   "highlight": "Clear URSEC Certification",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    22,
+    35
+   ]
+  },
+  {
+   "headline": "Galaxy S27で128GBモデルが復活か、メモリ高騰が背景とのリーク",
+   "highlight": "128GBモデルが復活か",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    23,
+    2,
+    3,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27、大幅なスペックダウンへ",
+   "highlight": "大幅なスペックダウン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    14,
+    15,
+    17
+   ]
+  },
+  {
+   "headline": "Samsung May Already Be Testing a Galaxy S28 Battery Bigger Than S27 Ultra’s",
+   "highlight": "Galaxy S28 Battery",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20,
+    27,
+    33
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "42 歲華裔廚師紐約地鐵遭毆身亡！天王周杰倫 16 字罕見發聲",
+   "highlight": "周杰倫 16 字罕見發聲",
+   "blurb": "周杰倫在 Instagram 悼念遇襲身亡的華裔廚師梁傑財，並附上家屬募捐連結。",
+   "weight": "lead",
+   "refs": [
+    1,
+    5,
+    4,
+    6,
+    7,
+    8,
+    2,
+    10,
+    14,
+    22,
+    25,
+    34,
+    36,
+    39,
+    3,
+    15,
+    33,
+    35
+   ],
+   "image": "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg"
+  },
+  {
+   "headline": "周杰伦广州演唱会，多人打开围挡强行闯入，警方已介入处理",
+   "highlight": "警方已介入处理",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20,
+    18,
+    21,
+    16,
+    41
+   ]
+  },
+  {
+   "headline": "周杰伦郑州演唱会通过审批！主题：双截棍",
+   "highlight": "郑州演唱会通过审批",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 reveals Bex & Bogg as newest hero",
+   "highlight": "Bex & Bogg",
+   "blurb": "Bex and her best friend Bogg Shuggoth the World Devourer arrive as the newest hero, with a Madness mechanic that makes enemies attack their own team.",
+   "weight": "lead",
+   "refs": [
+    12,
+    10,
+    11,
+    16,
+    17,
+    21,
+    14,
+    18,
+    20
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700"
+  },
+  {
+   "headline": "Who are nine hidden heroes in Midway of Madness. When new heroes unlock in Dota 2 PvE mode",
+   "highlight": "nine hidden heroes",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    19
+   ]
+  },
+  {
+   "headline": "DOTA2 迷乱奇境古董合成攻略：29 个英雄一图流",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "DOTA2 对线崩了有多快？XG 这场30 分钟就输了第一局",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    9
+   ]
+  },
+  {
+   "headline": "DO KONCA vs Xtreme Gaming Live Score on 2026-12-11 of Dota 2 DreamLeague Season 30",
+   "highlight": "2026-12-11",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ],
+   "event": {
+    "date": "2026-12-11",
+    "label": "試合"
+   }
+  },
+  {
+   "headline": "Dota 2 DreamLeague S30季後賽開打 Yandex連勝14局、NAVI再掃TI冠軍Spirit",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "PS5『ゼンレスゾーンゼロ』51 Ver.3.4「ついには長き、日の終わり」",
+   "highlight": "Ver.3.4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "This Is The Way to See STAR WARS: THE MANDALORIAN AND GROGU at Alamo Drafthouse",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Luke Skywalker Saves Mando and Grogu! | LEGO Star Wars: The Mandalorian | Star Wars Kids",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "‘Astrae Oratio’ Targets Q1 ’27 Launch, Game Director Q&A",
+   "highlight": "Q1 ’27 Launch",
+   "blurb": "Astrae Oratio targets a Q1 2027 launch, per a game director Q&A.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ],
+   "image": "https://i0.wp.com/playday.one/wp-content/uploads/2026/07/HOOcGk_a8AAE-x8.jpg?resize=1920%2C1349&ssl=1"
+  },
+  {
+   "headline": "비바람도 막지 못한 팬심, 엔씨 '아스오라' AGF서 4시간 대기",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "『チェンソーマン 刺客篇』制作決定！興収96億円突破の『レゼ篇』に続く新作",
+   "highlight": "刺客篇』制作決定",
+   "blurb": "『レゼ篇』に続く新作『刺客篇』の制作が決定し、クァンシら新たな刺客たちの姿が解禁された。",
+   "weight": "lead",
+   "refs": [
+    5,
+    6
+   ]
+  },
+  {
+   "headline": "Chainsaw Man’s Most Popular Opening Inspires 4 New Exclusive 2027 Releases",
+   "highlight": "4 New Exclusive 2027 Releases",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ],
+   "image": "https://cdn.essential-japan.com/wp-content/uploads/2025/10/chainsaw-man-film-music-vinyl-release-1.webp"
+  },
+  {
+   "headline": "MAPPA Expo 15th Anniversary: Chainsaw Man, AOT & More",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Prime 1 Studio captures both Reze’s soft charm and explosive fury in a stunning new 1/4 scale Chainsaw Man figure",
+   "highlight": "1/4 scale",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    8
+   ]
+  },
+  {
+   "headline": "チェンソーマンが東急グループとコラボ！デンジたちとホテルに閉じ込められる…!?",
+   "highlight": "東急グループとコラボ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "SEGAプライズ『チェンソーマン』ハイプレミアムフィギュア‐デンジ‐オープニングVer.が登場！",
+   "highlight": "ハイプレミアムフィギュア",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    15,
+    17,
+    11,
+    13,
+    16,
+    18,
+    9,
+    12,
+    14
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "猫壱、コードレス自動給水器「こもれびのせせらぎ」を12月9日発売",
+   "highlight": "12月9日発売",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1598421_1-1-1024x1024.jpg"
+  },
+  {
+   "headline": "いなば猫用フード、農水省の検査で「かび毒」が上限値の2倍超を検出",
+   "highlight": "上限値の2倍超",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "上百隻貓咪試吃研發！肉球世界「雲朵泥幼貓杯」獨家技術開啟幼貓營養新篇章",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "ジェラート ピケ カフェ、ベア耳マシュマロの「モコモコピケ カフェラテ」“淡いブルー”の紅茶ラテも",
+   "highlight": "モコモコピケ カフェラテ",
+   "blurb": "ベアの耳のマシュマロをのせた新メニューが12月11日から登場。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "event": {
+    "date": "2026-12-11",
+    "label": "発売日"
+   },
+   "image": "https://www.fashion-press.net/img/news/154485/top.jpg?1796801835"
+  },
+  {
+   "headline": "スヌーピー×ジェラピケの新作コラボアイテムが登場！おうち時間を幸せにするルームウェアをももクロが着こなす",
+   "highlight": "スヌーピー×ジェラピケの新作コラボ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "베스티, 13년 전 노래로 써클차트 1위…A2O·A2O LITE 2관왕, 머무르 5관왕",
+   "highlight": "써클차트 1위",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "「6個まとめ買い」 スタバの“マグカップ”が人気 「義母に贈ったら喜んでくれました」",
+   "highlight": "6個まとめ買い",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "BLEACH Mirrors High": [
+  {
+   "headline": "『BLEACH ミラハイ』クリスマス衣装の日番谷＆ルキア登場",
+   "highlight": "クリスマス衣装",
+   "blurb": "『BLEACH Mirrors High』にクリスマス衣装の日番谷冬獅郎と朽木ルキアが登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cimg.kgl-systems.io/camion/files/96650/ogp_oftK.png?x=1280"
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "ぐでたまふぇすてぃばる！ゆる～い“卵キャラ”がピューロランドをジャック",
+   "highlight": "ピューロランドをジャック",
+   "blurb": "サンリオピューロランドで「ぐでたまふぇすてぃばる」が開催。ゆる～い卵キャラが園内を彩る。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ぐでたまがすすめるクラシック音楽とは？コンピCD発売",
+   "highlight": "コンピCD発売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "テーマはトロピカルリゾート！なんばパークス「ぐでたま」コラボカフェ",
+   "highlight": "トロピカルリゾート",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "ブルボンから「ぐでたま」をデザインした「ぐでたまのおもち」新発売",
+   "highlight": "ぐでたまのおもち",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "ぐでたまのアニメがYouTubeで復活！“売れた理由”や“出禁騒動”を本人が語りまくる",
+   "highlight": "YouTubeで復活",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "白馬乗鞍温泉スキー場とDogLife Travel、冬のペットツーリズム創出へ共同実証",
+   "highlight": "ペットツーリズム",
+   "blurb": "白馬乗鞍温泉スキー場とDogLife Travelが、冬のペットツーリズム創出に向けた共同実証を行う。",
+   "weight": "lead",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "headline": "白馬岩岳雪場 2026-2027 冬季雪季將於 12 月 18 日開幕，並推出全新雪地摩托車行程",
+   "highlight": "12 月 18 日開幕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "開幕"
+   }
+  },
+  {
+   "headline": "恩原高原スキー場 オープン",
+   "highlight": "オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "苗場スキー場で安全祈願祭とゴンドラの救助訓練 18日のオープン控え",
+   "highlight": "18日のオープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    5
+   ]
+  },
+  {
+   "headline": "全国56スキー場が脱炭素・サステナブル化を推進するアライアンスに加盟",
+   "highlight": "56スキー場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "End-of-year Eleven: The healthiest MMORPGs on the market right now",
+   "highlight": "",
+   "blurb": "Massively Overpowered picks the healthiest MMORPGs on the market as the year ends.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg"
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "衝撃の大発見！今までずっと「秘密基地の入り口の鍵」が閉まっていたお話（笑）",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "【オリコン】Ayumu Imazu「結び」で自身初の1位 Vaundy「しわあわせ」5年半を経て初TOP5【ストリーミング上位動向】",
+   "highlight": "初TOP5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "アイリット「逮捕しちゃうぞ」音楽番組7冠…活動終了後も人気堅調",
+   "highlight": "音楽番組7冠",
+   "blurb": "活動終了後も「逮捕しちゃうぞ」で音楽番組7冠を達成。ビルボード200には5週連続でランクイン。",
+   "weight": "lead",
+   "refs": [
+    10,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "MGM+’s Acclaimed Sci-Fi Horror Series Officially Takes Over Netflix",
+   "highlight": "Takes Over Netflix",
+   "blurb": "Both of the first two seasons of MGM+'s acclaimed sci-fi horror series From are among the most-watched shows on Netflix.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
