@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-09T02:27:20+00:00",
-"text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、The Mandalorian、Vaundy、猫用品（4 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 4.5万・キャッシュ読み 64.5万・出力 2,845",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.77,
-"mem_total": 16868745216,
-"mem_free": 16041070592,
-"disk_used": 10442772480,
-"disk_free": 63367749632,
-"disk_total": 73810522112,
-"peak": 495665152
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"The Mandalorian",
-"Vaundy",
-"猫用品"
-],
-"stories": 5,
-"left": 0,
-"edited": 18,
-"run": 1796782983.4821136,
-"tok": {
-"in": 19,
-"cw": 44942,
-"cr": 644789,
-"out": 2845,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 692595,
-"secs": 257,
-"run_tok": {
-"in": 19,
-"cw": 44942,
-"cr": 644789,
-"out": 2845,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-09T03:43:18+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：BLEACH Mirrors High、FROM、GTA 6、Vaundy、gelato pique、あつ森 ほか 3（9 版面・17 本・残り 5 版面） · token 新規入力 4.6万・キャッシュ読み 44.0万・出力 2,459",
 "level": "ok",
@@ -2118,5 +2074,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 177651
+},
+{
+"at": "2026-12-10T01:39:28+00:00",
+"text": "2026-12-10 第 11 バッチを出刊：Vaundy（1 版面・1 本・残り 1 版面） · token 新規入力 824・キャッシュ読み 17.8万・出力 608",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.48,
+"mem_total": 16868720640,
+"mem_free": 15870132224,
+"disk_used": 10477510656,
+"disk_free": 63333011456,
+"disk_total": 73810522112,
+"peak": 692092928
+},
+"batch": 11,
+"boards": [
+"Vaundy"
+],
+"stories": 1,
+"left": 1,
+"edited": 20,
+"run": 1796862909.7926083,
+"tok": {
+"in": 4,
+"cw": 820,
+"cr": 178099,
+"out": 608,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 179531
 }
 ]

@@ -5629,6 +5629,51 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00100894-nekomag-000-1-view.jpg?exp=10800": {
+  "w": 560,
+  "h": 560,
+  "target": 720,
+  "v": 3,
+  "local": "pics/c1403c3fdb3583c4.webp",
+  "out": [
+   560,
+   560
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    5,
+    34,
+    23,
+    5,
+    5,
+    6,
+    4,
+    2,
+    2,
+    5,
+    4,
+    5
+   ],
+   [
+    6,
+    7,
+    14,
+    39,
+    16,
+    5,
+    2,
+    1,
+    2,
+    3,
+    3,
+    3
+   ]
+  ],
+  "c": "#ab9179",
+  "k": null,
+  "p": null
+ },
  "https://newsimg.koreatimes.co.kr/2026/12/04/cf7bfbee-b3fd-4c90-8c30-5fa2a92d4b91.jpg": {
   "w": 1920,
   "h": 1280,
@@ -5693,6 +5738,12 @@
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-bis-certification-cover.webp": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://pbs.twimg.com/media/HY3alDEbUAAsqID?format=webp&name=large": {
+  "w": 1254,
+  "h": 1254,
   "target": 720,
   "v": 3
  },
@@ -6661,6 +6712,12 @@
  },
  "https://static.sanyonews.jp/image/article/size1/c/c/8/a/cc8a68666a0c0ab2af51729864d4d114_1.jpg": {
   "w": 453,
+  "h": 640,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/d/2/5/d/d25dfd8f49be4e7ea5256c8596ca4b64_1.jpg": {
+  "w": 426,
   "h": 640,
   "target": 720,
   "v": 3

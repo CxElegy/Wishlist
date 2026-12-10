@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "bdc9511f7eb4",
+ "edit_sig": "8150e8dab5b4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -767,17 +767,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "【オリコン】Ayumu Imazu「結び」で自身初の1位 Vaundy「しわあわせ」5年半を経て初TOP5【ストリーミング上位動向】",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aM25UOC1ZaHFCa1dyNmJ0TFBKUVNNWml5UVFQV1UwYktuVDJvRkFTaXVuVEpkaXhXSFpjU2lhQTdXOThGQzI0V0FmRUdrRXVkSHN6cUl0QkRYSUpWTDVjTnhqeW1iWXc?oc=5"
+     "headline": "【オリコン】Ayumu Imazu「結び」で自身初の1位 Vaundy「しわあわせ」5年半を経て初TOP5【ストリーミング上位動向】",
+     "highlight": "初TOP5",
+     "image": "https://static.sanyonews.jp/image/article/size1/d/2/5/d/d25dfd8f49be4e7ea5256c8596ca4b64_1.jpg",
+     "image_via": "正文图（6 枚から）",
+     "url": "https://www.sanyonews.jp/photo/detail?article_id=2004222",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -853,7 +855,7 @@
      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
      "image_via": "作品封面",
      "source": "Howl.Link",
-     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
+     "source_icon": "https://www.youtube.com/s/desktop/f20cf4c8/img/favicon_144x144.png",
      "url": "https://t.co/z55n7hqY7i",
      "weight": "normal"
     }
