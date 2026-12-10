@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "edit_sig": "767508b1a125",
+ "edit_sig": "98ec642aa0a4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -913,7 +913,7 @@
      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
      "image_via": "作品封面",
      "source": "Howl.Link",
-     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
+     "source_icon": "https://www.youtube.com/s/desktop/f20cf4c8/img/favicon_144x144.png",
      "url": "https://t.co/z55n7hqY7i",
      "weight": "normal"
     }
@@ -1092,17 +1092,19 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Both of the first two seasons of MGM+'s acclaimed sci-fi horror series From are among the most-watched shows on Netflix.",
      "date": "2026-12-09",
-     "n": 1,
-     "source": "Collider",
-     "title": "MGM+’s Acclaimed Sci-Fi Horror Series Officially Takes Over Netflix",
-     "url": "https://collider.com/mgm-plus-from-streaming-success-netflix-december-2026/"
+     "headline": "MGM+’s Acclaimed Sci-Fi Horror Series Officially Takes Over Netflix",
+     "highlight": "Takes Over Netflix",
+     "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/netflix10-1.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://collider.com/mgm-plus-from-streaming-success-netflix-december-2026/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
@@ -1126,8 +1128,10 @@
      "date": "2026-12-10",
      "headline": "アイリット「逮捕しちゃうぞ」音楽番組7冠…活動終了後も人気堅調",
      "highlight": "音楽番組7冠",
-     "image": "https://www.bing.com/th?id=ONUT.X-VST8N02d7R4aMT3d-8OQ&pid=News&w=616",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
+     "image_via": "作品封面",
+     "source": "조선일보",
+     "source_icon": null,
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnJodktXWTl3X1JQSXBQazVZbEozNExiVGdZMHdYTmh3UF9yOUZvdnNOSWFVOW1mQUltanVGcl9RZ1hBOG1mQVdCTHdXRzBReXdSVF9LVGFHc2llUDdzU05iYTFhLWlYUWxXek80RXN0MklubVpJZDhLb3Y3bEtvMEdfaWV0a2s?oc=5",
      "weight": "lead"
     }
