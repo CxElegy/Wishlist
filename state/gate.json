@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-10T13:18:10+00:00",
+ "checked": "2026-12-10T13:26:37+00:00",
  "fired": {
-  "at": "2026-12-10T12:22:27+00:00",
+  "at": "2026-12-10T13:26:37+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -109,19 +109,19 @@
    "edit": 11
   },
   "2026-12-10": {
-   "edit": 14
+   "edit": 15
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-10T12:22:27+00:00",
+    "at": "2026-12-10T13:26:37+00:00",
     "attempts": 1,
     "day": "2026-12-10",
-    "prog": 539,
-    "resp": "cse_01W4x6f7NKbdujEWLEE144Fv",
-    "sig": "3e96c8285145"
+    "prog": 560,
+    "resp": "",
+    "sig": "50db5c682d07"
    },
    "items": [
     "A2O LITE",
@@ -146,9 +146,13 @@
    "prog": 560,
    "prog_day": "2026-12-10",
    "ripe": [
-    "Vaundy"
+    "Vaundy",
+    "gelato pique",
+    "ぐでたま",
+    "チェーンソーマン",
+    "滑雪"
    ],
-   "sig": "f1bea49e4c5a",
+   "sig": "50db5c682d07",
    "token_cap": 1000000,
    "tokens_today": 359554,
    "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
