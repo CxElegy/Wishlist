@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-10T04:34:11+00:00",
+ "checked": "2026-12-10T05:18:09+00:00",
  "fired": {
   "at": "2026-12-10T04:34:11+00:00",
   "results": {
@@ -126,41 +126,28 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "FROM",
     "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
-    "lib:ポケモンGO",
-    "lib:ユニクロ",
-    "lib:無印良品",
-    "三星手机",
-    "哈利波特剧集",
-    "滑雪",
-    "猫用品"
+    "lib:ブラッククローバー 第2期",
+    "lib:ミャクミャク",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:羽生善治",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収"
    ],
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 363,
+   "prog": 400,
    "prog_day": "2026-12-10",
-   "ripe": [
-    "FROM",
-    "dota2",
-    "三星手机",
-    "哈利波特剧集",
-    "滑雪",
-    "猫用品"
-   ],
-   "sig": "90719094ea8a",
+   "ripe": [],
+   "sig": "50e2dbf03a71",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 132 件（19 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
