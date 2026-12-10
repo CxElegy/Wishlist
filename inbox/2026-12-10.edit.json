@@ -1,15 +1,15 @@
 {
  "_covered": {
-  "漫威电影": 68,
-  "GTA 6": 63,
+  "漫威电影": 78,
+  "GTA 6": 79,
   "哈利波特剧集": 25,
   "三星手机": 30,
-  "周杰伦": 21,
+  "周杰伦": 32,
   "dota2": 13,
   "绝区零": 9,
   "The Mandalorian": 4,
   "Astrae Oratio": 3,
-  "チェーンソーマン": 8,
+  "チェーンソーマン": 20,
   "猫用品": 3,
   "gelato pique": 4,
   "A2O LITE": 5,
@@ -19,7 +19,8 @@
   "滑雪": 4,
   "MMORPG 新作": 1,
   "あつ森": 1,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "ILLIT": 11
  },
  "漫威电影": [
   {
@@ -38,7 +39,9 @@
     34,
     51,
     59,
-    60
+    60,
+    74,
+    23
    ],
    "image": "https://www.bing.com/th?id=ONUT.wlDQXV2k0AG8nBgdTeUmqA&pid=News&w=700"
   },
@@ -81,7 +84,10 @@
     26,
     21,
     28,
-    63
+    63,
+    69,
+    71,
+    70
    ]
   },
   {
@@ -100,7 +106,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    45
+    45,
+    77
    ]
   },
   {
@@ -142,6 +149,15 @@
     66,
     55
    ]
+  },
+  {
+   "headline": "日本『アベンジャーズ：ドゥームズデイ』ZOZOTOWN限定コラボ26款登場！ドゥーム博士Tシャツ予約開始",
+   "highlight": "ZOZOTOWN限定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    72
+   ]
   }
  ],
  "GTA 6": [
@@ -151,7 +167,8 @@
    "blurb": "Rockstar在Steam後台突然出現30多筆神祕測試項目，外界推測與《GTA6》PC版有關。",
    "weight": "lead",
    "refs": [
-    5
+    5,
+    73
    ],
    "image": "https://img.4gamers.com.tw/news-image/144acd2c-aa39-4021-90ba-545e77dc128c.jpg"
   },
@@ -183,7 +200,9 @@
    "refs": [
     12,
     31,
-    41
+    41,
+    68,
+    71
    ]
   },
   {
@@ -192,7 +211,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    32
+    32,
+    72
    ]
   },
   {
@@ -201,7 +221,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    54
+    54,
+    66,
+    67
    ]
   },
   {
@@ -210,7 +232,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    51
+    51,
+    65,
+    69
    ]
   },
   {
@@ -220,6 +244,15 @@
    "weight": "normal",
    "refs": [
     63
+   ]
+  },
+  {
+   "headline": "AI 盜版移植《俠盜獵車手 VI》流竄 母公司緊急向 GitHub 發函下架",
+   "highlight": "緊急向 GitHub 發函下架",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    70
    ]
   }
  ],
@@ -400,7 +433,9 @@
     8,
     2,
     10,
-    14
+    14,
+    22,
+    25
    ],
    "image": "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg"
   },
@@ -441,6 +476,15 @@
    "weight": "normal",
    "refs": [
     16
+   ]
+  },
+  {
+   "headline": "周杰伦郑州演唱会通过审批！主题：双截棍",
+   "highlight": "郑州演唱会通过审批",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30
    ]
   }
  ],
@@ -599,6 +643,24 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "SEGAプライズ『チェンソーマン』ハイプレミアムフィギュア‐デンジ‐オープニングVer.が登場！",
+   "highlight": "ハイプレミアムフィギュア",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    15,
+    17,
+    11,
+    13,
+    16,
+    18,
+    9,
+    12,
+    14
    ]
   }
  ],
@@ -786,6 +848,25 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "アイリット「逮捕しちゃうぞ」音楽番組7冠…活動終了後も人気堅調",
+   "highlight": "音楽番組7冠",
+   "blurb": "活動終了後も「逮捕しちゃうぞ」で音楽番組7冠を達成。ビルボード200には5週連続でランクイン。",
+   "weight": "lead",
+   "refs": [
+    10,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
    ]
   }
  ]
