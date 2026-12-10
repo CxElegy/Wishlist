@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "c6d2d60ca1c2",
+ "edit_sig": "2649b3ad117e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -273,52 +273,49 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "爆料称 Galaxy S27 为应对涨价压力而降配，基础款可能回到 128GB 存储。",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "Android Police",
-     "title": "The Galaxy S27 Ultra could lose one of Samsung's most useful camera features",
-     "url": "https://www.androidpolice.com/galaxy-s27-ultra-could-lose-one-of-samsung-most-useful-camera-features/"
+     "headline": "爆料：Samsung Galaxy S27 以出人意料的降配应对涨价压力",
+     "highlight": "降配",
+     "image": "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Galaxy-S2731.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.notebookcheck-cn.com/Samsung-Galaxy-S27.1473511.0.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 2,
-     "source": "Samsung Magazine",
-     "title": "충격적인 일이 벌어질까요? 삼성은 그럴지도 모릅니다. Galaxy S27 기본 128GB 저장 용량을 반환합니다.",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45VWthelZpLWp2WkI4S0oxWU1Bek1WMGdXSllOaVl1NU5IbzIyZDNMWldDbzlmV2dyOUxWd2dCTlcyOHpMQnVITXNqSXl6amtKVUdQbVRiUDVBNjltOGpIcUd6b2FkaEJwQ0dN?oc=5"
+     "headline": "The Galaxy S27 Ultra could lose one of Samsung's most useful camera features",
+     "highlight": "",
+     "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-camera.JPG?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://www.androidpolice.com/galaxy-s27-ultra-could-lose-one-of-samsung-most-useful-camera-features/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 3,
-     "source": "Geeky Gadgets",
-     "title": "New Samsung Galaxy S27 Ultra Leak Shows Unchanged Privacy Display",
-     "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-ultra-leak-3/"
+     "headline": "New Samsung Galaxy S27 Ultra Leak Shows Unchanged Privacy Display",
+     "highlight": "Unchanged Privacy Display",
+     "image": "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/galaxy-s27-ultra-screen.jpg",
+     "image_via": "og:image",
+     "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-ultra-leak-3/",
+     "weight": "normal"
     },
     {
-     "date": "2026-12-10",
-     "n": 4,
-     "source": "Notebookcheck CN",
-     "title": "爆料：Samsung Galaxy S27 以出人意料的降配应对涨价压力",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85Z2tVem04ME54WkdRd05jZ3pkanU4TEk1cWdKRGliLWtHeUtxYThoMWJEaFlZdE82a1VFdW1MY3Z2dE93V1NvcHJQZUwzMzVWOHRZYmtFTEtHVG51Z0l5SGpweUpEbXNqc0VnZFpjeHBkZEVX?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 5,
-     "source": "PhoneArena",
-     "title": "I've heard enough: The Galaxy S27 Ultra is the only upcoming Samsung phone worth your time and money",
-     "url": "https://www.phonearena.com/news/galaxy-s27-ultra-only-upcoming-samsung-phone-worth-your-time-and-money_id185477"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-07",
-     "n": 6,
-     "source": "Samsung Magazine",
-     "title": "Galaxy S27 Ultra could match iPhone 18 Pro’s display brightness, but other rivals are far ahead",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tSVpnVE1EY2tJblo2UGNKbWZDdG5pNGx1LVJleUxTUU44Z0QxYWRjdks1TXRtT1ZiZUVIejIwTXVkRFlSMWhveE1uM1phalY5MlNfdTJQX1NFUTBMODBHUmVpaE95UDVEemhiYjV4TDJBeHk2dlBj?oc=5"
+     "headline": "Galaxy S27 Ultra could match iPhone 18 Pro’s display brightness, but other rivals are far ahead",
+     "highlight": "",
+     "image": "https://samsungmagazine.eu/wp-content/uploads/2026/03/Privacy-Display-35.jpg",
+     "image_via": "og:image",
+     "url": "https://samsungmagazine.eu/en/2026/12/07/galaxy-s27-ultra-3000-nits/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

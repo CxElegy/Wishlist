@@ -55,7 +55,8 @@
  "_covered": {
   "漫威电影": 23,
   "GTA 6": 17,
-  "dota2": 7
+  "dota2": 7,
+  "三星手机": 6
  },
  "GTA 6": [
   {
@@ -129,6 +130,46 @@
    "refs": [
     4,
     3
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "爆料：Samsung Galaxy S27 以出人意料的降配应对涨价压力",
+   "highlight": "降配",
+   "blurb": "爆料称 Galaxy S27 为应对涨价压力而降配，基础款可能回到 128GB 存储。",
+   "weight": "lead",
+   "refs": [
+    4,
+    2
+   ],
+   "image": "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Galaxy-S2731.jpg"
+  },
+  {
+   "headline": "The Galaxy S27 Ultra could lose one of Samsung's most useful camera features",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "New Samsung Galaxy S27 Ultra Leak Shows Unchanged Privacy Display",
+   "highlight": "Unchanged Privacy Display",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra could match iPhone 18 Pro’s display brightness, but other rivals are far ahead",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ]
