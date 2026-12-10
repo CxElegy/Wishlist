@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-10T10:57:14+00:00",
+ "checked": "2026-12-10T11:05:49+00:00",
  "fired": {
-  "at": "2026-12-10T09:37:32+00:00",
+  "at": "2026-12-10T11:05:49+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -109,19 +109,19 @@
    "edit": 11
   },
   "2026-12-10": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-10T09:37:32+00:00",
+    "at": "2026-12-10T11:05:49+00:00",
     "attempts": 1,
     "day": "2026-12-10",
-    "prog": 466,
-    "resp": "cse_01W4x6f8RMSDa3AznVQVxcSB",
-    "sig": "b739ae00f636"
+    "prog": 480,
+    "resp": "",
+    "sig": "5e49838d880b"
    },
    "items": [
     "A2O LITE",
@@ -154,7 +154,7 @@
    "last_batch": "2026-12-10T01:50:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 466,
+   "prog": 480,
    "prog_day": "2026-12-10",
    "ripe": [
     "Astrae Oratio",
@@ -170,10 +170,10 @@
     "猫用品",
     "绝区零"
    ],
-   "sig": "c407b294cefb",
+   "sig": "5e49838d880b",
    "token_cap": 1000000,
    "tokens_today": 359554,
-   "why": "整理待ちの記事 200 件（26 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 186 件（26 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
