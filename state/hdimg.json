@@ -18,57 +18,6 @@
   "v": 3,
   "blur": 0.411
  },
- "http://n.sinaimg.cn/sinakd20261206ac/321/w480h641/20261206/0542-ea1cb1e58e80775ba5e426dc7d427b1a.jpg": {
-  "w": 480,
-  "h": 641,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.543,
-  "local": "pics/3698f878f9c28a60.webp",
-  "out": [
-   959,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    5,
-    9,
-    11,
-    10,
-    9,
-    10,
-    10,
-    9,
-    9,
-    8,
-    5
-   ],
-   [
-    13,
-    22,
-    7,
-    5,
-    4,
-    5,
-    5,
-    3,
-    10,
-    21,
-    3,
-    4
-   ]
-  ],
-  "c": "#415556",
-  "k": [
-   0.221,
-   0.04,
-   0.781,
-   0.826
-  ],
-  "p": null
- },
  "http://n.sinaimg.cn/sinakd20261206s/700/w540h960/20261206/70c5-d4cc0b8aa4383005cf770f27f6cd81a0.jpg": {
   "w": 540,
   "h": 960,
@@ -1033,6 +982,12 @@
   "k": null,
   "p": null
  },
+ "https://attach.setn.com/newsimages/2019/08/22/2088229-PH.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 720,
+  "v": 3
+ },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -1134,6 +1089,12 @@
  "https://cbgccdn.thecover.cn/newscontent-43c340c1-049d-49cd-b43b-91012bd3e3fe-1796368802912.png": {
   "w": 720,
   "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg": {
+  "w": 1600,
+  "h": 848,
   "target": 1280,
   "v": 3
  },
@@ -3620,12 +3581,6 @@
   "target": 720,
   "v": 3
  },
- "https://inews.gtimg.com/news_ls/O0OXyMaNnb1XIRMQhCphAKlEUnbL5Ik9Zpfy-4QmO4uKgAA/0": {
-  "w": 3840,
-  "h": 2160,
-  "target": 1280,
-  "v": 3
- },
  "https://inews.gtimg.com/news_ls/OO7ffYpUCqyqVbGeI21G5xPqrL4mPvdHugOv18hn1M31MAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3727,12 +3682,6 @@
    0.742,
    0.814
   ]
- },
- "https://inews.gtimg.com/om_ls/OrDUXGVb0RuIdG7qLUa7B6AXDIB9ItSOqClGuSY5iogSwAA/0": {
-  "w": 540,
-  "h": 960,
-  "target": 1280,
-  "v": 3
  },
  "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-204426-1024x615.png": {
   "w": 1024,
@@ -3993,12 +3942,6 @@
  "https://media.vogue.com.tw/photos/6b17a41b01f375961b91441f/16:9/w_1280,c_limit/FotoJet%20-%202026-12-08T143043.218.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://media.vogue.com.tw/photos/6b195b6b0bad9a2f13a7266a/16:9/w_1280,c_limit/%E6%A2%81%E5%82%91%E8%B2%A1.jpg": {
-  "w": 1120,
-  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -6089,6 +6032,12 @@
  "https://q5.itc.cn/q_70/images03/20261203/fa560e9361634be7968931c5a8e28b01.jpeg": {
   "w": 690,
   "h": 4062,
+  "target": 1280,
+  "v": 3
+ },
+ "https://q6.itc.cn/images01/20261209/97e28aaf537447b087d09cc092ae7681.png": {
+  "w": 1120,
+  "h": 630,
   "target": 1280,
   "v": 3
  },
