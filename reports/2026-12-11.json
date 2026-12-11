@@ -1,27 +1,11 @@
 {
  "date": "2026-12-11",
- "edit_sig": "572e6b56e41c",
+ "edit_sig": "22cb4745502c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 5,
-     "source": "www.duckhub.co.kr",
-     "title": "엔씨 '아스트라에 오라티오', 포켓게이머 어워드 2027 ‘가장 기대되는 게임’ 최종 후보로 선정",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80SG1rc1k5N2Q4MHNKb2Z4NTBfRHRESnJhejJDQWl4VWxJby1OTVJfdi1JZDVSTnBRYjJDLTYxbjJaNXE0eG9tNGM1MUR2anFJS25UOWtQRjZRLUhDSV9KN1N1N2RoRW0zeGc?oc=5"
-    },
-    {
-     "date": "2026-12-04",
-     "n": 6,
-     "source": "게임메카",
-     "title": "[AGF 26] アスオラ体験記、反撃の重要性を再び体感",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNNWhZOTd5bzNLelVVVFBXS3BUcVFXNHItQ2tlUWNQaDFkOUZzV2VkMGlqOE9PVWJNdm00OWVuSzVDYmFLcTNjN2xCQ2ZpcWRNZ1B5Vl9VeHpNb0xJ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -42,6 +26,16 @@
      "image": "https://assets.playnccdn.com/purple/resources/share/nc.jpg",
      "image_via": "og:image",
      "url": "https://www.nc.com/newsroom/news/articles/?articleId=6b1764a0321f23071b285ba9&boardLanguage=ja&locale=ja-JP",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "엔씨 '아스트라에 오라티오', 포켓게이머 어워드 2027 ‘가장 기대되는 게임’ 최종 후보로 선정",
+     "highlight": "최종 후보",
+     "image": "https://cdn.duckhub.co.kr/news/photo/202612/2922_13260_053.jpg",
+     "image_via": "og:image",
+     "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=2922",
      "weight": "normal"
     }
    ],
