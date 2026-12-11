@@ -2061,56 +2061,47 @@
 "calls": 6,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 398576
+"tokens": 173190
 },
 {
-"at": "2026-12-11T14:12:31+00:00",
-"text": "2026-12-11 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 13（19 版面・74 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 79.1万・出力 2,738",
+"at": "2026-12-11T14:07:31+00:00",
+"text": "2026-12-11 第 13 バッチを出刊：MMORPG 新作（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 5,151・キャッシュ読み 62.3万・出力 1,536",
 "level": "ok",
 "res": {
 "cpu": 4,
-"load": 0.58,
+"load": 0.67,
 "mem_total": 16868691968,
-"mem_free": 16084156416,
-"disk_used": 10465402880,
-"disk_free": 63345119232,
+"mem_free": 16006688768,
+"disk_used": 10510524416,
+"disk_free": 63299997696,
 "disk_total": 73810522112,
-"peak": 476553216
+"peak": 471900160
 },
-"batch": 1,
+"batch": 13,
 "boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"The Mandalorian",
-"Vaundy",
-"dota2",
-"gelato pique",
-"ぐでたま",
-"チェーンソーマン",
-"三星手机",
-"周杰伦",
-"哈利波特剧集",
-"滑雪",
-"漫威电影",
-"猫用品"
+"MMORPG 新作"
 ],
-"stories": 74,
+"stories": 5,
 "left": 0,
 "edited": 19,
-"run": null,
+"run": 1796992647.26746,
 "tok": {
-"in": 24,
-"cw": 45738,
-"cr": 790819,
-"out": 2738,
-"calls": 12,
+"in": 14,
+"cw": 5137,
+"cr": 622589,
+"out": 1536,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 839319
+"tokens": 629276,
+"secs": 5404,
+"run_tok": {
+"in": 60,
+"cw": 62348,
+"cr": 2338704,
+"out": 8955,
+"calls": 30,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
