@@ -80,7 +80,7 @@
   "三星手机": 60,
   "周杰伦": 29,
   "チェーンソーマン": 21,
-  "滑雪": 16,
+  "滑雪": 19,
   "Astrae Oratio": 8,
   "A2O LITE": 3,
   "あつ森": 3,
@@ -92,7 +92,8 @@
   "ぐでたま": 3,
   "猫用品": 8,
   "The Mandalorian": 1,
-  "FROM": 1
+  "FROM": 1,
+  "星巴克马克杯": 3
  },
  "GTA 6": [
   {
@@ -505,7 +506,10 @@
    "weight": "normal",
    "refs": [
     4,
-    7
+    7,
+    17,
+    18,
+    19
    ]
   },
   {
@@ -975,6 +979,35 @@
     1
    ],
    "image": "https://images.thedirect.com/media/article_full/1000014990.jpg"
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "「えぐかわいい！キラッキラ」 スタバの“クリスマスマグ”に一目惚れ続出！",
+   "highlight": "クリスマスマグ",
+   "blurb": "スタバのクリスマスマグに「星たちが揺れてハッピー」「これで飲んだら何でもおいしくなる」と絶賛の声。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "近所に無いカップ見つけた！→スタバの“限定マグカップ”に「プレゼントに買いたくなる」と絶賛の声",
+   "highlight": "限定マグカップ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Starbucks News For 2027: January 4 winter menu adds eight drinks",
+   "highlight": "January 4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ]
 }
