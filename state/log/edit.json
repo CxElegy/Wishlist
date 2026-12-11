@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-09T12:04:26+00:00",
-"text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、あつ森、ぐでたま ほか 7（13 版面・45 本・残り 4 版面） · token 新規入力 5.6万・キャッシュ読み 121.6万・出力 5,376",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.69,
-"mem_total": 16868741120,
-"mem_free": 16085680128,
-"disk_used": 10462744576,
-"disk_free": 63347777536,
-"disk_total": 73810522112,
-"peak": 468721664
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"あつ森",
-"ぐでたま",
-"チェーンソーマン",
-"三星手机",
-"周杰伦",
-"哈利波特剧集",
-"日本顶级网球赛事",
-"漫威电影",
-"绝区零"
-],
-"stories": 45,
-"left": 4,
-"edited": 21,
-"run": null,
-"tok": {
-"in": 32,
-"cw": 55905,
-"cr": 1216083,
-"out": 5376,
-"calls": 17,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1277396
-},
-{
 "at": "2026-12-09T12:09:13+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、あつ森 ほか 8（14 版面・50 本・残り 3 版面） · token 新規入力 5.8万・キャッシュ読み 138.7万・出力 5,953",
 "level": "ok",
@@ -2158,5 +2114,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 76758
+},
+{
+"at": "2026-12-11T13:09:33+00:00",
+"text": "2026-12-11 第 5 バッチを出刊：滑雪（1 版面・8 本・残り 3 版面） · token 新規入力 1,550・キャッシュ読み 7.6万・出力 376",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.39,
+"mem_total": 16868691968,
+"mem_free": 16100577280,
+"disk_used": 10462322688,
+"disk_free": 63348199424,
+"disk_total": 73810522112,
+"peak": 459993088
+},
+"batch": 5,
+"boards": [
+"滑雪"
+],
+"stories": 8,
+"left": 3,
+"edited": 18,
+"run": 1796992647.26746,
+"tok": {
+"in": 2,
+"cw": 1548,
+"cr": 76219,
+"out": 376,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 78145
 }
 ]
