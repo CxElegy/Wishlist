@@ -37,6 +37,108 @@
   "v": 3,
   "blur": 0.328
  },
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ijwbxtwqfxj32ao13k1ky.jpg": {
+  "w": 2000,
+  "h": 957,
+  "target": 720,
+  "v": 3,
+  "local": "pics/6d86c472a3df4ba7.webp",
+  "out": [
+   1280,
+   612
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    3,
+    5,
+    6,
+    7,
+    34,
+    23,
+    3,
+    5,
+    4,
+    3,
+    3
+   ],
+   [
+    5,
+    18,
+    21,
+    19,
+    15,
+    2,
+    1,
+    3,
+    4,
+    5,
+    3,
+    3
+   ]
+  ],
+  "c": "#68598e",
+  "k": [
+   0.028,
+   0.011,
+   0.996,
+   0.985
+  ],
+  "p": [
+   0.381,
+   0.003,
+   0.592,
+   0.677
+  ]
+ },
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ijwcfesh4wj314i1tx170.jpg": {
+  "w": 1458,
+  "h": 2373,
+  "target": 720,
+  "v": 3,
+  "local": "pics/1d79e032a4b585a3.webp",
+  "out": [
+   786,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    17,
+    6,
+    2,
+    5,
+    5,
+    6,
+    8,
+    5,
+    4,
+    10,
+    23
+   ],
+   [
+    10,
+    8,
+    9,
+    9,
+    9,
+    8,
+    8,
+    9,
+    9,
+    8,
+    8,
+    4
+   ]
+  ],
+  "c": "#f9f9f9",
+  "k": null,
+  "p": null
+ },
  "http://wx1.sinaimg.cn/middle/006kvRjAly1ijo9hk3n0wj31j70v1e81.jpg": {
   "w": 1987,
   "h": 1117,
@@ -1851,12 +1953,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.thetab.com/uploads/2026/12/Kierans-Picasso-level-featured-images-1-3.png": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.topstarnews.net/news/photo/202612/16290813_2105426_2058_crop.jpg": {
   "w": 1200,
   "h": 675,
@@ -2135,12 +2231,6 @@
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
-  "target": 720,
-  "v": 3
- },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
-  "w": 4582,
-  "h": 3124,
   "target": 720,
   "v": 3
  },
@@ -3481,6 +3571,12 @@
   "w": 1200,
   "h": 735,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.sportsbull.jp/raw/2026120820390378d0ec.jpg": {
+  "w": 960,
+  "h": 692,
+  "target": 720,
   "v": 3
  },
  "https://img.tenasia.co.kr/photo/202612/BF.46672719.1.jpg": {
@@ -4850,6 +4946,12 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/63163/351953_615.jpg": {
+  "w": 615,
+  "h": 854,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/68792/385520_615.jpg": {
   "w": 615,
   "h": 428,
@@ -5840,12 +5942,6 @@
   ],
   "p": null
  },
- "https://portal.auone.jp/media/thumbnails/2026/12/10/https___news_jp_i_1503581814413902452_w799.webp": {
-  "w": 799,
-  "h": 533,
-  "target": 720,
-  "v": 3
- },
  "https://prcdn.freetls.fastly.net/release_image/145975/10/145975-10-471db3bcab06bb6aeef5074a0398314e-2560x1920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1680,
   "h": 1260,
@@ -6698,6 +6794,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6915,6 +7017,12 @@
   "w": 1154,
   "h": 649,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.allkpop.com/og-image/upload/2026/12/content/100712/1796904722-illit-wonhee-moka-rumors-header-1000x625.jpg": {
+  "w": 1200,
+  "h": 750,
+  "target": 720,
   "v": 3
  },
  "https://www.androidheadlines.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-AM-AH-3.jpg": {
@@ -7473,6 +7581,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT._30SVMBr6DuybVBjNWVTmw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.aBUSMCYELdJGf_gGRGhCxg&pid=News&w=700": {
   "w": 700,
   "h": 392,
@@ -7541,12 +7655,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.272
- },
- "https://www.bing.com/th?id=ONUT.iPutfPGZ3aD5G6w653YGDg&pid=News&w=496": {
-  "w": 496,
-  "h": 280,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330": {
   "w": 330,
@@ -8026,12 +8134,6 @@
  "https://www.cnet.com/wp-content/uploads/sites/2/Grand-Theft-Auto-VI-box-art.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://www.companionlife.co.uk/wp-content/uploads/2026/12/FELIWAY-30-YEARS-Web-banners-Amazon-2.jpg": {
-  "w": 800,
-  "h": 419,
   "target": 720,
   "v": 3
  },
