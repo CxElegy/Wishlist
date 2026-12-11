@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-11T09:21:53+00:00",
+ "changed": true,
+ "checked": "2026-12-11T10:26:02+00:00",
  "fired": {
   "at": "2026-12-11T09:21:53+00:00",
   "results": {
@@ -129,33 +129,44 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
+    "FROM",
+    "GTA 6",
     "ILLIT",
-    "The Mandalorian",
+    "MMORPG 新作",
     "dota2",
     "lib:BTS",
     "lib:King Gnu",
     "lib:Mrs. GREEN APPLE",
     "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
     "lib:iPhone",
+    "lib:コーヒー",
     "lib:ユニクロ",
     "lib:無印良品",
-    "周杰伦"
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影",
+    "猫用品"
    ],
-   "last_batch": "2026-12-11T06:54:41+00:00",
+   "last_batch": "2026-12-11T09:40:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 406,
+   "prog": 412,
    "prog_day": "2026-12-11",
    "ripe": [
-    "Astrae Oratio",
-    "The Mandalorian",
-    "dota2"
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "a5c36087d570",
+   "sig": "245b362cf07e",
    "token_cap": 1000000,
-   "tokens_today": 500950,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 546588,
+   "why": "整理待ちの記事 169 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -472,12 +483,12 @@
    "runs": 6
   },
   "2026-12-11": {
-   "batches": 21,
-   "cr": 9234300,
-   "cw": 462335,
-   "in": 262,
-   "out": 38353,
-   "runs": 9
+   "batches": 24,
+   "cr": 9874231,
+   "cw": 505546,
+   "in": 282,
+   "out": 40760,
+   "runs": 10
   }
  }
 }
