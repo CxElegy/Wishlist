@@ -2774,6 +2774,62 @@
   "target": 720,
   "v": 3
  },
+ "https://image.gamebase.com.tw/gb_img/9/004/524/4524369.jpg?og=y": {
+  "w": 624,
+  "h": 315,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.428,
+  "local": "pics/55e7131156f08959.webp",
+  "out": [
+   1280,
+   646
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    4,
+    4,
+    4,
+    5,
+    8,
+    28,
+    28,
+    5,
+    4,
+    4,
+    3
+   ],
+   [
+    2,
+    2,
+    4,
+    15,
+    15,
+    15,
+    16,
+    7,
+    4,
+    4,
+    8,
+    8
+   ]
+  ],
+  "c": "#817971",
+  "k": [
+   0.057,
+   0.816,
+   0.942,
+   0.979
+  ],
+  "p": [
+   0.301,
+   0.0,
+   0.541,
+   0.686
+  ]
+ },
  "https://image.news.livedoor.com/newsimage/stf/9/f/9f95c_1767_f67e317f_ea03a41a.jpg": {
   "w": 512,
   "h": 512,
@@ -3339,12 +3395,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.4gamers.com.tw/news-image/f3c46130-4640-4364-9b8b-56be7121adf0.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://img.alicdn.com/i1/3937219703/O1CN01mX4iMPs2WLF1chua_!!3937219703-0-C2M.jpg": {
   "w": 800,
   "h": 800,
@@ -3722,6 +3772,13 @@
    0.802,
    0.893
   ]
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/spice/m_spice-351076.jpg": {
+  "w": 454,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.373
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/sportsseoulweb/m_sportsseoulweb-163848.jpg": {
   "w": 640,
