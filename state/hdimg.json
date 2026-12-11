@@ -1108,12 +1108,6 @@
   "target": 720,
   "v": 3
  },
- "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://attach.setn.com/newsimages/2014/05/09/78724-PH.jpg": {
   "w": 650,
   "h": 432,
@@ -2234,6 +2228,12 @@
   "target": 720,
   "v": 3
  },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
+  "w": 4582,
+  "h": 3124,
+  "target": 720,
+  "v": 3
+ },
  "https://d2l930y2yx77uc.cloudfront.net/production/social_images/2f14f0da12906f8e9a803fb264e9bc9ea99be532.png": {
   "w": 1280,
   "h": 670,
@@ -2279,12 +2279,6 @@
  "https://deadline.com/wp-content/uploads/2026/12/dominic-mclaughlin-harry-potter.jpg?w=1024": {
   "w": 1024,
   "h": 576,
-  "target": 1280,
-  "v": 3
- },
- "https://digg.com/entertainment/7d11mdwo/opengraph-image?6a9dc854e855d953": {
-  "w": 1200,
-  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -3265,6 +3259,52 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jjuxn.img": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.567,
+  "local": "pics/8e2e6912b5ded05b.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    6,
+    6,
+    10,
+    11,
+    19,
+    13,
+    8,
+    3,
+    11,
+    8
+   ],
+   [
+    1,
+    1,
+    5,
+    12,
+    13,
+    19,
+    19,
+    14,
+    11,
+    3,
+    1,
+    1
+   ]
+  ],
+  "c": "#bdb0a3",
+  "k": null,
+  "p": null
+ },
  "https://img.18183.com/image/2026/12/02/2005c3fbcf7741e315b46c883496d13a.jpg@q_80": {
   "w": 720,
   "h": 405,
@@ -3921,6 +3961,12 @@
  "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/188/05.jpg": {
   "w": 1920,
   "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
+ "https://kagit-media.atreez.cc/uploads/2026-12-11/dvk1txr7dgw3uyilo460t3pu.jpg": {
+  "w": 1600,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -5718,6 +5764,12 @@
   "target": 720,
   "v": 3
  },
+ "https://p2.bahamut.com.tw/B/2KU/65/c2315e956fd743f158e5681467215dt5.WEBP?v=1796889445693": {
+  "w": 2560,
+  "h": 1440,
+  "target": 1280,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/72/5f9562e092e60b33f52314475121ft05.WEBP": {
   "w": 1279,
   "h": 720,
@@ -6105,6 +6157,12 @@
  "https://s.eximg.jp/exnews/feed/Nijimen/b5/Nijimen_0000000000676528/Nijimen_0000000000676528_1.jpg": {
   "w": 1120,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/1ff7d06cfe6bf24d0df20bcc8a90969283ffa8f378862a7e922375fd24865c97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.people.time.com%2Fb0a564d8ae318bc1bbbf5e2b5949511e.jpg": {
+  "w": 1200,
+  "h": 677,
   "target": 720,
   "v": 3
  },
@@ -6792,12 +6850,6 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/loki-looking-at-steve-in-avengers-endgame-encore.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {

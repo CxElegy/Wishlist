@@ -65,30 +65,43 @@
   }
  ],
  "_covered": {
-  "漫威电影": 83,
-  "GTA 6": 56,
+  "漫威电影": 98,
+  "GTA 6": 66,
   "dota2": 17,
   "三星手机": 28,
-  "周杰伦": 9,
+  "周杰伦": 12,
   "チェーンソーマン": 15,
   "滑雪": 4,
   "Astrae Oratio": 4,
   "A2O LITE": 2,
   "あつ森": 3,
   "绝区零": 9,
-  "哈利波特剧集": 11,
-  "ILLIT": 6,
+  "哈利波特剧集": 12,
+  "ILLIT": 10,
   "MMORPG 新作": 4,
   "gelato pique": 4,
   "ぐでたま": 3,
-  "猫用品": 3
+  "猫用品": 6
  },
  "GTA 6": [
   {
+   "headline": "「TGA 2026」公布得獎名單 《俠盜獵車手 6》獲年度最佳遊戲等七大獎項肯定",
+   "highlight": "年度最佳遊戲",
+   "blurb": "《GTA 6》在 TGA 2026 橫掃七大獎項，包括年度最佳遊戲，女主角演員 Manni Perez 也獲最佳演出獎。",
+   "weight": "lead",
+   "refs": [
+    57,
+    58,
+    59,
+    64
+   ],
+   "image": "https://p2.bahamut.com.tw/B/2KU/65/c2315e956fd743f158e5681467215dt5.WEBP?v=1796889445693"
+  },
+  {
    "headline": "'GTA VI' blows away entertainment box office sales records, according to Rockstar Games",
    "highlight": "blows away entertainment box office sales records",
-   "blurb": "Rockstar Games says GTA VI has broken entertainment sales records.",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     7,
     53
@@ -108,7 +121,8 @@
     19,
     28,
     32,
-    51
+    51,
+    65
    ]
   },
   {
@@ -129,15 +143,6 @@
    "refs": [
     16,
     42
-   ]
-  },
-  {
-   "headline": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-   "highlight": "350,000",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    9
    ]
   }
  ],
@@ -268,7 +273,8 @@
    "weight": "normal",
    "refs": [
     5,
-    7
+    7,
+    10
    ]
   }
  ],
@@ -427,7 +433,8 @@
    "refs": [
     1,
     6,
-    11
+    11,
+    12
    ],
    "event": {
     "date": "2026-12-25",
@@ -481,7 +488,8 @@
    "blurb": "12月28日放送の音楽特番の第一弾出演者としてILLITが発表された。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    8
    ],
    "event": {
     "date": "2026-12-28",
@@ -513,6 +521,15 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "ILLIT’s Wonhee draws backlash over expletive on “Running Man”",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -630,6 +647,15 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "慢性腎臓病から引き起こされやすい6つのトラブルとは?予防法も解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ]
