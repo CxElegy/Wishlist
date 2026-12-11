@@ -1,32 +1,32 @@
 {
- "admin": "c0c697eeddcf",
- "admin-ai": "8a5461dffa44",
+ "admin": "1a1b7596acc8",
+ "admin-ai": "b75971fdd707",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "c30b6c6f"
+   "9853d596"
   ],
   "tokens": [
    "AI 編集のトークン",
    "9bf4a5c2"
   ]
  },
- "admin-boards": "6b809ba86483",
+ "admin-boards": "fc7bb0549d02",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "0f6bde34"
+   "fdc3a03b"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "c8c84f175b80",
+ "admin-emblem": "ad0df8f0656f",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "362ca320"
+   "ae3b3043"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "a5fe9be8abf2",
+ "admin-now": "9c08c797fe41",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "ec90c29e"
+   "21b66fd5"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "56aa3520"
+   "0dd06599"
   ],
   "term-panel": [
    "ライブログ",
-   "b75d543c"
+   "bb066d28"
   ]
  },
- "admin-system": "bea11d23bbdb",
+ "admin-system": "4636664692a8",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "3ff694ea"
+   "629c5428"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "cc9dada0"
+   "a46697b1"
   ]
  },
  "admin_marks": {},
- "heat": "0794b4d63b21",
+ "heat": "48b35cb3e415",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "c34eb513"
+   "570d4f91"
   ],
   "ranking": [
    "ランキング",
-   "aa9fd4a4"
+   "1434c333"
   ]
  },
- "index": "7b1d1411a6b5",
+ "index": "0c6a704a4b3a",
  "index_marks": {
   "front": [
    "トップ",
-   "87fdf7a4"
+   "81c9968d"
   ],
   "picks": [
    "気になるかも？",
@@ -105,47 +105,47 @@
   ],
   "w-0242c181": [
    "dota2",
-   "e7be8e55"
+   "78123270"
   ],
   "w-130724c0": [
    "猫用品",
-   "3c6a201a"
+   "ddca4894"
   ],
   "w-2309d720": [
    "ぐでたま",
-   "dd3b49d1"
+   "8766e4d1"
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "3ef61f84"
+   "4254aaf5"
   ],
   "w-3f993d04": [
    "漫威电影",
-   "e98f8143"
+   "fd0af3b6"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
-   "6b57dbc8"
+   "901833d3"
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "07f336bc"
+   "b927e4ca"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "2cd3c42b"
+   "e2108665"
   ],
   "w-6676e624": [
    "三星手机",
-   "940bb2a6"
+   "a9069b03"
   ],
   "w-79b3c280": [
    "滑雪",
-   "27f1c11d"
+   "190853f7"
   ],
   "w-7a894105": [
    "周杰伦",
-   "a34daa9c"
+   "b92390a9"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -153,11 +153,11 @@
   ],
   "w-b867582f": [
    "あつ森",
-   "27193465"
+   "432114ef"
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "3b3a6ac0"
+   "349b9094"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -165,37 +165,37 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "7c6997d4"
+   "10d09d6f"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "119636eb"
+   "eaa65ffa"
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "d9c2e62a"
+   "73f6c63c"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "e27ace5c"
+   "1fc0f7c3"
   ],
   "w-da15ac21": [
    "Vaundy",
-   "24546a8b"
+   "08a605a1"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "d6fdcc6b"
+   "a8c89631"
   ],
   "w-edd2b6ae": [
    "ILLIT",
-   "4c1da577"
+   "d73ccb88"
   ],
   "w-f303ad09": [
    "绝区零",
-   "ad7b02cc"
+   "6901f92e"
   ]
  },
- "updated": "12.12 03:18",
+ "updated": "12.12 03:28",
  "wishlist": "e02b8a3262cd"
 }
