@@ -1,6 +1,6 @@
 {
  "admin": "78d6d1f0c37e",
- "admin-ai": "04d25f261145",
+ "admin-ai": "a9b25f14f7d5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
@@ -8,7 +8,7 @@
   ],
   "tokens": [
    "AI 編集のトークン",
-   "3f84cbd3"
+   "256505ce"
   ]
  },
  "admin-boards": "3cc476c3896a",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "bdc4a6127fac",
+ "admin-emblem": "a42e6b87ce4e",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "dec0c85f"
+   "a072e21d"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,7 +43,7 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "91dfdd27c428",
+ "admin-now": "23af2ce37204",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "27287567"
+   "231d0085"
   ]
  },
- "admin-system": "13bc3c70d485",
+ "admin-system": "c44c9fafd26f",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "9415e663"
+   "99c65c53"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "90cb57e2"
+   "48f457f5"
   ]
  },
  "admin_marks": {},
@@ -196,6 +196,6 @@
    "177992a4"
   ]
  },
- "updated": "12.11 14:26",
+ "updated": "12.11 14:31",
  "wishlist": "b999520bdab6"
 }
