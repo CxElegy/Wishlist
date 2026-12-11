@@ -2056,35 +2056,52 @@
 "tokens": 171560
 },
 {
-"at": "2026-12-11T13:48:10+00:00",
-"text": "2026-12-11 第 12 バッチを出刊：FROM（1 版面・1 本・残り 1 版面） · token 新規入力 709・キャッシュ読み 17.2万・出力 521",
+"at": "2026-12-11T13:54:17+00:00",
+"text": "2026-12-11 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 12（18 版面・69 本・残り 1 版面） · token 新規入力 4.1万・キャッシュ読み 35.6万・出力 1,444",
 "level": "ok",
 "res": {
 "cpu": 4,
-"load": 0.59,
+"load": 0.6,
 "mem_total": 16868691968,
-"mem_free": 16081498112,
-"disk_used": 10487709696,
-"disk_free": 63322812416,
+"mem_free": 16069718016,
+"disk_used": 10441732096,
+"disk_free": 63368790016,
 "disk_total": 73810522112,
-"peak": 477425664
+"peak": 475742208
 },
-"batch": 12,
+"batch": 1,
 "boards": [
-"FROM"
+"A2O LITE",
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"The Mandalorian",
+"Vaundy",
+"dota2",
+"gelato pique",
+"ぐでたま",
+"チェーンソーマン",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"滑雪",
+"漫威电影",
+"猫用品"
 ],
-"stories": 1,
+"stories": 69,
 "left": 1,
 "edited": 19,
-"run": 1796992647.26746,
+"run": null,
 "tok": {
-"in": 4,
-"cw": 705,
-"cr": 171960,
-"out": 521,
-"calls": 2,
+"in": 12,
+"cw": 41329,
+"cr": 355791,
+"out": 1444,
+"calls": 6,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 173190
+"tokens": 398576
 }
 ]
