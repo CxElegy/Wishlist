@@ -36,12 +36,6 @@
   "target": 720,
   "v": 3
  },
- "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b16cb81f7907b681e3d81b9/1796986829070/Screenshot+2026-12-07+at+7.16.35%E2%80%AFAM.jpg?format=1500w": {
-  "w": 2500,
-  "h": 1288,
-  "target": 1280,
-  "v": 3
- },
  "http://www.gameand.co.kr/news/photo/202612/16439_101125_952.jpg": {
   "w": 800,
   "h": 533,
@@ -2137,6 +2131,12 @@
  "https://d1nslcd7m2225b.cloudfront.net/Pictures/1024x536/1/0/5/1494105_avengers_612684.jpg": {
   "w": 1024,
   "h": 536,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01M9G6G4DHG6W965WKECDXJHTE/20261210_144242_2163996937.webp": {
+  "w": 4582,
+  "h": 3124,
   "target": 720,
   "v": 3
  },
@@ -7238,12 +7238,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.91NOqWziEHgJB8TLNTwMBQ&pid=News&w=700": {
-  "w": 700,
-  "h": 345,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C-LC96qXGfVdNwKO-8hX3g&pid=News&w=700": {
   "w": 700,
   "h": 377,
@@ -7423,6 +7417,12 @@
  "https://www.bing.com/th?id=ONUT.PSk2XSsFqOe42pnW6THTyw&pid=News&w=700": {
   "w": 700,
   "h": 525,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.PvGz-XDOL90t6W3SR-HSyg&pid=News&w=700": {
+  "w": 700,
+  "h": 360,
   "target": 720,
   "v": 3
  },
