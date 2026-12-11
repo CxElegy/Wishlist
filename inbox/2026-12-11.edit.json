@@ -15,7 +15,9 @@
     39,
     51,
     46,
-    55
+    55,
+    81,
+    80
    ],
    "image": "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700"
   },
@@ -25,7 +27,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    64
    ]
   },
   {
@@ -62,22 +65,23 @@
   }
  ],
  "_covered": {
-  "漫威电影": 61,
-  "GTA 6": 46,
+  "漫威电影": 83,
+  "GTA 6": 56,
   "dota2": 17,
-  "三星手机": 22,
-  "周杰伦": 5,
-  "チェーンソーマン": 12,
+  "三星手机": 28,
+  "周杰伦": 9,
+  "チェーンソーマン": 15,
   "滑雪": 3,
   "Astrae Oratio": 4,
   "A2O LITE": 2,
   "あつ森": 1,
   "绝区零": 9,
   "哈利波特剧集": 11,
-  "ILLIT": 2,
+  "ILLIT": 6,
   "MMORPG 新作": 4,
   "gelato pique": 4,
-  "ぐでたま": 3
+  "ぐでたま": 3,
+  "猫用品": 3
  },
  "GTA 6": [
   {
@@ -86,7 +90,8 @@
    "blurb": "Rockstar Games says GTA VI has broken entertainment sales records.",
    "weight": "lead",
    "refs": [
-    7
+    7,
+    53
    ],
    "image": "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png"
   },
@@ -102,7 +107,8 @@
     31,
     19,
     28,
-    32
+    32,
+    51
    ]
   },
   {
@@ -220,7 +226,10 @@
     15,
     16,
     17,
-    19
+    19,
+    25,
+    23,
+    24
    ]
   },
   {
@@ -258,7 +267,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    7
    ]
   }
  ],
@@ -271,7 +281,8 @@
    "refs": [
     5,
     1,
-    4
+    4,
+    15
    ],
    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jhfWf.img"
   },
@@ -291,7 +302,8 @@
    "weight": "normal",
    "refs": [
     9,
-    12
+    12,
+    13
    ]
   }
  ],
@@ -466,6 +478,33 @@
     "date": "2026-12-28",
     "label": "放送"
    }
+  },
+  {
+   "headline": "LE SSERAFIM、ILLIT、KATSEYEが豪華コラボ 配信シングルリリース＆初ステージ決定",
+   "highlight": "初ステージ決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "活動休止中のILLIT・MOKA、Weverse再開 復帰を予告「ゆっくり待っていていただけたらと思います…!!」",
+   "highlight": "復帰を予告",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "ILLIT's Wonhee addresses rumors of conflict with Moka over viral cheek-pinch clip",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "MMORPG 新作": [
@@ -561,6 +600,27 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "ペット家電は「便利」の次へ。PETLIBRO、「食事・飲水・排泄」を健康データに",
+   "highlight": "健康データ",
+   "blurb": "PETLIBROは健康に焦点を当てたペット家電のラインナップを拡充し、食事・飲水・排泄を健康データとして扱う。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://36kr.jp/uploads/2026/11/v2_377b42b956a44c7ea0cccce2010f7ca9@6022551_oswg3756957oswg2248oswg1486_img_png-1024x677-kr36-a504542-g1-530b393b10f9549adb463a97ca499233-f24333371dd0ef76.webp"
+  },
+  {
+   "headline": "猫が『捻挫』をしてしまったときのサイン4つ 病院に連れて行くべき?受診の目安も解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
