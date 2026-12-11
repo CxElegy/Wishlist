@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-11T08:18:06+00:00",
+ "checked": "2026-12-11T09:18:11+00:00",
  "fired": {
   "at": "2026-12-11T06:33:08+00:00",
   "results": {
@@ -147,11 +147,15 @@
    "need": true,
    "prog": 406,
    "prog_day": "2026-12-11",
-   "ripe": [],
-   "sig": "f13d1fa658d2",
+   "ripe": [
+    "Astrae Oratio",
+    "The Mandalorian",
+    "dota2"
+   ],
+   "sig": "a5c36087d570",
    "token_cap": 1000000,
    "tokens_today": 500950,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
