@@ -10,7 +10,9 @@
     4,
     16,
     10,
-    14
+    14,
+    21,
+    27
    ],
    "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/764/432/gettyimages-2308707940-scaled.jpg?ve=1&tl=1"
   },
@@ -23,7 +25,10 @@
     2,
     6,
     11,
-    7
+    7,
+    28,
+    17,
+    26
    ]
   },
   {
@@ -71,7 +76,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    18
    ]
   },
   {
@@ -143,7 +149,8 @@
    "weight": "lead",
    "refs": [
     3,
-    4
+    4,
+    10
    ],
    "image": "https://www.bing.com/th?id=ONUT.yMR7yYjJR17rWjfBVw997A&pid=News&w=640"
   },
@@ -173,6 +180,16 @@
    "refs": [
     6
    ]
+  },
+  {
+   "headline": "Galaxy S27 Screen and Battery Repairs Could Cost Less Than the Galaxy S26's",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    7
+   ]
   }
  ],
  "FROM": [
@@ -200,14 +217,14 @@
   }
  ],
  "_covered": {
-  "GTA 6": 16,
-  "漫威电影": 14,
+  "GTA 6": 33,
+  "漫威电影": 38,
   "周杰伦": 7,
-  "三星手机": 6,
+  "三星手机": 15,
   "FROM": 5,
   "Astrae Oratio": 3,
-  "dota2": 3,
-  "哈利波特剧集": 3,
+  "dota2": 11,
+  "哈利波特剧集": 11,
   "绝区零": 3,
   "あつ森": 2,
   "日本顶级网球赛事": 2,
@@ -251,8 +268,10 @@
    "blurb": "DOTA2 同时在线玩家峰值突破110万，时隔十年回到2016年的水平。",
    "weight": "lead",
    "refs": [
-    3
-   ]
+    3,
+    8
+   ],
+   "image": "http://tu.duoduocdn.com/uploads/news/day_261211/202612111011295356_thumb.jpg"
   },
   {
    "headline": "“他是做什么的？是中国酋长吗？”这黑暗产业我算是见识了",
@@ -261,6 +280,15 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "TGA 2026電競獎項揭曉 英雄聯盟奪最佳電競遊戲、Yatoro封最佳選手",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -271,8 +299,14 @@
    "blurb": "Deadline reports J.K. Rowling will not attend the London premiere of HBO's Harry Potter series.",
    "weight": "lead",
    "refs": [
-    1
-   ]
+    1,
+    8,
+    4,
+    6,
+    9,
+    7
+   ],
+   "image": "https://i.guim.co.uk/img/media/5cecfc2574f75c6943f443d172c98f368a2b6da0/3_0_6652_5326/master/6652.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=b6daa871522bf3c108c0cc13eddca23e"
   },
   {
    "headline": "New Look at Harry Potter Series Teases Iconic Moments",
@@ -289,7 +323,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    11
+   ]
+  },
+  {
+   "headline": "Grace Campbell to boycott HBO’s Harry Potter series over JK Rowling’s trans campaigning",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
