@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "8053ace32a6c",
+ "edit_sig": "bea810fcf338",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -647,24 +647,29 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "元世界4位の錦織圭が、木下グループジャパンオープンで現役最後の公式戦に臨んだ。",
      "date": "2026-12-11",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "元世界4位の錦織圭、現役最後の公式戦 [木下グループジャパンオープンテニス] (テニスマガジンONLINE)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOTVibXczM2J2UUJFcTV6cVBZMS1sZmoyaDJ4TU5IM2xjTWFmSHNrTHowWFpDVV90WW90bm80SEFINFRqUF9xaXQ2YjZFcUNNdDNXckRLbzhrb2ZRek9zSUJkUTcyMFg1UXQxaGllb2w2dkJCbXZKNXpqSDNBYlczNmVrWXRPNFNWWmtwaTF3?oc=5"
+     "headline": "元世界4位の錦織圭、現役最後の公式戦 [木下グループジャパンオープンテニス]",
+     "highlight": "現役最後の公式戦",
+     "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbKO4yRvCMedPqwW7GIyRes6Dq0-b0horielnHQmI9zAruanx6ZKZWl6cDtpTc45KsWtFHrAtf0hY-u3uVJ2J_0vwb3XyyKGnBDcA-AiRgVr8i_xiyB76dzWC-cmpqoEog==",
+     "image_via": "AI 挑选",
+     "url": "https://news.yahoo.co.jp/articles/e6a7feca414f32acd429301004f32d1e739ac92f/images/000",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-11",
-     "n": 2,
-     "source": "Dellows News",
-     "title": "東建コーポレーション、東レ パン パシフィック オープン 2026に協賛へ",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZVlMVDI5NHlubHdRUjZ4YnVEeThHSHNFZHF0YTdsb2hUS0RvUndVaEJCQ0ZmbnFoTzFjT1dndlB1alpUeWk1ZkQyUWI2T3VYSl83ZENMM1lMdF8yWnVEREVJb1BrUmtG?oc=5"
+     "headline": "東建コーポレーション、東レ パン パシフィック オープン 2026に協賛へ",
+     "highlight": "",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/10/627780_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/627780/?from=related-reading-list",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",

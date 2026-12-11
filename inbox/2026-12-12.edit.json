@@ -209,7 +209,8 @@
   "dota2": 3,
   "哈利波特剧集": 3,
   "绝区零": 3,
-  "あつ森": 2
+  "あつ森": 2,
+  "日本顶级网球赛事": 2
  },
  "Astrae Oratio": [
   {
@@ -334,6 +335,27 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "日本顶级网球赛事": [
+  {
+   "headline": "元世界4位の錦織圭、現役最後の公式戦 [木下グループジャパンオープンテニス]",
+   "highlight": "現役最後の公式戦",
+   "blurb": "元世界4位の錦織圭が、木下グループジャパンオープンで現役最後の公式戦に臨んだ。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbKO4yRvCMedPqwW7GIyRes6Dq0-b0horielnHQmI9zAruanx6ZKZWl6cDtpTc45KsWtFHrAtf0hY-u3uVJ2J_0vwb3XyyKGnBDcA-AiRgVr8i_xiyB76dzWC-cmpqoEog=="
+  },
+  {
+   "headline": "東建コーポレーション、東レ パン パシフィック オープン 2026に協賛へ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
