@@ -1,51 +1,5 @@
 [
 {
-"at": "2026-12-09T12:13:52+00:00",
-"text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作 ほか 9（15 版面・55 本・残り 2 版面） · token 新規入力 5.9万・キャッシュ読み 156.1万・出力 6,608",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.72,
-"mem_total": 16868741120,
-"mem_free": 15899746304,
-"disk_used": 10469990400,
-"disk_free": 63340531712,
-"disk_total": 73810522112,
-"peak": 665116672
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"あつ森",
-"ぐでたま",
-"チェーンソーマン",
-"三星手机",
-"周杰伦",
-"哈利波特剧集",
-"日本顶级网球赛事",
-"漫威电影",
-"绝区零"
-],
-"stories": 55,
-"left": 2,
-"edited": 21,
-"run": null,
-"tok": {
-"in": 40,
-"cw": 59372,
-"cr": 1560895,
-"out": 6608,
-"calls": 21,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1626915
-},
-{
 "at": "2026-12-09T12:18:36+00:00",
 "text": "2026-12-09 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、MMORPG 新作 ほか 10（16 版面・59 本・残り 1 版面） · token 新規入力 6.1万・キャッシュ読み 173.9万・出力 7,261",
 "level": "ok",
@@ -2133,5 +2087,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 79561
+},
+{
+"at": "2026-12-11T13:20:31+00:00",
+"text": "2026-12-11 第 7 バッチを出刊：dota2（1 版面・3 本・残り 1 版面） · token 新規入力 927・キャッシュ読み 7.9万・出力 401",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.6,
+"mem_total": 16868691968,
+"mem_free": 15935217664,
+"disk_used": 10469507072,
+"disk_free": 63341015040,
+"disk_total": 73810522112,
+"peak": 644571136
+},
+"batch": 7,
+"boards": [
+"dota2"
+],
+"stories": 3,
+"left": 1,
+"edited": 18,
+"run": 1796992647.26746,
+"tok": {
+"in": 2,
+"cw": 925,
+"cr": 79087,
+"out": 401,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 80415
 }
 ]

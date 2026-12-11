@@ -40,7 +40,6 @@
   "https://topics.smt.docomo.ne.jp/article/ftnews/trend/ftnews-f2c28ac47b4f34b4bd00cfe7c51f4c816401aa09": "https://img.topics.smt.news.goo.ne.jp/picture/ftnews/m_ftnews-f2c28ac47b4f34b4bd00cfe7c51f4c816401aa09.jpg",
   "https://toyamadays.com/archives/49088515.html": "https://livedoor.blogimg.jp/itotaku77-toyama/imgs/1/7/170fef60-s.jpg",
   "https://universe.oneone.com.tw/posts/7565": "https://d89889xojlqhy.cloudfront.net/upload/featured/6b442823650d0b020cfa04aa7c775a73.jpg",
-  "https://v.qq.com/x/page/l08322k6k2g.html": "https://www.bing.com/th?id=ONUT.iPutfPGZ3aD5G6w653YGDg&pid=News&w=496",
   "https://wdwnt.com/2026/12/coordinating-adult-and-youth-mandalorian-sweatshirts-available-at-disneys-hollywood-studios/": "https://r2-media.wdwnt.com/2026/12/WDW-DHS-Galaxys-Edge-Mandalorian-Shirts-December-2026-3feat.jpeg",
   "https://www.4gamers.com.tw/news/detail/83822/racinfinity-revealed-siphon-game-studio-former-girls-frontline-developers-engine-girl-racing-rpg": "https://img.4gamers.com.tw/news-image/7ccbd675-b666-4d64-92a1-97b2f5a83e1c.jpg",
   "https://www.4gamers.com.tw/news/detail/83881/sea-of-remnants-cbt-review": "https://img.4gamers.com.tw/news-image/9481fa68-6df7-44aa-b3b4-6a003a875ac1.jpg",
@@ -71,6 +70,7 @@
   "https://www.sina.cn/news/detail/5373641777746533.html": "http://wx2.sinaimg.cn/middle/008KoXdrly1ijsoay5r33j30v40v4n4l.jpg",
   "https://www.sina.cn/news/detail/5374276129786942.html": "http://wx4.sinaimg.cn/middle/008IjAbEgy1ijus6peb0lj3096096jrn.jpg",
   "https://www.sina.cn/news/detail/5374337231880370.html": "http://wx1.sinaimg.cn/middle/b7f1eed1gy1ijuz6vw3k9j20wr0i6wfg.jpg",
+  "https://www.sina.cn/news/detail/5374766027375025.html": "http://wx1.sinaimg.cn/middle/006ZneWLly1ijwcfesh4wj314i1tx170.jpg",
   "https://www.sohu.com/a/1113456010_120814886": "https://www.bing.com/th?id=ONUT.D79ek1VLP_66x7odC40dSw&pid=News&w=700",
   "https://www.sohu.com/a/1113551796_99969083": "https://www.bing.com/th?id=ONUT.GSTbBmIJKH4tWAqi1CE-OQ&pid=News&w=524",
   "https://www.vogue.com.tw/article/2026-dec-%E7%BE%8E%E5%A6%9D%E6%96%B0%E5%93%81part1": "https://media.vogue.com.tw/photos/6b17a41b01f375961b91441f/16:9/w_1280,c_limit/FotoJet%20-%202026-12-08T143043.218.jpg",
@@ -1072,6 +1072,39 @@
   },
   {
    "batch": 2,
+   "because": "dota2",
+   "date": "2026-12-10",
+   "hits": [
+    "动物 / 角色造型"
+   ],
+   "image": "http://wx1.sinaimg.cn/middle/006ZneWLly1ijwcfesh4wj314i1tx170.jpg",
+   "kind": "board",
+   "liked": "スタバ×ポケモン、どの商品が売れる？発売前に人気商品を予想",
+   "score": 8,
+   "source": "新浪网",
+   "taste": [
+    [
+     "动物 / 角色造型",
+     9
+    ],
+    [
+     "ポケモン",
+     2
+    ],
+    [
+     "作品:dota2",
+     1
+    ]
+   ],
+   "title": "还有三天就收官，导师组饼子查理斯谁能先冲进去？|dota2|宝可梦|张子豪|查理斯|右手|骇客|朝朝|南枫|饼子_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5374766027375025.html",
+   "words": [
+    "ポケモン"
+   ],
+   "work": "dota2"
+  },
+  {
+   "batch": 2,
    "because": "ILLIT",
    "date": "2026-12-10",
    "hits": [],
@@ -1146,7 +1179,7 @@
    "work": "ILLIT"
   },
   {
-   "batch": 2,
+   "batch": 3,
    "because": "チェーンソーマン",
    "date": "2026-12-10",
    "hits": [],
@@ -1251,7 +1284,7 @@
    "work": "Astrae Oratio"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "周杰伦",
    "date": "2026-12-10",
    "hits": [],
@@ -1356,7 +1389,7 @@
    "work": "ぐでたま"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "哈利波特剧集",
    "date": "2026-12-10",
    "hits": [],
@@ -1461,7 +1494,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "Vaundy",
    "date": "2026-12-08",
    "hits": [],
@@ -1480,27 +1513,6 @@
    "url": "https://t.co/niLZqFpWh2",
    "words": [],
    "work": "Vaundy"
-  },
-  {
-   "batch": 6,
-   "because": "dota2",
-   "date": "2026-12-08",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.iPutfPGZ3aD5G6w653YGDg&pid=News&w=496",
-   "kind": "board",
-   "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
-   "score": 5,
-   "source": "腾讯视频",
-   "taste": [
-    [
-     "作品:dota2",
-     1
-    ]
-   ],
-   "title": "DOTA2〔全场最佳〕重庆major第五日，秘密VP两大魔王之间的较量，让人赏心",
-   "url": "https://v.qq.com/x/page/l08322k6k2g.html",
-   "words": [],
-   "work": "dota2"
   },
   {
    "batch": 6,
@@ -1942,11 +1954,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1954,11 +1966,11 @@
    8
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
