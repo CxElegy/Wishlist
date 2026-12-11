@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "ddda568756ba",
+ "edit_sig": "dcea7e76d58b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1136,17 +1136,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "The Direct",
-     "title": "'From' Season 5 Won't Be MGM+'s First Major Show of 2027 Despite Its Netflix Surge In November",
-     "url": "https://thedirect.com/article/from-seson-5-show-netflix-mgm-plus-2027"
+     "headline": "'From' Season 5 Won't Be MGM+'s First Major Show of 2027 Despite Its Netflix Surge In November",
+     "highlight": "",
+     "image": "https://images.thedirect.com/media/article_full/1000014990.jpg",
+     "image_via": "og:image",
+     "url": "https://thedirect.com/article/from-seson-5-show-netflix-mgm-plus-2027",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
