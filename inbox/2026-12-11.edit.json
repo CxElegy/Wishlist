@@ -83,7 +83,7 @@
   "あつ森": 3,
   "绝区零": 9,
   "哈利波特剧集": 16,
-  "ILLIT": 15,
+  "ILLIT": 19,
   "MMORPG 新作": 7,
   "gelato pique": 4,
   "ぐでたま": 3,
@@ -687,7 +687,8 @@
    "weight": "normal",
    "refs": [
     9,
-    15
+    15,
+    17
    ]
   },
   {
@@ -706,6 +707,15 @@
    "weight": "normal",
    "refs": [
     12
+   ]
+  },
+  {
+   "headline": "ILLITが語る躍動の2026年──「It’s Me」の熱狂、何色にもなれるグループの可能性",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
    ]
   }
  ],
