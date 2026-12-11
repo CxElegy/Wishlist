@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "8b5a8047083b",
+ "edit_sig": "c476a2b54fb8",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -678,29 +678,6 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 16,
-     "source": "Playasia Blog",
-     "title": "Toys of the Week Featuring Final Fantasy VII, Hatsune Miku, Chainsaw Man The Movie Reze Arc & More!",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOWtfb2hvNmktSWZFZWI2TmxoTElZeXRHaktvMzlNLU9FM0dYUnpTVWJCZTc3ZlVScHlfVXBVVDFHeHhXT3dzUGxQN2Fvb3VqOHVMZXk2VlFDMHZoVzByUEpmMGlXek42NUpJa3RwQmw5eUtXMGtab2Q4aXJ3cmIzNGRvbWpfdmZhZlNodnJsdE51VUtTVXRpNElMTWRaN1Zvay1kUC1QVlhJczdBRzNlNjRDel9qRktJQWtQSw?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 17,
-     "source": "4Gamers",
-     "title": "劇場版《鏈鋸人 蕾潔篇》PLAZA台北快閃店聖誕節開幕 望月KEI聯名商品公開",
-     "url": "https://www.4gamers.com.tw/news/detail/83912/chainsaw-man-reze-arc-plaza-taipei-christmas-pop-up-store-kei-mochizuki-collab-goods"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 18,
-     "source": "蕃新聞",
-     "title": "《鏈鋸人 蕾潔篇》快閃店12/25登陸西門 周邊搶先日本開賣",
-     "url": "https://n.yam.com/Article/20261211540546"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -731,6 +708,21 @@
      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/2630d201-89e8-4e19-a55f-ae3465e69439-1.jpeg?w=1600&h=900&fit=crop",
      "image_via": "og:image",
      "url": "https://www.cbr.com/chainsaw-man-assassins-arc-anime-santa-claus-hint/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "event": {
+      "date": "2026-12-25",
+      "label": "快閃店",
+      "place": "台北 西門"
+     },
+     "headline": "劇場版《鏈鋸人 蕾潔篇》PLAZA台北快閃店聖誕節開幕 望月KEI聯名商品公開",
+     "highlight": "聖誕節開幕",
+     "image": "https://img.4gamers.com.tw/news-image/f3c46130-4640-4364-9b8b-56be7121adf0.jpg",
+     "image_via": "og:image",
+     "url": "https://www.4gamers.com.tw/news/detail/83912/chainsaw-man-reze-arc-plaza-taipei-christmas-pop-up-store-kei-mochizuki-collab-goods",
      "weight": "normal"
     }
    ],
@@ -854,7 +846,7 @@
      "highlight": "Ver.3.4",
      "image": null,
      "source": "Howl.Link",
-     "source_icon": "https://www.youtube.com/s/desktop/edd99d59/img/favicon_144x144.png",
+     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/SNMhGbCxPK",
      "weight": "normal"
     },
