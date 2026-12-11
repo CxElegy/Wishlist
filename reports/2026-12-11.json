@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "2d1c969a68cb",
+ "edit_sig": "a079782ea279",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -163,15 +163,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-10",
-     "n": 4,
-     "source": "日本経済新聞",
-     "title": "最強「ゴジラ」エルニーニョ、海面水温4.6度高 暖冬でスキー場警戒",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfS0ZERURXcHBMRnBiZG9jcm9IRjBidG9yMENGMWRLMWhPM3RKakM5M2VmaXRDYTBPVFp1aDViWXVIM0s2c1YxVVlCeTNTNHRydDV6bUhhZVdXbXBGamUyS2dwQkJhendQdFMxVw?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -202,6 +193,16 @@
      "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1617057_1.jpg",
      "image_via": "og:image",
      "url": "https://news.dellows.jp/1617057/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "最強「ゴジラ」エルニーニョ、海面水温4.6度高 暖冬でスキー場警戒",
+     "highlight": "暖冬でスキー場警戒",
+     "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4006721009122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=bf80370e32fa6bdc491a8100b5ac19b3",
+     "image_via": "og:image",
+     "url": "https://www.nikkei.com/article/DGXZQOUD023FZ0S6A201C2000000/",
      "weight": "normal"
     }
    ],
@@ -658,40 +659,6 @@
   {
    "cover": null,
    "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-05",
-     "n": 2,
-     "source": "게임와이(GameY)",
-     "title": "\"동숲에 견줄 만\"...호요버스 '쁘띠플래닛' 해외 리뷰 8점",
-     "url": "https://www.gamey.kr/news/articleView.html?idxno=3020238"
-    },
-    {
-     "date": "2026-12-06",
-     "n": 3,
-     "source": "Howl.Link",
-     "title": "｛あつ森｝素朴ナチュラルな島┆山の上に佇む教会とルピナスの花 ┆ Animal Crossing",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1wMWkwV1pIUkxFUVl5dU0wTlhhTnZUalRiRlhoVGpscVFGcHVEc3kxdmVxQi12YXY2X3NZ?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
    "name": "周杰伦",
    "section": "演出",
    "stories": [
@@ -877,8 +844,8 @@
      "date": "2026-12-05",
      "headline": "ペット家電は「便利」の次へ。PETLIBRO、「食事・飲水・排泄」を健康データに",
      "highlight": "健康データ",
-     "image": "https://36kr.jp/uploads/2026/11/v2_20231fdfd3e84cfdac66d8f48c50118f@6022551_oswg3276260oswg2210oswg1480_img_png-kr36-a504540-g1-0bc4c3770f6db8c046db63080918a8a1-b5a23c63a61b5173.jpeg",
-     "image_via": "og:image",
+     "image": "https://36kr.jp/uploads/2026/11/v2_377b42b956a44c7ea0cccce2010f7ca9@6022551_oswg3756957oswg2248oswg1486_img_png-1024x677-kr36-a504542-g1-530b393b10f9549adb463a97ca499233-f24333371dd0ef76.webp",
+     "image_via": "AI 挑选",
      "url": "https://36kr.jp/504539/",
      "weight": "lead"
     },
@@ -1027,6 +994,31 @@
     "bg": "#14161A",
     "fg": "#E8EAEC",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-10",
+    "headline": "衝撃の大発見！今までずっと「秘密基地の入り口の鍵」が閉まっていたお話（笑）",
+    "url": "https://note.com/firm_alpaca2850/n/n481e7a33468b"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "sans",
     "split": true
    }
   },
