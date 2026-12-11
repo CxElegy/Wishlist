@@ -3890,12 +3890,6 @@
   "target": 720,
   "v": 3
  },
- "https://inews.gtimg.com/news_ls/OnVa_7E4pVRBUD6_1-bVmjukNY_iD4OFI5XVUTaGAi5GQAA/0": {
-  "w": 1440,
-  "h": 1920,
-  "target": 1280,
-  "v": 3
- },
  "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3951,6 +3945,12 @@
    0.742,
    0.814
   ]
+ },
+ "https://inews.gtimg.com/om_ls/Ok6ct27uG3PBsgdVu3Cjdjf_yy806aX2ScrVYIAtEOzXEAA/0": {
+  "w": 540,
+  "h": 720,
+  "target": 720,
+  "v": 3
  },
  "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-204426-1024x615.png": {
   "w": 1024,
@@ -6946,6 +6946,12 @@
   "w": 1500,
   "h": 844,
   "target": 720,
+  "v": 3
+ },
+ "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-ultra-screen.JPG?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-camera.JPG?w=1600&h=900&fit=crop": {
