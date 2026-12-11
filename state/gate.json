@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-11T19:37:33+00:00",
+ "changed": true,
+ "checked": "2026-12-11T20:18:01+00:00",
  "fired": {
   "at": "2026-12-11T19:37:33+00:00",
   "results": {
@@ -130,33 +130,28 @@
     "sig": "6f493b1d2f7a"
    },
    "items": [
-    "BLEACH Mirrors High",
-    "ILLIT",
     "MMORPG 新作",
     "gelato pique",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:世界最強の魔女、始めました",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収",
+    "lib:転生したら剣でした 第2期",
     "滑雪"
    ],
-   "last_batch": "2026-12-11T18:47:50+00:00",
+   "last_batch": "2026-12-11T19:50:48+00:00",
    "last_error": {},
    "need": true,
-   "prog": 80,
+   "prog": 90,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "BLEACH Mirrors High",
-    "ILLIT"
-   ],
-   "sig": "6f493b1d2f7a",
+   "ripe": [],
+   "sig": "8a6be4dc2fbf",
    "token_cap": 1000000,
-   "tokens_today": 76951,
-   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 123004,
+   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -480,12 +475,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 4,
-   "cr": 1506408,
-   "cw": 66983,
-   "in": 38,
-   "out": 9930,
-   "runs": 2
+   "batches": 6,
+   "cr": 2284856,
+   "cw": 110141,
+   "in": 62,
+   "out": 12801,
+   "runs": 3
   }
  }
 }
