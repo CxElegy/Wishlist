@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-11T10:29:52+00:00",
+ "changed": true,
+ "checked": "2026-12-11T11:18:05+00:00",
  "fired": {
   "at": "2026-12-11T10:29:52+00:00",
   "results": {
@@ -127,46 +127,31 @@
     "sig": "245b362cf07e"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "dota2",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:iPhone",
-    "lib:コーヒー",
-    "lib:ユニクロ",
+    "lib:F1",
+    "lib:NBA",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "lib:無印良品",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-11T09:40:32+00:00",
+   "last_batch": "2026-12-11T10:38:36+00:00",
    "last_error": {},
    "need": true,
-   "prog": 412,
+   "prog": 484,
    "prog_day": "2026-12-11",
-   "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影"
-   ],
-   "sig": "245b362cf07e",
+   "ripe": [],
+   "sig": "f118c4afa3b7",
    "token_cap": 1000000,
-   "tokens_today": 546588,
-   "why": "整理待ちの記事 169 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 614466,
+   "why": "整理待ちの記事 103 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -483,12 +468,12 @@
    "runs": 6
   },
   "2026-12-11": {
-   "batches": 24,
-   "cr": 9874231,
-   "cw": 505546,
-   "in": 282,
-   "out": 40760,
-   "runs": 10
+   "batches": 25,
+   "cr": 10954681,
+   "cw": 569374,
+   "in": 310,
+   "out": 44782,
+   "runs": 11
   }
  }
 }
