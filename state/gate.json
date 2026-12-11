@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-11T22:35:15+00:00",
+ "changed": true,
+ "checked": "2026-12-11T23:17:49+00:00",
  "fired": {
   "at": "2026-12-11T22:35:15+00:00",
   "results": {
@@ -132,30 +132,22 @@
    "items": [
     "A2O LITE",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
-    "lib:YOASOBI",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:美術館の企画展",
     "ぐでたま",
     "周杰伦",
-    "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-11T21:50:26+00:00",
+   "last_batch": "2026-12-11T22:40:03+00:00",
    "last_error": {},
    "need": true,
-   "prog": 178,
+   "prog": 183,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "MMORPG 新作",
-    "滑雪"
-   ],
-   "sig": "d78379675efa",
+   "ripe": [],
+   "sig": "0f94bfd3d365",
    "token_cap": 1000000,
-   "tokens_today": 197295,
-   "why": "整理待ちの記事 38 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 241987,
+   "why": "整理待ちの記事 11 件（7 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -479,12 +471,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 8,
-   "cr": 3402516,
-   "cw": 179178,
-   "in": 89,
-   "out": 18028,
-   "runs": 4
+   "batches": 9,
+   "cr": 3908694,
+   "cw": 221879,
+   "in": 105,
+   "out": 20003,
+   "runs": 5
   }
  }
 }
