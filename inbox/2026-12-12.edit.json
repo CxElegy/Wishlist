@@ -202,7 +202,9 @@
     1,
     4,
     2,
-    3
+    3,
+    7,
+    8
    ],
    "image": "https://deadline.com/wp-content/uploads/2026/12/FROM_S4_UT_410_251029_REACHR_06340_R_3000.jpg?w=1024"
   },
@@ -221,15 +223,16 @@
   "漫威电影": 38,
   "周杰伦": 7,
   "三星手机": 15,
-  "FROM": 5,
+  "FROM": 8,
   "Astrae Oratio": 3,
   "dota2": 11,
   "哈利波特剧集": 11,
-  "绝区零": 3,
-  "あつ森": 2,
+  "绝区零": 7,
+  "あつ森": 5,
   "日本顶级网球赛事": 2,
   "BLEACH Mirrors High": 1,
-  "ILLIT": 1
+  "ILLIT": 1,
+  "gelato pique": 4
  },
  "Astrae Oratio": [
   {
@@ -345,7 +348,10 @@
    "weight": "lead",
    "refs": [
     2,
-    3
+    3,
+    5,
+    6,
+    4
    ],
    "image": "https://img.gamewith.jp/article/thumbnail/rectangle_l/584641.png?date=1793077434"
   },
@@ -381,6 +387,24 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "「あつ森」で卒業式！「はんなんだいがく島」に行ってみたら学生時代のノスタルジーが満載だった",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "『あつ森』で再現した神田明神が神社界をざわつかせた？「途切れかけたカルチャーを繋ぐハブになりたい」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
@@ -427,6 +451,45 @@
     1
    ],
    "image": "https://cdn2.ettoday.net/images/9053/e9053482.jpg"
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "ジェラート ピケとシュタイフのコラボ第4弾を発売へ",
+   "highlight": "コラボ第4弾",
+   "blurb": "ジェラート ピケとシュタイフのコラボ第4弾が発売される。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.dellows.jp/wp-content/uploads/2026/11/1321183_1-1-819x1024.jpg"
+  },
+  {
+   "headline": "ジェラート ピケ カフェに「スヌーピー」のクレープが登場！ジェラピケのルームウェア着た限定アート雑貨も",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "ジェラピケ×セサミストリートのコラボアイテム新作が発売！本田翼の着こなしがかわいすぎるルームウェアなど全67アイテム",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "スヌーピーデザインとくまのチャームがとってもキュート！マルチに使える【ジェラートピケ】のポーチがAmazonに登場",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
   }
  ]
 }

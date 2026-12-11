@@ -3849,9 +3849,9 @@
   "target": 1280,
   "v": 3
  },
- "https://news.dellows.jp/wp-content/uploads/2026/11/1321183_1.jpg": {
-  "w": 960,
-  "h": 1200,
+ "https://news.dellows.jp/wp-content/uploads/2026/11/1321183_1-1-819x1024.jpg": {
+  "w": 819,
+  "h": 1024,
   "target": 1280,
   "v": 3
  },
@@ -3922,6 +3922,12 @@
   "target": 720,
   "v": 3
  },
+ "https://news.walkerplus.com/article/1007171/10055615_615.jpg": {
+  "w": 615,
+  "h": 517,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/1018080/10157455_615.jpg": {
   "w": 615,
   "h": 435,
@@ -3933,6 +3939,52 @@
   "h": 824,
   "target": 720,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/1023819/10211254_615.jpg": {
+  "w": 615,
+  "h": 346,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.436,
+  "local": "pics/bb08af2d823c7701.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    5,
+    7,
+    14,
+    3,
+    14,
+    9,
+    3,
+    8,
+    8,
+    13,
+    10
+   ],
+   [
+    7,
+    7,
+    10,
+    16,
+    8,
+    13,
+    13,
+    6,
+    8,
+    7,
+    1,
+    5
+   ]
+  ],
+  "c": "#bf836f",
+  "k": null,
+  "p": null
  },
  "https://news.walkerplus.com/article/1133751/11694997_615.jpg": {
   "w": 615,
@@ -4163,6 +4215,12 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/1251612/14248863_615.jpg": {
+  "w": 615,
+  "h": 681,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/1254137/14292686_615.jpg": {
   "w": 615,
   "h": 589,
@@ -4277,6 +4335,12 @@
   "c": "#e9e7e8",
   "k": null,
   "p": null
+ },
+ "https://news.walkerplus.com/article/1304828/15600677_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/1317098/15915699_615.jpg": {
   "w": 615,
@@ -5560,12 +5624,6 @@
  "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/a5b09469dec04586aa1f5bab0af90ad3.png": {
   "w": 1072,
   "h": 603,
-  "target": 1280,
-  "v": 3
- },
- "https://noisypixel.net/wp-content/uploads/2026/12/Honkai-Star-Rail-8-1024x576.png": {
-  "w": 1024,
-  "h": 576,
   "target": 1280,
   "v": 3
  },
@@ -7578,12 +7636,6 @@
    0.847
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.lf8UWDh6TFgS5b4msQtOvA&pid=News&w=600": {
-  "w": 600,
-  "h": 267,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
