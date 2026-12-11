@@ -1,8 +1,8 @@
 {
  "changed": false,
- "checked": "2026-12-11T03:18:10+00:00",
+ "checked": "2026-12-11T03:22:30+00:00",
  "fired": {
-  "at": "2026-12-11T01:37:29+00:00",
+  "at": "2026-12-11T03:22:30+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -112,19 +112,19 @@
    "edit": 16
   },
   "2026-12-11": {
-   "edit": 6
+   "edit": 7
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-11T01:37:29+00:00",
+    "at": "2026-12-11T03:22:30+00:00",
     "attempts": 1,
     "day": "2026-12-11",
-    "prog": 241,
-    "resp": "cse_01W4x6f8Am6TqeqsssFgofYx",
-    "sig": "cf51ee40cbf2"
+    "prog": 301,
+    "resp": "",
+    "sig": "75c6dbcd7d50"
    },
    "items": [
     "lib:ONE PIECE",
