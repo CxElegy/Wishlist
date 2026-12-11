@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "ea380c19c485",
+ "edit_sig": "d3d83999fc5b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -153,45 +153,20 @@
   {
    "cover": null,
    "facts": [],
-   "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "Working As Intended: The hits and misses of our 2026 MMO predictions",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGFCb25zenFKbHZkTmpZVkYtOVh0dmEzR3A3ejBrUVkzWGFjSEx6Nzcxb2t6bURpRXJTRFJ5M2dzUEFlejNQd3ZYajJ6Zi1VRG5yTDQ0REtWSzZUQWIwR21qNVVsN0c4SElXam9jWWpWcDdBcUJTZzF1ZGdhdlpoeU4tSTV1b3JpclRCSnNHOTFEVk12UjFGMWhqV3lreUxqRVZMc0hR?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "近期上线 · 测试 · 新公布的网游",
-   "theme": {
-    "accent": "#E3B341",
-    "alt_accent": "#B794F6",
-    "alt_bg": "#2C2148",
-    "alt_fg": "#F3EEDF",
-    "bg": "#15131F",
-    "fg": "#F3EEDF",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-11",
-     "n": 1,
-     "source": "秋田魁新報電子版",
-     "title": "シーズンの無事故祈願、滑走はお預け 鹿角市の花輪、水晶山スキー場",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kMU5NeFdfVTFidTE2TE01dGdkSjJpX3JrdjIzYW1WcUxsSHpnUEZLa092cnRvcmREU21mblVQV0ZhNjVyai0wRjhXVHFfcVRoaW9RQ2tQcXVwcExKMnhPTUdR?oc=5"
+     "headline": "シーズンの無事故祈願、滑走はお預け 鹿角市の花輪、水晶山スキー場",
+     "highlight": "滑走はお預け",
+     "image": "https://www.sakigake.jp/images/news-entry/AK20261211G00015_l.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sakigake.jp/news/article/20261211AK0041/",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -954,6 +929,31 @@
     "bg": "#FBF4EA",
     "fg": "#3A2C24",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-11",
+    "headline": "ウインライト、3D MMORPG『エレメンタルナイツオンラインR』のSteam版をリリース",
+    "url": "https://gamebiz.jp/news/436639"
+   },
+   "name": "MMORPG 新作",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "近期上线 · 测试 · 新公布的网游",
+   "theme": {
+    "accent": "#E3B341",
+    "alt_accent": "#B794F6",
+    "alt_bg": "#2C2148",
+    "alt_fg": "#F3EEDF",
+    "bg": "#15131F",
+    "fg": "#F3EEDF",
+    "font": "serif",
     "split": true
    }
   },
