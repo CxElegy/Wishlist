@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "edit_sig": "c476a2b54fb8",
+ "edit_sig": "572e6b56e41c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -179,29 +179,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 5,
-     "source": "DMKsnowboard",
-     "title": "JAM福井勝山マウンテンリゾート、リブランド後初の冬季営業へ！「JAM HALL」新設や雪上ドッグランを導入",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SOUh0QjdybW9vc2Y5dm5zYnItbEZjVEZDTlNfdHFzczJBYmM2VklGZkZrdFI0T2ExcktCRjkxaENrb2EzWHlOMGZOb3N6R1hBLTFpd1BaTTZraDAtSEYwdXJBcWxBUW9mNVZ4dFVTaw?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 6,
-     "source": "Infoseek",
-     "title": "長野県佐久市の高速道路直結スキー場「佐久スキーガーデン『パラダ』」、12月19日の冬季営業オープンに向け12月15日に『令和8年度 安全祈願祭』を執り行います｜Infoseekニュース",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VbVRCZGdsQ2o5QmZpd3NmTEJucGN2QWlSc0MyYkZiSWEtSjVWS2dPampQMnBvSTMxb0pRRTJKVWFXdVJFTVhUMlBRNmRSU0tIMHotSmdiSHhwYTIxUlRQYVVCZEFJUTM2X0FrSzFGUHNmZw?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 7,
-     "source": "coki",
-     "title": "東日本日本海側で10年当たり12.2％減の年最深積雪 POW JAPANのアライアンスに加わった全国56スキー場",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hOXRIMS1YY1pHRFRTYXl4N0p5R3J3UHJnMk05ZDB6Zk1QTzVHYUdlelFwQzRtUWNadVJjOWhKVVc4WURHaEpHd0dIeXNCSXZQaVE?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -242,6 +219,31 @@
      "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4006721009122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=bf80370e32fa6bdc491a8100b5ac19b3",
      "image_via": "og:image",
      "url": "https://www.nikkei.com/article/DGXZQOUD023FZ0S6A201C2000000/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "JAM福井勝山マウンテンリゾート、リブランド後初の冬季営業へ！「JAM HALL」新設や雪上ドッグランを導入",
+     "highlight": "リブランド後初の冬季営業",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/jam-fukui-katsuyama-2026-2027-winter.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/jam-fukui-katsuyama-2026-2027-winter/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "event": {
+      "date": "2026-12-19",
+      "label": "オープン",
+      "place": "長野県佐久市"
+     },
+     "headline": "佐久スキーガーデン『パラダ』、12月19日の冬季営業オープンに向け12月15日に『令和8年度 安全祈願祭』を執り行います",
+     "highlight": "12月19日",
+     "image": "https://prtimes.jp/img/183117/53/resize/d183117-53-174fc8940b5be0b4a988-0.jpg",
+     "image_via": "正文图（2 枚から）",
+     "url": "https://news.infoseek.co.jp/article/prtimes_000000053_000183117/",
      "weight": "normal"
     }
    ],
