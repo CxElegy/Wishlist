@@ -1,36 +1,44 @@
 {
  "date": "2026-12-12",
- "edit_sig": "68a2b2c4d7d6",
+ "edit_sig": "8053ace32a6c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "AGF 2026 시연 대기 시간이 4시간에 달할 만큼 엔씨 아스오라에 관람객이 몰렸다.",
      "date": "2026-12-09",
-     "n": 1,
-     "source": "스포츠Q",
-     "title": "AGF 시연 대기만 4시간, 엔씨 아스오라 흥행 청신호",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zdlVRQUxxd1hYWk4yaEZBNm1XemNCNFZxU0J6Wkh1Y0ZvVVY0ZWdNTms2Q1FpNGxTQUZZMmJjNWlrdi05ejdIRjBuRXVCRVV1c1BKZG00eHNFTWV6MGhIRmMxaVJBRzNvekE?oc=5"
+     "headline": "AGF 시연 대기만 4시간, 엔씨 아스오라 흥행 청신호",
+     "highlight": "4시간",
+     "image": "https://cdn.newsq.co.kr/news/photo/202612/501267_580589_423.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501267",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-05",
-     "n": 2,
-     "source": "위키트리",
-     "title": "엔씨 아스오라, AGF 2026서 PC 빌드 첫선…요청 폭주에 공개 일정 앞당겼다",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84NDdfMDRwVlUtVENHLWdUak40V2lJcDJXOEJCYjRIUFdSUU5VMl9mTUVCYjlrU1laQWlZRTdxWkxtakhzMGVtZXdSOFF3aFBVN0UwWVZ3?oc=5"
+     "headline": "엔씨 아스오라, AGF 2026서 PC 빌드 첫선…요청 폭주에 공개 일정 앞당겼다",
+     "highlight": "",
+     "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/05/img_20261205221456_d8bc830d.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.wikitree.co.kr/articles/1180686",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-05",
-     "n": 3,
-     "source": "www.xportsnews.com",
-     "title": "'아스오라' 임종규 디렉터 \"CBT 대비 캐릭터 40% 증가 목표…PC도 최대한 동시 공개\" (AGF 2026) [엑's 현장]",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UWng0ZzFienhPUTBhYkU5ck5RR3AyMmJlMDFuZ29NcEZFU21VSVV0QThnNVoxRmNXVkREbW1lSXdvME16R2U0aUpqY2xzWXY0dGFnaQ?oc=5"
+     "headline": "'아스오라' 임종규 디렉터 \"CBT 대비 캐릭터 40% 증가 목표…PC도 최대한 동시 공개\"",
+     "highlight": "캐릭터 40% 증가",
+     "image": "https://image.xportsnews.com/contents/images/upload/article/2026/1205/1796470096151060.webp",
+     "image_via": "og:image",
+     "url": "https://www.xportsnews.com/article/2226396",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -306,31 +314,40 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Deadline reports J.K. Rowling will not attend the London premiere of HBO's Harry Potter series.",
      "date": "2026-12-11",
-     "n": 1,
-     "source": "NewsBreak: Local News & Alerts",
-     "title": "J.K. Rowling to skip HBO's Harry Potter series premiere in London, Deadline reports",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRG5pdTNBSTBJTk15dkEzUVhYX3FWOGZ1c1BoOWw5dGN0N2F5RkVPSk9CNTYxNXpSNlEtZnV0RU9nVnN0MkJ6LTJ6VTM3TnNXT05KR3VaazRrWVZfTks1RGx2VjFUY2pWM1pRUlM5YlM3ZmhWNm1XbGZLc1VrcEVfMlR0NWNKUENqbUYzalhzN3hrMjJITDRzNnlrVVBqVU9IV25Qc09obFNjcGZQNzY5ZWNxU0RuV2RnTm5nOTdMc1F5ZklQU25IQjI4ZGRNZEpybUIxeFB5TmJURnM?oc=5"
+     "headline": "J.K. Rowling to skip HBO's Harry Potter series premiere in London, Deadline reports",
+     "highlight": "skip",
+     "image": "https://img.particlenews.com/img/id/41UHok_1HzheNhu00",
+     "image_via": "og:image",
+     "url": "https://www.newsbreak.com/inquisitr-news-522568/5063106279098-j-k-rowling-to-skip-hbo-s-harry-potter-series-premiere-in-london-deadline-reports",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "Facebook",
-     "title": "Paapa Essiedu attempted to peer into the mind of his predecessor, Alan Rickman, while filming HBO's 'Harry Potter' series. Read more below.",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWFVoT09UQWNYOExLd2ZhaWNES0hvZ29HbFdxd0NIQ1E4LV8tYWpiVVNjdTdrTWFYa3R6bTJpXzNsRFRHRFpac0t3bXRabVJFNERZckJkbV83cDFEZ3JEdUltckc3TmxTcklYcWhtM2hWSmZTREVPYkY2WWV2SHk1a09tV0NfU3F5QzdJeHpIRTMtRWxPV1lqaUxQOUtDWTgyRXRMcHBPNkl4YnlWSnhpSFpBRmYzYmpyTzVHSlVuM0xRZlRkMG03dDM3Y3hydnNUOFR0NnNB?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-09",
-     "n": 3,
-     "source": "TODAY.com",
-     "title": "New Look at Harry Potter Series Teases Iconic Moments",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTlhZEZ3a2tjSTVzTDF3Ulh5RjJ0aGNrRjZTdnR5dGJlbTgxejlWcW9lcmZuaHIzamZrSTRfNGl0S25MeGxyTFROeXVxb3NneVNlSUxfS0o5cmtPYmVsS2ZBTWRzSjFPQ0lhaUI3SEMydF9Pb2F6RTU3UzZjeEt5YkRXcEo0MVR5VWlYLTJUTGRmWUtyVElhc0NB?oc=5"
+     "headline": "New Look at Harry Potter Series Teases Iconic Moments",
+     "highlight": "",
+     "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1796823974564_tdy_pop_8am_harry_potter_series_hbo_261209_S3_1920x1080-g0aq39.jpg",
+     "image_via": "og:image",
+     "url": "https://www.today.com/video/new-look-at-harry-potter-series-teases-iconic-moments-274939461711",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "Paapa Essiedu attempted to peer into the mind of his predecessor, Alan Rickman, while filming HBO's 'Harry Potter' series",
+     "highlight": "",
+     "image": null,
+     "source": "Facebook",
+     "source_icon": "https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico",
+     "url": "https://www.facebook.com/deadline/photos/paapa-essiedu-attempted-to-peer-into-the-mind-of-his-predecessor-alan-rickman-wh/1519553253378343/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -433,24 +450,33 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-09",
-     "n": 1,
-     "source": "攻略大百科",
-     "title": "【あつ森】フォーマルコーデの例と服一覧｜ことののファッションチェック対応【あつまれどうぶつの森】",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OSzhZMGxFUDItZFJMZmh5NXltX0VlM1haaF81NU01U2FFQWpNTW1qMS1HNVFXZFRUd2xzOWZtemNHaVhROTAwNEpPS0FITlhKZjk3U2xmRUk?oc=5"
+     "blurb": "サンリオキャラクターズコラボのamiiboカードが登場。3月18日配信のアップデートで遊びが追加される。",
+     "date": "2026-12-11",
+     "event": {
+      "date": "2027-03-18",
+      "label": "アップデート配信"
+     },
+     "headline": "『あつまれ どうぶつの森』とつながるamiiboカード【サンリオキャラクターズコラボ】。3月18日配信のアップデートで遊びが追加。",
+     "highlight": "3月18日",
+     "image": "https://assets.topics.apps-jp.nintendo.com/image/2021/02/09113723494126/1200/21085_01.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.nintendo.com/jp/topics/article/9a207313-c1fc-4a08-a39f-89bafbfa530e",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "Nintendo",
-     "title": "『あつまれ どうぶつの森』とつながるamiiboカード【サンリオキャラクターズコラボ】。3月18日配信のアップデートで遊びが追加。",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVNLdjQ1cmJWVEVqTUZIczJBYUdPbk1HYjFKVE1sbjJzWC1fa0M0a3VSMjV3VW53UnlKaGJRTkRsRVlhelVqc2s1RGd3djlsUVVKYnJOWFUtT3J3MXF3SHdxZ3NGYmI4cGFBMGxrRzBoMnRKZnR1cXAzSUthS19NUk5oTS1WUQ?oc=5"
+     "blurb": "",
+     "date": "2026-12-09",
+     "headline": "【あつ森】フォーマルコーデの例と服一覧｜ことののファッションチェック対応",
+     "highlight": "",
+     "image": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/16004611/2250c154bd822f1f2f6e456ee2db3390.jpg",
+     "image_via": "og:image",
+     "url": "https://gamepedia.jp/ac-switch/archives/27690",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -516,33 +542,27 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 1,
-     "source": "新浪网",
-     "title": "不用抽的五星登录送，5.0 无名域七位新角色，这版前瞻信息量满了|崩坏星穹铁道|绝区零|加多宝|耀嘉音_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzcFR2OWVqZkQzMGs4cGxsallvUnlzdTVVMEowX0tmQnJfUXVGSnZSaDFEbGJBOEdQbG83ZC1BYmlySVZiejFGbEViOU81cGxMOF9JLUpyekQtT0Nlb2hpQlJPQQ?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 3,
-     "source": "GameWith",
-     "title": "【崩壊スターレイル】アストラ(ゼンゼロコラボ)はいつ実装される？性能と育成素材",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxbjgtRkttc2FpSTZuSlNid0dPREdMbjNYbDh6VWU1bG16eWIzSVdLZmZlbUx3UHVqTmt1SXhHS0Z5MF9wM2FkU0Fadndkd2k2T09TWGk4T1Q5c0lqQ2ZXOWotSlo?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "崩壊スターレイルとゼンゼロのコラボでエレン・アストラが実装予定。実装時期と性能予想をまとめた。",
      "date": "2026-12-11",
      "headline": "【崩壊スターレイル】エレン(ゼンゼロコラボ)はいつ実装される？性能予想と声優",
-     "highlight": "",
+     "highlight": "エレン",
      "image": "https://img.gamewith.jp/article/thumbnail/rectangle_l/584641.png?date=1793077434",
      "image_via": "JSON-LD",
      "url": "https://gamewith.jp/houkaistarrail/article/show/584641",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "不用抽的五星登录送，5.0 无名域七位新角色，这版前瞻信息量满了",
+     "highlight": "",
+     "image": "http://wx2.sinaimg.cn/middle/6696c8a3gy1ijxc1t4778j215o1dn126.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5375076398010852.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
@@ -561,31 +581,29 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "DOTA2 同时在线玩家峰值突破110万，时隔十年回到2016年的水平。",
+     "date": "2026-12-11",
+     "headline": "十年后再破110 万，DOTA2 玩家峰值终于回到2016 年",
+     "highlight": "破110 万",
+     "image": "http://wx3.sinaimg.cn/middle/006kvRjAly1ijwjhxxfnij30zl0wmkfi.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5374848743768518.html",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "新浪网",
-     "title": "“他是做什么的？是中国酋长吗？”这黑暗产业我算是见识了|SAM|DOTA2|俄罗斯|骗子_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RcVppMGx0bE1PYld1Q3E1eDNXQ1RzbkxjV3QzNFprN2ZlZk5KMUY4MkdJTnJEZk8wQzZpVmVuX2Jxd2lIa0lzN1RhYmlCVUFuUTFQTy1QVHBBUlUzU2ZPS29Waw?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "EGamersWorld",
-     "title": "Dota 2 Odds Today – December 2026: Compare Live Odds Side by Side | EGW",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iYlYzTV9hMllnLUtKOTZ2cmxPSGJBZTBIWG03OGg5RnRSQ1JINTdONm13U1IzRU5DV1VnSzQ1R3dtdVBnOXJaVmhOWQ?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 3,
-     "source": "新浪网",
-     "title": "十年后再破110 万，DOTA2 玩家峰值终于回到2016 年|DOTA2|玩家_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXeEdhR2M1TDNMSXY3T014cVZCN0RVQVJIZ3ItNXVFS0lGNTNaQzY2bi1pSmFEampDNzg5ZVRvRjlHaHZvbDRobVpubDQ2U19JUUg2WHdpT29fY0Z6amRFMjFSTQ?oc=5"
+     "headline": "“他是做什么的？是中国酋长吗？”这黑暗产业我算是见识了",
+     "highlight": "",
+     "image": "http://wx3.sinaimg.cn/middle/007Qvzswgy1ijwbv2je2vj30ia0lgq8t.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5374760808874547.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",

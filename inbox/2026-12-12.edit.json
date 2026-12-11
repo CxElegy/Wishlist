@@ -204,6 +204,137 @@
   "漫威电影": 14,
   "周杰伦": 7,
   "三星手机": 6,
-  "FROM": 5
- }
+  "FROM": 5,
+  "Astrae Oratio": 3,
+  "dota2": 3,
+  "哈利波特剧集": 3,
+  "绝区零": 3,
+  "あつ森": 2
+ },
+ "Astrae Oratio": [
+  {
+   "headline": "AGF 시연 대기만 4시간, 엔씨 아스오라 흥행 청신호",
+   "highlight": "4시간",
+   "blurb": "AGF 2026 시연 대기 시간이 4시간에 달할 만큼 엔씨 아스오라에 관람객이 몰렸다.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cdn.newsq.co.kr/news/photo/202612/501267_580589_423.jpg"
+  },
+  {
+   "headline": "엔씨 아스오라, AGF 2026서 PC 빌드 첫선…요청 폭주에 공개 일정 앞당겼다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "'아스오라' 임종규 디렉터 \"CBT 대비 캐릭터 40% 증가 목표…PC도 최대한 동시 공개\"",
+   "highlight": "캐릭터 40% 증가",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "十年后再破110 万，DOTA2 玩家峰值终于回到2016 年",
+   "highlight": "破110 万",
+   "blurb": "DOTA2 同时在线玩家峰值突破110万，时隔十年回到2016年的水平。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "“他是做什么的？是中国酋长吗？”这黑暗产业我算是见识了",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "J.K. Rowling to skip HBO's Harry Potter series premiere in London, Deadline reports",
+   "highlight": "skip",
+   "blurb": "Deadline reports J.K. Rowling will not attend the London premiere of HBO's Harry Potter series.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "New Look at Harry Potter Series Teases Iconic Moments",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Paapa Essiedu attempted to peer into the mind of his predecessor, Alan Rickman, while filming HBO's 'Harry Potter' series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "【崩壊スターレイル】エレン(ゼンゼロコラボ)はいつ実装される？性能予想と声優",
+   "highlight": "エレン",
+   "blurb": "崩壊スターレイルとゼンゼロのコラボでエレン・アストラが実装予定。実装時期と性能予想をまとめた。",
+   "weight": "lead",
+   "refs": [
+    2,
+    3
+   ],
+   "image": "https://img.gamewith.jp/article/thumbnail/rectangle_l/584641.png?date=1793077434"
+  },
+  {
+   "headline": "不用抽的五星登录送，5.0 无名域七位新角色，这版前瞻信息量满了",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "『あつまれ どうぶつの森』とつながるamiiboカード【サンリオキャラクターズコラボ】。3月18日配信のアップデートで遊びが追加。",
+   "highlight": "3月18日",
+   "blurb": "サンリオキャラクターズコラボのamiiboカードが登場。3月18日配信のアップデートで遊びが追加される。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "event": {
+    "date": "2027-03-18",
+    "label": "アップデート配信"
+   },
+   "image": "https://assets.topics.apps-jp.nintendo.com/image/2021/02/09113723494126/1200/21085_01.jpg"
+  },
+  {
+   "headline": "【あつ森】フォーマルコーデの例と服一覧｜ことののファッションチェック対応",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
