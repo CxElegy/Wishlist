@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "bea810fcf338",
+ "edit_sig": "38e242b45a2e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -55,17 +55,19 @@
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
    "facts": [],
    "name": "BLEACH Mirrors High",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Special talk session with Tite Kubo, Chiaki Kobayashi and Maria Sashide.",
      "date": "2026-12-11",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "BLEACH Mirrors High - SPECIAL TALK SESSION (Tite Kubo, Chiaki Kobayashi, Maria Sashide)",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBbGtYZlE1ckd2NU1QWVoxU3RkaV9Cc0xlY3Q4NTJBR2RUTzdHcnMyRS1IaHZCRjlKT0Z3?oc=5"
+     "headline": "BLEACH Mirrors High - SPECIAL TALK SESSION (Tite Kubo, Chiaki Kobayashi, Maria Sashide)",
+     "highlight": "SPECIAL TALK SESSION",
+     "image": "https://i.ytimg.com/vi/usv5gdrbKwE/maxresdefault.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://t.co/Jqk7aQMTlC",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "死神 新作手游",
    "theme": {
     "accent": "#9A550E",
@@ -341,9 +343,8 @@
      "date": "2026-12-11",
      "headline": "Paapa Essiedu attempted to peer into the mind of his predecessor, Alan Rickman, while filming HBO's 'Harry Potter' series",
      "highlight": "",
-     "image": null,
-     "source": "Facebook",
-     "source_icon": "https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico",
+     "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/936314787_1169798462690419_1185542190502632398_n.png?stp=dst-jpg_tt6&cstp=mx1024x576&ctp=s1024x576&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=NGdhlSncbRoQ7kNvwGCKvzr&_nc_oc=AdocGdoi2OPhxRhf5ssXlyuG8hqlK5FdMfewOrSGQnBeMZI8h6NSYiXgDN_1fl-QAcg&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=hdOHutmEqpDDPmIaTTZEUA&_nc_ss=7b30f&oh=00_AQU2M798W4aVRfW3wHcC6_Nuf--AiFkOuggd-D4jZ084aw&oe=6B221D96",
+     "image_via": "转载 www.facebook.com",
      "url": "https://www.facebook.com/deadline/photos/paapa-essiedu-attempted-to-peer-into-the-mind-of-his-predecessor-alan-rickman-wh/1519553253378343/",
      "weight": "normal"
     }
