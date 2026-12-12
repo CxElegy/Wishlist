@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-12T18:33:47+00:00",
+ "checked": "2026-12-12T19:32:04+00:00",
  "fired": {
   "at": "2026-12-12T18:33:47+00:00",
   "results": {
@@ -133,80 +133,56 @@
     "sig": "0dee68ce7171"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "lib:F1",
-    "lib:NBA",
-    "lib:SPY×FAMILY",
-    "lib:ガンプラ",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:無印良品",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ブラッククローバー 第2期",
+    "lib:ミャクミャク",
+    "lib:ラーメン",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:筋トレ",
     "チェーンソーマン",
-    "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-12T15:49:37+00:00",
+   "last_batch": "2026-12-12T18:49:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 8,
+   "prog": 72,
    "prog_day": "2026-12-13",
    "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "三星手机",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "The Mandalorian",
+    "チェーンソーマン"
    ],
-   "sig": "0dee68ce7171",
+   "sig": "86052a6087a1",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 159 件（26 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 75439,
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "绝区零",
-    "Astrae Oratio",
     "The Mandalorian",
-    "ぐでたま",
     "Vaundy",
-    "A2O LITE"
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "ec10920ad5d1",
-   "waiting": [],
-   "why": "足りない 14 版面（Actions で Python が埋める）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -513,6 +489,14 @@
    "in": 368,
    "out": 54949,
    "runs": 16
+  },
+  "2026-12-13": {
+   "batches": 3,
+   "cr": 1460738,
+   "cw": 65774,
+   "in": 36,
+   "out": 9629,
+   "runs": 1
   }
  }
 }
