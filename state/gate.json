@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-12T11:36:35+00:00",
+ "checked": "2026-12-12T12:30:21+00:00",
  "fired": {
   "at": "2026-12-12T11:36:35+00:00",
   "results": {
@@ -131,69 +131,56 @@
    },
    "items": [
     "A2O LITE",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:Ado",
-    "lib:YOASOBI",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:原神",
-    "lib:宇宙・ロケット",
-    "lib:東京ディズニーリゾート",
-    "lib:温泉",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:Nintendo Switch 2",
+    "lib:【推しの子】",
+    "lib:ユニクロ",
+    "lib:将棋",
+    "lib:生成AI",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-12T09:44:46+00:00",
+   "last_batch": "2026-12-12T11:55:48+00:00",
    "last_error": {},
    "need": true,
-   "prog": 396,
+   "prog": 463,
    "prog_day": "2026-12-12",
    "ripe": [
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "A2O LITE",
+    "チェーンソーマン"
    ],
-   "sig": "553ab9427323",
+   "sig": "0119a1fa7282",
    "token_cap": 1000000,
-   "tokens_today": 610828,
-   "why": "整理待ちの記事 164 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 671340,
+   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "绝区零",
-    "Vaundy"
-   ],
-   "need": true,
-   "sig": "1d4731d69844",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -494,12 +481,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 28,
-   "cr": 9459938,
-   "cw": 567362,
-   "in": 263,
-   "out": 43203,
-   "runs": 12
+   "batches": 30,
+   "cr": 10793098,
+   "cw": 622814,
+   "in": 299,
+   "out": 48227,
+   "runs": 13
   }
  }
 }
