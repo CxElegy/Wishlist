@@ -258,7 +258,7 @@
   "周杰伦": 34,
   "三星手机": 28,
   "FROM": 16,
-  "Astrae Oratio": 3,
+  "Astrae Oratio": 5,
   "dota2": 30,
   "哈利波特剧集": 17,
   "绝区零": 11,
@@ -266,13 +266,13 @@
   "日本顶级网球赛事": 2,
   "BLEACH Mirrors High": 1,
   "ILLIT": 11,
-  "gelato pique": 4,
+  "gelato pique": 5,
   "MMORPG 新作": 7,
   "滑雪": 5,
-  "Vaundy": 2,
+  "Vaundy": 3,
   "ぐでたま": 2,
   "A2O LITE": 3,
-  "The Mandalorian": 1,
+  "The Mandalorian": 2,
   "猫用品": 1
  },
  "Astrae Oratio": [
@@ -302,6 +302,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "신작 ‘아스트라에 오라티오’ 출시를 앞둔 엔씨, 팬덤 확보에 '사활'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -666,11 +675,12 @@
  ],
  "Vaundy": [
   {
-   "headline": "Vaundy、TikTokにて過去ライブ映像を3週連続配信へ",
+   "headline": "Vaundy、TikTokにて過去ライブ3週連続配信決定！",
    "highlight": "3週連続配信",
    "blurb": "TikTokで過去のライブ映像が3週連続で配信される。",
    "weight": "lead",
    "refs": [
+    3,
     1
    ]
   },
@@ -715,7 +725,17 @@
    ]
   }
  ],
- "The Mandalorian": [],
+ "The Mandalorian": [
+  {
+   "headline": "Dave Filoni Had One Request For 'The Mandalorian & Grogu,' And It Caused Pedro Pascal's Star Wars Movie To Be More Closely Tied To 'Rebels'",
+   "highlight": "",
+   "blurb": "Dave Filoni made one request for The Mandalorian & Grogu that ties the film more closely to Rebels.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
  "猫用品": [
   {
    "headline": "ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",

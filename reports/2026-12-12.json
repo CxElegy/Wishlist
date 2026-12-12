@@ -1,27 +1,11 @@
 {
  "date": "2026-12-12",
- "edit_sig": "d53aea2acba0",
+ "edit_sig": "2453f4f23ae4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 4,
-     "source": "시사저널e",
-     "title": "신작 ‘아스트라에 오라티오’ 출시를 앞둔 엔씨, 팬덤 확보에 '사활'",
-     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425751"
-    },
-    {
-     "date": "2026-12-05",
-     "n": 5,
-     "source": "www.duckhub.co.kr",
-     "title": "갸루 클랜인데 진짜 갸루는 단 한 명뿐! 엔씨 '아스오라' 몽월당 신규 키 비주얼의 모습은?",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2dXpsQ1J2emctZ1NpUVN6X3VlT3J6SXgtdGRFb3JtZ1NaZmZJWWl1SmtVS0NyQzNYd2J2a3o1aDBhMHpZUzVRUzFlcEZHZ3JVY2pud01jTFUteXRZbzdCMHVFaXRQaW4xNVE?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -52,6 +36,16 @@
      "image": "https://image.xportsnews.com/contents/images/upload/article/2026/1205/1796470096151060.webp",
      "image_via": "og:image",
      "url": "https://www.xportsnews.com/article/2226396",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "신작 ‘아스트라에 오라티오’ 출시를 앞둔 엔씨, 팬덤 확보에 '사활'",
+     "highlight": "",
+     "image": "https://cdn.sisajournal-e.com/news/photo/202612/425751_243513_4554.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425751",
      "weight": "normal"
     }
    ],
@@ -519,15 +513,6 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-12-10",
-     "n": 5,
-     "source": "宣伝会議",
-     "title": "ジェラートピケ表参道ヒルズ店が実践する「メリットピックアップ」とは？ | 販促会議",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83RkxEV25Mb3dicUtZVExaQmFIUWxWUi1RZFZYSDVmM0JDYjFSd3llMzRLV3AyMDkyMl9BamtnZlVONTM4MHgtTnRNaTJUZ2NzaDNWcnRuQ1hGbmh0NHdhbHUyaURSdFEtekJfTWUzWV9HZGZGeXcw?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -666,17 +651,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Dave Filoni made one request for The Mandalorian & Grogu that ties the film more closely to Rebels.",
      "date": "2026-12-12",
-     "n": 2,
-     "source": "The Direct",
-     "title": "Dave Filoni Had One Request For 'The Mandalorian & Grogu,' And It Caused Pedro Pascal's Star Wars Movie To Be More Closely Tied To 'Rebels'",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdElBMEsteEJCbUVRVzh6azBrRVhFRTFYUEg2NTJIWGF1R0dadXJRclVjam1ZeFduNWhfc1dlTUxWTlNUV3NETFA1Mm5pbFhiUlZseUd1eUpFb3plQ1lhS0JYT1Y2dGhYTDhCNFpLT1B0LTB6M29ndWluakk3Z2pWREtoQi1OSXZ6bFRkaVJrQkpoZWF2Y0F5X1RSX21mSTVFY25Wa0pR?oc=5"
+     "headline": "Dave Filoni Had One Request For 'The Mandalorian & Grogu,' And It Caused Pedro Pascal's Star Wars Movie To Be More Closely Tied To 'Rebels'",
+     "highlight": "",
+     "image": "https://images.thedirect.com/media/article_full/mandalorian-grogu-movie-dave-filoni.jpg",
+     "image_via": "og:image",
+     "url": "https://thedirect.com/article/the-mandalorian-and-grogu-dave-filoni-pedro-pascal-star-wars-movie-rebels",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -759,23 +746,13 @@
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "TikTokで過去のライブ映像が3週連続で配信される。",
      "date": "2026-12-12",
-     "headline": "Vaundy、TikTokにて過去ライブ3週連続配信決定！ (2026年12月12日掲載)",
-     "highlight": "",
+     "headline": "Vaundy、TikTokにて過去ライブ3週連続配信決定！",
+     "highlight": "3週連続配信",
      "image": "https://image.news.livedoor.com/newsimage/stf/8/8/8866e_1893_36227647_d073c012.jpg",
      "image_via": "og:image",
      "url": "https://news.livedoor.com/topics/detail/33043307/",
-     "weight": "hero"
-    },
-    {
-     "blurb": "TikTokで過去のライブ映像が3週連続で配信される。",
-     "date": "2026-12-11",
-     "headline": "Vaundy、TikTokにて過去ライブ映像を3週連続配信へ",
-     "highlight": "3週連続配信",
-     "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ40ymNDyxHemKvJoPJriErMyedVRwyQFjlU1S8P5ebSJjgzJ9prRpDreapyKOJ37QY-3jXrsTJt2cBBXZiaNdYiuRfClssEAR4PKgeIRxk3jy",
-     "image_via": "og:image",
-     "url": "https://news.yahoo.co.jp/articles/9a8f1b785b42d06303ff1763328b4c07a2ac24cf/images/000",
      "weight": "lead"
     },
     {

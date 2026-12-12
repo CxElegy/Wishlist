@@ -1,14 +1,14 @@
 {
- "admin": "26dd15f54022",
- "admin-ai": "6da77a38bc58",
+ "admin": "adc8d4bd0d45",
+ "admin-ai": "c9a158bfbf44",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "d4aab260"
+   "6186b1cf"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "ff17f602"
+   "76f40aa1"
   ]
  },
  "admin-boards": "575503c6fc1b",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "da3807671fd2",
+ "admin-emblem": "66f2a83ea75c",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "392f4c32"
+   "3967b119"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "dede67650915",
+ "admin-now": "06dd45988269",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "c0f226b3"
+   "598d3008"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "3416b32c"
+   "cb45ab37"
   ]
  },
- "admin-system": "02bf5244b5b8",
+ "admin-system": "be62c9fbc3be",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "f29e6827"
+   "2c55cd64"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "3d26bbb6"
+   "220ef26d"
   ]
  },
  "admin_marks": {},
- "heat": "5e150d26bbd9",
+ "heat": "1fbf4e11f20c",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "02649047"
+   "03d289dd"
   ],
   "ranking": [
    "ランキング",
-   "ee9d994c"
+   "5cf312e0"
   ]
  },
- "index": "15aa8a17762e",
+ "index": "cfed04b23991",
  "index_marks": {
   "front": [
    "トップ",
-   "18726321"
+   "8e9f5a2b"
   ],
   "picks": [
    "気になるかも？",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "3d817b16"
+   "0974422a"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -177,11 +177,11 @@
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "1fc0f7c3"
+   "e03e0e3f"
   ],
   "w-da15ac21": [
    "Vaundy",
-   "19e76201"
+   "b2cd1a1a"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
@@ -196,6 +196,6 @@
    "da37ab22"
   ]
  },
- "updated": "12.12 18:38",
- "wishlist": "4370f8db4b50"
+ "updated": "12.12 18:44",
+ "wishlist": "3b29f3423e63"
 }
