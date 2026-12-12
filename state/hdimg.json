@@ -139,6 +139,52 @@
   ],
   "p": null
  },
+ "http://wx1.sinaimg.cn/middle/007aRPx1ly1ijs69zo45mj30r90oggts.jpg": {
+  "w": 981,
+  "h": 880,
+  "target": 720,
+  "v": 3,
+  "local": "pics/1f48abea52d2e770.webp",
+  "out": [
+   981,
+   880
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    8,
+    14,
+    16,
+    3,
+    4,
+    10,
+    10,
+    4,
+    7,
+    10,
+    10,
+    5
+   ],
+   [
+    17,
+    14,
+    3,
+    9,
+    5,
+    7,
+    5,
+    8,
+    5,
+    8,
+    5,
+    14
+   ]
+  ],
+  "c": "#1b271a",
+  "k": null,
+  "p": null
+ },
  "http://wx1.sinaimg.cn/middle/647c8fably1ijpijh3l3aj22l81i8kjn.jpg": {
   "w": 2000,
   "h": 1163,
@@ -957,6 +1003,12 @@
   ],
   "p": null
  },
+ "https://cancam.jp/wp-content/uploads/2026/12/12/a2242ff5d747b341799a889fcfa5e7ad-e1797058281490.jpg": {
+  "w": 1280,
+  "h": 838,
+  "target": 720,
+  "v": 3
+ },
  "https://cassette.sphdigital.com.sg/image/zaobao/042fcaa1004c07b98a76a2b33c4dfd193f1d3d3b269b364195a9a1e2de95802c": {
   "w": 1023,
   "h": 682,
@@ -993,6 +1045,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.349
+ },
+ "https://cdn.duckhub.co.kr/news/photo/202612/2881_13093_4122.jpg": {
+  "w": 600,
+  "h": 800,
+  "target": 720,
+  "v": 3
  },
  "https://cdn.duckhub.co.kr/news/photo/202612/2922_13260_053.jpg": {
   "w": 600,
@@ -1049,6 +1107,13 @@
    0.621,
    0.438
   ]
+ },
+ "https://cdn.duckhub.co.kr/news/photo/202612/2957_13450_4141.jpg": {
+  "w": 600,
+  "h": 800,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.317
  },
  "https://cdn.economytalk.kr/news/photo/202612/425720_234857_1417.jpg": {
   "w": 600,
@@ -1150,6 +1215,12 @@
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/chainsaw-man-power-ending-screenshot.webp": {
   "w": 1280,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.frame-less.co.kr/news/photo/202612/6496_17397_2637.jpg": {
+  "w": 960,
+  "h": 640,
   "target": 1280,
   "v": 3
  },
@@ -2099,6 +2170,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.356
+ },
+ "https://i3.gamebiz.jp/media/b36c7fe7-3a8d-4100-99c4-485f21203665.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.456,
+  "local": "pics/48494253b5d86e07.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    14,
+    11,
+    12,
+    9,
+    10,
+    10,
+    7,
+    6,
+    5,
+    5,
+    5
+   ],
+   [
+    0,
+    14,
+    4,
+    12,
+    10,
+    15,
+    9,
+    15,
+    13,
+    4,
+    2,
+    1
+   ]
+  ],
+  "c": "#3e4f85",
+  "k": [
+   0.048,
+   0.091,
+   0.876,
+   0.756
+  ],
+  "p": null
  },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1200,
@@ -3751,6 +3873,12 @@
   "c": "#bf836f",
   "k": null,
   "p": null
+ },
+ "https://news.walkerplus.com/article/1045959/10429130_615.jpg": {
+  "w": 615,
+  "h": 820,
+  "target": 1280,
+  "v": 3
  },
  "https://news.walkerplus.com/article/1133751/11694997_615.jpg": {
   "w": 615,
@@ -5477,6 +5605,52 @@
   ],
   "p": null
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/12/https___news_jp_i_1504412462371422226_w640.webp": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.472,
+  "local": "pics/fe1473dc5335180c.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    10,
+    35,
+    14,
+    4,
+    4,
+    3,
+    4,
+    6,
+    6,
+    6,
+    6
+   ],
+   [
+    3,
+    4,
+    3,
+    5,
+    21,
+    25,
+    24,
+    5,
+    3,
+    3,
+    1,
+    2
+   ]
+  ],
+  "c": "#6f9897",
+  "k": null,
+  "p": null
+ },
  "https://prcdn.freetls.fastly.net/release_image/139013/253/139013-253-e237cb26cabd585abf8fb98c24543059-1200x700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1200,
   "h": 700,
@@ -5781,6 +5955,13 @@
   "h": 640,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/4/d/7/f/4d7fbc9917c76c6640755748f02cf452_1.jpg": {
+  "w": 426,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.364
  },
  "https://static.sanyonews.jp/image/article/size1/6/2/f/8/62f8842593df1e9833be0174d599d126_1.jpg": {
   "w": 427,
@@ -6433,6 +6614,12 @@
  "https://www.bing.com/th?id=ONUT.3R-Jfwu7F4VqUs5fb-jGfg&pid=News&w=466": {
   "w": 466,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.3bvphCAHhL6e-P96aEJ6DA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8013,6 +8200,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.wowkorea.jp/img/news/107/539189/455734_1280W.webp": {
+  "w": 1280,
+  "h": 960,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/a355fc43365fb46111e3766f8c1a9b58-1024x683.webp": {
   "w": 1024,
   "h": 683,
@@ -8238,6 +8431,62 @@
    0.413,
    0.569,
    0.511
+  ]
+ },
+ "https://wx4.sinaimg.cn/orj480/008w1153ly1ijwpek936wj30k00zkwgh.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/fffa1a1d7febd8c1.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    56,
+    5,
+    5,
+    3,
+    3,
+    1
+   ],
+   [
+    2,
+    5,
+    13,
+    1,
+    0,
+    52,
+    1,
+    1,
+    8,
+    11,
+    2,
+    3
+   ]
+  ],
+  "c": "#b6c7df",
+  "k": [
+   0.091,
+   0.164,
+   0.909,
+   0.235
+  ],
+  "p": [
+   0.303,
+   0.407,
+   0.606,
+   0.501
   ]
  },
  "https://wx4.sinaimg.cn/wap360/005TgT6Zly1ijsmltb7adj30wh1ea7fb.jpg": {
