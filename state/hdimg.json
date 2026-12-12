@@ -231,6 +231,57 @@
   "k": null,
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ijyiadtgalj31d00kqe30.jpg": {
+  "w": 1764,
+  "h": 746,
+  "target": 720,
+  "v": 3,
+  "local": "pics/b490261d03e47ff9.webp",
+  "out": [
+   1280,
+   541
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    8,
+    5,
+    7,
+    7,
+    8,
+    9,
+    12,
+    11,
+    11,
+    12,
+    5
+   ],
+   [
+    3,
+    7,
+    6,
+    8,
+    11,
+    13,
+    12,
+    10,
+    12,
+    11,
+    3,
+    5
+   ]
+  ],
+  "c": "#2c2c29",
+  "k": [
+   0.397,
+   0.063,
+   0.995,
+   0.986
+  ],
+  "p": null
+ },
  "http://wx2.sinaimg.cn/middle/008D6hYSgy1ijmc2n1xgoj30yi1a418f.jpg": {
   "w": 1242,
   "h": 1660,
@@ -1609,16 +1660,16 @@
   "target": 720,
   "v": 3
  },
- "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Ms-Marvel-Live-Action.jpg?resize=2000,1111": {
-  "w": 2000,
-  "h": 1111,
-  "target": 720,
-  "v": 3
- },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
   "target": 720,
+  "v": 3
+ },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Man-Season-2-Is-Preparing-for-Santa-Claus.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 1280,
   "v": 3
  },
  "https://comicbookmovie.com/images/articles/banners/benedict-cumberbatch-cant-talk-about-avengers-doomsday-but-pretty-much-confirms-secret-wars-return-ab231463.jpg": {
@@ -2444,6 +2495,12 @@
  "https://images.moneycontrol.com/static-mcnews/2026/12/20261209075913_20261209_132847.jpg": {
   "w": 2048,
   "h": 1153,
+  "target": 1280,
+  "v": 3
+ },
+ "https://images.production.immediate.co.uk/volatile/sites/3/2026/06/1005FROMS04-aa85443-e1791991230699.jpg?resize=1200%2C630": {
+  "w": 1200,
+  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -4058,6 +4115,12 @@
   "v": 3,
   "blur": 0.355
  },
+ "https://news.walkerplus.com/article/1240571/14053124_615.jpg": {
+  "w": 615,
+  "h": 492,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/1251612/14248863_615.jpg": {
   "w": 615,
   "h": 681,
@@ -4306,6 +4369,63 @@
   "target": 1280,
   "v": 3,
   "blur": 0.363
+ },
+ "https://news.walkerplus.com/article/149014/847171_615.jpg": {
+  "w": 615,
+  "h": 500,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.576,
+  "local": "pics/6b9c5c41c4709d4f.webp",
+  "out": [
+   1280,
+   1041
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    0,
+    14,
+    16,
+    22,
+    21,
+    18,
+    9,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    10,
+    7,
+    7,
+    7,
+    7,
+    9,
+    7,
+    13,
+    13,
+    12,
+    7
+   ]
+  ],
+  "c": "#f0dcad",
+  "k": [
+   0.396,
+   0.137,
+   0.694,
+   0.727
+  ],
+  "p": null
+ },
+ "https://news.walkerplus.com/article/149426/850637_615.jpg": {
+  "w": 615,
+  "h": 364,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/153903/881093_615.jpg": {
   "w": 615,
@@ -4792,6 +4912,57 @@
    0.653,
    0.576
   ]
+ },
+ "https://news.walkerplus.com/article/81852/462362_615.jpg": {
+  "w": 615,
+  "h": 461,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.609,
+  "local": "pics/3bcab3850c1ea638.webp",
+  "out": [
+   1280,
+   959
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    8,
+    10,
+    11,
+    8,
+    11,
+    14,
+    11,
+    9,
+    8,
+    6,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    17,
+    15,
+    15,
+    12,
+    11,
+    12,
+    7,
+    3,
+    1
+   ]
+  ],
+  "c": "#cdc7bd",
+  "k": [
+   0.541,
+   0.328,
+   0.742,
+   0.544
+  ],
+  "p": null
  },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-10179702-it_nlab-000-1-view.jpg?exp=10800": {
   "w": 2200,
@@ -6629,6 +6800,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.7KG24OOxMEzQ3dJK8Fmptg&pid=News&w=636": {
+  "w": 636,
+  "h": 357,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.9lYM7PoRijhxMSGUVGUwCw&pid=News&w=700": {
   "w": 700,
   "h": 472,
@@ -6859,12 +7036,6 @@
  "https://www.bing.com/th?id=ONUT.IsqtimTmWDK0CcDR9lvKwg&pid=News&w=700": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.J7He_PRFDJoCvb4BbEjt8Q&pid=News&w=679": {
-  "w": 679,
-  "h": 403,
   "target": 720,
   "v": 3
  },
@@ -7186,12 +7357,6 @@
    0.492
   ]
  },
- "https://www.bing.com/th?id=ONUT.cHieKTXtDldg97FcudGU4A&pid=News&w=500": {
-  "w": 500,
-  "h": 209,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.e8V-BeRhBEkbhXszDqIbgQ&pid=News&w=330": {
   "w": 330,
   "h": 330,
@@ -7304,6 +7469,12 @@
    0.312,
    0.633
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.jRs-QN7kxJdOQTQWB0XCcQ&pid=News&w=700": {
+  "w": 700,
+  "h": 278,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
@@ -7463,6 +7634,12 @@
    0.721,
    0.926
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.vAd2JXenMRtxTjkO73Iu-g&pid=News&w=700": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
@@ -7635,6 +7812,12 @@
    0.721,
    0.669
   ]
+ },
+ "https://www.bing.com/th?id=ORMS.311ae880e4f52fbec18839c526d0d96a&pid=News&w=400": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/04/bnt20261204000481.jpg": {
   "w": 568,
