@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "41f30e9e4260",
+ "edit_sig": "6cc8100b1c61",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -515,24 +515,24 @@
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "ペコちゃんがぐでたまにコスプレし、新スイーツが登場。",
      "date": "2026-12-10",
-     "headline": "＜画像6 / 6＞ペコちゃんが“ぐでたま”にコスプレ！新スイーツ登場",
-     "highlight": "",
+     "headline": "ペコちゃんが“ぐでたま”にコスプレ！新スイーツ登場",
+     "highlight": "新スイーツ",
      "image": "https://news.walkerplus.com/article/55811/307224_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/55811/image307229.html",
-     "weight": "hero"
+     "weight": "lead"
     },
     {
      "blurb": "",
      "date": "2026-12-09",
-     "headline": "＜画像1 / 2＞ぐでたまが駅員に変身！東京駅に期間限定ショップがオープン",
-     "highlight": "",
+     "headline": "ぐでたまが駅員に変身！東京駅に期間限定ショップがオープン",
+     "highlight": "期間限定ショップ",
      "image": "https://news.walkerplus.com/article/52948/288968_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/52948/image288968.html",
-     "weight": "hero"
+     "weight": "normal"
     }
    ],
    "subtitle": "Gudetama",
@@ -544,33 +544,6 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-08",
-     "n": 1,
-     "source": "IMDb",
-     "title": "Favorite \"The Mandalorian\" Moment",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLXVFSmFzMEh2WDdFNWF0U2RXNl9KTHZSREpKVFF5WjdnU05OX2ptcDZidGRQVnhxTmtjS212elQyVmR3WnlUTDNjQzlSLW1ySi0yYUx5NmpYSlF5UnJ1TmxDd1A5ZmE1LUw3bnNmQjAzaGVkMzI3VVFLSHdBNnJ2SE1KTGM?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
-    "font": "serif",
     "split": true
    }
   },
@@ -641,26 +614,27 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-09",
-     "n": 2,
-     "source": "Mikiki by TOWER RECORDS",
-     "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "TikTokで過去のライブ映像が3週連続で配信される。",
      "date": "2026-12-11",
-     "headline": "Vaundy、TikTokにて過去ライブ映像を3週連続配信へ (Billboard JAPAN)",
-     "highlight": "",
+     "headline": "Vaundy、TikTokにて過去ライブ映像を3週連続配信へ",
+     "highlight": "3週連続配信",
      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ40ymNDyxHemKvJoPJriErMyedVRwyQFjlU1S8P5ebSJjgzJ9prRpDreapyKOJ37QY-3jXrsTJt2cBBXZiaNdYiuRfClssEAR4PKgeIRxk3jy",
      "image_via": "og:image",
      "url": "https://news.yahoo.co.jp/articles/9a8f1b785b42d06303ff1763328b4c07a2ac24cf/images/000",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-09",
+     "headline": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! Vaundyら96組が集結した3日間",
+     "highlight": "",
+     "image": "https://mikiki.ismcdn.jp/mwimgs/b/2/-/img_b2fa3fc067ee835b6f7be52cada3919b993648.jpg",
+     "image_via": "og:image",
+     "url": "https://mikiki.tokyo.jp/articles/-/45989",
+     "weight": "normal"
     }
    ],
    "subtitle": "演唱会",
@@ -836,17 +810,19 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "出道六天就破万，成员盛艾敬受到关注。",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "新浪网",
-     "title": "出道六天就破万？难怪大家都想当她的董事长|盛艾敬|A2O LITE|直拍|超话_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lV1JGczFYUHIzeW0wRWdweTBfMERLc3dRejg4UEg2dVdkaUNnU0xkbVhmTmotalVQSjNxVEJUT0JKY1ROaEpxZGw5ZEF2R0N0M2FfZkRGelhFaHVwTVFhTWhXMA?oc=5"
+     "headline": "出道六天就破万？难怪大家都想当她的董事长",
+     "highlight": "",
+     "image": "http://wx3.sinaimg.cn/middle/008Bg8gjgy1ijw7u1u4svj30u013rad1.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5374725926160109.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
@@ -863,22 +839,6 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "Kpopstarz on MSN",
-     "title": "ILLIT lands two songs on Japan's year-end Hot 100 as BTS places with 'Swim'",
-     "url": "https://www.msn.com/en-us/news/other/illit-lands-two-songs-on-japans-year-end-hot-100-as-bts-places-with-swim/ar-AA2jnr3l"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 3,
-     "source": "山陽新聞",
-     "title": "ILLIT、HANA・JISOO＆MOMOKAとコラボ タイトル曲に参加「大切な人に届けたい素直な気持ちを込めた楽曲です」【コメントあり】",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTXZMc3IzaUJiazNHQ2tCS3BMZVNqYU8zUkVnSGZudkVwWWV3VWZGaHdXZmhjYk95bVhFVXBjV3FuVUFmWkx2X05PcVVCSjRieFVMaWxFcVU1SlN0S0RzTGEzODUyM0RLUTEyYXkwSFJFbVVfeUpGWkVKT3BULVRRWmlsYUh3bW9BSWcwSjlPT0RSVklqbmhWU2NtbEg0MkQwMjRyMHZLakdsVEphaTBScTc5Q2xJNURoTXhrLU40cnp1V01KR0VsbTM4VQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -890,6 +850,26 @@
      "image_via": "AI 挑选",
      "url": "https://star.ettoday.net/news/3286540",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "ILLIT、HANA・JISOO＆MOMOKAとコラボ タイトル曲に参加",
+     "highlight": "コラボ",
+     "image": "https://static.sanyonews.jp/image/article/size1/1/0/1/6/10163e8bc4b56c33bcc85493c8e2556d_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1961031?kw=2024%3Cbr%20/%3E%20%20%20%20%20%20%3C/a%3E%3C/p%3E%3Cp%3E%20%20%20%20%20%20%3Ca%20href=",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "ILLIT lands two songs on Japan's year-end Hot 100 as BTS places with 'Swim'",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jmPsP.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/illit-lands-two-songs-on-japans-year-end-hot-100-as-bts-places-with-swim/ar-AA2jnr3l",
+     "weight": "normal"
     }
    ],
    "subtitle": "アイリット · 日本公演特别关注",
@@ -947,17 +927,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像13 / 18＞ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91Q0l0ODlHbF94UFU0QWlmc25xb1J5X3A5VGpxYVJWXzNTbXZ1WHBJTGxQXzVaWlhsU1o0NlN3bVgwYUNNSTFoaVJfOFRkTUhVSE1yb2tRbThDZ2FXSUs5M3JEVy1wVW9S?oc=5"
+     "headline": "ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
+     "highlight": "インターペット",
+     "image": "https://news.walkerplus.com/article/40701/210689_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/40701/image210701.html",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -1041,6 +1023,31 @@
     "alt_fg": "#1E1A18",
     "bg": "#211712",
     "fg": "#F4EEE4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-11",
+    "headline": "The Mandalorian and Grogu Debut in 2026 Star Wars Topps Chrome Box, Now Available at Disneyland",
+    "url": "https://www.newsbreak.com/wdw-news-today-411289059/5032161156378-the-mandalorian-and-grogu-debut-in-2026-star-wars-topps-chrome-box-now-available-at-disneyland"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
     "font": "serif",
     "split": true
    }

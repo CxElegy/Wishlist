@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-10T01:11:02+00:00",
-"text": "2026-12-10 第 6 バッチを出刊：dota2（1 版面・5 本・残り 5 版面） · token 新規入力 1,578・キャッシュ読み 16.4万・出力 676",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.7,
-"mem_total": 16868720640,
-"mem_free": 16079675392,
-"disk_used": 10463449088,
-"disk_free": 63347073024,
-"disk_total": 73810522112,
-"peak": 471404544
-},
-"batch": 6,
-"boards": [
-"dota2"
-],
-"stories": 5,
-"left": 5,
-"edited": 19,
-"run": 1796862909.7926083,
-"tok": {
-"in": 4,
-"cw": 1574,
-"cr": 163514,
-"out": 676,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 165768
-},
-{
 "at": "2026-12-10T01:16:55+00:00",
 "text": "2026-12-10 第 7 バッチを出刊：（新しく終わった版面なし）（0 版面・0 本・残り 5 版面） · token 新規入力 1,179・キャッシュ読み 16.7万・出力 488",
 "level": "ok",
@@ -2141,6 +2109,52 @@
 "cr": 826599,
 "out": 3737,
 "calls": 11,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-12T02:29:08+00:00",
+"text": "2026-12-12 第 1 バッチを出刊：A2O LITE、ILLIT、The Mandalorian、Vaundy、ぐでたま、猫用品（6 版面・9 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 43.7万・出力 2,485",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.65,
+"mem_total": 16868585472,
+"mem_free": 15768379392,
+"disk_used": 10441781248,
+"disk_free": 63368740864,
+"disk_total": 73810522112,
+"peak": 775831552
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"ILLIT",
+"The Mandalorian",
+"Vaundy",
+"ぐでたま",
+"猫用品"
+],
+"stories": 9,
+"left": 0,
+"edited": 21,
+"run": 1797042149.1951053,
+"tok": {
+"in": 14,
+"cw": 43339,
+"cr": 437004,
+"out": 2485,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 482842,
+"secs": 399,
+"run_tok": {
+"in": 14,
+"cw": 43339,
+"cr": 437004,
+"out": 2485,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 }
 }

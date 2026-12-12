@@ -549,7 +549,7 @@
  "http://wx3.sinaimg.cn/middle/008Bg8gjgy1ijw7u1u4svj30u013rad1.jpg": {
   "w": 1080,
   "h": 1431,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/b455bcda483251f1.webp",
   "out": [
@@ -2203,6 +2203,12 @@
   "target": 720,
   "v": 3
  },
+ "https://i2.ytimg.com/vi/EKoEJMlCp38/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "https://i3.gamebiz.jp/media/13c3df17-be3f-43cd-9e42-580c601b7140.jpg": {
   "w": 800,
   "h": 400,
@@ -2711,6 +2717,12 @@
   "c": "#bdb0a3",
   "k": null,
   "p": null
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jmPsP.img": {
+  "w": 1000,
+  "h": 628,
+  "target": 720,
+  "v": 3
  },
  "https://img.4gamers.com.tw/news-image/144acd2c-aa39-4021-90ba-545e77dc128c.jpg": {
   "w": 1600,
@@ -3634,6 +3646,12 @@
   "target": 720,
   "v": 3
  },
+ "https://mikiki.ismcdn.jp/mwimgs/b/2/-/img_b2fa3fc067ee835b6f7be52cada3919b993648.jpg": {
+  "w": 1312,
+  "h": 875,
+  "target": 720,
+  "v": 3
+ },
  "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg": {
   "w": 512,
   "h": 512,
@@ -4538,6 +4556,57 @@
    0.996
   ],
   "p": null
+ },
+ "https://news.walkerplus.com/article/40701/210689_615.jpg": {
+  "w": 615,
+  "h": 409,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.469,
+  "local": "pics/4cf93c6633890c83.webp",
+  "out": [
+   1280,
+   851
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    9,
+    10,
+    7,
+    11,
+    4,
+    9,
+    7,
+    10,
+    6,
+    10,
+    8
+   ],
+   [
+    4,
+    10,
+    10,
+    7,
+    6,
+    11,
+    10,
+    8,
+    7,
+    10,
+    12,
+    6
+   ]
+  ],
+  "c": "#b9a89e",
+  "k": null,
+  "p": [
+   0.328,
+   0.412,
+   0.902,
+   0.915
+  ]
  },
  "https://news.walkerplus.com/article/49841/268597_615.jpg": {
   "w": 615,
@@ -6139,6 +6208,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/1/0/1/6/10163e8bc4b56c33bcc85493c8e2556d_1.jpg": {
+  "w": 640,
+  "h": 431,
+  "target": 720,
+  "v": 3
+ },
  "https://static.sanyonews.jp/image/article/size1/2/b/e/4/2be4ef3a313751ec70dad2ccbec1313d_1.jpg": {
   "w": 488,
   "h": 640,
@@ -7414,12 +7489,6 @@
    0.716,
    0.433
   ]
- },
- "https://www.bing.com/th?id=ONUT._xjqKc1nFOzmUKrheEnBlg&pid=News&w=700": {
-  "w": 700,
-  "h": 439,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.aBUSMCYELdJGf_gGRGhCxg&pid=News&w=700": {
   "w": 700,
