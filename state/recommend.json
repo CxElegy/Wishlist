@@ -64,6 +64,7 @@
   "https://www.moneycontrol.com/technology/motorola-signature-27-review-a-serious-flagship-contender-article-14099750.html": "https://images.moneycontrol.com/static-mcnews/2026/12/20261209075913_20261209_132847.jpg",
   "https://www.msn.cn/zh-cn/news/other/%E6%98%86%E5%87%8C%E6%99%92%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%92%8C%E5%B0%8F%E5%A5%B3%E5%84%BF%E7%8E%A9%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F-%E4%B8%80%E5%AE%B6%E4%B8%89%E5%8F%A3%E7%8E%A9%E4%B9%90%E7%94%BB%E9%9D%A2%E5%A4%AA%E6%B2%BB%E6%84%88/ar-AA2jp6T8": "https://www.bing.com/th?id=ONUT.omcOiCj9YHdd4ESBX6ILQg&pid=News&w=504",
   "https://www.msn.com/en-us/news/other/gta-6-eating-up-your-ps5s-storage-try-this-affordable-amazon-find/ar-AA2jqay7": "https://www.bing.com/th?id=ONUT.-XS1ldOF55iGhEiVAMYEDg&pid=News&w=700",
+  "https://www.msn.com/en-us/news/other/samsung-isnt-halving-the-galaxy-s27s-storage-after-all/ar-AA2jl7xU": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aXREX.img",
   "https://www.msn.com/ko-kr/news/living/%EC%B2%B4%EC%9D%B8%EC%86%8C-%EB%A7%A8-%EC%84%B1%EC%9A%B0-%EB%B3%B4%EB%A0%A4-%EA%B5%AC%EB%A6%84%EB%96%BC%EC%B2%98%EB%9F%BC-%EB%AA%B0%EB%A0%A4/ar-AA2jhWf6": "https://www.bing.com/th?id=ONUT.3R-Jfwu7F4VqUs5fb-jGfg&pid=News&w=466",
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
   "https://www.oricon.co.jp/news/2499099/": "https://contents.oricon.co.jp/upimg/news/2500000/2499099/20261211_171726_p_o_54043258.jpg",
@@ -995,6 +996,39 @@
   },
   {
    "batch": 1,
+   "because": "三星手机",
+   "date": "2026-12-11",
+   "hits": [
+    "三星 Galaxy"
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aXREX.img",
+   "kind": "board",
+   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "score": 8,
+   "source": "Android Headlines on MSN",
+   "taste": [
+    [
+     "galaxy",
+     7
+    ],
+    [
+     "三星 Galaxy",
+     7
+    ],
+    [
+     "作品:三星手机",
+     7
+    ]
+   ],
+   "title": "Samsung Isn't Halving the Galaxy S27's Storage After All",
+   "url": "https://www.msn.com/en-us/news/other/samsung-isnt-halving-the-galaxy-s27s-storage-after-all/ar-AA2jl7xU",
+   "words": [
+    "galaxy"
+   ],
+   "work": "三星手机"
+  },
+  {
+   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-11",
    "hits": [
@@ -1023,7 +1057,7 @@
    "work": "猫用品"
   },
   {
-   "batch": 1,
+   "batch": 2,
    "because": "猫用品",
    "date": "2026-12-11",
    "hits": [
@@ -1136,7 +1170,7 @@
    "work": "あつ森"
   },
   {
-   "batch": 2,
+   "batch": 3,
    "because": "あつ森",
    "date": "2026-12-06",
    "hits": [],
@@ -1241,7 +1275,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "漫威电影",
    "date": "2026-12-12",
    "hits": [],
@@ -1346,7 +1380,7 @@
    "work": "A2O LITE"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "The Mandalorian",
    "date": "2026-12-08",
    "hits": [],
