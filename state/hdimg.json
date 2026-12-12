@@ -2342,6 +2342,13 @@
    0.686
   ]
  },
+ "https://image.news.livedoor.com/newsimage/stf/8/8/8866e_1893_36227647_d073c012.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.309
+ },
  "https://image.news.livedoor.com/newsimage/stf/a/9/a9724_1557_f9d894ff1e7473ea40efb2535fe44150.jpg": {
   "w": 615,
   "h": 490,
@@ -3384,11 +3391,12 @@
    0.566
   ]
  },
- "https://inews.gtimg.com/news_ls/Ovcn62YlmyBBMx_i48nKBSS_dB6meIWrcw3Lp2BRjmkvAAA_480640/0": {
-  "w": 480,
-  "h": 640,
-  "target": 720,
-  "v": 3
+ "https://inews.gtimg.com/om_ls/OUoOQ6FLHk3kiRccGFsc2rN_hGntRTeART2td83YTe4ksAA/0": {
+  "w": 540,
+  "h": 719,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.346
  },
  "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
   "w": 330,
@@ -3705,12 +3713,6 @@
  "https://mikiki.ismcdn.jp/mwimgs/b/2/-/img_b2fa3fc067ee835b6f7be52cada3919b993648.jpg": {
   "w": 1312,
   "h": 875,
-  "target": 720,
-  "v": 3
- },
- "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg": {
-  "w": 512,
-  "h": 512,
   "target": 720,
   "v": 3
  },
@@ -7092,6 +7094,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.4666fz8Gya3ABOp5pWBy_w&pid=News&w=550": {
+  "w": 550,
+  "h": 312,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7101,6 +7109,12 @@
  "https://www.bing.com/th?id=ONUT.C-LC96qXGfVdNwKO-8hX3g&pid=News&w=700": {
   "w": 700,
   "h": 377,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.D-3hHSebj2ptD4gv0i8aBw&pid=News&w=700": {
+  "w": 700,
+  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -7615,6 +7629,12 @@
    0.312,
    0.633
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.kF7sEiTJVBBEjCUzXf0mdA&pid=News&w=700": {
+  "w": 700,
+  "h": 445,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
@@ -8446,12 +8466,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/8_01e28c.jpg?resize=1200,630": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-05T023301.519.png?resize=1200,630": {
   "w": 1200,
   "h": 630,
@@ -8530,6 +8544,57 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://wx2.sinaimg.cn/orj480/008FrGQdgy1ijx8o6sdmlj30u01c0gn2.jpg": {
+  "w": 1080,
+  "h": 1728,
+  "target": 720,
+  "v": 3,
+  "local": "pics/4a4cab786307da47.webp",
+  "out": [
+   800,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    10,
+    12,
+    8,
+    9,
+    8,
+    10,
+    7,
+    7,
+    7,
+    7,
+    7,
+    6
+   ],
+   [
+    0,
+    0,
+    0,
+    8,
+    20,
+    32,
+    21,
+    18,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "c": "#282a40",
+  "k": [
+   0.09,
+   0.541,
+   0.229,
+   0.605
+  ],
+  "p": null
  },
  "https://wx2.sinaimg.cn/wap360/007zme8Qgy1ijtjxnt1evj30qo0xcn38.jpg": {
   "w": 288,
