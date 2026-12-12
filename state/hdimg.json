@@ -887,12 +887,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assetsio.gnwcdn.com/gta_6_fountain_of_youth_location_13.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://attach.setn.com/newsimages/2014/05/09/78724-PH.jpg": {
   "w": 650,
   "h": 432,
@@ -6207,6 +6201,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/grand-theft-auto-vi-the-hague.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/11/17/c965407c/gtavi_17.jpg.webp": {
   "w": 1200,
   "h": 675,
@@ -7048,12 +7048,6 @@
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.By-dq7-yB1CH54Fdw-SYCQ&pid=News&w=700": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -8465,6 +8459,12 @@
  "https://www.travelvoice.jp/wp-content/uploads/2026/12/c52b8990-a14b-4319-af44-82f313ac6f4d.jpg": {
   "w": 800,
   "h": 534,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Carly-Rae-Jepsen2.jpg?w=1201": {
+  "w": 1201,
+  "h": 675,
   "target": 720,
   "v": 3
  },
