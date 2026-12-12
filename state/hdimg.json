@@ -981,6 +981,12 @@
   "target": 720,
   "v": 3
  },
+ "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
+  "w": 618,
+  "h": 348,
+  "target": 720,
+  "v": 3
+ },
  "https://baradwajrangan.wordpress.com/wp-content/uploads/2026/11/cosmic-samson.png": {
   "w": 645,
   "h": 412,
@@ -2327,6 +2333,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
   "w": 1000,
   "h": 500,
@@ -2852,12 +2864,6 @@
   "w": 1000,
   "h": 628,
   "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jpMSc.img": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://img.4gamers.com.tw/news-image/144acd2c-aa39-4021-90ba-545e77dc128c.jpg": {
@@ -6178,12 +6184,6 @@
   "target": 720,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/18a085f8db838c5e527a5a95f81c9d7cf473070d1e925e02a2d03b2a40d87cea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fa83e630b79cd19cf9f100bdb5db6cca7.jpg": {
-  "w": 1200,
-  "h": 800,
-  "target": 1280,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/1ff7d06cfe6bf24d0df20bcc8a90969283ffa8f378862a7e922375fd24865c97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.people.time.com%2Fb0a564d8ae318bc1bbbf5e2b5949511e.jpg": {
   "w": 1200,
   "h": 677,
@@ -7934,6 +7934,52 @@
    0.721,
    0.926
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.tIE6dbNfHlgfAVj0lJgVTQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.505,
+  "local": "pics/9aaea530262c76b8.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    5,
+    10,
+    8,
+    10,
+    11,
+    10,
+    12,
+    9,
+    10,
+    8
+   ],
+   [
+    3,
+    3,
+    4,
+    7,
+    7,
+    6,
+    9,
+    16,
+    13,
+    11,
+    10,
+    12
+   ]
+  ],
+  "c": "#988a40",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
