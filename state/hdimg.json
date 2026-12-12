@@ -1353,12 +1353,6 @@
   "v": 3,
   "blur": 0.314
  },
- "https://cdn.marvel.com/content/2x/avengers_doomsday_doom_livestream_card.webp": {
-  "w": 1560,
-  "h": 876,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.newsq.co.kr/news/photo/202612/501267_580589_423.jpg": {
   "w": 600,
   "h": 400,
@@ -2220,6 +2214,12 @@
   "w": 480,
   "h": 360,
   "target": 720,
+  "v": 3
+ },
+ "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
@@ -3277,13 +3277,19 @@
   "target": 720,
   "v": 3
  },
- "https://inews.gtimg.com/news_ls/OTTadcW-LGf_c0RIFRp0J7-qdFLb6W54SYsIir4-VcfWgAA_640360/0": {
+ "https://inews.gtimg.com/news_ls/OTXjOZKZ5-8ikkALLkY7wZj2N-1-YPz87Zok7gqX1C2wQAA/0": {
+  "w": 2560,
+  "h": 1440,
+  "target": 1280,
+  "v": 3
+ },
+ "https://inews.gtimg.com/news_ls/Obnme_OGpL4MM0edFW6KcRsHwkurjs506TxJFfjbDFlGwAA_640360/0": {
   "w": 640,
   "h": 360,
   "target": 1280,
   "v": 3,
-  "blur": 0.507,
-  "local": "pics/dbd0aa0df6839590.webp",
+  "blur": 0.551,
+  "local": "pics/9bd8d2f6a16cbee3.webp",
   "out": [
    1280,
    720
@@ -3291,47 +3297,52 @@
   "why": "看不清",
   "m": [
    [
-    7,
-    11,
-    7,
+    0,
+    4,
     9,
-    10,
+    25,
     8,
-    12,
-    11,
-    6,
-    9,
-    6,
-    5
+    1,
+    1,
+    10,
+    25,
+    15,
+    2,
+    0
    ],
    [
-    3,
-    3,
-    5,
-    5,
+    1,
+    4,
+    8,
     9,
+    11,
+    12,
+    12,
     12,
     10,
-    11,
-    14,
-    11,
-    11,
-    7
+    8,
+    5,
+    10
    ]
   ],
-  "c": "#524b4c",
-  "k": null,
+  "c": "#362129",
+  "k": [
+   0.66,
+   0.939,
+   0.714,
+   0.989
+  ],
   "p": [
-   0.18,
-   0.172,
-   1.0,
-   0.758
+   0.189,
+   0.016,
+   0.808,
+   0.566
   ]
  },
- "https://inews.gtimg.com/news_ls/Ovcn62YlmyBBMx_i48nKBSS_dB6meIWrcw3Lp2BRjmkvAAA_480640/0": {
-  "w": 480,
-  "h": 640,
-  "target": 720,
+ "https://inews.gtimg.com/news_ls/Ouu2B-f-_pBrAZGKeRnhzgQ7_7dy54hLX4HpJxs8xSzBEAA/0": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
   "v": 3
  },
  "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
@@ -3885,6 +3896,12 @@
  "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A-2026-10-02T224032.517-952x1024.jpg": {
   "w": 952,
   "h": 1024,
+  "target": 1280,
+  "v": 3
+ },
+ "https://news.vocofm.com/wp-content/uploads/2026/01/doomsday-1-1024x695.jpg": {
+  "w": 1024,
+  "h": 695,
   "target": 1280,
   "v": 3
  },
@@ -5962,12 +5979,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q2.itc.cn/q_70/images03/20261212/5f2cb7cc961340178a7af788f0bcd8ab.jpeg": {
-  "w": 1000,
-  "h": 623,
-  "target": 1280,
-  "v": 3
- },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
   "w": 1240,
   "h": 930,
@@ -6019,6 +6030,12 @@
  "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/blte2c7d6d4c971e23b/6b1814b0f027dd0ee0cc2c6d/nick-frost_0.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://rollingout.com/wp-content/uploads/2026/12/Im-47.png": {
+  "w": 1000,
+  "h": 667,
   "target": 720,
   "v": 3
  },
@@ -6074,12 +6091,6 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
-  "v": 3
- },
- "https://s.yimg.com/lo/mysterio/api/ceb782b5519cbd35384f050c4e2cf5c42e627922809d0343ef9e11527e2a722b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomingsoon_net_477%2Fbb8d979d7cad68926980d0593a42ebfa.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/f66a8302e1c5afb68d2775ae8d63764fa9436fd06773e0c96ebcabd39b9b870f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgotv_ctitv_com_tw_678%2F8b64b27d768a1f68b7800e6ef8c4715e.jpg": {
@@ -7066,6 +7077,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.GqA7vIfI1a9mYslB7KMO0A&pid=News&w=700": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.HFuYv_3IohmJ4PzbGHHWbg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7227,62 +7244,6 @@
    0.019,
    0.755,
    0.527
-  ]
- },
- "https://www.bing.com/th?id=ONUT.Nqm92PmZRO90YwdtW1Crdg&pid=News&w=360": {
-  "w": 360,
-  "h": 202,
-  "target": 720,
-  "v": 3,
-  "blur": 0.57,
-  "local": "pics/8513fce13c43aeb3.webp",
-  "out": [
-   720,
-   404
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    2,
-    1,
-    7,
-    16,
-    25,
-    12,
-    13,
-    9,
-    3,
-    5,
-    3
-   ],
-   [
-    3,
-    4,
-    11,
-    15,
-    14,
-    14,
-    15,
-    12,
-    4,
-    3,
-    3,
-    3
-   ]
-  ],
-  "c": "#6a665c",
-  "k": [
-   0.169,
-   0.097,
-   0.757,
-   0.664
-  ],
-  "p": [
-   0.336,
-   0.09,
-   0.575,
-   0.636
   ]
  },
  "https://www.bing.com/th?id=ONUT.PSk2XSsFqOe42pnW6THTyw&pid=News&w=700": {
@@ -7891,12 +7852,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.377
- },
- "https://www.bing.com/th?id=ONUT.zpg3K9wlUGGV_995Gvx_6w&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zzrW3baYhxH8SU9WMvI02w&pid=News&w=330": {
   "w": 330,
@@ -8592,6 +8547,62 @@
    0.294,
    0.893,
    1.0
+  ]
+ },
+ "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijx5koykn4j30k00qpn3w.jpg": {
+  "w": 720,
+  "h": 961,
+  "target": 720,
+  "v": 3,
+  "local": "pics/a0f2ce3850b69c84.webp",
+  "out": [
+   720,
+   961
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    26,
+    33,
+    4,
+    4,
+    2
+   ],
+   [
+    13,
+    8,
+    3,
+    3,
+    2,
+    5,
+    27,
+    29,
+    2,
+    4,
+    2,
+    2
+   ]
+  ],
+  "c": "#acacb9",
+  "k": [
+   0.115,
+   0.047,
+   0.885,
+   0.961
+  ],
+  "p": [
+   0.48,
+   0.413,
+   0.569,
+   0.511
   ]
  },
  "https://wx4.sinaimg.cn/wap360/005TgT6Zly1ijsmltb7adj30wh1ea7fb.jpg": {
