@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "d145478137b2",
+ "edit_sig": "43cbdae846bf",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -610,24 +610,29 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "レゼ篇の賞品ラインナップと、ラストワン賞を狙う方法を紹介。",
      "date": "2026-12-12",
-     "n": 1,
-     "source": "キャラグー",
-     "title": "チェンソーマン一番くじオンライン｜レゼ篇の賞品とラストワン賞の狙い方",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rTzllUVJfNzF4bXRVcmVZaU4zbFFJR1ozazNGaGFhb2xvcThkMG9wUzRET244cGdINDEzLVhCVXFuTDBPbjVJYWxxOE9Zc1BBZGFYU0J1b2d1TjZUa2tZ?oc=5"
+     "headline": "チェンソーマン一番くじオンライン レゼ篇の賞品とラストワン賞の狙い方",
+     "highlight": "ラストワン賞",
+     "image": "https://charagoo.jp/wp-content/uploads/2026/12/chainsawman-ichibankujionline_image_1.webp",
+     "image_via": "og:image",
+     "url": "https://charagoo.jp/chainsawman-ichibankujionline/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-08",
-     "n": 2,
-     "source": "Dexerto",
-     "title": "Chainsaw Man Episode 2 review: Denji’s first day on the job",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFhEbTlNdDk1MDBUT05OWldPZnI4RzdyS1Izd3Fkang0VzA3bVhrRjB5VFprNHEyVk1vSm5EaVNKN0pYYlUyU0pwbDVBRFU4SmZQeTZMOVJUQ0d3MjJnLXh6emk3WVBKZzI2MDNqYVV5ZnhSQTBrV016M1BfUHE2X1RVVm5odklUbjVSRDRDZmwxczBlbmE3SVJUYnk?oc=5"
+     "headline": "Chainsaw Man Episode 2 review: Denji’s first day on the job",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/18/FfMzG-6VEAA3Gtv-e1666114081464.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/anime/chainsaw-man-episode-2-review-denjis-first-day-on-the-job-1961825/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
