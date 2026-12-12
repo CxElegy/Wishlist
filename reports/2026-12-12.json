@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "edit_sig": "f2af49375bf1",
+ "edit_sig": "41f30e9e4260",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -776,29 +776,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 12,
-     "source": "新浪网",
-     "title": "【赛事战报】 12月11日 LGD vs Team Spirit DreamLeague S30 BO3 LGD 1:1 Team Spirit #lgd##dota2##lgd[超话]# ​​​​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0NHlueUkzaUtfWHphRlZzWENxdi1ab0JINno3aE1vZnQyT2xYSm5UcDNMZVV6U1RwT2EzaTNvNllESF9SeUVlWDg4Rm9oUXhQQVA0VWJfTW5ET2ZTR2JCQ2MyVQ?oc=5"
-    },
-    {
-     "date": "2026-12-11",
-     "n": 13,
-     "source": "新浪网",
-     "title": "65 分钟人头比34 比 44，XG 败者组首轮遗憾告负|XG 电子竞技俱乐部|DK|梦幻联赛s30|dota2_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ckdld0lFOW1yUzB4UHc3bGhkdnF1TlVvVllEVFhlMW8ycE9SVk5zaUZLZjJ1M2RyRjU1MVhMbzhrVzRhZVBDLUhJYVhDTm53Q2ppMlUtNWVZbFBMbnI5VWZVdw?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 14,
-     "source": "escorenews.com",
-     "title": "Bex & Bogg starts with the lowest winrate across all heroes in Immortal ranked in Dota 2",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFh4LXJfd1diNUdiVHpsejFIazc5TUd0bE9nMVM5OWVDclpTRk9JZGhUWV94U3phVm9pRW1YY3piOEZmS3gwd0d6bGU2OXhWNm5DbUFHUVY3SGNPTFlyUVdCdEg3UjcyTXFEVk1kcjVLOHAxODZudnpEYmhpd2wtLUJnRk9rRGw0VFBPc2s4WWxIUHA2eVFMdVpIdVhsbDRWLVNTbTlCWm52eHJBMmJHU2RmNkRyWl9ncWl5c3luX2FkWGFsdm93d1ZR?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -829,6 +806,17 @@
      "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
      "image_via": "og:image",
      "url": "https://mknews.com.tw/2026/12/1031756/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "Bex & Bogg starts with the lowest winrate across all heroes in Immortal ranked in Dota 2",
+     "highlight": "lowest winrate",
+     "image": null,
+     "source": "escorenews.com",
+     "source_icon": "https://www.google.com/s2/favicons?domain=escorenews.com&sz=128",
+     "url": "https://escorenews.com/en/dota-2/news/83349-bex-bogg-starts-with-the-lowest-winrate-across-all-heroes-in-immortal-ranked-in-dota-2",
      "weight": "normal"
     }
    ],
