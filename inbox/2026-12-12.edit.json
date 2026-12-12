@@ -17,7 +17,8 @@
     41,
     42,
     46,
-    64
+    64,
+    74
    ],
    "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/764/432/gettyimages-2308707940-scaled.jpg?ve=1&tl=1"
   },
@@ -64,6 +65,24 @@
     34,
     35
    ]
+  },
+  {
+   "headline": "GTA 6 Metacritic Score Drops After Receiving Its Lowest Critic Rating So Far",
+   "highlight": "Lowest Critic Rating",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    73
+   ]
+  },
+  {
+   "headline": "《GTA6》預估銷量已突破 6000 萬套！成功擠進史上最暢銷的 10 大遊戲排行",
+   "highlight": "6000 萬套",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    67
+   ]
   }
  ],
  "漫威电影": [
@@ -73,7 +92,8 @@
    "blurb": "The Doomsday soundtrack by Alan Silvestri is now on streaming platforms.",
    "weight": "lead",
    "refs": [
-    7
+    7,
+    93
    ],
    "image": "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700"
   },
@@ -122,6 +142,24 @@
     58,
     60
    ]
+  },
+  {
+   "headline": "Avengers: Doomsday recovers reported $400 million budget through advance bookings a week ahead of its release",
+   "highlight": "$400 million budget",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    88
+   ]
+  },
+  {
+   "headline": "Russo Brothers Tease Multiple Post-Credit Scenes In ‘Avengers: Doomsday’",
+   "highlight": "Multiple Post-Credit Scenes",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    86
+   ]
   }
  ],
  "周杰伦": [
@@ -159,17 +197,20 @@
     3,
     22,
     23,
-    19
+    19,
+    43,
+    42
    ]
   }
  ],
  "三星手机": [
   {
-   "headline": "Samsung won't launch a 128GB Galaxy S27 after all",
-   "highlight": "128GB",
-   "blurb": "Samsung reportedly drops the 128GB base storage option for the Galaxy S27 series.",
+   "headline": "噂否定。Galaxy S27に128GBモデル存在せず",
+   "highlight": "128GBモデル存在せず",
+   "blurb": "Galaxy S27 に 128GB モデルは存在しないとの報道。",
    "weight": "lead",
    "refs": [
+    29,
     3,
     4,
     10,
@@ -253,10 +294,10 @@
   }
  ],
  "_covered": {
-  "GTA 6": 66,
-  "漫威电影": 82,
-  "周杰伦": 34,
-  "三星手机": 28,
+  "GTA 6": 74,
+  "漫威电影": 106,
+  "周杰伦": 45,
+  "三星手机": 33,
   "FROM": 16,
   "Astrae Oratio": 5,
   "dota2": 30,
@@ -265,7 +306,7 @@
   "あつ森": 5,
   "日本顶级网球赛事": 2,
   "BLEACH Mirrors High": 1,
-  "ILLIT": 11,
+  "ILLIT": 16,
   "gelato pique": 5,
   "MMORPG 新作": 7,
   "滑雪": 5,
@@ -570,7 +611,20 @@
     6,
     4,
     7,
-    8
+    8,
+    12,
+    15,
+    16
+   ]
+  },
+  {
+   "headline": "ILLITイロハ『スクール革命！』で驚異の体内時計を披露！ウォンヒはオードリー春日とタイマンバトル",
+   "highlight": "スクール革命！",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13,
+    14
    ]
   }
  ],
