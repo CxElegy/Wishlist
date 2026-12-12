@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-12T14:18:06+00:00",
+ "checked": "2026-12-12T14:34:15+00:00",
  "fired": {
-  "at": "2026-12-12T13:18:32+00:00",
+  "at": "2026-12-12T14:34:15+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -115,24 +115,29 @@
    "edit": 15
   },
   "2026-12-12": {
-   "edit": 13
+   "edit": 14
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-12T13:18:32+00:00",
+    "at": "2026-12-12T14:34:15+00:00",
     "attempts": 1,
     "day": "2026-12-12",
-    "prog": 463,
-    "resp": "cse_01W4x6f9QoEXru5vRbZoJCAN",
-    "sig": "0119a1fa7282"
+    "prog": 470,
+    "resp": "",
+    "sig": "65c2f5ba1cc2"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "GTA 6",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
+    "gelato pique",
     "lib:Nintendo Switch 2",
     "lib:ポケモンGO",
     "lib:ユニクロ",
@@ -141,6 +146,10 @@
     "lib:恐竜",
     "lib:生成AI",
     "lib:藤井風",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
    "last_batch": "2026-12-12T13:33:01+00:00",
@@ -148,34 +157,40 @@
    "need": true,
    "prog": 470,
    "prog_day": "2026-12-12",
-   "ripe": [],
-   "sig": "24abed5fc206",
+   "ripe": [
+    "GTA 6",
+    "dota2",
+    "周杰伦",
+    "漫威电影"
+   ],
+   "sig": "65c2f5ba1cc2",
    "token_cap": 1000000,
    "tokens_today": 715224,
-   "why": "整理待ちの記事 102 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 143 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
+   "items": [
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
     "FROM",
     "GTA 6",
+    "Astrae Oratio",
+    "A2O LITE"
+   ],
+   "need": true,
+   "sig": "e394af7a06d9",
+   "waiting": [
+    "BLEACH Mirrors High",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
