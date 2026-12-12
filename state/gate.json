@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-12T06:36:10+00:00",
+ "changed": true,
+ "checked": "2026-12-12T07:18:04+00:00",
  "fired": {
   "at": "2026-12-12T06:36:10+00:00",
   "results": {
@@ -130,9 +130,7 @@
     "sig": "393ad88fdc55"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
-    "FROM",
     "The Mandalorian",
     "Vaundy",
     "gelato pique",
@@ -143,19 +141,16 @@
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-12T05:52:01+00:00",
+   "last_batch": "2026-12-12T06:42:27+00:00",
    "last_error": {},
    "need": true,
-   "prog": 331,
+   "prog": 335,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "A2O LITE",
-    "FROM"
-   ],
-   "sig": "393ad88fdc55",
+   "ripe": [],
+   "sig": "1e11ec83434e",
    "token_cap": 1000000,
-   "tokens_today": 467445,
-   "why": "整理待ちの記事 61 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 515367,
+   "why": "整理待ちの記事 57 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -479,12 +474,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 24,
-   "cr": 7306267,
-   "cw": 431706,
-   "in": 198,
-   "out": 35541,
-   "runs": 9
+   "batches": 25,
+   "cr": 8455789,
+   "cw": 476628,
+   "in": 232,
+   "out": 38507,
+   "runs": 10
   }
  }
 }
