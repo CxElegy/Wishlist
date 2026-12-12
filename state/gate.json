@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-12T02:21:47+00:00",
+ "changed": true,
+ "checked": "2026-12-12T03:31:59+00:00",
  "fired": {
   "at": "2026-12-12T02:21:47+00:00",
   "results": {
@@ -131,41 +131,43 @@
    },
    "items": [
     "A2O LITE",
+    "FROM",
+    "GTA 6",
     "ILLIT",
-    "The Mandalorian",
-    "Vaundy",
+    "MMORPG 新作",
+    "dota2",
     "lib:F1",
     "lib:NBA",
-    "lib:SPY×FAMILY",
     "lib:ガンプラ",
+    "lib:キャンプ",
     "lib:サッカー日本代表",
+    "lib:ブラッククローバー 第2期",
     "lib:大相撲",
-    "lib:大谷翔平",
     "lib:無印良品",
-    "ぐでたま",
     "三星手机",
+    "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "猫用品",
+    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-12T00:04:23+00:00",
+   "last_batch": "2026-12-12T02:29:08+00:00",
    "last_error": {},
    "need": true,
-   "prog": 224,
+   "prog": 235,
    "prog_day": "2026-12-12",
    "ripe": [
-    "A2O LITE",
-    "ILLIT",
-    "The Mandalorian",
-    "Vaundy",
-    "ぐでたま",
-    "猫用品"
+    "GTA 6",
+    "dota2",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影"
    ],
-   "sig": "ffea56824648",
+   "sig": "12f118140d18",
    "token_cap": 1000000,
-   "tokens_today": 306146,
-   "why": "整理待ちの記事 110 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 351984,
+   "why": "整理待ちの記事 141 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -489,12 +491,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 13,
-   "cr": 4735293,
-   "cw": 282280,
-   "in": 126,
-   "out": 23740,
-   "runs": 6
+   "batches": 14,
+   "cr": 5172297,
+   "cw": 325619,
+   "in": 140,
+   "out": 26225,
+   "runs": 7
   }
  }
 }
