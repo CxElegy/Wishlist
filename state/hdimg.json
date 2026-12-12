@@ -1395,12 +1395,6 @@
   "v": 3,
   "blur": 0.314
  },
- "https://cdn.marvel.com/content/2x/avengers_doomsday_doom_livestream_card.webp": {
-  "w": 1560,
-  "h": 876,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.nc.press/news/photo/202612/633217_875945_5654.jpg": {
   "w": 600,
   "h": 420,
@@ -2099,12 +2093,6 @@
   "target": 1280,
   "v": 3
  },
- "https://gray-kltv-prod.gtv-cdn.com/resizer/v2/KUXQ3DTO7RAFBHP3JXLTNNMJC4.jpg?auth=5de3247f0a12c56c3c00618a82a03430825bba0c15e3ccf2076af12f62e689ef&width=1200&height=600&smart=true": {
-  "w": 1200,
-  "h": 600,
-  "target": 720,
-  "v": 3
- },
  "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/power-rankings---nba---16x9-copy-high-quality-(7).jpg?w=2560": {
   "w": 2560,
   "h": 1440,
@@ -2183,6 +2171,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.355
+ },
+ "https://hk.on.cc/hk/bkn/cnt/entertainment/20261212/photo/bkn-20261212163658321-1212_00862_001_03b.jpg?20261212163658": {
+  "w": 780,
+  "h": 1040,
+  "target": 1280,
+  "v": 3
  },
  "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/MatXpDbujkaAEzg.jpg": {
   "w": 1080,
@@ -2331,12 +2325,6 @@
   "w": 480,
   "h": 360,
   "target": 720,
-  "v": 3
- },
- "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Ftwstar-wars-The-Mandalorian-and-grogu-WIND-AND-SEA-second-collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
@@ -5850,6 +5838,62 @@
   "k": null,
   "p": null
  },
+ "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35606378.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600": {
+  "w": 799,
+  "h": 532,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.367,
+  "local": "pics/d6910396d8e6dd74.webp",
+  "out": [
+   799,
+   532
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    8,
+    8,
+    9,
+    11,
+    8,
+    10,
+    11,
+    8,
+    8,
+    7,
+    10,
+    3
+   ],
+   [
+    0,
+    5,
+    9,
+    16,
+    17,
+    16,
+    13,
+    10,
+    9,
+    2,
+    1,
+    1
+   ]
+  ],
+  "c": "#616a62",
+  "k": [
+   0.406,
+   0.14,
+   0.606,
+   0.206
+  ],
+  "p": [
+   0.633,
+   0.278,
+   0.954,
+   0.436
+  ]
+ },
  "https://phinf.wevpstatic.net/MjAyNjEyMDZfNzAg/MDAxNzk2NTY4OTU1MDcw.PL7fGu8sgpVwni2qFGlG5HGfxVYmjOT9-RjquCDCjFAg.sUps5giW6TDqWEuRAGsF_sx1jHkG6x1l2l7tzgMkkuog.JPEG/image.jpg?type=w1414": {
   "w": 1414,
   "h": 1061,
@@ -6685,12 +6729,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sylvester-stallone-as-judge-dredd-1995.png?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://stupiddope.com/wp-content/uploads/2026/12/norm-main-231.jpg": {
   "w": 1000,
   "h": 500,
@@ -6973,6 +7011,12 @@
    0.969
   ]
  },
+ "https://www.bing.com/th?id=ONUT.-2vDOQ3lrWa6nmvF7IgkhQ&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.-3Y-Mqr_SxhpowC1sx_Rng&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6983,6 +7027,12 @@
  "https://www.bing.com/th?id=ONUT.13MSD4PCOgtk1wxyLmfrPA&pid=News&w=512": {
   "w": 512,
   "h": 384,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.1DghByu63i_qPQJMKbPM2A&pid=News&w=700": {
+  "w": 700,
+  "h": 394,
   "target": 720,
   "v": 3
  },
@@ -7049,12 +7099,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.ATzzOZCi4LWqBsQ_AU5raQ&pid=News&w=700": {
-  "w": 700,
-  "h": 399,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.C-LC96qXGfVdNwKO-8hX3g&pid=News&w=700": {
   "w": 700,
   "h": 377,
@@ -7070,12 +7114,6 @@
  "https://www.bing.com/th?id=ONUT.GSTbBmIJKH4tWAqi1CE-OQ&pid=News&w=524": {
   "w": 524,
   "h": 700,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.GqA7vIfI1a9mYslB7KMO0A&pid=News&w=700": {
-  "w": 700,
-  "h": 394,
   "target": 720,
   "v": 3
  },
@@ -7236,6 +7274,12 @@
    0.568,
    0.6
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.J7He_PRFDJoCvb4BbEjt8Q&pid=News&w=679": {
+  "w": 679,
+  "h": 403,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.L1dL6dihfSI-5trI4lghmg&pid=News&w=700": {
   "w": 700,
@@ -7600,17 +7644,61 @@
    0.492
   ]
  },
- "https://www.bing.com/th?id=ONUT.d4IGLtdGoi8HA2jiMEOYcQ&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.e8V-BeRhBEkbhXszDqIbgQ&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
   "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.dH6bLSZT4-Q9nxtyScGODQ&pid=News&w=700": {
-  "w": 700,
-  "h": 400,
-  "target": 720,
-  "v": 3
+  "v": 3,
+  "blur": 0.547,
+  "local": "pics/d3b20ac418bfc9ad.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    2,
+    4,
+    4,
+    13,
+    30,
+    30,
+    8,
+    3,
+    6,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    10,
+    25,
+    23,
+    9,
+    3,
+    2,
+    3,
+    8,
+    8,
+    8
+   ]
+  ],
+  "c": "#93847f",
+  "k": [
+   0.253,
+   0.728,
+   0.503,
+   0.956
+  ],
+  "p": [
+   0.317,
+   0.136,
+   0.69,
+   0.7
+  ]
  },
  "https://www.bing.com/th?id=ONUT.i9drAzWIdqZmeygFB1GLEA&pid=News&w=525": {
   "w": 525,
@@ -7733,6 +7821,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.lyoG2hCiN3cK5GRzBOs_aQ&pid=News&w=700": {
+  "w": 700,
+  "h": 350,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
   "h": 227,
@@ -7783,6 +7877,12 @@
    0.956,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.omcOiCj9YHdd4ESBX6ILQg&pid=News&w=504": {
+  "w": 504,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700": {
   "w": 700,
@@ -8279,6 +8379,12 @@
   "w": 1600,
   "h": 1066,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.gamersheroes.com/wp-content/uploads/2026/12/Timelooping-Open-World-Roguelike-Erosion-Launching-April-2-Gamers-Heroes.jpeg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg": {
