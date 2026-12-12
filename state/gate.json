@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-12T14:54:22+00:00",
+ "checked": "2026-12-12T15:30:54+00:00",
  "fired": {
   "at": "2026-12-12T14:34:15+00:00",
   "results": {
@@ -134,39 +134,45 @@
     "Astrae Oratio",
     "FROM",
     "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:Nintendo Switch 2",
-    "lib:ポケモンGO",
-    "lib:ユニクロ",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:生成AI",
-    "lib:藤井風",
+    "lib:ONE PIECE",
+    "lib:ミャクミャク",
+    "lib:世界最強の魔女、始めました",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収",
+    "lib:転生したら剣でした 第2期",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-12T13:33:01+00:00",
+   "last_batch": "2026-12-12T14:47:47+00:00",
    "last_error": {},
    "need": true,
-   "prog": 470,
+   "prog": 432,
    "prog_day": "2026-12-12",
    "ripe": [
     "GTA 6",
-    "dota2",
-    "周杰伦",
-    "漫威电影"
+    "MMORPG 新作",
+    "Vaundy",
+    "三星手机",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "65c2f5ba1cc2",
+   "sig": "e7a0d2fc4ab9",
    "token_cap": 1000000,
-   "tokens_today": 715224,
-   "why": "整理待ちの記事 143 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 763638,
+   "why": "整理待ちの記事 137 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -490,12 +496,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 32,
-   "cr": 11357992,
-   "cw": 664671,
-   "in": 316,
-   "out": 50237,
-   "runs": 14
+   "batches": 33,
+   "cr": 12232231,
+   "cw": 710568,
+   "in": 343,
+   "out": 52727,
+   "runs": 15
   }
  }
 }
