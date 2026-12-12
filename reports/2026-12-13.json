@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "edit_sig": "06c49c3c06fa",
+ "edit_sig": "8cd3a602f2d2",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -386,24 +386,33 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "「猫缶みたいなポーチ」「猫鍋」「肉球チョコ」など。2026年12月23日からオンラインで予約開始予定。",
      "date": "2026-12-06",
-     "n": 1,
-     "source": "LIMO | くらしとお金の経済メディア",
-     "title": "2027年のバレンタインは猫づくし！「猫缶みたいなポーチ」から「猫鍋」「肉球チョコ」も！メリーチョコレート〈ねこみゃみれ〉全7商品は540円から 2027年バレンタインがまちきれない！。2026年12月23日からオンラインで予約開始予定です | 概要 | LIMO | くらしとお金の経済メディア",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wVTBxMS1vUVFJcmRvMjdCSFh5QVE0MVg5ekVOeW00M1pkTjdTcG91cXgtUW40QXdOeHM2MFpaWDhTTVNESmxnaVBObDk?oc=5"
+     "event": {
+      "date": "2026-12-23",
+      "label": "予約開始"
+     },
+     "headline": "2027年のバレンタインは猫づくし！メリーチョコレート〈ねこみゃみれ〉全7商品は540円から",
+     "highlight": "全7商品は540円から",
+     "image": "https://img.limo.media/mw/338da61e4f635a332950e4a2e33d28fe1539061.jpg?width=870",
+     "image_via": "AI 挑选",
+     "url": "https://limo.media/articles/-/150229",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-09",
-     "n": 2,
-     "source": "anan",
-     "title": "獣医師が教えてくれた“猫に腸活（※1）”のススメ 毎日食べるフードで始める愛猫の腸活（※1）習慣！",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBMlVnZVRxbm1saHpmaEU0UHBrekVITlhSOGhVeF9zeXl2SFR1UDE5aFlGZnJYbkZTdDJlb2h3ZS1LMWhhVThFeHpDdTg0UGYzTVBwajJ1LURVdw?oc=5"
+     "headline": "獣医師が教えてくれた“猫に腸活”のススメ 毎日食べるフードで始める愛猫の腸活習慣",
+     "highlight": "猫に腸活",
+     "image": "https://api.ananweb.jp/wp-content/uploads/2026/10/c0d961c1914919fabefc079ed1711471.jpg",
+     "image_via": "og:image",
+     "url": "https://ananweb.jp/categories/lifestyle/112190",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",

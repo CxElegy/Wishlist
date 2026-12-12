@@ -1,32 +1,32 @@
 {
- "admin": "26dd15f54022",
- "admin-ai": "81afb13c18cc",
+ "admin": "6ee8c971eb83",
+ "admin-ai": "0b1ff60b06a5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "655c2e5b"
+   "1936e3d0"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "38fbfcb0"
+   "ab478b09"
   ]
  },
- "admin-boards": "5d5181f14450",
+ "admin-boards": "6cc7a0c22c41",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "8d3203ec"
+   "96d0d3de"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "ef24c73c3111",
+ "admin-emblem": "cb70b3a69110",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "2eed32b6"
+   "5311f151"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "7f6c47ac873d",
+ "admin-now": "9a39e82d92f9",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "d7248ac8"
+   "cf8d527b"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "5ec017c1"
+   "914e2dda"
   ]
  },
- "admin-system": "61de09752989",
+ "admin-system": "2644fa091108",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "461a5fde"
+   "33d66595"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "0fd050e1"
+   "bbff296f"
   ]
  },
  "admin_marks": {},
- "heat": "3c7b8e730f83",
+ "heat": "53c6b799a197",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "59784001"
+   "321f4235"
   ],
   "ranking": [
    "ランキング",
-   "0b439b66"
+   "b35cf922"
   ]
  },
- "index": "225a155e56fd",
+ "index": "07a8b164aa94",
  "index_marks": {
   "front": [
    "トップ",
@@ -109,7 +109,7 @@
   ],
   "w-130724c0": [
    "猫用品",
-   "79d7f9d0"
+   "0b7b8854"
   ],
   "w-2309d720": [
    "ぐでたま",
@@ -196,6 +196,6 @@
    "1b7739ce"
   ]
  },
- "updated": "12.13 07:36",
+ "updated": "12.13 07:42",
  "wishlist": "9c4d3efed341"
 }
