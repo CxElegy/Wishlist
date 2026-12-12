@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-12T13:18:32+00:00",
+ "changed": true,
+ "checked": "2026-12-12T14:18:06+00:00",
  "fired": {
   "at": "2026-12-12T13:18:32+00:00",
   "results": {
@@ -130,34 +130,29 @@
     "sig": "0119a1fa7282"
    },
    "items": [
-    "A2O LITE",
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
     "lib:Nintendo Switch 2",
-    "lib:【推しの子】",
+    "lib:ポケモンGO",
     "lib:ユニクロ",
     "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
     "lib:生成AI",
-    "チェーンソーマン",
+    "lib:藤井風",
     "绝区零"
    ],
-   "last_batch": "2026-12-12T11:55:48+00:00",
+   "last_batch": "2026-12-12T13:33:01+00:00",
    "last_error": {},
    "need": true,
-   "prog": 463,
+   "prog": 470,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "A2O LITE",
-    "チェーンソーマン"
-   ],
-   "sig": "0119a1fa7282",
+   "ripe": [],
+   "sig": "24abed5fc206",
    "token_cap": 1000000,
-   "tokens_today": 671340,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 715224,
+   "why": "整理待ちの記事 102 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -481,12 +476,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 30,
-   "cr": 10793098,
-   "cw": 622814,
-   "in": 299,
-   "out": 48227,
-   "runs": 13
+   "batches": 32,
+   "cr": 11357992,
+   "cw": 664671,
+   "in": 316,
+   "out": 50237,
+   "runs": 14
   }
  }
 }
