@@ -8651,6 +8651,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://wx1.sinaimg.cn/orj480/008qrQPHly1ijx8yz305xj31hc0u0jt1.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3,
+  "local": "pics/f28f6abde59ee006.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    7,
+    6,
+    8,
+    6,
+    12,
+    15,
+    12,
+    14,
+    9,
+    7,
+    2
+   ],
+   [
+    8,
+    9,
+    8,
+    8,
+    10,
+    7,
+    8,
+    8,
+    5,
+    13,
+    15,
+    0
+   ]
+  ],
+  "c": "#5e4965",
+  "k": [
+   0.099,
+   0.151,
+   0.88,
+   0.757
+  ],
+  "p": null
+ },
  "https://wx2.sinaimg.cn/orj480/008FrGQdgy1ijx8o6sdmlj30u01c0gn2.jpg": {
   "w": 1080,
   "h": 1728,
@@ -8870,6 +8921,12 @@
  "https://x0.ifengimg.com/res/2026/C2708BE43B475687AC901ACDB2230D4954A5EF74_size73_w870_h492.jpg": {
   "w": 870,
   "h": 492,
+  "target": 1280,
+  "v": 3
+ },
+ "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/wp/wp-content/uploads/2026/12/luxury-card-winter-popup-lounge-ski-2026.jpg": {
+  "w": 1200,
+  "h": 900,
   "target": 1280,
   "v": 3
  }
