@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-12T00:00:27+00:00",
+ "checked": "2026-12-12T00:18:10+00:00",
  "fired": {
   "at": "2026-12-11T23:43:59+00:00",
   "results": {
@@ -131,41 +131,26 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:iPhone",
-    "lib:ユニクロ",
     "ぐでたま",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-11T22:40:03+00:00",
+   "last_batch": "2026-12-12T00:04:23+00:00",
    "last_error": {},
    "need": true,
-   "prog": 183,
+   "prog": 224,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "GTA 6",
-    "dota2",
-    "周杰伦",
-    "漫威电影"
-   ],
-   "sig": "69f489b1922d",
+   "ripe": [],
+   "sig": "54024e6f9725",
    "token_cap": 1000000,
-   "tokens_today": 241987,
-   "why": "整理待ちの記事 121 件（20 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 306146,
+   "why": "整理待ちの記事 14 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -489,12 +474,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 9,
-   "cr": 3908694,
-   "cw": 221879,
-   "in": 105,
-   "out": 20003,
-   "runs": 5
+   "batches": 13,
+   "cr": 4735293,
+   "cw": 282280,
+   "in": 126,
+   "out": 23740,
+   "runs": 6
   }
  }
 }
