@@ -1395,6 +1395,12 @@
   "v": 3,
   "blur": 0.314
  },
+ "https://cdn.marvel.com/content/2x/avengers_doomsday_doom_livestream_card.webp": {
+  "w": 1560,
+  "h": 876,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.nc.press/news/photo/202612/633217_875945_5654.jpg": {
   "w": 600,
   "h": 420,
@@ -2324,6 +2330,12 @@
  "https://i3.ytimg.com/vi/fGxGla6G60M/hqdefault.jpg": {
   "w": 480,
   "h": 360,
+  "target": 720,
+  "v": 3
+ },
+ "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -6729,6 +6741,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sylvester-stallone-as-judge-dredd-1995.png?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://stupiddope.com/wp-content/uploads/2026/12/norm-main-231.jpg": {
   "w": 1000,
   "h": 500,
@@ -7027,12 +7045,6 @@
  "https://www.bing.com/th?id=ONUT.13MSD4PCOgtk1wxyLmfrPA&pid=News&w=512": {
   "w": 512,
   "h": 384,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.1DghByu63i_qPQJMKbPM2A&pid=News&w=700": {
-  "w": 700,
-  "h": 394,
   "target": 720,
   "v": 3
  },
@@ -7820,12 +7832,6 @@
    0.847
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.lyoG2hCiN3cK5GRzBOs_aQ&pid=News&w=700": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.oULAJ2mWFqpMW1IQrhczgA&pid=News&w=404": {
   "w": 404,
