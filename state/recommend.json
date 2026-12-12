@@ -26,6 +26,7 @@
   "https://news.mydrivers.com/1/1171/1171822.htm": "https://img.alicdn.com/i1/3937219703/O1CN01mX4iMPs2WLF1chua_!!3937219703-0-C2M.jpg",
   "https://news.pchome.com.tw/game/gamer/20261204/index-79635866692003203104.html": "https://www.bing.com/th?id=ONUT.13MSD4PCOgtk1wxyLmfrPA&pid=News&w=512",
   "https://news.pchome.com.tw/game/gamer/20261210/index-79687620742159203104.html": null,
+  "https://news.vocofm.com/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/218765/": "https://news.vocofm.com/wp-content/uploads/2026/01/doomsday-1-1024x695.jpg",
   "https://news.webike.net/parts-gears/628303/": "https://img.webike-cdn.net/@news/wp-content/uploads/2026/12/kijima_c_eye.jpg",
   "https://news.yahoo.co.jp/articles/068d3f3c20e2899374d12e2c22e376d7a082b338": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261206-00000004-impgrw-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/c1be99213a91cb9f91c1a209b3c06af53d4825b0": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000024-isd-000-1-view.jpg?exp=10800",
@@ -67,7 +68,6 @@
   "https://www.msn.com/en-us/news/other/death-watch-mandalorian-faction-that-opposed-duchess-satine-kryze/vi-AA2jc8pP": "https://www.bing.com/th?id=ONUT.TijNlOIln9-obGbH5KBevQ&pid=News&w=404",
   "https://www.msn.com/en-us/news/other/samsung-isnt-halving-the-galaxy-s27s-storage-after-all/ar-AA2jl7xU": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2aXREX.img",
   "https://www.msn.com/ko-kr/news/living/%EC%B2%B4%EC%9D%B8%EC%86%8C-%EB%A7%A8-%EC%84%B1%EC%9A%B0-%EB%B3%B4%EB%A0%A4-%EA%B5%AC%EB%A6%84%EB%96%BC%EC%B2%98%EB%9F%BC-%EB%AA%B0%EB%A0%A4/ar-AA2jhWf6": "https://www.bing.com/th?id=ONUT.3R-Jfwu7F4VqUs5fb-jGfg&pid=News&w=466",
-  "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E6%BC%AB%E5%A8%81%E8%80%81%E5%A4%A7%E4%B9%9F%E6%B2%89%E8%BF%B7-gta6-%E8%A7%82%E9%B8%9F%E7%8E%A9%E6%B3%95%E5%A4%AA%E4%B8%8A%E7%98%BE/ar-AA2jnIvL": "https://www.bing.com/th?id=ONUT.4666fz8Gya3ABOp5pWBy_w&pid=News&w=550",
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
   "https://www.oricon.co.jp/news/2499099/": "https://contents.oricon.co.jp/upimg/news/2500000/2499099/20261211_171726_p_o_54043258.jpg",
   "https://www.sanyonews.jp/article/2013528?kw=%EF%BF%BD": "https://static.sanyonews.jp/image/article/size1/9/d/f/d/9dfd5ae6528f4c2faf83b90ab54dace0_1.jpg",
@@ -1305,6 +1305,27 @@
   {
    "batch": 4,
    "because": "漫威电影",
+   "date": "2026-12-12",
+   "hits": [],
+   "image": "https://news.vocofm.com/wp-content/uploads/2026/01/doomsday-1-1024x695.jpg",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "VOCO News",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "《復仇者聯盟：末日崛起》預售票破103萬張 改寫南韓今年最高紀錄、領先《沙丘3》逾70萬張",
+   "url": "https://news.vocofm.com/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/218765/",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 4,
+   "because": "漫威电影",
    "date": "2026-12-11",
    "hits": [],
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhk.hypebeast.com%2Ffiles%2F2026%2F12%2Ftwt.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
@@ -1343,27 +1364,6 @@
    "url": "https://www.worldjournal.com/wj/story/121232/9935970?from=wj_catelistnews",
    "words": [],
    "work": "哈利波特剧集"
-  },
-  {
-   "batch": 4,
-   "because": "漫威电影",
-   "date": "2026-12-11",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.4666fz8Gya3ABOp5pWBy_w&pid=News&w=550",
-   "kind": "board",
-   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
-   "score": 6,
-   "source": "一点资讯 on MSN",
-   "taste": [
-    [
-     "作品:漫威电影",
-     2
-    ]
-   ],
-   "title": "漫威老大也沉迷《GTA6》?观鸟玩法太上瘾",
-   "url": "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E6%BC%AB%E5%A8%81%E8%80%81%E5%A4%A7%E4%B9%9F%E6%B2%89%E8%BF%B7-gta6-%E8%A7%82%E9%B8%9F%E7%8E%A9%E6%B3%95%E5%A4%AA%E4%B8%8A%E7%98%BE/ar-AA2jnIvL",
-   "words": [],
-   "work": "漫威电影"
   },
   {
    "batch": 4,
@@ -2014,11 +2014,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -2026,15 +2026,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "作品:三星手机",
    7
   ],
   [
    "三星 Galaxy",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]
