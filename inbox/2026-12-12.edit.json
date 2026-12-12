@@ -16,7 +16,8 @@
     37,
     41,
     42,
-    46
+    46,
+    64
    ],
    "image": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/764/432/gettyimages-2308707940-scaled.jpg?ve=1&tl=1"
   },
@@ -32,7 +33,8 @@
     7,
     28,
     17,
-    26
+    26,
+    66
    ]
   },
   {
@@ -84,7 +86,8 @@
     2,
     18,
     70,
-    71
+    71,
+    75
    ]
   },
   {
@@ -94,7 +97,9 @@
    "weight": "normal",
    "refs": [
     54,
-    73
+    73,
+    79,
+    82
    ]
   },
   {
@@ -141,7 +146,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    17
+    17,
+    34
    ]
   },
   {
@@ -227,7 +233,11 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    13,
+    14,
+    15
    ],
    "image": "https://deadline.com/wp-content/uploads/2026/12/FROM_S4_UT_410_251029_REACHR_06340_R_3000.jpg?w=1024"
   },
@@ -237,18 +247,19 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    16
    ]
   }
  ],
  "_covered": {
-  "GTA 6": 59,
-  "漫威电影": 73,
-  "周杰伦": 25,
+  "GTA 6": 66,
+  "漫威电影": 82,
+  "周杰伦": 34,
   "三星手机": 28,
-  "FROM": 10,
+  "FROM": 16,
   "Astrae Oratio": 3,
-  "dota2": 22,
+  "dota2": 30,
   "哈利波特剧集": 17,
   "绝区零": 8,
   "あつ森": 5,
@@ -321,7 +332,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    9
+    9,
+    26
    ]
   },
   {
@@ -342,7 +354,9 @@
    "refs": [
     18,
     19,
-    20
+    20,
+    27,
+    28
    ]
   }
  ],

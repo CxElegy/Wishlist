@@ -1373,12 +1373,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.hk01.com/di/media/images/dw/20261212/1208447719836749824738619.jpeg/yTz2IfOaJUizDpfbYX5JuE7xeh4lGHGteQvFKHkLxSg?v=w1280r16_9": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
   "w": 600,
   "h": 422,
@@ -3504,6 +3498,12 @@
    0.808,
    0.566
   ]
+ },
+ "https://inews.gtimg.com/news_ls/Ovcn62YlmyBBMx_i48nKBSS_dB6meIWrcw3Lp2BRjmkvAAA_480640/0": {
+  "w": 480,
+  "h": 640,
+  "target": 720,
+  "v": 3
  },
  "https://inews.gtimg.com/om_ls/Of7o5aabR5LyNuGXNsycyqnegwyDU90Tc-CMpZ68_407sAA_330330/0": {
   "w": 330,
@@ -6259,6 +6259,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/f704cccd4e7028fd391ed08e4fb5b46cd1a9eb7db639636e7a7d382fb5268079/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbr_331%2F94484ebdf7e0fcb15e4f2892157d2fe1.jpg": {
+  "w": 1200,
+  "h": 600,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.jp/images/finance/common/image/ogp.png": {
   "w": 1200,
   "h": 630,
@@ -7225,12 +7231,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.D79ek1VLP_66x7odC40dSw&pid=News&w=700": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.GSTbBmIJKH4tWAqi1CE-OQ&pid=News&w=524": {
   "w": 524,
   "h": 700,
@@ -7680,6 +7680,12 @@
   "v": 3,
   "blur": 0.272
  },
+ "https://www.bing.com/th?id=ONUT.iDFeyKEh0clkMI3fNuRYgg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.iPutfPGZ3aD5G6w653YGDg&pid=News&w=496": {
   "w": 496,
   "h": 280,
@@ -7889,13 +7895,6 @@
    0.721,
    0.926
   ]
- },
- "https://www.bing.com/th?id=ONUT.rzLSN5fbUVFMDMHjAcdi5Q&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.392
  },
  "https://www.bing.com/th?id=ONUT.wVfFumSytRspCoxlRmQdQA&pid=News&w=575": {
   "w": 575,
