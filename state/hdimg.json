@@ -775,12 +775,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets-prd.ignimgs.com/2026/10/30/untitled-design-1793387100239.png?width=1280&format=jpg&auto=webp&quality=80": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
@@ -916,6 +910,62 @@
   "h": 338,
   "target": 720,
   "v": 3
+ },
+ "https://attach.setn.com/newsimages/2019/11/09/2233175-PH.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.454,
+  "local": "pics/019e91766e5b91c5.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    4,
+    4,
+    33,
+    28,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   [
+    2,
+    22,
+    25,
+    10,
+    3,
+    5,
+    7,
+    8,
+    10,
+    4,
+    3,
+    3
+   ]
+  ],
+  "c": "#92867a",
+  "k": [
+   0.009,
+   0.016,
+   0.995,
+   0.19
+  ],
+  "p": [
+   0.248,
+   0.049,
+   0.934,
+   0.731
+  ]
  },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
@@ -1064,12 +1114,6 @@
   "w": 1023,
   "h": 682,
   "target": 1280,
-  "v": 3
- },
- "https://cdn-origin.cool-style.com.tw/cool/2026/12/dfmkth.webp": {
-  "w": 600,
-  "h": 315,
-  "target": 720,
   "v": 3
  },
  "https://cdn-origin.cool-style.com.tw/cool/2026/12/kejl54.jpg": {
@@ -1660,6 +1704,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Ms-Marvel-Live-Action.jpg?resize=2000,1111": {
+  "w": 2000,
+  "h": 1111,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1802,12 +1852,6 @@
   "v": 3
  },
  "https://digg.com/entertainment/flk9reml/opengraph-image?6a9dc854e855d953": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
- "https://digg.com/entertainment/lxv6yfnw/opengraph-image?6a9dc854e855d953": {
   "w": 1200,
   "h": 630,
   "target": 1280,
@@ -2495,12 +2539,6 @@
  "https://images.moneycontrol.com/static-mcnews/2026/12/20261209075913_20261209_132847.jpg": {
   "w": 2048,
   "h": 1153,
-  "target": 1280,
-  "v": 3
- },
- "https://images.production.immediate.co.uk/volatile/sites/3/2026/06/1005FROMS04-aa85443-e1791991230699.jpg?resize=1200%2C630": {
-  "w": 1200,
-  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -4107,6 +4145,12 @@
   "c": "#6e5a3e",
   "k": null,
   "p": null
+ },
+ "https://news.walkerplus.com/article/1221758/13611140_615.jpg": {
+  "w": 615,
+  "h": 376,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/1224658/13665354_615.jpg": {
   "w": 615,
@@ -5977,6 +6021,12 @@
   "target": 720,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/499b866c26b387620951ac7d45fd3ee066010d0f82cecf90beed32fbce809e80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F58a9cbf76faaa9317b5780fb1aa378fe.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/4b3264be964f6be6f3380ecac874b647df304c833300372ebe52c4ec68a9134e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fe449248ed3bb61940661397f0268f874.jpg": {
   "w": 1200,
   "h": 675,
@@ -6380,6 +6430,12 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-liberty-city-dlc-easter-egg.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1600&h=900&fit=crop": {
@@ -7413,6 +7469,12 @@
    0.7
   ]
  },
+ "https://www.bing.com/th?id=ONUT.gvtJ_yunFbGJxs1AD2t9Xg&pid=News&w=700": {
+  "w": 700,
+  "h": 437,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.iDFeyKEh0clkMI3fNuRYgg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7822,6 +7884,12 @@
  "https://www.bntnews.co.kr/data/bnt/image/2026/12/04/bnt20261204000481.jpg": {
   "w": 568,
   "h": 1920,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.chinapress.com.my/wp-content/uploads/2026/12/zhoujielun_261206_CXF_fb1.jpg": {
+  "w": 1200,
+  "h": 628,
   "target": 1280,
   "v": 3
  },

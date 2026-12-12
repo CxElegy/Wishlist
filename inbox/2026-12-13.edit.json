@@ -10,6 +10,26 @@
    ]
   },
   {
+   "headline": "Iraq Bans GTA 6 Over ‘Public Morals’ and Threatens Sellers With Nearly $20,000 Fines",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
+  },
+  {
+   "headline": "GTA 6 Easter Egg Fuels Rumors of Liberty City DLC",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21,
+    22,
+    24
+   ]
+  },
+  {
    "headline": "'Grand Theft Auto VI' tops US album chart for 2nd week",
    "highlight": "",
    "blurb": "",
@@ -54,7 +74,8 @@
    "blurb": "『アベンジャーズ／ドゥームズデイ』は公開前から中国で前売りが約 10 億規模に。北米公開は 12/18。",
    "weight": "lead",
    "refs": [
-    5
+    5,
+    12
    ],
    "event": {
     "date": "2026-12-18",
@@ -98,6 +119,24 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18
+   ]
+  },
+  {
+   "headline": "Avengers: Doomsday: 公開前に押さえたい 5 本（MCU 予習）— You don't need to rewatch the whole MCU before Avengers: Doomsday, just these 5 movies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -192,24 +231,27 @@
  ],
  "FROM": [
   {
-   "headline": "‘From’ fifth and final season gets major update",
-   "highlight": "fifth and final season",
-   "blurb": "『FROM』第 5 シーズン（最終章）の撮影が完了したとの報道。放送日はまだ未発表。",
+   "headline": "From season 5 reveals major production update - and release window",
+   "highlight": "release window",
+   "blurb": "『FROM』第 5 シーズン（最終章）の撮影が完了。MGM+ で 2027 年に放送予定、日付は未発表。",
    "weight": "lead",
    "refs": [
+    5,
+    4,
     1,
     2,
-    3
+    3,
+    6
    ],
    "image": "https://www.hungamaexpress.com/assets/uploads/updates/2026-12-12/57599_052234_from-fifth-and-final-season-gets-major-update_updates.jpg"
   }
  ],
  "_covered": {
-  "GTA 6": 12,
-  "漫威电影": 11,
+  "GTA 6": 24,
+  "漫威电影": 21,
   "三星手机": 9,
   "哈利波特剧集": 6,
-  "FROM": 3,
+  "FROM": 6,
   "ILLIT": 3,
   "dota2": 3,
   "A2O LITE": 2,
@@ -218,8 +260,9 @@
   "MMORPG 新作": 1,
   "Vaundy": 1,
   "gelato pique": 1,
-  "チェーンソーマン": 2,
-  "The Mandalorian": 1
+  "チェーンソーマン": 6,
+  "The Mandalorian": 1,
+  "周杰伦": 5
  },
  "ILLIT": [
   {
@@ -347,6 +390,54 @@
    "image": "https://news.walkerplus.com/article/1045959/10429130_615.jpg"
   }
  ],
- "チェーンソーマン": [],
- "The Mandalorian": []
+ "チェーンソーマン": [
+  {
+   "headline": "Chainsaw Man Season 2 Is Preparing for Santa Claus in the Most Perfect Way",
+   "highlight": "Season 2",
+   "blurb": "『チェンソーマン』第 2 期の続報がクリスマスに向けて示唆された。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "少年ジャンプ＋が10周年！「SPY×FAMILY」「怪獣8号」「チェンソーマン」など、22作品が無料公開",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "The Mandalorian": [],
+ "周杰伦": [
+  {
+   "headline": "周杰伦广州演唱会爆混乱 多人强闯围栏惊动警方",
+   "highlight": "强闯围栏惊动警方",
+   "blurb": "広州公演で多数の人が柵を突破して警察が出動する騒ぎに。",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "周杰伦一开嗓，高铁就发车！三亚演唱会夜归专列上线",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "阿信曝光私下聊天記錄！周杰倫「溫馨提醒」笑翻全網",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ]
 }
