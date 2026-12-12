@@ -1,32 +1,214 @@
 {
  "GTA 6": [
-  {"headline":"GTA 6｜橫掃TGA 2026 8獎膺年度最佳遊戲 傳PC版最快2027年首季推出","highlight":"傳PC版最快2027年首季推出","blurb":"TGA 2026 で 8 部門を受賞し年間最優秀ゲームに。PC 版は最短で 2027 年第 1 四半期との報道（噂の段階）。","weight":"lead","refs":[1]},
-  {"headline":"'Grand Theft Auto VI' tops US album chart for 2nd week","highlight":"","blurb":"","weight":"normal","refs":[5]},
-  {"headline":"I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5","highlight":"","blurb":"","weight":"normal","refs":[3,6]},
-  {"headline":"《GTA 6》新歌找來《怪奇物語》「史蒂夫」！Djo 首度跨刀合作〈The Night’s Coming〉","highlight":"","blurb":"","weight":"normal","refs":[10]},
-  {"headline":"Grand Theft Auto VI: The Original Score Vinyl Is Out Today","highlight":"","blurb":"","weight":"normal","refs":[9]}
+  {
+   "headline": "GTA 6｜橫掃TGA 2026 8獎膺年度最佳遊戲 傳PC版最快2027年首季推出",
+   "highlight": "傳PC版最快2027年首季推出",
+   "blurb": "TGA 2026 で 8 部門を受賞し年間最優秀ゲームに。PC 版は最短で 2027 年第 1 四半期との報道（噂の段階）。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "'Grand Theft Auto VI' tops US album chart for 2nd week",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    6
+   ]
+  },
+  {
+   "headline": "《GTA 6》新歌找來《怪奇物語》「史蒂夫」！Djo 首度跨刀合作〈The Night’s Coming〉",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Grand Theft Auto VI: The Original Score Vinyl Is Out Today",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
  ],
  "漫威电影": [
-  {"headline":"《復仇者聯盟5》還沒上映就賣近10億！ 中國影業盼靠它救市","highlight":"賣近10億","blurb":"『アベンジャーズ／ドゥームズデイ』は公開前から中国で前売りが約 10 億規模に。北米公開は 12/18。","weight":"lead","refs":[5],"event":{"date":"2026-12-18","label":"公開日","place":"北米"}},
-  {"headline":"Avengers: Doomsday: More than half of Colombo’s opening-day seats gone, five days before release","highlight":"","blurb":"","weight":"normal","refs":[3]},
-  {"headline":"‘Avengers: Doomsday’ Detailed Extended Footage Description: Steve Meets Loki, Avengers vs. X-Men, Doom and Xavier","highlight":"","blurb":"","weight":"normal","refs":[8]},
-  {"headline":"Brace for dunesday! ‘Avengers: Doomsday’ and ‘Dune: Part Three’ could obliterate box office history on opening weekend","highlight":"","blurb":"","weight":"normal","refs":[7,11]},
-  {"headline":"Iman Vellani Officially Returning As Ms. Marvel in Avengers: Doomsday & Her Reveal Was Hidden In Plain Sight for Months","highlight":"","blurb":"","weight":"normal","refs":[9]}
+  {
+   "headline": "《復仇者聯盟5》還沒上映就賣近10億！ 中國影業盼靠它救市",
+   "highlight": "賣近10億",
+   "blurb": "『アベンジャーズ／ドゥームズデイ』は公開前から中国で前売りが約 10 億規模に。北米公開は 12/18。",
+   "weight": "lead",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "公開日",
+    "place": "北米"
+   },
+   "image": "https://cdn2.ettoday.net/images/9056/e9056578.jpg"
+  },
+  {
+   "headline": "Avengers: Doomsday: More than half of Colombo’s opening-day seats gone, five days before release",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "‘Avengers: Doomsday’ Detailed Extended Footage Description: Steve Meets Loki, Avengers vs. X-Men, Doom and Xavier",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "Brace for dunesday! ‘Avengers: Doomsday’ and ‘Dune: Part Three’ could obliterate box office history on opening weekend",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    11
+   ]
+  },
+  {
+   "headline": "Iman Vellani Officially Returning As Ms. Marvel in Avengers: Doomsday & Her Reveal Was Hidden In Plain Sight for Months",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
  ],
  "三星手机": [
-  {"headline":"The Galaxy S27 Ultra is tipped to cost more, months after Samsung raised the S26 Ultra's price","highlight":"tipped to cost more","blurb":"Galaxy S27 Ultra は値上げが噂されている（S27 の中で値上げ対象は 2 機種のみとの情報も）。","weight":"lead","refs":[2,9]},
-  {"headline":"The Galaxy S27 Ultra Has A Price Problem, Samsung’s S27 Pro Is The Answer","highlight":"","blurb":"","weight":"normal","refs":[4]},
-  {"headline":"Privacy Display on Galaxy S27 Ultra will be better in two major ways compared to Galaxy S26 Ultra","highlight":"","blurb":"","weight":"normal","refs":[6,1,5,8]},
-  {"headline":"Galaxy S27 Ultra’s missing 3x camera could change the zoom bar, unless you use Camera Assistant","highlight":"","blurb":"","weight":"normal","refs":[7]}
+  {
+   "headline": "The Galaxy S27 Ultra is tipped to cost more, months after Samsung raised the S26 Ultra's price",
+   "highlight": "tipped to cost more",
+   "blurb": "Galaxy S27 Ultra は値上げが噂されている（S27 の中で値上げ対象は 2 機種のみとの情報も）。",
+   "weight": "lead",
+   "refs": [
+    2,
+    9
+   ],
+   "image": "https://tech-ish.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-all-colors.jpg"
+  },
+  {
+   "headline": "The Galaxy S27 Ultra Has A Price Problem, Samsung’s S27 Pro Is The Answer",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Privacy Display on Galaxy S27 Ultra will be better in two major ways compared to Galaxy S26 Ultra",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    1,
+    5,
+    8
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra’s missing 3x camera could change the zoom bar, unless you use Camera Assistant",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  }
  ],
  "哈利波特剧集": [
-  {"headline":"JK Rowling to skip premiere of Harry Potter flick","highlight":"","blurb":"HBO 版ドラマの世界プレミアは 12/16 ロンドン。原作者 J.K. ローリングは欠席。","weight":"lead","refs":[3,4,5],"event":{"date":"2026-12-16","label":"プレミア","place":"ロンドン"}},
-  {"headline":"新魔法世界來襲！HBO 耗資2億美元 哈利波特影集將開播","highlight":"","blurb":"","weight":"normal","refs":[1]},
-  {"headline":"'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking","highlight":"","blurb":"","weight":"normal","refs":[2]},
-  {"headline":"HBO's Harry Potter Series Is Switching Villains In Season 1","highlight":"","blurb":"","weight":"normal","refs":[6]}
+  {
+   "headline": "JK Rowling to skip premiere of Harry Potter flick",
+   "highlight": "",
+   "blurb": "HBO 版ドラマの世界プレミアは 12/16 ロンドン。原作者 J.K. ローリングは欠席。",
+   "weight": "lead",
+   "refs": [
+    3,
+    4,
+    5
+   ],
+   "event": {
+    "date": "2026-12-16",
+    "label": "プレミア",
+    "place": "ロンドン"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.9lYM7PoRijhxMSGUVGUwCw&pid=News&w=700"
+  },
+  {
+   "headline": "新魔法世界來襲！HBO 耗資2億美元 哈利波特影集將開播",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Series Is Switching Villains In Season 1",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
  ],
  "FROM": [
-  {"headline":"‘From’ fifth and final season gets major update","highlight":"fifth and final season","blurb":"『FROM』第 5 シーズン（最終章）の撮影が完了したとの報道。放送日はまだ未発表。","weight":"lead","refs":[1,2,3]}
+  {
+   "headline": "‘From’ fifth and final season gets major update",
+   "highlight": "fifth and final season",
+   "blurb": "『FROM』第 5 シーズン（最終章）の撮影が完了したとの報道。放送日はまだ未発表。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2,
+    3
+   ],
+   "image": "https://www.hungamaexpress.com/assets/uploads/updates/2026-12-12/57599_052234_from-fifth-and-final-season-gets-major-update_updates.jpg"
+  }
  ],
- "_covered": {"GTA 6":12,"漫威电影":11,"三星手机":9,"哈利波特剧集":6,"FROM":3}
+ "_covered": {
+  "GTA 6": 12,
+  "漫威电影": 11,
+  "三星手机": 9,
+  "哈利波特剧集": 6,
+  "FROM": 3
+ }
 }
