@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-12T09:36:02+00:00",
+ "changed": true,
+ "checked": "2026-12-12T10:17:57+00:00",
  "fired": {
   "at": "2026-12-12T09:36:02+00:00",
   "results": {
@@ -131,36 +131,27 @@
    },
    "items": [
     "A2O LITE",
-    "Astrae Oratio",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique",
     "lib:Ado",
-    "lib:ゼルダの伝説",
-    "lib:モンスターハンターワイルズ",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:京都",
     "lib:原神",
+    "lib:宇宙・ロケット",
     "lib:東京ディズニーリゾート",
     "lib:温泉",
+    "lib:生成AI",
     "チェーンソーマン",
     "哈利波特剧集"
    ],
-   "last_batch": "2026-12-12T08:53:14+00:00",
+   "last_batch": "2026-12-12T09:44:46+00:00",
    "last_error": {},
    "need": true,
-   "prog": 389,
+   "prog": 396,
    "prog_day": "2026-12-12",
-   "ripe": [
-    "Astrae Oratio",
-    "The Mandalorian",
-    "Vaundy",
-    "gelato pique"
-   ],
-   "sig": "7c70a80f0711",
+   "ripe": [],
+   "sig": "2ee49c02dd9c",
    "token_cap": 1000000,
-   "tokens_today": 566038,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 610828,
+   "why": "整理待ちの記事 101 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -484,12 +475,12 @@
    "runs": 14
   },
   "2026-12-12": {
-   "batches": 27,
-   "cr": 9035250,
-   "cw": 524550,
-   "in": 249,
-   "out": 41239,
-   "runs": 11
+   "batches": 28,
+   "cr": 9459938,
+   "cw": 567362,
+   "in": 263,
+   "out": 43203,
+   "runs": 12
   }
  }
 }
