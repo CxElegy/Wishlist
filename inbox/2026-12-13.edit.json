@@ -63,7 +63,9 @@
     12,
     29,
     42,
-    62
+    62,
+    64,
+    73
    ],
    "event": {
     "date": "2026-12-18",
@@ -81,7 +83,9 @@
     3,
     39,
     55,
-    58
+    58,
+    68,
+    69
    ]
   },
   {
@@ -154,7 +158,10 @@
     21,
     24,
     25,
-    27
+    27,
+    31,
+    32,
+    33
    ]
   },
   {
@@ -194,6 +201,25 @@
     16,
     17
    ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Series Leak unveils New Colours, Lineup, Top Specs and Major Display Upgrades",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    34,
+    30
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra CB certification confirms 60W charging, regional variants listed",
+   "highlight": "60W charging",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    35
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -207,7 +233,10 @@
     4,
     5,
     11,
-    16
+    16,
+    18,
+    19,
+    21
    ],
    "event": {
     "date": "2026-12-16",
@@ -270,6 +299,15 @@
    "refs": [
     14
    ]
+  },
+  {
+   "headline": "《哈利波特》新哈利多米尼克麥拉林Dominic McLaughlin 曝雷德克里夫來信！叮嚀要對劇組好一點！",
+   "highlight": "曝雷德克里夫來信",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
   }
  ],
  "FROM": [
@@ -290,26 +328,26 @@
   }
  ],
  "_covered": {
-  "GTA 6": 57,
-  "漫威电影": 63,
-  "三星手机": 28,
-  "哈利波特剧集": 17,
+  "GTA 6": 63,
+  "漫威电影": 76,
+  "三星手机": 36,
+  "哈利波特剧集": 21,
   "FROM": 6,
-  "ILLIT": 15,
+  "ILLIT": 19,
   "dota2": 12,
   "A2O LITE": 3,
   "Astrae Oratio": 3,
   "绝区零": 4,
-  "MMORPG 新作": 1,
+  "MMORPG 新作": 3,
   "Vaundy": 2,
   "gelato pique": 1,
   "チェーンソーマン": 6,
   "The Mandalorian": 2,
-  "周杰伦": 33,
+  "周杰伦": 38,
   "ぐでたま": 3,
   "星巴克马克杯": 3,
   "猫用品": 4,
-  "滑雪": 2
+  "滑雪": 5
  },
  "ILLIT": [
   {
@@ -364,6 +402,15 @@
    "weight": "normal",
    "refs": [
     12
+   ]
+  },
+  {
+   "headline": "ILLIT ウォンヒ＆イロハ「スクール革命！」に再び参戦！12月13日の放送回に注目",
+   "highlight": "12月13日の放送回",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
@@ -472,7 +519,9 @@
    "blurb": "",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    2,
+    3
    ]
   }
  ],
@@ -559,7 +608,8 @@
     22,
     29,
     26,
-    28
+    28,
+    36
    ]
   }
  ],
@@ -663,6 +713,24 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "メルキュール裏磐梯リゾート＆スパ、2スキー場の1日券付き宿泊プラン販売",
+   "highlight": "1日券付き宿泊プラン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "「エルニーニョだと暖冬」はホント? 過去30年データでみる傾向＆気になるゲレンデ見込み",
+   "highlight": "過去30年データ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ]
