@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-13T19:31:49+00:00",
+ "checked": "2026-12-13T20:30:09+00:00",
  "fired": {
   "at": "2026-12-13T19:31:49+00:00",
   "results": {
@@ -137,60 +137,57 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
     "dota2",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:Nintendo Switch 2",
+    "lib:【推しの子】",
+    "lib:ユニクロ",
+    "lib:温泉",
+    "lib:無印良品",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2026-12-13T17:45:35+00:00",
+   "last_batch": "2026-12-13T19:54:29+00:00",
    "last_error": {},
    "need": true,
-   "prog": 36,
+   "prog": 82,
    "prog_day": "2026-12-14",
    "ripe": [
-    "GTA 6",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "dota2",
+    "チェーンソーマン"
    ],
-   "sig": "35157a5b8c54",
+   "sig": "105070d3964d",
    "token_cap": 1000000,
-   "tokens_today": 104989,
-   "why": "整理待ちの記事 56 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 159446,
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "绝区零",
-    "A2O LITE",
-    "ぐでたま"
-   ],
-   "need": true,
-   "sig": "f885fd93b60c",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
-    "チェーンソーマン"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -507,12 +504,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 3,
-   "cr": 1617783,
-   "cw": 97313,
-   "in": 46,
-   "out": 7630,
-   "runs": 2
+   "batches": 9,
+   "cr": 2520146,
+   "cw": 147113,
+   "in": 71,
+   "out": 12262,
+   "runs": 3
   }
  }
 }
