@@ -348,18 +348,19 @@
   "FROM": 6,
   "ILLIT": 12,
   "dota2": 5,
-  "A2O LITE": 2,
+  "A2O LITE": 3,
   "Astrae Oratio": 2,
   "绝区零": 2,
   "MMORPG 新作": 1,
   "Vaundy": 2,
   "gelato pique": 1,
   "チェーンソーマン": 6,
-  "The Mandalorian": 1,
+  "The Mandalorian": 2,
   "周杰伦": 14,
   "ぐでたま": 3,
   "星巴克马克杯": 3,
-  "猫用品": 2
+  "猫用品": 4,
+  "滑雪": 2
  },
  "ILLIT": [
   {
@@ -651,6 +652,44 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "まだ玄関を開けていないのに！ 猫は家族の足音を聞き分けている？ 調査＆獣医師解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
+   "highlight": "多摩に初上陸",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "おじろスキー場とDogLife Travel、愛犬との雪山体験を共同実証へ",
+   "highlight": "愛犬との雪山体験",
+   "blurb": "おじろスキー場とDogLife Travelが、愛犬と楽しむ雪山体験の共同実証に取り組む。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "CAPiTA Snowboards 2027: Full Lineup, What’s New and What I’d Buy",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

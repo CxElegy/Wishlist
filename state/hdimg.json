@@ -3606,6 +3606,12 @@
    0.676
   ]
  },
+ "https://livedoor.blogimg.jp/itotaku77-toyama/imgs/1/7/170fef60-s.jpg": {
+  "w": 600,
+  "h": 450,
+  "target": 720,
+  "v": 3
+ },
  "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg": {
   "w": 880,
   "h": 290,
@@ -3931,6 +3937,12 @@
   "target": 720,
   "v": 3
  },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1637632_1.jpg": {
+  "w": 1200,
+  "h": 274,
+  "target": 1280,
+  "v": 3
+ },
  "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/831.jpg": {
   "w": 4000,
   "h": 3000,
@@ -4099,6 +4111,57 @@
    0.902,
    0.664
   ]
+ },
+ "https://news.walkerplus.com/article/1140018/11817095_615.jpg": {
+  "w": 615,
+  "h": 435,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.443,
+  "local": "pics/6c00b855b4b45d9a.webp",
+  "out": [
+   1280,
+   905
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    8,
+    10,
+    9,
+    9,
+    7,
+    8,
+    7,
+    10,
+    6,
+    7,
+    11
+   ],
+   [
+    5,
+    9,
+    8,
+    8,
+    8,
+    7,
+    7,
+    8,
+    9,
+    8,
+    13,
+    10
+   ]
+  ],
+  "c": "#baa88c",
+  "k": [
+   0.0,
+   0.704,
+   0.669,
+   0.984
+  ],
+  "p": null
  },
  "https://news.walkerplus.com/article/114103/628731_615.jpg": {
   "w": 615,
@@ -7995,7 +8058,7 @@
  "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.chiba-tv.com/cache/images/news/fc/24/8ec8e7c78b963be0632cf88b6425baf304aafc24.1000x600.none.jpg": {

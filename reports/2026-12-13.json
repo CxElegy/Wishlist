@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "edit_sig": "64b9a119e31b",
+ "edit_sig": "f947c20eb6f1",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -125,24 +125,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-12",
-     "n": 1,
-     "source": "Board of the World",
-     "title": "CAPiTA Snowboards 2027: Full Lineup, What’s New and What I’d Buy",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZUJVQURtSmd1TWl3ZHJFdHdEQVdxNDdocm9XZWtGN2VVeUg4SGhrSXlTWWpXSEFiYTBjdmtaQ1FxWFJZMnRqaXpTdTFnTEJEcEMyak53aGRpQ1VFS0lKMTZZVWlyQ2NY?oc=5"
+     "blurb": "おじろスキー場とDogLife Travelが、愛犬と楽しむ雪山体験の共同実証に取り組む。",
+     "date": "2026-12-11",
+     "headline": "おじろスキー場とDogLife Travel、愛犬との雪山体験を共同実証へ",
+     "highlight": "愛犬との雪山体験",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1637632_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1637632/",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "Dellows News",
-     "title": "おじろスキー場とDogLife Travel、愛犬との雪山体験を共同実証へ",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1aYm5nLWNwX3Q2LWpCNWRCYWdCYWlXU3V0VDNlQ2p3SzM0TTVZTDVsOU5QR2FQaE5sVmFaT2V0S1YxSjN6OW5V?oc=5"
+     "blurb": "",
+     "date": "2026-12-12",
+     "headline": "CAPiTA Snowboards 2027: Full Lineup, What’s New and What I’d Buy",
+     "highlight": "",
+     "image": "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.boardoftheworld.com/capita-snowboards-lineup/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -444,22 +449,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 3,
-     "source": "千葉テレビ放送株式会社",
-     "title": "まだ玄関を開けていないのに！ 猫は家族の足音を聞き分けている？ 調査＆獣医師解説",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93YTZrYTVSRml6V3NaS2tpSHlYbjByQ3ZDQVZnOVROMzBOblo1RnhyZXdUdXZ4QXVqWVplMmJWSmhMaTNwc21qVkFuU1l3YzdLV2EtYzFsRXJOOWRGZW0w?oc=5"
-    },
-    {
-     "date": "2026-12-12",
-     "n": 4,
-     "source": "ウォーカープラス",
-     "title": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LNmxvc0tCV2RJQnVXRm9uT2dZTmxBSVlaMTN4eFNXYkZibjB6aDdPdEVYOWJJbkU5dVl1TjJ3b3daUnRtQXQ1X3F2alRNRlltQURSdFZB0gFbQVVfeXFMTks0U0p1WUZUTmhJRVBldHMta2F2Zm5jYm5SNXBwdThKc0pUbkdSUUlvendsN1JZVk5hcGR3VFp6TUhLMGZxWVhuYkJJSE4xejJ1b09XRkxId1Zrcw?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -484,6 +473,26 @@
      "image": "https://api.ananweb.jp/wp-content/uploads/2026/10/c0d961c1914919fabefc079ed1711471.jpg",
      "image_via": "og:image",
      "url": "https://ananweb.jp/categories/lifestyle/112190",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "まだ玄関を開けていないのに！ 猫は家族の足音を聞き分けている？ 調査＆獣医師解説",
+     "highlight": "",
+     "image": "https://www.chiba-tv.com/cache/images/news/fc/24/8ec8e7c78b963be0632cf88b6425baf304aafc24.1000x600.none.jpg",
+     "image_via": "正文图（3 枚から）",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122313630",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-12",
+     "headline": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
+     "highlight": "多摩に初上陸",
+     "image": "https://news.walkerplus.com/article/1140018/11817095_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1140018/",
      "weight": "normal"
     }
    ],
@@ -692,33 +701,6 @@
    }
   },
   {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-12",
-     "n": 2,
-     "source": "Hoodline",
-     "title": "Fan Expo Cleveland Lands Karl Urban, Mandalorian Star for March 2027 Return",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDA5bk5GaXZRSEdRLWlvOWlSa280R2NTQWFKMkhOVjhTajd4TFQzbEtYSDl1QnFfbGNfWlB5dmlWckFlVjYzd3hWN251WGpmbkVuVDV4XzdCUEpjbXJpcjdOSmRWVzNHMnR3dnJWTmlabWtZak96aXJneUtfaDlCU1I1X1piWm54cktIRmhsNXRHUm91TGlNcHdwLVMyVDl4THNtam8tSQ?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
@@ -904,15 +886,6 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-12",
-     "n": 3,
-     "source": "마이데일리",
-     "title": "강수경 치어리더 `배구 코트 뜨겁게 달군 A2O LITE, NEON` [치얼UP영상]",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tZzdScnBqTExlQldYYTE1Z2c4b251RVBIcGlPbzdSaVNHM3JfV24wYmlBWHM2akFZREpIMUVGMmtaV0czY0hfcHQ1Q3FqVzRjRjRjLU1OY3JpX1l4MF9FZ1VkU0phUQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1025,6 +998,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-12",
+    "headline": "Dave Filoni Had One Request For 'The Mandalorian & Grogu,' And It Caused Pedro Pascal's Star Wars Movie To Be More Closely Tied To 'Rebels'",
+    "url": "https://thedirect.com/article/the-mandalorian-and-grogu-dave-filoni-pedro-pascal-star-wars-movie-rebels"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
+    "font": "serif",
+    "split": true
    }
   },
   {
