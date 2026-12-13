@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "cd8a3a6de818",
+ "edit_sig": "4ee26484028e",
  "items": [
   {
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
@@ -309,17 +309,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "街やダンジョン、モンスター、クエスト、アイテム、クラスなど設計できる項目は多岐にわたる。作ったMMOを自分で遊ぶことも可能。",
      "date": "2026-12-13",
-     "n": 1,
-     "source": "電ファミニコゲーマー",
-     "title": "“自分だけのMMORPG”を運営するゲーム『MMOS: MMO Simulator』がSteamで“非常に好評”スタート。「カスタマイズの幅が驚くほど広い」「時間が溶けすぎる」など高評価",
-     "url": "https://news.denfaminicogamer.jp/news/261213h"
+     "headline": "“自分だけのMMORPG”を運営するゲーム『MMOS: MMO Simulator』がSteamで“非常に好評”スタート",
+     "highlight": "Steamで“非常に好評”",
+     "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_8de394b9e479dcf901c4e34e9ef577104f37f3a2.1920x1080.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://news.denfaminicogamer.jp/news/261213h",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

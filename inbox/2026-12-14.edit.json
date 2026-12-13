@@ -107,7 +107,8 @@
   "ILLIT": 5,
   "周杰伦": 4,
   "三星手机": 3,
-  "哈利波特剧集": 2
+  "哈利波特剧集": 2,
+  "MMORPG 新作": 1
  },
  "哈利波特剧集": [
   {
@@ -128,6 +129,18 @@
    "refs": [
     2
    ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "“自分だけのMMORPG”を運営するゲーム『MMOS: MMO Simulator』がSteamで“非常に好評”スタート",
+   "highlight": "Steamで“非常に好評”",
+   "blurb": "街やダンジョン、モンスター、クエスト、アイテム、クラスなど設計できる項目は多岐にわたる。作ったMMOを自分で遊ぶことも可能。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_8de394b9e479dcf901c4e34e9ef577104f37f3a2.1920x1080.jpg"
   }
  ]
 }
