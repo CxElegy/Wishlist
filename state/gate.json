@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-13T01:35:11+00:00",
+ "changed": true,
+ "checked": "2026-12-13T02:18:06+00:00",
  "fired": {
   "at": "2026-12-13T01:35:11+00:00",
   "results": {
@@ -134,35 +134,28 @@
    },
    "items": [
     "A2O LITE",
-    "ILLIT",
     "The Mandalorian",
-    "Vaundy",
-    "dota2",
     "lib:FINAL FANTASY VII REBIRTH",
     "lib:ONE PIECE",
-    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
     "lib:世界最強の魔女、始めました",
-    "lib:京都",
+    "lib:台風・天気",
     "lib:宇宙・ロケット",
     "lib:温泉",
     "lib:転生したら剣でした 第2期",
     "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-13T00:57:05+00:00",
+   "last_batch": "2026-12-13T01:54:46+00:00",
    "last_error": {},
    "need": true,
-   "prog": 175,
+   "prog": 182,
    "prog_day": "2026-12-13",
-   "ripe": [
-    "ILLIT",
-    "Vaundy",
-    "dota2"
-   ],
-   "sig": "6d80fe310cc0",
+   "ripe": [],
+   "sig": "5c6c34a073ab",
    "token_cap": 1000000,
-   "tokens_today": 273110,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 324579,
+   "why": "整理待ちの記事 96 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -494,12 +487,12 @@
    "runs": 16
   },
   "2026-12-13": {
-   "batches": 12,
-   "cr": 4090226,
-   "cw": 251705,
-   "in": 114,
-   "out": 21291,
-   "runs": 5
+   "batches": 15,
+   "cr": 5406287,
+   "cw": 299508,
+   "in": 154,
+   "out": 24917,
+   "runs": 6
   }
  }
 }
