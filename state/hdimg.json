@@ -872,62 +872,6 @@
   "target": 720,
   "v": 3
  },
- "https://attach.setn.com/newsimages/2019/11/09/2233175-PH.jpg": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.454,
-  "local": "pics/019e91766e5b91c5.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    4,
-    4,
-    33,
-    28,
-    3,
-    4,
-    4,
-    4,
-    4,
-    3,
-    4
-   ],
-   [
-    2,
-    22,
-    25,
-    10,
-    3,
-    5,
-    7,
-    8,
-    10,
-    4,
-    3,
-    3
-   ]
-  ],
-  "c": "#92867a",
-  "k": [
-   0.009,
-   0.016,
-   0.995,
-   0.19
-  ],
-  "p": [
-   0.248,
-   0.049,
-   0.934,
-   0.731
-  ]
- },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -1666,12 +1610,6 @@
   "target": 720,
   "v": 3
  },
- "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Ms-Marvel-Live-Action.jpg?resize=2000,1111": {
-  "w": 2000,
-  "h": 1111,
-  "target": 720,
-  "v": 3
- },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/06/g-t-a-6.png?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -2081,12 +2019,6 @@
  "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://hk.on.cc/hk/bkn/cnt/entertainment/20261207/photo/bkn-20261207000133466-1207_00862_001_03b.jpg?20261207082313": {
-  "w": 780,
-  "h": 1040,
   "target": 1280,
   "v": 3
  },
@@ -3583,6 +3515,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.teepr.com/wp-content/uploads/2026/12/cover-3.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.trilltrill.jp/articles/5246071/featured-image.35ac8d5c909348323be49cc540fcafcb?w=1200": {
   "w": 1200,
   "h": 1200,
@@ -4831,6 +4769,57 @@
    0.103,
    0.806,
    0.576
+  ],
+  "p": null
+ },
+ "https://news.walkerplus.com/article/62102/346062_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.487,
+  "local": "pics/1f635478e7f865b5.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    16,
+    15,
+    8,
+    21,
+    24,
+    2,
+    9,
+    1,
+    1,
+    2,
+    1
+   ],
+   [
+    0,
+    0,
+    11,
+    10,
+    13,
+    12,
+    9,
+    11,
+    9,
+    19,
+    6,
+    0
+   ]
+  ],
+  "c": "#adaca9",
+  "k": [
+   0.353,
+   0.387,
+   0.943,
+   0.707
   ],
   "p": null
  },
@@ -8462,6 +8451,62 @@
   "target": 1280,
   "v": 3
  },
+ "https://wx1.sinaimg.cn/orj480/0083KA5bly1ih9gz6tl6qj30k00zkq62.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/0f1f5938f9381de6.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    11,
+    9,
+    8,
+    6,
+    9,
+    9,
+    10,
+    10,
+    9,
+    6,
+    5
+   ],
+   [
+    0,
+    3,
+    3,
+    4,
+    3,
+    9,
+    13,
+    15,
+    13,
+    11,
+    13,
+    12
+   ]
+  ],
+  "c": "#40343e",
+  "k": [
+   0.481,
+   0.759,
+   0.571,
+   0.802
+  ],
+  "p": [
+   0.149,
+   0.071,
+   0.877,
+   0.561
+  ]
+ },
  "https://wx1.sinaimg.cn/orj480/008qrQPHly1ijx8yz305xj31hc0u0jt1.jpg": {
   "w": 1920,
   "h": 1080,
@@ -8511,6 +8556,53 @@
    0.88,
    0.757
   ],
+  "p": null
+ },
+ "https://wx1.sinaimg.cn/wap360/007d761Fgy1ih6houw7c9j30o90wcq7t.jpg": {
+  "w": 270,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.622,
+  "local": "pics/2d6703f4cfd2bcb8.webp",
+  "out": [
+   810,
+   1080
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    9,
+    9,
+    4,
+    6,
+    6,
+    6,
+    5,
+    13,
+    12,
+    17,
+    10
+   ],
+   [
+    9,
+    8,
+    11,
+    11,
+    9,
+    5,
+    6,
+    7,
+    4,
+    6,
+    8,
+    13
+   ]
+  ],
+  "c": "#74655d",
+  "k": null,
   "p": null
  },
  "https://wx2.sinaimg.cn/orj480/008FrGQdgy1ijx8o6sdmlj30u01c0gn2.jpg": {
@@ -8676,6 +8768,57 @@
    0.606,
    0.501
   ]
+ },
+ "https://wx4.sinaimg.cn/orj480/7f8f98f3ly1ijxziyfqv6j20u01hcad3.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/03012d274e21da3d.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    5,
+    5,
+    10,
+    14,
+    15,
+    14,
+    13,
+    9,
+    4,
+    4,
+    2
+   ],
+   [
+    1,
+    30,
+    19,
+    2,
+    1,
+    2,
+    3,
+    7,
+    15,
+    18,
+    2,
+    1
+   ]
+  ],
+  "c": "#a6b2bd",
+  "k": [
+   0.0,
+   0.096,
+   1.0,
+   0.818
+  ],
+  "p": null
  },
  "https://wx4.sinaimg.cn/wap360/005TgT6Zly1ijsmltb7adj30wh1ea7fb.jpg": {
   "w": 233,
