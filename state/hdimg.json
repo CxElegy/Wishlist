@@ -819,7 +819,7 @@
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://biz.chosun.com/resizer/v2/FQLNHIKYJZBFZEWW656EQFNO7M.png?auth=b08cd2923b71667f08c022da89c886e696472e80f40a6e254fd2fb34b008bb78&width=1200&height=630&smart=true": {
@@ -3464,6 +3464,12 @@
  "https://media.teepr.com/wp-content/uploads/2026/12/c.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.trilltrill.jp/articles/5191789/cover-image.17eebdf2b5fee83f0bc790c7078cae4d?w=1200": {
+  "w": 1200,
+  "h": 900,
   "target": 720,
   "v": 3
  },

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "010d5e540e68",
+ "edit_sig": "4a1ad8de89a9",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -578,24 +578,30 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-11",
-     "n": 1,
-     "source": "KNB WEB",
-     "title": "手ぶら＆デビューも安心！子どもと行ける【富山のスキー場まとめ】キッズパーク・レンタル・初心者ゲレンデ【2026-2027最新版】",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kb2RVWnlTalhMZTdUU05mZ0E3VHNHcXgwWEh0ZjBmbmZlbGZQV0hGeGVNV0RqM1B5QXBBNm5UV0daV2NmdDUySXdiMllhVFRxa0tiRGJ2d2s?oc=5"
+     "blurb": "雪不足の中でも外国人客が3割増え、日本のスキー場で「雪の輸出」が進んでいる。",
+     "date": "2026-12-13",
+     "headline": "雪不足でも外国人客は3割増…日本のスキー場で進む「雪の輸出」",
+     "highlight": "外国人客は3割増",
+     "image": "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg",
+     "image_via": "og:image",
+     "url": "https://biz-journal.jp/economy/post_396972.html",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-13",
-     "n": 2,
-     "source": "ビジネスジャーナル",
-     "title": "雪不足でも外国人客は3割増…日本のスキー場で進む「雪の輸出」",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yU2xjNUNBdVpBekVLUjkyWVVMNWN6TERFWEF2ekhqRG9fY3FzRDVSQTBEZkNjR0djbllGbW8xVHVfUHlZV01TUXZOSXlKMmxKc00tNjZsZ0RvZFU?oc=5"
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "手ぶら＆デビューも安心！子どもと行ける【富山のスキー場まとめ】",
+     "highlight": "",
+     "image": null,
+     "source": "KNB WEB",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.knb.ne.jp&sz=128",
+     "url": "https://www.knb.ne.jp/nannan/7992/?category=2",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
