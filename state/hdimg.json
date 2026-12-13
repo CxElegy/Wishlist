@@ -3294,18 +3294,6 @@
   "target": 720,
   "v": 3
  },
- "https://media.teepr.com/wp-content/uploads/2026/12/cover-3.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://media.trilltrill.jp/articles/5191789/cover-image.17eebdf2b5fee83f0bc790c7078cae4d?w=1200": {
-  "w": 1200,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://media.trilltrill.jp/articles/5246071/featured-image.35ac8d5c909348323be49cc540fcafcb?w=1200": {
   "w": 1200,
   "h": 1200,
@@ -4085,6 +4073,57 @@
    0.525
   ]
  },
+ "https://news.walkerplus.com/article/1447118/18760300_615.jpg": {
+  "w": 615,
+  "h": 346,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.453,
+  "local": "pics/c158cac8037bb388.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    6,
+    6,
+    8,
+    16,
+    13,
+    12,
+    12,
+    6,
+    8,
+    8,
+    4
+   ],
+   [
+    2,
+    4,
+    11,
+    7,
+    2,
+    7,
+    7,
+    16,
+    18,
+    15,
+    7,
+    4
+   ]
+  ],
+  "c": "#efc14e",
+  "k": [
+   0.389,
+   0.117,
+   0.699,
+   0.501
+  ],
+  "p": null
+ },
  "https://news.walkerplus.com/article/1453235/19086007_615.jpg": {
   "w": 615,
   "h": 462,
@@ -4590,6 +4629,62 @@
   "c": "#8d846a",
   "k": null,
   "p": null
+ },
+ "https://news.walkerplus.com/article/69154/387994_615.jpg": {
+  "w": 615,
+  "h": 402,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.424,
+  "local": "pics/e91f94156f5e52f2.webp",
+  "out": [
+   1280,
+   837
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    9,
+    12,
+    16,
+    13,
+    11,
+    8,
+    7,
+    7,
+    10,
+    5,
+    1
+   ],
+   [
+    1,
+    2,
+    5,
+    7,
+    10,
+    17,
+    14,
+    7,
+    16,
+    13,
+    7,
+    1
+   ]
+  ],
+  "c": "#d6c489",
+  "k": [
+   0.09,
+   0.322,
+   0.75,
+   0.785
+  ],
+  "p": [
+   0.756,
+   0.568,
+   0.896,
+   0.823
+  ]
  },
  "https://news.walkerplus.com/article/75130/431003_615.jpg": {
   "w": 615,
@@ -6899,9 +6994,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.wZ9XHx8fz-k8ZUeAMl3Vbg&pid=News&w=480": {
-  "w": 480,
-  "h": 270,
+ "https://www.bing.com/th?id=ONUT.uj9TBzKVE_AVbQaR9e54hg&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
