@@ -1479,8 +1479,9 @@
  "https://cdn.slist.kr/news/photo/202612/789378_1204304_747.jpg": {
   "w": 600,
   "h": 391,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.396
  },
  "https://cdn.slist.kr/news/thumbnail/202612/788032_1202518_1549_v150.jpg": {
   "w": 300,
@@ -6276,6 +6277,12 @@
    0.281
   ],
   "p": null
+ },
+ "https://static.sanyonews.jp/image/article/size1/9/1/7/9/9179248e10de5d450d706548e5be2a76_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
+  "v": 3
  },
  "https://static.sanyonews.jp/image/article/size1/a/c/7/9/ac79a8e767665830f3190ef45413e1ef_1.jpg": {
   "w": 535,

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "edit_sig": "fe46a1abcfd8",
+ "edit_sig": "1b371dd3e326",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -320,22 +320,6 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-10",
-     "n": 4,
-     "source": "山陽新聞",
-     "title": "ILLIT、Japan 2nd Single「I Got Your Back」発売記念イベント 制服姿で登場",
-     "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNb293VzV0cnNyZmJ6MXZEUDRwblJLUFBfX21tbzRidmgxVFBRRUVJekE5cC0tLS1lLUtkQ1JZUnhzS3JpN2RadHJvaXdLcmE4dGNYNXpvU2NMTWVCeDFPa0wteXZuVTc1T3VMTkFjemhWcnNTYW9iRHVHYTFDQ0JmdktoUFcxWWRncGlHdjZrNnJKbzc3NzJxUXVwZzJLWWw4TXItbHR3NERScDJhby0zZHQ2ZFljRVpMTmR2TjhPVzB4cU1OUnE0WEdzSjFHcWNjeG1sbkVNamw1OEtfOTBEdW1FUUJ6eVR1b3NoZHJRRTZxc3ZDaEZ5bkd3YnU0d1ZBbWVTY1RXT2hvUngzQUVkM1psdEhPMEVJWUdLTHNVWDVLWjVwY1NLRk03UmpuSU5kcXNiSEw4R09HVFVuODFGN1VFU1BYRFdzbUpCa1ZzZGVKZkpyQkxFSQ?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 5,
-     "source": "싱글리스트",
-     "title": "아일릿, '체포하겠어' 음악방송 8관왕 달성...국내외 음원차트 강타",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fNzdtMDIyWHFiSjJRRHdBVU9TbXZCWjRrcDZ6b1VZVXowb0s0bEpfNzVMRkZvV2ltZ0MyNGRBR1JsM0RGN3BoTVlBVEs4Zmlfa0pPY3FYUTI4bTl2eGdlU1RfZmh5UQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -356,6 +340,26 @@
      "image": "https://cancam.jp/wp-content/uploads/2026/12/12/a2242ff5d747b341799a889fcfa5e7ad-e1797058281490.jpg",
      "image_via": "og:image",
      "url": "https://cancam.jp/archives/1779191",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "ILLIT、Japan 2nd Single「I Got Your Back」発売記念イベント 制服姿で登場",
+     "highlight": "",
+     "image": "https://static.sanyonews.jp/image/article/size1/9/1/7/9/9179248e10de5d450d706548e5be2a76_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1970165?kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3Ehttps://www.sanyonews.jp/article/1815191?kw=2024%3Cbr%20/%3E%20%20%20%20%20%20%3C/a%3E%3C/p%3E%3Cp%3E%20%20%20%20%20%20%3Ca%20href=",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "아일릿, '체포하겠어' 음악방송 8관왕 달성...국내외 음원차트 강타",
+     "highlight": "8관왕",
+     "image": "https://cdn.slist.kr/news/photo/202612/789378_1204304_747.jpg",
+     "image_via": "正文图",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=789378",
      "weight": "normal"
     }
    ],
