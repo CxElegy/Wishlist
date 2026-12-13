@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-13T16:18:05+00:00",
+ "checked": "2026-12-13T16:32:10+00:00",
  "fired": {
-  "at": "2026-12-13T13:37:33+00:00",
+  "at": "2026-12-13T16:32:10+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -119,20 +119,27 @@
   },
   "2026-12-13": {
    "edit": 13
+  },
+  "2026-12-14": {
+   "edit": 1
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-13T13:37:33+00:00",
+    "at": "2026-12-13T16:32:10+00:00",
     "attempts": 1,
-    "day": "2026-12-13",
-    "prog": 387,
-    "resp": "cse_01W4x6f8iofvTWrFX3A2ozgP",
-    "sig": "f212caaefab8"
+    "day": "2026-12-14",
+    "prog": 0,
+    "resp": "",
+    "sig": "d48e1428f1e8"
    },
    "items": [
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "dota2",
     "lib:YOASOBI",
     "lib:ミャクミャク",
     "lib:ユニバーサル・スタジオ・ジャパン",
@@ -140,41 +147,53 @@
     "lib:原神",
     "lib:星野源",
     "lib:東京ディズニーリゾート",
-    "lib:羽生善治"
+    "lib:羽生善治",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-13T13:46:04+00:00",
    "last_error": {},
    "need": true,
    "prog": 0,
    "prog_day": "2026-12-14",
-   "ripe": [],
-   "sig": "2f529436b062",
+   "ripe": [
+    "GTA 6",
+    "ILLIT",
+    "三星手机",
+    "周杰伦",
+    "漫威电影"
+   ],
+   "sig": "d48e1428f1e8",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 129 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
+   "items": [
     "BLEACH Mirrors High",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
     "チェーンソーマン",
+    "dota2",
     "哈利波特剧集",
     "漫威电影",
-    "绝区零"
+    "FROM",
+    "GTA 6",
+    "あつ森",
+    "The Mandalorian",
+    "Astrae Oratio",
+    "绝区零",
+    "Vaundy",
+    "A2O LITE",
+    "ぐでたま"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "cbc5e2d75b65",
+   "waiting": [],
+   "why": "足りない 14 版面（Actions で Python が埋める）"
   },
   "photos": {
    "claude": true,
