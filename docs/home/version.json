@@ -1,32 +1,32 @@
 {
- "admin": "4847fd62bdd6",
- "admin-ai": "54d5f86ec9eb",
+ "admin": "055c0a528268",
+ "admin-ai": "564f33a3aa2e",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "ec849abd"
+   "f60f081c"
   ],
   "tokens": [
    "AI 編集のトークン",
    "2521f575"
   ]
  },
- "admin-boards": "35629714aadf",
+ "admin-boards": "cee281717578",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "971979f0"
+   "4bd85ca3"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "b47ed51c2bbd",
+ "admin-emblem": "2b9189824c18",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "e1cbf86b"
+   "2d011449"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "7a7610f322af",
+ "admin-now": "6f65a06d0958",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "ff0bcd2b"
+   "5844ed92"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "dfdae233"
+   "761bab7c"
   ],
   "term-panel": [
    "ライブログ",
-   "ceb3ee7d"
+   "e355d346"
   ]
  },
- "admin-system": "9a48b17811de",
+ "admin-system": "99eb27b12fea",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "a619d6e9"
+   "52bff4fd"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "c947e7ac"
+   "54d6b670"
   ]
  },
  "admin_marks": {},
- "heat": "12083ebac287",
+ "heat": "7941146a4830",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "c0caec40"
+   "dc1db2d7"
   ],
   "ranking": [
    "ランキング",
-   "22cd8e4d"
+   "861c0ef2"
   ]
  },
- "index": "ed84c5045b10",
+ "index": "35acc82f1c88",
  "index_marks": {
   "front": [
    "トップ",
-   "0616faf3"
+   "6f1c59a0"
   ],
   "picks": [
    "気になるかも？",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "e4d37dbf"
+   "cfa98c95"
   ],
   "w-b867582f": [
    "あつ森",
@@ -196,6 +196,6 @@
    "42a9db83"
   ]
  },
- "updated": "12.14 07:18",
+ "updated": "12.14 07:28",
  "wishlist": "d3f823c70de3"
 }
