@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-13T13:37:33+00:00",
+ "checked": "2026-12-13T14:29:18+00:00",
  "fired": {
   "at": "2026-12-13T13:37:33+00:00",
   "results": {
@@ -134,10 +134,8 @@
    },
    "items": [
     "FROM",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
-    "dota2",
     "lib:YOASOBI",
     "lib:ブラッククローバー 第2期",
     "lib:ミャクミャク",
@@ -146,51 +144,41 @@
     "lib:東京ディズニーリゾート",
     "lib:生徒会にも穴はある！",
     "lib:羽生善治",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "哈利波特剧集"
    ],
-   "last_batch": "2026-12-13T12:28:48+00:00",
+   "last_batch": "2026-12-13T13:46:04+00:00",
    "last_error": {},
    "need": true,
-   "prog": 387,
+   "prog": 415,
    "prog_day": "2026-12-13",
-   "ripe": [
-    "GTA 6",
-    "dota2",
-    "三星手机",
-    "周杰伦",
-    "漫威电影"
-   ],
-   "sig": "f212caaefab8",
+   "ripe": [],
+   "sig": "e036156bef7e",
    "token_cap": 1000000,
-   "tokens_today": 591787,
-   "why": "整理待ちの記事 129 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 641381,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6"
-   ],
-   "need": true,
-   "sig": "f78f48cec8c8",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -499,12 +487,12 @@
    "runs": 16
   },
   "2026-12-13": {
-   "batches": 28,
-   "cr": 9019692,
-   "cw": 549622,
-   "in": 257,
-   "out": 41908,
-   "runs": 11
+   "batches": 29,
+   "cr": 9672876,
+   "cw": 596365,
+   "in": 276,
+   "out": 44740,
+   "runs": 12
   }
  }
 }
