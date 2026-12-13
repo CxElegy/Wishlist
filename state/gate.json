@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-13T20:33:34+00:00",
+ "changed": true,
+ "checked": "2026-12-13T21:17:57+00:00",
  "fired": {
   "at": "2026-12-13T20:33:34+00:00",
   "results": {
@@ -138,33 +138,28 @@
    "items": [
     "A2O LITE",
     "ILLIT",
-    "dota2",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:【推しの子】",
-    "lib:ユニクロ",
-    "lib:温泉",
-    "lib:無印良品",
+    "lib:ブラッククローバー 第2期",
+    "lib:ポケモンGO",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:恐竜",
+    "lib:生徒会にも穴はある！",
+    "lib:生成AI",
+    "lib:藤井風",
     "ぐでたま",
-    "チェーンソーマン",
     "星巴克马克杯",
     "滑雪"
    ],
-   "last_batch": "2026-12-13T19:54:29+00:00",
+   "last_batch": "2026-12-13T20:37:13+00:00",
    "last_error": {},
    "need": true,
-   "prog": 82,
+   "prog": 94,
    "prog_day": "2026-12-14",
-   "ripe": [
-    "dota2",
-    "チェーンソーマン"
-   ],
-   "sig": "105070d3964d",
+   "ripe": [],
+   "sig": "638490698fe8",
    "token_cap": 1000000,
-   "tokens_today": 159446,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 203426,
+   "why": "整理待ちの記事 102 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -504,12 +499,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 9,
-   "cr": 2520146,
-   "cw": 147113,
-   "in": 71,
-   "out": 12262,
-   "runs": 3
+   "batches": 10,
+   "cr": 2817362,
+   "cw": 189958,
+   "in": 81,
+   "out": 13387,
+   "runs": 4
   }
  }
 }
