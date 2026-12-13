@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "e924ad2aee5c",
+ "edit_sig": "cd8a3a6de818",
  "items": [
   {
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
@@ -65,24 +65,29 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "J.K. Rowling will miss the London premiere of the Harry Potter TV series, but says she is happy with the show.",
      "date": "2026-12-13",
-     "n": 1,
-     "source": "Geo News",
-     "title": "J.K. Rowling mocks critics ahead of 'Harry Potter' premiere",
-     "url": "https://www.geo.tv/latest/694932-jk-rowling-mocks-critics-ahead-of-harry-potter-premiere"
+     "headline": "J.K. Rowling mocks critics ahead of 'Harry Potter' premiere",
+     "highlight": "Harry Potter' premiere",
+     "image": "https://www.geo.tv/assets/uploads/updates/2026-12-13/694932_041834_updates.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.geo.tv/latest/694932-jk-rowling-mocks-critics-ahead-of-harry-potter-premiere",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-13",
-     "n": 2,
-     "source": "Newspoint on MSN",
-     "title": "What surprising new element is coming to HBO's Harry Potter series? Dumbledore's device revealed!",
-     "url": "https://www.msn.com/en-in/news/other/what-surprising-new-element-is-coming-to-hbos-harry-potter-series-dumbledores-device-revealed/ar-AA2jrUmO"
+     "headline": "What surprising new element is coming to HBO's Harry Potter series? Dumbledore's device revealed!",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jst0n.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-in/news/other/what-surprising-new-element-is-coming-to-hbos-harry-potter-series-dumbledores-device-revealed/ar-AA2jrUmO",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",

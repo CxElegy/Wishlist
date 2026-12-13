@@ -106,6 +106,28 @@
   "GTA 6": 5,
   "ILLIT": 5,
   "周杰伦": 4,
-  "三星手机": 3
- }
+  "三星手机": 3,
+  "哈利波特剧集": 2
+ },
+ "哈利波特剧集": [
+  {
+   "headline": "J.K. Rowling mocks critics ahead of 'Harry Potter' premiere",
+   "highlight": "Harry Potter' premiere",
+   "blurb": "J.K. Rowling will miss the London premiere of the Harry Potter TV series, but says she is happy with the show.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.geo.tv/assets/uploads/updates/2026-12-13/694932_041834_updates.jpg"
+  },
+  {
+   "headline": "What surprising new element is coming to HBO's Harry Potter series? Dumbledore's device revealed!",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }

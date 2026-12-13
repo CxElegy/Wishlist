@@ -43,7 +43,6 @@
   "https://www.chiba-tv.com/plus/detail/amp/2026122309031": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1503746651440170919/origin_1.jpg",
   "https://www.contentgrip.com/starbucks-cinnamoroll-plush-blind-boxes/": "https://contentgrip-media.b-cdn.net/featured/Starbucks-and-Cinnamoroll-launch-reversible-blind-boxes.webp",
   "https://www.fanbolt.com/192793/from-has-wrapped-its-fifth-and-final-season-and-it-returns-to-mgm-in-2027/": "https://www.bing.com/th?id=ONUT.gvtJ_yunFbGJxs1AD2t9Xg&pid=News&w=700",
-  "https://www.geo.tv/latest/694932-jk-rowling-mocks-critics-ahead-of-harry-potter-premiere": "https://www.bing.com/th?id=ONUT.8_f2r_F8r5RNfEdzPThYiQ&pid=News&w=700",
   "https://www.imdb.com/de/list/ls4112430034/mediaviewer/rm322031873/?ref_=ls_8_2": null,
   "https://www.inside-games.jp/article/2026/12/10/192416.html": "https://www.inside-games.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1818538.jpg",
   "https://www.j-cast.com/2026/12/07519604.html?p=all": "https://www.j-cast.com/images/origin/2026/12/news_20261204174737.jpg",
@@ -59,6 +58,7 @@
   "https://www.phonearena.com/news/one-ui-9-galaxy-s24-battery-drain_id185395": "https://www.bing.com/th?id=ONUT.ZAW_KNp7rShNSVfCXexuLQ&pid=News&w=700",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
   "https://www.sina.cn/news/detail/5374276129786942.html": "http://wx4.sinaimg.cn/middle/008IjAbEgy1ijus6peb0lj3096096jrn.jpg",
+  "https://www.sohu.com/a/1114117053_122570872": "https://www.bing.com/th?id=ONUT.xZtjerwvmMwnlyDF2tuefQ&pid=News&w=547",
   "https://www.sohu.com/a/1114262577_120228492": "https://www.bing.com/th?id=ONUT.S2NC1MG6xWQL5PkLiNiiqQ&pid=News&w=700",
   "https://www.teepr.com/1967145/teepr/avengers-doomsday-china-presales-dunesday/": "https://media.teepr.com/wp-content/uploads/2026/12/cover-3.jpg",
   "https://www.toy-people.com/en/?p=117418": "https://img.toy-people.com/imgur/179672932737.png",
@@ -66,7 +66,8 @@
   "https://www.vogue.com.tw/article/2026-dec-%E7%BE%8E%E5%A6%9D%E6%96%B0%E5%93%81part1": "https://media.vogue.com.tw/photos/6b17a41b01f375961b91441f/16:9/w_1280,c_limit/FotoJet%20-%202026-12-08T143043.218.jpg",
   "https://www.walkerplus.com/article/1259179/": "https://news.walkerplus.com/article/1259179/14417533_615.jpg",
   "https://www.walkerplus.com/article/149426/image850647.html": "https://news.walkerplus.com/article/149426/850637_615.jpg",
-  "https://www.walkerplus.com/article/32735/image154234.html": "https://news.walkerplus.com/article/32735/154230_615.jpg"
+  "https://www.walkerplus.com/article/32735/image154234.html": "https://news.walkerplus.com/article/32735/154230_615.jpg",
+  "https://www.worldjournal.com/wj/story/121232/9935970?from=wj_catelistnews": "https://www.bing.com/th?id=ONUT.D-3hHSebj2ptD4gv0i8aBw&pid=News&w=700"
  },
  "picks": [
   {
@@ -923,27 +924,6 @@
   },
   {
    "batch": 3,
-   "because": "哈利波特剧集",
-   "date": "2026-12-13",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.8_f2r_F8r5RNfEdzPThYiQ&pid=News&w=700",
-   "kind": "board",
-   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
-   "score": 6,
-   "source": "Geo News",
-   "taste": [
-    [
-     "作品:哈利波特剧集",
-     2
-    ]
-   ],
-   "title": "J.K. Rowling mocks critics ahead of 'Harry Potter' premiere",
-   "url": "https://www.geo.tv/latest/694932-jk-rowling-mocks-critics-ahead-of-harry-potter-premiere",
-   "words": [],
-   "work": "哈利波特剧集"
-  },
-  {
-   "batch": 3,
    "because": "漫威电影",
    "date": "2026-12-13",
    "hits": [],
@@ -1007,6 +987,48 @@
   },
   {
    "batch": 3,
+   "because": "哈利波特剧集",
+   "date": "2026-12-12",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.xZtjerwvmMwnlyDF2tuefQ&pid=News&w=547",
+   "kind": "board",
+   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
+   "score": 6,
+   "source": "搜狐",
+   "taste": [
+    [
+     "作品:哈利波特剧集",
+     2
+    ]
+   ],
+   "title": "J.K.罗琳宣布缺席HBO，哈利·波特》新版全球首映，发文送祝福",
+   "url": "https://www.sohu.com/a/1114117053_122570872",
+   "words": [],
+   "work": "哈利波特剧集"
+  },
+  {
+   "batch": 3,
+   "because": "哈利波特剧集",
+   "date": "2026-12-11",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.D-3hHSebj2ptD4gv0i8aBw&pid=News&w=700",
+   "kind": "board",
+   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
+   "score": 6,
+   "source": "世界新聞網",
+   "taste": [
+    [
+     "作品:哈利波特剧集",
+     2
+    ]
+   ],
+   "title": "HBO版「哈利波特」聖誕節播出 JK羅琳不去倫敦首映會",
+   "url": "https://www.worldjournal.com/wj/story/121232/9935970?from=wj_catelistnews",
+   "words": [],
+   "work": "哈利波特剧集"
+  },
+  {
+   "batch": 4,
    "because": "A2O LITE",
    "date": "2026-12-11",
    "hits": [],
@@ -1105,7 +1127,7 @@
    "work": "FROM"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "FROM",
    "date": "2026-12-11",
    "hits": [],
@@ -1503,11 +1525,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1515,7 +1537,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1523,7 +1545,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
