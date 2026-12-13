@@ -1,51 +1,5 @@
 [
 {
-"at": "2026-12-12T02:29:08+00:00",
-"text": "2026-12-12 第 1 バッチを出刊：A2O LITE、ILLIT、The Mandalorian、Vaundy、ぐでたま、猫用品（6 版面・9 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 43.7万・出力 2,485",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.65,
-"mem_total": 16868585472,
-"mem_free": 15768379392,
-"disk_used": 10441781248,
-"disk_free": 63368740864,
-"disk_total": 73810522112,
-"peak": 775831552
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"ILLIT",
-"The Mandalorian",
-"Vaundy",
-"ぐでたま",
-"猫用品"
-],
-"stories": 9,
-"left": 0,
-"edited": 21,
-"run": 1797042149.1951053,
-"tok": {
-"in": 14,
-"cw": 43339,
-"cr": 437004,
-"out": 2485,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 482842,
-"secs": 399,
-"run_tok": {
-"in": 14,
-"cw": 43339,
-"cr": 437004,
-"out": 2485,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-12T03:42:02+00:00",
 "text": "2026-12-12 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 7 版面） · token 新規入力 4.6万・キャッシュ読み 36.0万・出力 1,708",
 "level": "ok",
@@ -2165,5 +2119,37 @@
 "calls": 5,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-13T22:39:03+00:00",
+"text": "2026-12-14 第 1 バッチを出刊：GTA 6（1 版面・5 本・残り 3 版面） · token 新規入力 4.3万・キャッシュ読み 50.0万・出力 1,950",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.82,
+"mem_total": 16868585472,
+"mem_free": 15250100224,
+"disk_used": 10440474624,
+"disk_free": 63370047488,
+"disk_total": 73810522112,
+"peak": 1320091648
+},
+"batch": 1,
+"boards": [
+"GTA 6"
+],
+"stories": 5,
+"left": 3,
+"edited": 10,
+"run": 1797201183.3218896,
+"tok": {
+"in": 16,
+"cw": 42694,
+"cr": 499999,
+"out": 1950,
+"calls": 8,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 544659
 }
 ]
