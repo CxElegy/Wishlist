@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "db765e500e3a",
+ "edit_sig": "7f92c9f610a1",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -144,29 +144,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 8,
-     "source": "Comic Book Resources",
-     "title": "JK Rowling's Underseen Crime Drama Is a Streaming Sleeper Hit Ahead of Harry Potter Series",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MeV9fSlVCWTA5U1p4M2E0YUZDQ3d2UnU0dGNqa2xlTjBtaTNfcUxlX2laMUY3M3RNc281c0ZqRS1henVJUFJ6QlUySmRqV1NDLXFfLVFLRU1PZkRmalR1a19lby1CTk5kMEFVbnNMSHp0aFJIdEE?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 9,
-     "source": "The Movie Blog",
-     "title": "Harry Potter TV Series to Feature Heartbreaking Hagrid Backstory",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnBrSXJmNGxkQVVmSFllSlF2T0hDQkVoZk96SzV6V2M1cDBBdHF4VnJvSHBSOXZmZldGNWw2WG1DY19Tc0wzc0JxaEFBNGl5SkdmaGc5OWNoUWdoc2sxbXc0WW1uUi1pd0VUdngxZzhnREc1dU9PQjhVUlBfS0dRN3IzMFEyWXNrUzVZaElnbjZVNUYwV0JUWXkzT2taLVFWZ3JGMQ?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 10,
-     "source": "Rediff.com",
-     "title": "Get set for Harry Potter series on Dec 25!",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ291WlB6TTctWVVoejVEWWxqbUJvdHlMSHNXVndOQm96T2IxbmRkT0dLd2RIX0lmWFAwOVVoYktNUFlUbjIxN3ZyMVRGTUlhZzl3elZic1dmeTFmcEZIWTBMdXV1UVVmZ3g0dzhoelE0RVA1bmhOdy1tUnpYallPZEtxR0lwMU9VMUZEVVlwZFB1d3FkMWctV3dLWjE5MklpRDdNMFRFbFJQR00tbXpTSDdhNjdlVXJnaU9IWUVjUWZ1WXM?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -197,6 +174,30 @@
      "image": "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700",
      "image_via": "转载 www.deccanchronicle.com（Bing 缩略图）",
      "url": "https://www.aninews.in/news/entertainment/hollywood/lionel-messi-makes-surprise-appearance-in-new-harry-potter-series-watch-video-here20261210002414?amp=1",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "Get set for Harry Potter series on Dec 25!",
+     "highlight": "Dec 25",
+     "image": "https://im.rediff.com/movies/2026/sep/03harry-potter9.jpg",
+     "image_via": "og:image",
+     "url": "https://www.rediff.com/news/commentary/2026/dec/08/get-set-for-harry-potter-series-on-dec-25/2d88bb65901499f880af55cbf163fd1c",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "Harry Potter TV Series to Feature Heartbreaking Hagrid Backstory",
+     "highlight": "",
+     "image": "https://www.themovieblog.com/wp-content/uploads/2026/12/harry-potter-tv-series.jpg",
+     "image_via": "og:image",
+     "url": "https://www.themovieblog.com/2026/12/harry-potter-tv-series-to-feature-heartbreaking-hagrid-backstory/",
      "weight": "normal"
     }
    ],

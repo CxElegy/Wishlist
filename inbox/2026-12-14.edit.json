@@ -219,7 +219,7 @@
   "ILLIT": 5,
   "周杰伦": 7,
   "三星手机": 11,
-  "哈利波特剧集": 7,
+  "哈利波特剧集": 10,
   "MMORPG 新作": 1,
   "绝区零": 3,
   "dota2": 2,
@@ -254,6 +254,28 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "Get set for Harry Potter series on Dec 25!",
+   "highlight": "Dec 25",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   }
+  },
+  {
+   "headline": "Harry Potter TV Series to Feature Heartbreaking Hagrid Backstory",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
