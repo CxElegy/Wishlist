@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "7d8d49cdb928",
+ "edit_sig": "db765e500e3a",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -284,36 +284,6 @@
    "cover": null,
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 8,
-     "source": "PaidFreeDroid",
-     "title": "Samsung Galaxy S27 Memory & UFS 5.0 Storage Tiers Leaked",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWRybkcwd0liYzZqeWt2QUZ4WWZlWlBWOU9xN3gtdnpOaGxwOXNOTm5FUngtaGh2eWhTR2dXMHR4Vldqa1pGVnFDLTdrUWF6aXBYQ0hQQUhmNWNqM1VJb0JiYVhHSkVBTnNiLU12cHFJQWYxTXhoV2V4U3lSLVUxMURvemg5TTNzV29XNEFkUG9UUndmZm95Q2lOVE5IQ0ZFWWdtZnRlS1NqNkV3cE9kbQ?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 9,
-     "source": "PhoneArena",
-     "title": "Neither the camera nor the design: this Galaxy S27 Ultra compromise hurts the most",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWRqYk5ZdEFEN2l4YmpkR0VMTDAtX2Jkem9OVkd2ZDFrRVdnX1VZanhJb0QwYVdsMkRpUU5TUUhHMW43OWZNb09RYUVCYzVBUWEzUElFWngwZEdJc1NZTlFMLXRaWTlGZ3JHNGFaX3doX3VjRWRPajBCTWNxMlRsWTVXbDdMcGFna0tVZVJZQUl6TWxW?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 10,
-     "source": "Samsung Magazine",
-     "title": "3 项改进 Galaxy S27 Ultra这或许会让你觉得忘记这件事是值得的。 Galaxy S26 Ultra",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX25iNHVVaF8zNkxmVzFibGhFalNUQVVxcHJVU1B1a3Vna00xb2l5RlF1SzZjMlNPcUJMaFZ4T3o0dmZfenFucmVnRjVRbHNuY0NicXU4ZUFRaExaZzhVTDF6YzdfWTRMeGxiSGZYdkstVlE0VjZkaWhyNjZaNWYzUkQ3bWJnZUViUEVlQlN1OVI4TlMtYmF3SG51aHMtb0xCckhPeG94TWFDTG9nc21FUTFESmNYVmNUV3k5Z0xaR0tIVzRKUnFaWnBYbEV5OWFiZVhPeA?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 11,
-     "source": "Samsung Magazine",
-     "title": "3 Galaxy S27 Ultra upgrades that may make it worth forgetting the Galaxy S26 Ultra",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnhCUlNmM19nTFg2UXotZHBSQlpqZUdOWllwNENodWJQWmw5VUZIMlBxTVB4b1l5ZWdoSnNZcUVqa2xYT0FUMFBhTjdYNThlM0ZTSHdsVUxyLUduaDQyYUZOTWRiZDUwRXNfVnA3UjhVSTh3cVI4Yk8yWmY0eVAzSC1YeDY5U05icmlxanFJbTBYZWpTN0N1bU1pa0xMQ29FX25RaV9WaEpCS25LMG5OLUtyQkxRVXhVeXpqLXZZLXp4MUZ3Mm5hX1I3S3RQcGx4?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -354,6 +324,27 @@
      "image": "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur",
      "image_via": "og:image",
      "url": "https://www.whistleout.com.au/MobilePhones/Guides/Samsung-Galaxy-S27-Plans-Prices-Deals",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "Samsung Galaxy S27 Memory & UFS 5.0 Storage Tiers Leaked",
+     "highlight": "UFS 5.0",
+     "image": "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-cover.webp",
+     "image_via": "og:image",
+     "url": "https://paidfreedroid.com/2026/12/samsung-galaxy-s27-series-expected-memory-configurations-ufs-5-0-storage.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "Neither the camera nor the design: this Galaxy S27 Ultra compromise hurts the most",
+     "highlight": "",
+     "image": null,
+     "source": "PhoneArena",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.phonearena.com&sz=128",
+     "url": "https://www.phonearena.com/news/galaxy-s27-ultra-design-telephoto-laser-autofocus_id185540",
      "weight": "normal"
     }
    ],
