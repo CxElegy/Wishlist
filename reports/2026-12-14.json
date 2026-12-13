@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "a458b7e0c45f",
+ "edit_sig": "b10af5f759f6",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -346,52 +346,6 @@
    }
   },
   {
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
-   "facts": [
-    {
-     "changed": false,
-     "label": "播出状态",
-     "text": "[《チェンソーマン 刺客篇》](https://anilist.co/anime/204429) · 未开播 · 开播日期未定"
-    }
-   ],
-   "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "#irisout #歌ってみた #shorts #歌い手 #米津玄師 #チェンソーマン #古参募集 - YouTube",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5qNXJiekRGbXA3di1TN2gxbEpHVGF6TlNGOWo0X3NjT0Z4cmFOTVBlZHVDYTRhamVOYVhB?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-10",
-     "headline": "『チェンソーマン 刺客篇』Chainsaw Man Season 2 OP/Opening Theme By 神聖かまってちゃん | Fan-made/Fan-edit OP (Spoilers!)",
-     "highlight": "",
-     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
-     "image_via": "作品封面",
-     "source": "Howl.Link",
-     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
-     "url": "https://t.co/oYySqKxBe8",
-     "weight": "hero"
-    }
-   ],
-   "subtitle": "チェンソーマン",
-   "theme": {
-    "accent": "#DD8355",
-    "alt_accent": "#AE5223",
-    "alt_bg": "#F7EDE9",
-    "alt_fg": "#1E1A18",
-    "bg": "#211712",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -454,40 +408,6 @@
     "alt_bg": "#F2EDEE",
     "alt_fg": "#1E1A18",
     "bg": "#1E1516",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
-   "facts": [],
-   "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "Bluesky",
-     "title": "Marci | Dota 2 #marci #dota2 #fanart #feet",
-     "url": "https://bsky.app/profile/lyashuu.bsky.social/post/3n4jxdmsnic2c"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 2,
-     "source": "TalkEsport",
-     "title": "DreamLeague Dota 2: Every Season Winner Since 2023",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CWms2TnN2ZHJOYlBCQnhxTUVPR3ZyaFRkVXF4TmpHMGxnX0NwS1dtbXNVY2FyRXRUcERaV3QtZzlxQ0pOcGd3TWQ4bjZ6VEFCZDRiVXNwdjVkTzFLbHVxSQ?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "Dota 2",
-   "theme": {
-    "accent": "#E0503C",
-    "alt_accent": "#A63A28",
-    "alt_bg": "#F6EDEA",
-    "alt_fg": "#1E1A18",
-    "bg": "#17100F",
     "fg": "#F4EEE4",
     "font": "serif",
     "split": true
@@ -754,6 +674,31 @@
    }
   },
   {
+   "cover": "https://chainsawman.dog/assets/portal/og/ogp.jpg?251221",
+   "facts": [],
+   "last": {
+    "date": "2026-12-13",
+    "headline": "Chainsaw Man Season 2 Is Preparing for Santa Claus in the Most Perfect Way",
+    "url": "https://comicbook.com/anime/news/chainsaw-man-season-2-is-preparing-for-santa-claus-in-the-most-perfect-way/"
+   },
+   "name": "チェーンソーマン",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "チェンソーマン",
+   "theme": {
+    "accent": "#DD8355",
+    "alt_accent": "#AE5223",
+    "alt_bg": "#F7EDE9",
+    "alt_fg": "#1E1A18",
+    "bg": "#211712",
+    "fg": "#F4EEE4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "last": {
@@ -824,6 +769,31 @@
     "alt_fg": "#1C1826",
     "bg": "#15131C",
     "fg": "#EEEAF4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+   "facts": [],
+   "last": {
+    "date": "2026-12-13",
+    "headline": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+    "url": "https://decrypt.co/predict/dota-2-team-yandex-vs-team-liquid-bo3-dreamleague-playoffs--px1so"
+   },
+   "name": "dota2",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "Dota 2",
+   "theme": {
+    "accent": "#E0503C",
+    "alt_accent": "#A63A28",
+    "alt_bg": "#F6EDEA",
+    "alt_fg": "#1E1A18",
+    "bg": "#17100F",
+    "fg": "#F4EEE4",
     "font": "serif",
     "split": true
    }
