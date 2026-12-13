@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "4a1ad8de89a9",
+ "edit_sig": "798888a64ee0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -522,17 +522,19 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "wowKorea",
-     "title": "「A2O LITE」の”リトルBoA”AIJING、実母が謝罪…「賃金未払いは私の過ち」",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTaEZzVmRTU2VXclhudS1QUV9MejB0LWRjTlZtMnkyZUtCLWw2OVJfUS1XYmRUOXpaM29BU3lDVmEyOGV6X1NLVnJpWmRvX0NWWHlKdXQya3M5Zw?oc=5"
+     "headline": "「A2O LITE」の”リトルBoA”AIJING、実母が謝罪…「賃金未払いは私の過ち」",
+     "highlight": "実母が謝罪",
+     "image": "https://www.wowkorea.jp/img/news/107/538149/454668_1280W.webp",
+     "image_via": "og:image",
+     "url": "https://www3.wowkorea.jp/news/read/538149.html",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
