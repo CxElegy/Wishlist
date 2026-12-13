@@ -282,6 +282,62 @@
   ],
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ijymsezmk9j32at15f7wi.jpg": {
+  "w": 2000,
+  "h": 1000,
+  "target": 720,
+  "v": 3,
+  "local": "pics/fb605b12819fdecb.webp",
+  "out": [
+   1280,
+   640
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    3,
+    3,
+    7,
+    4,
+    27,
+    32,
+    5,
+    5,
+    4,
+    4,
+    3
+   ],
+   [
+    4,
+    15,
+    23,
+    22,
+    12,
+    2,
+    1,
+    4,
+    4,
+    7,
+    3,
+    2
+   ]
+  ],
+  "c": "#66568b",
+  "k": [
+   0.018,
+   0.049,
+   0.995,
+   0.987
+  ],
+  "p": [
+   0.415,
+   0.064,
+   0.618,
+   0.597
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/008D6hYSgy1ijmc2n1xgoj30yi1a418f.jpg": {
   "w": 1242,
   "h": 1660,
@@ -2129,6 +2185,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://hk.on.cc/hk/bkn/cnt/entertainment/20261207/photo/bkn-20261207000133466-1207_00862_001_01b.jpg?20261207082313": {
+  "w": 780,
+  "h": 557,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.417
+ },
  "https://hk.on.cc/hk/bkn/cnt/entertainment/20261207/photo/bkn-20261207000133466-1207_00862_001_06b.jpg?20261206172202": {
   "w": 780,
   "h": 780,
@@ -2431,12 +2494,6 @@
    0.541,
    0.686
   ]
- },
- "https://image.news.livedoor.com/newsimage/stf/0/b/0be99_1847_e3583f9f5b5791460335a508a8061842.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/8/8/8866e_1893_36227647_d073c012.jpg": {
   "w": 800,
@@ -3211,6 +3268,12 @@
    0.788
   ],
   "p": null
+ },
+ "https://img1.bjd.com.cn/2026/12/06/d6c3dd88169d6333f47895a360e01c12e180e34c.jpeg": {
+  "w": 864,
+  "h": 648,
+  "target": 1280,
+  "v": 3
  },
  "https://imgix.bustle.com/uploads/image/2026/12/8/ea34691d/avengers-doomsday-2.jpg?w=374&h=249&fit=crop&crop=faces&dpr=2": {
   "w": 748,
@@ -5883,13 +5946,13 @@
   ],
   "p": null
  },
- "https://portal.auone.jp/media/thumbnails/2026/12/12/https___news_jp_i_1504412462371422226_w640.webp": {
+ "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504412462371422226_w640.webp": {
   "w": 640,
   "h": 360,
   "target": 1280,
   "v": 3,
   "blur": 0.472,
-  "local": "pics/fe1473dc5335180c.webp",
+  "local": "pics/68ce24470bd766b9.webp",
   "out": [
    1280,
    720
@@ -7125,12 +7188,6 @@
    0.6
   ]
  },
- "https://www.bing.com/th?id=ONUT.IsqtimTmWDK0CcDR9lvKwg&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.L1dL6dihfSI-5trI4lghmg&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7187,6 +7244,13 @@
   "h": 525,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Q4-An2H-PGvOD5CmbENFvQ&pid=News&w=404": {
+  "w": 404,
+  "h": 227,
+  "target": 720,
+  "v": 3,
+  "blur": 0.333
  },
  "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700": {
   "w": 700,
@@ -7568,12 +7632,6 @@
    0.633
   ]
  },
- "https://www.bing.com/th?id=ONUT.jRs-QN7kxJdOQTQWB0XCcQ&pid=News&w=700": {
-  "w": 700,
-  "h": 278,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
   "h": 467,
@@ -7941,12 +7999,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.chinapress.com.my/wp-content/uploads/2026/12/zhoujielun_261206_CXF_fb1.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://www.chosun.com/resizer/v2/GM3DKYZTMQZTSYJUG5RWCNJXMQ.jpg?auth=f9e281f98a2e1b944d9cf3ca17752ad02823143595dba63e4858debc70223cef&width=650&height=341&smart=true": {
   "w": 650,
   "h": 341,
@@ -8111,12 +8163,6 @@
    0.832
   ]
  },
- "https://www.chosun.com/resizer/v2/MY3TMNJUGUZWGNZZMIZDINBQMM.jpg?auth=67da167a4a8e9de4b9fefcec9cff70745857e84348a6a6875674e1c5683efee2&width=650&height=341&smart=true": {
-  "w": 650,
-  "h": 341,
-  "target": 720,
-  "v": 3
- },
  "https://www.city.niimi.okayama.jp/kanko/cider_image_thumbnail/show?file_id=14425": {
   "w": 1000,
   "h": 600,
@@ -8139,12 +8185,6 @@
   "w": 900,
   "h": 508,
   "target": 720,
-  "v": 3
- },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/02/12/pokemon-go-darkrai-raid-guide.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
   "v": 3
  },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/12/17/ron-harry-hermione-harry-potter-hbo.jpg": {
