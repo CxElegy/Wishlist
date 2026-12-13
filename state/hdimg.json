@@ -1476,6 +1476,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.slist.kr/news/photo/202612/789378_1204304_747.jpg": {
+  "w": 600,
+  "h": 391,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.slist.kr/news/thumbnail/202612/788032_1202518_1549_v150.jpg": {
   "w": 300,
   "h": 340,
@@ -2972,6 +2978,12 @@
   "v": 3,
   "blur": 0.407
  },
+ "https://img.hoodline.com/2026/12/fan-expo-cleveland-lands-karl-urban-mandalorian-star-for-march-2027-return.webp": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://img.huffingtonpost.com/asset/6b18cd7d1600003d4fba2a1a.png?ops=1200_630": {
   "w": 1200,
   "h": 630,
@@ -3085,6 +3097,12 @@
   "w": 1280,
   "h": 699,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.mydaily.co.kr/photos/2026/12/09/2026120913471468911_x.jpg": {
+  "w": 1280,
+  "h": 1672,
+  "target": 720,
   "v": 3
  },
  "https://img.newspim.com/news/2026/12/04/261204131408980_w.jpg": {
@@ -3530,12 +3548,6 @@
    0.79,
    0.676
   ]
- },
- "https://livedoor.blogimg.jp/itotaku77-toyama/imgs/1/7/170fef60-s.jpg": {
-  "w": 600,
-  "h": 450,
-  "target": 720,
-  "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg": {
   "w": 880,
@@ -7898,10 +7910,16 @@
   "target": 1280,
   "v": 3
  },
- "https://www.chinapress.com.my/wp-content/uploads/2026/12/zhoujielun_261206_CXF_fb1.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
+ "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.chiba-tv.com/cache/images/news/fc/24/8ec8e7c78b963be0632cf88b6425baf304aafc24.1000x600.none.jpg": {
+  "w": 800,
+  "h": 600,
+  "target": 720,
   "v": 3
  },
  "https://www.chosun.com/resizer/v2/GM3DKYZTMQZTSYJUG5RWCNJXMQ.jpg?auth=f9e281f98a2e1b944d9cf3ca17752ad02823143595dba63e4858debc70223cef&width=650&height=341&smart=true": {
@@ -8613,62 +8631,6 @@
    0.294,
    0.893,
    1.0
-  ]
- },
- "https://wx3.sinaimg.cn/orj480/008fcdzVly1ijx5koykn4j30k00qpn3w.jpg": {
-  "w": 720,
-  "h": 961,
-  "target": 720,
-  "v": 3,
-  "local": "pics/a0f2ce3850b69c84.webp",
-  "out": [
-   720,
-   961
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    2,
-    3,
-    4,
-    4,
-    5,
-    5,
-    6,
-    26,
-    33,
-    4,
-    4,
-    2
-   ],
-   [
-    13,
-    8,
-    3,
-    3,
-    2,
-    5,
-    27,
-    29,
-    2,
-    4,
-    2,
-    2
-   ]
-  ],
-  "c": "#acacb9",
-  "k": [
-   0.115,
-   0.047,
-   0.885,
-   0.961
-  ],
-  "p": [
-   0.48,
-   0.413,
-   0.569,
-   0.511
   ]
  },
  "https://wx4.sinaimg.cn/orj480/008w1153ly1ijwpek936wj30k00zkwgh.jpg": {
