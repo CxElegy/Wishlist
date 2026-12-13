@@ -154,7 +154,7 @@
   "ILLIT": 5,
   "周杰伦": 4,
   "三星手机": 3,
-  "哈利波特剧集": 2,
+  "哈利波特剧集": 7,
   "MMORPG 新作": 1
  },
  "哈利波特剧集": [
@@ -164,7 +164,9 @@
    "blurb": "J.K. Rowling will miss the London premiere of the Harry Potter TV series, but says she is happy with the show.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    5,
+    4
    ],
    "image": "https://www.geo.tv/assets/uploads/updates/2026-12-13/694932_041834_updates.jpg"
   },
@@ -175,6 +177,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "Lionel Messi makes surprise appearance in new Harry Potter series; Watch video here",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
