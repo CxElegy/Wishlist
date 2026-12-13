@@ -74,7 +74,6 @@
   "https://www.sina.cn/news/detail/5375443654148765.html": "http://wx2.sinaimg.cn/middle/006ZneWLly1ijyiadtgalj31d00kqe30.jpg",
   "https://www.sohu.com/a/1113551796_99969083": "https://www.bing.com/th?id=ONUT.GSTbBmIJKH4tWAqi1CE-OQ&pid=News&w=524",
   "https://www.vogue.com.tw/article/2026-dec-%E7%BE%8E%E5%A6%9D%E6%96%B0%E5%93%81part1": "https://media.vogue.com.tw/photos/6b17a41b01f375961b91441f/16:9/w_1280,c_limit/FotoJet%20-%202026-12-08T143043.218.jpg",
-  "https://www.walkerplus.com/article/1240571/image14053112.html": "https://news.walkerplus.com/article/1240571/14053124_615.jpg",
   "https://www.walkerplus.com/article/1259179/": "https://news.walkerplus.com/article/1259179/14417533_615.jpg",
   "https://www.walkerplus.com/article/149426/image850647.html": "https://news.walkerplus.com/article/149426/850637_615.jpg",
   "https://www.walkerplus.com/article/32735/image154234.html": "https://news.walkerplus.com/article/32735/154230_615.jpg",
@@ -1388,27 +1387,6 @@
   },
   {
    "batch": 6,
-   "because": "Vaundy",
-   "date": "2026-12-12",
-   "hits": [],
-   "image": "https://news.walkerplus.com/article/1240571/14053124_615.jpg",
-   "kind": "board",
-   "liked": "Vaundy、「しわあわせ」が急上昇1位 2021年配信楽曲が映画主題歌起用で再生数増（CDJournal）",
-   "score": 5,
-   "source": "ウォーカープラス",
-   "taste": [
-    [
-     "作品:Vaundy",
-     1
-    ]
-   ],
-   "title": "画像2 / 24＞新しい「銀座の庭」Ginza Sony Parkがグランドオープン！YOASOBIやVaundyらとコラボしたオープニングプログラム「Sony Park展 2025」を体験レポ",
-   "url": "https://www.walkerplus.com/article/1240571/image14053112.html",
-   "words": [],
-   "work": "Vaundy"
-  },
-  {
-   "batch": 6,
    "because": "滑雪",
    "date": "2026-12-12",
    "hits": [],
@@ -1438,7 +1416,7 @@
    "work": "FROM"
   },
   {
-   "batch": 7,
+   "batch": 6,
    "because": "FROM",
    "date": "2026-12-11",
    "hits": [],
@@ -1840,11 +1818,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1852,7 +1830,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1860,7 +1838,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
