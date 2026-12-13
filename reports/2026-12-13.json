@@ -1,20 +1,11 @@
 {
  "date": "2026-12-13",
- "edit_sig": "108348653acd",
+ "edit_sig": "804f9db27743",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 3,
-     "source": "스포츠한국",
-     "title": "디나미스 원 '아스오라', 글로벌 기대작 급부상…출시 전 흥행 예열",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2S2dta1Npb3B3MEJEYWVhUjdDOUhEQUhmN182TXR6ZDJBOGlKbFlYamtfOUJibEg5VmNVNnlYS0lRTTVRdVpMbzcwVWtScXphY290V2lSZmhRRTc3VnB1MFd0YmNLLXBBNjNmelJlbnXSAXRBVV95cUxQVlpUMU9xcE15cWxBQnppX0tlM09RYlhwVmhHWjVPUUhkajIzNVZDdUctQi1IbWRBRWVxNjRfWEtGZTlfeUxEN3lqWUZOWDhSOWdfUDN5d1d1MnlJRGVyWGVFdWU2ejNicHdkSlR1QnZ0WXN4dw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -35,6 +26,16 @@
      "image": "https://cdn.duckhub.co.kr/news/photo/202612/2881_13093_4122.jpg",
      "image_via": "og:image",
      "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=2881",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "디나미스 원 '아스오라', 글로벌 기대작 급부상…출시 전 흥행 예열",
+     "highlight": "",
+     "image": "https://cdn.sports.hankooki.com/news/photo/202612/6945114_1224010_5929.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945114",
      "weight": "normal"
     }
    ],
