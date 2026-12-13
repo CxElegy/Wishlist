@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-13T07:22:54+00:00",
+ "changed": true,
+ "checked": "2026-12-13T07:23:59+00:00",
  "fired": {
   "at": "2026-12-13T07:22:54+00:00",
   "results": {
@@ -139,10 +139,13 @@
     "MMORPG 新作",
     "dota2",
     "lib:Ado",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:台風・天気",
-    "lib:美術館の企画展",
+    "lib:F1",
+    "lib:NBA",
+    "lib:SPY×FAMILY",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:無印良品",
     "ぐでたま",
     "三星手机",
     "周杰伦",
@@ -166,10 +169,10 @@
     "周杰伦",
     "漫威电影"
    ],
-   "sig": "52627dc031d2",
+   "sig": "d5a946a693e3",
    "token_cap": 1000000,
    "tokens_today": 428207,
-   "why": "整理待ちの記事 125 件（19 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 175 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
