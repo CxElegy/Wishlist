@@ -1762,12 +1762,6 @@
   "target": 720,
   "v": 3
  },
- "https://comicbookmovie.com/images/articles/banners/update-avengers-secret-wars-rumors-may-reveal-some-surprising-character-returns---spoilers-ab231488.jpg": {
-  "w": 1500,
-  "h": 1129,
-  "target": 1280,
-  "v": 3
- },
  "https://contentgrip-media.b-cdn.net/featured/Starbucks-and-Cinnamoroll-launch-reversible-blind-boxes.webp": {
   "w": 1536,
   "h": 1024,
@@ -2668,6 +2662,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jpbLE.img": {
   "w": 2000,
   "h": 1125,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jsOJL.img": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
