@@ -17,7 +17,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    58
    ],
    "image": "https://thefilmgordon.com/wp-content/uploads/2026/12/doomsday-still.avif"
   },
@@ -28,7 +29,8 @@
    "weight": "normal",
    "refs": [
     7,
-    51
+    51,
+    65
    ]
   },
   {
@@ -38,7 +40,10 @@
    "weight": "normal",
    "refs": [
     46,
-    41
+    41,
+    64,
+    66,
+    70
    ]
   },
   {
@@ -60,7 +65,8 @@
    "weight": "lead",
    "refs": [
     33,
-    34
+    34,
+    50
    ]
   },
   {
@@ -73,12 +79,13 @@
    ]
   },
   {
-   "headline": "Rockstar boss couldn’t do everything he wanted in GTA 6 even after 100 hours",
-   "highlight": "",
+   "headline": "GTA 6傳遭內地平台全面禁播 知情人士：無進口版號遊戲不可直播",
+   "highlight": "全面禁播",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    11
+    40,
+    43
    ]
   },
   {
@@ -166,7 +173,13 @@
     18,
     23,
     26,
-    22
+    22,
+    16,
+    24,
+    33,
+    32,
+    36,
+    38
    ]
   },
   {
@@ -177,23 +190,27 @@
    "refs": [
     7,
     9,
-    30
+    30,
+    41
    ]
   }
  ],
  "三星手机": [
   {
-   "headline": "Galaxy S27 Ultra leak claims Privacy Display 2.0 is 40% brighter with privacy mode on",
-   "highlight": "40% brighter",
-   "blurb": "Galaxy S27 Ultra の Privacy Display 2.0 は、プライバシーモード時に現行より約 40% 明るいとリーク。",
+   "headline": "「Galaxy S27 Ultra」のプライバシーディスプレイ2.0、有効時の明るさが40%向上か。眼精疲労の軽減も期待",
+   "highlight": "明るさが40%向上",
+   "blurb": "Galaxy S27 Ultra のプライバシーディスプレイ2.0は、有効時の明るさが40%向上し眼精疲労も軽減されるとの情報。",
    "weight": "lead",
    "refs": [
+    24,
     3,
     1,
     5,
     18,
     21,
-    22
+    22,
+    31,
+    32
    ],
    "image": "https://www.gizmochina.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-Privacy-Display-1024x576.png"
   },
@@ -250,7 +267,8 @@
    "refs": [
     16,
     17,
-    15
+    15,
+    28
    ]
   },
   {
@@ -265,21 +283,22 @@
   }
  ],
  "_covered": {
-  "漫威电影": 57,
-  "GTA 6": 39,
+  "漫威电影": 78,
+  "GTA 6": 52,
   "ILLIT": 6,
-  "周杰伦": 30,
-  "三星手机": 23,
+  "周杰伦": 42,
+  "三星手机": 32,
   "哈利波特剧集": 15,
-  "MMORPG 新作": 4,
+  "MMORPG 新作": 7,
   "绝区零": 7,
-  "dota2": 5,
+  "dota2": 9,
   "チェーンソーマン": 2,
   "ぐでたま": 2,
-  "滑雪": 2,
+  "滑雪": 9,
   "A2O LITE": 1,
   "星巴克马克杯": 1,
-  "猫用品": 2
+  "猫用品": 2,
+  "gelato pique": 4
  },
  "哈利波特剧集": [
   {
@@ -362,7 +381,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    6,
+    7
+   ]
+  },
+  {
+   "headline": "Indie MMO Spotlight: It's Winter Festival Time In Indieverse",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
@@ -398,6 +428,25 @@
    "weight": "lead",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "20 连胜后的三连败，Liquid 用一场逆转把冠军留住了",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8
+   ]
+  },
+  {
+   "headline": "Dota 2 legend Dendi finally lands on a new roster",
+   "highlight": "Dendi",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -440,6 +489,55 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "【スノーボード】村瀬心椛、ビッグエアと合わせＷ杯３戦全勝 スロープスタイル第１戦",
+   "highlight": "Ｗ杯３戦全勝",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Uber、長野・飯山で公共ライドシェア開始! スキー場や温泉地への移動に、事前予約にも対応",
+   "highlight": "公共ライドシェア開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "人工降雪・造雪機のあるスキー場10選｜暖冬でも安心！初滑りから春まで快適滑走",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "【2026-2027】旭川近郊スキー場・スノーアクティビティを体験できる施設のオープン・料金情報",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "リブマックスリゾート函館グリーンピア大沼 冬のスキーシーズン到来！【2026年12月25日営業開始予定】",
+   "highlight": "12月25日営業開始予定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "営業開始"
+   }
   }
  ],
  "A2O LITE": [
@@ -464,5 +562,42 @@
    ]
   }
  ],
- "猫用品": []
+ "猫用品": [],
+ "gelato pique": [
+  {
+   "headline": "【gelato pique】こどもの頃のスヌーピーときょうだいを描いた「デイジーヒルパピーズ」から、家族でお揃いを楽しめるルームウェアが初登場！＜12月18日（金）発売＞",
+   "highlight": "12月18日（金）発売",
+   "blurb": "「デイジーヒルパピーズ」を描いた家族でお揃いのルームウェアが初登場、12月18日発売。",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "発売日"
+   }
+  },
+  {
+   "headline": "【豪華付録&全員プレゼント】GELATO PIQUE 「マタニティマークストラップ＆母子手帳も入る便利ポーチ」がついてくる！『初めてのたまごクラブ』冬号が発売中！",
+   "highlight": "発売中",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    1
+   ]
+  },
+  {
+   "headline": "ダイソー姉妹店で目を疑った…「まるでジェラートピケみたいじゃん！」300円とは思えないポーチ",
+   "highlight": "300円",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ],
+   "price": {
+    "now": "¥300"
+   }
+  }
+ ]
 }

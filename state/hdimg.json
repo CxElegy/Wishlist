@@ -172,6 +172,62 @@
   "k": null,
   "p": null
  },
+ "http://wx1.sinaimg.cn/middle/647c8fably1ik002ghlxkj20u011idl7.jpg": {
+  "w": 1080,
+  "h": 1350,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/5ae462c9785d7736.webp",
+  "out": [
+   1024,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    9,
+    11,
+    12,
+    12,
+    12,
+    15,
+    11,
+    6,
+    4,
+    4,
+    2
+   ],
+   [
+    6,
+    16,
+    11,
+    11,
+    18,
+    11,
+    5,
+    4,
+    6,
+    7,
+    5,
+    0
+   ]
+  ],
+  "c": "#9aa0b4",
+  "k": [
+   0.0,
+   0.505,
+   0.962,
+   0.874
+  ],
+  "p": [
+   0.007,
+   0.003,
+   0.975,
+   0.693
+  ]
+ },
  "http://wx1.sinaimg.cn/middle/8b511c18ly1ijvypv9jyrj21n22x0kjn.jpg": {
   "w": 2000,
   "h": 3556,
@@ -755,6 +811,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp": {
+  "w": 800,
+  "h": 500,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg": {
   "w": 1477,
   "h": 1108,
@@ -1262,6 +1324,12 @@
   "w": 600,
   "h": 404,
   "target": 720,
+  "v": 3
+ },
+ "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cdn.jabon.co.kr/news/photo/202612/9653_24210_712.jpg": {
@@ -3453,12 +3521,6 @@
    0.676
   ]
  },
- "https://m-cdn.phonearena.com/images/article/185540-wide-two_1200/Neither-the-camera-nor-the-design-this-Galaxy-S27-Ultra-compromise-hurts-the-most.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg": {
   "w": 880,
   "h": 290,
@@ -3528,7 +3590,7 @@
  "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3255827_0-enlarge.jpg": {
   "w": 1200,
   "h": 600,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1754187/media-5cf9b10218164360610183f9f14fc1100c120f3ce6bc4ed8c3cd353b46c50306.png": {
@@ -5782,12 +5844,6 @@
   "target": 720,
   "v": 3
  },
- "https://ni.yam.com/20261213/narana-eric-fok-wedding-jay-chou-daji-hero-36597d2dfa88-d28b8e74ad46326f.webp": {
-  "w": 1672,
-  "h": 941,
-  "target": 1280,
-  "v": 3
- },
  "https://nokiapoweruser.com/wp-content/uploads/2026/08/galaxy-S27.jpeg": {
   "w": 683,
   "h": 1024,
@@ -5968,6 +6024,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/11/https___vague_style_post_482389_w1200.webp": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504412462371422226_w640.webp": {
   "w": 640,
   "h": 360,
@@ -6014,6 +6076,19 @@
   "k": null,
   "p": null
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504990434929918799_w1280.webp": {
+  "w": 1280,
+  "h": 959,
+  "target": 720,
+  "v": 3
+ },
+ "https://portal.auone.jp/media/thumbnails/2026/12/14/https___news_jp_i_1505012494241595743_w700.webp": {
+  "w": 700,
+  "h": 587,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.363
+ },
  "https://ppc.land/content/images/2026/12/spyro-a-realm-beyond-open-world-april-2027-pop-up-realm-dragon-kite-tiny-old-board.jpg": {
   "w": 2000,
   "h": 1125,
@@ -6035,6 +6110,12 @@
  "https://prcdn.freetls.fastly.net/release_image/184646/13/184646-13-ecb8124c17306a6773e32d8e1b72e63f-1782x513.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1782,
   "h": 513,
+  "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/18505/4408/18505-4408-2fda04e80218f4f99a1a9318824dd518-2500x1167.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 2400,
+  "h": 1120,
   "target": 1280,
   "v": 3
  },
@@ -6064,15 +6145,15 @@
   "target": 1280,
   "v": 3
  },
+ "https://q1.itc.cn/images01/20261209/cb8c12dcb7d94834930e1a21d47df876.png": {
+  "w": 1120,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
   "w": 1240,
   "h": 930,
-  "target": 1280,
-  "v": 3
- },
- "https://q5.itc.cn/images01/20261214/158c78afff5b47859e80189aae693a55.jpeg": {
-  "w": 1365,
-  "h": 1976,
   "target": 1280,
   "v": 3
  },
@@ -6511,6 +6592,12 @@
   "target": 720,
   "v": 3
  },
+ "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32859/1/large.jpg": {
+  "w": 692,
+  "h": 519,
+  "target": 720,
+  "v": 3
+ },
  "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-125126.jpg": {
   "w": 1650,
   "h": 1053,
@@ -6769,6 +6856,12 @@
  "https://variety.com/wp-content/uploads/2026/12/HARRY-POTTER-AND-THE-DEATHLY-HALLOWS-PART-1-Emma-Watson-2010.-2010-Warner-Bros.-Ent.-Harry-Potte-HARRY-POTTER-AND-THE-CHAMBER-OF-SECRETS-Hugh-Mitchell-Emma-Watson-2002-c-Warner-Brotherscourt-1000.jpg?w=1000&h=563&crop=1": {
   "w": 1000,
   "h": 563,
+  "target": 720,
+  "v": 3
+ },
+ "https://vodjzhs.duoduocdn.com/dc42d44avodtranscq1251542705/fdfffd325001834832044431218/coverBySnapshot/coverBySnapshot_10_0.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -7203,6 +7296,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Q889zoRwkKsm2vFZECNZMA&pid=News&w=700": {
+  "w": 700,
+  "h": 395,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7522,12 +7621,6 @@
    0.633
   ]
  },
- "https://www.bing.com/th?id=ONUT.jRs-QN7kxJdOQTQWB0XCcQ&pid=News&w=700": {
-  "w": 700,
-  "h": 278,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
   "h": 467,
@@ -7684,6 +7777,12 @@
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.wiGqa50k8M4tjrqXNtAZJA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7920,13 +8019,13 @@
   "target": 720,
   "v": 3
  },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/09/GTA-6-PC-reveal-rumor-falls-apart-after-SteamDB-listings-point-to-GTA-5.jpg": {
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/csgo-polystrike-mod-dota-2-source-2.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
   "v": 3
  },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/csgo-polystrike-mod-dota-2-source-2.jpg": {
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dendi-new-roster-dota-2-navi-tigers-1437.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -8168,6 +8267,12 @@
   "w": 680,
   "h": 383,
   "target": 720,
+  "v": 3
+ },
+ "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_daytime_sports.png": {
+  "w": 1300,
+  "h": 683,
+  "target": 1280,
   "v": 3
  },
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Galaxy-S2731.jpg": {
