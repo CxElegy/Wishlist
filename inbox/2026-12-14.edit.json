@@ -224,7 +224,7 @@
   "哈利波特剧集": 10,
   "MMORPG 新作": 1,
   "绝区零": 3,
-  "dota2": 2,
+  "dota2": 5,
   "チェーンソーマン": 2,
   "ぐでたま": 2,
   "滑雪": 2,
@@ -309,7 +309,17 @@
    ]
   }
  ],
- "dota2": [],
+ "dota2": [
+  {
+   "headline": "Players returned to Dota 2 — Valve introduced a new hero and updated the “Carnival of Madness” mode",
+   "highlight": "new hero",
+   "blurb": "Valve added a new hero and updated the “Carnival of Madness” mode, and players are coming back to Dota 2.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "チェーンソーマン": [],
  "ぐでたま": [
   {

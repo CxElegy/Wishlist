@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "0f8f60a045b0",
+ "edit_sig": "76fbb25bb69b",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -503,31 +503,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Valve added a new hero and updated the “Carnival of Madness” mode, and players are coming back to Dota 2.",
      "date": "2026-12-13",
-     "n": 3,
-     "source": "iXBT.games",
-     "title": "Players returned to Dota 2 — Valve introduced a new hero and updated the “Carnival of Madness” mode",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUowbGhVR1ViRDR6QjhiTlBuYkF3UlVmZGhxdVp0bDRMNzFLb0FnRlZlR01taTRZS1czTFUzSUZsWVhmUkFsaS13S2taTXRfM0VxcEhQbWU3QnJmUklQb1hkXzZhdlZRUnNrN21paWRtMGNBUVIwY3JfT09yUnZuc0ZKYTJEMm4xZ2F5ak93SEhwY2s0dmhZQWVLSWQyZlNnYkYtbnRTaEtWeS0xZFhGMjdkeVFHTjhkanB6X3o4dF9GajlzNjI3V2RONGNvenpwemxuTUMwYmhrQdIB2gFBVV95cUxOcUowbGhVR1ViRDR6QjhiTlBuYkF3UlVmZGhxdVp0bDRMNzFLb0FnRlZlR01taTRZS1czTFUzSUZsWVhmUkFsaS13S2taTXRfM0VxcEhQbWU3QnJmUklQb1hkXzZhdlZRUnNrN21paWRtMGNBUVIwY3JfT09yUnZuc0ZKYTJEMm4xZ2F5ak93SEhwY2s0dmhZQWVLSWQyZlNnYkYtbnRTaEtWeS0xZFhGMjdkeVFHTjhkanB6X3o4dF9GajlzNjI3V2RONGNvenpwemxuTUMwYmhrQQ?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 4,
-     "source": "手机新浪网",
-     "title": "61 分钟拿下第三局，Yandex 夺冠希望悬了|Yandex|DOTA2|梦幻联赛|液体战队_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OVk5rSUtUaWdkSGxmby1GWF9fTTVMOXdUMDlwaDJkbUU3NUQ3NlJlT1NlTUxoR1RrSGU5UVNwTEMwZk94Q1dIWi1KdnJOQ1hCWmZ2ZHRYQl94RW9MRFR3TFNhOA?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 5,
-     "source": "手机新浪网",
-     "title": "液体上高被团灭，Yandex 2:0 领先，能全胜夺冠吗|Yandex|DOTA2|液体战队|梦幻联赛_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YY1dKN2NhX1NLdGU4bzlUVHhhRVc0b0ZiSTYtcERoeUFFRlVZX05pOGZCWFZNTXZNREJ5WHJWeWg5b3ZhLWRTVlZScHFqaHFpcE55QXlBOHdXR1NzdXB0WDB6TQ?oc=5"
+     "headline": "Players returned to Dota 2 — Valve introduced a new hero and updated the “Carnival of Madness” mode",
+     "highlight": "new hero",
+     "image": "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1754187/media-5cf9b10218164360610183f9f14fc1100c120f3ce6bc4ed8c3cd353b46c50306.png",
+     "image_via": "og:image",
+     "url": "https://ixbt.games/en/news/2026/12/13/players-returned-to-dota-2-valve-introduced-a-new-hero-and-updated-the-carnival-of-madness-mode.amp.html",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
