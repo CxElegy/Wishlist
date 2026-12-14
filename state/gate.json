@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-14T10:37:37+00:00",
+ "changed": true,
+ "checked": "2026-12-14T11:18:06+00:00",
  "fired": {
   "at": "2026-12-14T10:37:37+00:00",
   "results": {
@@ -138,41 +138,28 @@
    "items": [
     "A2O LITE",
     "Astrae Oratio",
-    "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "gelato pique",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
-    "lib:【推しの子】",
-    "lib:ユニクロ",
-    "lib:原神",
-    "あつ森",
+    "lib:ミャクミャク",
+    "lib:京都",
+    "lib:宇宙・ロケット",
+    "lib:宮崎駿",
+    "lib:東京ディズニーリゾート",
+    "lib:温泉",
+    "lib:無印良品",
+    "lib:羽生善治",
     "チェーンソーマン",
-    "滑雪",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2026-12-14T09:47:02+00:00",
+   "last_batch": "2026-12-14T10:48:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 385,
+   "prog": 413,
    "prog_day": "2026-12-14",
-   "ripe": [
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "gelato pique",
-    "あつ森",
-    "绝区零"
-   ],
-   "sig": "be9c734727cc",
+   "ripe": [],
+   "sig": "bd00df50b764",
    "token_cap": 1000000,
-   "tokens_today": 631969,
-   "why": "整理待ちの記事 123 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 681878,
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -512,12 +499,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 29,
-   "cr": 9727530,
-   "cw": 586674,
-   "in": 274,
-   "out": 45021,
-   "runs": 12
+   "batches": 31,
+   "cr": 10453338,
+   "cw": 633364,
+   "in": 295,
+   "out": 48219,
+   "runs": 13
   }
  }
 }
