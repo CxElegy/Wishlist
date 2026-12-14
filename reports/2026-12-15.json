@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "049e896ff933",
+ "edit_sig": "d163c2b49200",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -308,17 +308,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "Chinese students are turning crop stalks into cat litter, a project covered by Sixth Tone.",
      "date": "2026-12-14",
-     "n": 1,
-     "source": "Sixth Tone",
-     "title": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVowREttalhTekF5OFpoNW80T3d1dzRJd0NSaHo0Tm52Q18wZ1Y5ZVNmSnFKSjVXSXdBQkJ5OWF0cWQwX1pvLW9Vam1YTUxkZ2xmZVpLeFd5OEQ4akQxTXJKejZ3MEJpb3h6dkRTMzAxbEFJcG02NzBabDNSMC1TLVdCRzRfZXNiaFNwSy11R2ZGVUsyUFdnS2VjS09HbUZ3WDIxczd4OXZfaDB5MF9Pb3llRDNOa2FfTzZEYXJveHc?oc=5"
+     "headline": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
+     "highlight": "Crop Stalks into Cat Litter",
+     "image": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.sixthtone.com/news/1019384/pet-project%3A-chinese-students-turn-crop-stalks-into-cat-litter?source=channel_home",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",

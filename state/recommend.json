@@ -26,6 +26,7 @@
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": null,
   "https://news.pchome.com.tw/game/gamer/20261210/index-79687620742159203104.html": null,
   "https://news.qq.com/rain/a/20261208A08MKV00": "https://inews.gtimg.com/om_ls/OXQqpWneL6GMhu-5Rqw38GYBp5OFMgVuhl2WzvX5spzecAA_330330/0",
+  "https://news.tom.com/202612/4328501454.html": "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600",
   "https://news.webike.net/parts-gears/628303/": "https://img.webike-cdn.net/@news/wp-content/uploads/2026/12/kijima_c_eye.jpg",
   "https://news.yahoo.co.jp/articles/6f6ceeafcfba499446efc03a252f5583c686b7bf": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-10062493-bfj-000-1-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/cont/articles/4125795/amp/": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796254274_resized_image.jpg",
@@ -67,7 +68,6 @@
   "https://www.sina.cn/news/detail/5374538239707471.html": "http://wx3.sinaimg.cn/middle/008vL3RIly1ijvm6vdf8cj30zu1f9140.jpg",
   "https://www.sina.cn/news/detail/5374670123569801.html": "http://wx1.sinaimg.cn/middle/8b511c18ly1ijvypv9jyrj21n22x0kjn.jpg",
   "https://www.sina.cn/news/detail/5375920754132200.html": "http://wx1.sinaimg.cn/middle/647c8fably1ik00tqglnbj21460ga433.jpg",
-  "https://www.sixthtone.com/news/1019384/pet-project%3A-chinese-students-turn-crop-stalks-into-cat-litter?source=channel_home": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg",
   "https://www.stnn.cc/detail/6b1f91848f9d2b19dd6b2382.html": "https://www.bing.com/th?id=ONUT.MXV7hGJ8-sMWyeTduPZlHw&pid=News&w=700",
   "https://www.superherohype.com/movies/715862-andrew-garfield-avengers-doomsday-casting-status-final-verdict": "https://www.bing.com/th?id=ONUT.b3ktZuGU_9F9UNsE3PWdQw&pid=News&w=700",
   "https://www.thesun.co.uk/tv/41388825/hbo-harry-potter-tv-series-uk-watch/": "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700",
@@ -945,27 +945,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-14",
-   "hits": [],
-   "image": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "Sixth Tone",
-   "taste": [
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
-   "url": "https://www.sixthtone.com/news/1019384/pet-project%3A-chinese-students-turn-crop-stalks-into-cat-litter?source=channel_home",
-   "words": [],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-14",
    "hits": [],
@@ -1028,7 +1007,7 @@
    "work": "チェーンソーマン"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-13",
    "hits": [],
@@ -1046,6 +1025,35 @@
    "title": "Senior Cat Litter Market Forecast to 2035, Driven by Rising Feline Life Expectancy and Premium PET Care Spending",
    "url": "https://www.indexbox.io/blog/senior-cat-litter-market-forecast-to-2035-driven-by-rising-feline-life-expectancy-and-premium-pet-care-spending/",
    "words": [],
+   "work": "猫用品"
+  },
+  {
+   "batch": 2,
+   "because": "猫用品",
+   "date": "2026-12-13",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "TOM资讯",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "对话瑞派宠物医生：二十年猫科，给慢性病猫咪一份“细水长流”的照料",
+   "url": "https://news.tom.com/202612/4328501454.html",
+   "words": [
+    "猫"
+   ],
    "work": "猫用品"
   },
   {
@@ -1759,11 +1767,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1771,7 +1779,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
@@ -1779,7 +1787,7 @@
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
