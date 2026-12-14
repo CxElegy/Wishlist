@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "9ee0ca027c0a",
+ "edit_sig": "0f95e42f4831",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -553,31 +553,39 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Studio MAPPA dropped a hype trailer teasing reveals for Jump Festa 2027, covering Jujutsu Kaisen, Chainsaw Man and more.",
+     "date": "2026-12-14",
+     "headline": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer",
+     "highlight": "Jump Festa 2027",
+     "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Jujutsu-Kaisen-The-Culling-Game-Part-2-Sukuna.jpg?resize=2000,1125",
+     "image_via": "og:image",
+     "url": "https://comicbook.com/anime/news/jujutsu-kaisen-chainsaw-man-studio-teases-jump-festa-2027-reveals-with-hype-trailer-watch-now/",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-10",
-     "n": 1,
-     "source": "J:magazine!",
-     "title": "（画像）内田真礼の天使のような衣装に戸谷菊之介と楠木ともりも絶賛！劇場版『チェンソーマン レゼ篇』公開日＆新規ビジュアル解禁",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WdE1lMFlCVHhuQWkwNl9GT1dUN3p3UkFTT1RKb2NEUHlRNlJNM3hGdldOUWU5ZzM4aWFmUlFBdm4xTW5NSEhQOUphM0tBLUd3LUJ5LWlkaE1fWmdvV3dqTjlPQVR4b0dwSVZKYlBrYw?oc=5"
+     "headline": "内田真礼の天使のような衣装に戸谷菊之介と楠木ともりも絶賛！劇場版『チェンソーマン レゼ篇』公開日＆新規ビジュアル解禁",
+     "highlight": "公開日＆新規ビジュアル解禁",
+     "image": "https://jmagazine.myjcom.jp/uploads/250410_chainsawman01.jpg",
+     "image_via": "og:image",
+     "url": "https://jmagazine.myjcom.jp/category/anime/post000599/gallery/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-14",
-     "n": 2,
-     "source": "ComicBook.com",
-     "title": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer – Watch Now",
-     "url": "https://comicbook.com/anime/news/jujutsu-kaisen-chainsaw-man-studio-teases-jump-festa-2027-reveals-with-hype-trailer-watch-now/"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 3,
-     "source": "JUKSY 街星",
-     "title": "日本 iFace ×《劇場版『鏈鋸人蕾潔篇』》聯名開賣！手機殼、AirPods 殼 4 款 14 種設計一次看！",
-     "url": "https://www.juksy.com/article/157984"
+     "headline": "日本 iFace ×《劇場版『鏈鋸人蕾潔篇』》聯名開賣！手機殼、AirPods 殼 4 款 14 種設計一次看！",
+     "highlight": "",
+     "image": "https://assets.juksy.com/files/articles/157984/6b205c18ce6e4.png",
+     "image_via": "og:image",
+     "url": "https://www.juksy.com/article/157984",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",

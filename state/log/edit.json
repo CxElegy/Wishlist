@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-13T16:38:58+00:00",
-"text": "2026-12-14 第 1 バッチを出刊：漫威电影（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.8万・キャッシュ読み 80.2万・出力 4,709",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.3,
-"mem_total": 16868585472,
-"mem_free": 15874371584,
-"disk_used": 10440339456,
-"disk_free": 63370182656,
-"disk_total": 73810522112,
-"peak": 630284288
-},
-"batch": 1,
-"boards": [
-"漫威电影"
-],
-"stories": 4,
-"left": 0,
-"edited": 5,
-"run": 1797179577.7238126,
-"tok": {
-"in": 23,
-"cw": 48431,
-"cr": 802306,
-"out": 4709,
-"calls": 12,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 855469,
-"secs": 361,
-"run_tok": {
-"in": 23,
-"cw": 48431,
-"cr": 802306,
-"out": 4709,
-"calls": 12,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-13T17:41:54+00:00",
 "text": "2026-12-14 第 1 バッチを出刊：哈利波特剧集（1 版面・2 本・残り 1 版面） · token 新規入力 4.6万・キャッシュ読み 43.5万・出力 1,700",
 "level": "ok",
@@ -2113,5 +2072,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 858138
+},
+{
+"at": "2026-12-14T23:51:21+00:00",
+"text": "2026-12-15 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、GTA 6、ILLIT、gelato pique ほか 4（10 版面・26 本・今日の整理待ちは全部終わり） · token 新規入力 5.0万・キャッシュ読み 96.3万・出力 4,052",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.37,
+"mem_total": 16868581376,
+"mem_free": 16061251584,
+"disk_used": 10466119680,
+"disk_free": 63344402432,
+"disk_total": 73810522112,
+"peak": 502837248
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"GTA 6",
+"ILLIT",
+"gelato pique",
+"チェーンソーマン",
+"三星手机",
+"漫威电影",
+"猫用品"
+],
+"stories": 26,
+"left": 0,
+"edited": 14,
+"run": null,
+"tok": {
+"in": 27,
+"cw": 50045,
+"cr": 963089,
+"out": 4052,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1017213
 }
 ]
