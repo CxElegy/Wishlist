@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-14T07:35:07+00:00",
+ "changed": true,
+ "checked": "2026-12-14T08:18:05+00:00",
  "fired": {
   "at": "2026-12-14T07:35:07+00:00",
   "results": {
@@ -136,30 +136,27 @@
     "sig": "a3b38dab2062"
    },
    "items": [
-    "A2O LITE",
     "ILLIT",
-    "Vaundy",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
+    "lib:YOASOBI",
+    "lib:ミャクミャク",
+    "lib:京都",
+    "lib:原神",
+    "lib:星野源",
+    "lib:東京ディズニーリゾート",
+    "lib:羽生善治",
     "あつ森",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "猫用品"
+    "哈利波特剧集"
    ],
-   "last_batch": "2026-12-14T06:41:24+00:00",
+   "last_batch": "2026-12-14T07:42:24+00:00",
    "last_error": {},
    "need": true,
-   "prog": 320,
+   "prog": 327,
    "prog_day": "2026-12-14",
-   "ripe": [
-    "A2O LITE",
-    "Vaundy",
-    "チェーンソーマン",
-    "猫用品"
-   ],
-   "sig": "a3b38dab2062",
+   "ripe": [],
+   "sig": "df73413bcb30",
    "token_cap": 1000000,
-   "tokens_today": 525454,
-   "why": "整理待ちの記事 11 件（8 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 572627,
+   "why": "整理待ちの記事 87 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -499,12 +496,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 27,
-   "cr": 7640803,
-   "cw": 488112,
-   "in": 215,
-   "out": 37127,
-   "runs": 10
+   "batches": 28,
+   "cr": 8283417,
+   "cw": 532506,
+   "in": 234,
+   "out": 39887,
+   "runs": 11
   }
  }
 }
