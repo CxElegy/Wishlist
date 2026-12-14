@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-13T10:45:34+00:00",
-"text": "2026-12-13 第 1 バッチを出刊：哈利波特剧集（1 版面・8 本・今日の整理待ちは全部終わり） · token 新規入力 5.1万・キャッシュ読み 82.6万・出力 4,046",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.84,
-"mem_total": 16868585472,
-"mem_free": 15693004800,
-"disk_used": 10436874240,
-"disk_free": 63373647872,
-"disk_total": 73810522112,
-"peak": 815509504
-},
-"batch": 1,
-"boards": [
-"哈利波特剧集"
-],
-"stories": 8,
-"left": 0,
-"edited": 20,
-"run": 1797158267.944155,
-"tok": {
-"in": 23,
-"cw": 50691,
-"cr": 826365,
-"out": 4046,
-"calls": 12,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 881125,
-"secs": 466,
-"run_tok": {
-"in": 23,
-"cw": 50691,
-"cr": 826365,
-"out": 4046,
-"calls": 12,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-13T12:28:48+00:00",
 "text": "2026-12-13 第 1 バッチを出刊：ぐでたま、星巴克马克杯、猫用品（3 版面・9 本・今日の整理待ちは全部終わり） · token 新規入力 4.4万・キャッシュ読み 49.1万・出力 1,993",
 "level": "ok",
@@ -2129,5 +2088,43 @@
 "calls": 15,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-14T23:38:45+00:00",
+"text": "2026-12-15 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、ILLIT、gelato pique、漫威电影 ほか 1（7 版面・9 本・残り 3 版面） · token 新規入力 4.3万・キャッシュ読み 43.3万・出力 1,715",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.65,
+"mem_total": 16868581376,
+"mem_free": 16073670656,
+"disk_used": 10449473536,
+"disk_free": 63361048576,
+"disk_total": 73810522112,
+"peak": 486760448
+},
+"batch": 1,
+"boards": [
+"A2O LITE",
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"ILLIT",
+"gelato pique",
+"漫威电影",
+"猫用品"
+],
+"stories": 9,
+"left": 3,
+"edited": 13,
+"run": null,
+"tok": {
+"in": 14,
+"cw": 43292,
+"cr": 433107,
+"out": 1715,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 478128
 }
 ]
