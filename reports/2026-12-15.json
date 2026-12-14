@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "5e12b935f940",
+ "edit_sig": "02ae0196c481",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -670,45 +670,29 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "林仔队战胜甲哥队，甲哥这次宝可梦0冠1亚。 #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PTWFZOFpxa21TWGNxOEFkeERKVWNNSDl5aUptZXp1RHBKTlVFMnl4eTdZS0VCamhiSnpjTTUyNDMtY24wNzZ2Q2R1ZTBZT0ZFN20wMEs5QjJhNW1fVDhWYnZENA?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 2,
-     "source": "新浪网",
-     "title": "今天有对黑，小叶超牛也在。 #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OTDg4RTRGMW10MTdkUnpIRzluT3BkN1BFV0d6ckw2aTVlTEpuOTRISEF1QlJ1emtaOUN4X0VwQTdobnZvaGQ0S0lMXy1SM21iRk5xdmUtQlBUaW9DXzJNaXlNRQ?oc=5"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 3,
-     "source": "ZhiBo8",
-     "title": "卢本伟沉迷《Dota2》！充满激情 复盘到凌晨三点半",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVDN4c1hnUTZfNU0yZHp6WTVUSTVFM2VsZTQ5bVRPT0M4T3ZoLVlsVGh6eUlVRFpVQ1dPa3pJM2hvV19xR2o2dmpfYmp3ZlAtRTVVdXJ1OXZsSkUzWk55TEZveUU4eTJJZlVIWGlEcEs?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 4,
-     "source": "新浪网",
-     "title": "aq队战胜emo队 #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HRzdjdmRUNU1iNzBBdHBBdnJaaTNsY3J1UVRLSjhhMWdCeE9xMHZtMVhyU054N1k0T2NSTGtlYkxvdXdpQ1RRNERsNzVzZ2haUS10Qzlyc3NueG5udE9hUWpkOA?oc=5"
-    },
-    {
+     "blurb": "新英雄的背景故事和属性说明。",
      "date": "2026-12-09",
-     "n": 5,
-     "source": "新浪网",
-     "title": "#DOTA2# 新英雄贝格至友的背景故事和属性说明[ok] HOHO ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4VGM2TXJfODN4ZHhlQXpDMDVOQ2F1eWlIRllJbkhiT0xBQ1hyRC1WRUFmVzh3eXl4a3RGempMVllpanhiZnRPUnlUQ0dmeEFKWUlXNEFHT2hFZlFxaGZ5djh6aw?oc=5"
+     "headline": "新英雄贝格至友的背景故事和属性说明",
+     "highlight": "新英雄",
+     "image": "http://wx4.sinaimg.cn/middle/006kvRjAly1ijvehniiumj30u02tx1kx.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5374470287524924.html",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-14",
+     "headline": "卢本伟沉迷《Dota2》！充满激情 复盘到凌晨三点半",
+     "highlight": "",
+     "image": "https://static4style.duoduocdn.com/static/images/wenhuajingying.png",
+     "image_via": "正文图（2 枚から）",
+     "url": "https://news.zhibo8.com/game/2026-12-14/6b1fed93d5576native.htm",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",

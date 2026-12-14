@@ -251,7 +251,8 @@
   "MMORPG 新作": 3,
   "哈利波特剧集": 3,
   "绝区零": 3,
-  "gelato pique": 1
+  "gelato pique": 1,
+  "dota2": 5
  },
  "哈利波特剧集": [
   {
@@ -290,6 +291,26 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "新英雄贝格至友的背景故事和属性说明",
+   "highlight": "新英雄",
+   "blurb": "新英雄的背景故事和属性说明。",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "卢本伟沉迷《Dota2》！充满激情 复盘到凌晨三点半",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
