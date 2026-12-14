@@ -80,7 +80,10 @@
     2,
     8,
     10,
-    11
+    11,
+    32,
+    29,
+    30
    ],
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
   },
@@ -91,7 +94,8 @@
    "weight": "normal",
    "refs": [
     13,
-    5
+    5,
+    33
    ]
   },
   {
@@ -101,6 +105,17 @@
    "weight": "normal",
    "refs": [
     18
+   ]
+  },
+  {
+   "headline": "GTA 6 Just Got Its First Discount on PS5, Making This the Perfect Time to See What All the Fuss Is About",
+   "highlight": "First Discount on PS5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25,
+    27,
+    26
    ]
   }
  ],
@@ -198,7 +213,7 @@
  ],
  "_covered": {
   "漫威电影": 69,
-  "GTA 6": 18,
+  "GTA 6": 35,
   "三星手机": 9,
   "周杰伦": 4,
   "MMORPG 新作": 3,
