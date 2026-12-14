@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "3f540f9efade",
+ "edit_sig": "dffc8dcabc69",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -173,34 +173,8 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 24,
-     "source": "Yahoo",
-     "title": "J.K. Rowling not attending the premiere of the Harry Potter TV series due to family stuff",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlc5NlNuVk4weFZrSTI5SXU1bWNYakx5RGVXUGNnTmJnd21jUVY3enBaeFZWZXdzYkI5ekxVbTBvb05IeFZhVUdrcmo0SlhSYmZWTHdsczZiQV9QYnJYbFFyNV9ROWxjc0dVQkVmWjNTWjNSSHJ1Zl9VTjl6dVFDV05qQTBucndHYkZF?oc=5"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 25,
-     "source": "Metro on MSN",
-     "title": "ITV blasted by Harry Potter TV series boss for 'suspicious' Christmas TV schedule",
-     "url": "https://www.msn.com/en-us/news/other/itv-blasted-by-harry-potter-tv-series-boss-for-suspicious-christmas-tv-schedule/ar-AA2jvTLI"
-    }
-   ],
    "section": "影视",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-09",
-     "headline": "What surprises await in HBO's Harry Potter series? Final trailer reveals exciting new elements!",
-     "highlight": "",
-     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcj94.img",
-     "image_via": "MSN 接口",
-     "url": "https://www.msn.com/en-in/entertainment/tv/what-surprises-await-in-hbo-s-harry-potter-series-final-trailer-reveals-exciting-new-elements/ar-AA2jcUPp",
-     "weight": "hero"
-    },
     {
      "blurb": "J.K. Rowling will miss the London premiere of the Harry Potter TV series, but says she is happy with the show.",
      "date": "2026-12-13",
@@ -239,6 +213,20 @@
      "image": "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700",
      "image_via": "转载 www.deccanchronicle.com（Bing 缩略图）",
      "url": "https://www.aninews.in/news/entertainment/hollywood/lionel-messi-makes-surprise-appearance-in-new-harry-potter-series-watch-video-here20261210002414?amp=1",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "Get set for Harry Potter series on Dec 25!",
+     "highlight": "Dec 25",
+     "image": "https://im.rediff.com/movies/2026/sep/03harry-potter9.jpg",
+     "image_via": "og:image",
+     "url": "https://www.rediff.com/news/commentary/2026/dec/08/get-set-for-harry-potter-series-on-dec-25/2d88bb65901499f880af55cbf163fd1c",
      "weight": "normal"
     }
    ],
