@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "b1515be1acb3",
+ "edit_sig": "d881bcdb721f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -566,33 +566,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-10",
-     "n": 1,
-     "source": "ファミ通.com",
-     "title": "【楽天スーパーセール】パックンフラワー型Switch2用カメラが60％オフ、『ギターライフ レッスン1』が54%オフで安い",
-     "url": "https://www.famitsu.com/article/202612/96768"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
@@ -1137,6 +1110,31 @@
     "bg": "#14161A",
     "fg": "#E8EAEC",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-12",
+    "headline": "『あつまれ どうぶつの森』とつながるamiiboカード【サンリオキャラクターズコラボ】。3月18日配信のアップデートで遊びが追加。",
+    "url": "https://www.nintendo.com/jp/topics/article/9a207313-c1fc-4a08-a39f-89bafbfa530e"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "sans",
     "split": true
    }
   }
