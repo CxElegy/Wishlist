@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-14T18:37:17+00:00",
+ "changed": true,
+ "checked": "2026-12-14T19:18:14+00:00",
  "fired": {
   "at": "2026-12-14T18:37:17+00:00",
   "results": {
@@ -142,30 +142,27 @@
     "ILLIT",
     "Vaundy",
     "dota2",
-    "gelato pique",
-    "lib:コーヒー",
-    "lib:ポケモンGO",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:恐竜",
-    "lib:筋トレ",
-    "lib:藤井風",
-    "lib:観葉植物",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:ブラッククローバー 第2期",
+    "lib:世界最強の魔女、始めました",
+    "lib:台風・天気",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:薬屋のひとりごと 第3期",
     "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-14T17:46:50+00:00",
+   "last_batch": "2026-12-14T18:40:46+00:00",
    "last_error": {},
    "need": true,
-   "prog": 87,
+   "prog": 96,
    "prog_day": "2026-12-15",
-   "ripe": [
-    "gelato pique"
-   ],
-   "sig": "b7e331eef1a0",
+   "ripe": [],
+   "sig": "df64d14ab76c",
    "token_cap": 1000000,
-   "tokens_today": 64717,
-   "why": "整理待ちの記事 103 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 105178,
+   "why": "整理待ちの記事 99 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -513,12 +510,12 @@
    "runs": 16
   },
   "2026-12-15": {
-   "batches": 3,
-   "cr": 1266961,
-   "cw": 58328,
-   "in": 32,
-   "out": 6357,
-   "runs": 1
+   "batches": 4,
+   "cr": 1552305,
+   "cw": 97640,
+   "in": 42,
+   "out": 7496,
+   "runs": 2
   }
  }
 }
