@@ -1918,12 +1918,6 @@
   "target": 720,
   "v": 3
  },
- "https://gadget.phileweb.com/wp-content/uploads/2026/12/614e678737e645b5b735aa212547b57e.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://game.donga.com/media/__sized__/images/2026/12/8/ac043c78f3864a87-thumbnail-960x540-70.jpg": {
   "w": 960,
   "h": 540,
@@ -6183,6 +6177,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://research.image.itmedia.co.jp/wp-content/uploads/2025/12/1766395979_218e0679f5fe33bcf811897cc212d50e.jpg": {
   "w": 2448,
   "h": 2032,
@@ -6199,12 +6199,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/bltb35d6ccacb3ef5dc/6b1e79803601c473c3b66ff2/GettyImages-950047366.jpg": {
-  "w": 1200,
-  "h": 674,
-  "target": 1280,
   "v": 3
  },
  "https://rstatic.enjoytokyo.jp/assets/images/event_draft/e3/2095482/img_1.jpg?1796619650&p=t&w=1200": {
@@ -8084,6 +8078,69 @@
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-zoom.jpg": {
   "w": 1278,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.geo.tv/assets/uploads/updates/2026-12-13/694932_041834_updates.jpg": {
+  "w": 700,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.532,
+  "local": "pics/22378259a8a77f2f.webp",
+  "out": [
+   1280,
+   731
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    2,
+    2,
+    3,
+    20,
+    23,
+    30,
+    16,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    2,
+    4,
+    11,
+    11,
+    14,
+    15,
+    15,
+    12,
+    7,
+    4,
+    4,
+    3
+   ]
+  ],
+  "c": "#2e241a",
+  "k": null,
+  "p": [
+   0.224,
+   0.0,
+   0.73,
+   1.0
+  ]
+ },
+ "https://www.gizmochina.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-Privacy-Display-1024x576.png": {
+  "w": 1024,
+  "h": 576,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.gizmochina.com/wp-content/uploads/2026/11/galaxy-s27-series-could-get-open-gate-video-recording-across-all-four-models.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
