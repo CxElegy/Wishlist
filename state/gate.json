@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-14T12:18:18+00:00",
+ "checked": "2026-12-14T12:33:15+00:00",
  "fired": {
-  "at": "2026-12-14T10:37:37+00:00",
+  "at": "2026-12-14T12:33:15+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -121,24 +121,27 @@
    "edit": 13
   },
   "2026-12-14": {
-   "edit": 13
+   "edit": 14
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-14T10:37:37+00:00",
+    "at": "2026-12-14T12:33:15+00:00",
     "attempts": 1,
     "day": "2026-12-14",
-    "prog": 385,
-    "resp": "cse_01W4x6f4pV8DcEyXPcF4uj8M",
-    "sig": "be9c734727cc"
+    "prog": 413,
+    "resp": "",
+    "sig": "e60500e9db4d"
    },
    "items": [
     "A2O LITE",
     "Astrae Oratio",
+    "GTA 6",
+    "ILLIT",
     "Vaundy",
+    "gelato pique",
     "lib:Ado",
     "lib:F1",
     "lib:NBA",
@@ -148,41 +151,55 @@
     "lib:東京ディズニーリゾート",
     "lib:無印良品",
     "チェーンソーマン",
-    "滑雪"
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-14T10:48:40+00:00",
    "last_error": {},
    "need": true,
    "prog": 413,
    "prog_day": "2026-12-14",
-   "ripe": [],
-   "sig": "1620420be5b7",
+   "ripe": [
+    "GTA 6",
+    "gelato pique",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "漫威电影",
+    "绝区零"
+   ],
+   "sig": "e60500e9db4d",
    "token_cap": 1000000,
    "tokens_today": 681878,
-   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 171 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
+    "绝区零"
+   ],
+   "need": true,
+   "sig": "96c5b8585580",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "ぐでたま"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
