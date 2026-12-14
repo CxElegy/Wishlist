@@ -3291,6 +3291,12 @@
    0.676
   ]
  },
+ "https://livedoor.blogimg.jp/newotacom/imgs/1/5/151e4a20.jpg": {
+  "w": 535,
+  "h": 301,
+  "target": 720,
+  "v": 3
+ },
  "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg": {
   "w": 880,
   "h": 290,
@@ -6488,6 +6494,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.467,
+  "local": "pics/2178d5aa6049862a.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    5,
+    11,
+    13,
+    12,
+    11,
+    10,
+    11,
+    12,
+    8,
+    5,
+    1
+   ],
+   [
+    1,
+    4,
+    2,
+    2,
+    4,
+    7,
+    5,
+    5,
+    16,
+    23,
+    28,
+    3
+   ]
+  ],
+  "c": "#b0ab9d",
+  "k": [
+   0.145,
+   0.394,
+   0.873,
+   0.845
+  ],
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.9lYM7PoRijhxMSGUVGUwCw&pid=News&w=700": {
   "w": 700,
   "h": 472,
@@ -6730,8 +6787,53 @@
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
   "h": 466,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.522,
+  "local": "pics/60aafa69db365a55.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    8,
+    12,
+    22,
+    9,
+    23,
+    3,
+    3,
+    3,
+    1,
+    4,
+    4
+   ],
+   [
+    6,
+    10,
+    22,
+    28,
+    13,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ]
+  ],
+  "c": "#524a46",
+  "k": null,
+  "p": [
+   0.201,
+   0.02,
+   0.758,
+   0.525
+  ]
  },
  "https://www.bing.com/th?id=ONUT.RLSp9NpWZtvsGMHiArb4nA&pid=News&w=700": {
   "w": 700,

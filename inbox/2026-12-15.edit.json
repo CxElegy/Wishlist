@@ -188,6 +188,37 @@
   "GTA 6": 18,
   "三星手机": 9,
   "周杰伦": 4,
-  "MMORPG 新作": 3
- }
+  "MMORPG 新作": 3,
+  "哈利波特剧集": 3,
+  "绝区零": 3
+ },
+ "哈利波特剧集": [
+  {
+   "headline": "HBO Harry Potter Series Cast, Release Date & Episode Schedule (Dec. 2026): Where to Watch",
+   "highlight": "Release Date & Episode Schedule",
+   "blurb": "Guide to the HBO Harry Potter series cast, release date and episode schedule; The Sun also explains when it airs and how to watch in the UK.",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700"
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "Zenless Zone Zero Love Note Event Offers Polychromes From December 16",
+   "highlight": "December 16",
+   "blurb": "Zenless Zone Zero's Unbelievable Heart event starts December 16 with 14 love notes, Polychromes and Boopons.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-16",
+    "label": "イベント開始"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700"
+  }
+ ]
 }
