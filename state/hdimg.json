@@ -3050,57 +3050,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/spice/m_spice-351022.jpg": {
-  "w": 640,
-  "h": 361,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.481,
-  "local": "pics/f09afa622307193d.webp",
-  "out": [
-   1280,
-   722
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    11,
-    12,
-    13,
-    11,
-    11,
-    11,
-    10,
-    1,
-    7,
-    6,
-    2
-   ],
-   [
-    1,
-    7,
-    10,
-    11,
-    13,
-    12,
-    12,
-    11,
-    10,
-    6,
-    5,
-    2
-   ]
-  ],
-  "c": "#d0b0a5",
-  "k": [
-   0.043,
-   0.111,
-   0.988,
-   0.955
-  ],
-  "p": null
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/sweetweb/m_sweetweb-189983.jpg": {
   "w": 640,
   "h": 640,
@@ -3586,12 +3535,6 @@
    0.79,
    0.676
   ]
- },
- "https://m-cdn.phonearena.com/images/article/185540-wide-two_1200/Neither-the-camera-nor-the-design-this-Galaxy-S27-Ultra-compromise-hurts-the-most.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2026/02/wow-midnight-features.jpg": {
   "w": 880,
@@ -6410,6 +6353,12 @@
   "target": 720,
   "v": 3
  },
+ "https://spice.eplus.jp/images/u9RhOm38ANQ6tA0cnRQdr3hJc0NuuiR549kbWxMA8JIfKMrHSfszSbupNWc7zroR": {
+  "w": 826,
+  "h": 465,
+  "target": 1280,
+  "v": 3
+ },
  "https://spocale.com/blog/wp-content/uploads/2026/08/aec05481ca4cde3a60d8a57b4c8f98a7-8.jpg": {
   "w": 780,
   "h": 450,
@@ -7773,6 +7722,12 @@
  "https://www.bing.com/th?id=ONUT.vAd2JXenMRtxTjkO73Iu-g&pid=News&w=700": {
   "w": 700,
   "h": 366,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.wiGqa50k8M4tjrqXNtAZJA&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
