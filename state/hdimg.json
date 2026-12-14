@@ -751,6 +751,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://0.soompi.io/wp-content/uploads/2026/12/14095051/2026-MBC-Music-Festival.jpg": {
+  "w": 1286,
+  "h": 858,
+  "target": 1280,
+  "v": 3
+ },
  "https://36kr.jp/uploads/2026/11/v2_377b42b956a44c7ea0cccce2010f7ca9@6022551_oswg3756957oswg2248oswg1486_img_png-1024x677-kr36-a504542-g1-530b393b10f9549adb463a97ca499233-f24333371dd0ef76.webp": {
   "w": 1024,
   "h": 677,
@@ -2702,7 +2708,7 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jti5a.img": {
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2juSqU.img": {
   "w": 1920,
   "h": 1439,
   "target": 1280,
@@ -3562,6 +3568,57 @@
   "h": 630,
   "target": 720,
   "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/animeanime/animeanime_105611_0-enlarge.jpg": {
+  "w": 640,
+  "h": 395,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.444,
+  "local": "pics/3e63c658a6b21636.webp",
+  "out": [
+   1280,
+   790
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    6,
+    8,
+    14,
+    8,
+    9,
+    9,
+    13,
+    17,
+    5,
+    5,
+    4
+   ],
+   [
+    4,
+    2,
+    6,
+    10,
+    9,
+    4,
+    4,
+    4,
+    20,
+    18,
+    6,
+    13
+   ]
+  ],
+  "c": "#422745",
+  "k": [
+   0.158,
+   0.69,
+   0.98,
+   0.919
+  ],
+  "p": null
  },
  "https://media.image.infoseek.co.jp/isnews/photos/bsn/bsn_3141132_0-enlarge.jpg": {
   "w": 1200,
@@ -6340,7 +6397,7 @@
  "https://spice.eplus.jp/images/u9RhOm38ANQ6tA0cnRQdr3hJc0NuuiR549kbWxMA8JIfKMrHSfszSbupNWc7zroR": {
   "w": 826,
   "h": 465,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://spocale.com/blog/wp-content/uploads/2026/08/aec05481ca4cde3a60d8a57b4c8f98a7-8.jpg": {
@@ -7293,6 +7350,12 @@
  "https://www.bing.com/th?id=ONUT.NFW1kJ11yt7uN4Hz23Hp5A&pid=News&w=525": {
   "w": 525,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600": {
+  "w": 600,
+  "h": 400,
   "target": 720,
   "v": 3
  },
@@ -8333,6 +8396,12 @@
  "https://www.ski-japan.or.jp/wp-content/uploads/1_20261129_ネット用レポート_BAワールドカップ_インスブルック_-1024x683.jpg": {
   "w": 1024,
   "h": 683,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000099000p_view.webp": {
+  "w": 1200,
+  "h": 1000,
   "target": 1280,
   "v": 3
  },

@@ -21,6 +21,7 @@
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": "https://contents.oricon.co.jp/upimg/article/3/3464/3464594/thumb/img660/31172b06807dad288441138e851b12a72d265f637cdc5392338220db54230424.jpg",
   "https://news.pchome.com.tw/game/gamer/20261210/index-79687620742159203104.html": null,
   "https://news.qq.com/rain/a/20261208A08MKV00": "https://inews.gtimg.com/om_ls/OXQqpWneL6GMhu-5Rqw38GYBp5OFMgVuhl2WzvX5spzecAA_330330/0",
+  "https://news.tom.com/202612/4328501454.html": "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600",
   "https://news.webike.net/parts-gears/628303/": "https://img.webike-cdn.net/@news/wp-content/uploads/2026/12/kijima_c_eye.jpg",
   "https://news.yahoo.co.jp/articles/175f149610707f5bd580d4e5fccd14aa234baca1?source=rss": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-10181195-it_nlab-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/6f6ceeafcfba499446efc03a252f5583c686b7bf": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-10062493-bfj-000-1-view.jpg?exp=10800",
@@ -29,7 +30,6 @@
   "https://prtimes.jp/main/html/rd/p/000001643.000026881.html": "https://prcdn.freetls.fastly.net/release_image/26881/1643/26881-1643-f85c4ee957650ba4e97e96dd718eeb57-1200x630.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "https://shopping.yahoo.com/general/articles/starbucks-dropping-goat-matcha-valentine-161445050.html": "https://s.yimg.com/lo/mysterio/api/18a085f8db838c5e527a5a95f81c9d7cf473070d1e925e02a2d03b2a40d87cea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fa83e630b79cd19cf9f100bdb5db6cca7.jpg",
   "https://shopping.yahoo.com/gift-ideas/articles/27-cat-themed-gifts-kitty-100103240.html": "https://s.yimg.com/lo/mysterio/api/37528957a8c400ac6434220a2b099d68bafb66fab6b6de80cdee9f7af5d8b4d6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_commerce_articles_404%2Ffb17283340751626526b9f8c2c15e1d0.jpg_up.jpg",
-  "https://spice.eplus.jp/articles/351022": "https://spice.eplus.jp/images/u9RhOm38ANQ6tA0cnRQdr3hJc0NuuiR549kbWxMA8JIfKMrHSfszSbupNWc7zroR",
   "https://sports.donga.com/ent/article/all/20261214/135196327/1": "https://www.bing.com/th?id=ONUT.NFW1kJ11yt7uN4Hz23Hp5A&pid=News&w=525",
   "https://t.co/c7DfE9pC6Z": null,
   "https://t.co/iVKWGxHrHp": "https://i.ytimg.com/vi/SWsH3gaDbNk/oardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDnD7tlKSXX8OHSAg2ElgChTdO24w",
@@ -1037,35 +1037,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-13",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://spice.eplus.jp/images/u9RhOm38ANQ6tA0cnRQdr3hJc0NuuiR549kbWxMA8JIfKMrHSfszSbupNWc7zroR",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "SPICE（スパイス）",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "猫好きの祭典『ラブリーにゃんフェスタ in 東京 2027』開催が決定 バラエティに富んだ“猫ちゃん”コンテンツが有明GYM-EXに集結",
-   "url": "https://spice.eplus.jp/articles/351022",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 2,
    "because": "三星手机",
    "date": "2026-12-13",
    "hits": [
@@ -1096,6 +1067,35 @@
     "galaxy"
    ],
    "work": "三星手机"
+  },
+  {
+   "batch": 2,
+   "because": "猫用品",
+   "date": "2026-12-13",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "TOM资讯",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "对话瑞派宠物医生：二十年猫科，给慢性病猫咪一份“细水长流”的照料",
+   "url": "https://news.tom.com/202612/4328501454.html",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 2,
@@ -1811,11 +1811,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1827,11 +1827,11 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]

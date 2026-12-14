@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "46d5eaa880f1",
+ "edit_sig": "1ef1ca9f9183",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -494,24 +494,19 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-14",
-     "n": 3,
-     "source": "Infoseek",
-     "title": "「チェンソーマン」レゼやポチタがスマホアクセサリーに！全14デザインのケース＆グリップホルダーが登場｜Infoseekニュース",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91aUJIT1oxMzEtM2NCVWZvQkVqV2JzTkM2MFFKTmdRRGpxRjBmajhRMHFWMTE3RFc1c2p0a0diRTVQV1ZqSGtQMTY5aDF0TnpIS1JIM20tWXJ1R3NDV24yTmR0dHo?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 4,
-     "source": "스포츠동아",
-     "title": "日 애니 타고 세계로…요네즈 켄시, 새 싱글 ‘하루가토모리’ 전 세계 발매",
-     "url": "https://sports.donga.com/ent/article/all/20261214/135196327/1"
+     "headline": "「チェンソーマン」レゼやポチタがスマホアクセサリーに！全14デザインのケース＆グリップホルダーが登場",
+     "highlight": "全14デザイン",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/animeanime/animeanime_105611_0-enlarge.jpg",
+     "image_via": "og:image",
+     "url": "https://news.infoseek.co.jp/article/animeanime_105611/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
@@ -555,17 +550,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "Vaundyのフェス照明を手がけた中川清志氏が、日本初の国際デザイン賞を受賞してコメント。",
      "date": "2026-12-14",
-     "n": 1,
-     "source": "スポニチ Sponichi Annex",
-     "title": "「CDTVライブ！ライブ！」日本初の国際デザイン賞を受賞 Vaundyフェス照明 中川清志氏コメント",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSklBREpkQnhVVWs2MXBBcXZ0V3BPd2NxQWZtY0FaSVlPa3N2cEFLUTVNbkd0bDVZaHBENHl2VFdRWWtpSXYyTW5xbnNZVjN1TnJyNXBFQXo1el9mNW1CNEk4elU3ZTBNemVlSDFieFJBQW1POXdyU3BUSktUdVdiYWViOWFCbVk1S05CYmhFUEluZ0N2RVE?oc=5"
+     "headline": "「CDTVライブ！ライブ！」日本初の国際デザイン賞を受賞 Vaundyフェス照明 中川清志氏コメント",
+     "highlight": "国際デザイン賞を受賞",
+     "image": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000099000p_view.webp",
+     "image_via": "og:image",
+     "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/kiji/20261214s00041000076000c.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -648,7 +645,7 @@
      "date": "2026-12-13",
      "headline": "Apple、「鳴潮」「ゼンゼロ」などiPhone Duoのデモを一斉に展示“ゲーム領域のApple”をアピールする「Apple Gaming Showcase」開催",
      "highlight": "Apple Gaming Showcase",
-     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jti5a.img",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2juSqU.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/ja-jp/gaming/gaming-platforms/apple-%E9%B3%B4%E6%BD%AE-%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD-%E3%81%AA%E3%81%A9iphone-duo%E3%81%AE%E3%83%87%E3%83%A2%E3%82%92%E4%B8%80%E6%96%89%E3%81%AB%E5%B1%95%E7%A4%BA-%E3%82%B2%E3%83%BC%E3%83%A0%E9%A0%98%E5%9F%9F%E3%81%AEapple-%E3%82%92%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B-apple-gaming-showcase-%E9%96%8B%E5%82%AC/ar-AA2jtnbG",
      "weight": "normal"
@@ -719,15 +716,6 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 2,
-     "source": "Soompi",
-     "title": "2026 MBC Music Festival Announces Star-Studded Lineup",
-     "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -738,6 +726,16 @@
      "image": "https://www.wowkorea.jp/img/news/107/538149/454668_1280W.webp",
      "image_via": "og:image",
      "url": "https://www3.wowkorea.jp/news/read/538149.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "2026 MBC Music Festival Announces Star-Studded Lineup",
+     "highlight": "",
+     "image": "https://0.soompi.io/wp-content/uploads/2026/12/14095051/2026-MBC-Music-Festival.jpg",
+     "image_via": "og:image",
+     "url": "https://www.soompi.com/article/1896878wpp/2026-mbc-music-festival-announces-star-studded-lineup",
      "weight": "normal"
     }
    ],
@@ -929,24 +927,24 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-13",
-     "n": 3,
-     "source": "SPICE（スパイス）",
-     "title": "猫好きの祭典『ラブリーにゃんフェスタ in 東京 2027』開催が決定 バラエティに富んだ“猫ちゃん”コンテンツが有明GYM-EXに集結",
-     "url": "https://spice.eplus.jp/articles/351022"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 4,
-     "source": "TOM资讯",
-     "title": "对话瑞派宠物医生：二十年猫科，给慢性病猫咪一份“细水长流”的照料",
-     "url": "https://news.tom.com/202612/4328501454.html"
+     "event": {
+      "date": "2027-02-20",
+      "label": "イベント",
+      "place": "有明GYM-EX"
+     },
+     "headline": "猫好きの祭典『ラブリーにゃんフェスタ in 東京 2027』開催が決定",
+     "highlight": "開催が決定",
+     "image": "https://spice.eplus.jp/images/u9RhOm38ANQ6tA0cnRQdr3hJc0NuuiR549kbWxMA8JIfKMrHSfszSbupNWc7zroR",
+     "image_via": "og:image",
+     "url": "https://spice.eplus.jp/articles/351022",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
