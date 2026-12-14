@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "edit_sig": "76fbb25bb69b",
+ "edit_sig": "5531b7922cc3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -656,40 +656,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "IndexBox",
-     "title": "Senior Cat Litter Market Forecast to 2035, Driven by Rising Feline Life Expectancy and Premium PET Care Spending",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMmd2MEtva3FFT2JGREZRdW1aR1N0eExRUkhDTF9tWHhYcG9pQ2FTN0JyVXdfNW9SN1lvV0gxOTRXT2JUcWdQU3FoXzRHbGhuQVlSbWxyV2p2eVVvZDZBbWkzM3l3bG5YUUJlQk9TZzNrVnY4ZWU0TThxMV80V1FpTXdsZGJRYk80bFlTWTJTNE5feGxsVzBwX3ZhN3VMSFhWdzUxZHkzdnUtWTlKNzhHTkJuSUxCeVhpaEV0cmMzUG1aa19mQ3gyTlN2T25xUlRweHJXWnBGakg?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 2,
-     "source": "BuzzFeed",
-     "title": "26 Things From Chewy Cat Owners Should Run, Not Walk, To Buy",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmRaZzBWWGlkeXpXM1RVbWctWEE5eFBnMnF2b0w4RHpONE1nVUlHNEl3ZFhieXRwYzBNQ3AtMFBORVFyWHNJcmY4anlwRWxKSWh0VWtpcDFaX2RqX012VEE3ck9aOW5rYWY0RFZUYmVyQk54bmRrcG02SkxKQ2pFbWJPaE9NNEllOHZqRjZPcw?oc=5"
-    }
-   ],
-   "section": "生活",
-   "stories": [],
-   "subtitle": "猫グッズ · 家里两只猫",
-   "theme": {
-    "accent": "#E8875B",
-    "alt_accent": "#F3B6B0",
-    "alt_bg": "#3A2C24",
-    "alt_fg": "#FBF4EA",
-    "bg": "#FBF4EA",
-    "fg": "#3A2C24",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "last": {
@@ -761,6 +727,31 @@
     "bg": "#0F1512",
     "fg": "#ECE7DC",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-13",
+    "headline": "2027年のバレンタインは猫づくし！メリーチョコレート〈ねこみゃみれ〉全7商品は540円から",
+    "url": "https://limo.media/articles/-/150229"
+   },
+   "name": "猫用品",
+   "quiet": true,
+   "section": "生活",
+   "status": "",
+   "stories": [],
+   "subtitle": "猫グッズ · 家里两只猫",
+   "theme": {
+    "accent": "#E8875B",
+    "alt_accent": "#F3B6B0",
+    "alt_bg": "#3A2C24",
+    "alt_fg": "#FBF4EA",
+    "bg": "#FBF4EA",
+    "fg": "#3A2C24",
+    "font": "sans",
     "split": true
    }
   },
