@@ -21,7 +21,6 @@
   "https://k.sina.com.cn/article_5893057439_m15f40eb9f03301qhls.html": "http://n.sinaimg.cn/sinakd20261214ac/762/w402h360/20261214/8ffa-1fb7d32f3b483ca8c6d0f531503b848b.jpg",
   "https://m.newsen.com/news_view.php?uid=202612141638571910": "https://www.bing.com/th?id=ONUT.VEvKFngs_5hc0jM3ftNS7g&pid=News&w=469",
   "https://m.sohu.com/a/1110222406_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q8.itc.cn/q_70/images03/20261204/fbc6a230385541219862e4c2dc066689.jpeg",
-  "https://n.yam.com/Article/20261215533116": "https://ni.yam.com/20261215/jp-prt-150565-24-1-261118025121973-4f5bc3f961725cf9.webp",
   "https://news.mydrivers.com/1/1173/1173198.htm": "https://img1.mydrivers.com/img/20261214/314b0c2e-f5c3-4e45-a487-2b221a54b757.jpg",
   "https://news.nicovideo.jp/watch/nw20105253?news_ref=top_newComments": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jac3B.img",
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": null,
@@ -51,6 +50,7 @@
   "https://www.contentgrip.com/starbucks-cinnamoroll-plush-blind-boxes/": "https://contentgrip-media.b-cdn.net/featured/Starbucks-and-Cinnamoroll-launch-reversible-blind-boxes.webp",
   "https://www.fanbolt.com/192793/from-has-wrapped-its-fifth-and-final-season-and-it-returns-to-mgm-in-2027/": "https://www.bing.com/th?id=ONUT.gvtJ_yunFbGJxs1AD2t9Xg&pid=News&w=700",
   "https://www.fashion-press.net/news/154572": "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596",
+  "https://www.funliday.com/posts/hokkaido-ski-resorts/": "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp",
   "https://www.indexbox.io/blog/senior-cat-litter-market-forecast-to-2035-driven-by-rising-feline-life-expectancy-and-premium-pet-care-spending/": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1797197483.webp",
   "https://www.inside-games.jp/article/2026/12/10/192416.html": "https://www.inside-games.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1818538.jpg",
   "https://www.juksy.com/article/157944": "https://assets.juksy.com/files/articles/157944/6b1fc42c44846.png",
@@ -1365,21 +1365,6 @@
   },
   {
    "batch": 5,
-   "because": "滑雪",
-   "date": "2026-12-14",
-   "hits": [],
-   "image": "https://ni.yam.com/20261215/jp-prt-150565-24-1-261118025121973-4f5bc3f961725cf9.webp",
-   "kind": "board",
-   "score": 4,
-   "source": "蕃新聞",
-   "taste": [],
-   "title": "日本12月雪量不足白馬八方、龍王暫停滑雪，HAKUBA NORTH、久萬延後開幕氣象廳：日本海側降雪少於平年",
-   "url": "https://n.yam.com/Article/20261215533116",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 5,
    "because": "FROM",
    "date": "2026-12-12",
    "hits": [],
@@ -1420,6 +1405,21 @@
    "taste": [],
    "title": "白銀のゲレンデを思わせる文字盤がいい。ロンジンのスキー限定クロノは、チタンとカーボンをまとった104gの自動巻き",
    "url": "https://article.auone.jp/8b6d2531-b7d0-467a-87b8-50549ef4c7b5",
+   "words": [],
+   "work": "滑雪"
+  },
+  {
+   "batch": 5,
+   "because": "滑雪",
+   "date": "2026-12-11",
+   "hits": [],
+   "image": "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp",
+   "kind": "board",
+   "score": 4,
+   "source": "Funliday",
+   "taste": [],
+   "title": "【2026~27】北海道スキー場おすすめ10選！ニセコ・ルスツ・札幌から近いゲレンデも",
+   "url": "https://www.funliday.com/posts/hokkaido-ski-resorts/",
    "words": [],
    "work": "滑雪"
   },
@@ -1759,11 +1759,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1771,11 +1771,11 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [

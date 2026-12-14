@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "3b45548002dc",
+ "edit_sig": "049e896ff933",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -120,17 +120,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "日本海側の降雪が平年より少なく、白馬八方・竜王が滑走を一時停止、HAKUBA NORTH・久万は開幕を延期した。",
      "date": "2026-12-14",
-     "n": 1,
-     "source": "蕃新聞",
-     "title": "日本12月雪量不足白馬八方、龍王暫停滑雪，HAKUBA NORTH、久萬延後開幕氣象廳：日本海側降雪少於平年",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWEotOUZKc2RfaHVpWTBtbGhvQzdLN0F0ZFE1ZlhScldlOExrOHhld1VQZ1ZOMVRkeGFHU0hpUjA0YXRLbTZpV0NTeWdwUi0tMUE?oc=5"
+     "headline": "日本12月雪量不足白馬八方、龍王暫停滑雪，HAKUBA NORTH、久萬延後開幕氣象廳：日本海側降雪少於平年",
+     "highlight": "雪量不足",
+     "image": "https://ni.yam.com/20261215/jp-prt-150565-24-1-261118025121973-4f5bc3f961725cf9.webp",
+     "image_via": "AI 挑选",
+     "url": "https://n.yam.com/Article/20261215533116",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
