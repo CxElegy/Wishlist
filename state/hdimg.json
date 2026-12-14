@@ -955,6 +955,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.st-note.com/production/uploads/images/349783837/rectangle_large_type_2_ac7ffe87bcadd2f5ec42884df9b2ebf3.png?fit=bounds&quality=85&width=1280": {
+  "w": 1280,
+  "h": 670,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.topics.apps-jp.nintendo.com/image/2021/02/09113723494126/1200/21085_01.jpg": {
   "w": 1200,
   "h": 675,
@@ -2963,6 +2969,52 @@
    0.926,
    0.788
   ],
+  "p": null
+ },
+ "https://img1.mydrivers.com/img/20261214/314b0c2e-f5c3-4e45-a487-2b221a54b757.jpg": {
+  "w": 600,
+  "h": 375,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.536,
+  "local": "pics/bfd4c5b7b6dc0c8c.webp",
+  "out": [
+   1280,
+   800
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    4,
+    7,
+    8,
+    15,
+    7,
+    11,
+    14,
+    22,
+    12,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    11,
+    19,
+    25,
+    18,
+    10,
+    5,
+    3,
+    2,
+    3,
+    3
+   ]
+  ],
+  "c": "#1e1d23",
+  "k": null,
   "p": null
  },
  "https://imgix.bustle.com/uploads/image/2026/12/8/ea34691d/avengers-doomsday-2.jpg?w=374&h=249&fit=crop&crop=faces&dpr=2": {
@@ -7245,12 +7297,6 @@
    0.312,
    0.633
   ]
- },
- "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
