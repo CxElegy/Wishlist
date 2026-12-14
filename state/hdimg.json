@@ -4157,13 +4157,6 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/1149488/12021924_615.jpg": {
-  "w": 615,
-  "h": 287,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.386
- },
  "https://news.walkerplus.com/article/1168007/12392132_615.jpg": {
   "w": 615,
   "h": 820,
@@ -6159,6 +6152,12 @@
   "w": 1242,
   "h": 735,
   "target": 1280,
+  "v": 3
+ },
+ "https://q1.itc.cn/images01/20261209/cb8c12dcb7d94834930e1a21d47df876.png": {
+  "w": 1120,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://q4.itc.cn/images01/20261201/2c2ab29416d94567b8e096a1e157455d.png": {
