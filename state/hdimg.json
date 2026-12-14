@@ -5919,11 +5919,12 @@
   "target": 720,
   "v": 3
  },
- "https://static.invenglobal.com/upload/image/2026/12/14/i1797262975088931.jpeg": {
-  "w": 1672,
-  "h": 941,
+ "https://static.invenglobal.com/upload/thumb/2026/12/14/c/n1797262975088931.jpg": {
+  "w": 800,
+  "h": 457,
   "target": 1280,
-  "v": 3
+  "v": 3,
+  "blur": 0.375
  },
  "https://static.sanyonews.jp/image/article/size1/1/0/1/6/10163e8bc4b56c33bcc85493c8e2556d_1.jpg": {
   "w": 640,
@@ -6663,6 +6664,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.532,
+  "local": "pics/5b38dde7561e1b28.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    15,
+    18,
+    13,
+    10,
+    5,
+    5,
+    6,
+    7,
+    8,
+    5,
+    3
+   ],
+   [
+    10,
+    9,
+    8,
+    5,
+    10,
+    18,
+    13,
+    3,
+    2,
+    5,
+    9,
+    8
+   ]
+  ],
+  "c": "#766566",
+  "k": [
+   0.086,
+   0.357,
+   0.382,
+   0.544
+  ],
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.NdKTI0F7hWjW2qwYk1fhqQ&pid=News&w=700": {
   "w": 700,
   "h": 557,
@@ -7238,12 +7290,6 @@
  "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596": {
   "w": 1600,
   "h": 1065,
-  "target": 1280,
-  "v": 3
- },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/11/Galaxy-S27-Ultra-5.jpg": {
-  "w": 1280,
-  "h": 720,
   "target": 1280,
   "v": 3
  },
