@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-14T06:33:53+00:00",
+ "checked": "2026-12-14T07:30:59+00:00",
  "fired": {
   "at": "2026-12-14T06:33:53+00:00",
   "results": {
@@ -137,66 +137,52 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "gelato pique",
-    "lib:台風・天気",
-    "lib:美術館の企画展",
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
     "あつ森",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-14T04:50:15+00:00",
+   "last_batch": "2026-12-14T06:41:24+00:00",
    "last_error": {},
    "need": true,
-   "prog": 245,
+   "prog": 320,
    "prog_day": "2026-12-14",
    "ripe": [
-    "GTA 6",
-    "MMORPG 新作",
-    "dota2",
-    "gelato pique",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影"
+    "A2O LITE",
+    "Vaundy",
+    "チェーンソーマン",
+    "猫用品"
    ],
-   "sig": "9301e9bf8aa2",
+   "sig": "a3b38dab2062",
    "token_cap": 1000000,
-   "tokens_today": 466609,
-   "why": "整理待ちの記事 92 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 525454,
+   "why": "整理待ちの記事 11 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森"
-   ],
-   "need": true,
-   "sig": "b0b5f213929c",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -513,12 +499,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 26,
-   "cr": 6657654,
-   "cw": 434272,
-   "in": 188,
-   "out": 32149,
-   "runs": 9
+   "batches": 27,
+   "cr": 7640803,
+   "cw": 488112,
+   "in": 215,
+   "out": 37127,
+   "runs": 10
   }
  }
 }
