@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "8ca14f8b5ec6",
+ "edit_sig": "7cbb9020c748",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -342,17 +342,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-14",
-     "n": 1,
-     "source": "ｄメニューニュース",
-     "title": "gelato piqueとスヌーピーがコラボ♡こどもの頃のスヌーピーたちを描いた冬の限定コレクション（cocotte）",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kTm1YYXZkQ2NScWU0Q2h3Mk5yTXU4MUczTGNBV3NDdGRlbm1CWHpQX05CdkEtVmJ0empXdjQ4T0JVRE1PY3N1V2lEc3VlaENVR0xreDZ0R0RDdnhLUVhPS29jYTNkcllmYnZ3dHkteFptbnFKTUlj?oc=5"
+     "headline": "gelato piqueとスヌーピーがコラボ♡こどもの頃のスヌーピーたちを描いた冬の限定コレクション",
+     "highlight": "スヌーピーがコラボ",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661237.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661237",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
