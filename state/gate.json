@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-14T08:18:05+00:00",
+ "checked": "2026-12-14T09:18:05+00:00",
  "fired": {
   "at": "2026-12-14T07:35:07+00:00",
   "results": {
@@ -137,13 +137,14 @@
    },
    "items": [
     "ILLIT",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:Nintendo Switch 2",
     "lib:YOASOBI",
-    "lib:ミャクミャク",
-    "lib:京都",
+    "lib:【推しの子】",
+    "lib:ユニクロ",
     "lib:原神",
-    "lib:星野源",
-    "lib:東京ディズニーリゾート",
-    "lib:羽生善治",
     "あつ森",
     "哈利波特剧集"
    ],
@@ -153,10 +154,10 @@
    "prog": 327,
    "prog_day": "2026-12-14",
    "ripe": [],
-   "sig": "df73413bcb30",
+   "sig": "0d6152c2322f",
    "token_cap": 1000000,
    "tokens_today": 572627,
-   "why": "整理待ちの記事 87 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
