@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-14T13:35:22+00:00",
+ "changed": true,
+ "checked": "2026-12-14T13:55:48+00:00",
  "fired": {
   "at": "2026-12-14T13:35:22+00:00",
   "results": {
@@ -136,36 +136,20 @@
     "sig": "6c89382d02f6"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
     "ILLIT",
-    "Vaundy",
-    "lib:ミャクミャク",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:宮崎駿",
-    "lib:将棋",
-    "lib:温泉",
-    "lib:生成AI",
-    "lib:羽生善治",
-    "哈利波特剧集",
-    "滑雪"
+    "lib:星野源",
+    "哈利波特剧集"
    ],
-   "last_batch": "2026-12-14T12:52:03+00:00",
+   "last_batch": "2026-12-14T13:43:16+00:00",
    "last_error": {},
    "need": true,
-   "prog": 487,
+   "prog": 501,
    "prog_day": "2026-12-14",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "Vaundy",
-    "滑雪"
-   ],
-   "sig": "6c89382d02f6",
+   "ripe": [],
+   "sig": "a1a606e9c4db",
    "token_cap": 1000000,
-   "tokens_today": 737223,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 788340,
+   "why": "整理待ちの記事 15 件（3 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -505,12 +489,12 @@
    "runs": 12
   },
   "2026-12-14": {
-   "batches": 33,
-   "cr": 11435026,
-   "cw": 685353,
-   "in": 322,
-   "out": 51548,
-   "runs": 14
+   "batches": 34,
+   "cr": 11868652,
+   "cw": 734181,
+   "in": 336,
+   "out": 53823,
+   "runs": 15
   }
  }
 }
