@@ -1,29 +1,24 @@
 {
  "date": "2026-12-14",
- "edit_sig": "81bf0154d0d9",
+ "edit_sig": "5fa85a1408de",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "AGF 2026 の出展ブースを GameWith がレポート。世界観を再現した展示が並んだ。",
      "date": "2026-12-13",
-     "n": 1,
-     "source": "GameWith",
-     "title": "『アストラエ・オラティオ』最新情報。珈琲店に映画館、名刺入れまで設定どおり！世界観が形になったブースレポート【AGF 2026】",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lbUlwSk5hV2Zaeko4bnpzUV9iNnBBZHFSUzJCeVJyaW8xcXB1eEd2RmRpVFlTRmZqRmpJeEQ3RGppdWp6aHhRbldOVExtMFJLTW90OXlOQllXNVk?oc=5"
-    },
-    {
-     "date": "2026-12-08",
-     "n": 2,
-     "source": "더퍼블릭",
-     "title": "[현장르포] ‘아스오라’ 4시간 대기·‘체인소 맨’ 성우까지…3N 집결한 AGF 2026, 12만명 몰렸다",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TTW1nQ3dORzdyOEo4Z2szN1VuNTl0R3pTU19hOWphYzBJbFo3T2g0cm1RY0JhalByN0hvdkc5NjBxNkxIR21KY2lXWFk5RXh1QlhoUUdXa0dMNklBTHdQNFlZbDhJZk9ibV9V0gFvQVVfeXFMUGJKWHlCWXQwczNqU1ROT1pXSzZEZkVrRXpzVzg3TElLNERPMzZfVTV2REhJT01MOG03dThIZ1VLRmlrdkp0X3VpUzQ1Mi1QRFZLb3FOeFZkYl9nNTZ1Uk12X3lmN3h3UlBZWkFvVUlF?oc=5"
+     "headline": "『アストラエ・オラティオ』最新情報。珈琲店に映画館、名刺入れまで設定どおり！世界観が形になったブースレポート【AGF 2026】",
+     "highlight": "ブースレポート",
+     "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/16721/rectangle/67166.png?t=1797192006",
+     "image_via": "og:image",
+     "url": "https://gamewith.jp/gamedb/16721/articles/67166",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -572,27 +567,8 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 2,
-     "source": "스포츠동아 on MSN",
-     "title": "언어 장벽 넘은 '노래방 교류'…한국선 바운디, 일본선 로제 1위",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%96%B8%EC%96%B4-%EC%9E%A5%EB%B2%BD-%EB%84%98%EC%9D%80-%EB%85%B8%EB%9E%98%EB%B0%A9-%EA%B5%90%EB%A5%98-%ED%95%9C%EA%B5%AD%EC%84%A0-%EB%B0%94%EC%9A%B4%EB%94%94-%EC%9D%BC%EB%B3%B8%EC%84%A0-%EB%A1%9C%EC%A0%9C-1%EC%9C%84/ar-AA2juFvT"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-13",
-     "headline": "「しわあわせ」が大ヒット中のVaundy、TikTokにて過去ライブ3週連続配信決定！",
-     "highlight": "",
-     "image": "https://e.usen.com/image/eb97290f31893b7f9dfad931606513d5e05e3390.jpg",
-     "image_via": "og:image",
-     "url": "https://e.usen.com/news/news-event/vaundytiktok3.html",
-     "weight": "hero"
-    },
     {
      "blurb": "Vaundyのフェス照明を手がけた中川清志氏が、日本初の国際デザイン賞を受賞してコメント。",
      "date": "2026-12-14",
@@ -602,6 +578,16 @@
      "image_via": "og:image",
      "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/kiji/20261214s00041000076000c.html",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "「しわあわせ」が大ヒット中のVaundy、TikTokにて過去ライブ3週連続配信決定！",
+     "highlight": "過去ライブ3週連続配信",
+     "image": "https://e.usen.com/image/eb97290f31893b7f9dfad931606513d5e05e3390.jpg",
+     "image_via": "og:image",
+     "url": "https://e.usen.com/news/news-event/vaundytiktok3.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "演唱会",
@@ -757,15 +743,6 @@
    "cover": "https://1500066419.vod-qcloud.com/lite-og.jpg",
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 3,
-     "source": "뉴스엔",
-     "title": "‘가요대제전’ 테마는 샤라웃, 에이티즈→A2O LITE 총출동",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94LXNFVTEyc2tfQjJoSUlwODZpdzVaY1Q3NGlHdHRaUFF0UEF2MGgxN0p4X1FqS0pjS2dYQ0lZQ3hzeEVuQks0LWprblRZU0RFR09MTTBGcGtSMExoRmh3dWhhV2hOVzAx?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -854,15 +831,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 10,
-     "source": "tenki.jp",
-     "title": "スキー場直結＆近隣の名湯7選｜滑ったあとは温泉へ！日帰り入浴もOK(季節・暮らしの話題 2026年12月14日)",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pb0owUGcxN1lfdTZweUxBZFh4WXlQUkxCZTZUUzZQLW1zekxpd2U1elJ0aWNsc0xKSS0zQ3FmVE9QenB6Q0p5d2JkVzU4MG83NTU1cm5iZ1lzNmlCRlZ1eTlUaERtZ3B0RG1yTE41QzQyLUl0SXc?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -938,6 +906,16 @@
      "image": "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504990434929918799_w1280.webp",
      "image_via": "og:image",
      "url": "https://article.auone.jp/7e180120-ca3a-407d-ae3a-c11638ce4079",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-14",
+     "headline": "スキー場直結＆近隣の名湯7選｜滑ったあとは温泉へ！日帰り入浴もOK",
+     "highlight": "",
+     "image": "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32860/1/large.jpg",
+     "image_via": "og:image",
+     "url": "https://tenki.jp/season/ski/column/tenkijp_pr/2026/12/14/32860.html",
      "weight": "normal"
     }
    ],

@@ -812,6 +812,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp": {
+  "w": 800,
+  "h": 500,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg": {
   "w": 1477,
   "h": 1108,
@@ -2819,8 +2825,53 @@
  "https://img.gamewith.jp/article/thumbnail/gamearticle/16721/rectangle/67166.png?t=1797192006": {
   "w": 600,
   "h": 315,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.452,
+  "local": "pics/199aa34c020b045e.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    12,
+    13,
+    12,
+    14,
+    12,
+    7,
+    3,
+    5,
+    5,
+    7,
+    5
+   ],
+   [
+    9,
+    16,
+    8,
+    7,
+    7,
+    12,
+    11,
+    7,
+    7,
+    7,
+    7,
+    3
+   ]
+  ],
+  "c": "#4c4a59",
+  "k": [
+   0.071,
+   0.0,
+   0.578,
+   0.635
+  ],
+  "p": null
  },
  "https://img.gamewith.jp/article/thumbnail/gamearticle/7776/rectangle/67056.png?t=1796887619": {
   "w": 600,

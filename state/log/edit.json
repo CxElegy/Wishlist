@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-12T18:49:32+00:00",
-"text": "2026-12-13 第 3 バッチを出刊：ILLIT（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 7,610・キャッシュ読み 44.8万・出力 3,137",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.33,
-"mem_total": 16868585472,
-"mem_free": 15510532096,
-"disk_used": 10457186304,
-"disk_free": 63353335808,
-"disk_total": 73810522112,
-"peak": 992129024
-},
-"batch": 3,
-"boards": [
-"ILLIT"
-],
-"stories": 2,
-"left": 0,
-"edited": 13,
-"run": 1797100475.3312907,
-"tok": {
-"in": 9,
-"cw": 7601,
-"cr": 448153,
-"out": 3137,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 458900,
-"secs": 898,
-"run_tok": {
-"in": 36,
-"cw": 65774,
-"cr": 1460738,
-"out": 9629,
-"calls": 19,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-12T19:41:02+00:00",
 "text": "2026-12-13 第 1 バッチを出刊：The Mandalorian、チェーンソーマン（2 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 4.1万・キャッシュ読み 35.5万・出力 1,466",
 "level": "ok",
@@ -2170,6 +2129,47 @@
 "cr": 981688,
 "out": 3329,
 "calls": 14,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-14T13:43:16+00:00",
+"text": "2026-12-14 第 1 バッチを出刊：Astrae Oratio（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 4.9万・キャッシュ読み 43.4万・出力 2,275",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.67,
+"mem_total": 16868581376,
+"mem_free": 15923175424,
+"disk_used": 10443395072,
+"disk_free": 63367127040,
+"disk_total": 73810522112,
+"peak": 663064576
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 1,
+"left": 0,
+"edited": 19,
+"run": 1797255363.5613165,
+"tok": {
+"in": 14,
+"cw": 48828,
+"cr": 433626,
+"out": 2275,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 484743,
+"secs": 433,
+"run_tok": {
+"in": 14,
+"cw": 48828,
+"cr": 433626,
+"out": 2275,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 }
 }
