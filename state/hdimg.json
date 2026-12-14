@@ -1035,6 +1035,52 @@
   "v": 3,
   "blur": 0.349
  },
+ "https://cdn.digitaltoday.co.kr/news/photo/202612/722360_669483_2747.jpg": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.502,
+  "local": "pics/50e58877289fe620.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    9,
+    8,
+    12,
+    7,
+    8,
+    8,
+    14,
+    7,
+    7,
+    10,
+    9
+   ],
+   [
+    0,
+    5,
+    19,
+    17,
+    11,
+    7,
+    7,
+    7,
+    8,
+    10,
+    8,
+    0
+   ]
+  ],
+  "c": "#cfd6d1",
+  "k": null,
+  "p": null
+ },
  "https://cdn.duckhub.co.kr/news/photo/202612/2881_13093_4122.jpg": {
   "w": 600,
   "h": 800,
@@ -1825,12 +1871,6 @@
   "target": 1280,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=grand-theft-auto-6-%E5%9C%B0%E5%9C%96%E5%A4%A7%E5%B0%8Fleonida-%E5%B0%8D%E6%AF%94-gta-5-%E8%88%87-rdr2&lang=zh-Hant&u=tpvpkd&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://games.gg/api/og/content/?kind=news&key=%E5%B4%A9%E5%A3%8A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%AB48%E3%81%A7%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%8C12%E6%9C%8823%E6%97%A5%E9%96%8B%E5%B9%95&lang=ja&u=tpzjhn&v=3": {
   "w": 1200,
   "h": 630,
@@ -2334,6 +2374,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
+  "w": 1500,
+  "h": 844,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iDTiR.img": {
   "w": 1200,
   "h": 1200,
@@ -2564,56 +2610,11 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jst0n.img": {
-  "w": 640,
-  "h": 357,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.48,
-  "local": "pics/315f65b539160da1.webp",
-  "out": [
-   1280,
-   714
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    2,
-    4,
-    8,
-    19,
-    18,
-    12,
-    10,
-    6,
-    7,
-    8,
-    3
-   ],
-   [
-    3,
-    5,
-    5,
-    7,
-    8,
-    9,
-    13,
-    13,
-    14,
-    11,
-    8,
-    5
-   ]
-  ],
-  "c": "#4b3422",
-  "k": null,
-  "p": [
-   0.42,
-   0.034,
-   0.838,
-   1.0
-  ]
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jsOJL.img": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jr5VZ.img": {
   "w": 1600,
@@ -5690,6 +5691,61 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010001-thrjapan-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 676,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/0d0dabbdb3f234eb.webp",
+  "out": [
+   1200,
+   676
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    5,
+    5,
+    4,
+    6,
+    12,
+    19,
+    19,
+    18,
+    5,
+    5,
+    0
+   ],
+   [
+    1,
+    2,
+    13,
+    14,
+    17,
+    11,
+    11,
+    10,
+    4,
+    5,
+    6,
+    6
+   ]
+  ],
+  "c": "#bba49a",
+  "k": [
+   0.0,
+   0.132,
+   0.932,
+   1.0
+  ],
+  "p": [
+   0.342,
+   0.0,
+   0.847,
+   1.0
+  ]
+ },
  "https://nexuspointnews.com/wp-content/uploads/2026/12/Avengers-Doomsday-Extended-Footage-Description-scaled.jpg": {
   "w": 1600,
   "h": 840,
@@ -5819,6 +5875,57 @@
   "target": 720,
   "v": 3
  },
+ "https://plib.aastocks.com/aafnnews/image/medialib/20261021171011661_m.jpg": {
+  "w": 565,
+  "h": 318,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.643,
+  "local": "pics/675c29aba883fe21.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    16,
+    13,
+    4,
+    7,
+    7,
+    7,
+    6,
+    8,
+    11,
+    8,
+    3
+   ],
+   [
+    6,
+    6,
+    6,
+    10,
+    16,
+    13,
+    6,
+    8,
+    7,
+    7,
+    7,
+    6
+   ]
+  ],
+  "c": "#9d9696",
+  "k": [
+   0.663,
+   0.349,
+   0.863,
+   0.448
+  ],
+  "p": null
+ },
  "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg": {
   "w": 1200,
   "h": 1600,
@@ -5945,6 +6052,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://research.image.itmedia.co.jp/wp-content/uploads/2025/12/1766395979_218e0679f5fe33bcf811897cc212d50e.jpg": {
   "w": 2448,
   "h": 2032,
@@ -6017,6 +6130,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/b9eebeb02f6ade3735dedc120487ff16e8f50b228dc6ad92a6d33cf8c181a673/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fzh-tw%2Fbabyou_nownews_com_883%2F67e0804633c734619ee7876d520b65ae.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/ca99274b4f08937ed2ba3e9fdd8261b91f1686bbf191c2a35e2a015fbf96f19f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_insight_694%2Fdbddec0f78d2a1ab4bc25a6950c04ffb.png_up.jpg": {
   "w": 1200,
   "h": 628,
@@ -6053,6 +6172,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Ultra-56.jpg": {
+  "w": 1900,
+  "h": 1425,
+  "target": 720,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Privacy-Display-35.jpg": {
   "w": 1900,
   "h": 1425,
@@ -6074,6 +6199,12 @@
  "https://selectabisso.com/wp-content/uploads/2026/12/B501FEE9-78C6-4FE1-92CF-E09B0E818D89-450x600.jpg": {
   "w": 450,
   "h": 600,
+  "target": 720,
+  "v": 3
+ },
+ "https://shattered.io/wp-content/uploads/2026/12/gta-6-liberty-city-dlc-unconfirmed-192gb-leak-freedom-city-dec-13-img13.webp": {
+  "w": 1880,
+  "h": 1058,
   "target": 720,
   "v": 3
  },
@@ -6308,12 +6439,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/07/01688840_poster_w780.jpg": {
   "w": 780,
   "h": 1170,
@@ -6324,6 +6449,12 @@
   "w": 1600,
   "h": 900,
   "target": 1280,
+  "v": 3
+ },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/dr-doom-posing-on-the-hdr-poster-for-avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-in-avengers_-doomsday.jpg?w=1600&h=900&fit=crop": {
@@ -6804,6 +6935,12 @@
    0.534
   ]
  },
+ "https://www.bing.com/th?id=ONUT.23mpZ22aHNg3U7HHYx5d5A&pid=News&w=640": {
+  "w": 640,
+  "h": 328,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6M13DguomP1joj7BIpQPQg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7041,12 +7178,6 @@
    0.755,
    0.527
   ]
- },
- "https://www.bing.com/th?id=ONUT.MEMFJklKiprqeXJMowWwdg&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Q889zoRwkKsm2vFZECNZMA&pid=News&w=700": {
   "w": 700,
@@ -7316,12 +7447,6 @@
    0.633
   ]
  },
- "https://www.bing.com/th?id=ONUT.jRvDs0Oyv-UMN5YFALJsNw&pid=News&w=700": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
   "h": 467,
@@ -7494,12 +7619,6 @@
   "v": 3,
   "blur": 0.4
  },
- "https://www.bing.com/th?id=ONUT.xzPNewwo6NVxCHjt6YDVgw&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.yMR7yYjJR17rWjfBVw997A&pid=News&w=640": {
   "w": 640,
   "h": 360,
@@ -7563,12 +7682,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.377
- },
- "https://www.bing.com/th?id=ONUT.zKB9QvwaxdE1w7yY_VFq9w&pid=News&w=700": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ORMS.311ae880e4f52fbec18839c526d0d96a&pid=News&w=400": {
   "w": 700,
@@ -8367,57 +8480,6 @@
    0.294,
    0.893,
    1.0
-  ]
- },
- "https://wx3.sinaimg.cn/orj480/6b0e1e9dly1ih9zwho3jxj20u01hc0vk.jpg": {
-  "w": 1080,
-  "h": 1920,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/5f680b7111cf504a.webp",
-  "out": [
-   720,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    1,
-    3,
-    6,
-    16,
-    17,
-    16,
-    16,
-    8,
-    5,
-    5,
-    4,
-    2
-   ],
-   [
-    0,
-    17,
-    9,
-    1,
-    21,
-    21,
-    9,
-    2,
-    4,
-    5,
-    5,
-    5
-   ]
-  ],
-  "c": "#26201f",
-  "k": null,
-  "p": [
-   0.114,
-   0.266,
-   0.78,
-   0.744
   ]
  },
  "https://wx3.sinaimg.cn/wap360/ee8efdbely1ihf13vk017j20ew0ewgml.jpg": {
