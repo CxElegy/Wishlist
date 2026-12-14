@@ -271,8 +271,8 @@
   "周杰伦": 30,
   "三星手机": 23,
   "哈利波特剧集": 15,
-  "MMORPG 新作": 1,
-  "绝区零": 3,
+  "MMORPG 新作": 4,
+  "绝区零": 7,
   "dota2": 5,
   "チェーンソーマン": 2,
   "ぐでたま": 2,
@@ -346,6 +346,24 @@
     1
    ],
    "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_8de394b9e479dcf901c4e34e9ef577104f37f3a2.1920x1080.jpg"
+  },
+  {
+   "headline": "소녀 파일럿 부대 꾸려 함대전… 'HANGAR6' 2026년 12월 출시",
+   "highlight": "2026년 12월 출시",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "'천마: 복수자들' 출시 전부터 다이아 2,000억 개 지급",
+   "highlight": "2,000억 개",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "绝区零": [
@@ -356,7 +374,19 @@
    "weight": "hero",
    "refs": [
     3,
-    2
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "headline": "Apple、「鳴潮」「ゼンゼロ」などiPhone Duoのデモを一斉に展示“ゲーム領域のApple”をアピールする「Apple Gaming Showcase」開催",
+   "highlight": "Apple Gaming Showcase",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
