@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-15T14:41:10+00:00",
+ "checked": "2026-12-15T15:26:20+00:00",
  "fired": {
   "at": "2026-12-15T14:41:10+00:00",
   "results": {
@@ -139,75 +139,53 @@
     "sig": "aafc688eb111"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:世界最強の魔女、始めました",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "lib:宮崎駿"
    ],
-   "last_batch": "2026-12-15T14:00:31+00:00",
+   "last_batch": "2026-12-15T15:07:49+00:00",
    "last_error": {},
    "need": true,
-   "prog": 637,
+   "prog": 646,
    "prog_day": "2026-12-15",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "Astrae Oratio"
    ],
-   "sig": "aafc688eb111",
+   "sig": "3a7850d10219",
    "token_cap": 1000000,
-   "tokens_today": 936839,
-   "why": "整理待ちの記事 164 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 1000170,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "绝区零",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "9ee47713cbd5",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集"
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -532,12 +510,12 @@
    "runs": 16
   },
   "2026-12-15": {
-   "batches": 50,
-   "cr": 16642621,
-   "cw": 868342,
-   "in": 453,
-   "out": 68044,
-   "runs": 17
+   "batches": 53,
+   "cr": 18312431,
+   "cw": 925248,
+   "in": 497,
+   "out": 74425,
+   "runs": 18
   }
  }
 }
