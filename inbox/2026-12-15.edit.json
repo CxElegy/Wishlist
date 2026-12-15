@@ -1,716 +1,728 @@
 {
-  "漫威电影": [
-    {
-      "headline": "Avengers: Doomsday Set For $875+ Million Global Debut — With Dune: Part Three A Very Distant Second",
-      "highlight": "$875+ Million Global Debut",
-      "blurb": "Avengers: Doomsday is tracking for a global opening above $875 million, and AMC reports record presales of over $100 million together with Dune: Part Three.",
-      "weight": "lead",
-      "refs": [
-        10,
-        17,
-        34,
-        35,
-        43,
-        58,
-        61,
-        56,
-        49,
-        101,
-        146
-      ]
-    },
-    {
-      "headline": "Avengers: Secret Wars isn't changing after Doomsday reviews, directors confirm",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6,
-        1,
-        3,
-        4,
-        7,
-        32,
-        46,
-        60,
-        72,
-        87,
-        90,
-        97,
-        103,
-        102,
-        114
-      ]
-    },
-    {
-      "headline": "Marvel Studios Officially Rules Out Major Spider-Man Debut for 'Avengers: Secret Wars'",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        12,
-        29,
-        42,
-        45,
-        51,
-        48,
-        52,
-        85
-      ]
-    },
-    {
-      "headline": "Kai Cenat Told 20 ‘Avengers: Doomsday’ Stars to STFU on Stream—Not Everyone Laughed",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        31,
-        24,
-        41,
-        89,
-        110,
-        154,
-        152
-      ]
-    },
-    {
-      "headline": "《復仇者聯盟5》將上映 末日博士亞洲獨家現身香港迪士尼",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        18
-      ]
-    }
-  ],
-  "GTA 6": [
-    {
-      "headline": "Xbox lifts bans triggered by profane GTA VI achievement",
-      "highlight": "",
-      "blurb": "The Verge reports Xbox lifted the account bans that AI moderation triggered over a profane GTA VI achievement name.",
-      "weight": "lead",
-      "refs": [
-        9,
-        2,
-        8,
-        10,
-        11,
-        32,
-        29,
-        30,
-        43,
-        61
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-    },
-    {
-      "headline": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        13,
-        5,
-        33,
-        44,
-        54
-      ]
-    },
-    {
-      "headline": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        18
-      ]
-    },
-    {
-      "headline": "GTA 6 Just Got Its First Discount on PS5, Making This the Perfect Time to See What All the Fuss Is About",
-      "highlight": "First Discount on PS5",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        25,
-        27,
-        26
-      ]
-    },
-    {
-      "headline": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        37
-      ]
-    }
-  ],
-  "三星手机": [
-    {
-      "headline": "Samsung Galaxy S27 Series Prices Leak: Expect a Bigger Bill for the Pro and Ultra",
-      "highlight": "",
-      "blurb": "Leaks point to a $999 starting price and One UI 9.5; another report says some versions may keep their current price.",
-      "weight": "lead",
-      "refs": [
-        5,
-        4
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700"
-    },
-    {
-      "headline": "Galaxy S27 Ultra’s privacy display could be 40% brighter — what that means",
-      "highlight": "40% brighter",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7,
-        1,
-        6,
-        11
-      ]
-    },
-    {
-      "headline": "据称 Samsung Galaxy S27 Pro 因搭载 2 亿像素三摄系统而增厚 53%",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Galaxy S27 Proの背面カメラデザインに新情報 FCC資料とリーカーの画像で食い違い",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        10,
-        8,
-        12,
-        13,
-        18,
-        19,
-        20,
-        25,
-        26,
-        27,
-        28,
-        30,
-        31,
-        37,
-        33,
-        34,
-        35,
-        38
-      ]
-    },
-    {
-      "headline": "Samsung Galaxy S27 Approaches: Testing Firmware Appears and Four Models Revealed",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "Samsung Galaxy S27 Release Date: A 5-year trend analysis",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        14,
-        16
-      ]
-    },
-    {
-      "headline": "Nearly 79% of Samsung fans dislike the Galaxy S27 Ultra's leaked camera redesign, poll suggests",
-      "highlight": "79%",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        15
-      ]
-    },
-    {
-      "headline": "6 things to know about the Galaxy S27 Pro and S27 Ultra’s new full-width camera island",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        17,
-        36
-      ]
-    },
-    {
-      "headline": "3 Galaxy S27 camera features One UI 9.5 could bring to older flagship Galaxy phones",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        21
-      ]
-    }
-  ],
-  "周杰伦": [
-    {
-      "headline": "周杰伦发布两首新曲预告向昆凌求婚画面",
-      "highlight": "两首新曲预告",
-      "blurb": "周杰伦发布两首新曲预告，画面中出现向昆凌求婚的片段。",
-      "weight": "lead",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "周杰伦个唱获山下智久惊喜现身 亲解两人结缘于交流红酒心得",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    },
-    {
-      "headline": "周杰伦新歌里的纽约地铁，藏着梁杰财没能回家的愿望",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        14
-      ]
-    },
-    {
-      "headline": "夫妻俩得知好友有周杰伦演唱会内部票，帮他人购票132张，花费46万多元，对方失联",
-      "highlight": "132张",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        23
-      ]
-    },
-    {
-      "headline": "CONVERSE 攜手 PHANTACI 再推出全新聯名系列鞋款，周董創意提取珍奶靈感融入鞋面色彩",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        22
-      ]
-    }
-  ],
-  "MMORPG 新作": [
-    {
-      "headline": "Free browser MMORPG You & Me: Level Up comes to the Epic Games Store on December 16th",
-      "highlight": "December 16th",
-      "blurb": "Free browser MMORPG You & Me: Level Up launches on the Epic Games Store on December 16.",
-      "weight": "lead",
-      "refs": [
-        2
-      ],
-      "image": "https://static.invenglobal.com/upload/thumb/2026/12/14/c/n1797262975088931.jpg"
-    },
-    {
-      "headline": "일랜시아M 가세! 韓MMORPG '부활, 그 이상'",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
-      "highlight": "early access March 4",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    }
-  ],
-  "_covered": {
-    "漫威电影": 154,
-    "GTA 6": 70,
-    "三星手机": 39,
-    "周杰伦": 26,
-    "MMORPG 新作": 5,
-    "哈利波特剧集": 11,
-    "绝区零": 12,
-    "gelato pique": 1,
-    "dota2": 12,
-    "ILLIT": 5,
-    "Vaundy": 2,
-    "滑雪": 5,
-    "猫用品": 1,
-    "チェーンソーマン": 6,
-    "ぐでたま": 2,
-    "あつ森": 1,
-    "FROM": 1,
-    "The Mandalorian": 1,
-    "A2O LITE": 3
+ "漫威电影": [
+  {
+   "headline": "‘Avengers: Doomsday’ First Reactions Are Mostly Positive … But Mixed",
+   "highlight": "Mostly Positive",
+   "blurb": "First reactions after the LA world premiere praise Robert Downey Jr.'s Doctor Doom and the big swings, while some critics call the film overstuffed.",
+   "weight": "lead",
+   "refs": [
+    169,
+    184,
+    183,
+    181,
+    157,
+    164,
+    182,
+    155,
+    165
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.z4oS93vzZrdxzKGuhUqfUw&pid=News&w=1200"
   },
-  "哈利波特剧集": [
-    {
-      "headline": "HBO Harry Potter Series Cast, Release Date & Episode Schedule (Dec. 2026): Where to Watch",
-      "highlight": "Release Date & Episode Schedule",
-      "blurb": "Guide to the HBO Harry Potter series cast, release date and episode schedule; The Sun also explains when it airs and how to watch in the UK.",
-      "weight": "lead",
-      "refs": [
-        1,
-        2
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700"
-    },
-    {
-      "headline": "J.K. Rowling Skips the Premiere of the New Harry Potter Series; Her Controversial Comments on Transgender Issues Weigh Heavily",
-      "highlight": "Skips the Premiere",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6,
-        4,
-        11,
-        9
-      ]
-    },
-    {
-      "headline": "Who is Arabella Stanton, the new Hermione in HBO’s Harry Potter series: 12-year-old hopes to meet Emma Watson",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "HBO's Harry Potter Series' Major Changes To Book Character Officially Unveiled",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7
-      ]
-    },
-    {
-      "headline": "Harry Potter’s Potential Dumbledore Recasting Addressed By HBO Star Pointing To Original Movie Actor’s Death",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        10
-      ]
-    }
-  ],
-  "绝区零": [
-    {
-      "headline": "『ゼンゼロ』Ver.3.4で「ロビン」が配布決定！サンブリンガーたちの私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど盛りだくさん",
-      "highlight": "Ver.3.4",
-      "blurb": "Ver.3.4 の内容が公開。「ロビン」の配布決定、私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど。",
-      "weight": "lead",
-      "refs": [
-        9
-      ]
-    },
-    {
-      "headline": "Zenless Zone Zero Love Note Event Offers Polychromes From December 16",
-      "highlight": "December 16",
-      "blurb": "Zenless Zone Zero's Unbelievable Heart event starts December 16 with 14 love notes, Polychromes and Boopons.",
-      "weight": "normal",
-      "refs": [
-        1
-      ],
-      "event": {
-        "date": "2026-12-16",
-        "label": "イベント開始"
-      },
-      "image": "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700"
-    },
-    {
-      "headline": "ゼンゼロ×GiGOコラボ第3弾が開催中｜限定景品とボンプ焼き、後半は12月31日開始",
-      "highlight": "後半は12月31日開始",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "エレン・アストラ登場、崩壊：スターレイルとゼンレスゾーンゼロコラボ",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        8
-      ]
-    }
-  ],
-  "gelato pique": [
-    {
-      "headline": "gelato piqueとスヌーピーがコラボ♡こどもの頃のスヌーピーたちを描いた冬の限定コレクション",
-      "highlight": "スヌーピーがコラボ",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "dota2": [
-    {
-      "headline": "新英雄贝格至友的背景故事和属性说明",
-      "highlight": "新英雄",
-      "blurb": "新英雄的背景故事和属性说明。",
-      "weight": "lead",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "卢本伟沉迷《Dota2》！充满激情 复盘到凌晨三点半",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "《刀塔2》XG与Spirit携手落入败者组，你们也是“至友”对吧？",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7,
-        12
-      ]
-    },
-    {
-      "headline": "XG 0-2 输给DK被淘汰，获得梦幻联赛S30的7-8名。",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    },
-    {
-      "headline": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    }
-  ],
-  "ILLIT": [
-    {
-      "headline": "ILLIT scores another 'Music Core' win despite wrapping up promotions, proving their lasting popularity",
-      "highlight": "Music Core",
-      "blurb": "ILLIT won again on Music Core even after wrapping up promotions.",
-      "weight": "lead",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "「ILLIT」ウォンヒ、かわいい顔で大先輩の前で暴言…謝罪なしの態度が物議に",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "TXT「CDTVライブ!ライブ!クリスマス年間ランキングFes․」に出演決定！BoA＆ILLIT ミンジュは「メリクリ」披露へ",
-      "highlight": "出演決定",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    }
-  ],
-  "Vaundy": [
-    {
-      "headline": "Vaundy「しわあわせ」、渋谷区で8日続けて1位",
-      "highlight": "渋谷区で8日続けて1位",
-      "blurb": "Swayアプリ内の渋谷区ランキング（日次）で、2021年の曲「しわあわせ」が8日連続の1位になった。",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700"
-    }
-  ],
-  "滑雪": [
-    {
-      "headline": "日本12月雪量不足白馬八方、龍王暫停滑雪，HAKUBA NORTH、久萬延後開幕氣象廳：日本海側降雪少於平年",
-      "highlight": "雪量不足",
-      "blurb": "日本海側の降雪が平年より少なく、白馬八方・竜王が滑走を一時停止、HAKUBA NORTH・久万は開幕を延期した。",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://ni.yam.com/20261215/jp-prt-150565-24-1-261118025121973-4f5bc3f961725cf9.webp"
-    },
-    {
-      "headline": "リブランド後初のホワイトシーズンへ！JAM福井勝山マウンテンリゾートが提案する、新しい雪山の楽しみ方",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "FWT JAPAN認定「ZONE FWT」が全国18スキー場に拡大！フリーライド競技への入り口を全国に整備",
-      "highlight": "全国18スキー場",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    },
-    {
-      "headline": "シークレットガーデン／中国(12/11) 男女 ハーフパイプ【スノーボード FIS ワールドカップ 2026/27】",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    }
-  ],
-  "猫用品": [
-    {
-      "headline": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
-      "highlight": "Crop Stalks into Cat Litter",
-      "blurb": "Chinese students are turning crop stalks into cat litter, a project covered by Sixth Tone.",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg"
-    }
-  ],
-  "チェーンソーマン": [
-    {
-      "headline": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer",
-      "highlight": "Jump Festa 2027",
-      "blurb": "Studio MAPPA dropped a hype trailer teasing reveals for Jump Festa 2027, covering Jujutsu Kaisen, Chainsaw Man and more.",
-      "weight": "lead",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "内田真礼の天使のような衣装に戸谷菊之介と楠木ともりも絶賛！劇場版『チェンソーマン レゼ篇』公開日＆新規ビジュアル解禁",
-      "highlight": "公開日＆新規ビジュアル解禁",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "日本 iFace ×《劇場版『鏈鋸人蕾潔篇』》聯名開賣！手機殼、AirPods 殼 4 款 14 種設計一次看！",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Chainsaw Man Officially Brings Back Reze, Denji and More With 5 New Designs for 2027",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    },
-    {
-      "headline": "SPY x FAMILY and Chainsaw Man Editor Shihei Lin Announces New Manga Platform 6B, Launching December 21",
-      "highlight": "December 21",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    }
-  ],
-  "ぐでたま": [
-    {
-      "headline": "「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
-      "highlight": "西武池袋本店に期間限定オープン",
-      "blurb": "サンリオキャラ「ぐでたま」のカフェが西武池袋本店に期間限定でオープン。",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://news.walkerplus.com/article/90965/509953_615.jpg"
-    },
-    {
-      "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    }
-  ],
-  "あつ森": [
-    {
-      "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトが最大26％OFF【Amazonセール】",
-      "highlight": "最大26％OFF",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "FROM": [
-    {
-      "headline": "‘From’ Final Season Wrap Video Ends the Shoot in Halifax",
-      "highlight": "Final Season",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700"
-    }
-  ],
-  "The Mandalorian": [
-    {
-      "headline": "The AT-ATs in The Mandalorian & Grogu follow the Star Wars Rebels design",
-      "highlight": "",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://foro3d.com/2026/diciembre/imagenes/los-at-at-de-the-mandalorian-grogu-siguen-el-diseno-de-star-wars-rebel.webp"
-    }
-  ],
-  "A2O LITE": [
-    {
-      "headline": "A2O LITE·A2O SOUL, 오늘은 KBS 출근...`사랑스럽고 멋져`",
-      "highlight": "",
-      "blurb": "A2O LITE·A2O SOUL이 KBS 출근길에 등장했다.",
-      "weight": "lead",
-      "refs": [
-        2,
-        1,
-        3
-      ]
-    }
-  ]
+  {
+   "headline": "Avengers: Doomsday Set For $875+ Million Global Debut — With Dune: Part Three A Very Distant Second",
+   "highlight": "$875+ Million Global Debut",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    17,
+    34,
+    35,
+    43,
+    58,
+    61,
+    56,
+    49,
+    101,
+    146
+   ]
+  },
+  {
+   "headline": "Avengers: Secret Wars isn't changing after Doomsday reviews, directors confirm",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    1,
+    3,
+    4,
+    7,
+    32,
+    46,
+    60,
+    72,
+    87,
+    90,
+    97,
+    103,
+    102,
+    114,
+    160,
+    170,
+    156
+   ]
+  },
+  {
+   "headline": "Marvel Studios Officially Rules Out Major Spider-Man Debut for 'Avengers: Secret Wars'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    29,
+    42,
+    45,
+    51,
+    48,
+    52,
+    85
+   ]
+  },
+  {
+   "headline": "Kai Cenat Told 20 ‘Avengers: Doomsday’ Stars to STFU on Stream—Not Everyone Laughed",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    31,
+    24,
+    41,
+    89,
+    110,
+    154,
+    152
+   ]
+  }
+ ],
+ "GTA 6": [
+  {
+   "headline": "Xbox lifts bans triggered by profane GTA VI achievement",
+   "highlight": "",
+   "blurb": "The Verge reports Xbox lifted the account bans that AI moderation triggered over a profane GTA VI achievement name.",
+   "weight": "lead",
+   "refs": [
+    9,
+    2,
+    8,
+    10,
+    11,
+    32,
+    29,
+    30,
+    43,
+    61
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+  },
+  {
+   "headline": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13,
+    5,
+    33,
+    44,
+    54
+   ]
+  },
+  {
+   "headline": "Florida man busted for burglary says he was trying to recreate GTA 6 crimes in real life to make money",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18
+   ]
+  },
+  {
+   "headline": "GTA 6 Just Got Its First Discount on PS5, Making This the Perfect Time to See What All the Fuss Is About",
+   "highlight": "First Discount on PS5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25,
+    27,
+    26
+   ]
+  },
+  {
+   "headline": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    37
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 Series Prices Leak: Expect a Bigger Bill for the Pro and Ultra",
+   "highlight": "",
+   "blurb": "Leaks point to a $999 starting price and One UI 9.5; another report says some versions may keep their current price.",
+   "weight": "lead",
+   "refs": [
+    5,
+    4
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700"
+  },
+  {
+   "headline": "Galaxy S27 Ultra’s privacy display could be 40% brighter — what that means",
+   "highlight": "40% brighter",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    1,
+    6,
+    11
+   ]
+  },
+  {
+   "headline": "据称 Samsung Galaxy S27 Pro 因搭载 2 亿像素三摄系统而增厚 53%",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Proの背面カメラデザインに新情報 FCC資料とリーカーの画像で食い違い",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    8,
+    12,
+    13,
+    18,
+    19,
+    20,
+    25,
+    26,
+    27,
+    28,
+    30,
+    31,
+    37,
+    33,
+    34,
+    35,
+    38
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Approaches: Testing Firmware Appears and Four Models Revealed",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Release Date: A 5-year trend analysis",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14,
+    16
+   ]
+  },
+  {
+   "headline": "Nearly 79% of Samsung fans dislike the Galaxy S27 Ultra's leaked camera redesign, poll suggests",
+   "highlight": "79%",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "6 things to know about the Galaxy S27 Pro and S27 Ultra’s new full-width camera island",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17,
+    36
+   ]
+  },
+  {
+   "headline": "3 Galaxy S27 camera features One UI 9.5 could bring to older flagship Galaxy phones",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "周杰伦发布两首新曲预告向昆凌求婚画面",
+   "highlight": "两首新曲预告",
+   "blurb": "周杰伦发布两首新曲预告，画面中出现向昆凌求婚的片段。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "周杰伦个唱获山下智久惊喜现身 亲解两人结缘于交流红酒心得",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "周杰伦新歌里的纽约地铁，藏着梁杰财没能回家的愿望",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
+   ]
+  },
+  {
+   "headline": "夫妻俩得知好友有周杰伦演唱会内部票，帮他人购票132张，花费46万多元，对方失联",
+   "highlight": "132张",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    23
+   ]
+  },
+  {
+   "headline": "CONVERSE 攜手 PHANTACI 再推出全新聯名系列鞋款，周董創意提取珍奶靈感融入鞋面色彩",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "Free browser MMORPG You & Me: Level Up comes to the Epic Games Store on December 16th",
+   "highlight": "December 16th",
+   "blurb": "Free browser MMORPG You & Me: Level Up launches on the Epic Games Store on December 16.",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://static.invenglobal.com/upload/thumb/2026/12/14/c/n1797262975088931.jpg"
+  },
+  {
+   "headline": "일랜시아M 가세! 韓MMORPG '부활, 그 이상'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
+   "highlight": "early access March 4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "_covered": {
+  "漫威电影": 190,
+  "GTA 6": 70,
+  "三星手机": 39,
+  "周杰伦": 26,
+  "MMORPG 新作": 5,
+  "哈利波特剧集": 11,
+  "绝区零": 12,
+  "gelato pique": 1,
+  "dota2": 12,
+  "ILLIT": 5,
+  "Vaundy": 2,
+  "滑雪": 5,
+  "猫用品": 1,
+  "チェーンソーマン": 6,
+  "ぐでたま": 2,
+  "あつ森": 1,
+  "FROM": 1,
+  "The Mandalorian": 1,
+  "A2O LITE": 3
+ },
+ "哈利波特剧集": [
+  {
+   "headline": "HBO Harry Potter Series Cast, Release Date & Episode Schedule (Dec. 2026): Where to Watch",
+   "highlight": "Release Date & Episode Schedule",
+   "blurb": "Guide to the HBO Harry Potter series cast, release date and episode schedule; The Sun also explains when it airs and how to watch in the UK.",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700"
+  },
+  {
+   "headline": "J.K. Rowling Skips the Premiere of the New Harry Potter Series; Her Controversial Comments on Transgender Issues Weigh Heavily",
+   "highlight": "Skips the Premiere",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    4,
+    11,
+    9
+   ]
+  },
+  {
+   "headline": "Who is Arabella Stanton, the new Hermione in HBO’s Harry Potter series: 12-year-old hopes to meet Emma Watson",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Series' Major Changes To Book Character Officially Unveiled",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "Harry Potter’s Potential Dumbledore Recasting Addressed By HBO Star Pointing To Original Movie Actor’s Death",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "『ゼンゼロ』Ver.3.4で「ロビン」が配布決定！サンブリンガーたちの私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど盛りだくさん",
+   "highlight": "Ver.3.4",
+   "blurb": "Ver.3.4 の内容が公開。「ロビン」の配布決定、私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど。",
+   "weight": "lead",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero Love Note Event Offers Polychromes From December 16",
+   "highlight": "December 16",
+   "blurb": "Zenless Zone Zero's Unbelievable Heart event starts December 16 with 14 love notes, Polychromes and Boopons.",
+   "weight": "normal",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-16",
+    "label": "イベント開始"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700"
+  },
+  {
+   "headline": "ゼンゼロ×GiGOコラボ第3弾が開催中｜限定景品とボンプ焼き、後半は12月31日開始",
+   "highlight": "後半は12月31日開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "エレン・アストラ登場、崩壊：スターレイルとゼンレスゾーンゼロコラボ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "gelato piqueとスヌーピーがコラボ♡こどもの頃のスヌーピーたちを描いた冬の限定コレクション",
+   "highlight": "スヌーピーがコラボ",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "新英雄贝格至友的背景故事和属性说明",
+   "highlight": "新英雄",
+   "blurb": "新英雄的背景故事和属性说明。",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "卢本伟沉迷《Dota2》！充满激情 复盘到凌晨三点半",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "《刀塔2》XG与Spirit携手落入败者组，你们也是“至友”对吧？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    12
+   ]
+  },
+  {
+   "headline": "XG 0-2 输给DK被淘汰，获得梦幻联赛S30的7-8名。",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT scores another 'Music Core' win despite wrapping up promotions, proving their lasting popularity",
+   "highlight": "Music Core",
+   "blurb": "ILLIT won again on Music Core even after wrapping up promotions.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "「ILLIT」ウォンヒ、かわいい顔で大先輩の前で暴言…謝罪なしの態度が物議に",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "TXT「CDTVライブ!ライブ!クリスマス年間ランキングFes․」に出演決定！BoA＆ILLIT ミンジュは「メリクリ」披露へ",
+   "highlight": "出演決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "Vaundy「しわあわせ」、渋谷区で8日続けて1位",
+   "highlight": "渋谷区で8日続けて1位",
+   "blurb": "Swayアプリ内の渋谷区ランキング（日次）で、2021年の曲「しわあわせ」が8日連続の1位になった。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700"
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "日本12月雪量不足白馬八方、龍王暫停滑雪，HAKUBA NORTH、久萬延後開幕氣象廳：日本海側降雪少於平年",
+   "highlight": "雪量不足",
+   "blurb": "日本海側の降雪が平年より少なく、白馬八方・竜王が滑走を一時停止、HAKUBA NORTH・久万は開幕を延期した。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://ni.yam.com/20261215/jp-prt-150565-24-1-261118025121973-4f5bc3f961725cf9.webp"
+  },
+  {
+   "headline": "リブランド後初のホワイトシーズンへ！JAM福井勝山マウンテンリゾートが提案する、新しい雪山の楽しみ方",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "FWT JAPAN認定「ZONE FWT」が全国18スキー場に拡大！フリーライド競技への入り口を全国に整備",
+   "highlight": "全国18スキー場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "シークレットガーデン／中国(12/11) 男女 ハーフパイプ【スノーボード FIS ワールドカップ 2026/27】",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
+   "highlight": "Crop Stalks into Cat Litter",
+   "blurb": "Chinese students are turning crop stalks into cat litter, a project covered by Sixth Tone.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg"
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "Jujutsu Kaisen & Chainsaw Man Studio Teases Jump Festa 2027 Reveals With Hype Trailer",
+   "highlight": "Jump Festa 2027",
+   "blurb": "Studio MAPPA dropped a hype trailer teasing reveals for Jump Festa 2027, covering Jujutsu Kaisen, Chainsaw Man and more.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "内田真礼の天使のような衣装に戸谷菊之介と楠木ともりも絶賛！劇場版『チェンソーマン レゼ篇』公開日＆新規ビジュアル解禁",
+   "highlight": "公開日＆新規ビジュアル解禁",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "日本 iFace ×《劇場版『鏈鋸人蕾潔篇』》聯名開賣！手機殼、AirPods 殼 4 款 14 種設計一次看！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Officially Brings Back Reze, Denji and More With 5 New Designs for 2027",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "SPY x FAMILY and Chainsaw Man Editor Shihei Lin Announces New Manga Platform 6B, Launching December 21",
+   "highlight": "December 21",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
+   "highlight": "西武池袋本店に期間限定オープン",
+   "blurb": "サンリオキャラ「ぐでたま」のカフェが西武池袋本店に期間限定でオープン。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/90965/509953_615.jpg"
+  },
+  {
+   "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトが最大26％OFF【Amazonセール】",
+   "highlight": "最大26％OFF",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "‘From’ Final Season Wrap Video Ends the Shoot in Halifax",
+   "highlight": "Final Season",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700"
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The AT-ATs in The Mandalorian & Grogu follow the Star Wars Rebels design",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://foro3d.com/2026/diciembre/imagenes/los-at-at-de-the-mandalorian-grogu-siguen-el-diseno-de-star-wars-rebel.webp"
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE·A2O SOUL, 오늘은 KBS 출근...`사랑스럽고 멋져`",
+   "highlight": "",
+   "blurb": "A2O LITE·A2O SOUL이 KBS 출근길에 등장했다.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1,
+    3
+   ]
+  }
+ ]
 }

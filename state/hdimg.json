@@ -825,6 +825,12 @@
   "target": 720,
   "v": 3
  },
+ "https://aktualita.co/storage/previews/aktualita-v1/52/527813510383ea2773cfe383d5af7f9e63e98dd247694bacfeb3a7b8ffcb6685.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://andro-news.com/wp-content/uploads/2026/11/galaxy-s25-ultra.png": {
   "w": 1672,
   "h": 941,
@@ -880,6 +886,12 @@
   "v": 3
  },
  "https://assets.juksy.com/files/articles/157944/6b1fc42c44846.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets.juksy.com/files/articles/157984/6b205c18ce6e4.png": {
   "w": 1200,
   "h": 628,
   "target": 720,
@@ -1658,12 +1670,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://cdn3.am730.com.hk/processed/2026-12/1069083/article/1069083/df/01M9SX30NJRVMB4ABE5CZ2DA81.jpg?updatedAt=1797239507": {
-  "w": 1279,
-  "h": 720,
-  "target": 720,
   "v": 3
  },
  "https://cdnimage.dailian.co.kr/news/202612/news_1796807001257_1725362_m_1.png": {
@@ -7774,12 +7780,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.nSXMcL4byA5OArk8XTy5dA&pid=News&w=700": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7918,6 +7918,57 @@
    0.781
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.z4oS93vzZrdxzKGuhUqfUw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.476,
+  "local": "pics/83a6fbd1749a6c81.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    1,
+    3,
+    18,
+    25,
+    11,
+    12,
+    11,
+    4,
+    5,
+    4
+   ],
+   [
+    3,
+    4,
+    9,
+    16,
+    14,
+    14,
+    15,
+    12,
+    5,
+    3,
+    3,
+    3
+   ]
+  ],
+  "c": "#524f49",
+  "k": null,
+  "p": [
+   0.346,
+   0.111,
+   0.578,
+   0.648
+  ]
  },
  "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg": {
   "w": 1280,
