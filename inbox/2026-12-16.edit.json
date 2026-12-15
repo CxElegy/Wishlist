@@ -60,7 +60,8 @@
  "_covered": {
   "漫威电影": 39,
   "GTA 6": 17,
-  "A2O LITE": 5
+  "A2O LITE": 5,
+  "三星手机": 4
  },
  "GTA 6": [
   {
@@ -119,6 +120,36 @@
    "refs": [
     5,
     4
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 Pro leaks: Expected camera, processor, design and more",
+   "highlight": "Galaxy S27 Pro",
+   "blurb": "A new leak shows the Galaxy S27 Pro's camera design, with a surprisingly thick camera bump.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768"
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra Tipped with 40% Brighter Privacy Display and Less Eye Strain",
+   "highlight": "40% Brighter",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "갤럭시S27 AI, 사진 한장이면 10초만에 동영상 만든다",
+   "highlight": "10초만에 동영상",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

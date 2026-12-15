@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "80598eb67a53",
+ "edit_sig": "edb05bc841c9",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -322,38 +322,39 @@
    "cover": null,
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "A new leak shows the Galaxy S27 Pro's camera design, with a surprisingly thick camera bump.",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "Times Now on MSN",
-     "title": "Samsung Galaxy S27 Pro leaks: Expected camera, processor, design and more",
-     "url": "https://www.msn.com/en-in/news/other/samsung-galaxy-s27-pro-leaks-expected-camera-processor-design-and-more/ar-AA2jC4Da"
+     "headline": "Samsung Galaxy S27 Pro leaks: Expected camera, processor, design and more",
+     "highlight": "Galaxy S27 Pro",
+     "image": "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/en-in/news/other/samsung-galaxy-s27-pro-leaks-expected-camera-processor-design-and-more/ar-AA2jC4Da",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-14",
-     "n": 2,
-     "source": "WhatMobile",
-     "title": "Samsung Galaxy S27 Ultra Tipped with 40% Brighter Privacy Display and Less Eye Strain",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUF9lYkl1dWNqR005MXdjWnRzYjJOcjVvSmROV2htbEhuRUMwamhpcHBIWDd5WWVOMTRZVXpWbEVMWGlRRnhxWWtidWdYckRINHdWSDBQTExEODByUU5QalVUTXRDQzdPSE1ZS05pcXJSX0JLMVY1Z2I4S25nQVpRRjZtb0pSV3FrVXhUWENoTWN3aTlOeGZmckxrSm94WmtHM1dNd2FwdHZ2Sm9ycDVidWFYb043ZzRhMmZmR0lZU3NtQdIBxwFBVV95cUxNZ1VRTTRPVXV1LWFvc0R3RVUwZ2tJd2pyX2NaX0RVejUzVTJ3dnJGamNzdlJLLTNYSnJST1UtVVZBTUFyQnlaZ1l1dWkxeUVMcnJlVkxXNFZWOUV2aElUU0NiVGJPYjctM1ptLVFyRXV4MkljXzJWWDVkSFpPSjhUS3FydjNVYXQ1SzQ5VnVNSG05aE1WaTBrVFBMOGFialdLODJrdFpNbXJEcThUNUJsZFYwenlNNWdtNWtlVVNPcHBaYzVjaUl3?oc=5"
+     "headline": "Samsung Galaxy S27 Ultra Tipped with 40% Brighter Privacy Display and Less Eye Strain",
+     "highlight": "40% Brighter",
+     "image": "https://www.whatmobile.com.pk/control/news/assets/14122026/48fce18a74661df663fcc035282f2957_meta.jpg",
+     "image_via": "og:image",
+     "url": "https://www.whatmobile.com.pk/samsung-galaxy-s27-ultra-tipped-with-40-brighter-privacy-display-and-less-eye-strain-news-7719",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-13",
-     "n": 3,
-     "source": "베타뉴스",
-     "title": "갤럭시S27 AI, 사진 한장이면 10초만에 동영상 만든다",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OVTR3SmU1Ty00aEtPbWIwUzg0TTlBbk1LWk9TcTNpUndPNnM1ZkhHcEdfbTBocEhmd0RwWkw2cUhpZFAxcVVCMVg3YWtLMnlxT0VJdnN5QW1rZUhMWW5fVWZ4MVA?oc=5"
-    },
-    {
-     "date": "2026-12-09",
-     "n": 4,
-     "source": "Vietnam.vn",
-     "title": "泄露的Galaxy S28电池容量接近6000mAh：三星测试比Galaxy S27 Ultra更大的电池。",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3NPZk1URnVGd0FqS25pbkk5RjQyWVY4NjQzUV9nUVliU2V5cHNvSWxzQnN0YlBaWmdHVjgydUctbXNIYjhQWHRfQTB2N1JoY3dJN0RKamxQckdXdlliX0lwblFHeEhEX29PY2hOUFlFQ3Y1RzBoTUhxZmQ4QXJaTDV6WGlLYV80YXoyb01QNTZKS2hCeFVyNTZhZGpDbTBadXRFUzBabnliUHNGc05HOENSeThUSm1OckZB?oc=5"
+     "headline": "갤럭시S27 AI, 사진 한장이면 10초만에 동영상 만든다",
+     "highlight": "10초만에 동영상",
+     "image": "https://www.betanews.net/data/beta/image/2026/12/12/beta20261212000043.png",
+     "image_via": "og:image",
+     "url": "https://www.betanews.net/article/view/beta202612120027",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

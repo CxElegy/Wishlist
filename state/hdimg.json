@@ -6462,6 +6462,12 @@
    0.969
   ]
  },
+ "https://www.betanews.net/data/beta/image/2026/12/12/beta20261212000043.png": {
+  "w": 1672,
+  "h": 941,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.-3Y-Mqr_SxhpowC1sx_Rng&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6986,6 +6992,52 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.471,
+  "local": "pics/1f66a2f6298a7f80.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    18,
+    13,
+    6,
+    6,
+    22,
+    8,
+    2,
+    10,
+    9,
+    2,
+    0,
+    3
+   ],
+   [
+    12,
+    17,
+    17,
+    17,
+    15,
+    5,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ]
+  ],
+  "c": "#443e3e",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.ZEfDyUixp7I9FCgrAF_AwQ&pid=News&w=954": {
   "w": 556,
@@ -7899,6 +7951,12 @@
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Carly-Rae-Jepsen2.jpg?w=1201": {
   "w": 1201,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.whatmobile.com.pk/control/news/assets/14122026/48fce18a74661df663fcc035282f2957_meta.jpg": {
+  "w": 728,
+  "h": 410,
   "target": 720,
   "v": 3
  },
