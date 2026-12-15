@@ -339,7 +339,7 @@
     "哈利波特剧集": 8,
     "绝区零": 8,
     "gelato pique": 1,
-    "dota2": 8,
+    "dota2": 12,
     "ILLIT": 3,
     "Vaundy": 2,
     "滑雪": 5,
@@ -461,7 +461,8 @@
       "blurb": "",
       "weight": "normal",
       "refs": [
-        7
+        7,
+        12
       ]
     },
     {
@@ -471,6 +472,15 @@
       "weight": "normal",
       "refs": [
         6
+      ]
+    },
+    {
+      "headline": "Invoker bug lets Dota 2 players breeze through Midway of Madness",
+      "highlight": "",
+      "blurb": "",
+      "weight": "normal",
+      "refs": [
+        9
       ]
     }
   ],
