@@ -1,10 +1,10 @@
 {
- "admin": "53c3d5685fdd",
- "admin-ai": "a60505b6c360",
+ "admin": "e18226c316cf",
+ "admin-ai": "1e3b75fcaec7",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "a4162714"
+   "bb67630d"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "7b9250a0ff0f",
+ "admin-emblem": "7dc0aa972945",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "140b6070"
+   "e71d0939"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "6611da16311a",
+ "admin-now": "d8289c57b637",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "b3734449"
+   "5fa144f1"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "13ffab48"
   ]
  },
- "admin-system": "f0d6d50c7be5",
+ "admin-system": "687a798562d4",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0730fb90"
+   "771d28ef"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "c7da3a9a"
+   "f411c126"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "a6031e65"
   ]
  },
- "index": "1356fe71f28d",
+ "index": "914697dbea58",
  "index_marks": {
   "front": [
    "トップ",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "928e203e"
+   "68f1b6fe"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -196,6 +196,6 @@
    "3807443a"
   ]
  },
- "updated": "12.15 18:42",
+ "updated": "12.15 18:50",
  "wishlist": "d934bbb1daa3"
 }

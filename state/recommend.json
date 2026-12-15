@@ -62,7 +62,6 @@
   "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E5%A4%AB%E5%A6%BB%E4%BF%A9%E5%BE%97%E7%9F%A5%E5%A5%BD%E5%8F%8B%E6%9C%89%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%BC%94%E5%94%B1%E4%BC%9A%E5%86%85%E9%83%A8%E7%A5%A8-%E5%B8%AE%E4%BB%96%E4%BA%BA%E8%B4%AD%E7%A5%A8132%E5%BC%A0-%E8%8A%B1%E8%B4%B946%E4%B8%87%E5%A4%9A%E5%85%83-%E5%AF%B9%E6%96%B9%E5%A4%B1%E8%81%94/ar-AA2jyxVy": "https://www.bing.com/th?id=ONUT.xPBSXahQ5vt4goXtr2m3Ng&pid=News&w=640",
   "https://www.mt.co.kr/industry/2026/12/10/2026121014245639907": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121014245639907_1.jpg",
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
-  "https://www.rbbtoday.com/release/prtimes2-today/20261215/1425969.html": "https://prcdn.freetls.fastly.net/release_image/18505/4704/18505-4704-f39877ef41572fd7863c5775cde5ff02-1200x800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
   "https://www.sina.cn/news/detail/5374288417784597.html": "http://wx2.sinaimg.cn/middle/008j8jdkgy1ijutln489tj31kw1kw7cy.jpg",
   "https://www.sina.cn/news/detail/5374538239707471.html": "http://wx3.sinaimg.cn/middle/008vL3RIly1ijvm6vdf8cj30zu1f9140.jpg",
   "https://www.sina.cn/news/detail/5374670123569801.html": "http://wx1.sinaimg.cn/middle/8b511c18ly1ijvypv9jyrj21n22x0kjn.jpg",
@@ -910,27 +909,6 @@
   },
   {
    "batch": 1,
-   "because": "gelato pique",
-   "date": "2026-12-15",
-   "hits": [],
-   "image": "https://prcdn.freetls.fastly.net/release_image/18505/4704/18505-4704-f39877ef41572fd7863c5775cde5ff02-1200x800.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
-   "kind": "board",
-   "liked": "ジェラート ピケ×サンリオ第2弾！クロミ・マイメロディなど5キャラのもこもこウェアが10月21日発売 (2026年10月14日掲載)",
-   "score": 8,
-   "source": "RBB TODAY",
-   "taste": [
-    [
-     "作品:gelato pique",
-     7
-    ]
-   ],
-   "title": "【gelato pique cafe】気軽に楽しむ本格ガレット！ピケカフェ初のディナーメニューが渋谷ヒカリエ店限定で登場！ガレットとワインを楽しむ、夜のカフェタイム＜12月18日(金)～＞",
-   "url": "https://www.rbbtoday.com/release/prtimes2-today/20261215/1425969.html",
-   "words": [],
-   "work": "gelato pique"
-  },
-  {
-   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-14",
    "hits": [
@@ -1038,7 +1016,7 @@
    "work": "绝区零"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "チェーンソーマン",
    "date": "2026-12-14",
    "hits": [],
@@ -1151,7 +1129,7 @@
    "work": "チェーンソーマン"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "周杰伦",
    "date": "2026-12-14",
    "hits": [],
@@ -1256,7 +1234,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "漫威电影",
    "date": "2026-12-14",
    "hits": [],
@@ -1361,7 +1339,7 @@
    "work": "ぐでたま"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "Vaundy",
    "date": "2026-12-15",
    "hits": [],
@@ -1460,7 +1438,7 @@
    "work": "日本顶级网球赛事"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "FROM",
    "date": "2026-12-12",
    "hits": [],
@@ -1795,11 +1773,11 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]
