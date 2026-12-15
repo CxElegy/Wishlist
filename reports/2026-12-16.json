@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "edb05bc841c9",
+ "edit_sig": "d31a0c1092f8",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -247,38 +247,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "HBO believes the new Harry Potter series could top Game of Thrones' record-holding final season audience.",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "Digital Boom",
-     "title": "Where to Watch the Harry Potter Series: Plans, Prices and Countries",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJeVp5bWhJTkNEWDItQ19pYVJkOXRqU0JMUV9YYmV1dF9BcV9CT2pESEpkd1NPbWoySjlZZ1VQemdiVjltOE5ZNkxSaTItckwwOWw2ZVhGc0UxYmRaVV9kSGFrS0RlVFJvYUx5Ym1Na19pNHUyYmxJ?oc=5"
+     "headline": "HBO believes new 'Harry Potter' could break 'Game of Thrones' viewership record",
+     "highlight": "break 'Game of Thrones' viewership record",
+     "image": "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700",
+     "image_via": "AI 挑选",
+     "url": "https://www.thenews.com.pk/latest/1427812-hbo-believes-new-harry-potter-could-break-game-of-thrones-viewership-record",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 2,
-     "source": "The News International",
-     "title": "HBO believes new 'Harry Potter' could break 'Game of Thrones' viewership record",
-     "url": "https://www.thenews.com.pk/latest/1427812-hbo-believes-new-harry-potter-could-break-game-of-thrones-viewership-record"
+     "headline": "Where to Watch the Harry Potter Series: Plans, Prices and Countries",
+     "highlight": "Plans, Prices and Countries",
+     "image": "https://adigitalboom.com/wp-content/uploads/2026/12/hpwatch.jpg",
+     "image_via": "og:image",
+     "url": "https://adigitalboom.com/culture/where-to-watch-harry-potter-series/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 3,
-     "source": "TheWrap on MSN",
-     "title": "'Harry Potter' stars prove their lifelong fandom of the franchise ahead of HBO series premiere",
-     "url": "https://www.msn.com/en-us/news/other/harry-potter-stars-prove-their-lifelong-fandom-of-the-franchise-ahead-of-hbo-series-premiere/ar-AA2jBX9m"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 4,
-     "source": "Vietnam.vn",
-     "title": "The Harry Potter TV series is a huge hit: A character who waited 25 years to appear.",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMWU0TWRUbTVFS0ptaXVQOXBiQmg5aEdOMnVaUHRMX3pJZ2k5SF82WHhrRmtKVkZoWEY1LXJCLWg0OWREZkgyazhoY0ZJa3ZFQ2ZlNEJPQWFacnpVM2pGYTRzcWxoeGthbDVtTzZ3RGFoMHpLTTQtUHpGR2d2MmtpWlBNRlJ6MTlhUEpLNGEzQXJXYUoyamRpcHQ5M2RES1VCYXlkQWdfazE?oc=5"
+     "headline": "'Harry Potter' stars prove their lifelong fandom of the franchise ahead of HBO series premiere",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBbJR.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/harry-potter-stars-prove-their-lifelong-fandom-of-the-franchise-ahead-of-hbo-series-premiere/ar-AA2jBX9m",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",

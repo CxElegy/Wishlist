@@ -61,7 +61,8 @@
   "漫威电影": 39,
   "GTA 6": 17,
   "A2O LITE": 5,
-  "三星手机": 4
+  "三星手机": 4,
+  "哈利波特剧集": 4
  },
  "GTA 6": [
   {
@@ -146,6 +147,36 @@
   {
    "headline": "갤럭시S27 AI, 사진 한장이면 10초만에 동영상 만든다",
    "highlight": "10초만에 동영상",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO believes new 'Harry Potter' could break 'Game of Thrones' viewership record",
+   "highlight": "break 'Game of Thrones' viewership record",
+   "blurb": "HBO believes the new Harry Potter series could top Game of Thrones' record-holding final season audience.",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700"
+  },
+  {
+   "headline": "Where to Watch the Harry Potter Series: Plans, Prices and Countries",
+   "highlight": "Plans, Prices and Countries",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "'Harry Potter' stars prove their lifelong fandom of the franchise ahead of HBO series premiere",
+   "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
