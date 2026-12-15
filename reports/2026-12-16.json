@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "54fed77c19ba",
+ "edit_sig": "beca610ed85e",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -114,24 +114,29 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-15",
-     "n": 1,
-     "source": "게임메카",
-     "title": "MMORPG 기대작 제우스 오만의 신 시네마틱 공개!",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG1zYWhCVkdodEl4ZWVRekdsWDlZY0RMSkNjRlFoMW1PN3ppRHBDVHUwQU5UOUJLTlM0U3hZRnJJd3VKSTZRZXJpSjdULTJ5dzM0TGtySGt3b01IdGpoN19JREFUdkl2LTN5R3FuQmRaNGRabTQ0OUt5eUxTWDNRNVdySFVvdw?oc=5"
+     "blurb": "『ArcheAge Chronicles』の販売不振でXLGAMESが経営難、レイオフに加え廃業の可能性も海外で報じられた。",
+     "date": "2026-12-14",
+     "headline": "アクションMMORPG『ArcheAge Chronicles』販売不振でXLGAMESが経営難に―レイオフに加え“廃業の可能性”も海外報道",
+     "highlight": "廃業の可能性",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/gamespark/m_gamespark-175476.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://topics.smt.docomo.ne.jp/article/gamespark/trend/gamespark-175476?page=2",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-14",
-     "n": 2,
-     "source": "ｄメニューニュース",
-     "title": "アクションMMORPG『ArcheAge Chronicles』販売不振でXLGAMESが経営難に―レイオフに加え“廃業の可能性”も海外報道。正式リリースに向けては開発継続",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3d6WWtKenVldDgxeUdRSnBnb01nUDA1MkJhWVpKa0RuLWpPenJFdUs4MWFMVVFnMDMzanVScURGektjbEVBUzVmYjNkWV90dHc4X3lQMzUtZ2wzUUE3OWdKT3R6c3lJTzQ5eXFMcVFJeFI5aFhqN0hONFkyQUJmVWVRRURFUdIBggFBVV95cUxQNWhLOFNYQTEyRUpiWnZjdEhSUlQxVTdZQVp0UHBjTUY4TEd5ZS1zQzhnV2k5cGJkUVNycWptTWFmdDlOdk42R2hEMHF2bjN6dEdFVllzQVgwdGR0R0FKRkJFNmd6M2VFM2lrUUkwMFc3RTNKbUJMWTRRVUVKYXRFZFNR?oc=5"
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "MMORPG 기대작 제우스 오만의 신 시네마틱 공개!",
+     "highlight": "시네마틱 공개",
+     "image": "https://cdn.gamemeca.com/gmboard/mobile_free/2026/06/11/20260611121448_238682.png",
+     "image_via": "正文图（3 枚から）",
+     "url": "https://www.gamemeca.com/smart.php?gcode=mobile_free&rts=board&p=18&gid=1776375",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

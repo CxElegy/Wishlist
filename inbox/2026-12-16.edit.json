@@ -63,7 +63,8 @@
   "A2O LITE": 5,
   "三星手机": 4,
   "哈利波特剧集": 4,
-  "Astrae Oratio": 2
+  "Astrae Oratio": 2,
+  "MMORPG 新作": 2
  },
  "GTA 6": [
   {
@@ -202,6 +203,27 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "アクションMMORPG『ArcheAge Chronicles』販売不振でXLGAMESが経営難に―レイオフに加え“廃業の可能性”も海外報道",
+   "highlight": "廃業の可能性",
+   "blurb": "『ArcheAge Chronicles』の販売不振でXLGAMESが経営難、レイオフに加え廃業の可能性も海外で報じられた。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://img.topics.smt.news.goo.ne.jp/picture/gamespark/m_gamespark-175476.jpg"
+  },
+  {
+   "headline": "MMORPG 기대작 제우스 오만의 신 시네마틱 공개!",
+   "highlight": "시네마틱 공개",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
