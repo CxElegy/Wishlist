@@ -337,7 +337,7 @@
     "周杰伦": 26,
     "MMORPG 新作": 5,
     "哈利波特剧集": 8,
-    "绝区零": 8,
+    "绝区零": 12,
     "gelato pique": 1,
     "dota2": 12,
     "ILLIT": 3,
@@ -393,10 +393,19 @@
   ],
   "绝区零": [
     {
+      "headline": "『ゼンゼロ』Ver.3.4で「ロビン」が配布決定！サンブリンガーたちの私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど盛りだくさん",
+      "highlight": "Ver.3.4",
+      "blurb": "Ver.3.4 の内容が公開。「ロビン」の配布決定、私服衣装、ビビアンら2人の強化、『崩壊：スターレイル』コラボなど。",
+      "weight": "lead",
+      "refs": [
+        9
+      ]
+    },
+    {
       "headline": "Zenless Zone Zero Love Note Event Offers Polychromes From December 16",
       "highlight": "December 16",
       "blurb": "Zenless Zone Zero's Unbelievable Heart event starts December 16 with 14 love notes, Polychromes and Boopons.",
-      "weight": "lead",
+      "weight": "normal",
       "refs": [
         1
       ],
