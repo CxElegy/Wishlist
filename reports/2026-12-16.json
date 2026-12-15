@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "ed46039ec685",
+ "edit_sig": "838e8de50488",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -153,31 +153,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "27日オープン予定の三笠山スキー場で、リフト故障を想定した救助訓練が実施された。",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "北海道新聞デジタル",
-     "title": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
-     "url": "https://www.hokkaido-np.co.jp/article/1427042/"
+     "headline": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
+     "highlight": "27日オープン",
+     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216060033",
+     "image_via": "og:image",
+     "url": "https://www.hokkaido-np.co.jp/article/1427042/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-11",
-     "n": 2,
-     "source": "tenki.jp",
-     "title": "東海地方のスキー場・天気積雪情報",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TeVRGVXcxVXViTmxBQmktVDM5N2ZnSVQzUmJGWjBfaGdWc1BPZWFEcWlCU2k2cTRSOVotazFyaUwyLTMwSjBlOUk2eGduVGxU?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 3,
-     "source": "Luxferity",
-     "title": "EA7 Emporio Armani Winter Tour 2026/27: Ski Style Meets Performance",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmc4YVVwRlROeTNWRDhlWmREOGhNN0RVM2ktRl93VVdNZjdBdDE3NS1aN3YxV1M4RGVHSkJTMU44VDNZNjEtbU1QaHh6VnMzcVVDZXA3ak5mbkUzTkoxQ0lSVm9yZU50WWZKcl9YR1ZzTnhSdU52dy05OWJ6YnFHMGtzUDVSN20xU1NxNUV1aUJLY0V4cDAxaA?oc=5"
+     "headline": "東海地方のスキー場・天気積雪情報",
+     "highlight": "",
+     "image": "https://static.tenki.jp/images/ogp/ogp-ski.jpg",
+     "image_via": "og:image",
+     "url": "https://tenki.jp/season/ski/category/5/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
