@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-15T02:18:13+00:00",
+ "checked": "2026-12-15T02:32:42+00:00",
  "fired": {
-  "at": "2026-12-15T01:22:09+00:00",
+  "at": "2026-12-15T02:32:42+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -124,22 +124,24 @@
    "edit": 16
   },
   "2026-12-15": {
-   "edit": 6
+   "edit": 7
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-15T01:22:09+00:00",
+    "at": "2026-12-15T02:32:42+00:00",
     "attempts": 1,
     "day": "2026-12-15",
-    "prog": 240,
-    "resp": "cse_01W4x6f6nwunEbSEXtUQw8SE",
-    "sig": "ddddf1fae093"
+    "prog": 254,
+    "resp": "",
+    "sig": "161cfad9ad8c"
    },
    "items": [
     "FROM",
+    "GTA 6",
+    "ILLIT",
     "The Mandalorian",
     "Vaundy",
     "dota2",
@@ -151,43 +153,56 @@
     "lib:大相撲",
     "lib:大谷翔平",
     "lib:無印良品",
+    "チェーンソーマン",
+    "三星手机",
     "周杰伦",
     "哈利波特剧集",
-    "滑雪"
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-15T01:27:20+00:00",
    "last_error": {},
    "need": true,
    "prog": 254,
    "prog_day": "2026-12-15",
-   "ripe": [],
-   "sig": "0872138d4538",
+   "ripe": [
+    "GTA 6",
+    "dota2",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
+   ],
+   "sig": "161cfad9ad8c",
    "token_cap": 1000000,
    "tokens_today": 470408,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 171 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "チェーンソーマン",
+    "dota2",
+    "漫威电影",
+    "GTA 6",
+    "绝区零"
+   ],
+   "need": true,
+   "sig": "c7c0980ec164",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "哈利波特剧集"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
