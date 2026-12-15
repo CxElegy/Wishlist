@@ -43,6 +43,7 @@
   "https://www.caiwennews.com/article/1744576.shtml": "https://images.caiwennews.com/images/news/20261210_22fe6ab5b7d24f65ae44fbfa3ec37589.jpeg",
   "https://www.chiba-tv.com/plus/detail/amp/2026122309411": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1503868014865762223/origin_1.jpg",
   "https://www.fashion-press.net/news/154572": "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596",
+  "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt12863efe007e1513/6b1c5d5fdce80c6191a93bb1/vicecitygtabudgetfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
   "https://www.geeky-gadgets.com/galaxy-s27-ultra-price-leaks-minimal-hike-vs-1650-rumors/": "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=1200",
   "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop": "https://assets-prd.ignimgs.com/2026/12/15/gtavi-18-1797337357684.jpg?&format=jpg&auto=webp&quality=80",
   "https://www.indexbox.io/blog/senior-cat-litter-market-forecast-to-2035-driven-by-rising-feline-life-expectancy-and-premium-pet-care-spending/": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1797197483.webp",
@@ -54,7 +55,6 @@
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
   "https://www.oricon.co.jp/news/2499991/photo/8/": "https://contents.oricon.co.jp/upimg/news/2500000/2499991/20261215_205239_p_o_11082521.jpg",
-  "https://www.pcmag.com/news/after-60-hours-in-gta-6-i-hit-a-wall-these-6-settings-rekindled-the-spark": "https://www.bing.com/th?id=ONUT.E0-gAoz832tV8zRorhauIA&pid=News&w=400",
   "https://www.phonearena.com/news/Galaxy-S27-Ultra-5-upgrades-I-care-about-and-3-I-dont_id185521": "https://www.bing.com/th?id=ONUT.vXDh1npfacNeLsu9zVA_kQ&pid=News&w=1200",
   "https://www.sina.cn/news/detail/5374288417784597.html": "http://wx2.sinaimg.cn/middle/008j8jdkgy1ijutln489tj31kw1kw7cy.jpg",
   "https://www.sina.cn/news/detail/5374538239707471.html": "http://wx3.sinaimg.cn/middle/008vL3RIly1ijvm6vdf8cj30zu1f9140.jpg",
@@ -936,19 +936,19 @@
    "because": "GTA 6",
    "date": "2026-12-15",
    "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.E0-gAoz832tV8zRorhauIA&pid=News&w=400",
+   "image": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt12863efe007e1513/6b1c5d5fdce80c6191a93bb1/vicecitygtabudgetfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop",
    "kind": "board",
    "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
    "score": 8,
-   "source": "PCMag",
+   "source": "Game Developer",
    "taste": [
     [
      "作品:GTA 6",
      6
     ]
    ],
-   "title": "After 60 Hours in GTA 6, I Hit a Wall. These 6 Settings Rekindled the Spark",
-   "url": "https://www.pcmag.com/news/after-60-hours-in-gta-6-i-hit-a-wall-these-6-settings-rekindled-the-spark",
+   "title": "Opinion: Why it's hard to estimate the budget of Grand Theft Auto VI",
+   "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
    "words": [],
    "work": "GTA 6"
   },
@@ -1652,11 +1652,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1664,7 +1664,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1672,7 +1672,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
