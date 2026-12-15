@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "0f95e42f4831",
+ "edit_sig": "2f690b8dd73f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -76,22 +76,6 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 4,
-     "source": "Massively Overpowered",
-     "title": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNHIzRnZRc0dYTVlVNVBneERWUFcyUEVKTk4tOGpFSENzdGd2cWlzUFRMbGZkMUI4VExRbDMtSFpHd3BBVkc1QlRQaFAwUkN6b0dRMEh2TmFkbzBLTWhjakotbmp0d2FvWFBBUmdLeTg1Q3NSblZ4OHdpcEowazZqTEF6d2pIZmhGcVdZTVAzX0JTOGRrbWJPNkl0ZW1uenFTcFBZREpsekxibGdoQkQ2R2NRMTJWd2E0QWY1VEFQRXpDVjlHcTEtZGkyLWp0aGpad3NrdzVB?oc=5"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 5,
-     "source": "MMORPG.com",
-     "title": "MMO Holiday Roundup 2026 - Ring In The Holidays In Your Favorite MMO",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0JIa0dyRHpNVmpnaVZJOHg0Szg2OTFOeDl0SU5JOVVUdDRHcE1yaU1uYzZOLW5EVFJLblpQaktlWWV3V045TDRkMXBHME15QjU2Y1FoREViblhSNjBfMndLVmpCWnFIMnhTSkd3RGZZeEU2d0tHVXRXaUNLMFBieFVuNWpyQ3J3eW5qcW11R2E2clRKZ285c1dxeFNWWVB6dDI5S2VzMHF2Q1HSAbcBQVVfeXFMTXV1QUcyRk5wZ2dadVBJN2JkLXNNcWlic0o2NFZJQV93UzZtQXd5SFEwdXBJcGhxM1UxdmV5RWRwcm1TcW1MSkJjWmZJSENJVWRETUVTRzVrSlVkVkhGZnNuNnljVkNOZDJqWGpMQTgxamVMM1g5OEI5bWFJMUc1ZTQ5aW5wd3lHcXc4NHBlbWFKQUNjcVpqV2VLazltenN6RFlEMVo1clQ0QWstR3QwQlAwRlJxb19z?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -112,6 +96,16 @@
      "image": "http://www.gameand.co.kr/news/photo/202612/16474_101493_1556.jpg",
      "image_via": "og:image",
      "url": "http://www.gameand.co.kr/news/articleView.html?idxno=16474",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-14",
+     "headline": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
+     "highlight": "early access March 4",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/eldramoor-angy-lizard-mage.jpg",
+     "image_via": "og:image",
+     "url": "https://massivelyop.com/2026/12/14/vr-mmorpg-eldramoor-arrives-to-early-access-march-4-shares-initial-details-on-monetization-and-gameplay/",
      "weight": "normal"
     }
    ],
@@ -509,26 +503,27 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "＜画像2 / 3＞サンリオキャラ「ぐでたま」のクレープに新メニュー",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeWZOS1BvaVdGUkhQUF80SkhQbm1JMTZCX0h4NW1meGEyNEhvSzNETFlheEFOWVlaR09jRktOaGFqajFKYmsyU1Ezbnp5NnlvajAxT2dBa216UDRYZmZwaEIzazVIMzJw?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "サンリオキャラ「ぐでたま」のカフェが西武池袋本店に期間限定でオープン。",
      "date": "2026-12-12",
-     "headline": "＜画像8 / 8＞「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
-     "highlight": "",
-     "image": "https://news.walkerplus.com/article/90965/509951_615.jpg",
-     "image_via": "og:image",
+     "headline": "「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
+     "highlight": "西武池袋本店に期間限定オープン",
+     "image": "https://news.walkerplus.com/article/90965/509953_615.jpg",
+     "image_via": "AI 挑选",
      "url": "https://www.walkerplus.com/article/90965/image509961.html",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/49501/266317_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/49501/image266318.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "Gudetama",
@@ -629,17 +624,19 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-08",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトを買いそろえるチャンス！最大26％OFFで話題のタイトルがめちゃくちゃ安い！【Amazonセール】",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YdVBCQ0dqZDBvVjd1bGNfeklwY0NfWkVKdnFoTy1lcDExWkpkLVJlR2NSdjlSVVNRZHBMUzBldUdERlV5UERuN19PVTdSQmltRDJDak5R0gFbQVVfeXFMT2Iwei1PZmI3Z21Qb2pNTThveHZGM1NsWnNfVThzeG1KOXBlSC1UR0tOQUFqakpMSVBhbG9SYTNZZ2NCWFR0SU9MX0dKaHhDSkhWdDRsVjBqQWRWaw?oc=5"
+     "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトが最大26％OFF【Amazonセール】",
+     "highlight": "最大26％OFF",
+     "image": "https://news.walkerplus.com/article/1068055/10648734_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1068055/",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -743,27 +740,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 4,
-     "source": "Howl.Link",
-     "title": "【ゼンゼロ】キャァァァ #ゼンゼロ #zzzero #zenlesszonezero #cissia",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5UN2N2NUl4ZTcxaFNtLWNmbzUtOC1hVVEzNHhpa2diMUdQQlhMdTd0Q2Q4ZkJBMkxsZ0Y0?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-08",
-     "headline": "ゼンゼロ×GiGOコラボ第3弾が開催中｜限定景品とボンプ焼き、後半は12月31日開始",
-     "highlight": "",
-     "image": "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280",
-     "image_via": "og:image",
-     "url": "https://note.com/hono_g0/n/n9a086ab53fab",
-     "weight": "hero"
-    },
     {
      "blurb": "Zenless Zone Zero's Unbelievable Heart event starts December 16 with 14 love notes, Polychromes and Boopons.",
      "date": "2026-12-14",
@@ -777,6 +755,16 @@
      "image_via": "AI 挑选",
      "url": "https://happygamer.com/zenless-zone-zero-unbelievable-heart-event-december-16-196475/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-08",
+     "headline": "ゼンゼロ×GiGOコラボ第3弾が開催中｜限定景品とボンプ焼き、後半は12月31日開始",
+     "highlight": "後半は12月31日開始",
+     "image": "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280",
+     "image_via": "og:image",
+     "url": "https://note.com/hono_g0/n/n9a086ab53fab",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",

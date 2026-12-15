@@ -279,6 +279,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
+   "highlight": "early access March 4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "_covered": {
@@ -286,16 +295,18 @@
   "GTA 6": 50,
   "三星手机": 23,
   "周杰伦": 13,
-  "MMORPG 新作": 3,
+  "MMORPG 新作": 5,
   "哈利波特剧集": 6,
-  "绝区零": 3,
+  "绝区零": 5,
   "gelato pique": 1,
   "dota2": 5,
   "ILLIT": 3,
   "Vaundy": 1,
   "滑雪": 1,
   "猫用品": 1,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "ぐでたま": 2,
+  "あつ森": 1
  },
  "哈利波特剧集": [
   {
@@ -343,6 +354,15 @@
     "label": "イベント開始"
    },
    "image": "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700"
+  },
+  {
+   "headline": "ゼンゼロ×GiGOコラボ第3弾が開催中｜限定景品とボンプ焼き、後半は12月31日開始",
+   "highlight": "後半は12月31日開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "gelato pique": [
@@ -458,6 +478,38 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
+   "highlight": "西武池袋本店に期間限定オープン",
+   "blurb": "サンリオキャラ「ぐでたま」のカフェが西武池袋本店に期間限定でオープン。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/90965/509953_615.jpg"
+  },
+  {
+   "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトが最大26％OFF【Amazonセール】",
+   "highlight": "最大26％OFF",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
