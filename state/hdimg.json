@@ -2081,6 +2081,12 @@
   "target": 720,
   "v": 3
  },
+ "https://foro3d.com/2026/diciembre/imagenes/los-at-at-de-the-mandalorian-grogu-siguen-el-diseno-de-star-wars-rebel.webp": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://foro3d.com/2026/diciembre/imagenes/samsung-galaxy-s27-pro-el-cuarto-hermano-que-llega-para-llenar-el-huec.webp": {
   "w": 1920,
   "h": 1080,
@@ -3722,6 +3728,12 @@
  "https://media.trilltrill.jp/articles/5257669/featured-image.0cbddc65450559bbaf6146ab009c9e96?w=1200": {
   "w": 1200,
   "h": 844,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.unboxholics.com/media/source/Articles/140644/images/socialMediaImage/from-season5.jpg": {
+  "w": 1120,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -6445,6 +6457,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/harry-potter_itxobj-1.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/dr-doom-posing-on-the-hdr-poster-for-avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7206,8 +7224,53 @@
  "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700": {
   "w": 700,
   "h": 382,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.518,
+  "local": "pics/81037a5add1c2060.webp",
+  "out": [
+   1280,
+   699
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    7,
+    19,
+    8,
+    3,
+    4,
+    5,
+    18,
+    19,
+    5,
+    3,
+    6
+   ],
+   [
+    1,
+    5,
+    10,
+    13,
+    19,
+    12,
+    13,
+    7,
+    6,
+    6,
+    5,
+    5
+   ]
+  ],
+  "c": "#6f6e66",
+  "k": null,
+  "p": [
+   0.096,
+   0.037,
+   0.938,
+   1.0
+  ]
  },
  "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700": {
   "w": 700,

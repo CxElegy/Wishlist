@@ -308,17 +308,19 @@
   "三星手机": 32,
   "周杰伦": 21,
   "MMORPG 新作": 5,
-  "哈利波特剧集": 6,
+  "哈利波特剧集": 8,
   "绝区零": 8,
   "gelato pique": 1,
   "dota2": 8,
   "ILLIT": 3,
-  "Vaundy": 1,
+  "Vaundy": 2,
   "滑雪": 5,
   "猫用品": 1,
   "チェーンソーマン": 3,
   "ぐでたま": 2,
-  "あつ森": 1
+  "あつ森": 1,
+  "FROM": 1,
+  "The Mandalorian": 1
  },
  "哈利波特剧集": [
   {
@@ -349,6 +351,15 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Series' Major Changes To Book Character Officially Unveiled",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
@@ -577,6 +588,30 @@
    "refs": [
     1
    ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "‘From’ Final Season Wrap Video Ends the Shoot in Halifax",
+   "highlight": "Final Season",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700"
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The AT-ATs in The Mandalorian & Grogu follow the Star Wars Rebels design",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://foro3d.com/2026/diciembre/imagenes/los-at-at-de-the-mandalorian-grogu-siguen-el-diseno-de-star-wars-rebel.webp"
   }
  ]
 }
