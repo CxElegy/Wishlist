@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-15T05:32:48+00:00",
+ "checked": "2026-12-15T05:54:13+00:00",
  "fired": {
   "at": "2026-12-15T05:32:48+00:00",
   "results": {
@@ -148,9 +148,9 @@
     "lib:呪術廻戦",
     "lib:宇宙・ロケット",
     "lib:将棋",
+    "lib:広島旅行",
     "lib:温泉",
     "lib:生成AI",
-    "lib:羽生善治",
     "lib:葬送のフリーレン",
     "チェーンソーマン",
     "三星手机",
@@ -176,34 +176,33 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "e0fbe0e2a5b9",
+   "sig": "5a7b24d38696",
    "token_cap": 1000000,
    "tokens_today": 575616,
    "why": "整理待ちの記事 165 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "e9fbb9da5a8d",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
