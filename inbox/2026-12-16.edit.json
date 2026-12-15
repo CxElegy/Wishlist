@@ -68,7 +68,7 @@
   "漫威电影": 70,
   "GTA 6": 35,
   "A2O LITE": 5,
-  "三星手机": 4,
+  "三星手机": 7,
   "哈利波特剧集": 14,
   "Astrae Oratio": 2,
   "MMORPG 新作": 2,
@@ -146,7 +146,8 @@
    "blurb": "A new leak shows the Galaxy S27 Pro's camera design, with a surprisingly thick camera bump.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    5
    ],
    "image": "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768"
   },
@@ -156,7 +157,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    6
    ]
   },
   {
@@ -166,6 +168,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "Galaxy S27 可能成为内存芯片短缺的下一个“受害者”。",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],

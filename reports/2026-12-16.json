@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "353f5f9f0aa1",
+ "edit_sig": "ed46039ec685",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -360,29 +360,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-15",
-     "n": 5,
-     "source": "Samsung Magazine",
-     "title": "Galaxy S27 Pro CAD渲染图泄露了新外观和摄像头位置。新外观和摄像头位置几乎可以确定。",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMVpVdTZHVjlWM2tqRFZ2Zi1FZlE4NUVuQ2JCSDVYcTJRS3RiWGZCOGh0enByUG1Tblg3VDJmclpYUXJBOWFSalNhM2dBMVJVY3FuckxRNnAySjdWUG50YlZVb1dBZDNxTDhsWWdHYWVjdjhHbFpIMDRB?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 6,
-     "source": "stupidDOPE",
-     "title": "Galaxy S27 Ultra Everything We Know: Battery, Cameras, January Unpacked",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2lxMHZ5dWdmc0hJRFo5YVkxemJBQzhvRjhpOG5CRUYxdV9FSjVwb28tN1RJOG1TaVhlRWhWVVp2NmplQkhBaUNJQWE2aE95Y004TFlRSVVkeWRZVzE1dnNXdi1EYy1vbm9pYjVDaTNlbUJKVGVkR0Nia2RJcnNYUFpqN2wtQktYWFoybUoyLW5nUVZTbmlXUTlCSDBEVENRclE?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "n": 7,
-     "source": "Vietnam.vn",
-     "title": "Galaxy S27 可能成为内存芯片短缺的下一个“受害者”。",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2x6NF80WTN5UFp6b0FDRC1hdnpCeUxqak45ZWFXT2xnRU5mTmlWWklLX3ZvZ19ER1FxTHh4a092UU5vZ1RLUllOUlNPT2FrOFBFa3BzaHBvd0gxUHV0M3R0MUxnd28xMmdZektiN3NlelFkeHNTZ0pnakdsUUQ3VGpYMjBoTEF2elhGYWVRU2NzVlNV?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -413,6 +390,16 @@
      "image": "https://www.betanews.net/data/beta/image/2026/12/12/beta20261212000043.png",
      "image_via": "og:image",
      "url": "https://www.betanews.net/article/view/beta202612120027",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-10",
+     "headline": "Galaxy S27 可能成为内存芯片短缺的下一个“受害者”。",
+     "highlight": "",
+     "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796915918596_galaxy-s27-cropped-1796892573019.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.vietnam.vn/zh-cn/galaxy-s27-co-the-la-nan-nhan-tiep-theo-cua-con-khat-chip-nho",
      "weight": "normal"
     }
    ],
