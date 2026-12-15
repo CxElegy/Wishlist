@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-15T01:22:09+00:00",
+ "changed": true,
+ "checked": "2026-12-15T02:18:13+00:00",
  "fired": {
   "at": "2026-12-15T01:22:09+00:00",
   "results": {
@@ -140,40 +140,31 @@
    },
    "items": [
     "FROM",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
     "dota2",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:原神",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:ユニクロ",
+    "lib:大相撲",
     "lib:大谷翔平",
-    "あつ森",
-    "ぐでたま",
+    "lib:無印良品",
     "周杰伦",
     "哈利波特剧集",
-    "滑雪",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2026-12-14T23:51:21+00:00",
+   "last_batch": "2026-12-15T01:27:20+00:00",
    "last_error": {},
    "need": true,
-   "prog": 240,
+   "prog": 254,
    "prog_day": "2026-12-15",
-   "ripe": [
-    "MMORPG 新作",
-    "あつ森",
-    "ぐでたま",
-    "绝区零"
-   ],
-   "sig": "ddddf1fae093",
+   "ripe": [],
+   "sig": "0872138d4538",
    "token_cap": 1000000,
-   "tokens_today": 423546,
-   "why": "整理待ちの記事 112 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 470408,
+   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -521,12 +512,12 @@
    "runs": 16
   },
   "2026-12-15": {
-   "batches": 20,
-   "cr": 7040301,
-   "cw": 394026,
-   "in": 194,
-   "out": 29326,
-   "runs": 8
+   "batches": 21,
+   "cr": 7538295,
+   "cw": 438279,
+   "in": 209,
+   "out": 31920,
+   "runs": 9
   }
  }
 }
