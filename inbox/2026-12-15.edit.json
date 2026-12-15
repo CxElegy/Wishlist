@@ -432,13 +432,13 @@
   "周杰伦": 51,
   "MMORPG 新作": 8,
   "哈利波特剧集": 14,
-  "绝区零": 15,
-  "gelato pique": 2,
-  "dota2": 17,
-  "ILLIT": 9,
-  "Vaundy": 2,
+  "绝区零": 19,
+  "gelato pique": 5,
+  "dota2": 20,
+  "ILLIT": 12,
+  "Vaundy": 5,
   "滑雪": 17,
-  "猫用品": 1,
+  "猫用品": 4,
   "チェーンソーマン": 7,
   "ぐでたま": 2,
   "あつ森": 2,
@@ -577,6 +577,19 @@
     "label": "販売開始",
     "place": "渋谷ヒカリエ店"
    }
+  },
+  {
+   "headline": "ジェラピケより「スヌーピー」コラボ第2弾が12月18日発売！スヌーピーやオラフたち6兄弟のルームウェア、ブランケットなど",
+   "highlight": "12月18日発売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "発売日"
+   }
   }
  ],
  "dota2": [
@@ -635,7 +648,8 @@
    "refs": [
     13,
     15,
-    16
+    16,
+    18
    ]
   }
  ],
@@ -684,6 +698,16 @@
    "refs": [
     7
    ]
+  },
+  {
+   "headline": "[NOTICE]『ILLIT LIVE 'PRESS START❤' ENCORE in JAPAN』VIP Seat Sound Check Event Information",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    12
+   ]
   }
  ],
  "Vaundy": [
@@ -693,9 +717,19 @@
    "blurb": "Swayアプリ内の渋谷区ランキング（日次）で、2021年の曲「しわあわせ」が8日連続の1位になった。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    5
    ],
    "image": "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700"
+  },
+  {
+   "headline": "川口春奈、映画主題歌に感謝「伝えたいメッセージを後押ししてくれる」 Vaundyからメッセージも",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "滑雪": [
@@ -777,14 +811,41 @@
  ],
  "猫用品": [
   {
+   "headline": "いなば猫用フード「かび毒」検出で自主回収、返金対応へ。農水省指導から2週間超、遅れを謝罪",
+   "highlight": "自主回収",
+   "blurb": "いなばの猫用フードでかび毒が検出され、自主回収・返金対応へ。農水省の指導から2週間超での対応を謝罪した。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
    "headline": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
    "highlight": "Crop Stalks into Cat Litter",
    "blurb": "Chinese students are turning crop stalks into cat litter, a project covered by Sixth Tone.",
-   "weight": "lead",
+   "weight": "normal",
    "refs": [
     1
    ],
    "image": "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg"
+  },
+  {
+   "headline": "【ダイソー】猫好きさん、集まって……！すぐ買いに行きたい猫グッズ3選",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "nyansの猫用爪とぎ、福岡市が外観に難のある品を返礼品に追加",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "チェーンソーマン": [
