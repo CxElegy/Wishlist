@@ -1950,12 +1950,6 @@
   "target": 1280,
   "v": 3
  },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-taimatsu-parade-2026.jpg": {
-  "w": 1962,
-  "h": 1308,
-  "target": 720,
-  "v": 3
- },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/pow-japan-sustainable-resort-alliance-56-ski-resorts.jpg": {
   "w": 1920,
   "h": 1280,
@@ -3452,6 +3446,12 @@
  "https://kyodonewsprwire.jp/prwfile/release/M101892/202612112167/_prw_PI1lg_tG564r8K.jpg": {
   "w": 800,
   "h": 533,
+  "target": 720,
+  "v": 3
+ },
+ "https://luxferity.com/up/shop-news/ea7-cover.jpg": {
+  "w": 1200,
+  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -5455,6 +5455,56 @@
    0.573
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
+  "w": 1486,
+  "h": 835,
+  "target": 720,
+  "v": 3,
+  "local": "pics/f891b02d945f9714.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    2,
+    2,
+    5,
+    8,
+    6,
+    7,
+    17,
+    22,
+    21,
+    5,
+    4
+   ],
+   [
+    4,
+    2,
+    4,
+    3,
+    7,
+    15,
+    15,
+    14,
+    13,
+    13,
+    3,
+    6
+   ]
+  ],
+  "c": "#d0be9d",
+  "k": [
+   0.287,
+   0.326,
+   0.759,
+   0.606
+  ],
+  "p": null
+ },
  "https://nexuspointnews.com/wp-content/uploads/2026/12/Avengers-Doomsday-Extended-Footage-Description-scaled.jpg": {
   "w": 1600,
   "h": 840,
@@ -6610,12 +6660,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.9Ebv-FzVQVjR2JiVutXM1Q&pid=News&w=950": {
-  "w": 700,
-  "h": 519,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6724,6 +6768,108 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.E0-gAoz832tV8zRorhauIA&pid=News&w=400": {
+  "w": 400,
+  "h": 225,
+  "target": 720,
+  "v": 3,
+  "blur": 0.583,
+  "local": "pics/09d9d60b3018ed49.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    9,
+    8,
+    7,
+    11,
+    7,
+    9,
+    11,
+    8,
+    10,
+    6,
+    5
+   ],
+   [
+    4,
+    6,
+    6,
+    5,
+    7,
+    9,
+    12,
+    11,
+    11,
+    12,
+    9,
+    7
+   ]
+  ],
+  "c": "#877563",
+  "k": [
+   0.567,
+   0.49,
+   0.727,
+   0.666
+  ],
+  "p": [
+   0.197,
+   0.0,
+   0.712,
+   0.643
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.FHfzn7Meznjjgvmv9Umv1g&pid=News&w=404": {
+  "w": 404,
+  "h": 227,
+  "target": 720,
+  "v": 3,
+  "blur": 0.616,
+  "local": "pics/d6314875683c8df6.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    5,
+    8,
+    4,
+    7,
+    9,
+    9,
+    8,
+    11,
+    10,
+    11,
+    11
+   ],
+   [
+    9,
+    8,
+    9,
+    9,
+    11,
+    9,
+    15,
+    8,
+    8,
+    6,
+    5,
+    3
+   ]
+  ],
+  "c": "#938c79",
+  "k": null,
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.HFuYv_3IohmJ4PzbGHHWbg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6779,6 +6925,12 @@
    0.699,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=1200": {
   "w": 700,
@@ -6893,12 +7045,6 @@
    0.919
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600": {
-  "w": 600,
-  "h": 400,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.QB3wApP0HS0-m-3_v8e9Pw&pid=News&w=700": {
   "w": 700,
@@ -7110,18 +7256,6 @@
   "c": "#443e3e",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.ZEfDyUixp7I9FCgrAF_AwQ&pid=News&w=954": {
-  "w": 556,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.aC_IE0NhJMQIEuvDI6AIOg&pid=News&w=1024": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
