@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "838e8de50488",
+ "edit_sig": "779e2f0748a7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -160,7 +160,7 @@
      "date": "2026-12-15",
      "headline": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
      "highlight": "27日オープン",
-     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216060033",
+     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216063637",
      "image_via": "og:image",
      "url": "https://www.hokkaido-np.co.jp/article/1427042/",
      "weight": "lead"
@@ -324,33 +324,6 @@
     "bg": "#121826",
     "fg": "#F1E9D6",
     "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
-   "facts": [],
-   "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-15",
-     "n": 1,
-     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
-     "title": "「BTS」、「SEVENTEEN」、「ILLIT」などHYBE所属14組のペンライトが集結！初のメディアアート型ポップアップを開催 | K-POP、韓国エンタメニュース、取材レポートならコレポ！",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96RHc1MzdrUldRUlQxMmRVUEZDT0o1RkhrcDFiLWxEd0Y5MlRUT3J4dTlTUTZlaklVSzNzczZrWHMzejVJbjVCdUttSQ?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "アイリット · 日本公演特别关注",
-   "theme": {
-    "accent": "#E8394F",
-    "alt_accent": "#FFD1DA",
-    "alt_bg": "#E8394F",
-    "alt_fg": "#FFFFFF",
-    "bg": "#FFF4F6",
-    "fg": "#2A1A20",
-    "font": "sans",
     "split": true
    }
   },
@@ -708,6 +681,31 @@
     "bg": "#0F1512",
     "fg": "#ECE7DC",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-15",
+    "headline": "ILLIT scores another 'Music Core' win despite wrapping up promotions, proving their lasting popularity",
+    "url": "https://www.allkpop.com/article/2026/12/illit-scores-another-music-core-win-despite-wrapping-up-promotions-proving-their-lasting-popularity"
+   },
+   "name": "ILLIT",
+   "quiet": true,
+   "section": "演出",
+   "status": "日本安可场 12/23·24·26·27 千叶 LaLa arena TOKYO-BAY",
+   "stories": [],
+   "subtitle": "アイリット · 日本公演特别关注",
+   "theme": {
+    "accent": "#E8394F",
+    "alt_accent": "#FFD1DA",
+    "alt_bg": "#E8394F",
+    "alt_fg": "#FFFFFF",
+    "bg": "#FFF4F6",
+    "fg": "#2A1A20",
+    "font": "sans",
     "split": true
    }
   },
