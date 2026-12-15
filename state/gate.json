@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-15T03:33:34+00:00",
+ "changed": true,
+ "checked": "2026-12-15T04:18:10+00:00",
  "fired": {
   "at": "2026-12-15T03:33:34+00:00",
   "results": {
@@ -139,36 +139,26 @@
     "sig": "a0fe7974a0b9"
    },
    "items": [
-    "FROM",
     "ILLIT",
-    "The Mandalorian",
-    "Vaundy",
-    "lib:ユニクロ",
+    "lib:ミャクミャク",
     "lib:京都",
     "lib:宇宙・ロケット",
     "lib:将棋",
-    "lib:東京ディズニーリゾート",
     "lib:温泉",
-    "lib:無印良品",
     "lib:生成AI",
-    "チェーンソーマン",
-    "哈利波特剧集"
+    "lib:羽生善治",
+    "チェーンソーマン"
    ],
-   "last_batch": "2026-12-15T02:47:08+00:00",
+   "last_batch": "2026-12-15T03:39:08+00:00",
    "last_error": {},
    "need": true,
-   "prog": 327,
+   "prog": 335,
    "prog_day": "2026-12-15",
-   "ripe": [
-    "FROM",
-    "The Mandalorian",
-    "Vaundy",
-    "哈利波特剧集"
-   ],
-   "sig": "a0fe7974a0b9",
+   "ripe": [],
+   "sig": "64951f484feb",
    "token_cap": 1000000,
-   "tokens_today": 527115,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 575616,
+   "why": "整理待ちの記事 87 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -516,12 +506,12 @@
    "runs": 16
   },
   "2026-12-15": {
-   "batches": 23,
-   "cr": 8218803,
-   "cw": 490868,
-   "in": 228,
-   "out": 36019,
-   "runs": 10
+   "batches": 24,
+   "cr": 8720600,
+   "cw": 536876,
+   "in": 243,
+   "out": 38497,
+   "runs": 11
   }
  }
 }
