@@ -14,7 +14,22 @@
     164,
     182,
     155,
-    165
+    165,
+    194,
+    198,
+    200,
+    204,
+    211,
+    217,
+    216,
+    219,
+    225,
+    227,
+    228,
+    206,
+    197,
+    210,
+    215
    ],
    "image": "https://www.bing.com/th?id=ONUT.z4oS93vzZrdxzKGuhUqfUw&pid=News&w=1200"
   },
@@ -34,7 +49,9 @@
     56,
     49,
     101,
-    146
+    146,
+    229,
+    223
    ]
   },
   {
@@ -60,7 +77,10 @@
     114,
     160,
     170,
-    156
+    156,
+    226,
+    196,
+    195
    ]
   },
   {
@@ -76,7 +96,9 @@
     51,
     48,
     52,
-    85
+    85,
+    192,
+    230
    ]
   },
   {
@@ -111,7 +133,8 @@
     29,
     30,
     43,
-    61
+    61,
+    82
    ],
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
   },
@@ -134,7 +157,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    71
+    71,
+    85
    ]
   },
   {
@@ -166,7 +190,8 @@
    "weight": "lead",
    "refs": [
     5,
-    4
+    4,
+    54
    ],
    "image": "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700"
   },
@@ -218,7 +243,11 @@
     38,
     42,
     43,
-    45
+    45,
+    47,
+    51,
+    46,
+    53
    ]
   },
   {
@@ -227,7 +256,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    52
    ]
   },
   {
@@ -256,7 +286,8 @@
    "weight": "normal",
    "refs": [
     17,
-    36
+    36,
+    56
    ]
   },
   {
@@ -266,6 +297,17 @@
    "weight": "normal",
    "refs": [
     21
+   ]
+  },
+  {
+   "headline": "新型充電器開発中。Galaxy S27のワイヤレス充電強化なし？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    48,
+    49,
+    50
    ]
   }
  ],
@@ -329,18 +371,18 @@
   }
  ],
  "_covered": {
-  "漫威电影": 190,
-  "GTA 6": 80,
-  "三星手机": 45,
+  "漫威电影": 230,
+  "GTA 6": 92,
+  "三星手机": 56,
   "周杰伦": 36,
   "MMORPG 新作": 5,
   "哈利波特剧集": 11,
   "绝区零": 12,
   "gelato pique": 2,
-  "dota2": 12,
+  "dota2": 17,
   "ILLIT": 9,
   "Vaundy": 2,
-  "滑雪": 7,
+  "滑雪": 12,
   "猫用品": 1,
   "チェーンソーマン": 6,
   "ぐでたま": 2,
@@ -504,7 +546,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    17
    ]
   },
   {
@@ -514,6 +557,17 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "Best Bex & Bogg counters in Dota 2: Heroes and items to beat them",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13,
+    15,
+    16
    ]
   }
  ],
@@ -630,6 +684,25 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "12月18日オープンの琴引フォレストパークスキー場 オープンを前に関係者が安全祈願",
+   "highlight": "12月18日オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    10
+   ]
+  },
+  {
+   "headline": "県内唯一・天元台高原スキー場が営業再開 高温・雨による雪不足で営業休止も",
+   "highlight": "営業再開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
