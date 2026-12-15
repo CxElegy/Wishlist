@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "fefa99bccf6f",
+ "edit_sig": "e7a9ed393522",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -953,31 +953,19 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "A2O LITE·A2O SOUL이 KBS 출근길에 등장했다.",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "iMBC 연예",
-     "title": "[영상] A2O LITE, '쌀쌀한 날씨에 발 콩콩! 제법 능숙해진 출근길'",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lMEgtQk00QUNFNUd1VVdUQU5TZjVZa0dKTVBxZ1RjQmRkY2VoSEtPbzZBeEt2XzRtQUlGSExUcnVIOEhoUE5LN3A0UzlFbjNwMFEzVTQ4c0pyNjFoLWNpNQ?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 2,
-     "source": "마이데일리",
-     "title": "A2O LITE·A2O SOUL, 오늘은 KBS 출근...`사랑스럽고 멋져`",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yVHl1RlA2UlhSVWVRUXowazVHbjdjZXdSeGRyMFBfS1JfUHRzYW1rbUQ5eGNNVXllalcwQVFRaFJWdElxMGxTSU9VcmNRNnFKczBKb0lWa1d3XzFIeWR6dDNMT3hNQQ?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 3,
-     "source": "디스패치",
-     "title": "[현장영상] \"과즙미 넘친다\"...A2O LITE, 러블리 요정들",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SaFh5T2FVczdENDVHbUZUQTB3NnF1U3FBSnotMVdPaVRvN3JPY0dTemw3LVpmQ0wwTEFHYmJCQ2w1R0FEdkk2M2Jn?oc=5"
+     "headline": "A2O LITE·A2O SOUL, 오늘은 KBS 출근...`사랑스럽고 멋져`",
+     "highlight": "",
+     "image": "https://img.mydaily.co.kr/photos/2026/12/15/2026121513061896906_x.jpg",
+     "image_via": "og:image",
+     "url": "https://www.mydaily.co.kr/page/view/2026121513065306792",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
