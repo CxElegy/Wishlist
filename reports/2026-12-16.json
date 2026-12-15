@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "3be848338ab2",
+ "edit_sig": "353f5f9f0aa1",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -438,31 +438,39 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "FandomWire",
-     "title": "Reze Officially Returns in New Chainsaw Man Release Before Assassins Arc",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1ZzcTVSVjlDUmJyM2pNbno0RUVPYjQ0T0V3X3VUbTVqalJxREdvaUk2OHBObXFvYzdCendpZ0hCbGc3cDhCZVpTZk1iVmtqN0lGY1diVWJsVmszWTktNXFWUWJTaEpWdUNLUnlxekhBSlpFYTk3MDdGS2V3bkdJQ1NBMUtvdml5ZFczVw?oc=5"
+     "headline": "『チェンソーマン』『SPY×FAMILY』など担当した元集英社の編集者、新たなマンガ媒体を立ち上げ",
+     "highlight": "",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00097439-kaiyou-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/ba38688709d59423cb5d030bd2939c0be5b945c3",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "『チェンソーマン』『SPY×FAMILY』など担当した元集英社の編集者、新たなマンガ媒体を立ち上げ 連載作家に 『地獄楽』作者ら、Amazonで先行配信（KAI-YOU）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSjhsaS1LNDFERDZEYXlzeE8zd3JwSHQ0dXVIVTJPR2JESXVUUnktV2ZJMzF2dlRLMFBHRUJTeUpGTms4dzVXQ3o0TDZFUEd2QjhaTlRvZ19tUHlQZVhFYnlXSmF2SkFDRXZJV0R5YmJoRGdkNDhEWGgwdnFsekE?oc=5"
+     "headline": "Reze Officially Returns in New Chainsaw Man Release Before Assassins Arc",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500",
+     "image_via": "转载 www.imdb.com（Bing 缩略图）",
+     "url": "https://fandomwire.com/reze-new-chainsaw-man-artwork-cinema-live-2027-assassins-arc/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 3,
-     "source": "千葉テレビ放送株式会社",
-     "title": "劇場版 チェンソーマン レゼ篇「チェンソーマン＆ビーム」",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14MXBSUnFUTTFHVzJJb1FFcEFoZm9uQXlGT01mcWpvT2ZYS2FGb1JUT3BwZVV0eFdHQl9xRWt2c3plT2YzLWlUa3ZQOWF6M0ZNZE1xTmpOYUZZTTVpLW0w?oc=5"
+     "headline": "劇場版 チェンソーマン レゼ篇「チェンソーマン＆ビーム」",
+     "highlight": "",
+     "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1505508033817642834/origin_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122323981",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
