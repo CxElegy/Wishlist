@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-15T15:39:46+00:00",
+ "changed": true,
+ "checked": "2026-12-15T16:18:03+00:00",
  "fired": {
   "at": "2026-12-15T14:41:10+00:00",
   "results": {
@@ -139,30 +139,25 @@
     "sig": "aafc688eb111"
    },
    "items": [
-    "Astrae Oratio",
-    "FROM",
-    "MMORPG 新作",
     "lib:F1",
     "lib:NBA",
     "lib:Nintendo Switch 2",
     "lib:サッカー日本代表",
-    "lib:世界最強の魔女、始めました",
+    "lib:ユニクロ",
     "lib:大相撲",
     "lib:大谷翔平",
-    "lib:宮崎駿"
+    "lib:無印良品"
    ],
    "last_batch": "2026-12-15T15:07:49+00:00",
    "last_error": {},
    "need": true,
-   "prog": 646,
-   "prog_day": "2026-12-15",
-   "ripe": [
-    "Astrae Oratio"
-   ],
-   "sig": "3a7850d10219",
+   "prog": 6,
+   "prog_day": "2026-12-16",
+   "ripe": [],
+   "sig": "09f5210149e9",
    "token_cap": 1000000,
-   "tokens_today": 1000170,
-   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
