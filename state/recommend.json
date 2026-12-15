@@ -12,6 +12,7 @@
   "https://dmksnowboard.com/kurumayama-taimatsu-parade-2026/": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-taimatsu-parade-2026.jpg",
   "https://dmksnowboard.com/sapporo-ski-shuttle-2026/": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/sapporo-ski-shuttle-2026.jpg",
   "https://en.fnnews.com/news/202612141705042612": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141023320591_l.jpg",
+  "https://enews.imbc.com/News/RetrieveNewsInfo/528186": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/15/473ff923-e2a5-4911-9f19-e9cf8f13dabd.jpg",
   "https://enews.imbc.com/News/ViewAmp/528011": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/13/c9067da0-cfbb-439d-aaa9-28beb4a807f6.jpg",
   "https://ent.ltn.com.tw/news/breakingnews/5673852": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/15/5673852_1.jpg",
   "https://financefeeds.com/zh/tmgm-becomes-official-cfd-partner-of-og-esports-teams-3/": "https://www.bing.com/th?id=ONUT.jRs-QN7kxJdOQTQWB0XCcQ&pid=News&w=700",
@@ -74,7 +75,6 @@
   "https://www.vietnam.vn/ja/loat-dien-thoai-samsung-galaxy-doi-cu-se-khong-duoc-len-android-18": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/08/1796709204617_1080-jpg.avif",
   "https://www.walkerplus.com/article/149426/image850647.html": "https://news.walkerplus.com/article/149426/850637_615.jpg",
   "https://www.womansworld.com/shopping/deals/best-polo-bear-and-starbucks-bearista-teddy-bear-decor-and-style-dupes": "https://www.womansworld.com/wp-content/uploads/2026/12/beardupes.png?quality=86&strip=all",
-  "https://www.xportsnews.com/article/2229373": "https://image.xportsnews.com/contents/images/upload/article/2026/1215/1797343536025244.webp",
   "https://www.yahoo.com/entertainment/videos/avengers-doomsday-stars-reflect-marvel-112119674.html": "https://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News&w=1200",
   "https://www.yakuji.co.jp/entry142779.html": "https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/a355fc43365fb46111e3766f8c1a9b58-1024x683.webp"
  },
@@ -1233,27 +1233,6 @@
   },
   {
    "batch": 3,
-   "because": "A2O LITE",
-   "date": "2026-12-15",
-   "hits": [],
-   "image": "https://image.xportsnews.com/contents/images/upload/article/2026/1215/1797343536025244.webp",
-   "kind": "board",
-   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
-   "score": 6,
-   "source": "www.xportsnews.com",
-   "taste": [
-    [
-     "作品:A2O LITE",
-     2
-    ]
-   ],
-   "title": "A2O LITE 신드롬...제이블랙 \"수익? 안무비 한 번 받으면 끝\" (동상이몽2)",
-   "url": "https://www.xportsnews.com/article/2229373",
-   "words": [],
-   "work": "A2O LITE"
-  },
-  {
-   "batch": 3,
    "because": "漫威电影",
    "date": "2026-12-15",
    "hits": [],
@@ -1274,7 +1253,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "A2O LITE",
    "date": "2026-12-15",
    "hits": [],
@@ -1291,6 +1270,27 @@
    ],
    "title": "今天A2O LITE盛艾敬世界青年日演出饭拍，舞台上最帅最闪闪发光！[彩虹屁] ​",
    "url": "https://www.sina.cn/news/detail/5376475986658213.html",
+   "words": [],
+   "work": "A2O LITE"
+  },
+  {
+   "batch": 4,
+   "because": "A2O LITE",
+   "date": "2026-12-15",
+   "hits": [],
+   "image": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/15/473ff923-e2a5-4911-9f19-e9cf8f13dabd.jpg",
+   "kind": "board",
+   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
+   "score": 6,
+   "source": "iMBC 연예",
+   "taste": [
+    [
+     "作品:A2O LITE",
+     2
+    ]
+   ],
+   "title": "[영상] A2O LITE, '쌀쌀한 날씨에 발 콩콩! 제법 능숙해진 출근길'",
+   "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528186",
    "words": [],
    "work": "A2O LITE"
   },
@@ -1824,11 +1824,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1836,15 +1836,15 @@
    8
   ],
   [
+   "三星 Galaxy",
+   7
+  ],
+  [
    "galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "三星 Galaxy",
    7
   ]
  ]
