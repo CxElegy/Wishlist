@@ -2999,12 +2999,6 @@
   "k": null,
   "p": null
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/oshitimes/m_oshitimes-133217.jpg": {
-  "w": 640,
-  "h": 640,
-  "target": 720,
-  "v": 3
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/sweetweb/m_sweetweb-189983.jpg": {
   "w": 640,
   "h": 640,
@@ -6821,6 +6815,12 @@
    0.63,
    0.534
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.5Ob7F_t087kLOLYkvd88vQ&pid=News&w=700": {
+  "w": 700,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700": {
   "w": 700,
