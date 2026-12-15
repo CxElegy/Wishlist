@@ -1,32 +1,32 @@
 {
- "admin": "e18226c316cf",
- "admin-ai": "95c90ca91cbc",
+ "admin": "17d9f63820cf",
+ "admin-ai": "1437bdfea504",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "01d8f45e"
+   "766c1b80"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "714c0e54"
+   "fd23a7f6"
   ]
  },
- "admin-boards": "95d10b397bd3",
+ "admin-boards": "d09c5a6b9ad2",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "67f025a2"
+   "86c4206c"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "cad5ae23c886",
+ "admin-emblem": "889c046c79f5",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "3b3ced36"
+   "fd053619"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "6316b0809761",
+ "admin-now": "8b3da2f36ce8",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "0ae66b73"
+   "096e4aa5"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "928f167f"
+   "956471f1"
   ],
   "term-panel": [
    "ライブログ",
-   "2adfb71e"
+   "32b03545"
   ]
  },
- "admin-system": "c626942f7444",
+ "admin-system": "25e1044cdd18",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "771d28ef"
+   "f916d42a"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "556144ef"
+   "41ff9726"
   ]
  },
  "admin_marks": {},
- "heat": "2290011cb0bb",
+ "heat": "c1d9bd929c51",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "b775c9c5"
+   "ceb57ff7"
   ],
   "ranking": [
    "ランキング",
-   "0bc880ea"
+   "b652d5e5"
   ]
  },
- "index": "c5b3d972a47a",
+ "index": "a34e1e5fbffa",
  "index_marks": {
   "front": [
    "トップ",
-   "426240fa"
+   "8567fae7"
   ],
   "picks": [
    "気になるかも？",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "77b1b3c3"
+   "1427acb9"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "35c54211"
+   "22c812c1"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -196,6 +196,6 @@
    "ac2f2df1"
   ]
  },
- "updated": "12.15 20:53",
+ "updated": "12.15 20:56",
  "wishlist": "d934bbb1daa3"
 }
