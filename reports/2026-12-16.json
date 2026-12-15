@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "779e2f0748a7",
+ "edit_sig": "fe56fda33fe6",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -528,17 +528,21 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "クレタの信頼イベント「あなたが甘く願うまで」ランクアップ3 の攻略まとめ。",
      "date": "2026-12-15",
-     "n": 1,
+     "headline": "【ゼンゼロ】信頼イベント/クレタ「あなたが甘く願うまで（Until You Plead Sweetly）」ランクアップ3",
+     "highlight": "クレタ",
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
+     "image_via": "作品封面",
      "source": "Howl.Link",
-     "title": "【ゼンゼロ】信頼イベント/クレタ「あなたが甘く願うまで（Until You Plead Sweetly）」ランクアップ3 [Trust Event,Koleda,ZZZero]",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZRXNJamZ6czJmRW5NeUpUUHJzWEo3U2pxZ3JxOEJXUGFZQThyTHNNbVpQR21KQkVMa24w?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
+     "url": "https://t.co/ippkxFRWuZ",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
