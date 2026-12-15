@@ -2,7 +2,7 @@
  "http://j.people.com.cn/NMediaFile/2026/1215/FOREIGN1797313837042KQ5VM5H6AS.jpg": {
   "w": 1080,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "http://n.sinaimg.cn/sinakd/sni/486/w1638h2048/20261210/6819-4413a44c979bd994f6c6fd71836b68de.jpg": {
@@ -865,6 +865,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp": {
+  "w": 800,
+  "h": 500,
+  "target": 720,
   "v": 3
  },
  "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg": {
@@ -5913,6 +5919,12 @@
  "https://portal.auone.jp/media/thumbnails/2026/12/11/https___news_jp_i_1503913115375666081_w640.webp": {
   "w": 640,
   "h": 351,
+  "target": 720,
+  "v": 3
+ },
+ "https://portal.auone.jp/media/thumbnails/2026/12/11/https___vague_style_post_482389_w1200.webp": {
+  "w": 1200,
+  "h": 800,
   "target": 720,
   "v": 3
  },

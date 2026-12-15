@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "edit_sig": "9cee79eafaf8",
+ "edit_sig": "ee2e188eacd3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -140,22 +140,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 6,
-     "source": "共同通信PRワイヤー",
-     "title": "FIS公認スノーボード・スロープスタイル国際大会 「COWDAY SLOPE 2027」開催決定",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tUU9nWDIyRW9KWFVMMVhJdmdRcjRNamFuRUxrNllBWVdjZDA0S0FNRHVBR0pjbUZPeGFKN1M2ZS1US05fb245YVF5dmRvcnc5bVlfUjhCMlVtQmc?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 7,
-     "source": "人民網日本語版",
-     "title": "9割引きの航空券も スキー場がある都市に向かう国内線が中国で人気に",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KcmZWMV9Yb3Btc2EtdXgwRDNhbHdmbWhFdGM5ZVlvdlNkNjRJSUp5M1VETjVIZHJRLWZBem5scDh6TlVqNXE4Y0x5R2QyTkE1Q29aaXhQRkFocjhhdF9CeFUwYU5Cdnc?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -196,6 +180,26 @@
      "image": "https://image.p-c2-x.abema-tv.com/image/programs/js_113346-L/thumb001.png?height=720&quality=75&version=1795513248&width=1280",
      "image_via": "og:image",
      "url": "https://abema.tv/live-event/d7763eee-08e1-493f-892a-234230579cae",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "FIS公認スノーボード・スロープスタイル国際大会 「COWDAY SLOPE 2027」開催決定",
+     "highlight": "開催決定",
+     "image": "https://kyodonewsprwire.jp/prwfile/release/M101892/202612112167/_prw_PI1lg_tG564r8K.jpg",
+     "image_via": "og:image",
+     "url": "https://kyodonewsprwire.jp/release/202612112167",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "9割引きの航空券も スキー場がある都市に向かう国内線が中国で人気に",
+     "highlight": "",
+     "image": "http://j.people.com.cn/NMediaFile/2026/1215/FOREIGN1797313837042KQ5VM5H6AS.jpg",
+     "image_via": "og:image",
+     "url": "http://j.people.com.cn/n3/2026/1215/c94475-20529582.html",
      "weight": "normal"
     }
    ],
