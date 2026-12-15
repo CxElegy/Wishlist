@@ -8,7 +8,6 @@
   "https://andro-news.com/en/is-it-worth-buying-a-used-galaxy-s25-ultra-at-the-end-of-2026/": "https://andro-news.com/wp-content/uploads/2026/11/galaxy-s25-ultra.png",
   "https://article.auone.jp/8b6d2531-b7d0-467a-87b8-50549ef4c7b5": "https://portal.auone.jp/media/thumbnails/2026/12/11/https___vague_style_post_482389_w1200.webp",
   "https://chejiahao.m.autohome.com.cn/info/26725879": "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png",
-  "https://dmksnowboard.com/fwt-japan-zone-fwt-18-ski-resorts-2026-2027/": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/fwt-japan-zone-fwt-18-ski-resorts-2026-2027.jpg",
   "https://en.fnnews.com/news/202612141705042612": "https://image.fnnews.com/resource/media/image/2026/12/14/202612141023320591_l.jpg",
   "https://enews.imbc.com/News/ViewAmp/528011": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/13/c9067da0-cfbb-439d-aaa9-28beb4a807f6.jpg",
   "https://finalweapon.net/2026/12/09/honkai-nexus-anima-final-closed-beta-preview/": "https://i0.wp.com/finalweapon.net/wp-content/uploads/2026/12/honkai-nexus-anima-final-closed-beta-preview-featured.webp?fit=4326%2C2433&ssl=1",
@@ -49,6 +48,7 @@
   "https://www.contentgrip.com/starbucks-cinnamoroll-plush-blind-boxes/": "https://contentgrip-media.b-cdn.net/featured/Starbucks-and-Cinnamoroll-launch-reversible-blind-boxes.webp",
   "https://www.fanbolt.com/192793/from-has-wrapped-its-fifth-and-final-season-and-it-returns-to-mgm-in-2027/": "https://www.bing.com/th?id=ONUT.gvtJ_yunFbGJxs1AD2t9Xg&pid=News&w=700",
   "https://www.fashion-press.net/news/154572": "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596",
+  "https://www.funliday.com/posts/hokkaido-ski-resorts/": "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp",
   "https://www.indexbox.io/blog/senior-cat-litter-market-forecast-to-2035-driven-by-rising-feline-life-expectancy-and-premium-pet-care-spending/": "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1797197483.webp",
   "https://www.inside-games.jp/article/2026/12/10/192416.html": "https://www.inside-games.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1818538.jpg",
   "https://www.juksy.com/article/157944": "https://assets.juksy.com/files/articles/157944/6b1fc42c44846.png",
@@ -1445,21 +1445,6 @@
   },
   {
    "batch": 5,
-   "because": "滑雪",
-   "date": "2026-12-15",
-   "hits": [],
-   "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/fwt-japan-zone-fwt-18-ski-resorts-2026-2027.jpg",
-   "kind": "board",
-   "score": 4,
-   "source": "DMKsnowboard",
-   "taste": [],
-   "title": "FWT JAPAN認定「ZONE FWT」が全国18スキー場に拡大！フリーライド競技への入り口を全国に整備",
-   "url": "https://dmksnowboard.com/fwt-japan-zone-fwt-18-ski-resorts-2026-2027/",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 6,
    "because": "FROM",
    "date": "2026-12-14",
    "hits": [],
@@ -1500,6 +1485,21 @@
    "taste": [],
    "title": "白銀のゲレンデを思わせる文字盤がいい。ロンジンのスキー限定クロノは、チタンとカーボンをまとった104gの自動巻き",
    "url": "https://article.auone.jp/8b6d2531-b7d0-467a-87b8-50549ef4c7b5",
+   "words": [],
+   "work": "滑雪"
+  },
+  {
+   "batch": 6,
+   "because": "滑雪",
+   "date": "2026-12-11",
+   "hits": [],
+   "image": "https://assets.funliday.com/posts/wp-content/uploads/2025/10/14172011/hokkaidoski17.png.webp",
+   "kind": "board",
+   "score": 4,
+   "source": "Funliday",
+   "taste": [],
+   "title": "【2026~27】北海道スキー場おすすめ10選！ニセコ・ルスツ・札幌から近いゲレンデも",
+   "url": "https://www.funliday.com/posts/hokkaido-ski-resorts/",
    "words": [],
    "work": "滑雪"
   },
@@ -1763,11 +1763,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1775,11 +1775,11 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ],
   [
