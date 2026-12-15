@@ -1273,6 +1273,57 @@
   "v": 3,
   "blur": 0.317
  },
+ "https://cdn.duckhub.co.kr/news/photo/202612/3002_13674_560.jpg": {
+  "w": 600,
+  "h": 600,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.427,
+  "local": "pics/2547fbf8282c2709.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    8,
+    10,
+    9,
+    12,
+    8,
+    8,
+    7,
+    7,
+    9,
+    8,
+    6
+   ],
+   [
+    3,
+    18,
+    4,
+    9,
+    7,
+    10,
+    7,
+    10,
+    11,
+    13,
+    9,
+    1
+   ]
+  ],
+  "c": "#c4b4ba",
+  "k": [
+   0.037,
+   0.074,
+   0.711,
+   0.67
+  ],
+  "p": null
+ },
  "https://cdn.essential-japan.com/wp-content/uploads/2025/10/chainsaw-man-film-music-vinyl-release-1.webp": {
   "w": 480,
   "h": 480,
@@ -1378,8 +1429,9 @@
  "https://cdn.gameple.co.kr/news/photo/202612/217266_252169_738.jpg": {
   "w": 800,
   "h": 562,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.359
  },
  "https://cdn.gamevu.co.kr/news/photo/202612/62883_106117_118.jpg": {
   "w": 600,

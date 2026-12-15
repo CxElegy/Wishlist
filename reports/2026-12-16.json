@@ -1,29 +1,34 @@
 {
  "date": "2026-12-16",
- "edit_sig": "d31a0c1092f8",
+ "edit_sig": "54fed77c19ba",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "엔씨 '아스오라'가 키츠네 가면을 쓴 전투 무녀 캐릭터 나가타니 카논을 공개했다.",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "www.duckhub.co.kr",
-     "title": "키츠네 가면과 춤추는 전투 무녀… 엔씨 '아스오라' 나가타니 카논 공개",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zd01lcFhsUFdOczItN3hoOFJMcVdqVllsVFBoT0c4MThMSzFBU3ZucUVxMTR4X29BQU1nSEdyN2VxNHpRY1RjNWY3V2d1YmNrb2Q2RHFOMk9vOVhibjJYb0pwdDQyeFk5Z0E?oc=5"
+     "headline": "키츠네 가면과 춤추는 전투 무녀… 엔씨 '아스오라' 나가타니 카논 공개",
+     "highlight": "나가타니 카논 공개",
+     "image": "https://cdn.duckhub.co.kr/news/photo/202612/3002_13674_560.jpg",
+     "image_via": "og:image",
+     "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3002",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 2,
-     "source": "게임플",
-     "title": "'아스오라' 출시 전 팬덤 원동력, 캐릭터 만화",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sZzhDeUo2cnF1b2M0eHZlNTE2M0luTkNyMUZYVnJmdDBvblo3bmVjWEhGc2RDcnJDcXdSQm0tX2YwS1NLRWE5ZmZxU3lva3pSbG9LcklqdDBveFQyNGNReGVZYnpoLThTNkNQUg?oc=5"
+     "headline": "'아스오라' 출시 전 팬덤 원동력, 캐릭터 만화",
+     "highlight": "",
+     "image": "https://cdn.gameple.co.kr/news/photo/202612/217266_252169_738.jpg",
+     "image_via": "og:image",
+     "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217266",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
