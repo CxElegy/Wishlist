@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-15T20:32:50+00:00",
+ "checked": "2026-12-15T21:31:41+00:00",
  "fired": {
   "at": "2026-12-15T20:32:50+00:00",
   "results": {
@@ -142,69 +142,56 @@
     "sig": "bc86e907d44c"
    },
    "items": [
-    "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "dota2",
     "lib:iPhone",
-    "lib:ガンプラ",
     "lib:スプラトゥーン3",
     "lib:ゼルダの伝説",
     "lib:モンスターハンターワイルズ",
+    "lib:原神",
     "lib:呪術廻戦",
     "lib:葬送のフリーレン",
     "lib:鬼滅の刃",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-15T18:03:20+00:00",
+   "last_batch": "2026-12-15T21:05:05+00:00",
    "last_error": {},
    "need": true,
-   "prog": 87,
+   "prog": 164,
    "prog_day": "2026-12-16",
    "ripe": [
-    "GTA 6",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影"
+    "ILLIT",
+    "绝区零"
    ],
-   "sig": "bc86e907d44c",
+   "sig": "41546c250331",
    "token_cap": 1000000,
-   "tokens_today": 65909,
-   "why": "整理待ちの記事 179 件（20 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 123857,
+   "why": "整理待ちの記事 102 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian"
-   ],
-   "need": true,
-   "sig": "a0ded5f5bcb2",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -537,12 +524,12 @@
    "runs": 18
   },
   "2026-12-16": {
-   "batches": 8,
-   "cr": 2135303,
-   "cw": 57757,
-   "in": 53,
-   "out": 8099,
-   "runs": 1
+   "batches": 15,
+   "cr": 2969879,
+   "cw": 110395,
+   "in": 76,
+   "out": 13386,
+   "runs": 2
   }
  }
 }
