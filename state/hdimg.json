@@ -972,12 +972,6 @@
   "target": 720,
   "v": 3
  },
- "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
-  "w": 618,
-  "h": 348,
-  "target": 720,
-  "v": 3
- },
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
@@ -2023,6 +2017,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/insania-explained-retired-pro-scene-24837.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/korb3n-if-miposhka-returns-to-team-spirit-things-will-get-even-worse-24721.jpg": {
   "w": 1200,
   "h": 628,
@@ -2080,6 +2080,12 @@
  "https://i.guim.co.uk/img/media/5cecfc2574f75c6943f443d172c98f368a2b6da0/3_0_6652_5326/master/6652.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=b6daa871522bf3c108c0cc13eddca23e": {
   "w": 1200,
   "h": 1200,
+  "target": 1280,
+  "v": 3
+ },
+ "https://i.ntdtv.com/assets/uploads/2026/03/id104079680-GettyImages-2267657933-crop-868x488.jpg": {
+  "w": 868,
+  "h": 488,
   "target": 1280,
   "v": 3
  },
@@ -2438,62 +2444,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-mdpr.freetls.fastly.net/article/PfI2/wm/PfI2w3173TLURd1uwXOxAX0xoy54KZeVDWTgeW0BsZg.jpg?width=700&disable=upscale&format=auto&quality=80": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.566,
-  "local": "pics/ff8850ea74c18253.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    10,
-    8,
-    5,
-    6,
-    9,
-    8,
-    4,
-    7,
-    9,
-    13,
-    13,
-    8
-   ],
-   [
-    7,
-    13,
-    7,
-    5,
-    5,
-    6,
-    5,
-    11,
-    12,
-    7,
-    3,
-    20
-   ]
-  ],
-  "c": "#3c3d5e",
-  "k": [
-   0.06,
-   0.023,
-   0.975,
-   0.975
-  ],
-  "p": [
-   0.282,
-   0.063,
-   0.639,
-   0.818
-  ]
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
   "w": 1500,
   "h": 844,
@@ -2735,7 +2685,7 @@
   "target": 1280,
   "v": 3
  },
- "https://img.4gamers.com.tw/news-image/9118f466-2c7f-4c52-a2cd-204f4ed3fe43.jpg": {
+ "https://img.4gamers.com.tw/news-image/7ccbd675-b666-4d64-92a1-97b2f5a83e1c.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -6274,12 +6224,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q8.itc.cn/q_70/images03/20261215/95a592b68fe242bfb28bf73e865975b8.jpeg": {
-  "w": 900,
-  "h": 529,
-  "target": 1280,
-  "v": 3
- },
  "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur": {
   "w": 1200,
   "h": 630,
@@ -6374,12 +6318,6 @@
   "w": 1200,
   "h": 600,
   "target": 1280,
-  "v": 3
- },
- "https://s.yimg.com/lo/mysterio/api/fe24f76e66472e5f5f4ee860033a880c7461e75174c29392f51b30af03b4112d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fbabyou_nownews_com_883%2F318ce95fdb8eac21680e050f735232d2.png_up.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://sammyguru.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-SammyGuru-8-S-Pen.jpg": {
@@ -7116,6 +7054,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.9Ebv-FzVQVjR2JiVutXM1Q&pid=News&w=950": {
+  "w": 700,
+  "h": 519,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.9KZh_Jlv6HZXW1oHRkFd_Q&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7719,11 +7663,61 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.eoohA2EgW7p-43v5QB_1mA&pid=News&w=700": {
+ "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
-  "h": 442,
-  "target": 720,
-  "v": 3
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.54,
+  "local": "pics/ff419c4b75e745cd.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    8,
+    5,
+    6,
+    9,
+    8,
+    4,
+    7,
+    9,
+    13,
+    13,
+    8
+   ],
+   [
+    7,
+    13,
+    7,
+    5,
+    5,
+    6,
+    5,
+    11,
+    12,
+    7,
+    3,
+    20
+   ]
+  ],
+  "c": "#3d3d5e",
+  "k": [
+   0.06,
+   0.02,
+   0.975,
+   0.976
+  ],
+  "p": [
+   0.285,
+   0.051,
+   0.632,
+   0.828
+  ]
  },
  "https://www.bing.com/th?id=ONUT.gvtJ_yunFbGJxs1AD2t9Xg&pid=News&w=700": {
   "w": 700,
@@ -8516,12 +8510,6 @@
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {
   "w": 1200,
   "h": 630,
-  "target": 1280,
-  "v": 3
- },
- "https://www.techadvisor.com/wp-content/uploads/2026/12/3309530-0-87564900-1796814523-Xiaomi-18-title.jpeg?quality=50&strip=all&w=1024": {
-  "w": 1024,
-  "h": 576,
   "target": 1280,
   "v": 3
  },
