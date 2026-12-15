@@ -318,7 +318,9 @@
    "blurb": "周杰伦发布两首新曲预告，画面中出现向昆凌求婚的片段。",
    "weight": "lead",
    "refs": [
-    3
+    3,
+    40,
+    39
    ]
   },
   {
@@ -327,7 +329,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    38
    ]
   },
   {
@@ -336,7 +339,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    28
+    28,
+    37
    ]
   }
  ],
@@ -352,13 +356,17 @@
    "image": "https://static.invenglobal.com/upload/thumb/2026/12/14/c/n1797262975088931.jpg"
   },
   {
-   "headline": "일랜시아M 가세! 韓MMORPG '부활, 그 이상'",
-   "highlight": "",
+   "headline": "“WE ARE RAGNAROK!” GLOBAL MMORPG PHENOMENON RAGNAROK ZERO LAUNCHES JANUARY 19TH, OPEN BETA NOW UNDERWAY",
+   "highlight": "LAUNCHES JANUARY 19TH",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
-   ]
+    8
+   ],
+   "event": {
+    "date": "2027-01-19",
+    "label": "発売日"
+   }
   },
   {
    "headline": "VR MMORPG Eldramoor arrives to early access March 4, shares initial details on monetization and gameplay",
@@ -374,10 +382,10 @@
   "漫威电影": 230,
   "GTA 6": 92,
   "三星手机": 56,
-  "周杰伦": 36,
-  "MMORPG 新作": 5,
-  "哈利波特剧集": 11,
-  "绝区零": 12,
+  "周杰伦": 40,
+  "MMORPG 新作": 8,
+  "哈利波特剧集": 14,
+  "绝区零": 15,
   "gelato pique": 2,
   "dota2": 17,
   "ILLIT": 9,
@@ -389,7 +397,7 @@
   "あつ森": 1,
   "FROM": 1,
   "The Mandalorian": 1,
-  "A2O LITE": 3
+  "A2O LITE": 6
  },
  "哈利波特剧集": [
   {
@@ -399,7 +407,9 @@
    "weight": "lead",
    "refs": [
     1,
-    2
+    2,
+    14,
+    13
    ],
    "image": "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700"
   },
@@ -412,7 +422,8 @@
     6,
     4,
     11,
-    9
+    9,
+    12
    ]
   },
   {
@@ -483,6 +494,15 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  },
+  {
+   "headline": "『ゼンレスゾーンゼロ』Ver.3.4でロスカリファ編が最終決戦へ。3人のサンブリンガーが初めて肩を並べたメインストーリーをネタバレありで振り返る",
+   "highlight": "ロスカリファ編が最終決戦へ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -830,7 +850,26 @@
    "refs": [
     2,
     1,
-    3
+    3,
+    4
+   ]
+  },
+  {
+   "headline": "A2O LITEのAIJING、写真撮影中にメンバーを押しのけ「センターを奪った」と物議…「自己中心的すぎる」と批判の声",
+   "highlight": "物議",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "A2O LITE, 가을 소풍 영상 265만뷰…콘텐츠의 힘",
+   "highlight": "265만뷰",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ]

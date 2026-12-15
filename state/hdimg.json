@@ -62,13 +62,6 @@
   ],
   "p": null
  },
- "http://www.gameand.co.kr/news/photo/202612/16474_101493_1556.jpg": {
-  "w": 800,
-  "h": 534,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.277
- },
  "http://www.tvdaily.co.kr/upimages/gisaimg/202612/1797037912_1813284.jpg": {
   "w": 658,
   "h": 440,
@@ -1862,6 +1855,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dispatch.cdnser.be/cms-content/uploads/2026/12/15/12059e11-265b-45c3-9624-b5638e5eb81f.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/fwt-japan-zone-fwt-18-ski-resorts-2026-2027.jpg": {
   "w": 1000,
   "h": 707,
@@ -2444,6 +2443,62 @@
   "h": 810,
   "target": 1280,
   "v": 3
+ },
+ "https://img-mdpr.freetls.fastly.net/article/PfI2/wm/PfI2w3173TLURd1uwXOxAX0xoy54KZeVDWTgeW0BsZg.jpg?width=700&disable=upscale&format=auto&quality=80": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.566,
+  "local": "pics/ff8850ea74c18253.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    8,
+    5,
+    6,
+    9,
+    8,
+    4,
+    7,
+    9,
+    13,
+    13,
+    8
+   ],
+   [
+    7,
+    13,
+    7,
+    5,
+    5,
+    6,
+    5,
+    11,
+    12,
+    7,
+    3,
+    20
+   ]
+  ],
+  "c": "#3c3d5e",
+  "k": [
+   0.06,
+   0.023,
+   0.975,
+   0.975
+  ],
+  "p": [
+   0.282,
+   0.063,
+   0.639,
+   0.818
+  ]
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
   "w": 1500,
@@ -3433,6 +3488,12 @@
   "v": 3,
   "blur": 0.388
  },
+ "https://kagit-media.atreez.cc/uploads/2026-10-22/zrdkuvxctzo8hdvcl57qng4l.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://kagit-media.atreez.cc/uploads/2026-12-11/dvk1txr7dgw3uyilo460t3pu.jpg": {
   "w": 1600,
   "h": 900,
@@ -3522,7 +3583,7 @@
  "https://massivelyop.com/wp-content/uploads/2026/12/eldramoor-angy-lizard-mage.jpg": {
   "w": 880,
   "h": 290,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2026/12/hollowed-oath.jpg": {
@@ -7571,62 +7632,6 @@
    0.136,
    0.716,
    0.433
-  ]
- },
- "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.54,
-  "local": "pics/ff419c4b75e745cd.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    10,
-    8,
-    5,
-    6,
-    9,
-    8,
-    4,
-    7,
-    9,
-    13,
-    13,
-    8
-   ],
-   [
-    7,
-    13,
-    7,
-    5,
-    5,
-    6,
-    5,
-    11,
-    12,
-    7,
-    3,
-    20
-   ]
-  ],
-  "c": "#3d3d5e",
-  "k": [
-   0.06,
-   0.02,
-   0.975,
-   0.976
-  ],
-  "p": [
-   0.285,
-   0.051,
-   0.632,
-   0.828
   ]
  },
  "https://www.bing.com/th?id=ONUT.eBUaNJkw1OwxXPu0xDoSkQ&pid=News&w=1200": {
