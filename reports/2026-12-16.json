@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "6257df4e4149",
+ "edit_sig": "2a526ec69aa4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -224,7 +224,7 @@
      "date": "2026-12-15",
      "headline": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
      "highlight": "27日オープン",
-     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216224340",
+     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216224856",
      "image_via": "og:image",
      "url": "https://www.hokkaido-np.co.jp/article/1427042/",
      "weight": "lead"
@@ -450,9 +450,8 @@
      },
      "headline": "ILLITは12/23・24・26・27ららアリーナ｜指定席15,000円・南船橋駅から徒歩6分・駐車場なし",
      "highlight": "12/23・24・26・27",
-     "image": null,
-     "source": "ジモはる",
-     "source_icon": "https://www.google.com/s2/favicons?domain=jimoharu.net&sz=128",
+     "image": "https://jimoharu.net/wp-content/uploads/2026/11/ec-photo-107038.jpg",
+     "image_via": "og:image",
      "url": "https://jimoharu.net/illit-lalaarena-1223-1227-2026/",
      "weight": "normal"
     },
@@ -714,17 +713,19 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "ninten-switch.com",
-     "title": "「カップ＆ソーサー 喫茶ハトの巣 あつまれ どうぶつの森」についてNintendo Store上で原産国表示に関する誤りがあったことが判明",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lMl84MWpsVW1kVlNPZzZlR2wzUTB5cGVDdWVEWVhpV0dSMDVhN05QSlhOMi1CcVRtS2ZQNlZ6eHlaZ2N3ajY1aTA1bUhMTFlzZGt4V01DZjlPUVJWOTdXLXRXM1Iyd2Q5X3V3Wlln?oc=5"
+     "headline": "「カップ＆ソーサー 喫茶ハトの巣 あつまれ どうぶつの森」についてNintendo Store上で原産国表示に関する誤りがあった",
+     "highlight": "原産国表示に関する誤り",
+     "image": "https://ninten-switch.com/wp-content/uploads/2026/12/cup-saucer-doubutsu-mori-gensankoku1.jpg",
+     "image_via": "og:image",
+     "url": "https://ninten-switch.com/cup-saucer-doubutsu-mori-gensankoku",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
