@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-16T06:36:36+00:00",
+ "checked": "2026-12-16T06:42:29+00:00",
  "fired": {
-  "at": "2026-12-16T05:36:42+00:00",
+  "at": "2026-12-16T06:42:29+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -127,19 +127,19 @@
    "edit": 15
   },
   "2026-12-16": {
-   "edit": 8
+   "edit": 9
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-16T05:36:42+00:00",
+    "at": "2026-12-16T06:42:29+00:00",
     "attempts": 1,
     "day": "2026-12-16",
-    "prog": 332,
-    "resp": "cse_01W4x6f58hzZqnXFkBhRLDms",
-    "sig": "02399c85459d"
+    "prog": 405,
+    "resp": "",
+    "sig": "34aee5a4f909"
    },
    "items": [
     "GTA 6",
@@ -148,7 +148,6 @@
     "The Mandalorian",
     "Vaundy",
     "dota2",
-    "gelato pique",
     "lib:ポケモンGO",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:将棋",
@@ -165,24 +164,23 @@
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-16T06:10:23+00:00",
+   "last_batch": "2026-12-16T06:16:57+00:00",
    "last_error": {},
    "need": true,
-   "prog": 402,
+   "prog": 405,
    "prog_day": "2026-12-16",
    "ripe": [
     "GTA 6",
     "ILLIT",
     "The Mandalorian",
     "dota2",
-    "gelato pique",
     "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "7c4de42db6be",
+   "sig": "34aee5a4f909",
    "token_cap": 1000000,
-   "tokens_today": 381309,
-   "why": "整理待ちの記事 159 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 382934,
+   "why": "整理待ちの記事 156 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -538,11 +536,11 @@
    "runs": 18
   },
   "2026-12-16": {
-   "batches": 30,
-   "cr": 6959090,
-   "cw": 350516,
-   "in": 192,
-   "out": 30601,
+   "batches": 31,
+   "cr": 7039041,
+   "cw": 351532,
+   "in": 194,
+   "out": 31208,
    "runs": 7
   }
  }
