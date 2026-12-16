@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "7ea09159dd1a",
+ "edit_sig": "b8068ae71b6a",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -280,17 +280,19 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "レゼ／ボムの製品サンプルが東京フィギュアギャラリーで展示されている。",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "hobby Watch",
-     "title": "アルティメットプレミアムマスターラインより『チェンソーマン レゼ篇』レゼ／ボムの製品サンプルが東京フィギュアギャラリーにて展示中",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13aVdWYzNscUJZVkd5MlB6WmNtVzJDeEFHdVlOZDJwRkE3OU9KaTlYUW8zSk1rTzFVZ0VkZFRDV0VITFBkengyc0lNMmtIRnJWWko0Qk5iLWtscGVUdnY2ZlUweU5SNkpJQ29V?oc=5"
+     "headline": "アルティメットプレミアムマスターラインより『チェンソーマン レゼ篇』レゼ／ボムの製品サンプルが東京フィギュアギャラリーにて展示中",
+     "highlight": "製品サンプルが東京フィギュアギャラリーにて展示中",
+     "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/329/main.jpg",
+     "image_via": "og:image",
+     "url": "https://hobby.watch.impress.co.jp/docs/special/2164329.html",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",

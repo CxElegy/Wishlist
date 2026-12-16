@@ -19,7 +19,6 @@
   "https://finance.biggo.com.tw/news/0c56c245-a474-46e5-aaad-9b0bdce93149": "https://img.biggo.com/8PagPa7u3oXPTLH2A4WQqm5SexKZdgJ_xge-cdyviNY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzBjNTZjMjQ1LWE0NzQtNDZlNS1hYWFkLTliMGJkY2U5MzE0OV8xNzk3MDc0OTE2X2RlZmF1bHQuanBn.jpg",
   "https://gamewith.jp/atsumori/": "https://img.gamewith.jp/article/thumbnail/rectangle_l/187052.png?date=1582018744",
   "https://gnn.gamer.com.tw/detail.php?sn=316815": "https://p2.bahamut.com.tw/B/2KU/99/c68c29d045c26327d4462fcec021idf5.WEBP",
-  "https://hobby.watch.impress.co.jp/docs/special/2164329.html": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/329/main.jpg",
   "https://korepo.com/archives/1742500": "https://korepo.com/wp-content/uploads/2026/12/330087_1280.jpg",
   "https://lee.hpplus.jp/100nintai/3832404/": null,
   "https://m.dongqiudi.com/ja/highlights/52844826": null,
@@ -944,27 +943,6 @@
   },
   {
    "batch": 1,
-   "because": "チェーンソーマン",
-   "date": "2026-12-16",
-   "hits": [],
-   "image": "https://hobby.watch.impress.co.jp/img/hbw/list/2164/329/main.jpg",
-   "kind": "board",
-   "liked": "劇場版「チェンソーマン レゼ篇」より「レゼ」プライズフィギュアが10月29日順次展開！デンジと夜の学校デートを楽しむ姿で立体化",
-   "score": 8,
-   "source": "hobby Watch",
-   "taste": [
-    [
-     "作品:チェーンソーマン",
-     5
-    ]
-   ],
-   "title": "アルティメットプレミアムマスターラインより『チェンソーマン レゼ篇』レゼ／ボムの製品サンプルが東京フィギュアギャラリーにて展示中",
-   "url": "https://hobby.watch.impress.co.jp/docs/special/2164329.html",
-   "words": [],
-   "work": "チェーンソーマン"
-  },
-  {
-   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-16",
    "hits": [],
@@ -1027,7 +1005,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-16",
    "hits": [
@@ -1156,7 +1134,7 @@
    "work": "绝区零"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "猫用品",
    "date": "2026-12-14",
    "hits": [],
@@ -1261,7 +1239,7 @@
    "work": "A2O LITE"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "漫威电影",
    "date": "2026-12-16",
    "hits": [],
@@ -1366,7 +1344,7 @@
    "work": "The Mandalorian"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "Vaundy",
    "date": "2026-12-16",
    "hits": [],
@@ -1465,7 +1443,7 @@
    "work": "滑雪"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "滑雪",
    "date": "2026-12-16",
    "hits": [],
@@ -1781,11 +1759,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1793,7 +1771,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
@@ -1801,7 +1779,7 @@
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
