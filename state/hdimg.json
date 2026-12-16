@@ -624,57 +624,6 @@
    1.0
   ]
  },
- "http://wx3.sinaimg.cn/middle/008vL3RIly1ijvm6vdf8cj30zu1f9140.jpg": {
-  "w": 1290,
-  "h": 1845,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/f1c67dea2b885793.webp",
-  "out": [
-   895,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    13,
-    11,
-    10,
-    9,
-    10,
-    9,
-    9,
-    9,
-    9,
-    7,
-    0
-   ],
-   [
-    11,
-    2,
-    7,
-    12,
-    7,
-    6,
-    12,
-    12,
-    10,
-    6,
-    11,
-    5
-   ]
-  ],
-  "c": "#ececec",
-  "k": [
-   0.066,
-   0.023,
-   0.85,
-   0.159
-  ],
-  "p": null
- },
  "http://wx3.sinaimg.cn/middle/647c8fabgy1ijx9rluzxfj211v0lanfr.jpg": {
   "w": 1363,
   "h": 766,
@@ -884,62 +833,6 @@
    0.204
   ]
  },
- "http://wx4.sinaimg.cn/middle/8b511c18gy1ik1soi7cz5j20m80xc40h.jpg": {
-  "w": 800,
-  "h": 1200,
-  "target": 720,
-  "v": 3,
-  "local": "pics/06ba6c823ed7b837.webp",
-  "out": [
-   800,
-   1200
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    5,
-    4,
-    14,
-    15,
-    15,
-    15,
-    13,
-    5,
-    4,
-    2,
-    4
-   ],
-   [
-    3,
-    3,
-    16,
-    22,
-    22,
-    8,
-    6,
-    6,
-    5,
-    3,
-    3,
-    4
-   ]
-  ],
-  "c": "#998176",
-  "k": [
-   0.058,
-   0.053,
-   0.909,
-   0.236
-  ],
-  "p": [
-   0.157,
-   0.087,
-   0.763,
-   0.723
-  ]
- },
  "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg": {
   "w": 900,
   "h": 600,
@@ -982,12 +875,6 @@
   "target": 720,
   "v": 3
  },
- "https://andro-news.com/wp-content/uploads/2026/12/Samsung-Galaxy-Fold8-1536x861.png": {
-  "w": 1536,
-  "h": 861,
-  "target": 1280,
-  "v": 3
- },
  "https://api.ananweb.jp/wp-content/uploads/2026/10/c0d961c1914919fabefc079ed1711471.jpg": {
   "w": 1200,
   "h": 630,
@@ -1003,6 +890,12 @@
  "https://asatan.com/uploads/content/image/341877/2_%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%A2%E3%82%A2.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets-prd.ignimgs.com/2026/10/03/avengers-doomsday-poster-witches-1791064594819.png?width=1280&format=jpg&auto=webp&quality=80": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -1069,6 +962,12 @@
  "https://attach.setn.com/newsimages/2019/08/22/2088229-PH.jpg": {
   "w": 600,
   "h": 338,
+  "target": 720,
+  "v": 3
+ },
+ "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
+  "w": 618,
+  "h": 348,
   "target": 720,
   "v": 3
  },
@@ -1929,12 +1828,6 @@
   "k": null,
   "p": null
  },
- "https://contents.oricon.co.jp/upimg/news/2500000/2499991/20261215_205239_p_o_11082521.jpg": {
-  "w": 1200,
-  "h": 961,
-  "target": 720,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/russos-confirm-avengers-doomsday-post-credit-scenes.webp": {
   "w": 1500,
   "h": 844,
@@ -2023,12 +1916,6 @@
   "w": 1962,
   "h": 1303,
   "target": 1280,
-  "v": 3
- },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/sapporo-ski-shuttle-2026.jpg": {
-  "w": 596,
-  "h": 842,
-  "target": 720,
   "v": 3
  },
  "https://doqvf81n9htmm.cloudfront.net/data/crop_article/196355/01_20261209165151.JPG_1140x855.jpg": {
@@ -2299,13 +2186,6 @@
   "target": 720,
   "v": 3
  },
- "https://image.fnnews.com/resource/media/image/2026/12/14/202612141023320591_l.jpg": {
-  "w": 800,
-  "h": 578,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.392
- },
  "https://image.gallery.play.jp/nkt-news/articles/d5f9580057054595b1dc0701252ec7be/cd3ad352-f8ca-4d19-8fb3-499826f6b43b.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -2405,12 +2285,6 @@
   "target": 1280,
   "v": 3
  },
- "https://images.caiwennews.com/images/news/20261210_22fe6ab5b7d24f65ae44fbfa3ec37589.jpeg": {
-  "w": 4032,
-  "h": 3024,
-  "target": 1280,
-  "v": 3
- },
  "https://images.complex.com/complex/image/upload/ar_1.91,c_fill,g_auto,q_auto,w_1200/sanity-new/aohfksoncfyxosgv0rwt": {
   "w": 1200,
   "h": 628,
@@ -2478,6 +2352,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.thedirect.com/media/article_full/hbos-harry-potter-series-is-officially-canonizing-dead-celebrities-as-hogwa_wIqnmat.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://images.thedirect.com/media/article_full/mandalorian-grogu-movie-dave-filoni.jpg": {
   "w": 1280,
   "h": 720,
@@ -2532,10 +2412,10 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jBbJR.img": {
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jCDey.img": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ja0V3.img": {
@@ -2657,12 +2537,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2jBsAs.img": {
-  "w": 1080,
-  "h": 548,
-  "target": 1280,
-  "v": 3
- },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jr5VZ.img": {
   "w": 1600,
   "h": 900,
@@ -2710,6 +2584,13 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://img.etnews.com/news/article/2026/12/10/news-p.v1.20261210.5679f02c673f47eaaf590d58f37c72b8_P1.png": {
+  "w": 538,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.389
  },
  "https://img.gamewith.jp/article/thumbnail/gamearticle/16721/rectangle/67166.png?t=1797192006": {
   "w": 600,
@@ -2950,6 +2831,12 @@
  "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg": {
   "w": 800,
   "h": 450,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.opencritic.com/article/o/UY1JmNG8bO2UUN4I5rtzQCSdQP0Mu6sE.jpg": {
+  "w": 1600,
+  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -3216,12 +3103,6 @@
  "https://imgpai.thepaper.cn/newpai/image/media/1796966941657_MWy6b2_1796967472487.jpg": {
   "w": 1038,
   "h": 1758,
-  "target": 1280,
-  "v": 3
- },
- "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
-  "w": 1200,
-  "h": 678,
   "target": 1280,
   "v": 3
  },
@@ -5633,7 +5514,7 @@
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
   "h": 835,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/f891b02d945f9714.webp",
   "out": [
@@ -6126,6 +6007,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/ca9006c774b16714f08c7b7e0d9b012b7208db7265686e49f6f9dc09750d3c30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F0f4c1f4293094fd96dbacc00c92f99e0.jpg_up.jpg": {
+  "w": 1200,
+  "h": 674,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/ca99274b4f08937ed2ba3e9fdd8261b91f1686bbf191c2a35e2a015fbf96f19f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_insight_694%2Fdbddec0f78d2a1ab4bc25a6950c04ffb.png_up.jpg": {
   "w": 1200,
   "h": 628,
@@ -6210,12 +6097,6 @@
   "target": 720,
   "v": 3
  },
- "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 1280,
-  "v": 3
- },
  "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/grand-theft-auto-vi-the-hague.jpg": {
   "w": 1280,
   "h": 720,
@@ -6234,7 +6115,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216081003": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216093715": {
   "w": 1000,
   "h": 667,
   "target": 1280,
@@ -6356,12 +6237,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/pokemon-pokopia-dlc-2-release-date.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-liberty-city-dlc-easter-egg.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6381,6 +6256,12 @@
   "v": 3
  },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/avengers_-doomsday-_-x-men.jpeg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 1280,
@@ -6417,12 +6298,6 @@
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-and-alastair-stout-looking-scared-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jonathan-majors-as-kang-in-ant-man-and-the-wasp-quantumania.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -6985,52 +6860,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.FHfzn7Meznjjgvmv9Umv1g&pid=News&w=404": {
-  "w": 404,
-  "h": 227,
-  "target": 720,
-  "v": 3,
-  "blur": 0.616,
-  "local": "pics/d6314875683c8df6.webp",
-  "out": [
-   720,
-   405
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    5,
-    8,
-    4,
-    7,
-    9,
-    9,
-    8,
-    11,
-    10,
-    11,
-    11
-   ],
-   [
-    9,
-    8,
-    9,
-    9,
-    11,
-    9,
-    15,
-    8,
-    8,
-    6,
-    5,
-    3
-   ]
-  ],
-  "c": "#938c79",
-  "k": null,
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.HFuYv_3IohmJ4PzbGHHWbg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7150,6 +6979,13 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.O0X_3i0zFeF6guFUuBc_Yw&pid=News&w=1200": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.322
+ },
  "https://www.bing.com/th?id=ONUT.OLN8gJYydvOxApssnPSQcQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7206,6 +7042,12 @@
    0.919
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600": {
+  "w": 600,
+  "h": 400,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.QB3wApP0HS0-m-3_v8e9Pw&pid=News&w=700": {
   "w": 700,
@@ -7627,6 +7469,57 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.oLLCdHVmY2bhV_AzjvxpWg&pid=News&w=900": {
+  "w": 700,
+  "h": 546,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.452,
+  "local": "pics/40f7cb7d0b52f92e.webp",
+  "out": [
+   1280,
+   998
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    14,
+    23,
+    16,
+    7,
+    5,
+    20,
+    11,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    15,
+    11,
+    11,
+    13,
+    9,
+    6,
+    6,
+    3,
+    3,
+    2,
+    4,
+    17
+   ]
+  ],
+  "c": "#535755",
+  "k": null,
+  "p": [
+   0.521,
+   0.302,
+   0.622,
+   0.478
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.oVkes4ZB05sroucxjfMUfg&pid=News&w=660": {
   "w": 660,
   "h": 338,
@@ -7701,6 +7594,13 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.vpKkO3jHeCVMf6GkM6a-zA&pid=News&w=1200": {
+  "w": 394,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.283
  },
  "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700": {
   "w": 700,
@@ -7960,12 +7860,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/08/gta-6-jason-on-phone.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/csgo-polystrike-mod-dota-2-source-2.jpg": {
   "w": 1600,
   "h": 900,
@@ -7973,6 +7867,12 @@
   "v": 3
  },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dendi-new-roster-dota-2-navi-tigers-1437.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-2-players-copping-massive-20-years-bans-following-update.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -8105,6 +8005,12 @@
   "w": 1200,
   "h": 686,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.indexbox.io/landing/img/blog/custom-report-v2/world-kw-senior-cat-litter-840-market-analysis-forecast-size-trends-and-insights-1797197483.webp": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://www.inside-games.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1818538.jpg": {
@@ -8276,12 +8182,6 @@
   "w": 1200,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://www.sxcntv.com/imgtuku/keji/13.jpg": {
-  "w": 900,
-  "h": 561,
-  "target": 1280,
   "v": 3
  },
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {

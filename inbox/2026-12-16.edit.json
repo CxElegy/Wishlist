@@ -94,17 +94,20 @@
  ],
  "_covered": {
   "漫威电影": 110,
-  "GTA 6": 35,
+  "GTA 6": 49,
   "A2O LITE": 5,
   "三星手机": 7,
-  "哈利波特剧集": 14,
+  "哈利波特剧集": 22,
   "Astrae Oratio": 2,
   "MMORPG 新作": 2,
   "周杰伦": 9,
   "チェーンソーマン": 3,
   "滑雪": 3,
   "ILLIT": 1,
-  "绝区零": 1
+  "绝区零": 1,
+  "dota2": 3,
+  "The Mandalorian": 2,
+  "猫用品": 2
  },
  "GTA 6": [
   {
@@ -118,12 +121,13 @@
    "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/10/Rockstar-Reveals-New-GTA-6-Features-for-Jason-and-Lucias-Relationship.jpg?w=1024"
   },
   {
-   "headline": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
-   "highlight": "PC ports",
+   "headline": "GTA 6 Players Have Found Yet Another Infinite Money Glitch",
+   "highlight": "Infinite Money Glitch",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    44,
+    36
    ]
   },
   {
@@ -132,7 +136,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    45
    ]
   },
   {
@@ -228,16 +233,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    21
    ]
   },
   {
-   "headline": "'Harry Potter' stars prove their lifelong fandom of the franchise ahead of HBO series premiere",
+   "headline": "HBO’s Harry Potter Series Is Officially Canonizing Dead Celebrities As Hogwarts Wizards",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    15,
+    20
    ]
   },
   {
@@ -246,7 +253,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    8
+    8,
+    16,
+    18
    ]
   },
   {
@@ -391,6 +400,66 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "DOTA2：新英雄破晓辰星上线，大招全图传送Q闪成核心操作",
+   "highlight": "新英雄破晓辰星上线",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Dota 2 players receiving absurdly long bans after latest ranked update",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Disney Removes 'The Mandalorian' From Under the Star Wars Umbrella Following Pedro Pascal's Box Office Flop, Unveiling New Sub-Brand",
+   "highlight": "Removes 'The Mandalorian' From Under the Star Wars Umbrella",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Grogu’s Order 66 flashback in The Mandalorian chapter 20",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "【もちまる日記引退】猫は動画撮影をどう感じていた？獣医師が願う愛猫の幸せと穏やかな暮らしとは？",
+   "highlight": "もちまる日記引退",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "內地90後女靠AI養貓月入十萬！每天兼職4小時副業收入超過正職",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
