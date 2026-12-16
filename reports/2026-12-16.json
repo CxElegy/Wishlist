@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "8c9f9dd4e7ee",
+ "edit_sig": "88252275e42a",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -450,9 +450,8 @@
      },
      "headline": "ILLITは12/23・24・26・27ららアリーナ｜指定席15,000円・南船橋駅から徒歩6分・駐車場なし",
      "highlight": "12/23・24・26・27",
-     "image": null,
-     "source": "ジモはる",
-     "source_icon": "https://www.google.com/s2/favicons?domain=jimoharu.net&sz=128",
+     "image": "https://jimoharu.net/wp-content/uploads/2026/11/ec-photo-107038.jpg",
+     "image_via": "og:image",
      "url": "https://jimoharu.net/illit-lalaarena-1223-1227-2026/",
      "weight": "normal"
     },
@@ -911,29 +910,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-15",
-     "n": 8,
-     "source": "Esports Charts",
-     "title": "PGL Wallachia Season 14 - Dota 2 - 視聴率、概要、賞金総額",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uMkx6UlhmY182LWEzMzJPZ25iRnAzVEhZQThKZDVZMXNoS0x3NmJMYmFxaUJRTnUtVlpHdHplRUF4UmNjN2pfaDNJdXRHRFNXNDdNX1FQbmJPc0ZjRWNlNlc3LTV1VVdlQkhzUlJ6c3pOME0?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 9,
-     "source": "Decrypt",
-     "title": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnFIVU8ta2x4UW1xS3FXN0lyTGRUU1hQaXV3M2JwTUxPWk56NVNtTHdrejJHanQ3V01vRnE4SVJEeEVRc01uREZrZHIyUmUzRmExa2pLcndudFNYSDR1MTRiRDVRTHhKbC1WcmRhLTlCNUxqMnpnanZwRTU2ZmFwdWtDamtYNnVfazUzN2Z3?oc=5"
-    },
-    {
-     "date": "2026-12-12",
-     "n": 10,
-     "source": "手机新浪网",
-     "title": "29 比 29 的窒息战，两支全无冠队伍闯入决赛|霸气队|查理斯|超哥|南枫|小刘|dota2_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVTmYzNG9XZTJJWEwxcmRxTHB1aDdKT1VMZ0tWLWdxSXgzOGpzNnJLX1h1bnhfbjVicHVDU0tHZFI0dkFOai1JcWN0eGt1VWZvUmx3Y0VmVGgwdVpTQzc1Nm5fUQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -956,6 +932,17 @@
      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-2-players-copping-massive-20-years-bans-following-update.jpg",
      "image_via": "og:image",
      "url": "https://www.dexerto.com/dota2/dota-2-players-receiving-absurdly-long-bans-latest-ranked-update-1037298/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "PGL Wallachia Season 14 - Dota 2 - 視聴率、概要、賞金総額",
+     "highlight": "",
+     "image": null,
+     "source": "Esports Charts",
+     "source_icon": "https://www.google.com/s2/favicons?domain=escharts.com&sz=128",
+     "url": "https://escharts.com/ja/tournaments/dota2/pgl-wallachia-season-14",
      "weight": "normal"
     }
    ],
