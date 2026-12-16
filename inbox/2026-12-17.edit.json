@@ -71,6 +71,47 @@
   }
  ],
  "_covered": {
-  "漫威电影": 32
- }
+  "漫威电影": 32,
+  "GTA 6": 15
+ },
+ "GTA 6": [
+  {
+   "headline": "《GTA 6》成就害Xbox玩家再遭停權，距微軟宣布修正僅一天",
+   "highlight": "Xbox玩家再遭停權",
+   "blurb": "《GTA 6》の実績が原因で Xbox プレイヤーが再びアカウント停止に。マイクロソフトが修正を発表してからわずか 1 日後のこと。",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "image": "https://images.martincid.com/2026/12/xbox-1200x675.jpg"
+  },
+  {
+   "headline": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Arthur Morgan has been modded into GTA 6 complete with his RDR2 interactions",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "GTA 6 glitch lets players register a tank and they can even customize it",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    14
+   ]
+  }
+ ]
 }
