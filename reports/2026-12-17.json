@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "4f7012bf3d79",
+ "edit_sig": "7ea09159dd1a",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -529,17 +529,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "「Billboard Global Excl. U.S.」30位、「Billboard Global 200」61位にランクイン。「2026年ベストK-POPソング25選」にも選出。",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "K-PLAZA",
-     "title": "ILLIT「You’re Under Arrest」、米Billboardのグローバルソングチャートで順位が大幅上昇！ 「Billboard Global Excl. U.S.」30位、「Billboard Global 200」61位にランクイン 「2026年ベストK-POPソング25選」にも選出",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2SGZEVGJDVUtvWVNDS2o1S3BWbVJSTkVQbXoyei1MbnhTTldfVTUtVDBhbm5raU4zRDQxcnFleld6YXVKODVGMnNrR1ExQzBpSDRna2dUV24?oc=5"
+     "headline": "ILLIT「You’re Under Arrest」、米Billboardのグローバルソングチャートで順位が大幅上昇！",
+     "highlight": "順位が大幅上昇",
+     "image": "https://k-plaza.com/wp-content/uploads/2026/12/1527b362bed6a3a9b5b9e6a374b521d1.jpg",
+     "image_via": "og:image",
+     "url": "https://k-plaza.com/2026/12/illit-261216.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
