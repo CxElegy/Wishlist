@@ -1487,6 +1487,12 @@
   "v": 3,
   "blur": 0.408
  },
+ "https://cdn.theplaylist.net/wp-content/uploads/2026/12/16101457/AVENGERS-SECRET-WARS_DECEMBER-17-2027_IMAX_THE-HUNT-FOR-GOLLUM_.jpg": {
+  "w": 1200,
+  "h": 730,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.upmedia.mg/upfile/img/2026/1207/202612071902161261.webp": {
   "w": 1200,
   "h": 800,
@@ -1719,6 +1725,12 @@
   "target": 720,
   "v": 3
  },
+ "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://fnn.ismcdn.jp/mwimgs/a/d/-/img_adc82449a6f3565e8dd057ec39c8151633454.jpg": {
   "w": 640,
   "h": 360,
@@ -1768,6 +1780,12 @@
   "v": 3
  },
  "https://helios-i.mashable.com/imagery/articles/01qsPAjSi69LteSEkIHtJeq/hero-image.fill.size_1200x675.v1794995038.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://helios-i.mashable.com/imagery/articles/03H3DSGaN2Fik23XA1eSPBO/hero-image.fill.size_1200x675.v1797435348.jpg": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -5913,6 +5931,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static-cdn.nextapple.tw/prod/2026-12/AF9E5FB82969CBCDAB2BF075EBDA86D3/f95fa5d6f086dac0fa8c051957b35bb5_1280.jpeg": {
+  "w": 1280,
+  "h": 654,
+  "target": 1280,
+  "v": 3
+ },
  "https://static.cnbetacdn.com/article/2026/1211/5b69f71babb9f3b.webp": {
   "w": 2153,
   "h": 1176,
@@ -6620,52 +6644,6 @@
    0.737,
    0.832
   ]
- },
- "https://www.bing.com/th?id=ONUT.BEkBWB1d-bNtYt7fR4OdYA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.49,
-  "local": "pics/43dd5dd9827b15bb.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    7,
-    9,
-    6,
-    7,
-    12,
-    18,
-    12,
-    4,
-    6,
-    11,
-    6
-   ],
-   [
-    6,
-    5,
-    6,
-    7,
-    7,
-    7,
-    10,
-    13,
-    14,
-    6,
-    6,
-    12
-   ]
-  ],
-  "c": "#5d554c",
-  "k": null,
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.C-LC96qXGfVdNwKO-8hX3g&pid=News&w=700": {
   "w": 700,
