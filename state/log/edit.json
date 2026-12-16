@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-15T03:39:08+00:00",
-"text": "2026-12-15 第 1 バッチを出刊：FROM、The Mandalorian、Vaundy、哈利波特剧集（4 版面・7 本・今日の整理待ちは全部終わり） · token 新規入力 4.6万・キャッシュ読み 50.2万・出力 2,478",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.47,
-"mem_total": 16868548608,
-"mem_free": 15896784896,
-"disk_used": 10450108416,
-"disk_free": 63360413696,
-"disk_total": 73810522112,
-"peak": 683659264
-},
-"batch": 1,
-"boards": [
-"FROM",
-"The Mandalorian",
-"Vaundy",
-"哈利波特剧集"
-],
-"stories": 7,
-"left": 0,
-"edited": 18,
-"run": 1797305656.044066,
-"tok": {
-"in": 15,
-"cw": 46008,
-"cr": 501797,
-"out": 2478,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 550298,
-"secs": 293,
-"run_tok": {
-"in": 15,
-"cw": 46008,
-"cr": 501797,
-"out": 2478,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-15T05:41:24+00:00",
 "text": "2026-12-15 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 8 版面） · token 新規入力 4.6万・キャッシュ読み 28.6万・出力 1,311",
 "level": "ok",
@@ -2044,5 +2000,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 80433
+},
+{
+"at": "2026-12-16T06:16:57+00:00",
+"text": "2026-12-16 第 6 バッチを出刊：gelato pique（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 1,018・キャッシュ読み 8.0万・出力 607",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.74,
+"mem_total": 16868511744,
+"mem_free": 15823122432,
+"disk_used": 10473336832,
+"disk_free": 63337185280,
+"disk_total": 73810522112,
+"peak": 739434496
+},
+"batch": 6,
+"boards": [
+"gelato pique"
+],
+"stories": 3,
+"left": 0,
+"edited": 16,
+"run": 1797399439.3458972,
+"tok": {
+"in": 2,
+"cw": 1016,
+"cr": 79951,
+"out": 607,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 81576,
+"secs": 2379,
+"run_tok": {
+"in": 21,
+"cw": 51589,
+"cr": 753146,
+"out": 4151,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

@@ -2305,6 +2305,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image.enuchi.jp/upload/20261215/images/thumb_pique_lapuan_gw_rcwb_winter.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://image.gallery.play.jp/nkt-news/articles/d5f9580057054595b1dc0701252ec7be/cd3ad352-f8ca-4d19-8fb3-499826f6b43b.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -2373,6 +2379,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.309
+ },
+ "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/f/8/f81ed_1682_a7e7871f_aea78484.jpg": {
   "w": 1200,
@@ -5657,12 +5669,13 @@
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000006-anmanmv-000-1-view.jpg?exp=10800": {
   "w": 553,
   "h": 800,
-  "target": 720,
+  "target": 1280,
   "v": 3,
+  "blur": 0.466,
   "local": "pics/0915436847b2ded6.webp",
   "out": [
-   553,
-   800
+   885,
+   1280
   ],
   "why": "期限付きの網址",
   "m": [
@@ -5670,11 +5683,11 @@
     0,
     2,
     6,
-    7,
+    8,
     23,
     24,
     21,
-    7,
+    6,
     2,
     3,
     4,
@@ -5692,16 +5705,16 @@
     4,
     4,
     8,
-    7
+    8
    ]
   ],
-  "c": "#81837b",
+  "c": "#81837c",
   "k": null,
   "p": [
-   0.238,
-   0.079,
-   0.693,
-   0.516
+   0.227,
+   0.069,
+   0.708,
+   0.537
   ]
  },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
@@ -6314,7 +6327,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216150344": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216151058": {
   "w": 1000,
   "h": 667,
   "target": 1280,

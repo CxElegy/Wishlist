@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "d242e4ba3d0e",
+ "edit_sig": "a3a18ac81ad7",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -316,7 +316,7 @@
      "date": "2026-12-15",
      "headline": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
      "highlight": "27日オープン",
-     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216150344",
+     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216151058",
      "image_via": "og:image",
      "url": "https://www.hokkaido-np.co.jp/article/1427042/",
      "weight": "lead"
@@ -814,31 +814,39 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "ライブドアニュース",
-     "title": "gelato pique cafe 渋谷ヒカリエ店 ディナーメニュー｜ガレットとワインを楽しむ夜のカフェ (2026年12月16日掲載)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHQWtyYXdremxsdzVMS1BTSFROU25PdnhQakRMSVhUN21yRFA3SXdyTjVsM1VFdFluYURnNXc2ZERTbU1mTGVlWVgzY3FBNWJKcmJ3VHV6aFVuVWFwTlE?oc=5"
+     "headline": "gelato pique cafe 渋谷ヒカリエ店 ディナーメニュー｜ガレットとワインを楽しむ夜のカフェ",
+     "highlight": "ディナーメニュー",
+     "image": "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg",
+     "image_via": "og:image",
+     "url": "https://news.livedoor.com/topics/detail/33069260/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "ジェラート ピケ・ラプアン カンクリ・GLOBAL WORKの冬のあったかグッズ4選",
+     "highlight": "",
+     "image": "https://image.enuchi.jp/upload/20261215/images/thumb_pique_lapuan_gw_rcwb_winter.jpg",
+     "image_via": "og:image",
+     "url": "https://enuchi.jp/14961/gelatopique-lapuankankurit-globalwork-winter-2026",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-16",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "声優・安元洋貴がまさかのシール帳デビュー!? ジェラピケカフェに続く“かわいい”一面に「集める気満々だ笑」「シール帳デビューですね…!!」（アニメ！アニメ！）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvZUN6X1JKSjUwSHJSQkQ3UGdab3lIVk5OV184ZG5Ma1dDdXRoNkxxamtXdXhqZmdHMnBuREZoNHUyT2Y1YzQ1T2c4bTl0TW5ZeURGT1g5cklhckJEWFE1WWozOFQ2U3RMbkNyN0M2NWJXZUhHRUlOQnlvR0NPRVE?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 3,
-     "source": "えんウチ",
-     "title": "ジェラート ピケ・ラプアン カンクリ・GLOBAL WORKの冬のあったかグッズ4選 子どもの頃のスヌーピーのブランケットは9,790円",
-     "url": "https://enuchi.jp/14961/gelatopique-lapuankankurit-globalwork-winter-2026"
+     "headline": "声優・安元洋貴がまさかのシール帳デビュー!? ジェラピケカフェに続く“かわいい”一面",
+     "highlight": "",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000006-anmanmv-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/d05e5fbed98f67c1fa963adb34bd347d51789e17",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
