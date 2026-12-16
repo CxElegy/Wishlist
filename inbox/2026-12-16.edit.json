@@ -120,7 +120,7 @@
   "漫威电影": 150,
   "GTA 6": 60,
   "A2O LITE": 5,
-  "三星手机": 7,
+  "三星手机": 16,
   "哈利波特剧集": 22,
   "Astrae Oratio": 2,
   "MMORPG 新作": 2,
@@ -210,7 +210,10 @@
    "weight": "lead",
    "refs": [
     1,
-    5
+    5,
+    8,
+    15,
+    16
    ],
    "image": "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768"
   },
@@ -240,6 +243,20 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "Galaxy S27 UltraのAP単価は47万ウォン…Exynos 2700との差は14万ウォン",
+   "highlight": "AP単価は47万ウォン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    9,
+    11,
+    13,
+    14,
+    10
    ]
   }
  ],
