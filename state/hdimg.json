@@ -884,62 +884,6 @@
    0.204
   ]
  },
- "http://wx4.sinaimg.cn/middle/8b511c18gy1ik1soi7cz5j20m80xc40h.jpg": {
-  "w": 800,
-  "h": 1200,
-  "target": 720,
-  "v": 3,
-  "local": "pics/06ba6c823ed7b837.webp",
-  "out": [
-   800,
-   1200
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    5,
-    4,
-    14,
-    15,
-    15,
-    15,
-    13,
-    5,
-    4,
-    2,
-    4
-   ],
-   [
-    3,
-    3,
-    16,
-    22,
-    22,
-    8,
-    6,
-    6,
-    5,
-    3,
-    3,
-    4
-   ]
-  ],
-  "c": "#998176",
-  "k": [
-   0.058,
-   0.053,
-   0.909,
-   0.236
-  ],
-  "p": [
-   0.157,
-   0.087,
-   0.763,
-   0.723
-  ]
- },
  "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg": {
   "w": 900,
   "h": 600,
@@ -1015,6 +959,12 @@
  "https://assets-prd.ignimgs.com/2026/12/15/gtavi-18-1797337357684.jpg?&format=jpg&auto=webp&quality=80": {
   "w": 3840,
   "h": 2160,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets.hldycdn.com/84344167-bb36-404b-9e57-7eaa3d93fb9d.jpeg": {
+  "w": 1105,
+  "h": 736,
   "target": 720,
   "v": 3
  },
@@ -2029,12 +1979,6 @@
   "w": 1962,
   "h": 1303,
   "target": 1280,
-  "v": 3
- },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/sapporo-ski-shuttle-2026.jpg": {
-  "w": 596,
-  "h": 842,
-  "target": 720,
   "v": 3
  },
  "https://doqvf81n9htmm.cloudfront.net/data/crop_article/196355/01_20261209165151.JPG_1140x855.jpg": {
@@ -3362,6 +3306,57 @@
   "target": 720,
   "v": 3
  },
+ "https://inews.gtimg.com/om_ls/OGkBC5llTnlhg0vdyagvzI5h-V7gw8nqsV5j3j2R0hsc4AA_330330/0": {
+  "w": 330,
+  "h": 330,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.687,
+  "local": "pics/2aefd6d0f804451b.webp",
+  "out": [
+   990,
+   990
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    15,
+    28,
+    15,
+    20,
+    14,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    3,
+    6,
+    8,
+    10,
+    14,
+    19,
+    13,
+    10,
+    7,
+    6,
+    5
+   ]
+  ],
+  "c": "#26376b",
+  "k": null,
+  "p": [
+   0.0,
+   0.074,
+   0.34,
+   0.561
+  ]
+ },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3725,12 +3720,6 @@
  "https://media.pitchfork.com/photos/6b1c2be5b23187570a204fa9/16:9/w_1280,c_limit/justice-weeknd-gta-vi-new-song-vice.JPG": {
   "w": 1280,
   "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://media.teepr.com/wp-content/uploads/2026/12/121406.jpg": {
-  "w": 1200,
-  "h": 638,
   "target": 720,
   "v": 3
  },
@@ -5654,6 +5643,56 @@
    0.573
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000006-anmanmv-000-1-view.jpg?exp=10800": {
+  "w": 553,
+  "h": 800,
+  "target": 720,
+  "v": 3,
+  "local": "pics/0915436847b2ded6.webp",
+  "out": [
+   553,
+   800
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    0,
+    2,
+    6,
+    7,
+    23,
+    24,
+    21,
+    7,
+    2,
+    3,
+    4,
+    0
+   ],
+   [
+    1,
+    14,
+    30,
+    23,
+    2,
+    2,
+    2,
+    3,
+    4,
+    4,
+    8,
+    7
+   ]
+  ],
+  "c": "#81837b",
+  "k": null,
+  "p": [
+   0.238,
+   0.079,
+   0.693,
+   0.516
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
   "h": 835,
@@ -6264,7 +6303,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216132233": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216142820": {
   "w": 1000,
   "h": 667,
   "target": 1280,
@@ -6551,12 +6590,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.398
- },
- "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/15/473ff923-e2a5-4911-9f19-e9cf8f13dabd.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
  },
  "https://tech-ish.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-all-colors.jpg": {
   "w": 1280,
@@ -6946,12 +6979,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.9OchGdM5UvIV4O8tfK7Yfg&pid=News&w=768": {
-  "w": 700,
-  "h": 317,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.9lYM7PoRijhxMSGUVGUwCw&pid=News&w=700": {
   "w": 700,
   "h": 472,
@@ -7203,12 +7230,6 @@
    0.919
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600": {
-  "w": 600,
-  "h": 400,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.QB3wApP0HS0-m-3_v8e9Pw&pid=News&w=700": {
   "w": 700,
@@ -7477,6 +7498,12 @@
    0.828
   ]
  },
+ "https://www.bing.com/th?id=ONUT.gFYxDqfgEvn9YLVpbsGOYQ&pid=News&w=690": {
+  "w": 393,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330": {
   "w": 330,
   "h": 330,
@@ -7630,9 +7657,9 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.oVkes4ZB05sroucxjfMUfg&pid=News&w=660": {
-  "w": 660,
-  "h": 338,
+ "https://www.bing.com/th?id=ONUT.mBpRX_PHs9oUeKu91xgxiw&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7690,6 +7717,12 @@
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.qcT2CnUvedHc7y6PadG73Q&pid=News&w=1024": {
+  "w": 700,
+  "h": 566,
   "target": 720,
   "v": 3
  },
@@ -8728,6 +8761,12 @@
    0.818
   ],
   "p": null
+ },
+ "https://x0.ifengimg.com/res/2026/90964C50B4D230A72EB47D943B94F7D17624FFDD_size44_w1080_h460.jpg": {
+  "w": 1080,
+  "h": 460,
+  "target": 1280,
+  "v": 3
  },
  "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/wp/wp-content/uploads/2026/12/luxury-card-winter-popup-lounge-ski-2026.jpg": {
   "w": 1200,
