@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "676d0a0ca7fa",
+ "edit_sig": "f9951ea9d3af",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -595,43 +595,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 4,
-     "source": "Happy Gamer",
-     "title": "Dota 2 Cosmic Chaos Guide: How Midway of Madness Co-op, Upgrades and Rewards Work",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZUstckZDcDQ0YlFreHhMcDVIYkhNdFQ3cnFDaS11TVlieGlQWTU5YmFDemhJcjh6VXdyR1VWTTBuUkdKRFV3QTRmT1RobnVQZDNJajJYNmU5Vzl0ajhXSXVxSEJTd21rRXdpUW1n?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 5,
-     "source": "Happy Gamer",
-     "title": "Dota 2 Patch Notes: 7.42a, December Updates and the Changes That Matter",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zRHlnb1NFYUMzVHQ5RERhUW1YQk9NVG9lVHlSVWtRWS1jNzhidGVOQkZyRUZUOFd1NkNZS0VxdzZKUkV3OUNuZ0FKalpoUWQ1ZnRWZFZ3TkJMa0xsNWZDaGhuZ3o?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 6,
-     "source": "Decrypt",
-     "title": "Dota 2: Indonesia vs Mongolia (BO1) - IESF World Championship Group A",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWtEQTJqZjF0SkNWNHpGbzhCOUdnUTNTOTlDdFo5Z3ZiZWdjdlVrcExkTEVZbUFpY015ZURNdVFFcGVEVWFnUndxYThlajJyckcta3c4RUNhZ1RHZmYyVG1aZDN5NVJTTnFBREZoenVQTElvcXZrRjhFZTQzaXY2VFU2RWM4U04zQUhueFlpVkJ4S2lnVS1tTWs1S2p5RWM?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 7,
-     "source": "Esports Charts",
-     "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5"
-    },
-    {
-     "date": "2026-12-12",
-     "n": 8,
-     "source": "Dexerto",
-     "title": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzhkQ05zSVZVUDUwRGg3TENBMU01NFAzRnYyTEVJc3hiQm9MNTBTOTVCV05wQzdFaGhWNFdJQVdQZS1xTVJUa3FWMm84YUt1Q0VTWkVVSHFQS05nUXFQU1BqXzdOaTZrQVhZTGg2Nk9xV080SmhPcWtha0RlY2tjRVZTdFYydWxnQzY2bi0xajNkeGUwYU8yOV9uRlhQV1psQkUtRDVHSQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -652,6 +615,37 @@
      "image": "https://happygamer.com/wp-content/uploads/2026/12/the-big-top-at-the-dark-carnival-in-dota-2.jpg",
      "image_via": "同一件事的别家报道 happygamer.com",
      "url": "https://esports.gg/guides/dota-2/dota-2-midway-of-madness-aghanim-rewards/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "Dota 2 Patch Notes: 7.42a, December Updates and the Changes That Matter",
+     "highlight": "7.42a",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/heroes-fighting-near-a-river-in-a-dota-2-match.jpg",
+     "image_via": "og:image",
+     "url": "https://happygamer.com/dota-2-patch-notes-7-42-198224/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-12",
+     "headline": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
+     "highlight": "20 year matchmaking bans",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-ban-2.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/dota2/dota-2-bug-causes-players-to-be-hit-with-20-year-matchmaking-bans-1095686/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+     "highlight": "",
+     "image": null,
+     "source": "Esports Charts",
+     "source_icon": "https://www.google.com/s2/favicons?domain=escharts.com&sz=128",
+     "url": "https://escharts.com/tournaments/dota2/dreamleague-season-30",
      "weight": "normal"
     }
    ],

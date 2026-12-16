@@ -97,7 +97,7 @@
   "MMORPG 新作": 3,
   "Vaundy": 2,
   "哈利波特剧集": 5,
-  "dota2": 3,
+  "dota2": 8,
   "gelato pique": 2,
   "滑雪": 2,
   "A2O LITE": 2,
@@ -274,7 +274,35 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    4
+   ]
+  },
+  {
+   "headline": "Dota 2 Patch Notes: 7.42a, December Updates and the Changes That Matter",
+   "highlight": "7.42a",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
+   "highlight": "20 year matchmaking bans",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
