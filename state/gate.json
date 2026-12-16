@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-16T17:18:05+00:00",
+ "checked": "2026-12-16T17:29:41+00:00",
  "fired": {
-  "at": "2026-12-16T15:33:07+00:00",
+  "at": "2026-12-16T17:29:41+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -128,20 +128,30 @@
   },
   "2026-12-16": {
    "edit": 12
+  },
+  "2026-12-17": {
+   "edit": 1
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-16T15:33:07+00:00",
+    "at": "2026-12-16T17:29:41+00:00",
     "attempts": 1,
-    "day": "2026-12-16",
-    "prog": 621,
-    "resp": "cse_01W4x6f9Pb3kKowVmeRQwN5c",
-    "sig": "ed416494f69c"
+    "day": "2026-12-17",
+    "prog": 0,
+    "resp": "",
+    "sig": "acd3e8cb5ac0"
    },
    "items": [
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "Vaundy",
+    "dota2",
+    "gelato pique",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
     "lib:ゼルダの伝説",
@@ -149,41 +159,60 @@
     "lib:モンスターハンターワイルズ",
     "lib:原神",
     "lib:呪術廻戦",
-    "lib:鬼滅の刃"
+    "lib:鬼滅の刃",
+    "あつ森",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-16T15:55:29+00:00",
    "last_error": {},
    "need": true,
    "prog": 0,
    "prog_day": "2026-12-17",
-   "ripe": [],
-   "sig": "637231053920",
+   "ripe": [
+    "GTA 6",
+    "MMORPG 新作",
+    "Vaundy",
+    "dota2",
+    "gelato pique",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影"
+   ],
+   "sig": "acd3e8cb5ac0",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 174 件（23 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
+   "items": [
     "BLEACH Mirrors High",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
     "チェーンソーマン",
+    "dota2",
     "哈利波特剧集",
     "漫威电影",
-    "绝区零"
+    "FROM",
+    "GTA 6",
+    "あつ森",
+    "Astrae Oratio",
+    "The Mandalorian",
+    "绝区零",
+    "ぐでたま",
+    "A2O LITE"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "4826c3bc8ce3",
+   "waiting": [
+    "Vaundy"
+   ],
+   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
