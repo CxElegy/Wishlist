@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-16T17:56:46+00:00",
+ "checked": "2026-12-16T18:18:22+00:00",
  "fired": {
   "at": "2026-12-16T17:29:41+00:00",
   "results": {
@@ -146,49 +146,30 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:スプラトゥーン3",
     "あつ森",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-16T15:55:29+00:00",
+   "last_batch": "2026-12-16T17:47:19+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 78,
    "prog_day": "2026-12-17",
-   "ripe": [
-    "GTA 6",
-    "MMORPG 新作",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影"
-   ],
-   "sig": "acd3e8cb5ac0",
+   "ripe": [],
+   "sig": "95d862a80699",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 174 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 66889,
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -550,6 +531,14 @@
    "in": 373,
    "out": 59749,
    "runs": 12
+  },
+  "2026-12-17": {
+   "batches": 3,
+   "cr": 1571181,
+   "cw": 58941,
+   "in": 39,
+   "out": 7909,
+   "runs": 1
   }
  }
 }
