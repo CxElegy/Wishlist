@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "34b12e5ea385",
+ "edit_sig": "4f7012bf3d79",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -451,24 +451,29 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "A2O LITE가 줄지어 선 모습과 무대를 앞둔 각오가 화제.",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "【一克拉】没人让a2olite上自拍课吗",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQUV0UTNsemctYWVaOTVONXItd09ZYXlGVEc3YjRqOXdpSEpXb3lSTW1INWtqTEp3eVJaTjZXNkRscnIxVmw3ODdRVEVVenUtbzZTenplYjlJMThfXzdmSkN5UQ?oc=5"
+     "headline": "`대세` A2O LITE, 줄맞춰 서는 모습도 너무 깜찍…\"무대도 파이팅\"",
+     "highlight": "",
+     "image": "https://img.mydaily.co.kr/photos/2026/12/15/2026121513073473544_x.jpg",
+     "image_via": "og:image",
+     "url": "https://www.mydaily.co.kr/page/view/2026121513075721104",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-16",
-     "n": 2,
-     "source": "마이데일리",
-     "title": "`대세` A2O LITE, 줄맞춰 서는 모습도 너무 깜찍…\"무대도 파이팅\"",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94V1llT3pLWGxsRVhma1hBT1ZoOTVwekluQzJCZ2JHXzlPajBPV3I1WnNfdEROS2psaFc1YjlrN0kyN192cy1EUy1JZEFzRDdST1pETjB6Q1Rjc0FFcnNpbjQ3TXozQQ?oc=5"
+     "headline": "【一克拉】没人让a2olite上自拍课吗",
+     "highlight": "",
+     "image": "http://wx2.sinaimg.cn/middle/008aSFtqly1ik35l1h9rwj30t8100tjh.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5376900357948517.html",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
