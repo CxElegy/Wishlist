@@ -72,7 +72,14 @@
  ],
  "_covered": {
   "漫威电影": 32,
-  "GTA 6": 15
+  "GTA 6": 15,
+  "周杰伦": 6,
+  "MMORPG 新作": 3,
+  "Vaundy": 2,
+  "哈利波特剧集": 5,
+  "dota2": 3,
+  "gelato pique": 2,
+  "滑雪": 2
  },
  "GTA 6": [
   {
@@ -111,6 +118,167 @@
    "refs": [
     8,
     14
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "周杰伦演唱会专线来啦",
+   "highlight": "演唱会专线",
+   "blurb": "周杰伦演唱会专线开通的消息。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "不止篮球，周杰伦受强直困扰仍接澳网邀约，发球很突出",
+   "highlight": "澳网邀约",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "周杰伦《红尘客栈》MV",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "Com2uS 新作 MMORPG《ASVALD：THE UNSEEN》事前預約開跑",
+   "highlight": "事前預約開跑",
+   "blurb": "Com2uS 新作 MMORPG《ASVALD：THE UNSEEN》事前預約開跑。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://p2.bahamut.com.tw/B/2KU/29/60c3d8f4a42f8634dd66ba4fbb21j8t5.PNG"
+  },
+  {
+   "headline": "究極のMMORPG『レイヴン2（RAVEN2）』新1vs1トーナメント「アリーナ」を実装！ クリスマスイベント「星明かりの雪原」も同時開催",
+   "highlight": "新1vs1トーナメント「アリーナ」",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Christmas and winter holiday events around the MMORPG genre, 2026 edition",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [],
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter fans told to avoid premiere amid Rowling protest fears",
+   "highlight": "avoid premiere",
+   "blurb": "Bosses behind the new Harry Potter TV series have warned fans to stay away from its premiere over a fear of protests.",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "HBO’s Harry Potter TV Show Gives Fans 3 New Ways to Experience the Magic",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Executive admits HBO has taken a massive bet on Harry Potter series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "headline": "Draco Malfoy star of new HBO Harry Potter series reveals advice he received from Tom Felton",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "The Dota 2 tournament at the IESF World Esports Championship 2026 kicks off tomorrow",
+   "highlight": "kicks off tomorrow",
+   "blurb": "IESF World Esports Championship 2026 の Dota 2 大会が開幕間近。",
+   "weight": "lead",
+   "refs": [
+    3,
+    1
+   ],
+   "image": "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december14-dreamleague-final-86ad569c1d3c-400x240.jpg"
+  },
+  {
+   "headline": "Dota 2 Midway of Madness: All Aghanim boss rewards explained",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "「着る毛布を超える暖かさ」ジェラピケの“スヌーピーパジャマ”が好評「自分へのご褒美に」「ふっくら柔らかな着心地」",
+   "highlight": "スヌーピーパジャマ",
+   "blurb": "ジェラピケのスヌーピーパジャマが好評、「ふっくら柔らかな着心地」との声。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "gelato pique cafeの新作ガレットで特別な夜を♡牛ホホ肉や海老とアボカドの贅沢な味わい",
+   "highlight": "新作ガレット",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "スキー場で深刻な雪不足 今後の雪は？",
+   "highlight": "深刻な雪不足",
+   "blurb": "各地のスキー場で深刻な雪不足。今後の降雪の見通しを伝える。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "雫石スキー場と雫石プリンスホテル、新ブランド「SNØVA」を始動",
+   "highlight": "「SNØVA」",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
