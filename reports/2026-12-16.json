@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "91694cd3c2a2",
+ "edit_sig": "899d9eb6cb93",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -979,36 +979,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 9,
-     "source": "마이데일리",
-     "title": "제이블랙이 왜 여기서 나와?...`니온 오프닝 주인공` A2O LITE 드디어 만났다",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44WGh6enFvd2RUU1ZVWDkzN2hwTnhGSlZwWU13N0tzZU54emMzZzNlN3I1dDFfOGNsZ2tKcC1Sd1pRWnFUT3ZEQUprekVubWt1UU0zWUV3Q2wxNUdjeS1fYWE3VFh2dw?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 10,
-     "source": "뉴스컬처",
-     "title": "[NC포토] 소녀시대? 주님시대...아일릿·A2O LITE까지 '더헤븐 C.C. 성탄 축제'",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOSi1GTy1ic21STHNaMFptMER4dnhqSC15d0N3NVpMWjlUSUJqZ1MySVFxN29tcENaQ1BsbVN1Mm1aU2VVeEtLOU1TYmRueTMzSmt6aVVqdHJiR0tBM1VnN3ByVS1Qdw?oc=5"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 11,
-     "source": "Herald Business",
-     "title": "Choreographer behind Lee Soo-man idol group's viral hit gets zero royalties",
-     "url": "https://biz.heraldcorp.com/article/10971891"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 12,
-     "source": "Kagit",
-     "title": "韩娱热议：M2MPD为A2O LITE成员OA出道直拍发起缩略图投票",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92ZWdFc3lBSVMwYkx1NmRCMXZYWHpfU3ZWTkFrU2RocUo2TkhlaDg1dENFQTFyWWgtN21sWVUwSnU2X29Gb3doT2dGbEdOaVY2Xzkza2dpOA?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1029,6 +999,26 @@
      "image": "https://www.wowkorea.jp/img/news/107/536956/453389_1280W.webp",
      "image_via": "og:image",
      "url": "https://www.wowkorea.jp/news/read/536956.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "Choreographer behind Lee Soo-man idol group's viral hit gets zero royalties",
+     "highlight": "zero royalties",
+     "image": "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261102.dce5fa3134a14ca18b8e9bd31d270296_P1.jpg",
+     "image_via": "og:image",
+     "url": "https://biz.heraldcorp.com/article/10971891",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "[NC포토] 소녀시대? 주님시대...아일릿·A2O LITE까지 '더헤븐 C.C. 성탄 축제'",
+     "highlight": "",
+     "image": "https://cdn.nc.press/news/photo/202612/633475_876598_5342.jpg",
+     "image_via": "og:image",
+     "url": "https://www.nc.press/news/articleView.html?idxno=633475",
      "weight": "normal"
     }
    ],

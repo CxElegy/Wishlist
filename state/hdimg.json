@@ -1361,8 +1361,9 @@
  "https://cdn.nc.press/news/photo/202612/633475_876598_5342.jpg": {
   "w": 600,
   "h": 453,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.41
  },
  "https://cdn.newsq.co.kr/news/photo/202612/501267_580589_423.jpg": {
   "w": 600,
@@ -7023,6 +7024,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261102.dce5fa3134a14ca18b8e9bd31d270296_P1.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
   "v": 3
  },
  "https://www.3elife.net/Uploads/Article/images/202612/02/1721535018123.jpg": {
