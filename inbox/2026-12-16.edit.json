@@ -164,18 +164,20 @@
   "GTA 6": 99,
   "A2O LITE": 8,
   "三星手机": 30,
-  "哈利波特剧集": 29,
+  "哈利波特剧集": 34,
   "Astrae Oratio": 2,
   "MMORPG 新作": 20,
   "周杰伦": 37,
   "チェーンソーマン": 4,
-  "滑雪": 3,
+  "滑雪": 7,
   "ILLIT": 5,
   "绝区零": 1,
   "dota2": 7,
   "The Mandalorian": 3,
-  "猫用品": 2,
-  "gelato pique": 3
+  "猫用品": 4,
+  "gelato pique": 3,
+  "BLEACH Mirrors High": 2,
+  "Vaundy": 1
  },
  "GTA 6": [
   {
@@ -345,7 +347,8 @@
    "refs": [
     1,
     21,
-    23
+    23,
+    32
    ]
   },
   {
@@ -377,7 +380,9 @@
    "weight": "normal",
    "refs": [
     26,
-    7
+    7,
+    30,
+    31
    ]
   }
  ],
@@ -577,6 +582,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "【雫石スキー場・雫石プリンスホテル】雪と光と音が出会う、雫石だけの冬へ。新ウィンターブランド「SNØVA」始動",
+   "highlight": "新ウィンターブランド「SNØVA」始動",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "THE ALPS HOTEL HAKUBA 於 2026 年 12 月 15 日盛大開幕",
+   "highlight": "12 月 15 日盛大開幕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "ILLIT": [
@@ -669,6 +692,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "『買わなければよかった』と思いがちな猫グッズ4選 後悔しやすい理由や購入前に確認しておきたいこと",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "ベローチェ、冬コミケ限定「黒ねこまっくろカレーセット」などを有明店で販売。限定アパレルや黒ねこグッズを先行販売",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "gelato pique": [
@@ -697,6 +738,30 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "BLEACH Mirrors High": [
+  {
+   "headline": "『BLEACHミラハイ』にウルキオラ・シファー登場。『声優と夜あそび』とのコラボ企画も実施",
+   "highlight": "ウルキオラ・シファー登場",
+   "blurb": "第4十刃のウルキオラ・シファーが『BLEACH Mirrors High』に登場。『声優と夜あそび』とのコラボ企画も実施される。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ],
+   "image": "https://cimg.kgl-systems.io/camion/files/97576/ogp_lpPS.jpg?x=1280"
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "「不思議な縁を感じます」Vaundyのコメントに川口春奈＆高杉真宙が感謝『ママせか』46億円＆330万人動員の大ヒット",
+   "highlight": "46億円＆330万人動員",
+   "blurb": "Vaundyのコメントに川口春奈と高杉真宙が感謝。『ママせか』は興行収入46億円・330万人動員の大ヒット。",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

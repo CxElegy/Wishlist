@@ -1018,6 +1018,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.hldycdn.com/84344167-bb36-404b-9e57-7eaa3d93fb9d.jpeg": {
+  "w": 1105,
+  "h": 736,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.hldycdn.com/d641886b-7477-49ef-b192-26330b4b573a.jpeg": {
   "w": 1477,
   "h": 1108,
@@ -1856,7 +1862,7 @@
  "https://cimg.kgl-systems.io/camion/files/97576/ogp_lpPS.jpg?x=1280": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg": {
@@ -5660,6 +5666,62 @@
    0.573
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000004-cine-000-1-view.jpg?exp=10800": {
+  "w": 800,
+  "h": 533,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.447,
+  "local": "pics/2fb7aaf99b1a81c6.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    9,
+    14,
+    14,
+    7,
+    4,
+    3,
+    9,
+    15,
+    8,
+    8,
+    7
+   ],
+   [
+    5,
+    8,
+    9,
+    11,
+    11,
+    11,
+    11,
+    8,
+    6,
+    6,
+    7,
+    7
+   ]
+  ],
+  "c": "#a296b0",
+  "k": [
+   0.008,
+   0.024,
+   0.492,
+   0.133
+  ],
+  "p": [
+   0.173,
+   0.105,
+   0.826,
+   0.493
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000006-anmanmv-000-1-view.jpg?exp=10800": {
   "w": 553,
   "h": 800,
@@ -5710,6 +5772,56 @@
    0.708,
    0.537
   ]
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000026-impgrw-000-1-view.jpg?exp=10800": {
+  "w": 960,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/bbc50fecec2827dc.webp",
+  "out": [
+   960,
+   640
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    7,
+    10,
+    11,
+    9,
+    9,
+    13,
+    9,
+    8,
+    9,
+    5,
+    6,
+    3
+   ],
+   [
+    0,
+    13,
+    7,
+    15,
+    13,
+    9,
+    7,
+    8,
+    12,
+    5,
+    11,
+    0
+   ]
+  ],
+  "c": "#ad8d84",
+  "k": [
+   0.763,
+   0.459,
+   0.867,
+   0.552
+  ],
+  "p": null
  },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
@@ -5782,6 +5894,12 @@
  "https://nokiapoweruser.com/wp-content/uploads/2026/08/galaxy-S27.jpeg": {
   "w": 683,
   "h": 1024,
+  "target": 720,
+  "v": 3
+ },
+ "https://p1-634a4370.imageflux.jp/w=768,f=webp:auto,q=78/https%3A%2F%2Fs3.ap-northeast-1.amazonaws.com%2Fdomingo-wp.production%2Fwp%2Fwp-content%2Fuploads%2F2026%2F11%2F17143351%2Fcfa01206e57d8c570528a941c1d3efee.jpg": {
+  "w": 768,
+  "h": 432,
   "target": 720,
   "v": 3
  },
@@ -6115,8 +6233,9 @@
  "https://prtimes.jp/img/24668/4239/resize/d24668-4239-724ba63a27b2f4864143-0.png": {
   "w": 650,
   "h": 294,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.357
  },
  "https://q0.itc.cn/images01/20261209/2b183d8873be49f798484f20fb4d7fcd.jpeg": {
   "w": 1242,
@@ -6170,6 +6289,12 @@
   "w": 640,
   "h": 480,
   "target": 720,
+  "v": 3
+ },
+ "https://s.eximg.jp/exnews/feed/nekochan/22/nekochan_cat51180/nekochan_cat51180_1.jpg": {
+  "w": 1000,
+  "h": 666,
+  "target": 1280,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/18a085f8db838c5e527a5a95f81c9d7cf473070d1e925e02a2d03b2a40d87cea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmashable_articles_863%2Fa83e630b79cd19cf9f100bdb5db6cca7.jpg": {
@@ -7273,6 +7398,12 @@
    0.919
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.P_jV3U4fYGR5KaupxPEFWQ&pid=News&w=600": {
+  "w": 600,
+  "h": 400,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.QB3wApP0HS0-m-3_v8e9Pw&pid=News&w=700": {
   "w": 700,
