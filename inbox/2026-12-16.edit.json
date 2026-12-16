@@ -171,13 +171,14 @@
   "チェーンソーマン": 4,
   "滑雪": 7,
   "ILLIT": 5,
-  "绝区零": 1,
+  "绝区零": 2,
   "dota2": 7,
   "The Mandalorian": 3,
   "猫用品": 4,
   "gelato pique": 3,
   "BLEACH Mirrors High": 2,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "日本顶级网球赛事": 1
  },
  "GTA 6": [
   {
@@ -632,6 +633,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "【ゼンゼロ】スタレコラボ イベント*メインストーリー+α",
+   "highlight": "スタレコラボ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ],
  "dota2": [
@@ -763,6 +773,18 @@
    "refs": [
     1
    ]
+  }
+ ],
+ "日本顶级网球赛事": [
+  {
+   "headline": "錦織圭「最後はしゃがめなかった」 長年痛みに苦しみ、昨年夏「心の限界が来た」＜男子テニス＞",
+   "highlight": "心の限界が来た",
+   "blurb": "男子テニスの元世界ランカー・錦織圭が、長年の痛みに苦しんだ末に迎えた昨夏の「心の限界」を語った。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00015002-tennisnet-000-1-view.jpg?pri=l&w=640&h=488&exp=10800"
   }
  ]
 }

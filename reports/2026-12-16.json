@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "057140358cfc",
+ "edit_sig": "8c89b1b37752",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -771,27 +771,27 @@
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-16",
-     "headline": "【ゼンゼロ】スタレコラボ イベント*メインストーリー+α",
-     "highlight": "",
-     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
-     "image_via": "作品封面",
-     "source": "Howl.Link",
-     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
-     "url": "https://t.co/gbm7rOd6mx",
-     "weight": "hero"
-    },
-    {
      "blurb": "クレタの信頼イベント「あなたが甘く願うまで」ランクアップ3 の攻略まとめ。",
      "date": "2026-12-15",
      "headline": "【ゼンゼロ】信頼イベント/クレタ「あなたが甘く願うまで（Until You Plead Sweetly）」ランクアップ3",
      "highlight": "クレタ",
-     "image": null,
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
+     "image_via": "作品封面",
      "source": "Howl.Link",
      "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/ippkxFRWuZ",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "【ゼンゼロ】スタレコラボ イベント*メインストーリー+α",
+     "highlight": "スタレコラボ",
+     "image": null,
+     "source": "Howl.Link",
+     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
+     "url": "https://t.co/gbm7rOd6mx",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
@@ -958,17 +958,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "男子テニスの元世界ランカー・錦織圭が、長年の痛みに苦しんだ末に迎えた昨夏の「心の限界」を語った。",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭「最後はしゃがめなかった」 長年痛みに苦しみ、昨年夏「心の限界が来た」＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/736a0442da17139be14eda67257eb08b5c2b9038"
+     "headline": "錦織圭「最後はしゃがめなかった」 長年痛みに苦しみ、昨年夏「心の限界が来た」＜男子テニス＞",
+     "highlight": "心の限界が来た",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00015002-tennisnet-000-1-view.jpg?pri=l&w=640&h=488&exp=10800",
+     "image_via": "AI 挑选",
+     "url": "https://news.yahoo.co.jp/articles/736a0442da17139be14eda67257eb08b5c2b9038",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
