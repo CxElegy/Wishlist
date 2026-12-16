@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-16T04:21:37+00:00",
+ "changed": true,
+ "checked": "2026-12-16T05:18:15+00:00",
  "fired": {
   "at": "2026-12-16T04:21:37+00:00",
   "results": {
@@ -143,33 +143,28 @@
    },
    "items": [
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:【推しの子】",
-    "lib:ポケットモンスター",
-    "lib:宇宙・ロケット",
-    "lib:温泉",
-    "チェーンソーマン"
+    "lib:ポケモンGO",
+    "lib:ミャクミャク",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:生成AI",
+    "lib:羽生善治",
+    "lib:藤井風"
    ],
-   "last_batch": "2026-12-16T02:58:45+00:00",
+   "last_batch": "2026-12-16T04:38:49+00:00",
    "last_error": {},
    "need": true,
-   "prog": 321,
+   "prog": 332,
    "prog_day": "2026-12-16",
-   "ripe": [
-    "MMORPG 新作",
-    "チェーンソーマン"
-   ],
-   "sig": "3728797a8a92",
+   "ripe": [],
+   "sig": "b108fd3b5a4b",
    "token_cap": 1000000,
-   "tokens_today": 280418,
-   "why": "整理待ちの記事 103 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 327173,
+   "why": "整理待ちの記事 100 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -525,12 +520,12 @@
    "runs": 18
   },
   "2026-12-16": {
-   "batches": 23,
-   "cr": 5632496,
-   "cw": 255777,
-   "in": 154,
-   "out": 24487,
-   "runs": 5
+   "batches": 25,
+   "cr": 6285895,
+   "cw": 299943,
+   "in": 173,
+   "out": 27057,
+   "runs": 6
   }
  }
 }
