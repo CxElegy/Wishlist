@@ -2061,12 +2061,6 @@
   "target": 720,
   "v": 3
  },
- "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt12863efe007e1513/6b1c5d5fdce80c6191a93bb1/vicecitygtabudgetfeatured.jpg?disable=upscale&width=1200&height=630&fit=crop": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://fnn.ismcdn.jp/mwimgs/a/d/-/img_adc82449a6f3565e8dd057ec39c8151633454.jpg": {
   "w": 640,
   "h": 360,
@@ -2677,12 +2671,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2juSqU.img": {
   "w": 1920,
   "h": 1439,
-  "target": 1280,
-  "v": 3
- },
- "https://img-s.msn.cn/tenant/amp/entityid/AA2jByXI.img": {
-  "w": 1080,
-  "h": 1920,
   "target": 1280,
   "v": 3
  },
@@ -5871,6 +5859,13 @@
   "target": 720,
   "v": 3
  },
+ "https://photo.newsen.com/news_photo/2026/12/16/202612161147472410_1.jpg": {
+  "w": 650,
+  "h": 498,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.403
+ },
  "https://pinnews.com.tw/wp-content/uploads/2026/12/pinnews-158005-oHkct3.jpg": {
   "w": 1200,
   "h": 801,
@@ -6219,10 +6214,22 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/ca9006c774b16714f08c7b7e0d9b012b7208db7265686e49f6f9dc09750d3c30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F0f4c1f4293094fd96dbacc00c92f99e0.jpg_up.jpg": {
+  "w": 1200,
+  "h": 674,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/ca99274b4f08937ed2ba3e9fdd8261b91f1686bbf191c2a35e2a015fbf96f19f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_insight_694%2Fdbddec0f78d2a1ab4bc25a6950c04ffb.png_up.jpg": {
   "w": 1200,
   "h": 628,
   "target": 1280,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/ee9a1ed8352a78fba7f75547ec4f7400731d7d0895834269e5f2f47a371aa817/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2Fcd1976e0a2ed85cbd8753b05f6a982d9.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/f704cccd4e7028fd391ed08e4fb5b46cd1a9eb7db639636e7a7d382fb5268079/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbr_331%2F94484ebdf7e0fcb15e4f2892157d2fe1.jpg": {
@@ -6309,6 +6316,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static.cnbetacdn.com/article/2026/1211/5b69f71babb9f3b.webp": {
+  "w": 2153,
+  "h": 1176,
+  "target": 720,
+  "v": 3
+ },
  "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/grand-theft-auto-vi-the-hague.jpg": {
   "w": 1280,
   "h": 720,
@@ -6327,7 +6340,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216151058": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216154630": {
   "w": 1000,
   "h": 667,
   "target": 1280,
@@ -6488,7 +6501,7 @@
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg?w=1600&h=900&fit=crop": {
@@ -6510,12 +6523,6 @@
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-and-alastair-stout-looking-scared-in-harry-potter-season-1.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gta-vice-city-stories-in-gta-6.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -6787,6 +6794,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796891177817_illit-jpg.webp": {
+  "w": 1000,
+  "h": 625,
+  "target": 720,
   "v": 3
  },
  "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796915918596_galaxy-s27-cropped-1796892573019.jpeg": {
@@ -8324,6 +8337,12 @@
   "w": 1920,
   "h": 1080,
   "target": 720,
+  "v": 3
+ },
+ "https://www.slashfilm.com/img/gallery/avengers-doomsday-rotten-tomatoes-score/l-intro-1797379423.jpg": {
+  "w": 1600,
+  "h": 899,
+  "target": 1280,
   "v": 3
  },
  "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000099000p_view.webp": {
