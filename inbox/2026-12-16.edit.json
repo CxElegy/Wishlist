@@ -175,7 +175,7 @@
   "チェーンソーマン": 4,
   "滑雪": 7,
   "ILLIT": 9,
-  "绝区零": 2,
+  "绝区零": 5,
   "dota2": 10,
   "The Mandalorian": 3,
   "猫用品": 4,
@@ -709,6 +709,30 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "「ゼンレスゾーンゼロ」Ver3.4アップデート記念配信「『廻れ。』in ゼンレスゾーンゼロ 〜天国も、地獄も、この一振りで。〜」【12月18日20:00開催】",
+   "highlight": "12月18日20:00開催",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    4
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "配信",
+    "time": "20:00"
+   }
+  },
+  {
+   "headline": "Zenless Zone Zero 3.4 Genesis Flare Bug Fix Brings 300 Polychrome",
+   "highlight": "300 Polychrome",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],

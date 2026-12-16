@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "88252275e42a",
+ "edit_sig": "e3ae672684c9",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -843,40 +843,15 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 4,
-     "source": "Dellows News",
-     "title": "UUUMマーケティング、「ゼンレスゾーンゼロ」Ver3.4記念配信を12月18日に開催",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VVzlmYWZmOExUZlFkeGpxbDRDS1I3dEtqcVo3bHpxUG9JWjN5WG9YX251UVQ4Q0E1Wk1kM3VkZ3dxUnB2Nmc4?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 5,
-     "source": "HappyGamer",
-     "title": "Zenless Zone Zero 3.4 Genesis Flare Bug Fix Brings 300 Polychrome",
-     "url": "https://happygamer.com/zenless-zone-zero-3-4-genesis-flare-bug-fix-300-polychrome-197866/"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-16",
-     "headline": "「ゼンレスゾーンゼロ」Ver3.4アップデート記念配信「『廻れ。』in ゼンレスゾーンゼロ 〜天国も、地獄も、この一振りで。〜」【12月18日20:00開催】",
-     "highlight": "",
-     "image": "https://www.uuum.co.jp/wp-content/uploads/2026/12/OGP-4.jpg",
-     "image_via": "og:image",
-     "url": "https://www.uuum.co.jp/news/187122",
-     "weight": "hero"
-    },
     {
      "blurb": "クレタの信頼イベント「あなたが甘く願うまで」ランクアップ3 の攻略まとめ。",
      "date": "2026-12-15",
      "headline": "【ゼンゼロ】信頼イベント/クレタ「あなたが甘く願うまで（Until You Plead Sweetly）」ランクアップ3",
      "highlight": "クレタ",
-     "image": null,
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_3.jpg?t=1796162924",
+     "image_via": "作品封面",
      "source": "Howl.Link",
      "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/ippkxFRWuZ",
@@ -891,6 +866,31 @@
      "source": "Howl.Link",
      "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
      "url": "https://t.co/gbm7rOd6mx",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "event": {
+      "date": "2026-12-18",
+      "label": "配信",
+      "time": "20:00"
+     },
+     "headline": "「ゼンレスゾーンゼロ」Ver3.4アップデート記念配信「『廻れ。』in ゼンレスゾーンゼロ 〜天国も、地獄も、この一振りで。〜」【12月18日20:00開催】",
+     "highlight": "12月18日20:00開催",
+     "image": "https://www.uuum.co.jp/wp-content/uploads/2026/12/OGP-4.jpg",
+     "image_via": "og:image",
+     "url": "https://www.uuum.co.jp/news/187122",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "Zenless Zone Zero 3.4 Genesis Flare Bug Fix Brings 300 Polychrome",
+     "highlight": "300 Polychrome",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-3-4-genesis-flare-bug-fix-brings-300-polychrome.jpg",
+     "image_via": "og:image",
+     "url": "https://happygamer.com/zenless-zone-zero-3-4-genesis-flare-bug-fix-300-polychrome-197866/",
      "weight": "normal"
     }
    ],
