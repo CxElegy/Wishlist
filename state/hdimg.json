@@ -965,6 +965,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://blogs.itmedia.co.jp/agile/11924747_10153270908464125_7526024301937049531_n.jpg": {
+  "w": 960,
+  "h": 540,
+  "target": 720,
+  "v": 3
+ },
  "https://bmkltsly13vb.compat.objectstorage.ap-singapore-1.oraclecloud.com/cdn.sg.dailymirror.lk/assets/uploads/image_7a9c3c3d7d.png": {
   "w": 550,
   "h": 310,
@@ -1586,12 +1592,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cilisos.my/wp-content/uploads/2016/01/team-malaysia-dota-2.jpg": {
-  "w": 1000,
-  "h": 761,
-  "target": 720,
-  "v": 3
- },
  "https://cimg.kgl-systems.io/camion/files/96650/ogp_oftK.png?x=1280": {
   "w": 1280,
   "h": 720,
@@ -1816,6 +1816,12 @@
   "w": 1920,
   "h": 1080,
   "target": 720,
+  "v": 3
+ },
+ "https://happygamer.com/wp-content/uploads/2026/12/the-big-top-at-the-dark-carnival-in-dota-2.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-3-4-genesis-flare-bug-fix-brings-300-polychrome.jpg": {
@@ -2676,12 +2682,6 @@
   "w": 960,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://img.particlenews.com/img/id/3kYfwl_1I39VZYK00": {
-  "w": 960,
-  "h": 540,
-  "target": 720,
   "v": 3
  },
  "https://img.technews.tw/wp-content/uploads/2022/01/04164150/shutterstock_721545316.jpg": {
@@ -7002,6 +7002,12 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.Ry5cFDT8kBQD8lbZ6mpcew&pid=News&w=1200": {
+  "w": 392,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.SJRs4iSbhYZvCgyHPswYqw&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7053,11 +7059,12 @@
    0.547
   ]
  },
- "https://www.bing.com/th?id=ONUT.UnFmOYZ10iG7bC2o78pu1A&pid=News&w=748": {
-  "w": 700,
-  "h": 454,
+ "https://www.bing.com/th?id=ONUT.U-iZRSpkqaWyWsTQHL4eHA&pid=News&w=385": {
+  "w": 385,
+  "h": 216,
   "target": 720,
-  "v": 3
+  "v": 3,
+  "blur": 0.371
  },
  "https://www.bing.com/th?id=ONUT.VHDVTHpvAknoY-IQM0NqOw&pid=News&w=700": {
   "w": 700,
@@ -7167,12 +7174,6 @@
    0.759
   ]
  },
- "https://www.bing.com/th?id=ONUT._bfFRCBU8UItqZJhNdgF2w&pid=News&w=640": {
-  "w": 640,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7229,6 +7230,12 @@
    0.828
   ]
  },
+ "https://www.bing.com/th?id=ONUT.gS6iz5Nh-TXBpSZTgw3NXA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330": {
   "w": 330,
   "h": 330,
@@ -7279,6 +7286,12 @@
    0.312,
    0.633
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.iv7O6nL2in3gEyh1IB8U9g&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
@@ -7331,6 +7344,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.jnsi_UP26HOwep9AxuAxpw&pid=News&w=1024": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
   "h": 467,
@@ -7381,18 +7400,6 @@
    0.847
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.khuMdMZdQL5-ikH5G6wv7g&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.mBpRX_PHs9oUeKu91xgxiw&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700": {
   "w": 700,
@@ -7463,9 +7470,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.tkqvvPAZe-Uxj8tnNWQHxw&pid=News&w=1000": {
+ "https://www.bing.com/th?id=ONUT.tvoGRUU2VcfAr4kBGn8UGw&pid=News&w=1200": {
   "w": 700,
-  "h": 294,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8554,6 +8561,12 @@
  "https://x0.ifengimg.com/res/2026/297BBD5CCAB3F313EA4F95F76359FB46C610C07C_size16_w870_h492.jpg": {
   "w": 870,
   "h": 492,
+  "target": 1280,
+  "v": 3
+ },
+ "https://x0.ifengimg.com/res/2026/9126202799ACFA8B9343BB7F2E2FD77641D9066A_size17_w1037_h440.jpg": {
+  "w": 1037,
+  "h": 440,
   "target": 1280,
   "v": 3
  },
