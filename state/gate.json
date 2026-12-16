@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-16T19:27:18+00:00",
+ "checked": "2026-12-16T20:18:14+00:00",
  "fired": {
   "at": "2026-12-16T19:27:19+00:00",
   "results": {
@@ -145,36 +145,27 @@
     "sig": "0018b748f92c"
    },
    "items": [
-    "A2O LITE",
-    "ILLIT",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:サッカー日本代表",
-    "lib:スプラトゥーン3",
-    "lib:大谷翔平",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:ユニクロ",
+    "lib:大相撲",
+    "lib:無印良品",
     "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "绝区零"
+    "三星手机"
    ],
-   "last_batch": "2026-12-16T17:47:19+00:00",
+   "last_batch": "2026-12-16T19:46:28+00:00",
    "last_error": {},
    "need": true,
-   "prog": 78,
+   "prog": 91,
    "prog_day": "2026-12-17",
-   "ripe": [
-    "A2O LITE",
-    "ILLIT",
-    "チェーンソーマン",
-    "绝区零"
-   ],
-   "sig": "0018b748f92c",
+   "ripe": [],
+   "sig": "5b555abde794",
    "token_cap": 1000000,
-   "tokens_today": 66889,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 113151,
+   "why": "整理待ちの記事 99 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -538,12 +529,12 @@
    "runs": 12
   },
   "2026-12-17": {
-   "batches": 3,
-   "cr": 1571181,
-   "cw": 58941,
-   "in": 39,
-   "out": 7909,
-   "runs": 1
+   "batches": 7,
+   "cr": 2208191,
+   "cw": 102070,
+   "in": 58,
+   "out": 11023,
+   "runs": 2
   }
  }
 }
