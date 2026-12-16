@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-16T05:36:42+00:00",
+ "checked": "2026-12-16T06:36:36+00:00",
  "fired": {
   "at": "2026-12-16T05:36:42+00:00",
   "results": {
@@ -142,7 +142,6 @@
     "sig": "02399c85459d"
    },
    "items": [
-    "A2O LITE",
     "GTA 6",
     "ILLIT",
     "MMORPG 新作",
@@ -151,7 +150,7 @@
     "dota2",
     "gelato pique",
     "lib:ポケモンGO",
-    "lib:ミャクミャク",
+    "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:将棋",
     "lib:広島旅行",
     "lib:恐竜",
@@ -159,7 +158,6 @@
     "lib:羽生善治",
     "lib:藤井風",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "日本顶级网球赛事",
     "滑雪",
@@ -167,47 +165,47 @@
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-16T04:38:49+00:00",
+   "last_batch": "2026-12-16T06:10:23+00:00",
    "last_error": {},
    "need": true,
-   "prog": 332,
+   "prog": 402,
    "prog_day": "2026-12-16",
    "ripe": [
-    "A2O LITE",
     "GTA 6",
-    "MMORPG 新作",
+    "ILLIT",
+    "The Mandalorian",
+    "dota2",
     "gelato pique",
-    "周杰伦",
+    "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "02399c85459d",
+   "sig": "7c4de42db6be",
    "token_cap": 1000000,
-   "tokens_today": 327173,
-   "why": "整理待ちの記事 182 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 381309,
+   "why": "整理待ちの記事 159 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "绝区零",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "2aaed64fd036",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -540,12 +538,12 @@
    "runs": 18
   },
   "2026-12-16": {
-   "batches": 25,
-   "cr": 6285895,
-   "cw": 299943,
-   "in": 173,
-   "out": 27057,
-   "runs": 6
+   "batches": 30,
+   "cr": 6959090,
+   "cw": 350516,
+   "in": 192,
+   "out": 30601,
+   "runs": 7
   }
  }
 }
