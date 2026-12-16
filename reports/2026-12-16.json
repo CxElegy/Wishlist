@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "edit_sig": "899d9eb6cb93",
+ "edit_sig": "8c9f9dd4e7ee",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -224,7 +224,7 @@
      "date": "2026-12-15",
      "headline": "枝幸・三笠山スキー場 27日オープン前にリフト救助訓練",
      "highlight": "27日オープン",
-     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216213517",
+     "image": "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216220921",
      "image_via": "og:image",
      "url": "https://www.hokkaido-np.co.jp/article/1427042/",
      "weight": "lead"
@@ -418,36 +418,6 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 6,
-     "source": "Real Sound",
-     "title": "Girls Archives. 新曲がTVアニメ『スピリットサークル』OPテーマに メンバー5名の素顔公開も",
-     "url": "https://realsound.jp/2026/12/post-2616291.html"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 7,
-     "source": "ジモはる",
-     "title": "ILLITは12/23・24・26・27ららアリーナ｜指定席15,000円・南船橋駅から徒歩6分・駐車場なし",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6VTlHWXZra2NzbFJ0NTJiWlJ5WG0zdkswNFFTYzgwWDBoRkdiZDRUT0FvZ1hBLUhoNUphUjBqWFpwR0diNU0zWUZHQlozNHJYa0JVRkR2N2ZzQkh1bVlGWElR?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 8,
-     "source": "YouTube · ILLIT",
-     "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
-     "url": "https://www.youtube.com/watch?v=wMGpj3HZjHE"
-    },
-    {
-     "date": "2026-12-15",
-     "n": 9,
-     "source": "オリコンニュース",
-     "title": "【オリコン】INI「Present」がV5 ILLITは2曲が2週連続TOP5、「It’s Me」が海外女性グループ今年度最高記録更新【ストリーミング上位動向】",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Nd3d1MWFDWExPUXg5eExWVHlUamdpd1lmb084WUR4Wlh3dUQxZnpvWGRwTWlZWVl6Z2dpUVl0NTc2bjBmRmJRbWtBRFFJM3NMZEhFQ0R3?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -468,6 +438,32 @@
      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796891177817_illit-jpg.webp",
      "image_via": "og:image",
      "url": "https://www.vietnam.vn/ko/illit-lap-ky-luc-moi-trong-nam-2026",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "event": {
+      "date": "2026-12-23",
+      "label": "ライブ",
+      "place": "ららアリーナ"
+     },
+     "headline": "ILLITは12/23・24・26・27ららアリーナ｜指定席15,000円・南船橋駅から徒歩6分・駐車場なし",
+     "highlight": "12/23・24・26・27",
+     "image": null,
+     "source": "ジモはる",
+     "source_icon": "https://www.google.com/s2/favicons?domain=jimoharu.net&sz=128",
+     "url": "https://jimoharu.net/illit-lalaarena-1223-1227-2026/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-15",
+     "headline": "【オリコン】INI「Present」がV5 ILLITは2曲が2週連続TOP5、「It’s Me」が海外女性グループ今年度最高記録更新【ストリーミング上位動向】",
+     "highlight": "今年度最高記録更新",
+     "image": "https://contents.oricon.co.jp/upimg/news/2500000/2499868/20261117_162813_p_o_32547111.jpg",
+     "image_via": "og:image",
+     "url": "https://www.oricon.co.jp/news/2499868/full/",
      "weight": "normal"
     }
    ],
