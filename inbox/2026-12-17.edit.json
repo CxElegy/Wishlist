@@ -103,7 +103,8 @@
   "A2O LITE": 2,
   "ILLIT": 1,
   "チェーンソーマン": 1,
-  "绝区零": 1
+  "绝区零": 1,
+  "三星手机": 10
  },
  "GTA 6": [
   {
@@ -359,5 +360,57 @@
    ]
   }
  ],
- "绝区零": []
+ "绝区零": [],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 Leaks Detail Base Storage Plans and Lower Repair Prices",
+   "highlight": "Lower Repair Prices",
+   "blurb": "Leaked Galaxy S27 series details point to 16GB of RAM and UFS 5.0 storage configurations alongside early battery details.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "FCC filing gives us more detail on Galaxy S27 Pro, coming in early 2027",
+   "highlight": "early 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    6
+   ]
+  },
+  {
+   "headline": "New Galaxy S27 Ultra leak reveals 4.56 mm camera bump that covers 91% of the phone’s width",
+   "highlight": "4.56 mm camera bump",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra could get a 40% boost to Privacy Display brightness — but that's not as impressive as it sounds",
+   "highlight": "40% boost",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    8,
+    10
+   ]
+  },
+  {
+   "headline": "Samsung Electronics' Global MX Strategy Meeting Today to Focus on Galaxy S27 Sales, New Health Care Business",
+   "highlight": "Global MX Strategy Meeting",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }

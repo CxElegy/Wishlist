@@ -25,7 +25,6 @@
   "https://m.dongqiudi.com/ja/highlights/52844826": null,
   "https://m.dongqiudi.com/ja/odds/esports": null,
   "https://m.sohu.com/a/1110222406_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q8.itc.cn/q_70/images03/20261204/fbc6a230385541219862e4c2dc066689.jpeg",
-  "https://mashable.com/tech/fcc-filing-gives-more-detail-galaxy-s27-pro-coming-2027": "https://www.bing.com/th?id=ONUT.iv7O6nL2in3gEyh1IB8U9g&pid=News&w=1200",
   "https://news.infoseek.co.jp/article/inside_192679/": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192679_0-enlarge.jpg",
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": "https://contents.oricon.co.jp/upimg/article/3/3464/3464594/thumb/img660/31172b06807dad288441138e851b12a72d265f637cdc5392338220db54230424.jpg",
   "https://news.webike.net/parts-gears/628303/": "https://img.webike-cdn.net/@news/wp-content/uploads/2026/12/kijima_c_eye.jpg",
@@ -53,6 +52,7 @@
   "https://www.chiba-tv.com/plus/detail/amp/2026122309411": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1503868014865762223/origin_1.jpg",
   "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/": "https://www.bing.com/th?id=ONUT.U-iZRSpkqaWyWsTQHL4eHA&pid=News&w=385",
   "https://www.fashion-press.net/news/154572": "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596",
+  "https://www.geeky-gadgets.com/samsung-galaxy-s27-ultra-battery-2/": "https://www.bing.com/th?id=ONUT.khuMdMZdQL5-ikH5G6wv7g&pid=News&w=1200",
   "https://www.juksy.com/article/158082": "https://assets.juksy.com/files/articles/158082/6b20fe8135e26.png",
   "https://www.msn.com/en-ca/news/other/hbo-harry-potter-anger-as-it-makes-david-bowie-and-dolly-parton-part-of-wizarding-world/ar-AA2jFS3g": "https://www.bing.com/th?id=ONUT.rrtywua1yPIMy-s8koWa9Q&pid=News&w=768",
   "https://www.msn.com/en-gb/news/other/building-the-naboo-starfighter-from-the-mandalorian/vi-AA21irPH": "https://www.bing.com/th?id=ONUT.tMM5B09S9PV3lPG8iL7Mtw&pid=News&w=786",
@@ -985,39 +985,6 @@
   },
   {
    "batch": 1,
-   "because": "三星手机",
-   "date": "2026-12-16",
-   "hits": [
-    "三星 Galaxy"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.iv7O6nL2in3gEyh1IB8U9g&pid=News&w=1200",
-   "kind": "board",
-   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
-   "score": 8,
-   "source": "Mashable",
-   "taste": [
-    [
-     "galaxy",
-     7
-    ],
-    [
-     "三星 Galaxy",
-     7
-    ],
-    [
-     "作品:三星手机",
-     7
-    ]
-   ],
-   "title": "FCC filing gives us more detail on Galaxy S27 Pro, coming in early 2027",
-   "url": "https://mashable.com/tech/fcc-filing-gives-more-detail-galaxy-s27-pro-coming-2027",
-   "words": [
-    "galaxy"
-   ],
-   "work": "三星手机"
-  },
-  {
-   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-16",
    "hits": [],
@@ -1038,7 +1005,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-16",
    "hits": [],
@@ -1107,6 +1074,39 @@
    ],
    "title": "갤럭시S27 울트라, 차세대 UFS 5.0 스토리지 탑재하나",
    "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%EB%B9%84%EC%9E%90-%EC%A0%84%EC%9E%90-%EA%B8%B0%EA%B8%B0/%EA%B0%A4%EB%9F%AD%EC%8B%9Cs27-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-ufs-5-0-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%ED%83%91%EC%9E%AC%ED%95%98%EB%82%98/ar-AA2jExKe",
+   "words": [
+    "galaxy"
+   ],
+   "work": "三星手机"
+  },
+  {
+   "batch": 2,
+   "because": "三星手机",
+   "date": "2026-12-16",
+   "hits": [
+    "三星 Galaxy"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.khuMdMZdQL5-ikH5G6wv7g&pid=News&w=1200",
+   "kind": "board",
+   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "score": 8,
+   "source": "Geeky Gadgets",
+   "taste": [
+    [
+     "galaxy",
+     7
+    ],
+    [
+     "三星 Galaxy",
+     7
+    ],
+    [
+     "作品:三星手机",
+     7
+    ]
+   ],
+   "title": "Leaked Galaxy S27 Ultra Silicon-Carbon Cell Eyes 5,700 mAh Without Thickness Gain",
+   "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-ultra-battery-2/",
    "words": [
     "galaxy"
    ],
@@ -1753,11 +1753,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1769,11 +1769,11 @@
    7
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
