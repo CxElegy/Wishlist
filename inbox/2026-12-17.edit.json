@@ -25,7 +25,17 @@
     41,
     43,
     62,
-    40
+    40,
+    97,
+    99,
+    82,
+    73,
+    84,
+    95,
+    102,
+    87,
+    103,
+    104
    ],
    "image": "https://static-cdn.nextapple.tw/prod/2026-12/AF9E5FB82969CBCDAB2BF075EBDA86D3/f95fa5d6f086dac0fa8c051957b35bb5_1280.jpeg"
   },
@@ -42,7 +52,10 @@
     1,
     2,
     67,
-    70
+    70,
+    83,
+    98,
+    80
    ],
    "event": {
     "date": "2027-12-17",
@@ -56,7 +69,8 @@
    "weight": "normal",
    "refs": [
     21,
-    31
+    31,
+    77
    ]
   },
   {
@@ -73,7 +87,8 @@
     66,
     60,
     39,
-    47
+    47,
+    90
    ]
   },
   {
@@ -91,19 +106,19 @@
   }
  ],
  "_covered": {
-  "漫威电影": 72,
-  "GTA 6": 27,
-  "周杰伦": 11,
-  "MMORPG 新作": 3,
+  "漫威电影": 106,
+  "GTA 6": 44,
+  "周杰伦": 16,
+  "MMORPG 新作": 7,
   "Vaundy": 2,
-  "哈利波特剧集": 9,
+  "哈利波特剧集": 17,
   "dota2": 8,
   "gelato pique": 2,
   "滑雪": 2,
   "A2O LITE": 2,
   "ILLIT": 1,
   "チェーンソーマン": 1,
-  "绝区零": 1,
+  "绝区零": 4,
   "三星手机": 10,
   "あつ森": 1
  },
@@ -154,7 +169,8 @@
    "weight": "normal",
    "refs": [
     24,
-    20
+    20,
+    37
    ]
   }
  ],
@@ -176,7 +192,8 @@
    "weight": "normal",
    "refs": [
     2,
-    9
+    9,
+    12
    ]
   },
   {
@@ -230,7 +247,13 @@
     4,
     7,
     8,
-    6
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16
    ]
   },
   {
@@ -249,7 +272,8 @@
    "weight": "normal",
    "refs": [
     2,
-    5
+    5,
+    15
    ]
   },
   {
@@ -403,7 +427,19 @@
    ]
   }
  ],
- "绝区零": [],
+ "绝区零": [
+  {
+   "headline": "Zenless Zone Zero 3.4 Guide: Banner Dates, Every Event and Deadlines",
+   "highlight": "3.4",
+   "blurb": "Zenless Zone Zero 3.4 banner schedule for Sunbringer, Robin, Kafka and Alice, plus every event, its main reward and the deadlines.",
+   "weight": "lead",
+   "refs": [
+    2,
+    3
+   ],
+   "image": "https://happygamer.com/wp-content/uploads/2026/12/four-agents-stand-together-in-zenless-zone-zero-768x432.webp"
+  }
+ ],
  "三星手机": [
   {
    "headline": "Samsung Galaxy S27 Leaks Detail Base Storage Plans and Lower Repair Prices",
