@@ -216,6 +216,57 @@
   ],
   "p": null
  },
+ "http://wx1.sinaimg.cn/middle/b7cd2da6ly8ik24ghty1cj20u0140di7.jpg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 720,
+  "v": 3,
+  "local": "pics/14e286bd4c02771e.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    0,
+    0,
+    16,
+    10,
+    16,
+    13,
+    10,
+    10,
+    10,
+    15,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    19,
+    7,
+    11,
+    15,
+    7,
+    21,
+    5,
+    14,
+    0,
+    0
+   ]
+  ],
+  "c": "#dff0fb",
+  "k": [
+   0.161,
+   0.165,
+   0.834,
+   0.83
+  ],
+  "p": null
+ },
  "http://wx2.sinaimg.cn/middle/006ZneWLly1ijx9phma1fj30ol0j9qck.jpg": {
   "w": 885,
   "h": 693,
@@ -1015,13 +1066,6 @@
   "target": 1280,
   "v": 3
  },
- "https://attach.setn.com/newsimages/2018/06/06/1391181-PH.jpg": {
-  "w": 650,
-  "h": 366,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.377
- },
  "https://attach.setn.com/newsimages/2019/08/22/2088229-PH.jpg": {
   "w": 600,
   "h": 338,
@@ -1217,12 +1261,6 @@
   "k": null,
   "p": null
  },
- "https://cdn.digitaltoday.co.kr/news/photo/202612/723044_670155_2457.png": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.duckhub.co.kr/news/photo/202612/2881_13093_4122.jpg": {
   "w": 600,
   "h": 800,
@@ -1400,6 +1438,13 @@
   "h": 640,
   "target": 1280,
   "v": 3
+ },
+ "https://cdn.gamemeca.com/gmboard/mobile_free/2026/06/11/20260611121448_238682.png": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.382
  },
  "https://cdn.gamemeca.com/gmdata/0001/785/252/gm122262_thumb_M_.webp": {
   "w": 1200,
@@ -2923,6 +2968,12 @@
  "https://img.mydaily.co.kr/photos/2026/12/15/2026121513061896906_x.jpg": {
   "w": 1280,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.newspim.com/news/2026/12/16/2612161441233690.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -6301,7 +6352,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216182645": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216183731": {
   "w": 1000,
   "h": 667,
   "target": 1280,
@@ -8077,12 +8128,6 @@
  "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596": {
   "w": 1600,
   "h": 1065,
-  "target": 1280,
-  "v": 3
- },
- "https://www.fomos.kr/contents/article/images/2026/1216/1797398594107394.png": {
-  "w": 1280,
-  "h": 720,
   "target": 1280,
   "v": 3
  },

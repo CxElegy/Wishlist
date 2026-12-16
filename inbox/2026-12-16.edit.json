@@ -79,7 +79,13 @@
     210,
     206,
     213,
-    197
+    197,
+    257,
+    240,
+    247,
+    248,
+    253,
+    254
    ],
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg?w=1600&h=900&fit=crop"
   },
@@ -107,7 +113,10 @@
     174,
     172,
     173,
-    158
+    158,
+    251,
+    241,
+    242
    ],
    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/avengers_-doomsday-poster.jpg"
   },
@@ -120,7 +129,8 @@
     110,
     30,
     96,
-    119
+    119,
+    234
    ],
    "event": {
     "date": "2026-12-16",
@@ -141,19 +151,23 @@
     156,
     198,
     207,
-    216
+    216,
+    218,
+    228,
+    227,
+    256
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 217,
-  "GTA 6": 84,
+  "漫威电影": 257,
+  "GTA 6": 99,
   "A2O LITE": 8,
-  "三星手机": 16,
+  "三星手机": 30,
   "哈利波特剧集": 29,
   "Astrae Oratio": 2,
-  "MMORPG 新作": 9,
-  "周杰伦": 24,
+  "MMORPG 新作": 20,
+  "周杰伦": 37,
   "チェーンソーマン": 4,
   "滑雪": 3,
   "ILLIT": 5,
@@ -206,7 +220,9 @@
     23,
     24,
     65,
-    63
+    63,
+    93,
+    88
    ]
   },
   {
@@ -215,7 +231,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    79
+    79,
+    89,
+    90
    ]
   }
  ],
@@ -253,7 +271,11 @@
     5,
     8,
     15,
-    16
+    16,
+    22,
+    30,
+    17,
+    23
    ],
    "image": "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768"
   },
@@ -296,7 +318,11 @@
     11,
     13,
     14,
-    10
+    10,
+    24,
+    29,
+    20,
+    25
    ]
   }
  ],
@@ -377,10 +403,25 @@
  ],
  "MMORPG 新作": [
   {
+   "headline": "Com2uS Holdings、新作MMORPG「Asvald: Shadow」事前登録開始 自動育成機能を搭載",
+   "highlight": "事前登録開始",
+   "blurb": "컴투스홀딩스の新作MMORPG『アスバルド：残影』がGoogle PlayとApp Storeで事前登録を開始。自動育成機能を搭載する。",
+   "weight": "lead",
+   "refs": [
+    14,
+    10,
+    11,
+    20,
+    18,
+    19
+   ],
+   "image": "https://img.newspim.com/news/2026/12/16/2612161441233690.jpg"
+  },
+  {
    "headline": "アクションMMORPG『ArcheAge Chronicles』販売不振でXLGAMESが経営難に―レイオフに加え“廃業の可能性”も海外報道",
    "highlight": "廃業の可能性",
-   "blurb": "『ArcheAge Chronicles』の販売不振でXLGAMESが経営難、レイオフに加え廃業の可能性も海外で報じられた。",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     2
    ],
@@ -413,15 +454,6 @@
     4,
     8
    ]
-  },
-  {
-   "headline": "原点を受け継ぎつつ新たな進化を遂げたMMORPG「World of Warcraft: Forever」のフリートライアルが公開",
-   "highlight": "フリートライアル",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    5
-   ]
   }
  ],
  "周杰伦": [
@@ -448,7 +480,11 @@
     12,
     19,
     20,
-    24
+    24,
+    33,
+    34,
+    35,
+    37
    ]
   },
   {
@@ -477,7 +513,11 @@
    "refs": [
     18,
     22,
-    16
+    16,
+    25,
+    32,
+    28,
+    31
    ]
   }
  ],
