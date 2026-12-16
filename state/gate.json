@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-16T02:35:06+00:00",
+ "checked": "2026-12-16T03:30:16+00:00",
  "fired": {
   "at": "2026-12-16T02:35:06+00:00",
   "results": {
@@ -142,65 +142,49 @@
     "sig": "13f59c7f7f92"
    },
    "items": [
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:筋トレ",
-    "lib:観葉植物",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "チェーンソーマン"
    ],
-   "last_batch": "2026-12-16T01:00:38+00:00",
+   "last_batch": "2026-12-16T02:58:45+00:00",
    "last_error": {},
    "need": true,
-   "prog": 244,
+   "prog": 321,
    "prog_day": "2026-12-16",
    "ripe": [
-    "GTA 6",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "MMORPG 新作",
+    "チェーンソーマン"
    ],
-   "sig": "13f59c7f7f92",
+   "sig": "ebea1cbd7846",
    "token_cap": 1000000,
-   "tokens_today": 222932,
-   "why": "整理待ちの記事 161 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 280418,
+   "why": "整理待ちの記事 7 件（6 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian"
-   ],
-   "need": true,
-   "sig": "67680b7dcd40",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -533,12 +517,12 @@
    "runs": 18
   },
   "2026-12-16": {
-   "batches": 18,
-   "cr": 4574069,
-   "cw": 202572,
-   "in": 125,
-   "out": 20235,
-   "runs": 4
+   "batches": 23,
+   "cr": 5632496,
+   "cw": 255777,
+   "in": 154,
+   "out": 24487,
+   "runs": 5
   }
  }
 }
