@@ -3306,57 +3306,6 @@
   "target": 720,
   "v": 3
  },
- "https://inews.gtimg.com/om_ls/OGkBC5llTnlhg0vdyagvzI5h-V7gw8nqsV5j3j2R0hsc4AA_330330/0": {
-  "w": 330,
-  "h": 330,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.687,
-  "local": "pics/2aefd6d0f804451b.webp",
-  "out": [
-   990,
-   990
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    15,
-    28,
-    15,
-    20,
-    14,
-    2,
-    1,
-    1,
-    2,
-    0,
-    0,
-    0
-   ],
-   [
-    0,
-    3,
-    6,
-    8,
-    10,
-    14,
-    19,
-    13,
-    10,
-    7,
-    6,
-    5
-   ]
-  ],
-  "c": "#26376b",
-  "k": null,
-  "p": [
-   0.0,
-   0.074,
-   0.34,
-   0.561
-  ]
- },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3720,6 +3669,12 @@
  "https://media.pitchfork.com/photos/6b1c2be5b23187570a204fa9/16:9/w_1280,c_limit/justice-weeknd-gta-vi-new-song-vice.JPG": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.teepr.com/wp-content/uploads/2026/12/121406.jpg": {
+  "w": 1200,
+  "h": 638,
   "target": 720,
   "v": 3
  },
@@ -6303,7 +6258,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216144640": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216145154": {
   "w": 1000,
   "h": 667,
   "target": 1280,
