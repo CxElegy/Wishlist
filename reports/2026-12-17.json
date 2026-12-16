@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "c46445563259",
+ "edit_sig": "171ea8e8004f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -411,33 +411,6 @@
     "bg": "#14161A",
     "fg": "#E8EAEC",
     "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "GameWith",
-     "title": "あつ森攻略｜あつまれどうぶつの森",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9qdDl1eTMtam5PdElqc2JIVWhxTlNaMm5zazJob2d4YUNzNmdYSl9HZ1ZoOWd0Y1hQU3JHVC1seWQ4T00?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "sans",
     "split": true
    }
   },
@@ -944,6 +917,31 @@
     "alt_bg": "#211C12",
     "alt_fg": "#F4EEE4",
     "bg": "#F7F2E9",
+    "fg": "#1E1A18",
+    "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-16",
+    "headline": "「カップ＆ソーサー 喫茶ハトの巣 あつまれ どうぶつの森」についてNintendo Store上で原産国表示に関する誤りがあった",
+    "url": "https://ninten-switch.com/cup-saucer-doubutsu-mori-gensankoku"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
     "fg": "#1E1A18",
     "font": "sans",
     "split": true
