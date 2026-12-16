@@ -1,43 +1,5 @@
 [
 {
-"at": "2026-12-14T23:38:45+00:00",
-"text": "2026-12-15 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、ILLIT、gelato pique、漫威电影 ほか 1（7 版面・9 本・残り 3 版面） · token 新規入力 4.3万・キャッシュ読み 43.3万・出力 1,715",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.65,
-"mem_total": 16868581376,
-"mem_free": 16073670656,
-"disk_used": 10449473536,
-"disk_free": 63361048576,
-"disk_total": 73810522112,
-"peak": 486760448
-},
-"batch": 1,
-"boards": [
-"A2O LITE",
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"ILLIT",
-"gelato pique",
-"漫威电影",
-"猫用品"
-],
-"stories": 9,
-"left": 3,
-"edited": 13,
-"run": null,
-"tok": {
-"in": 14,
-"cw": 43292,
-"cr": 433107,
-"out": 1715,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 478128
-},
-{
 "at": "2026-12-14T23:45:28+00:00",
 "text": "2026-12-15 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、GTA 6、ILLIT、gelato pique ほか 2（8 版面・14 本・残り 2 版面） · token 新規入力 4.7万・キャッシュ読み 65.3万・出力 2,538",
 "level": "ok",
@@ -2090,5 +2052,37 @@
 "calls": 15,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-16T04:28:13+00:00",
+"text": "2026-12-16 第 1 バッチを出刊：MMORPG 新作（1 版面・4 本・残り 1 版面） · token 新規入力 4.2万・キャッシュ読み 36.6万・出力 1,575",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.75,
+"mem_total": 16868511744,
+"mem_free": 16022618112,
+"disk_used": 10449068032,
+"disk_free": 63361454080,
+"disk_total": 73810522112,
+"peak": 499892224
+},
+"batch": 1,
+"boards": [
+"MMORPG 新作"
+],
+"stories": 4,
+"left": 1,
+"edited": 15,
+"run": 1797394934.7379763,
+"tok": {
+"in": 12,
+"cw": 41690,
+"cr": 365840,
+"out": 1575,
+"calls": 6,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 409117
 }
 ]
