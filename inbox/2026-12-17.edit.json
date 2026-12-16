@@ -96,7 +96,7 @@
   "周杰伦": 11,
   "MMORPG 新作": 3,
   "Vaundy": 2,
-  "哈利波特剧集": 5,
+  "哈利波特剧集": 9,
   "dota2": 8,
   "gelato pique": 2,
   "滑雪": 2,
@@ -226,7 +226,10 @@
    "blurb": "Bosses behind the new Harry Potter TV series have warned fans to stay away from its premiere over a fear of protests.",
    "weight": "lead",
    "refs": [
-    4
+    4,
+    7,
+    8,
+    6
    ]
   },
   {
@@ -255,6 +258,15 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "‘Harry Potter’ series to offer sign language versions for U.S. and U.K. audiences",
+   "highlight": "sign language versions",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],

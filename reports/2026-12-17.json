@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "b0578ef29052",
+ "edit_sig": "c46445563259",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -217,38 +217,18 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 6,
-     "source": "Informat.ro",
-     "title": "HBO is asking fans without invitations not to attend the premiere of the new Harry Potter series, taking place Wednesday in London",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlkwUE9GdnZrSHFxTkc2VzZuTE9mRjZsYUdhUDcwdmN0aE1uRlZUdGhsemFSTWJRQkNnR3FMWFkydmdpb0V5V2FsOHF2RFJWVFJLRnlPSXBSdXRJNWY0c2hEZnJEb0c4R3FJeE9GTm10TUxheGpWQkx4cVl5MU5BWWlKXzh0S3lFemxRWmlHOTU4NUdpbE5RZ1B1LUdZZjdRb3JuZTRvTVNLOWc?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 7,
-     "source": "London Evening Standard",
-     "title": "Protesters take aim at JK Rowling’s trans views at Harry Potter TV show premiere",
-     "url": "https://www.standard.co.uk/showbiz/celebrity-news/jk-rowling-hbo-max-instagram-nick-frost-activists-b1309317.html"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 8,
-     "source": "Yahoo",
-     "title": "HBO Doesn’t Want Harry Potter Fans Anywhere Near Its Reboot Premiere",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-doesn-t-want-harry-183248465.html"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 9,
-     "source": "Yahoo",
-     "title": "‘Harry Potter’ series to offer sign language versions for U.S. and U.K. audiences",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-offer-sign-172633298.html"
-    }
-   ],
    "section": "影视",
    "stories": [
+    {
+     "blurb": "Bosses behind the new Harry Potter TV series have warned fans to stay away from its premiere over a fear of protests.",
+     "date": "2026-12-16",
+     "headline": "Harry Potter fans told to avoid premiere amid Rowling protest fears",
+     "highlight": "avoid premiere",
+     "image": "https://static.standard.co.uk/2026/12/16/19/f51e1deddd2cf41fd28a67216f6900a0Y29udGVudHNlYXJjaGFwaSwxNzk3NTM1NzMz-2.86835144.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+     "image_via": "og:image",
+     "url": "https://www.standard.co.uk/showbiz/celebrity-news/jk-rowling-hbo-max-instagram-nick-frost-activists-b1309317.html",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-12-16",
@@ -277,6 +257,16 @@
      "image": "https://s.yimg.com/lo/mysterio/api/c1c7193c5f5f5ed477b4b1886f440dde6ea860121c80e5a64c05c93772bdeb8b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2Fd2259511f3b7e9b2d3d72c5a8c633b56.jpg",
      "image_via": "og:image",
      "url": "https://nz.news.yahoo.com/draco-malfoy-star-hbo-harry-152443289.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "‘Harry Potter’ series to offer sign language versions for U.S. and U.K. audiences",
+     "highlight": "sign language versions",
+     "image": "https://s.yimg.com/lo/mysterio/api/8aee819640108d66a6b18e6ba471824bf763db4b7291e30ba0c7b358f2793c2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftinsel_buzz_844%2F772de16461115da6f6f50fa6d0f313fd.jpg_up.jpg",
+     "image_via": "og:image",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-offer-sign-172633298.html",
      "weight": "normal"
     }
    ],
