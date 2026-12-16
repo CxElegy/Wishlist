@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-16T12:17:55+00:00",
+ "changed": true,
+ "checked": "2026-12-16T12:33:54+00:00",
  "fired": {
-  "at": "2026-12-16T09:33:53+00:00",
+  "at": "2026-12-16T12:33:54+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -127,23 +127,29 @@
    "edit": 15
   },
   "2026-12-16": {
-   "edit": 10
+   "edit": 11
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-16T09:33:53+00:00",
+    "at": "2026-12-16T12:33:54+00:00",
     "attempts": 1,
     "day": "2026-12-16",
-    "prog": 463,
-    "resp": "cse_01W4x6f97kZBDY2Gq218dYMT",
-    "sig": "3433bf8f3126"
+    "prog": 580,
+    "resp": "",
+    "sig": "0f3d22ae06ac"
    },
    "items": [
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "The Mandalorian",
+    "Vaundy",
     "dota2",
+    "gelato pique",
     "lib:Ado",
     "lib:King Gnu",
     "lib:iPhone",
@@ -152,41 +158,59 @@
     "lib:宮崎駿",
     "lib:星野源",
     "lib:生徒会にも穴はある！",
-    "あつ森"
+    "あつ森",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-16T10:03:18+00:00",
    "last_error": {},
    "need": true,
    "prog": 580,
    "prog_day": "2026-12-16",
-   "ripe": [],
-   "sig": "6bcf413af0ee",
-   "token_cap": 1000000,
-   "tokens_today": 578344,
-   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
+   "ripe": [
     "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "FROM",
     "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
+    "ILLIT",
     "dota2",
-    "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "sig": "0f3d22ae06ac",
+   "token_cap": 1000000,
+   "tokens_today": 578344,
+   "why": "整理待ちの記事 199 件（24 版面・AI 編集まで版面に載らない）"
+  },
+  "emblem": {
+   "claude": false,
+   "items": [
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
+    "绝区零",
+    "Vaundy",
+    "A2O LITE"
+   ],
+   "need": true,
+   "sig": "2aaed64fd036",
+   "waiting": [
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
+    "FROM",
+    "The Mandalorian",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン"
+   ],
+   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
