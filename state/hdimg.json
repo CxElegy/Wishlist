@@ -624,6 +624,57 @@
    1.0
   ]
  },
+ "http://wx3.sinaimg.cn/middle/008vL3RIly1ijvm6vdf8cj30zu1f9140.jpg": {
+  "w": 1290,
+  "h": 1845,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/f1c67dea2b885793.webp",
+  "out": [
+   895,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    13,
+    11,
+    10,
+    9,
+    10,
+    9,
+    9,
+    9,
+    9,
+    7,
+    0
+   ],
+   [
+    11,
+    2,
+    7,
+    12,
+    7,
+    6,
+    12,
+    12,
+    10,
+    6,
+    11,
+    5
+   ]
+  ],
+  "c": "#ececec",
+  "k": [
+   0.066,
+   0.023,
+   0.85,
+   0.159
+  ],
+  "p": null
+ },
  "http://wx3.sinaimg.cn/middle/647c8fabgy1ijx9rluzxfj211v0lanfr.jpg": {
   "w": 1363,
   "h": 766,
@@ -833,6 +884,62 @@
    0.204
   ]
  },
+ "http://wx4.sinaimg.cn/middle/8b511c18gy1ik1soi7cz5j20m80xc40h.jpg": {
+  "w": 800,
+  "h": 1200,
+  "target": 720,
+  "v": 3,
+  "local": "pics/06ba6c823ed7b837.webp",
+  "out": [
+   800,
+   1200
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    5,
+    4,
+    14,
+    15,
+    15,
+    15,
+    13,
+    5,
+    4,
+    2,
+    4
+   ],
+   [
+    3,
+    3,
+    16,
+    22,
+    22,
+    8,
+    6,
+    6,
+    5,
+    3,
+    3,
+    4
+   ]
+  ],
+  "c": "#998176",
+  "k": [
+   0.058,
+   0.053,
+   0.909,
+   0.236
+  ],
+  "p": [
+   0.157,
+   0.087,
+   0.763,
+   0.723
+  ]
+ },
  "https://0.soompi.io/wp-content/uploads/2026/12/09195453/illit-2026.jpg": {
   "w": 900,
   "h": 600,
@@ -873,6 +980,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://andro-news.com/wp-content/uploads/2026/12/Samsung-Galaxy-Fold8-1536x861.png": {
+  "w": 1536,
+  "h": 861,
+  "target": 1280,
   "v": 3
  },
  "https://api.ananweb.jp/wp-content/uploads/2026/10/c0d961c1914919fabefc079ed1711471.jpg": {
@@ -1828,6 +1941,12 @@
   "k": null,
   "p": null
  },
+ "https://contents.oricon.co.jp/upimg/news/2500000/2499991/20261215_205239_p_o_11082521.jpg": {
+  "w": 1200,
+  "h": 961,
+  "target": 720,
+  "v": 3
+ },
  "https://cosmicbook.news/wp-content/uploads/2026/12/russos-confirm-avengers-doomsday-post-credit-scenes.webp": {
   "w": 1500,
   "h": 844,
@@ -1916,6 +2035,12 @@
   "w": 1962,
   "h": 1303,
   "target": 1280,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/sapporo-ski-shuttle-2026.jpg": {
+  "w": 596,
+  "h": 842,
+  "target": 720,
   "v": 3
  },
  "https://doqvf81n9htmm.cloudfront.net/data/crop_article/196355/01_20261209165151.JPG_1140x855.jpg": {
@@ -2285,6 +2410,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.caiwennews.com/images/news/20261210_22fe6ab5b7d24f65ae44fbfa3ec37589.jpeg": {
+  "w": 4032,
+  "h": 3024,
+  "target": 1280,
+  "v": 3
+ },
  "https://images.complex.com/complex/image/upload/ar_1.91,c_fill,g_auto,q_auto,w_1200/sanity-new/aohfksoncfyxosgv0rwt": {
   "w": 1200,
   "h": 628,
@@ -2356,6 +2487,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://images.thedirect.com/media/article_full/mandalorian-disney_xr47UFD.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://images.thedirect.com/media/article_full/mandalorian-grogu-movie-dave-filoni.jpg": {
@@ -3103,6 +3240,12 @@
  "https://imgpai.thepaper.cn/newpai/image/media/1796966941657_MWy6b2_1796967472487.jpg": {
   "w": 1038,
   "h": 1758,
+  "target": 1280,
+  "v": 3
+ },
+ "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
+  "w": 1200,
+  "h": 678,
   "target": 1280,
   "v": 3
  },
@@ -6097,6 +6240,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sporked.com/wp-content/uploads/2026/04/starbucks-65-subscription.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/grand-theft-auto-vi-the-hague.jpg": {
   "w": 1280,
   "h": 720,
@@ -6115,7 +6264,7 @@
   "target": 720,
   "v": 3
  },
- "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216093715": {
+ "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261216112223": {
   "w": 1000,
   "h": 667,
   "target": 1280,
@@ -6683,12 +6832,6 @@
   "v": 3,
   "blur": 0.401
  },
- "https://www.bing.com/th?id=ONUT.1bohjuCWewrGIVbe7YAZ1g&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.1todhAt7OXEJEZ-hC8d8aQ&pid=News&w=700": {
   "w": 700,
   "h": 392,
@@ -6860,6 +7003,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.G9INM_m6ts5W_pRSlpRDeA&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.HFuYv_3IohmJ4PzbGHHWbg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6989,6 +7138,12 @@
  "https://www.bing.com/th?id=ONUT.OLN8gJYydvOxApssnPSQcQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Ot6WW2C1EiuoHG6uQMTXBg&pid=News&w=960": {
+  "w": 700,
+  "h": 398,
   "target": 720,
   "v": 3
  },
@@ -7469,57 +7624,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.oLLCdHVmY2bhV_AzjvxpWg&pid=News&w=900": {
-  "w": 700,
-  "h": 546,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.452,
-  "local": "pics/40f7cb7d0b52f92e.webp",
-  "out": [
-   1280,
-   998
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    14,
-    23,
-    16,
-    7,
-    5,
-    20,
-    11,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    15,
-    11,
-    11,
-    13,
-    9,
-    6,
-    6,
-    3,
-    3,
-    2,
-    4,
-    17
-   ]
-  ],
-  "c": "#535755",
-  "k": null,
-  "p": [
-   0.521,
-   0.302,
-   0.622,
-   0.478
-  ]
- },
  "https://www.bing.com/th?id=ONUT.oVkes4ZB05sroucxjfMUfg&pid=News&w=660": {
   "w": 660,
   "h": 338,
@@ -7588,19 +7692,6 @@
   "h": 281,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.vXDh1npfacNeLsu9zVA_kQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.vpKkO3jHeCVMf6GkM6a-zA&pid=News&w=1200": {
-  "w": 394,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.283
  },
  "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700": {
   "w": 700,
