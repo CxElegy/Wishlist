@@ -2257,6 +2257,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJxVA.img": {
+  "w": 2000,
+  "h": 1125,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jbynm.img": {
   "w": 1200,
   "h": 800,
@@ -2644,6 +2650,12 @@
  "https://img.ltn.com.tw/Upload/3c/page/2026/12/12/261212-68627-1.jpg": {
   "w": 1080,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.ltn.com.tw/Upload/3c/page/2026/12/12/261212-68636-1.jpg": {
+  "w": 1080,
+  "h": 607,
   "target": 1280,
   "v": 3
  },
@@ -3399,6 +3411,12 @@
  "https://news.dellows.jp/wp-content/uploads/2026/12/1642596_1.jpg": {
   "w": 1200,
   "h": 802,
+  "target": 720,
+  "v": 3
+ },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1690761_1.jpg": {
+  "w": 1200,
+  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -5783,7 +5801,7 @@
  "https://prcdn.freetls.fastly.net/release_image/10088/7948/10088-7948-ed8eee926f75aff076414bfb019f11e6-960x642.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 960,
   "h": 642,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/145975/10/145975-10-471db3bcab06bb6aeef5074a0398314e-2560x1920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
@@ -5854,6 +5872,12 @@
    0.902
   ],
   "p": null
+ },
+ "https://prcdn.freetls.fastly.net/release_image/42346/742/42346-742-07faf8cf650a9f567503a8e3cf79605b-980x653.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 980,
+  "h": 653,
+  "target": 720,
+  "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/7736/2678/7736-2678-0caea3f84213eaf7ea398e884da4025a-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1920,
@@ -7436,57 +7460,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.kboNxgvKrCATe1zd0xXiqQ&pid=News&w=1080": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.425,
-  "local": "pics/8337c260cab9680b.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    8,
-    12,
-    7,
-    9,
-    9,
-    10,
-    9,
-    8,
-    11,
-    8,
-    4
-   ],
-   [
-    9,
-    6,
-    5,
-    9,
-    21,
-    14,
-    5,
-    5,
-    5,
-    6,
-    7,
-    7
-   ]
-  ],
-  "c": "#705f57",
-  "k": [
-   0.109,
-   0.27,
-   0.898,
-   0.739
-  ],
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.qC6UaxpLqmy40n4duHiQ6w&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7555,13 +7528,6 @@
   "h": 393,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.utufD0zh2G83SvCJLm3mtA&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.379
  },
  "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500": {
   "w": 500,
