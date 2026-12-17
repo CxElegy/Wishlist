@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-17T15:46:49+00:00",
+ "changed": true,
+ "checked": "2026-12-17T16:34:03+00:00",
  "fired": {
   "at": "2026-12-17T13:40:57+00:00",
   "results": {
@@ -145,33 +145,25 @@
     "sig": "096535cd7d30"
    },
    "items": [
-    "A2O LITE",
-    "FROM",
-    "The Mandalorian",
-    "dota2",
     "lib:ポケモンGO",
     "lib:ミャクミャク",
     "lib:将棋",
     "lib:恐竜",
-    "lib:星野源",
     "lib:生成AI",
     "lib:羽生善治",
-    "lib:藤井風",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "滑雪"
+    "lib:葬送のフリーレン",
+    "lib:藤井風"
    ],
    "last_batch": "2026-12-17T14:35:52+00:00",
    "last_error": {},
    "need": true,
-   "prog": 592,
-   "prog_day": "2026-12-17",
+   "prog": 8,
+   "prog_day": "2026-12-18",
    "ripe": [],
-   "sig": "c8ae42680f6d",
+   "sig": "c1ddf8174948",
    "token_cap": 1000000,
-   "tokens_today": 736176,
-   "why": "整理待ちの記事 106 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
