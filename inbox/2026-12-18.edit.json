@@ -4,7 +4,12 @@
   "漫威电影": 50,
   "三星手机": 19,
   "哈利波特剧集": 11,
-  "周杰伦": 8
+  "周杰伦": 8,
+  "チェーンソーマン": 7,
+  "The Mandalorian": 5,
+  "FROM": 4,
+  "dota2": 4,
+  "A2O LITE": 4
  },
  "GTA 6": [
   {
@@ -269,6 +274,126 @@
   },
   {
    "headline": "周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "ADATA、劇場版「チェンソーマン レゼ篇」コラボSSDとUSBメモリを12月18日発売",
+   "highlight": "12月18日発売",
+   "blurb": "ADATAは12月18日、劇場版『チェンソーマン レゼ篇』コラボのSSDとUSBメモリを発売する。",
+   "weight": "lead",
+   "refs": [
+    7,
+    3,
+    4,
+    5,
+    1
+   ],
+   "event": {
+    "date": "2026-12-18",
+    "label": "発売日"
+   }
+  },
+  {
+   "headline": "Did Shonen Jump Just Lose Chainsaw Man's Rights? Anime Drops Shueisha For Editor’s Company",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Part 3 May Actually Be Real After All",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "How to watch Star Wars: The Mandalorian and Grogu movie on Disney+",
+   "highlight": "Disney+",
+   "blurb": "The Mandalorian and Grogu can be watched on Disney+, Amazon Prime Video and other platforms.",
+   "weight": "lead",
+   "refs": [
+    2,
+    4
+   ]
+  },
+  {
+   "headline": "Lucasfilm Settles ‘The Acolyte’ Lawsuit Following 2025 Gina Carano ‘Mandalorian’ Deal",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "From season 5 wraps up filming in style ahead of its 2027 release",
+   "highlight": "2027 release",
+   "blurb": "From season 5 has officially wrapped up filming ahead of a 2027 release.",
+   "weight": "lead",
+   "refs": [
+    3,
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "刀塔宝可梦S8 高级导师组收官战查理斯队战胜超哥队 拿到冠军",
+   "highlight": "拿到冠军",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Dota 2 Ranks: MMR, Medals and Ranking",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE门面也能扛〈NEON〉Dance Break！OA接替Vora展现舞蹈实力",
+   "highlight": "OA接替Vora",
+   "blurb": "A2O LITE的〈NEON〉年末改编版中，OA接替Vora担任Dance Break，展现舞蹈实力。",
+   "weight": "lead",
+   "refs": [
+    3,
+    1
+   ]
+  },
+  {
+   "headline": "从 WYD 到金唱片，A2O LITE 的 2026 年末行程单有点满",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "「A2O LITE」AIJING（アイチン）、両親に約8,100万円の債務問題…中国ファンの募金提案に賛否",
    "highlight": "",
    "blurb": "",
    "weight": "normal",

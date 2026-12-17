@@ -539,6 +539,62 @@
    1.0
   ]
  },
+ "http://wx3.sinaimg.cn/middle/008ajjAcly1ik056tg21kj30go0nkdj8.jpg": {
+  "w": 600,
+  "h": 848,
+  "target": 720,
+  "v": 3,
+  "local": "pics/63de42936d349d29.webp",
+  "out": [
+   600,
+   848
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    6,
+    11,
+    7,
+    9,
+    6,
+    12,
+    4,
+    3,
+    8,
+    9,
+    16,
+    7
+   ],
+   [
+    0,
+    2,
+    2,
+    2,
+    4,
+    7,
+    7,
+    5,
+    16,
+    46,
+    4,
+    4
+   ]
+  ],
+  "c": "#7790a3",
+  "k": [
+   0.089,
+   0.076,
+   0.918,
+   0.69
+  ],
+  "p": [
+   0.04,
+   0.711,
+   0.976,
+   0.901
+  ]
+ },
  "http://wx3.sinaimg.cn/middle/647c8fabgy1ijx9rluzxfj211v0lanfr.jpg": {
   "w": 1363,
   "h": 766,
@@ -641,6 +697,57 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/5df23ef2ly1ijzs2bgxl3j220u0xie82.jpg": {
+  "w": 2000,
+  "h": 920,
+  "target": 720,
+  "v": 3,
+  "local": "pics/7b62de6bad3c3d76.webp",
+  "out": [
+   1280,
+   589
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    0,
+    14,
+    11,
+    9,
+    9,
+    8,
+    10,
+    10,
+    13,
+    6,
+    9,
+    0
+   ],
+   [
+    18,
+    8,
+    7,
+    8,
+    9,
+    7,
+    7,
+    8,
+    6,
+    4,
+    8,
+    10
+   ]
+  ],
+  "c": "#525739",
+  "k": [
+   0.83,
+   0.011,
+   0.895,
+   0.061
+  ],
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/6e48db9egy1ijvoxw7m7sj21b62e0npd.jpg": {
   "w": 1698,
   "h": 3096,
@@ -730,6 +837,12 @@
  "https://andro-news.com/wp-content/uploads/2026/12/gpt-6.3-astra.webp": {
   "w": 1536,
   "h": 864,
+  "target": 1280,
+  "v": 3
+ },
+ "https://animehunch.com/wp-content/uploads/2022/10/Denji-Chainsawman.jpg": {
+  "w": 980,
+  "h": 550,
   "target": 1280,
   "v": 3
  },
@@ -1608,6 +1721,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/dota-2-ranks-mmr-seasonal-medals-ranking-23633.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://helios-i.mashable.com/imagery/articles/01qsPAjSi69LteSEkIHtJeq/hero-image.fill.size_1200x675.v1794995038.jpg": {
   "w": 1200,
   "h": 675,
@@ -1989,6 +2108,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1WwJlp.img": {
+  "w": 4206,
+  "h": 2804,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
   "w": 1500,
   "h": 844,
@@ -2061,9 +2186,15 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jNUwQ.img": {
-  "w": 2475,
-  "h": 1395,
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jMQC4.img": {
+  "w": 1180,
+  "h": 657,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jMyf6.img": {
+  "w": 912,
+  "h": 513,
   "target": 1280,
   "v": 3
  },
@@ -2798,12 +2929,6 @@
  "https://kyodonewsprwire.jp/prwfile/release/M101892/202612112167/_prw_PI1lg_tG564r8K.jpg": {
   "w": 800,
   "h": 533,
-  "target": 720,
-  "v": 3
- },
- "https://leveluplogy.jp/wp-content/uploads/2026/12/00-18.jpg": {
-  "w": 2560,
-  "h": 1434,
   "target": 720,
   "v": 3
  },
@@ -5770,6 +5895,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.gamerantimages.com/wordpress/wp-content/uploads/sharedimages/2025/06/03185315_poster_w780.jpg": {
+  "w": 780,
+  "h": 1152,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-liberty-city-dlc-easter-egg.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -7178,6 +7309,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.disneydining.com/wp-content/uploads/2024/10/the-acolyte-osha-qimir.jpg": {
+  "w": 1200,
+  "h": 600,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.el-balad.com/uploads/2026/12/11/starbucks-news-for-2027-0e9ee9cd_1200w.webp": {
   "w": 1200,
   "h": 674,
@@ -7626,6 +7763,12 @@
   "w": 1280,
   "h": 960,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.wowkorea.jp/img/news/107/539728/456491_1280W.webp": {
+  "w": 1280,
+  "h": 960,
+  "target": 720,
   "v": 3
  },
  "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png": {
