@@ -66,7 +66,6 @@
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
   "https://www.scotsman.com/lifestyle/outdoors/scottish-ski-board-202627-e-mag-9509061": "https://www.scotsman.com/jpim-static/image/2026/12/16/8/36/Ski-Board-26-27.jpeg?width=1200&auto=webp&quality=75&trim=103,0,171,4&crop=",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
-  "https://www.starwars.com/stills-gallery-star-wars-the-mandalorian-and-grogu": "https://lumiere-a.akamaihd.net/v1/images/og-generic_02031d2b.png?region=0%2C0%2C1200%2C1200",
   "https://www.superherohype.com/movies/717288-thor-avengers-doomsday-thunderstorm-costume-freebie": "https://www.bing.com/th?id=ONUT.KqYwHGZUZtcK4v-toC0fug&pid=News&w=1024",
   "https://www.techinsights.com/blog/samsung-galaxy-s20-teardown-analysis": "https://www.techinsights.com/sites/default/files/2020-02/S20-td-1.jpg",
   "https://www.unionesarda.it/zh/%E6%92%92%E4%B8%81%E5%B2%9B/%E5%A5%A5%E5%B0%94%E6%AF%94%E4%BA%9A%E4%B8%80%E5%8F%AA%E8%A2%AB%E5%88%A9%E8%BE%BE%E6%95%91%E5%87%BA%E7%9A%84%E8%A2%AB%E5%9B%B0%E7%8C%AB-kbqcca9u": "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85",
@@ -1200,27 +1199,6 @@
   },
   {
    "batch": 3,
-   "because": "The Mandalorian",
-   "date": "2026-12-16",
-   "hits": [],
-   "image": "https://lumiere-a.akamaihd.net/v1/images/og-generic_02031d2b.png?region=0%2C0%2C1200%2C1200",
-   "kind": "board",
-   "liked": "Resident Evil Worldwide Box Office: On Track To Beat The Disney Biggie, The Mandalorian And Grogu Soon!",
-   "score": 6,
-   "source": "StarWars.com",
-   "taste": [
-    [
-     "作品:The Mandalorian",
-     2
-    ]
-   ],
-   "title": "Stills Gallery | Star Wars: The Mandalorian and Grogu",
-   "url": "https://www.starwars.com/stills-gallery-star-wars-the-mandalorian-and-grogu",
-   "words": [],
-   "work": "The Mandalorian"
-  },
-  {
-   "batch": 3,
    "because": "漫威电影",
    "date": "2026-12-16",
    "hits": [],
@@ -1262,7 +1240,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "哈利波特剧集",
    "date": "2026-12-16",
    "hits": [],
@@ -1367,7 +1345,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "Vaundy",
    "date": "2026-12-16",
    "hits": [],
@@ -1460,7 +1438,7 @@
    "work": "滑雪"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "滑雪",
    "date": "2026-12-16",
    "hits": [],
@@ -1803,11 +1781,11 @@
    8
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
