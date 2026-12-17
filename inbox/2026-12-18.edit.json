@@ -1,14 +1,14 @@
 {
  "_covered": {
-  "GTA 6": 27,
-  "漫威电影": 50,
+  "GTA 6": 43,
+  "漫威电影": 78,
   "三星手机": 19,
-  "哈利波特剧集": 11,
-  "周杰伦": 8,
+  "哈利波特剧集": 17,
+  "周杰伦": 13,
   "チェーンソーマン": 7,
   "The Mandalorian": 5,
   "FROM": 4,
-  "dota2": 4,
+  "dota2": 9,
   "A2O LITE": 4,
   "滑雪": 1,
   "あつ森": 1
@@ -24,7 +24,8 @@
     3,
     24,
     18,
-    20
+    20,
+    32
    ]
   },
   {
@@ -63,7 +64,8 @@
    "weight": "normal",
    "refs": [
     14,
-    15
+    15,
+    35
    ]
   }
  ],
@@ -77,7 +79,9 @@
     8,
     31,
     38,
-    1
+    1,
+    59,
+    58
    ],
    "event": {
     "date": "2026-12-18",
@@ -94,7 +98,9 @@
     16,
     48,
     49,
-    21
+    21,
+    52,
+    53
    ]
   },
   {
@@ -128,7 +134,8 @@
     42,
     45,
     47,
-    33
+    33,
+    55
    ]
   }
  ],
@@ -231,16 +238,18 @@
    "weight": "normal",
    "refs": [
     4,
-    1
+    1,
+    12,
+    14
    ]
   },
   {
-   "headline": "‘Harry Potter’ Star Arabella Stanton Teases a More ‘Fiery’ Hermione Granger",
-   "highlight": "",
+   "headline": "SixTONES京本大我、ドラマ「ハリー・ポッター」Huluアンバサダーに就任！吹替に初挑戦「本当に光栄」",
+   "highlight": "Huluアンバサダー",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    13
    ]
   },
   {
@@ -249,7 +258,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    11
+    11,
+    15,
+    17
    ]
   }
  ],
@@ -275,12 +286,12 @@
    ]
   },
   {
-   "headline": "周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待",
-   "highlight": "",
+   "headline": "【交通管理】周杰伦三亚演唱会本周五开唱！这份出行攻略请收好",
+   "highlight": "三亚演唱会本周五开唱",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    10
    ]
   }
  ],
@@ -371,6 +382,25 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "$100,000 EPL Masters IV Dota 2 Tournament Kicks Off Today",
+   "highlight": "$100,000",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "All Midway of Madness rewards in Dota 2 and how to get them",
+   "highlight": "Midway of Madness",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8
    ]
   }
  ],

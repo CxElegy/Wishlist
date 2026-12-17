@@ -906,6 +906,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
   "w": 1086,
   "h": 880,
@@ -1434,12 +1440,6 @@
   "target": 720,
   "v": 3
  },
- "https://cf-images.assettype.com/outlookindia/2026-12-17/1pfv3cvv/Screenshot-2026-12-17-at-18.56.07.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100": {
-  "w": 1200,
-  "h": 674,
-  "target": 720,
-  "v": 3
- },
  "https://charagoo.jp/wp-content/uploads/2026/07/668w_668h-161.jpg": {
   "w": 668,
   "h": 668,
@@ -1793,12 +1793,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i.ntdtv.com/assets/uploads/2026/06/id104106414-GettyImages-2267657933-crop-868x488.jpg": {
-  "w": 868,
-  "h": 488,
-  "target": 1280,
-  "v": 3
- },
  "https://i.ytimg.com/vi/GJGSaqqOCsY/maxresdefault.jpg": {
   "w": 1280,
   "h": 720,
@@ -1993,52 +1987,6 @@
   "v": 3,
   "blur": 0.309
  },
- "https://image.news.livedoor.com/newsimage/stf/9/7/97926_230_1d8eb68767761dacbd6ac5e83b94c936.jpg": {
-  "w": 615,
-  "h": 615,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.45,
-  "local": "pics/2626e29aa758aee3.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    0,
-    16,
-    30,
-    27,
-    27,
-    0,
-    0,
-    0,
-    0
-   ],
-   [
-    12,
-    10,
-    12,
-    6,
-    9,
-    7,
-    13,
-    4,
-    8,
-    10,
-    4,
-    5
-   ]
-  ],
-  "c": "#f0ede6",
-  "k": null,
-  "p": null
- },
  "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
   "w": 1200,
   "h": 800,
@@ -2116,6 +2064,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://images.moneycontrol.com/static-mcnews/2026/12/20261217151742_ka.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://images.news18.com/ibnlive/uploads/2026/12/Samsung-Galaxy-S27-Pro-2026-12-3930517027dea7da83acce76095f1250-1200x675.jpg": {
@@ -3027,6 +2981,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.breitbart.com/media/2026/12/harrypotterpremiere-640x335.jpg": {
+  "w": 640,
+  "h": 335,
+  "target": 720,
+  "v": 3
+ },
  "https://media.image.infoseek.co.jp/isnews/photos/animeanime/animeanime_105611_0-enlarge.jpg": {
   "w": 640,
   "h": 395,
@@ -3599,6 +3559,13 @@
   "h": 410,
   "target": 720,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/1443829/18640580_615.jpg": {
+  "w": 615,
+  "h": 615,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.385
  },
  "https://news.walkerplus.com/article/1447118/18760300_615.jpg": {
   "w": 615,
@@ -5191,6 +5158,12 @@
   "target": 720,
   "v": 3
  },
+ "https://ogre.natalie.mu/media/news/music/2026/1217/KYOMOTOTAIGA_harrypotter1.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/29/60c3d8f4a42f8634dd66ba4fbb21j8t5.PNG": {
   "w": 1077,
   "h": 606,
@@ -5212,12 +5185,6 @@
  "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-cover.webp": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://people.com/thmb/gKrHoZRni2uV8j5AnjLKrvRhtfU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(700x529:702x531)/Harry-Potter-and-the-Philosophers-stone-090226-4-d74f90f5d9b64d0ba5aa4643e4094707.jpg": {
-  "w": 1500,
-  "h": 1000,
   "target": 720,
   "v": 3
  },
@@ -5389,6 +5356,12 @@
  "https://playday.one/wp-content/uploads/2026/08/Vice_City_01-scaled.jpg": {
   "w": 2048,
   "h": 1152,
+  "target": 720,
+  "v": 3
+ },
+ "https://players.com.ua/wp-content/uploads/2026/12/Gemini_Generated_Image_f567b756673fd-m-ready.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -5995,12 +5968,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/07/01688840_poster_w780.jpg": {
-  "w": 780,
-  "h": 1170,
-  "target": 1280,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/harry-potter_itxobj-1.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6449,12 +6416,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.63flHbjyZ_RW0StrUfmYIw&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6628,62 +6589,6 @@
    0.279,
    0.03,
    0.699,
-   1.0
-  ]
- },
- "https://www.bing.com/th?id=ONUT.K32wKlkLjgGs2CUMY9FYcg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.477,
-  "local": "pics/09ed86b54865eb35.webp",
-  "out": [
-   1280,
-   669
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    9,
-    2,
-    2,
-    2,
-    22,
-    24,
-    21,
-    6,
-    2,
-    2,
-    1,
-    6
-   ],
-   [
-    11,
-    3,
-    11,
-    13,
-    13,
-    11,
-    12,
-    11,
-    2,
-    2,
-    2,
-    9
-   ]
-  ],
-  "c": "#4f495a",
-  "k": [
-   0.021,
-   0.027,
-   0.106,
-   0.092
-  ],
-  "p": [
-   0.244,
-   0.004,
-   0.717,
    1.0
   ]
  },
@@ -7589,6 +7494,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.hsnews.com.tw/images/2026/12/17/dsc00394_large.jpg": {
+  "w": 800,
+  "h": 600,
+  "target": 720,
   "v": 3
  },
  "https://www.hungamaexpress.com/assets/uploads/updates/2026-12-12/57599_052234_from-fifth-and-final-season-gets-major-update_updates.jpg": {
