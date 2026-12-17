@@ -157,7 +157,7 @@
   "ILLIT": 1,
   "チェーンソーマン": 1,
   "绝区零": 4,
-  "三星手机": 14,
+  "三星手机": 22,
   "あつ森": 1,
   "The Mandalorian": 2,
   "日本顶级网球赛事": 2,
@@ -525,16 +525,22 @@
    ]
   },
   {
-   "headline": "New Galaxy S27 Ultra leak reveals 4.56 mm camera bump that covers 91% of the phone’s width",
-   "highlight": "4.56 mm camera bump",
+   "headline": "リークされたCADレンダリング画像によると、Galaxy S27 Ultraのカメラモジュールは4.56mm突き出ており、本体の厚さは最大12.53mmとなっている。",
+   "highlight": "4.56mm",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    16,
     5,
     3,
     4,
     13,
-    14
+    14,
+    17,
+    18,
+    19,
+    20,
+    21
    ]
   },
   {
@@ -555,6 +561,24 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "CPU飙到5.1GHz！三星Galaxy S27系列搭载定制版第六代骁龙8超级至尊版",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "갤럭시S27 시리즈, 인도 TKDN 인증 획득…조기 출시 가능성 커지나",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
    ]
   }
  ],

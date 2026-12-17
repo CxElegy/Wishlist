@@ -2251,6 +2251,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIk6J.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jbynm.img": {
   "w": 1200,
   "h": 800,
@@ -2840,6 +2846,13 @@
   "target": 720,
   "v": 3
  },
+ "https://img1.mydrivers.com/img/20261217/Sd1def7bd-da9c-4c57-87b8-d705d5d77c34.jpg": {
+  "w": 600,
+  "h": 366,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.395
+ },
  "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
   "w": 1200,
   "h": 678,
@@ -3087,7 +3100,7 @@
  "https://m-cdn.phonearena.com/images/article/185625-wide-two_1200/Partial-Galaxy-S27-Ultra-render-shows-another-change-over-S26-Ultra.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2021/12/hearthstone-christmas-cat-is-on-some-very-good-nip.jpg": {
@@ -6708,6 +6721,12 @@
    0.534
   ]
  },
+ "https://www.bing.com/th?id=ONUT.43O1rbQzq9BBDwMYXkTmmA&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.6UEYJfzyRJKP0JK8O5D7hA&pid=News&w=1080": {
   "w": 393,
   "h": 700,
@@ -6825,12 +6844,6 @@
  "https://www.bing.com/th?id=ONUT.C-LC96qXGfVdNwKO-8hX3g&pid=News&w=700": {
   "w": 700,
   "h": 377,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.EXaFuWD4REoLdb3jpJJrDg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
