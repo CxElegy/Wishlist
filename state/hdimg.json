@@ -2690,8 +2690,53 @@
  "https://img.sportsbull.jp/raw/2026121712040220d5f7.jpg": {
   "w": 640,
   "h": 426,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.512,
+  "local": "pics/816add510f9162d5.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    1,
+    1,
+    25,
+    20,
+    22,
+    24,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    3,
+    3,
+    33,
+    52,
+    3,
+    0
+   ]
+  ],
+  "c": "#cfd1d5",
+  "k": [
+   0.342,
+   0.695,
+   0.657,
+   0.848
+  ],
+  "p": null
  },
  "https://img.technews.tw/wp-content/uploads/2022/01/04164150/shutterstock_721545316.jpg": {
   "w": 1000,
@@ -6040,6 +6085,12 @@
  "https://s.yimg.com/lo/mysterio/api/4b3264be964f6be6f3380ecac874b647df304c833300372ebe52c4ec68a9134e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fe449248ed3bb61940661397f0268f874.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/5e8a5eb875f9bdc1eacae331b33bf950b5330ce2ffdf7ecfd114646d551a3d86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpowder_magazine_405%2F77ad9f14c94213723441f57710bd800a.jpg": {
+  "w": 1200,
+  "h": 672,
   "target": 720,
   "v": 3
  },
