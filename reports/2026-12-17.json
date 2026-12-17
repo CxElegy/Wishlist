@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "c6546245668d",
+ "edit_sig": "62639e7d74ba",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -507,29 +507,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 5,
-     "source": "4Gamer.net",
-     "title": "スマホゲームのセルラン分析（2026年12月3日〜12月9日）。今週の1位は「ゼンレスゾーンゼロ」。7月〜9月の全世界DL数ランキングも紹介",
-     "url": "https://www.4gamer.net/games/645/G064586/20261214015/"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 6,
-     "source": "Player.One on MSN",
-     "title": "Honkai Star Rail players can claim a free five-star Astra Yao and pet in Zenless Zone Zero crossover",
-     "url": "https://www.msn.com/en-us/news/other/honkai-star-rail-players-can-claim-a-free-five-star-astra-yao-and-pet-in-zenless-zone-zero-crossover/ar-AA2jIjHC"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 7,
-     "source": "인벤",
-     "title": "일본 주간 매출 6위에서 1위로, 젠레스 존 제로 추정 매출 50% 증가",
-     "url": "https://www.inven.co.kr/board/party/6553/761"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -541,6 +518,26 @@
      "image_via": "AI 挑选",
      "url": "https://happygamer.com/zenless-zone-zero-3-4-banners-events-198273/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-17",
+     "headline": "スマホゲームのセルラン分析（2026年12月3日〜12月9日）。今週の1位は「ゼンレスゾーンゼロ」。",
+     "highlight": "今週の1位は「ゼンレスゾーンゼロ」",
+     "image": "https://www.4gamer.net/games/645/G064586/20261214015/SS/002.jpg",
+     "image_via": "og:image",
+     "url": "https://www.4gamer.net/games/645/G064586/20261214015/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-16",
+     "headline": "Honkai Star Rail players can claim a free five-star Astra Yao and pet in Zenless Zone Zero crossover",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIywI.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/honkai-star-rail-players-can-claim-a-free-five-star-astra-yao-and-pet-in-zenless-zone-zero-crossover/ar-AA2jIjHC",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
