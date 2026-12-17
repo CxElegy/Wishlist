@@ -117,7 +117,7 @@
   "GTA 6": 52,
   "周杰伦": 16,
   "MMORPG 新作": 7,
-  "Vaundy": 2,
+  "Vaundy": 3,
   "哈利波特剧集": 21,
   "dota2": 12,
   "gelato pique": 2,
@@ -128,7 +128,10 @@
   "绝区零": 4,
   "三星手机": 14,
   "あつ森": 1,
-  "The Mandalorian": 2
+  "The Mandalorian": 2,
+  "日本顶级网球赛事": 2,
+  "FROM": 1,
+  "猫用品": 1
  },
  "GTA 6": [
   {
@@ -515,6 +518,39 @@
    "weight": "lead",
    "refs": [
     2
+   ]
+  }
+ ],
+ "日本顶级网球赛事": [
+  {
+   "headline": "『東レ パン パシフィック オープンテニストーナメント 2026』本戦シングルス ダイレクトイン17名決定",
+   "highlight": "ダイレクトイン17名決定",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "How to Get Cast on a Show Like ‘From’",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "いなばのキャットフードからカビ毒、知ってから7週間飼い主に黙っていた。CIAOプレミアム自主回収で問われる「知らせる誠実さ」",
+   "highlight": "自主回収",
+   "blurb": "いなばペットフードの猫用ドライフード「CIAO プレミアム」から上限の2倍超のカビ毒が検出され、12月15日に自主回収が発表された。",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

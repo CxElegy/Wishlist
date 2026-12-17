@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "871528462397",
+ "edit_sig": "c5f687d29168",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -409,33 +409,6 @@
    }
   },
   {
-   "cover": "https://vaundy.jp/og_image.png",
-   "facts": [],
-   "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-14",
-     "n": 3,
-     "source": "Mikiki by TOWER RECORDS",
-     "title": "夏フェス出演者の作品を聴こう! Vaundy × yama、BAND-MAID、PUFFY、キタニタツヤ、岡村靖幸 × 中島健人、エルミーン × 藤井 風……",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fX19GamV3NElwdFpySFI2OVh0b2o1OGxTcjFweC1IekxqbW5rcDllZV9jZWJmZWtIV0F0SGN0UXVEbDlUNlNkVldycVIwWFU4dXc?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "演唱会",
-   "theme": {
-    "accent": "#B9A6F2",
-    "alt_accent": "#5B43A8",
-    "alt_bg": "#F1EEF8",
-    "alt_fg": "#1C1826",
-    "bg": "#15131C",
-    "fg": "#EEEAF4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -768,17 +741,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "Backstage",
-     "title": "How to Get Cast on a Show Like ‘From’",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeFJ2Z0NjU1Z2dzFkazZvQXZNRGZSS3F1SU5aY2M1V2xVdzRmSTJMZGVacThfQnlieGgtRXNGRHFCaENsX05OVDVuby1tQldhdXZ6NG1QVnFudzhEN3pWZE13cllSd1ZaRWFEQjNiS2dmUEt6NUMzeTZCMDVHdHo4SHBocUEzSDJnMGdJdDdn?oc=5"
+     "headline": "How to Get Cast on a Show Like ‘From’",
+     "highlight": "",
+     "image": "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg",
+     "image_via": "og:image",
+     "url": "https://www.backstage.com/magazine/article/how-to-get-cast-on-a-show-like-from-80816/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
@@ -795,17 +770,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "いなばペットフードの猫用ドライフード「CIAO プレミアム」から上限の2倍超のカビ毒が検出され、12月15日に自主回収が発表された。",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "blogs.itmedia",
-     "title": "いなばのキャットフードからカビ毒、知ってから7週間飼い主に黙っていた。CIAOプレミアム自主回収で問われる「知らせる誠実さ ...",
-     "url": "https://blogs.itmedia.co.jp/agile/2026/12/inaba_ciao_premium_mycotoxin_recall_20261217.html"
+     "headline": "いなばのキャットフードからカビ毒、知ってから7週間飼い主に黙っていた。CIAOプレミアム自主回収で問われる「知らせる誠実さ」",
+     "highlight": "自主回収",
+     "image": "https://blogs.itmedia.co.jp/agile/11924747_10153270908464125_7526024301937049531_n.jpg",
+     "image_via": "og:image",
+     "url": "https://blogs.itmedia.co.jp/agile/2026/12/inaba_ciao_premium_mycotoxin_recall_20261217.html",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -822,24 +799,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-13",
-     "n": 1,
-     "source": "ABEMA",
-     "title": "ジャパンオープンテニス2014 2回戦 錦織圭vsD.ヤング 【錦織圭、感動をありがとう！ テニス名勝負戦】",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91Y2o1YXVFY0x1ZjFmdjc0QkVjQVRtV1pOWmZlMURCUkJqYXZPLXNXTUk1UUg4ZkJtRC0zYjl6cmtTYjVwemJ6QmE4aU1CaDVUcTFR?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-14",
-     "n": 2,
-     "source": "ぴあエンタメ情報",
-     "title": "『東レ パン パシフィック オープンテニストーナメント 2026』本戦シングルス ダイレクトイン17名決定 の画像・写真",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVMGdMZUtUcGEwYnlnM2IwTVJNSHVLY21CTXRBUC13Tk1rOVVwRHlpbFhVcERrcW5Ma2xvZjBKc2w4clhLOTJqTENjTGJLcmlRelpzOFlZdzd4dEp0b0VlbUNBN1lYeFVfeUM1X1JWdDV3RWdoRzN6ZQ?oc=5"
+     "headline": "『東レ パン パシフィック オープンテニストーナメント 2026』本戦シングルス ダイレクトイン17名決定",
+     "highlight": "ダイレクトイン17名決定",
+     "image": "https://lp.p.pia.jp/shared/materials/d931601f-ce20-4c3f-b604-283f892e5e47/origin.jpg",
+     "image_via": "og:image",
+     "url": "https://lp.p.pia.jp/article/news/514448/photo-gallery/index.html?id=2",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
@@ -974,6 +946,31 @@
     "bg": "#F7EFE9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://vaundy.jp/og_image.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-16",
+    "headline": "「不思議な縁を感じます」Vaundyのコメントに川口春奈＆高杉真宙が感謝『ママせか』46億円＆330万人動員の大ヒット",
+    "url": "https://news.yahoo.co.jp/articles/62b5f8ba6c22cfe9217e81240e84e1270259766e"
+   },
+   "name": "Vaundy",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "演唱会",
+   "theme": {
+    "accent": "#B9A6F2",
+    "alt_accent": "#5B43A8",
+    "alt_bg": "#F1EEF8",
+    "alt_fg": "#1C1826",
+    "bg": "#15131C",
+    "fg": "#EEEAF4",
+    "font": "serif",
     "split": true
    }
   }
