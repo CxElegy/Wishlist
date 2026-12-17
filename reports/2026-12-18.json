@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "d4d7d21cc12c",
+ "edit_sig": "760643d6d4d3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -482,17 +482,19 @@
    "cover": null,
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 1,
-     "source": "GAME Watch",
-     "title": "「あつ森」や「フリーレン」も参戦。体験型エンタメの新たな形「ロケベ」とはポッドキャスト「ニュースの続き」より",
-     "url": "https://game.watch.impress.co.jp/docs/topic/watchplus/2165272.html"
+     "headline": "「あつ森」や「フリーレン」も参戦。体験型エンタメの新たな形「ロケベ」とは",
+     "highlight": "",
+     "image": "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg",
+     "image_via": "og:image",
+     "url": "https://game.watch.impress.co.jp/docs/topic/watchplus/2165272.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
