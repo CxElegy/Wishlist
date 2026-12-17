@@ -73,7 +73,8 @@
     83,
     98,
     80,
-    113
+    113,
+    166
    ],
    "event": {
     "date": "2027-12-17",
@@ -116,7 +117,8 @@
     140,
     154,
     149,
-    155
+    155,
+    167
    ]
   },
   {
@@ -156,27 +158,28 @@
    "weight": "normal",
    "refs": [
     128,
-    135
+    135,
+    165
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 162,
+  "漫威电影": 167,
   "GTA 6": 80,
-  "周杰伦": 27,
+  "周杰伦": 31,
   "MMORPG 新作": 11,
   "Vaundy": 3,
-  "哈利波特剧集": 26,
+  "哈利波特剧集": 30,
   "dota2": 17,
   "gelato pique": 2,
   "滑雪": 6,
-  "A2O LITE": 2,
+  "A2O LITE": 4,
   "ILLIT": 6,
   "チェーンソーマン": 2,
   "绝区零": 7,
   "三星手机": 30,
   "あつ森": 1,
-  "The Mandalorian": 2,
+  "The Mandalorian": 4,
   "日本顶级网球赛事": 2,
   "FROM": 1,
   "猫用品": 1
@@ -299,7 +302,8 @@
     2,
     9,
     12,
-    25
+    25,
+    29
    ]
   },
   {
@@ -328,7 +332,8 @@
    "refs": [
     19,
     23,
-    24
+    24,
+    28
    ]
   },
   {
@@ -391,7 +396,9 @@
     16,
     18,
     19,
-    23
+    23,
+    28,
+    30
    ]
   },
   {
@@ -400,7 +407,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    27
    ]
   },
   {
@@ -411,7 +419,8 @@
    "refs": [
     2,
     5,
-    15
+    15,
+    29
    ]
   },
   {
@@ -580,6 +589,16 @@
   }
  ],
  "A2O LITE": [
+  {
+   "headline": "A2O LITEのOA〈NEON〉ダンスブレイクを担当 Voraの代役でダンス実力を披露",
+   "highlight": "ダンスブレイクを担当",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    4
+   ]
+  },
   {
    "headline": "`대세` A2O LITE, 줄맞춰 서는 모습도 너무 깜찍…\"무대도 파이팅\"",
    "highlight": "",
@@ -773,6 +792,15 @@
    "weight": "lead",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "The Mandalorian and Grogu makes the Academy Awards VFX shortlist",
+   "highlight": "Academy Awards VFX shortlist",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
