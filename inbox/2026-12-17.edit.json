@@ -226,7 +226,7 @@
   "漫威电影": 244,
   "GTA 6": 103,
   "周杰伦": 47,
-  "MMORPG 新作": 11,
+  "MMORPG 新作": 13,
   "Vaundy": 3,
   "哈利波特剧集": 44,
   "dota2": 22,
@@ -448,10 +448,20 @@
  ],
  "MMORPG 新作": [
   {
+   "headline": "Com2uS Japan、新作MMORPG『ヴェンデッタ2』のアプリストア事前登録を開始",
+   "highlight": "事前登録を開始",
+   "blurb": "モバイルおよびPC向けの新作MMORPG。App StoreとGoogle Playで事前登録が始まり、公式事前登録サイトもオープンした。",
+   "weight": "lead",
+   "refs": [
+    13
+   ],
+   "image": "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg"
+  },
+  {
    "headline": "Com2uS 新作 MMORPG《ASVALD：THE UNSEEN》事前預約開跑",
    "highlight": "事前預約開跑",
-   "blurb": "Com2uS 新作 MMORPG《ASVALD：THE UNSEEN》事前預約開跑。",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     2
    ],
@@ -464,15 +474,6 @@
    "weight": "normal",
    "refs": [
     3
-   ]
-  },
-  {
-   "headline": "Christmas and winter holiday events around the MMORPG genre, 2026 edition",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    1
    ]
   }
  ],
