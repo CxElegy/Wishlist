@@ -29,6 +29,7 @@
   "https://m.sohu.com/a/1110222406_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q8.itc.cn/q_70/images03/20261204/fbc6a230385541219862e4c2dc066689.jpeg",
   "https://mainichi.jp/articles/20261216/pr2/00m/020/734000c": "https://cdn.mainichi.jp/vol1/2026/12/16/20261216pr200m020734000p/0.png?1",
   "https://news.infoseek.co.jp/article/inside_192679/": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192679_0-enlarge.jpg",
+  "https://news.mydrivers.com/1/1174/1174036.htm": "https://img1.mydrivers.com/img/20261217/Sd1def7bd-da9c-4c57-87b8-d705d5d77c34.jpg",
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": "https://contents.oricon.co.jp/upimg/article/3/3464/3464594/thumb/img660/31172b06807dad288441138e851b12a72d265f637cdc5392338220db54230424.jpg",
   "https://news.vocofm.com/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/221820/": "https://news.vocofm.com/wp-content/uploads/2026/11/doom.webp",
   "https://news.yahoo.co.jp/articles/175f149610707f5bd580d4e5fccd14aa234baca1?source=rss": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-10181195-it_nlab-000-1-view.jpg?exp=10800",
@@ -58,7 +59,6 @@
   "https://www.msn.com/en-gb/news/other/building-the-naboo-starfighter-from-the-mandalorian/vi-AA21irPH": "https://www.bing.com/th?id=ONUT.tMM5B09S9PV3lPG8iL7Mtw&pid=News&w=786",
   "https://www.msn.com/en-ie/entertainment/tv/stars-young-and-old-out-for-harry-potter-tv-series-premiere/vi-AA2jJqu6": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIPcM.img",
   "https://www.msn.com/en-us/news/other/did-you-know-gta-6s-lucia-has-a-marvel-connection-mannilperez-gta6-mcu/vi-AA2jJAD6": "https://www.bing.com/th?id=ONUT.6UEYJfzyRJKP0JK8O5D7hA&pid=News&w=1080",
-  "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%EB%B9%84%EC%9E%90-%EC%A0%84%EC%9E%90-%EA%B8%B0%EA%B8%B0/%EA%B0%A4%EB%9F%AD%EC%8B%9Cs27-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-ufs-5-0-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%ED%83%91%EC%9E%AC%ED%95%98%EB%82%98/ar-AA2jExKe": "https://www.bing.com/th?id=ONUT.43O1rbQzq9BBDwMYXkTmmA&pid=News&w=768",
   "https://www.mydaily.co.kr/page/view/2026121609302438686": "https://img.mydaily.co.kr/photos/2026/12/16/2026121610130830824_x.jpg",
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
@@ -963,6 +963,39 @@
   },
   {
    "batch": 1,
+   "because": "三星手机",
+   "date": "2026-12-17",
+   "hits": [
+    "三星 Galaxy"
+   ],
+   "image": "https://img1.mydrivers.com/img/20261217/Sd1def7bd-da9c-4c57-87b8-d705d5d77c34.jpg",
+   "kind": "board",
+   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "score": 8,
+   "source": "驱动之家",
+   "taste": [
+    [
+     "galaxy",
+     7
+    ],
+    [
+     "三星 Galaxy",
+     7
+    ],
+    [
+     "作品:三星手机",
+     7
+    ]
+   ],
+   "title": "CPU飙到5.1GHz！三星Galaxy S27系列搭载定制版第六代骁龙8超级至尊版",
+   "url": "https://news.mydrivers.com/1/1174/1174036.htm",
+   "words": [
+    "galaxy"
+   ],
+   "work": "三星手机"
+  },
+  {
+   "batch": 1,
    "because": "ILLIT",
    "date": "2026-12-17",
    "hits": [],
@@ -1004,7 +1037,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 1,
+   "batch": 2,
    "because": "ILLIT",
    "date": "2026-12-16",
    "hits": [],
@@ -1119,39 +1152,6 @@
    "url": "https://happygamer.com/zenless-zone-zero-free-rewards-robin-198283/",
    "words": [],
    "work": "绝区零"
-  },
-  {
-   "batch": 2,
-   "because": "三星手机",
-   "date": "2026-12-16",
-   "hits": [
-    "三星 Galaxy"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.43O1rbQzq9BBDwMYXkTmmA&pid=News&w=768",
-   "kind": "board",
-   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
-   "score": 8,
-   "source": "케이벤치 on MSN",
-   "taste": [
-    [
-     "galaxy",
-     7
-    ],
-    [
-     "三星 Galaxy",
-     7
-    ],
-    [
-     "作品:三星手机",
-     7
-    ]
-   ],
-   "title": "갤럭시S27 울트라, 차세대 UFS 5.0 스토리지 탑재하나",
-   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%EB%B9%84%EC%9E%90-%EC%A0%84%EC%9E%90-%EA%B8%B0%EA%B8%B0/%EA%B0%A4%EB%9F%AD%EC%8B%9Cs27-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-ufs-5-0-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%ED%83%91%EC%9E%AC%ED%95%98%EB%82%98/ar-AA2jExKe",
-   "words": [
-    "galaxy"
-   ],
-   "work": "三星手机"
   },
   {
    "batch": 3,
@@ -1762,11 +1762,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1774,15 +1774,15 @@
    8
   ],
   [
+   "三星 Galaxy",
+   7
+  ],
+  [
    "作品:三星手机",
    7
   ],
   [
    "galaxy",
-   7
-  ],
-  [
-   "三星 Galaxy",
    7
   ]
  ]
