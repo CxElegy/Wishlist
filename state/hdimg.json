@@ -2269,6 +2269,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJBGD.img": {
+  "w": 580,
+  "h": 386,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJxVA.img": {
   "w": 2000,
   "h": 1125,
@@ -5507,6 +5513,56 @@
    0.042,
    0.648,
    0.704
+  ]
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000104-kstylens-000-1-view.jpg?exp=10800": {
+  "w": 1407,
+  "h": 1080,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/a9fb2d3602377111.webp",
+  "out": [
+   1280,
+   983
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    0,
+    2,
+    23,
+    16,
+    8,
+    6,
+    11,
+    24,
+    5,
+    5,
+    0,
+    0
+   ],
+   [
+    3,
+    2,
+    3,
+    3,
+    29,
+    32,
+    8,
+    6,
+    4,
+    4,
+    3,
+    2
+   ]
+  ],
+  "c": "#48403a",
+  "k": null,
+  "p": [
+   0.158,
+   0.295,
+   0.881,
+   0.664
   ]
  },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
