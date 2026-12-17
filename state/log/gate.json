@@ -1,11 +1,5 @@
 [
 {
-"at": "2026-12-16T09:17:34+00:00",
-"text": "収集の控えの時計：最後の収集から 193 分（定時が抜けた）→ 収集を起こす",
-"level": "warn",
-"collect_kick": true
-},
-{
 "at": "2026-12-16T09:33:54+00:00",
 "text": "Claude を起こした：AI 編集",
 "level": "ok",
@@ -525,6 +519,15 @@
 "emblem": false,
 "edit": true,
 "photos": false
+}
+},
+{
+"at": "2026-12-17T07:22:35+00:00",
+"text": "Claude を起こした：AI 編集",
+"level": "ok",
+"results": {
+"edit": "Claude を起こした",
+"photos": "仕事なし（起こさない）"
 }
 }
 ]
