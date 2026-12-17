@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "8a2c65553910",
+ "edit_sig": "d4d7d21cc12c",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -680,17 +680,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "ガンバレルーヤまひるが地元・鳥取の魅力を語った、西日本最大級のスキー場の新リゾート化レポート。",
      "date": "2026-12-17",
-     "n": 1,
-     "source": "ｄメニューニュース",
-     "title": "【レポ】ガンバレルーヤまひるが地元・鳥取の魅力を熱弁！西日本最大級のスキー場が新リゾートへ進化",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80U1NTNExDU2ZrUjZPSFZiQUkwVmc4b19rdmFZb3k5eWRmSi1ValI1NG9JYUx4UF8ybTlVN1h4cGNOczRBU25TZUJPd053MEtSMXliS3kzUVBQMHVyZ0dEUFVpckVDaHhkbkFVOUFEMVMwZElZQjNR0gF3QVVfeXFMTzRTU1M0TENTZmtSNk9IVmJBSTBWZzhvX2t2YVlveTl5ZGZKLVVqUjU0b0lhTHhQXzJtOVU3WHhwY05zNEFTblNlQk93TncwS1IxeWJLeTNRUFAwdXJnR0RQVWlyRUNoeGRuQVU5QUQxUzBkSVlCM1E?oc=5"
+     "headline": "【レポ】ガンバレルーヤまひるが地元・鳥取の魅力を熱弁！西日本最大級のスキー場が新リゾートへ進化",
+     "highlight": "新リゾートへ進化",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/aretto/m_aretto-3598.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/amp/article/aretto/trend/aretto-3598",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
