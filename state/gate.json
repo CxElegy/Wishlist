@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-17T04:23:02+00:00",
+ "changed": true,
+ "checked": "2026-12-17T05:18:08+00:00",
  "fired": {
   "at": "2026-12-17T04:23:02+00:00",
   "results": {
@@ -146,26 +146,19 @@
    },
    "items": [
     "A2O LITE",
-    "ILLIT",
     "MMORPG 新作",
-    "The Mandalorian",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:牧野植物園",
-    "チェーンソーマン"
+    "The Mandalorian"
    ],
-   "last_batch": "2026-12-17T03:53:22+00:00",
+   "last_batch": "2026-12-17T04:29:36+00:00",
    "last_error": {},
    "need": true,
-   "prog": 370,
+   "prog": 375,
    "prog_day": "2026-12-17",
-   "ripe": [
-    "ILLIT",
-    "チェーンソーマン"
-   ],
-   "sig": "2849449272c3",
+   "ripe": [],
+   "sig": "c873a703eb3f",
    "token_cap": 1000000,
-   "tokens_today": 387115,
-   "why": "整理待ちの記事 14 件（7 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 429022,
+   "why": "整理待ちの記事 4 件（3 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -529,12 +522,12 @@
    "runs": 12
   },
   "2026-12-17": {
-   "batches": 24,
-   "cr": 6747698,
-   "cw": 356117,
-   "in": 183,
-   "out": 30815,
-   "runs": 7
+   "batches": 25,
+   "cr": 7042826,
+   "cw": 396827,
+   "in": 193,
+   "out": 32002,
+   "runs": 8
   }
  }
 }
