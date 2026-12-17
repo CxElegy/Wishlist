@@ -17,62 +17,6 @@
   "target": 720,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd20261217ac/200/w640h360/20261217/a8cc-184cbc42b8d9f38a737718c0c0db82a0.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.58,
-  "local": "pics/87c477622154723f.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    13,
-    14,
-    11,
-    6,
-    7,
-    5,
-    4,
-    10,
-    9,
-    3,
-    12,
-    8
-   ],
-   [
-    34,
-    4,
-    3,
-    5,
-    8,
-    6,
-    5,
-    4,
-    4,
-    9,
-    11,
-    6
-   ]
-  ],
-  "c": "#584c7c",
-  "k": [
-   0.008,
-   0.018,
-   0.285,
-   0.076
-  ],
-  "p": [
-   0.295,
-   0.0,
-   0.907,
-   1.0
-  ]
- },
  "http://p0.qhimg.com/t11508c75c8f1b0abea986ea764.jpg": {
   "w": 1206,
   "h": 807,
@@ -904,12 +848,6 @@
   "w": 1200,
   "h": 628,
   "target": 720,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
   "v": 3
  },
  "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
@@ -2198,6 +2136,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jOy1S.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jgDmY.img": {
   "w": 4000,
   "h": 2250,
@@ -2761,6 +2705,12 @@
  "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
   "w": 1200,
   "h": 678,
+  "target": 1280,
+  "v": 3
+ },
+ "https://inews.gtimg.com/news_bt/OiXkNhtClUjXdZsjXs-PMbiYNKddhWbyeoMYlYNxlViMUAA/0": {
+  "w": 720,
+  "h": 1280,
   "target": 1280,
   "v": 3
  },
@@ -5550,9 +5500,9 @@
   "v": 3,
   "blur": 0.363
  },
- "https://portal.auone.jp/media/thumbnails/2026/12/16/115599_w1280.webp": {
-  "w": 1280,
-  "h": 720,
+ "https://portal.auone.jp/media/thumbnails/2026/12/17/https___news_jp_i_1506434383306047986_w700.webp": {
+  "w": 700,
+  "h": 455,
   "target": 720,
   "v": 3
  },
@@ -6467,12 +6417,6 @@
    0.534
   ]
  },
- "https://www.bing.com/th?id=ONUT.3hG8KWQsd-6QJMc_hgMrjw&pid=News&w=1200": {
-  "w": 700,
-  "h": 373,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6646,6 +6590,62 @@
    0.279,
    0.03,
    0.699,
+   1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.K32wKlkLjgGs2CUMY9FYcg&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.477,
+  "local": "pics/09ed86b54865eb35.webp",
+  "out": [
+   1280,
+   669
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    2,
+    2,
+    2,
+    22,
+    24,
+    21,
+    6,
+    2,
+    2,
+    1,
+    6
+   ],
+   [
+    11,
+    3,
+    11,
+    13,
+    13,
+    11,
+    12,
+    11,
+    2,
+    2,
+    2,
+    9
+   ]
+  ],
+  "c": "#4f495a",
+  "k": [
+   0.021,
+   0.027,
+   0.106,
+   0.092
+  ],
+  "p": [
+   0.244,
+   0.004,
+   0.717,
    1.0
   ]
  },
@@ -6910,9 +6910,9 @@
    0.759
   ]
  },
- "https://www.bing.com/th?id=ONUT.ZqyDOIw1CiNE_LhV_g73AQ&pid=News&w=1024": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.aJHxFNv_48cxLnSXqpqdxg&pid=News&w=660": {
+  "w": 660,
+  "h": 338,
   "target": 720,
   "v": 3
  },
@@ -7553,12 +7553,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.hsnews.com.tw/images/2026/12/17/dsc00394_large.jpg": {
-  "w": 800,
-  "h": 600,
-  "target": 720,
-  "v": 3
- },
  "https://www.hungamaexpress.com/assets/uploads/updates/2026-12-12/57599_052234_from-fifth-and-final-season-gets-major-update_updates.jpg": {
   "w": 1200,
   "h": 686,
@@ -7932,6 +7926,52 @@
   ],
   "p": null
  },
+ "https://wx2.sinaimg.cn/orj480/008CEKhkly1ik1bmuxvnoj31hc0u0adb.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/54cabadb8949df5e.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    11,
+    7,
+    7,
+    8,
+    12,
+    9,
+    13,
+    7,
+    8,
+    6,
+    4
+   ],
+   [
+    8,
+    10,
+    11,
+    13,
+    10,
+    10,
+    9,
+    8,
+    10,
+    5,
+    4,
+    3
+   ]
+  ],
+  "c": "#5d5c5e",
+  "k": null,
+  "p": null
+ },
  "https://wx2.sinaimg.cn/wap360/007zme8Qgy1ijtjxnt1evj30qo0xcn38.jpg": {
   "w": 288,
   "h": 360,
@@ -8204,9 +8244,9 @@
   ],
   "p": null
  },
- "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
-  "w": 900,
-  "h": 382,
+ "https://x0.ifengimg.com/res/2026/1671210487F764353E893F945257CB9C1CEBA749_size23_w1080_h461.jpg": {
+  "w": 1080,
+  "h": 461,
   "target": 1280,
   "v": 3
  },
