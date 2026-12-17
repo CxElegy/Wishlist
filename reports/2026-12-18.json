@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "8003d07d637e",
+ "edit_sig": "7ac71a3d5553",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -252,33 +252,6 @@
     "bg": "#121826",
     "fg": "#F1E9D6",
     "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 1,
-     "source": "The Times of India",
-     "title": "From Rs 3.59 lakh on cat food to Rs 34,317 on dhaniya: Instamart reveals what India ordered in 2026",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTzA1X0pFU1RiRTBvN2kxMnhvMm5MOVg2NFpRa3JFam9GaHBibDQ5NFoxUS02Sk1qMjZ5UHNTUVhDazlrVkFWRFlRZ3VsVmtSSXJ2cmNRQVhLU1ctSjJRMURTYmZOTTh1dXB3WkdwdmxXelliUXp4bXllbDh0Y0Z6ZXBPc3RBWjRGN25xTUNLQkNDRTh4M0l2QnE3c1h6RTFERlZSWG56LWtFbm1NVExnbmxpMDZpbXlWcktIZC1FNlgwX3pFSlFVUVk4bkJXV0drcUc4Sklfd2lvbVk5WUdHWFZBOXkzQl82VllTQmM3SmpVZmlwZm0wUW1jY2I4WDl1dEx2UXVaRDNJNlZf0gGSAkFVX3lxTE85WXdHZmJRUi1ULV9YRVZnakZDeUpaNl9HNHFCZEgwUExHM1cyUDZsRGFkNVpudTd5TFVoOXdCQms3TGQzOENoOE9FbTNwVHpWcGV2dk5zb2RmWTc0OWR4bDFvRzZtRTRDNWJ2cG5fQnkxNjRlVDdnN0Y4WTNkbWp4S05uSFlYS3ZEQ0x1VnpsVFg2UnRHYTBEWUZGSkg2UDFtdE1CZExVOXN6NVh1LTItM1VKekJSUzZsZk1ZS1Rwcm1IMTlHcDNlQkhMSlhHTEwweG5Tc0JybkV6dl82LXN1VTdYRzNnOXB4eDdSYnh0dDVMMkllVFkzZWRWOFQtcTdtX2ViVlpLWjMzT1FfXzR0MUE?oc=5"
-    }
-   ],
-   "section": "生活",
-   "stories": [],
-   "subtitle": "猫グッズ · 家里两只猫",
-   "theme": {
-    "accent": "#E8875B",
-    "alt_accent": "#F3B6B0",
-    "alt_bg": "#3A2C24",
-    "alt_fg": "#FBF4EA",
-    "bg": "#FBF4EA",
-    "fg": "#3A2C24",
-    "font": "sans",
     "split": true
    }
   },
@@ -945,6 +918,31 @@
     "bg": "#15131F",
     "fg": "#F3EEDF",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-17",
+    "headline": "いなばのキャットフードからカビ毒、知ってから7週間飼い主に黙っていた。CIAOプレミアム自主回収で問われる「知らせる誠実さ」",
+    "url": "https://blogs.itmedia.co.jp/agile/2026/12/inaba_ciao_premium_mycotoxin_recall_20261217.html"
+   },
+   "name": "猫用品",
+   "quiet": true,
+   "section": "生活",
+   "status": "",
+   "stories": [],
+   "subtitle": "猫グッズ · 家里两只猫",
+   "theme": {
+    "accent": "#E8875B",
+    "alt_accent": "#F3B6B0",
+    "alt_bg": "#3A2C24",
+    "alt_fg": "#FBF4EA",
+    "bg": "#FBF4EA",
+    "fg": "#3A2C24",
+    "font": "sans",
     "split": true
    }
   },
