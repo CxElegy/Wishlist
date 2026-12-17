@@ -2257,12 +2257,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIPcM.img": {
-  "w": 480,
-  "h": 852,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIk6J.img": {
   "w": 1200,
   "h": 675,
@@ -6793,6 +6787,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.6fcbLBgiyKSHpbtkKNoq_g&pid=News&w=608": {
+  "w": 608,
+  "h": 434,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6962,6 +6962,12 @@
    0.699,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.LWlIXUDvAEpsFe9YiuDeDQ&pid=News&w=720": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700": {
   "w": 700,
@@ -7331,12 +7337,6 @@
    0.828
   ]
  },
- "https://www.bing.com/th?id=ONUT.i7TZ0yDZBj7kJ35tp11VSw&pid=News&w=898": {
-  "w": 700,
-  "h": 394,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330": {
   "w": 330,
   "h": 330,
@@ -7490,6 +7490,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.lUeegUbjgrDnh_wEuQbs9A&pid=News&w=550": {
+  "w": 550,
+  "h": 310,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.liMkhFOwZjMTCiIlLBmtvg&pid=News&w=960": {
   "w": 700,
   "h": 357,
@@ -7562,6 +7568,12 @@
  "https://www.bing.com/th?id=ONUT.tvoGRUU2VcfAr4kBGn8UGw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.u_zNFialGI43UzbqSrjIDw&pid=News&w=768": {
+  "w": 700,
+  "h": 371,
   "target": 720,
   "v": 3
  },
@@ -8645,12 +8657,6 @@
    0.818
   ],
   "p": null
- },
- "https://x0.ifengimg.com/res/2026/297BBD5CCAB3F313EA4F95F76359FB46C610C07C_size16_w870_h492.jpg": {
-  "w": 870,
-  "h": 492,
-  "target": 1280,
-  "v": 3
  },
  "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/wp/wp-content/uploads/2026/12/luxury-card-winter-popup-lounge-ski-2026.jpg": {
   "w": 1200,
