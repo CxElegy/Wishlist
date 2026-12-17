@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "44f045dcd9f0",
+ "edit_sig": "8003d07d637e",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -68,33 +68,6 @@
     "bg": "#1E1033",
     "fg": "#FFF1F6",
     "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 1,
-     "source": "4Gamers",
-     "title": "Riot透露3～4款新作開發中，害怕重蹈《2XKO》覆轍、《英雄聯盟》MMO 仍遙遙無期",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2lWeXAzVVNCLW9JcWhfUDBFOE9BVHhoSEVtUms4WjdMVURfM1VRYUdxM2pBWTRicEgwSWdUNHJZSjhVQVJuLWh0VTZTWXpnYU5tY09FWWNnbnNhM2IzbGhsdGtvNHdUNlZkbFRHaWQ5ZmlKQ29YLU05UlhTT3o3YlNId0xCUkhUQkFITUNIMA?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "近期上线 · 测试 · 新公布的网游",
-   "theme": {
-    "accent": "#E3B341",
-    "alt_accent": "#B794F6",
-    "alt_bg": "#2C2148",
-    "alt_fg": "#F3EEDF",
-    "bg": "#15131F",
-    "fg": "#F3EEDF",
-    "font": "serif",
     "split": true
    }
   },
@@ -946,6 +919,31 @@
     "alt_fg": "#F4EEE4",
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-17",
+    "headline": "Com2uS Japan、新作MMORPG『ヴェンデッタ2』のアプリストア事前登録を開始",
+    "url": "https://gamebiz.jp/news/436918"
+   },
+   "name": "MMORPG 新作",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "近期上线 · 测试 · 新公布的网游",
+   "theme": {
+    "accent": "#E3B341",
+    "alt_accent": "#B794F6",
+    "alt_bg": "#2C2148",
+    "alt_fg": "#F3EEDF",
+    "bg": "#15131F",
+    "fg": "#F3EEDF",
     "font": "serif",
     "split": true
    }
