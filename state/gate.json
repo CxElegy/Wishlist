@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-17T14:18:25+00:00",
+ "checked": "2026-12-17T14:27:26+00:00",
  "fired": {
   "at": "2026-12-17T13:40:57+00:00",
   "results": {
@@ -147,7 +147,6 @@
    "items": [
     "A2O LITE",
     "FROM",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
@@ -165,20 +164,19 @@
     "日本顶级网球赛事",
     "滑雪"
    ],
-   "last_batch": "2026-12-17T14:07:50+00:00",
+   "last_batch": "2026-12-17T14:20:15+00:00",
    "last_error": {},
    "need": true,
-   "prog": 664,
+   "prog": 666,
    "prog_day": "2026-12-17",
    "ripe": [
-    "ILLIT",
     "MMORPG 新作",
     "日本顶级网球赛事"
    ],
-   "sig": "81b6faeccd40",
+   "sig": "44162e8f5e51",
    "token_cap": 1000000,
-   "tokens_today": 725377,
-   "why": "整理待ちの記事 111 件（19 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 730684,
+   "why": "整理待ちの記事 109 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -542,11 +540,11 @@
    "runs": 12
   },
   "2026-12-17": {
-   "batches": 49,
-   "cr": 13186955,
-   "cw": 669798,
-   "in": 354,
-   "out": 55225,
+   "batches": 50,
+   "cr": 13515654,
+   "cw": 674174,
+   "in": 362,
+   "out": 56148,
    "runs": 13
   }
  }
