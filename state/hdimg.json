@@ -2067,12 +2067,6 @@
   "target": 720,
   "v": 3
  },
- "https://image.news.livedoor.com/newsimage/stf/6/3/63b14_1767_3a6c0a6a_da28d3c5.jpg": {
-  "w": 512,
-  "h": 512,
-  "target": 720,
-  "v": 3
- },
  "https://image.news.livedoor.com/newsimage/stf/8/8/8866e_1893_36227647_d073c012.jpg": {
   "w": 800,
   "h": 533,
@@ -2817,6 +2811,12 @@
    0.828,
    0.821
   ]
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661851.jpg": {
+  "w": 512,
+  "h": 512,
+  "target": 720,
+  "v": 3
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/gamespark/m_gamespark-175476.jpg": {
   "w": 640,
