@@ -2682,6 +2682,57 @@
   "k": null,
   "p": null
  },
+ "https://img.topics.smt.news.goo.ne.jp/picture/lasisa/m_lasisa-170484.jpg": {
+  "w": 600,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.484,
+  "local": "pics/3f49a22eaa44dfc7.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    0,
+    0,
+    12,
+    56,
+    28,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    5,
+    9,
+    4,
+    4,
+    4,
+    22,
+    27,
+    6,
+    9,
+    3,
+    2
+   ]
+  ],
+  "c": "#f2f3f0",
+  "k": [
+   0.411,
+   0.743,
+   0.472,
+   0.847
+  ],
+  "p": null
+ },
  "https://img.topics.smt.news.goo.ne.jp/picture/oshitimes/m_oshitimes-133217.jpg": {
   "w": 640,
   "h": 640,
@@ -2985,6 +3036,12 @@
   "w": 640,
   "h": 335,
   "target": 720,
+  "v": 3
+ },
+ "https://media.gamsgo.com/blog/08c97b00-59c0-41be-ba89-a902f9091176.webp": {
+  "w": 1728,
+  "h": 910,
+  "target": 1280,
   "v": 3
  },
  "https://media.image.infoseek.co.jp/isnews/photos/animeanime/animeanime_105611_0-enlarge.jpg": {
