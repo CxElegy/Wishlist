@@ -1729,12 +1729,6 @@
   "target": 720,
   "v": 3
  },
- "https://escharts.com/metaImage/tournaments/dreamleague-season-30?v=1797463549": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -2079,6 +2073,52 @@
   "target": 1280,
   "v": 3,
   "blur": 0.309
+ },
+ "https://image.news.livedoor.com/newsimage/stf/9/7/97926_230_1d8eb68767761dacbd6ac5e83b94c936.jpg": {
+  "w": 615,
+  "h": 615,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.45,
+  "local": "pics/2626e29aa758aee3.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    0,
+    0,
+    16,
+    30,
+    27,
+    27,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    12,
+    10,
+    12,
+    6,
+    9,
+    7,
+    13,
+    4,
+    8,
+    10,
+    4,
+    5
+   ]
+  ],
+  "c": "#f0ede6",
+  "k": null,
+  "p": null
  },
  "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
   "w": 1200,
@@ -3942,13 +3982,6 @@
    0.941
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/1443829/18640580_615.jpg": {
-  "w": 615,
-  "h": 615,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.385
  },
  "https://news.walkerplus.com/article/1447118/18760300_615.jpg": {
   "w": 615,
