@@ -1729,6 +1729,12 @@
   "target": 720,
   "v": 3
  },
+ "https://escharts.com/metaImage/tournaments/dreamleague-season-30?v=1797463549": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -3478,12 +3484,6 @@
  "https://news.vocofm.com/wp-content/uploads/2026/01/doomsday-1-1024x695.jpg": {
   "w": 1024,
   "h": 695,
-  "target": 1280,
-  "v": 3
- },
- "https://news.vocofm.com/wp-content/uploads/2026/11/doom.webp": {
-  "w": 1000,
-  "h": 667,
   "target": 1280,
   "v": 3
  },
@@ -6718,6 +6718,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp": {
+  "w": 1024,
+  "h": 640,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.avclub.com/wp-content/uploads/2026/12/16/harry-potter-header.jpg": {
   "w": 1200,
   "h": 675,
@@ -6898,6 +6904,57 @@
    0.394,
    0.873,
    0.845
+  ],
+  "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.9ZBzan93iyR5aFzkGDXUHQ&pid=News&w=385": {
+  "w": 385,
+  "h": 216,
+  "target": 720,
+  "v": 3,
+  "blur": 0.425,
+  "local": "pics/1b49e94742e59ea7.webp",
+  "out": [
+   720,
+   404
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    12,
+    11,
+    14,
+    5,
+    23,
+    11,
+    5,
+    1,
+    0,
+    5,
+    5
+   ],
+   [
+    4,
+    6,
+    6,
+    7,
+    15,
+    17,
+    16,
+    14,
+    3,
+    2,
+    6,
+    4
+   ]
+  ],
+  "c": "#273123",
+  "k": [
+   0.02,
+   0.251,
+   0.667,
+   0.608
   ],
   "p": null
  },
@@ -7406,12 +7463,6 @@
    0.828
   ]
  },
- "https://www.bing.com/th?id=ONUT.dq4JRYv765V6itPFKm-Q3Q&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.iYT7KNM5wAmzvUEhZCb5QQ&pid=News&w=330": {
   "w": 330,
   "h": 330,
@@ -7631,12 +7682,6 @@
  "https://www.bing.com/th?id=ONUT.tvoGRUU2VcfAr4kBGn8UGw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.u_zNFialGI43UzbqSrjIDw&pid=News&w=768": {
-  "w": 700,
-  "h": 371,
   "target": 720,
   "v": 3
  },
