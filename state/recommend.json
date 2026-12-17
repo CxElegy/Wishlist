@@ -30,6 +30,7 @@
   "https://mainichi.jp/articles/20261216/pr2/00m/020/734000c": "https://cdn.mainichi.jp/vol1/2026/12/16/20261216pr200m020734000p/0.png?1",
   "https://news.infoseek.co.jp/article/inside_192679/": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192679_0-enlarge.jpg",
   "https://news.nicovideo.jp/watch/nw20115580?news_ref=60_60": "https://contents.oricon.co.jp/upimg/article/3/3464/3464594/thumb/img660/31172b06807dad288441138e851b12a72d265f637cdc5392338220db54230424.jpg",
+  "https://news.vocofm.com/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/221820/": "https://news.vocofm.com/wp-content/uploads/2026/11/doom.webp",
   "https://news.yahoo.co.jp/articles/175f149610707f5bd580d4e5fccd14aa234baca1?source=rss": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-10181195-it_nlab-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/ffb8e647430db85f76bbc28472105b2e7877dc42": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015000-lee-000-1-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4141766/": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1796897577_4524785583924_1_s.jpg",
@@ -58,7 +59,6 @@
   "https://www.msn.com/en-ie/entertainment/tv/stars-young-and-old-out-for-harry-potter-tv-series-premiere/vi-AA2jJqu6": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIPcM.img",
   "https://www.msn.com/en-us/news/other/did-you-know-gta-6s-lucia-has-a-marvel-connection-mannilperez-gta6-mcu/vi-AA2jJAD6": "https://www.bing.com/th?id=ONUT.6UEYJfzyRJKP0JK8O5D7hA&pid=News&w=1080",
   "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%EB%B9%84%EC%9E%90-%EC%A0%84%EC%9E%90-%EA%B8%B0%EA%B8%B0/%EA%B0%A4%EB%9F%AD%EC%8B%9Cs27-%EC%9A%B8%ED%8A%B8%EB%9D%BC-%EC%B0%A8%EC%84%B8%EB%8C%80-ufs-5-0-%EC%8A%A4%ED%86%A0%EB%A6%AC%EC%A7%80-%ED%83%91%EC%9E%AC%ED%95%98%EB%82%98/ar-AA2jExKe": "https://www.bing.com/th?id=ONUT.43O1rbQzq9BBDwMYXkTmmA&pid=News&w=768",
-  "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9-%E5%94%90%E5%B0%BC%E5%9C%A8-%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5-%E6%8B%8D%E6%91%84%E8%BF%87%E5%8D%8A%E6%97%B6%E9%87%8D%E5%BD%95%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E5%85%A8%E9%83%A8%E5%8F%B0%E8%AF%8D/ar-AA2jJ8mP": "https://www.bing.com/th?id=ONUT.YmG4JtmXWuRce_GFZMOwag&pid=News&w=768",
   "https://www.mydaily.co.kr/page/view/2026121609302438686": "https://img.mydaily.co.kr/photos/2026/12/16/2026121610130830824_x.jpg",
   "https://www.noah.co.jp/news/8870/": "https://img.noah.co.jp/lib/image/data/news/800x450/8870_image_o_dzQ.jpg",
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
@@ -1261,6 +1261,27 @@
   {
    "batch": 4,
    "because": "漫威电影",
+   "date": "2026-12-17",
+   "hits": [],
+   "image": "https://news.vocofm.com/wp-content/uploads/2026/11/doom.webp",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "VOCO News",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "《復仇者聯盟：末日崛起》爛番茄45%寫MCU新低！ 首週末北美預售衝2.4億美元",
+   "url": "https://news.vocofm.com/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/221820/",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 4,
+   "because": "漫威电影",
    "date": "2026-12-16",
    "hits": [],
    "image": "https://www.bing.com/th?id=ONUT.liMkhFOwZjMTCiIlLBmtvg&pid=News&w=960",
@@ -1276,27 +1297,6 @@
    ],
    "title": "‘Avengers: Doomsday’: Doomed To Repeat History Over Again",
    "url": "https://www.forbes.com/sites/laurasirikul/2026/12/16/avengers-doomsday-doomed-to-repeat-history-over-again/",
-   "words": [],
-   "work": "漫威电影"
-  },
-  {
-   "batch": 4,
-   "because": "漫威电影",
-   "date": "2026-12-16",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.YmG4JtmXWuRce_GFZMOwag&pid=News&w=768",
-   "kind": "board",
-   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
-   "score": 6,
-   "source": "IGN China on MSN",
-   "taste": [
-    [
-     "作品:漫威电影",
-     2
-    ]
-   ],
-   "title": "小罗伯特·唐尼在《复仇者联盟5》拍摄过半时重录了自己的全部台词",
-   "url": "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9-%E5%94%90%E5%B0%BC%E5%9C%A8-%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5-%E6%8B%8D%E6%91%84%E8%BF%87%E5%8D%8A%E6%97%B6%E9%87%8D%E5%BD%95%E4%BA%86%E8%87%AA%E5%B7%B1%E7%9A%84%E5%85%A8%E9%83%A8%E5%8F%B0%E8%AF%8D/ar-AA2jJ8mP",
    "words": [],
    "work": "漫威电影"
   },
