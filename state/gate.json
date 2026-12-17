@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-17T06:55:14+00:00",
+ "checked": "2026-12-17T07:18:13+00:00",
  "fired": {
   "at": "2026-12-17T06:01:30+00:00",
   "results": {
@@ -146,8 +146,6 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "lib:SPY×FAMILY",
     "lib:ゼルダの伝説",
@@ -166,22 +164,22 @@
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-17T06:27:31+00:00",
+   "last_batch": "2026-12-17T06:49:31+00:00",
    "last_error": {},
    "need": true,
-   "prog": 429,
+   "prog": 441,
    "prog_day": "2026-12-17",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
+    "A2O LITE",
+    "The Mandalorian",
     "周杰伦",
     "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "ba5bda19d05a",
+   "sig": "2099fb69c674",
    "token_cap": 1000000,
-   "tokens_today": 482988,
-   "why": "整理待ちの記事 131 件（20 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 491516,
+   "why": "整理待ちの記事 119 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -545,11 +543,11 @@
    "runs": 12
   },
   "2026-12-17": {
-   "batches": 31,
-   "cr": 8094401,
-   "cw": 446682,
-   "in": 222,
-   "out": 36084,
+   "batches": 33,
+   "cr": 8747197,
+   "cw": 453152,
+   "in": 237,
+   "out": 38127,
    "runs": 9
   }
  }
