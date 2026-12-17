@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "edit_sig": "bed61cee586c",
+ "edit_sig": "79735954c810",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT",
@@ -565,34 +565,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1796162924",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 9,
-     "source": "엑스포츠뉴스",
-     "title": "뉴에리두 에이전트, 이상 낙원 상륙!…'붕괴: 스타레일' 신규 한정 5성 캐릭터 선물",
-     "url": "https://www.xportsnews.com/article/2229881"
-    },
-    {
-     "date": "2026-12-12",
-     "n": 10,
-     "source": "Howl.Link",
-     "title": "【ゼンゼロ】集え！サンブリンガー!!| - Zenless Zone Zero",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9MTXkxOWtpNk5tY3JmTEF3RW53ZDhHckR2NGllNnFqa1dMNDRSMUhFdFdGbThZQTI2QmRV?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-17",
-     "headline": "『ゼンレスゾーンゼロ』Ver3.4記念配信「廻れ。」が12月18日20時から！ k4senら4人がボードゲーム×レイドに挑戦",
-     "highlight": "",
-     "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp",
-     "image_via": "og:image",
-     "url": "https://www.appbank.net/2026/12/17/game/3205956.php",
-     "weight": "hero"
-    },
     {
      "blurb": "Zenless Zone Zero 3.4 banner schedule for Sunbringer, Robin, Kafka and Alice, plus every event, its main reward and the deadlines.",
      "date": "2026-12-16",
@@ -621,6 +595,21 @@
      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jIywI.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/en-us/news/other/honkai-star-rail-players-can-claim-a-free-five-star-astra-yao-and-pet-in-zenless-zone-zero-crossover/ar-AA2jIjHC",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-17",
+     "event": {
+      "date": "2026-12-18",
+      "label": "配信",
+      "time": "20:00"
+     },
+     "headline": "『ゼンレスゾーンゼロ』Ver3.4記念配信「廻れ。」が12月18日20時から！",
+     "highlight": "12月18日20時",
+     "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp",
+     "image_via": "og:image",
+     "url": "https://www.appbank.net/2026/12/17/game/3205956.php",
      "weight": "normal"
     }
    ],
