@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "7a67f897ade5",
+ "edit_sig": "3c8bbbe74a08",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -219,59 +219,39 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "The MGM+ horror series is finding a huge new audience on Netflix after its debut there.",
      "date": "2026-12-18",
-     "n": 1,
-     "source": "FandomWire",
-     "title": "FROM Officially Loses Streaming Crown to Netflix’s Biggest 2026 Thriller With 1.7B Minutes",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWWw0bXhPN0JKSTZjU2lKbVJPaGJoaktBOVRFMXJ5eFpiSjJ2b1VqQVBDTTFadkFJS0hjRXpUdGQ5YnR0bFpBZ2RJakNEYnZxaDBvb1BWNWVzTW0wV2s4SXE5VEFvVUZPbjRwSzVVdFFqVFoxb0QzNXN5a0lheUdGa1Jn?oc=5"
+     "headline": "MGM+ series ‘From’ gets nearly 8 billion viewing minutes after Netflix debut",
+     "highlight": "",
+     "image": "https://thestreamable.com/media/pages/news/from-mgm-plus-netflix-bounce/3c70a80478-1797601188/from-netflix-bump-1536x864-crop.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://thestreamable.com/from-mgm-plus-netflix-bounce",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 2,
-     "source": "Hollywood Life on MSN",
-     "title": "Why Is ‘From’ Ending After Season 5? The Series’ Conclusion Explained",
-     "url": "https://www.msn.com/en-us/news/other/why-is-from-ending-after-season-5-the-series-conclusion-explained/ar-AA2jSImv"
+     "headline": "Why Is ‘From’ Ending After Season 5? The Series’ Conclusion Explained",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jSKq3.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/why-is-from-ending-after-season-5-the-series-conclusion-explained/ar-AA2jSImv",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 3,
-     "source": "The Streamable on MSN",
-     "title": "'From' is the latest licensed title to get Netflix bump",
-     "url": "https://www.msn.com/en-us/news/other/from-is-the-latest-licensed-title-to-get-netflix-bump/ar-AA2jStS4"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 4,
-     "source": "The Streamable",
-     "title": "MGM+ series ‘From’ gets nearly 8 billion viewing minutes after Netflix debut",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NaEYzRks1UmI2a2haZ3BnclV4YUVNVVNDSUxwMVpoMWxqSjBTemFXdHNOWDdiQk1yRjlUNEQxMHNmN1RadjZwOXdEOEUzNjVzN0xOSVVsbDExMTE5enFNUC1OTEg?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 5,
-     "source": "Hollywood Life on MSN",
-     "title": "‘From’ TV show cast: All the stars returning to the MGM+ series in season 5",
-     "url": "https://www.msn.com/en-us/news/other/from-tv-show-cast-all-the-stars-returning-to-the-mgm-series-in-season-5/ar-AA2jRPHu"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 6,
-     "source": "Pajiba",
-     "title": "The Best Thing About 'From' Becoming a Massive Hit Is That It Happened Too Late",
-     "url": "https://www.pajiba.com/tv_reviews/from-is-getting-a-spinoff-and-thank-god-it-was-already-shooting-its-final-season.php"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 7,
-     "source": "Dynatic Films on MSN",
-     "title": "From Season 5 (2027) Harold Perrineau & Hannah Cheramy",
-     "url": "https://www.msn.com/en-us/entertainment/tv/from-season-5-2027-harold-perrineau-hannah-cheramy/vi-AA2jRlcR"
+     "headline": "The Best Thing About 'From' Becoming a Massive Hit Is That It Happened Too Late",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.qcZvJanLESw-bat6WcxKOw&pid=News&w=700",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.pajiba.com/tv_reviews/from-is-getting-a-spinoff-and-thank-god-it-was-already-shooting-its-final-season.php",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
