@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "ec8bf7132694",
+ "edit_sig": "51e62c5413b6",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -128,24 +128,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-17",
-     "n": 1,
-     "source": "www.haveagood-holiday.com",
-     "title": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONUk2VnhGT3dvc05VSWx6dEh4bi1wb2I3VVV0Sk1SSTZuZXRUUC1ZT2pKQnVXam5vazhFbWlaUWdoRnZJTlBjajJyc2pqV21HNWdoN3VkelNVQ0MzblJnOTNUdDhQaEgzdkg1cEczOVZ6bUR0Yk8yR3FUZkUxbnJPbE9uV2J0S0o3dEtSeW9lWk5RR3pMVXpxbVBFNA?oc=5"
+     "blurb": "",
+     "date": "2026-12-13",
+     "headline": "「まったく雪がない」スキー場をオープンできない…「ここまでの事態は初」",
+     "highlight": "",
+     "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1505116204318443076/origin_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.chiba-tv.com/plus/detail/2026122319784",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-13",
-     "n": 2,
-     "source": "チバテレ｜千葉テレビ放送株式会社",
-     "title": "「まったく雪がない」スキー場をオープンできない…「ここまでの事態は初」関係者は困惑 長野市の戸隠スキー場は営業開始を1 ...",
-     "url": "https://www.chiba-tv.com/plus/detail/2026122319784"
+     "blurb": "",
+     "date": "2026-12-17",
+     "headline": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
+     "highlight": "12 月 19 日",
+     "image": "https://assets.hldycdn.com/03194246-a800-4281-aee3-12ecf376ebbd.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.haveagood-holiday.com/zh-TW/articles/toki-resort-hakuba-renewal-winter-opening-2026",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
