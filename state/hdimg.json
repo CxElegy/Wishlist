@@ -1633,12 +1633,18 @@
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/hakuba-goryu-full-open-2026-27.jpg": {
   "w": 1200,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/jam-fukui-katsuyama-2026-2027-winter.jpg": {
   "w": 1962,
   "h": 1472,
+  "target": 1280,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/jam-fukui-katsuyama-opening-2026-27.jpg": {
+  "w": 1684,
+  "h": 1191,
   "target": 1280,
   "v": 3
  },
@@ -2215,6 +2221,13 @@
   "h": 513,
   "target": 1280,
   "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jOpH2.img": {
+  "w": 580,
+  "h": 773,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.393
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jOy1S.img": {
   "w": 1200,
@@ -3647,6 +3660,20 @@
   "target": 720,
   "v": 3
  },
+ "https://news.walkerplus.com/article/1332026/16357072_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.406
+ },
+ "https://news.walkerplus.com/article/1407513/17648997_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
+ },
  "https://news.walkerplus.com/article/1443829/18640580_615.jpg": {
   "w": 615,
   "h": 615,
@@ -3704,6 +3731,13 @@
    0.501
   ],
   "p": null
+ },
+ "https://news.walkerplus.com/article/1454374/19054615_615.jpg": {
+  "w": 615,
+  "h": 769,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.304
  },
  "https://news.walkerplus.com/article/149014/847171_615.jpg": {
   "w": 615,
@@ -5687,6 +5721,12 @@
   "v": 3,
   "blur": 0.357
  },
+ "https://prtimes.jp/img/7006/20567/resize/d7006-20567-e68ca42ff209d716b5d6-0.jpg": {
+  "w": 650,
+  "h": 270,
+  "target": 720,
+  "v": 3
+ },
  "https://q1.itc.cn/images01/20261209/cb8c12dcb7d94834930e1a21d47df876.png": {
   "w": 1120,
   "h": 630,
@@ -5762,6 +5802,12 @@
  "https://s.yimg.com/lo/mysterio/api/4b3264be964f6be6f3380ecac874b647df304c833300372ebe52c4ec68a9134e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fe449248ed3bb61940661397f0268f874.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/5e8a5eb875f9bdc1eacae331b33bf950b5330ce2ffdf7ecfd114646d551a3d86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpowder_magazine_405%2F77ad9f14c94213723441f57710bd800a.jpg": {
+  "w": 1200,
+  "h": 672,
   "target": 720,
   "v": 3
  },

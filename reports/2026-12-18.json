@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "90afc2ab2275",
+ "edit_sig": "d4b74fea5413",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -209,15 +209,6 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 5,
-     "source": "Media Play News",
-     "title": "Luminate: Netflix’s ‘Bounce’ Is Back With MGM+ Sci-Fi Series ‘From’",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX25fdlVaN1czdmw5MktQTzJYNTNpSlVhN3VHcUZ5amxUQ3htMmpENGtCWXVzRWczbTZrSzVWTzJwdThVUGJpQ0k2ZkxLdUVlbWFJbnlOT2trSjhCM0U3dm14MDF5M0Q4VzJNczEyVHZDOUVoVUdTYnJybEtZV1Z1Y3c4Q19RZjFpR0NpRVVyTUZGUHVTQWc?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -581,15 +572,6 @@
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-11",
-     "n": 2,
-     "source": "Koubo",
-     "title": "『あつまれ どうぶつの森』を楽しむための情報が満載♪ 『ぴこぷり 2027 ヒミツいっぱいスペシャル』は本日発売！",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vMG1ZX2dXbEFTdTdnaWlxNVFYeEYzZU1idDlZcjhTYkU5ZHFkSERGdUs5STNJS3JqbDYyNXhpX2g3NUdYemRJU01zWHl6T1NiZGdnS181aVM3d1lNM3Q0TA?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -600,6 +582,16 @@
      "image": "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg",
      "image_via": "og:image",
      "url": "https://game.watch.impress.co.jp/docs/topic/watchplus/2165272.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-11",
+     "headline": "『あつまれ どうぶつの森』を楽しむための情報が満載♪ 『ぴこぷり 2027 ヒミツいっぱいスペシャル』は本日発売！",
+     "highlight": "",
+     "image": "https://prtimes.jp/img/7006/20567/resize/d7006-20567-e68ca42ff209d716b5d6-0.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://koubo.jp/press-release/prtimes/c7006_r20567",
      "weight": "normal"
     }
    ],
@@ -619,17 +611,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "USJのバック・トゥ・ザ・フューチャー25周年イベントで、Vaundyが手掛けたテーマソングが話題に。",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "画像10 / 23＞【USJ】バック・トゥ・ザ・フューチャーのドクにまた会える！Vaundyが手掛けたテーマソングにも大興奮の25周年イベントレポ",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FanVtdVhDa2ZjQ1pXS2MyN1N4T2dIU25NekloUTJvS1c5T3JIdll1dTVlOF9YdmltY1VTWkxsc29CdmdycFMxTS1sODFjQUxUVTVWZ3RDNDZqNnF4aE1Za1RaUjdBc3JsTUphNnJ3?oc=5"
+     "headline": "【USJ】バック・トゥ・ザ・フューチャーのドクにまた会える！Vaundyが手掛けたテーマソングにも大興奮の25周年イベントレポ",
+     "highlight": "Vaundyが手掛けたテーマソング",
+     "image": "https://news.walkerplus.com/article/1332026/16357072_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1332026/image16357057.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -860,29 +854,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-18",
-     "n": 2,
-     "source": "DMKsnowboard",
-     "title": "JAM福井勝山マウンテンリゾート、12月19日に2026-27シーズン開幕！600mのコースから営業スタート",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UHZfcU9CZXRSbl9oYkRKMG1xSTd5OFRKbkZjWlVOS2xKQm8tb2hVdTFiZXRURzNIZnl1bHV6SGxCb3VFcm13eTVTbEZuVW10a2hjVDkxVGJLY3g3dkNwbWtTMnhlRWNyS0lpZGZR?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 3,
-     "source": "DMKsnowboard",
-     "title": "エイブル白馬五竜、12月19日に全施設フルオープン！いいもりベースセンターのリニューアルや新サービスも登場",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUWV94OHZMcEFuZDNpSU5ObGVHQ2NqdEpVckNPMDJmX2pQTmQyNmtkSnRBYlVvdVpYRGM4eW1ma25TV2p3b2ZncW9BMXNiRTNuRmpNQjd3bkVJNjFIck4wc3l1TWpfc0U?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 4,
-     "source": "GOETHE[ゲーテ]",
-     "title": "西日本最大級から西日本最高峰のスキー場へ。皆川賢太郎は｢JAM福井勝山」をどう変えるのか",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xaC12SjdxdFY3bmZ3bW9SMUpJTFZ1bnlhOHlJS3dtV2NPb18wME80ZGN3OUt5NWtxaGdtc09JVnBLYWhSTlJGNnlKNG9fdndhVnRSakVtOTJhOUQzUmxj?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -894,6 +865,26 @@
      "image_via": "og:image",
      "url": "https://topics.smt.docomo.ne.jp/amp/article/aretto/trend/aretto-3598",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "JAM福井勝山マウンテンリゾート、12月19日に2026-27シーズン開幕！600mのコースから営業スタート",
+     "highlight": "12月19日",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/jam-fukui-katsuyama-opening-2026-27.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/jam-fukui-katsuyama-opening-2026-27/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "エイブル白馬五竜、12月19日に全施設フルオープン！いいもりベースセンターのリニューアルや新サービスも登場",
+     "highlight": "12月19日",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/hakuba-goryu-full-open-2026-27.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/hakuba-goryu-full-open-2026-27/",
+     "weight": "normal"
     }
    ],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
@@ -912,31 +903,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "日テレ「発表！今年イチバン聴いた歌」でILLITがHANAメンバーとのコラボステージをテレビ初披露。12月28日(月)午後放送。",
      "date": "2026-12-17",
-     "n": 1,
-     "source": "モデルプレス",
-     "title": "日テレ「今年イチバン聴いた歌」第2弾アーティスト解禁 Travis Japan×BE:FIRST×MAZZEL・ILLIT×HANAら豪華コラボも",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLWktsaEF5cDE5ZGpJdUZ2SGs3Wk9UbHlXcXVxemZWM2VjcE5fbmZzMTFtVHhrMU1rMnZjcDg0bmtvdFB2X19VRnhBd0nSAUhBVV95cUxQZy1NYmJVcDY4a3NHU0FiWE05QUpZS0ZkWWJMQnYwNWxfclZqNXNrOG5VdWVoVGdiclBMQW1BSFFVdEw4VjFKeUw?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 2,
-     "source": "Kstyle on MSN",
-     "title": "ILLIT、HANAメンバーとのコラボステージをテレビ初披露！「発表！今年イチバン聴いた歌」放送に期待",
-     "url": "https://www.msn.com/ja-jp/entertainment/celebrities/illit-hana%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%A8%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9C%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%82%92%E3%83%86%E3%83%AC%E3%83%93%E5%88%9D%E6%8A%AB%E9%9C%B2-%E7%99%BA%E8%A1%A8-%E4%BB%8A%E5%B9%B4%E3%82%A4%E3%83%81%E3%83%90%E3%83%B3%E8%81%B4%E3%81%84%E3%81%9F%E6%AD%8C-%E6%94%BE%E9%80%81%E3%81%AB%E6%9C%9F%E5%BE%85/ar-AA2jOuLm"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 3,
-     "source": "allkpop",
-     "title": "Stray Kids, ILLIT, and Taeyeon rule Hanteo's US, Japan, and China charts",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLW5wM1pvSFMzQUk4WHYzOHJIVXpfQW5ZeGN1a3ZzcjEtaTdKR0FXNHpDWEM0UjY0U1lwSzBhQ3BxWlNMTlItSGdjenlpWmw3VGJnWUxnaE1kS20xSDVxRGpsR3QxTkRoc3dPSTVJLTZmUHFOeWgtTm5PWWJoTlJyVWhUdk5uQ1l5OXo4N2Y2aVVRZjhaNjc5Q3hlLXNRb1p5dnU3Z3Yxd1lQdVE?oc=5"
+     "headline": "ILLIT、HANAメンバーとのコラボステージをテレビ初披露！「発表！今年イチバン聴いた歌」放送に期待",
+     "highlight": "テレビ初披露",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jOpH2.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/ja-jp/entertainment/celebrities/illit-hana%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E3%81%A8%E3%81%AE%E3%82%B3%E3%83%A9%E3%83%9C%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%82%92%E3%83%86%E3%83%AC%E3%83%93%E5%88%9D%E6%8A%AB%E9%9C%B2-%E7%99%BA%E8%A1%A8-%E4%BB%8A%E5%B9%B4%E3%82%A4%E3%83%81%E3%83%90%E3%83%B3%E8%81%B4%E3%81%84%E3%81%9F%E6%AD%8C-%E6%94%BE%E9%80%81%E3%81%AB%E6%9C%9F%E5%BE%85/ar-AA2jOuLm",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -1001,31 +980,29 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "PEANUTSコラボ10周年を記念し、スヌーピーたちがもこもこルームウェアを着たデザインの新作コレクションが登場。",
      "date": "2026-12-16",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "画像9 / 56＞ジェラート ピケとPEANUTSコラボ10周年を記念した新作コレクション！スヌーピーたちがもこもこルームウェアを着用したデザインがかわいすぎる",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BSVpOczNvRmNCbGdIMUI2N1pCQlc3eFVHNWxsRHJ2VnFJQTNWRmhQemVRQWhSbkMxeEk0cGVsVFNidzNQRHMxRDVBRmpTMUJleTJUdkNGZGJFeDF2UW5qRTY5aDQzQmE1bDZVRXR3?oc=5"
+     "headline": "ジェラート ピケとPEANUTSコラボ10周年を記念した新作コレクション！スヌーピーたちがもこもこルームウェアを着用したデザインがかわいすぎる",
+     "highlight": "コラボ10周年",
+     "image": "https://news.walkerplus.com/article/1454374/19054615_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1454374/image19054664.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-17",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "画像1 / 6＞ジェラート ピケ カフェにスヌーピーの“ひんやりクレープ”が登場！マシュマロのスヌーピーが眠るビジュアルがかわいすぎる",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LTmJnMXFEdVFDYm1HYWhscWRHTEFEQ181RlN2U0FQd3RMbGtfUlBZTFpQODN1WnhnM2FNVnBiTWdPSXI2UkthVDZ5MjYyR3R6WTA3bHROa3N2Tk9pcjVjamw5a2lqVDJtZURROXR3?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 3,
-     "source": "michill on MSN",
-     "title": "ダイソー系列店で見た瞬間即買い! とにかく見た目が大優勝♡ジェラピケ風の便利すぎるポーチ",
-     "url": "https://www.msn.com/ja-jp/lifestyle/other/%E3%83%80%E3%82%A4%E3%82%BD%E3%83%BC%E7%B3%BB%E5%88%97%E5%BA%97%E3%81%A7%E8%A6%8B%E3%81%9F%E7%9E%AC%E9%96%93%E5%8D%B3%E8%B2%B7%E3%81%84-%E3%81%A8%E3%81%AB%E3%81%8B%E3%81%8F%E8%A6%8B%E3%81%9F%E7%9B%AE%E3%81%8C%E5%A4%A7%E5%84%AA%E5%8B%9D-%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%94%E3%82%B1%E9%A2%A8%E3%81%AE%E4%BE%BF%E5%88%A9%E3%81%99%E3%81%8E%E3%82%8B%E3%83%9D%E3%83%BC%E3%83%81/ar-AA2jOLro"
+     "headline": "ジェラート ピケ カフェにスヌーピーの“ひんやりクレープ”が登場！マシュマロのスヌーピーが眠るビジュアルがかわいすぎる",
+     "highlight": "ひんやりクレープ",
+     "image": "https://news.walkerplus.com/article/1407513/17648997_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1407513/image17648997.html",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
