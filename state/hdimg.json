@@ -906,12 +906,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
   "w": 1086,
   "h": 880,
@@ -1476,6 +1470,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://collabo-cafe.com/wp-content/uploads/chainsawman-reze-cinema-live-2027-kv-scaled.jpg": {
+  "w": 1810,
+  "h": 2560,
+  "target": 720,
+  "v": 3
+ },
  "https://collabo-cafe.com/wp-content/uploads/esther-bunny-mymelody-after-school-lucua-eyecatch.jpg": {
   "w": 1200,
   "h": 900,
@@ -1622,6 +1622,12 @@
   "w": 1000,
   "h": 707,
   "target": 1280,
+  "v": 3
+ },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/hakuba-goryu-full-open-2026-27.jpg": {
+  "w": 1200,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/jam-fukui-katsuyama-2026-2027-winter.jpg": {
@@ -5434,12 +5440,6 @@
   "target": 720,
   "v": 3
  },
- "https://players.com.ua/wp-content/uploads/2026/12/Gemini_Generated_Image_f567b756673fd-m-ready.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://plib.aastocks.com/aafnnews/image/medialib/20261021171011661_m.jpg": {
   "w": 565,
   "h": 318,
@@ -5753,12 +5753,6 @@
   "target": 720,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/5e8a5eb875f9bdc1eacae331b33bf950b5330ce2ffdf7ecfd114646d551a3d86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpowder_magazine_405%2F77ad9f14c94213723441f57710bd800a.jpg": {
-  "w": 1200,
-  "h": 672,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/7c719bb64e4607b97416475ced286d8f20e77463ef1b9060be0ccfd31e80361f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fscreenrant_896%2F6700809bd08385e3b25cdb91efb26dc8.jpg": {
   "w": 1200,
   "h": 675,
@@ -5816,6 +5810,12 @@
  "https://sammyguru.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-SammyGuru-57.jpg": {
   "w": 2880,
   "h": 1620,
+  "target": 720,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/07/Galaxy-Z-Fold-8-S26-Ultra-SammyGuru-3-1024x576.jpg": {
+  "w": 1024,
+  "h": 576,
   "target": 720,
   "v": 3
  },
@@ -6416,12 +6416,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.androidauthority.com/wp-content/uploads/2026/10/All-the-apps-on-Samsung-Galaxy-S26-Ultra.jpg": {
-  "w": 2000,
-  "h": 1125,
-  "target": 720,
-  "v": 3
- },
  "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp": {
   "w": 1024,
   "h": 640,
@@ -6500,6 +6494,12 @@
  "https://www.bing.com/th?id=ONUT.7z67uEaNi2_WB6y7xcO1eg&pid=News&w=700": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.9BLl-k1uEZ8vECh5DxoIhw&pid=News&w=636": {
+  "w": 636,
+  "h": 357,
   "target": 720,
   "v": 3
  },
@@ -6605,18 +6605,6 @@
    0.832
   ]
  },
- "https://www.bing.com/th?id=ONUT.AkzPidxL4L9iB7PBWELHhA&pid=News&w=1200": {
-  "w": 700,
-  "h": 467,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.D-ZoKq-ordykFJjHdXOX9g&pid=News&w=636": {
-  "w": 636,
-  "h": 357,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.HFuYv_3IohmJ4PzbGHHWbg&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6673,6 +6661,62 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.K32wKlkLjgGs2CUMY9FYcg&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.477,
+  "local": "pics/09ed86b54865eb35.webp",
+  "out": [
+   1280,
+   669
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    2,
+    2,
+    2,
+    22,
+    24,
+    21,
+    6,
+    2,
+    2,
+    1,
+    6
+   ],
+   [
+    11,
+    3,
+    11,
+    13,
+    13,
+    11,
+    12,
+    11,
+    2,
+    2,
+    2,
+    9
+   ]
+  ],
+  "c": "#4f495a",
+  "k": [
+   0.021,
+   0.027,
+   0.106,
+   0.092
+  ],
+  "p": [
+   0.244,
+   0.004,
+   0.717,
+   1.0
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6723,6 +6767,12 @@
    0.544
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.OXdcwC9OHqa0sUzoDfO_rw&pid=News&w=600": {
+  "w": 600,
+  "h": 339,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
@@ -6878,6 +6928,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.XFjYGeOCpfG-MFCXUxI7NQ&pid=News&w=768": {
+  "w": 509,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.ZjFdV3MAlHaLbHgdR3HsKQ&pid=News&w=300": {
   "w": 300,
   "h": 375,
@@ -6933,12 +6989,6 @@
    0.838,
    0.759
   ]
- },
- "https://www.bing.com/th?id=ONUT.aJHxFNv_48cxLnSXqpqdxg&pid=News&w=660": {
-  "w": 660,
-  "h": 338,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
@@ -7164,6 +7214,12 @@
  "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500": {
   "w": 500,
   "h": 281,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.vWvzH-34mygdmM10Z3b7ZA&pid=News&w=1000": {
+  "w": 700,
+  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -8014,60 +8070,11 @@
   ]
  },
  "https://wx3.sinaimg.cn/orj480/006MB5saly1ik31r7u0qhj30u01hcmzr.jpg": {
-  "w": 1080,
-  "h": 1920,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "local": "pics/4a8085a059b28fcf.webp",
-  "out": [
-   720,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    33,
-    23,
-    4,
-    7,
-    7,
-    6,
-    4,
-    3,
-    2,
-    3,
-    3
-   ],
-   [
-    0,
-    4,
-    5,
-    7,
-    6,
-    8,
-    1,
-    3,
-    50,
-    7,
-    8,
-    0
-   ]
-  ],
-  "c": "#5e818e",
-  "k": [
-   0.0,
-   0.108,
-   0.621,
-   0.863
-  ],
-  "p": [
-   0.399,
-   0.226,
-   0.992,
-   0.668
-  ]
+  "fail": "下载失败或不是图片",
+  "dead": true,
+  "day": "2026-12-18"
  },
  "https://wx3.sinaimg.cn/wap360/ee8efdbely1ihf13vk017j20ew0ewgml.jpg": {
   "w": 360,
