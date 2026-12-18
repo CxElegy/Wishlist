@@ -74,7 +74,8 @@
   "チェーンソーマン": 6,
   "绝区零": 6,
   "A2O LITE": 4,
-  "ILLIT": 3
+  "ILLIT": 3,
+  "MMORPG 新作": 3
  },
  "GTA 6": [
   {
@@ -422,6 +423,40 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "'탈리온' 후속작 '아스발드: 잔영' 2월 26일 출시 예정",
+   "highlight": "2월 26일 출시",
+   "blurb": "게임을 종료해도 캐릭터는 필드에 남아 사냥을 이어가는 MMORPG, 2월 26일 출시 예정.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "event": {
+    "date": "2027-02-26",
+    "label": "発売日"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600"
+  },
+  {
+   "headline": "넥슨, 웹소설 원작 MMORPG '템빨: 오버기어드' 공개",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

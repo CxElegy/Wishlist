@@ -5890,6 +5890,12 @@
   ],
   "p": null
  },
+ "https://stock.mk.co.kr/photos/20260728/AKR20260728073400017_01_i_P4.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://storage.tenki.jp/storage/static-images/suppl/article/image/3/32/328/32859/1/large.jpg": {
   "w": 692,
   "h": 519,
@@ -6468,6 +6474,57 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.426,
+  "local": "pics/518804bc3c0cb5d5.webp",
+  "out": [
+   1280,
+   721
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    7,
+    7,
+    7,
+    8,
+    10,
+    7,
+    5,
+    10,
+    10,
+    12,
+    10
+   ],
+   [
+    6,
+    6,
+    5,
+    4,
+    6,
+    9,
+    8,
+    8,
+    10,
+    12,
+    13,
+    12
+   ]
+  ],
+  "c": "#7b7c8a",
+  "k": [
+   0.686,
+   0.027,
+   0.935,
+   0.085
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700": {
   "w": 700,

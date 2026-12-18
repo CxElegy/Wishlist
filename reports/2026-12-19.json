@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "fd53b63b7b05",
+ "edit_sig": "1d426b7cc85d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,31 +75,44 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-18",
-     "n": 1,
-     "source": "アプリ島",
-     "title": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ENk8xVXdvYk53SGdvUldySGltWW5IZ0tzdXJJbVNKTE9WWjdLdXh0VzVBODd2SWowOERnemtvRXhodmNJMVE?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 2,
-     "source": "매일경제 마켓",
-     "title": "넥슨, 웹소설 원작 MMORPG '템빨: 오버기어드' 공개",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZzhGdDVNWGNpQ29STHBVZU1wZTVhbXdvY1BPUzdRNDNkUzhERTJHbUFNS2JqRGczX0FWTlgzempDckItQ0pDcFYwRzdZaXB0VVE?oc=5"
-    },
-    {
+     "blurb": "게임을 종료해도 캐릭터는 필드에 남아 사냥을 이어가는 MMORPG, 2월 26일 출시 예정.",
      "date": "2026-12-16",
-     "n": 3,
-     "source": "게임와이(GameY)",
-     "title": "'탈리온' 후속작 '아스발드: 잔영' 2월 26일 출시 예정",
-     "url": "https://www.gamey.kr/news/articleView.html?idxno=3020427"
+     "event": {
+      "date": "2027-02-26",
+      "label": "発売日"
+     },
+     "headline": "'탈리온' 후속작 '아스발드: 잔영' 2월 26일 출시 예정",
+     "highlight": "2월 26일 출시",
+     "image": "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600",
+     "image_via": "AI 挑选",
+     "url": "https://www.gamey.kr/news/articleView.html?idxno=3020427",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "넥슨, 웹소설 원작 MMORPG '템빨: 오버기어드' 공개",
+     "highlight": "",
+     "image": "https://stock.mk.co.kr/photos/20260728/AKR20260728073400017_01_i_P4.jpg",
+     "image_via": "og:image",
+     "url": "https://stock.mk.co.kr/news/view/1128204",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
+     "highlight": "",
+     "image": null,
+     "source": "アプリ島",
+     "source_icon": "https://www.google.com/s2/favicons?domain=apps-island.com&sz=128",
+     "url": "https://apps-island.com/buraosu",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
