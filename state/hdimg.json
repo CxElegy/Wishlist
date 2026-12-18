@@ -188,6 +188,57 @@
   "k": null,
   "p": null
  },
+ "http://wx1.sinaimg.cn/middle/008CTCXEgy1ik4ujgbbg1j30rt0xc1kx.jpg": {
+  "w": 1001,
+  "h": 1200,
+  "target": 720,
+  "v": 3,
+  "local": "pics/ec4eb87d0ab8b68e.webp",
+  "out": [
+   1001,
+   1200
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    9,
+    11,
+    9,
+    9,
+    6,
+    6,
+    9,
+    11,
+    9,
+    8,
+    6
+   ],
+   [
+    5,
+    12,
+    13,
+    10,
+    13,
+    9,
+    6,
+    7,
+    6,
+    6,
+    5,
+    8
+   ]
+  ],
+  "c": "#7f7b82",
+  "k": null,
+  "p": [
+   0.31,
+   0.053,
+   0.722,
+   0.543
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/006ZneWLly1ijx9phma1fj30ol0j9qck.jpg": {
   "w": 885,
   "h": 693,
@@ -943,12 +994,6 @@
   "target": 1280,
   "v": 3
  },
- "https://animeanime.jp/imgs/p/rQC-FVStleeQ4uCDm4cdn6GgF60oy6_oqaqr/969139.png": {
-  "w": 691,
-  "h": 389,
-  "target": 720,
-  "v": 3
- },
  "https://animehunch.com/wp-content/uploads/2022/10/Denji-Chainsawman.jpg": {
   "w": 980,
   "h": 550,
@@ -1372,9 +1417,9 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.mediaplaynews.com/wp-content/uploads/2026/12/From_900x600.jpg": {
-  "w": 900,
-  "h": 600,
+ "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/12/4z342c_202612181029.jpg": {
+  "w": 1600,
+  "h": 1200,
   "target": 720,
   "v": 3
  },
@@ -1709,13 +1754,13 @@
   "target": 1280,
   "v": 3
  },
- "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57b7ebb87a5923f81ca95cf416508362a1bee8c08e48a4a48c2b7f394320840030e553bbca59efc72f6da1794880b0fcfd3ff4afd833e89638a7878ae": {
+ "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5013068f985a86a1131f335d8d8d0f0db4e30c834a19de75463b64c6586d9d0882efad927c9b394a7edc1eb63f6c418eaa37bb7f9bcd22932414": {
   "w": 300,
   "h": 300,
   "target": 1280,
   "v": 3,
-  "blur": 0.598,
-  "local": "pics/4c72fd42bbd1866b.webp",
+  "blur": 0.664,
+  "local": "pics/9aafe6548838d944.webp",
   "out": [
    900,
    900
@@ -1724,46 +1769,46 @@
   "ref": true,
   "m": [
    [
-    1,
-    3,
-    19,
-    18,
-    8,
-    6,
-    6,
-    15,
-    14,
+    2,
+    4,
     5,
-    3,
-    3
+    4,
+    18,
+    39,
+    4,
+    4,
+    5,
+    5,
+    5,
+    4
    ],
    [
-    4,
-    7,
-    9,
-    2,
-    6,
-    19,
-    26,
-    14,
-    2,
+    3,
+    1,
+    1,
+    1,
+    1,
+    35,
+    30,
+    3,
     5,
     4,
-    3
+    12,
+    5
    ]
   ],
-  "c": "#494342",
+  "c": "#c0bab9",
   "k": [
-   0.388,
-   0.447,
-   0.587,
-   0.634
+   0.839,
+   0.727,
+   0.931,
+   0.798
   ],
   "p": [
-   0.028,
-   0.033,
-   0.837,
-   0.867
+   0.367,
+   0.0,
+   1.0,
+   0.901
   ]
  },
  "https://deadline.com/wp-content/uploads/2026/11/avengers-doomsday-dune-part-three.jpg?w=1000": {
@@ -1818,12 +1863,6 @@
   "w": 850,
   "h": 481,
   "target": 1280,
-  "v": 3
- },
- "https://embed.pixiv.net/artwork.php?illust_id=153385104&mdate=1797588325": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://en.dailypakistan.com.pk/wp-content/uploads/2026/12/samsung-galaxy-s27-series-leak-unveils-new-colours-lineup-top-specs-and-major-display-upgrades-news-353912.webp": {
@@ -5480,6 +5519,61 @@
    0.664
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00000017-imptrw-000-1-view.jpg?exp=10800": {
+  "w": 960,
+  "h": 448,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/b8e1a613b556e4a4.webp",
+  "out": [
+   960,
+   448
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    8,
+    8,
+    13,
+    13,
+    11,
+    7,
+    2,
+    5,
+    12,
+    13,
+    8,
+    1
+   ],
+   [
+    4,
+    4,
+    3,
+    8,
+    12,
+    13,
+    11,
+    16,
+    5,
+    7,
+    9,
+    9
+   ]
+  ],
+  "c": "#64738c",
+  "k": [
+   0.195,
+   0.273,
+   0.923,
+   0.792
+  ],
+  "p": [
+   0.131,
+   0.029,
+   0.417,
+   0.821
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-01441850-tkwalk-000-1-view.jpg?exp=10800": {
   "w": 615,
   "h": 467,
@@ -7268,12 +7362,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.P6zKQ9LsL64v8p8S1WRKVg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7376,12 +7464,6 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.TOPNv-R58rjro4L3M30hSQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 394,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.VHDVTHpvAknoY-IQM0NqOw&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -7437,12 +7519,6 @@
  "https://www.bing.com/th?id=ONUT.XFjYGeOCpfG-MFCXUxI7NQ&pid=News&w=768": {
   "w": 509,
   "h": 700,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.YdVHMF5pHmCPnI3hsxk1hA&pid=News&w=768": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -7558,7 +7634,7 @@
    0.828
   ]
  },
- "https://www.bing.com/th?id=ONUT.dYTUqyc4y-b_EjRGvXpGmQ&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.eBgRHQ-bs96UWxc50mH1JQ&pid=News&w=1200": {
   "w": 700,
   "h": 466,
   "target": 720,
@@ -7626,6 +7702,12 @@
    0.802
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.kCPWVbGTkg3DO9ol3pUD7Q&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kPy2myEEujTxhQRS9zQsQw&pid=News&w=700": {
   "w": 700,
@@ -7859,6 +7941,12 @@
    0.781
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.yTxQEDZHUmaTY41iBL-uPg&pid=News&w=1167": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.z4oS93vzZrdxzKGuhUqfUw&pid=News&w=1200": {
   "w": 700,
