@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-17T10:14:50+00:00",
-"text": "2026-12-17 第 10 バッチを出刊：绝区零（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 762・キャッシュ読み 17.2万・出力 356",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.45,
-"mem_total": 16868507648,
-"mem_free": 16069668864,
-"disk_used": 10492190720,
-"disk_free": 63318331392,
-"disk_total": 73810522112,
-"peak": 478466048
-},
-"batch": 10,
-"boards": [
-"绝区零"
-],
-"stories": 3,
-"left": 0,
-"edited": 19,
-"run": 1797500020.2774854,
-"tok": {
-"in": 4,
-"cw": 758,
-"cr": 172118,
-"out": 356,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 173236,
-"secs": 2471,
-"run_tok": {
-"in": 47,
-"cw": 57256,
-"cr": 1820991,
-"out": 5601,
-"calls": 24,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-17T12:45:32+00:00",
 "text": "2026-12-17 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、GTA 6、Vaundy、gelato pique ほか 7（13 版面・46 本・今日の整理待ちは全部終わり） · token 新規入力 6.1万・キャッシュ読み 121.5万・出力 5,663",
 "level": "ok",
@@ -2138,5 +2097,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 233385
+},
+{
+"at": "2026-12-18T20:10:54+00:00",
+"text": "2026-12-19 第 13 バッチを出刊：dota2（1 版面・3 本・残り 4 版面） · token 新規入力 1,822・キャッシュ読み 23.4万・出力 872",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.47,
+"mem_total": 16868503552,
+"mem_free": 15794143232,
+"disk_used": 10777620480,
+"disk_free": 63032901632,
+"disk_total": 73810522112,
+"peak": 777478144
+},
+"batch": 13,
+"boards": [
+"dota2"
+],
+"stories": 3,
+"left": 4,
+"edited": 12,
+"run": 1797620910.2028747,
+"tok": {
+"in": 4,
+"cw": 1818,
+"cr": 234471,
+"out": 872,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 237165
 }
 ]

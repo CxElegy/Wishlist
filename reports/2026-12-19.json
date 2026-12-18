@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "1d426b7cc85d",
+ "edit_sig": "ea83b2523723",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -681,31 +681,42 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Review of all Tier-1 winners and the best team of the 2026 Dota 2 season.",
      "date": "2026-12-18",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "双败淘汰制没有退路，明天 16 点 TT 对战 RG 见真章|ESL 中国区挑战赛S4|TT|RG|dota2_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XRVNCd2JJcExpc3NCSFM2c2dOVDdJc0hRRGVGZWlnWEh0bERWZmJJS0Q5eDM5S0llN2VqTlB2VWR5QS1TZ3JkMXNfeG5VNjFuQW93TWlnRjhKUkVyaWU1MjFXMA?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 2,
+     "headline": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
+     "highlight": "",
+     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+     "image_via": "作品封面",
      "source": "EGamersWorld",
-     "title": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUk9Wc1Mya0RCWGtLU0FCQ191aFF3endaM2JxTVZ5aDNpVVp4RWdPWDdqV0dIaF9odDl2c3dSTDB3b0QwMHppZnVyN0xNajlrV1dwZXJqc3BqTW1yY2ZRNDdVVklEOUZGcDA2YmRDMUw2SFRDSUpEdWl6anIxZEVtU05wcXFMSEV0QmlOMlh3b2t4OTcx?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=egamersworld.com&sz=128",
+     "url": "https://egamersworld.com/blog/dota-2-in-2026-every-tier-1-champion-and-the-team--pdXCD3bjY",
+     "weight": "lead"
     },
     {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "双败淘汰制没有退路，明天 16 点 TT 对战 RG 见真章|ESL 中国区挑战赛S4",
+     "highlight": "",
+     "image": "http://wx2.sinaimg.cn/middle/008EsxBagy1ik5cxcpjq4j30u011ik3k.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5377591183672490.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-17",
-     "n": 3,
+     "headline": "Esports World Cup 2026 - EWC Dota 2 - Schedule and Results",
+     "highlight": "",
+     "image": null,
      "source": "Esports Charts",
-     "title": "Esports World Cup 2026 - EWC Dota 2 - Schedule and Results",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnJGOGlOWGJFUVJtZWF3VWFDYWdhZTVacmw3QTBMa3BoZnVBWEJEclVvbFVqdlpqeUxMb19oZHBnTkRKRnZiaHVxN0xUeDhPTEU4dFFDVmZScHNGREFDNExFd1c1LVQ3THVZaDY4cFJJT3F5dnN5cmNFem9hMUtwMi13?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=escharts.com&sz=128",
+     "url": "https://escharts.com/tournaments/dota2/esports-world-cup-2026-dota2/schedule",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
