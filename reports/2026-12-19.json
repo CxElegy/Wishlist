@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "4c075d1b12f9",
+ "edit_sig": "0836c4fdaf42",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -499,17 +499,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-13",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像5 / 10＞大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWm5GSE85b0tJdXVobFBBeXZWa2Z6YlM1djFuZklYT3JWZVFCX2hWMEQ2YnlzYnZrRTVQc1N3Q3VhNUY4SDYtbVA0QjVlT04xVHN1c2xjU1luT2NwT0VxMS1nR1VTY05i?oc=5"
+     "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+     "highlight": "常設店が梅田にオープン",
+     "image": "https://news.walkerplus.com/article/70253/393787_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/70253/image393796.html",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
