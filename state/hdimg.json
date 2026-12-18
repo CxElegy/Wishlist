@@ -906,6 +906,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/158152/6b218c79f2409.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
   "w": 1200,
   "h": 628,
@@ -1004,6 +1010,12 @@
    0.79
   ],
   "p": null
+ },
+ "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/10/9b590e51-1853-4912-9afc-a551643db979.webp": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
  },
  "https://buzzap.net/images/2026/12/17/s27u-design/top.jpg": {
   "w": 1200,
@@ -1930,6 +1942,13 @@
   "target": 720,
   "v": 3
  },
+ "https://image.fnnews.com/resource/media/image/2026/12/14/202612141023320591_l.jpg": {
+  "w": 800,
+  "h": 578,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
+ },
  "https://image.gallery.play.jp/nkt-news/articles/d5f9580057054595b1dc0701252ec7be/cd3ad352-f8ca-4d19-8fb3-499826f6b43b.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -2014,6 +2033,12 @@
  "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
   "w": 1200,
   "h": 800,
+  "target": 1280,
+  "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/e/8/e8c52_1845_de31d99f_f09f3c5d.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -2541,6 +2566,13 @@
   "h": 870,
   "target": 1280,
   "v": 3
+ },
+ "https://img.ltn.com.tw/Upload/news/600/2026/12/13/5671753_2_1.jpg": {
+  "w": 800,
+  "h": 449,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.388
  },
  "https://img.mydaily.co.kr/photos/2026/12/15/2026121513061896906_x.jpg": {
   "w": 1280,
@@ -3628,12 +3660,6 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/126356/700368_615.jpg": {
-  "w": 615,
-  "h": 923,
-  "target": 1280,
-  "v": 3
- },
  "https://news.walkerplus.com/article/1269610/14714200_615.jpg": {
   "w": 615,
   "h": 410,
@@ -3943,57 +3969,6 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/50019/269743_615.jpg": {
-  "w": 615,
-  "h": 615,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.533,
-  "local": "pics/dc620e70ea2a7bd7.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    5,
-    8,
-    9,
-    7,
-    5,
-    9,
-    13,
-    17,
-    13,
-    5,
-    4
-   ],
-   [
-    0,
-    3,
-    6,
-    13,
-    23,
-    17,
-    16,
-    10,
-    6,
-    4,
-    2,
-    0
-   ]
-  ],
-  "c": "#43413e",
-  "k": [
-   0.112,
-   0.199,
-   0.842,
-   0.616
-  ],
-  "p": null
- },
  "https://news.walkerplus.com/article/50773/274537_615.jpg": {
   "w": 615,
   "h": 410,
@@ -4274,13 +4249,6 @@
    0.544
   ],
   "p": null
- },
- "https://news.walkerplus.com/article/89956/505611_615.jpg": {
-  "w": 615,
-  "h": 409,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.298
  },
  "https://news.walkerplus.com/article/90965/509953_615.jpg": {
   "w": 615,
@@ -5265,52 +5233,6 @@
   "target": 1280,
   "v": 3
  },
- "https://ni.yam.com/20261216/20261216145623-c8065cda3d5746e8.webp": {
-  "w": 800,
-  "h": 577,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.445,
-  "local": "pics/a2e7f0dd5217c71f.webp",
-  "out": [
-   1280,
-   923
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    7,
-    8,
-    10,
-    9,
-    12,
-    10,
-    8,
-    8,
-    8,
-    8,
-    5
-   ],
-   [
-    2,
-    8,
-    10,
-    6,
-    5,
-    7,
-    9,
-    9,
-    14,
-    11,
-    11,
-    7
-   ]
-  ],
-  "c": "#7c735c",
-  "k": null,
-  "p": null
- },
  "https://ninten-switch.com/wp-content/uploads/2026/12/cup-saucer-doubutsu-mori-gensankoku1.jpg": {
   "w": 990,
   "h": 990,
@@ -5733,6 +5655,12 @@
   ],
   "p": null
  },
+ "https://prcdn.freetls.fastly.net/release_image/23729/121/23729-121-8f77b909c573043ec3cf28de1512b81c-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1536,
+  "h": 1024,
+  "target": 720,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/42346/742/42346-742-07faf8cf650a9f567503a8e3cf79605b-980x653.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 980,
   "h": 653,
@@ -5799,6 +5727,12 @@
   "w": 1200,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://research.image.itmedia.co.jp/wp-content/uploads/2025/12/1766395979_218e0679f5fe33bcf811897cc212d50e.jpg": {
+  "w": 2448,
+  "h": 2032,
+  "target": 1280,
   "v": 3
  },
  "https://rurubu.jp/img_srw/andmore/images/0000759375/l_odxuTnSdDKg1rSVfIXcvvxC5Be1bilpeakjINiSr.jpg": {
@@ -6275,57 +6209,6 @@
   "target": 1280,
   "v": 3
  },
- "https://techchina.nancai.net/2026/1119/36a6e06631b55b0.jpg": {
-  "w": 600,
-  "h": 403,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.487,
-  "local": "pics/0ca54a74cbe35182.webp",
-  "out": [
-   1280,
-   860
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    10,
-    10,
-    10,
-    6,
-    4,
-    7,
-    5,
-    6,
-    10,
-    14,
-    12
-   ],
-   [
-    0,
-    0,
-    0,
-    5,
-    9,
-    10,
-    23,
-    26,
-    11,
-    8,
-    5,
-    3
-   ]
-  ],
-  "c": "#9c897b",
-  "k": [
-   0.774,
-   0.867,
-   0.981,
-   0.944
-  ],
-  "p": null
- },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/05/16004611/2250c154bd822f1f2f6e456ee2db3390.jpg": {
   "w": 1200,
   "h": 630,
@@ -6527,6 +6410,12 @@
  "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp": {
   "w": 1024,
   "h": 640,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.autocar.jp/wp-content/uploads/2026/12/20261210_Honda-ZR-V-eHEV-RS-official_00001.jpg": {
+  "w": 1200,
+  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -7523,12 +7412,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.fashion-press.net/img/news/154572/top.jpg?1796956596": {
-  "w": 1600,
-  "h": 1065,
-  "target": 1280,
-  "v": 3
- },
  "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december14-dreamleague-final-86ad569c1d3c-400x240.jpg": {
   "w": 400,
   "h": 240,
@@ -7838,6 +7721,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.sxcntv.com/imgtuku/keji/20220610113222703.jpg": {
+  "w": 660,
+  "h": 412,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.407
+ },
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {
   "w": 1200,
   "h": 630,
@@ -8127,58 +8017,6 @@
   "fail": "下载失败或不是图片",
   "dead": true,
   "day": "2026-12-18"
- },
- "https://wx3.sinaimg.cn/wap360/ee8efdbely1ihf13vk017j20ew0ewgml.jpg": {
-  "w": 360,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.58,
-  "local": "pics/11c624717087c471.webp",
-  "out": [
-   1080,
-   1080
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    3,
-    15,
-    14,
-    12,
-    23,
-    6,
-    6,
-    5,
-    5,
-    5,
-    4,
-    4
-   ],
-   [
-    9,
-    24,
-    20,
-    10,
-    1,
-    6,
-    4,
-    3,
-    3,
-    3,
-    9,
-    8
-   ]
-  ],
-  "c": "#c3604e",
-  "k": [
-   0.068,
-   0.035,
-   0.456,
-   0.324
-  ],
-  "p": null
  },
  "https://wx4.sinaimg.cn/orj480/008w1153ly1ijwpek936wj30k00zkwgh.jpg": {
   "w": 720,
