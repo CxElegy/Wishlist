@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "3e0da6cb452d",
+ "edit_sig": "144ebd87b338",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -1049,24 +1049,29 @@
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "《阿索拉：星之祈願》公開由巫女組成的社群「秀凜學院次期幹部會」的情報。",
      "date": "2026-12-18",
-     "n": 1,
-     "source": "갤러리",
-     "title": "텅 빈 전시장에 피어난 도쿄의 봄… 엔씨 '아스오라' AGF 2026 애프터 무비 공개",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jUWxjZ2t5SDR4bnh0NFNHNTlGSndfTm9Ub0tWLUhSQVdoT0Izb0UxalJxVXlvRG5JQzdINjBKUFlUclJqdmNUZ2hKd19pMFV5SEstU1RyX2pTTC1RSUJUSG03Y2dQc1BBbFdQNDhfdE9BWHJp?oc=5"
+     "headline": "《阿索拉：星之祈願》公開由巫女組成的社群「秀凜學院次期幹部會」情報",
+     "highlight": "秀凜學院次期幹部會",
+     "image": "https://p2.bahamut.com.tw/HOME/creationCover/99/0006450899_B.JPG?v=1797559764",
+     "image_via": "og:image",
+     "url": "https://gnn.gamer.com.tw/detail.php?sn=317063",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 2,
-     "source": "GNN 新聞網",
-     "title": "《阿索拉：星之祈願》公開由巫女組成的社群「秀凜學院次期幹部會」情報",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pWEhEcVNqUHZPdVJOVFh1RWF2UGExejRzckhqZjhKNEFYbzk0S2N5MUwzUXVYczZmYVBjZEFZeERwV0N5RTVDNHIwcTNfTHY1ajM3eTY3bHA?oc=5"
+     "headline": "텅 빈 전시장에 피어난 도쿄의 봄… 엔씨 '아스오라' AGF 2026 애프터 무비 공개",
+     "highlight": "",
+     "image": "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73ce783fa11d02831f78cc54da837353cbf8b3edce59c228bb89cab72423232e1cf0e9656ecca8a3e6f143da7eab8c733da7c8e692f373460e9224c708b0c5d6f59217948094c613e9ea485988f",
+     "image_via": "正文图（本站保存）",
+     "url": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3682&page=1",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
