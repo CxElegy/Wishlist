@@ -912,6 +912,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
   "w": 1086,
   "h": 880,
@@ -2107,6 +2113,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://images.moneycontrol.com/static-mcnews/2026/12/20261217151742_ka.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://images.news18.com/ibnlive/uploads/2026/12/Samsung-Galaxy-S27-Pro-2026-12-3930517027dea7da83acce76095f1250-1200x675.jpg": {
@@ -6327,12 +6339,6 @@
   "target": 1280,
   "v": 3
  },
- "https://wbstatic.webullfintech.com/v1/webull-us-g/assets/f9cd28288de089c361e817400f59358e.png": {
-  "w": 2526,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261102.dce5fa3134a14ca18b8e9bd31d270296_P1.jpg": {
   "w": 1200,
   "h": 800,
@@ -6611,62 +6617,6 @@
    0.279,
    0.03,
    0.699,
-   1.0
-  ]
- },
- "https://www.bing.com/th?id=ONUT.K32wKlkLjgGs2CUMY9FYcg&pid=News&w=1200": {
-  "w": 700,
-  "h": 366,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.477,
-  "local": "pics/09ed86b54865eb35.webp",
-  "out": [
-   1280,
-   669
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    9,
-    2,
-    2,
-    2,
-    22,
-    24,
-    21,
-    6,
-    2,
-    2,
-    1,
-    6
-   ],
-   [
-    11,
-    3,
-    11,
-    13,
-    13,
-    11,
-    12,
-    11,
-    2,
-    2,
-    2,
-    9
-   ]
-  ],
-  "c": "#4f495a",
-  "k": [
-   0.021,
-   0.027,
-   0.106,
-   0.092
-  ],
-  "p": [
-   0.244,
-   0.004,
-   0.717,
    1.0
   ]
  },
@@ -8029,62 +7979,6 @@
    1.0
   ]
  },
- "https://wx3.sinaimg.cn/orj480/0060pOvPgy1ik3pkd4ctsj31z4140x5u.jpg": {
-  "w": 2000,
-  "h": 1125,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/b52f05cd44f38175.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    7,
-    12,
-    11,
-    8,
-    5,
-    11,
-    8,
-    10,
-    9,
-    10,
-    4
-   ],
-   [
-    0,
-    6,
-    9,
-    11,
-    13,
-    10,
-    13,
-    14,
-    13,
-    10,
-    3,
-    0
-   ]
-  ],
-  "c": "#36241b",
-  "k": [
-   0.174,
-   0.308,
-   0.564,
-   0.468
-  ],
-  "p": [
-   0.308,
-   0.245,
-   0.431,
-   0.78
-  ]
- },
  "https://wx3.sinaimg.cn/orj480/006MB5saly1ik31r7u0qhj30u01hcmzr.jpg": {
   "target": 1280,
   "v": 3,
@@ -8198,6 +8092,12 @@
    0.818
   ],
   "p": null
+ },
+ "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
+  "w": 900,
+  "h": 382,
+  "target": 720,
+  "v": 3
  },
  "https://x0.ifengimg.com/res/2026/2333E1038C4A44DF884723D580E0D05B3C135F6A_size302_w1020_h1360.jpg": {
   "w": 1020,
