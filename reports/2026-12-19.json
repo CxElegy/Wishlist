@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "17d4c6a2cd0e",
+ "edit_sig": "e03401d21c5b",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -533,33 +533,6 @@
    }
   },
   {
-   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 1,
-     "source": "Howl.link",
-     "title": "〖雑談あつ森〗シベリアが誕生日なんだって〖初見ROM大歓迎〗 #あつ森",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhT3I0UEpHT0hsU3NvSWY4RXgtdk9WcVN3ZlhQVGpNZzhvTkRQOGJYa19BRUx6WFFTQXE4?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -953,6 +926,31 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-12-18",
+    "headline": "「あつ森」や「フリーレン」も参戦。体験型エンタメの新たな形「ロケベ」とは",
+    "url": "https://game.watch.impress.co.jp/docs/topic/watchplus/2165272.html"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "serif",
     "split": true
    }
   },
