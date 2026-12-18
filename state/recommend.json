@@ -42,6 +42,7 @@
   "https://topics.smt.docomo.ne.jp/article/oshitimes/trend/oshitimes-133217": "https://img.topics.smt.news.goo.ne.jp/picture/oshitimes/m_oshitimes-133217.jpg",
   "https://www.androidcentral.com/phones/samsung-galaxy/save-usd1-000-on-the-samsung-galaxy-z-flip8-at-t-mobile": null,
   "https://www.gamemeca.com/zh/view.php?gid=1785723": "https://cdn.gamemeca.com/gmdata/0001/785/723/gm650419_sh.webp",
+  "https://www.haveagood-holiday.com/zh-TW/articles/toki-resort-hakuba-renewal-winter-opening-2026": "https://assets.hldycdn.com/03194246-a800-4281-aee3-12ecf376ebbd.jpeg",
   "https://www.hsnews.com.tw/tourism-and-cuisine/zhou-jie-lun-guan-fangip-zhou-tong-xue-xian-shen-hua-lian-zhong-qing-lu-yuan-meng-guan-jing-jian-da-xing-zi-yang-wang-you-re-yi-qi-dai.html": "https://www.hsnews.com.tw/images/2026/12/17/dsc00394_large.jpg",
   "https://www.juksy.com/article/158082": "https://assets.juksy.com/files/articles/158082/6b20fe8135e26.png",
   "https://www.juksy.com/article/158152": "https://assets.juksy.com/files/articles/158152/6b218c79f2409.png",
@@ -1195,6 +1196,21 @@
   {
    "batch": 5,
    "because": "滑雪",
+   "date": "2026-12-17",
+   "hits": [],
+   "image": "https://assets.hldycdn.com/03194246-a800-4281-aee3-12ecf376ebbd.jpeg",
+   "kind": "board",
+   "score": 4,
+   "source": "www.haveagood-holiday.com",
+   "taste": [],
+   "title": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
+   "url": "https://www.haveagood-holiday.com/zh-TW/articles/toki-resort-hakuba-renewal-winter-opening-2026",
+   "words": [],
+   "work": "滑雪"
+  },
+  {
+   "batch": 5,
+   "because": "滑雪",
    "date": "2026-12-16",
    "hits": [],
    "image": "https://www.bing.com/th?id=ONUT.zUwoFb_lqDy9904b83VKWw&pid=News&w=768",
@@ -1512,11 +1528,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1524,15 +1540,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "三星 Galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]
