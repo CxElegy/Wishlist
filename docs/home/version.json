@@ -1,14 +1,14 @@
 {
- "admin": "ec72371b8cb3",
- "admin-ai": "fcfa2c4f16f0",
+ "admin": "23e5d298410b",
+ "admin-ai": "3507dda320f8",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "903c4ed4"
+   "dd043e9b"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "b6c6eaed"
+   "822281c5"
   ]
  },
  "admin-boards": "1e6ab81d2142",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "a1f70b3ad77b",
+ "admin-emblem": "7f0bc6527902",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "c55b6f7c"
+   "7251ac5a"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "4d81fa175a3a",
+ "admin-now": "989f3819723b",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "c75d2080"
+   "693a6ef4"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "989c865b"
+   "2a2e6c54"
   ]
  },
- "admin-system": "cb4851ebd035",
+ "admin-system": "0aff50dbd8ff",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0ca5c134"
+   "c4efbdc5"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "a7e71a8d"
+   "a07bf0bc"
   ]
  },
  "admin_marks": {},
- "heat": "9c066188bf76",
+ "heat": "723eff489b48",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "170ce43c"
+   "dcedd26d"
   ],
   "ranking": [
    "ランキング",
-   "7bfdeb6d"
+   "b56ef754"
   ]
  },
- "index": "1df84e044cf0",
+ "index": "7eb2735ff148",
  "index_marks": {
   "front": [
    "トップ",
-   "f9d17e6c"
+   "3d66bd4a"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "c475488c"
+   "150a734f"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -163,6 +163,10 @@
    "BLEACH Mirrors High",
    "67ec4b49"
   ],
+  "w-c2dcfb63": [
+   "MMORPG 新作",
+   "1c523fc2"
+  ],
   "w-cdea10ae": [
    "チェーンソーマン",
    "71d83f64"
@@ -181,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "8f68f4e2"
+   "0c0d55fa"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -192,6 +196,6 @@
    "adc6187c"
   ]
  },
- "updated": "12.18 09:17",
+ "updated": "12.18 10:08",
  "wishlist": "fa894f0e0fca"
 }

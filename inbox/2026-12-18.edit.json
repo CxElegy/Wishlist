@@ -1,7 +1,7 @@
 {
  "_covered": {
   "GTA 6": 43,
-  "漫威电影": 78,
+  "漫威电影": 98,
   "三星手机": 19,
   "哈利波特剧集": 17,
   "周杰伦": 13,
@@ -90,7 +90,8 @@
    "event": {
     "date": "2026-12-18",
     "label": "北米公開"
-   }
+   },
+   "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD042_f31521.jpg"
   },
   {
    "headline": "Avengers: Doomsday is officially the lowest-rated MCU movie ever",
@@ -104,7 +105,12 @@
     49,
     21,
     52,
-    53
+    53,
+    82,
+    86,
+    91,
+    92,
+    79
    ]
   },
   {
@@ -114,6 +120,7 @@
    "weight": "normal",
    "refs": [
     18,
+    39,
     39
    ]
   },
@@ -139,7 +146,8 @@
     45,
     47,
     33,
-    55
+    55,
+    93
    ]
   }
  ],
