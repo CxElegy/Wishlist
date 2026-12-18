@@ -67,7 +67,8 @@
  "_covered": {
   "漫威电影": 44,
   "GTA 6": 28,
-  "三星手机": 20
+  "三星手机": 20,
+  "哈利波特剧集": 10
  },
  "GTA 6": [
   {
@@ -190,6 +191,59 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter star Dominic McLaughlin wants to bring a sassier side to the wizard in HBO series",
+   "highlight": "",
+   "blurb": "The Scottish actor says his Harry will be more cheeky and sassy in the HBO series.",
+   "weight": "lead",
+   "refs": [
+    2,
+    8,
+    1,
+    4
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768"
+  },
+  {
+   "headline": "Harry Potter TV series premieres in London without fans or J.K. Rowling",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    7
+   ]
+  },
+  {
+   "headline": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "哈利波特影集斥巨資打造實景 海格穿23公斤大衣崩潰喊地獄",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "剧版《哈利波特》赫敏公开致敬艾玛·沃特森，艾玛全程零回应",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    9
    ]
   }
  ]

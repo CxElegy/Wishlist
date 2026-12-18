@@ -861,6 +861,12 @@
   "target": 720,
   "v": 3
  },
+ "https://attach.setn.com/newsimages/2026/12/18/5831230-PH.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 720,
+  "v": 3
+ },
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
@@ -2049,6 +2055,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jRHlN.img": {
+  "w": 1338,
+  "h": 753,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jStBS.img": {
   "w": 708,
   "h": 398,
@@ -2754,6 +2766,62 @@
   "c": "#1d413a",
   "k": null,
   "p": null
+ },
+ "https://inews.gtimg.com/om_ls/OvDGfYG1sOkEjmnElos4qfiLoH5Lm5hVIO5ylxD9PwAzkAA_330330/0": {
+  "w": 330,
+  "h": 330,
+  "target": 720,
+  "v": 3,
+  "blur": 0.579,
+  "local": "pics/8cb8c721dd89fd09.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    11,
+    3,
+    1,
+    4,
+    6,
+    15,
+    13,
+    11,
+    12,
+    11,
+    11,
+    3
+   ],
+   [
+    2,
+    3,
+    7,
+    15,
+    16,
+    14,
+    12,
+    12,
+    7,
+    5,
+    5,
+    3
+   ]
+  ],
+  "c": "#8d7565",
+  "k": [
+   0.256,
+   0.367,
+   0.722,
+   0.634
+  ],
+  "p": [
+   0.229,
+   0.067,
+   1.0,
+   1.0
+  ]
  },
  "https://insidethemagic.net/wp-content/uploads/2026/07/Untitled-design-2026-07-21T103122.258.jpg": {
   "w": 1200,
@@ -5383,6 +5451,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sm.ign.com/t/ign_me/news/w/why-the-ha/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-y_cfc5.1200.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://sm.ign.com/t/ign_nordic/interview/w/was-that-i/was-that-in-the-books-is-exactly-the-question-hbos-harry-pot_6ern.1200.jpg": {
   "w": 1200,
   "h": 675,
@@ -6689,6 +6763,57 @@
   "h": 507,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.546,
+  "local": "pics/fd4fc8b7743dfb5d.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    1,
+    2,
+    27,
+    31,
+    6,
+    6,
+    7,
+    6,
+    9,
+    5
+   ],
+   [
+    0,
+    0,
+    9,
+    21,
+    21,
+    3,
+    2,
+    5,
+    9,
+    10,
+    10,
+    9
+   ]
+  ],
+  "c": "#2f2c25",
+  "k": null,
+  "p": [
+   0.276,
+   0.169,
+   0.542,
+   0.651
+  ]
  },
  "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500": {
   "w": 500,
