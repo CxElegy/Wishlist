@@ -1754,55 +1754,55 @@
   "target": 1280,
   "v": 3
  },
- "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57b7ebce40cf10533d018f72456b2197b435db0a3edf2adca786ce9e9883340c9e9ed973b0e3b372c1f4582cf34d0f0378ef76cf2696ec4cd50cd4ea0026d": {
+ "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757684559f850af5e5e0891db4b063d534bacc59875812508e9a8c45ee4f0af99092a18c204f05285f98fa426d391855f43fd6ce8176c679": {
   "w": 300,
-  "h": 300,
+  "h": 285,
   "target": 1280,
   "v": 3,
-  "blur": 0.705,
-  "local": "pics/b1d9cb9f694e2470.webp",
+  "blur": 0.576,
+  "local": "pics/ee383a962d85df9b.webp",
   "out": [
    900,
-   900
+   855
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
-    6,
-    5,
-    7,
-    12,
-    12,
-    12,
-    10,
-    11,
-    11,
     4,
+    9,
     3,
-    7
+    10,
+    12,
+    15,
+    15,
+    10,
+    9,
+    3,
+    10,
+    0
    ],
    [
-    0,
-    12,
-    26,
-    27,
-    15,
-    1,
-    1,
-    2,
-    4,
     6,
-    3,
-    3
+    6,
+    10,
+    22,
+    11,
+    5,
+    5,
+    7,
+    6,
+    5,
+    5,
+    11
    ]
   ],
-  "c": "#a27957",
+  "c": "#eae0ce",
   "k": [
-   0.146,
-   0.159,
-   0.862,
-   0.371
+   0.231,
+   0.186,
+   0.758,
+   0.387
   ],
   "p": null
  },
@@ -1917,6 +1917,12 @@
  "https://golossokal.com.ua/wp-content/uploads/2026/12/newshub-2026-12-14-080028-1647.webp": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://happygamer.com/wp-content/uploads/2026/12/a-character-looks-up-at-a-giant-hollow-in-zenless-zone-zero.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
