@@ -1720,6 +1720,12 @@
   "target": 720,
   "v": 3
  },
+ "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://im.rediff.com/movies/2026/sep/03harry-potter9.jpg": {
   "w": 1200,
   "h": 600,
@@ -2030,6 +2036,57 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jStBS.img": {
+  "w": 708,
+  "h": 398,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.486,
+  "local": "pics/5d3bc619fc165fe5.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    2,
+    5,
+    11,
+    13,
+    19,
+    19,
+    13,
+    10,
+    4,
+    2,
+    1
+   ],
+   [
+    2,
+    3,
+    5,
+    10,
+    8,
+    8,
+    10,
+    6,
+    11,
+    17,
+    20,
+    0
+   ]
+  ],
+  "c": "#41499e",
+  "k": [
+   0.233,
+   0.188,
+   0.77,
+   0.907
+  ],
+  "p": null
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jT4Fb.img": {
   "w": 1280,
@@ -5448,6 +5505,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-header.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6204,12 +6267,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.PnyAj3aipmkHjUuw2961dA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -6311,6 +6368,13 @@
    0.938,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.387
  },
  "https://www.bing.com/th?id=ONUT.VHDVTHpvAknoY-IQM0NqOw&pid=News&w=700": {
   "w": 700,
@@ -6475,6 +6539,12 @@
    0.632,
    0.828
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.hqLw79j9XKfLXiVgt6ecRA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
@@ -7237,6 +7307,12 @@
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Carly-Rae-Jepsen2.jpg?w=1201": {
   "w": 1201,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-GTA-6-Money-Glitch-Lets-Players-Make-Millions-in-Minutes.jpg?w=1280": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },

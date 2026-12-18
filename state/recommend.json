@@ -16,6 +16,7 @@
   "https://collabo-cafe.com/zh-hans/events/collabo/esther-bunny-mymelody-after-school-popup-lucua-osaka-2026/?amp=1": "https://collabo-cafe.com/wp-content/uploads/esther-bunny-mymelody-after-school-lucua-eyecatch.jpg",
   "https://egamersworld.com/blog/dota-2-in-2026-every-tier-1-champion-and-the-team--pdXCD3bjY": null,
   "https://fukuoka-leapup.jp/city/202612.93576": "https://fukuoka-leapup.jp/app/wp-content/uploads/2026/12/a98b1120712ae2558c294773114e59b3-7.jpg",
+  "https://gamerant.com/gta-6-lucia-theory-test-results/": "https://www.bing.com/th?id=ONUT.hqLw79j9XKfLXiVgt6ecRA&pid=News&w=1200",
   "https://gamewith.jp/atsumori/": "https://img.gamewith.jp/article/thumbnail/rectangle_l/187052.png?date=1582018744",
   "https://gnn.gamer.com.tw/detail.php?sn=316815": "https://p2.bahamut.com.tw/B/2KU/99/c68c29d045c26327d4462fcec021idf5.WEBP",
   "https://gnn.gamer.com.tw/detail.php?sn=317096": "https://p2.bahamut.com.tw/B/2KU/30/236cde387dc866689453e35ac521kse5.JPG",
@@ -54,7 +55,6 @@
   "https://www.msn.com/ja-jp/travel/outdoor-activities/%E5%86%AC%E4%BC%91%E3%81%BF%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%E3%82%B2%E3%83%AC%E3%83%B3%E3%83%87%E9%80%A0%E3%82%8A%E3%81%AE%E7%9C%9F%E3%81%A3%E6%9C%80%E4%B8%AD-%E4%BA%BA%E5%B7%A5%E9%9B%AA%E3%81%AE%E9%9B%AA%E5%B1%B1%E9%80%A3%E3%81%AA%E3%82%8B%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4/ar-AA2jIx0Y": "https://www.bing.com/th?id=ONUT.zUwoFb_lqDy9904b83VKWw&pid=News&w=768",
   "https://www.newsweek.com/entertainment/marvel-mcu-shows-before-avengers-doomsday-12839757": "https://www.bing.com/th?id=ONUT.BJqOlb4pbHzk4KtQVYdu7g&pid=News&w=1000",
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
-  "https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/": "https://www.bing.com/th?id=ONUT.PnyAj3aipmkHjUuw2961dA&pid=News&w=1200",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
   "https://www.sina.cn/news/detail/5377591183672490.html": "http://wx2.sinaimg.cn/middle/008EsxBagy1ik5cxcpjq4j30u011ik3k.jpg",
   "https://www.superherohype.com/movies/718497-avengers-doomsday-wendell-pierce-mcu-return": "https://www.bing.com/th?id=ONUT.x3h9ZYZqpSAB8dbv1qXhEA&pid=News&w=1024",
@@ -788,27 +788,6 @@
   },
   {
    "batch": 1,
-   "because": "GTA 6",
-   "date": "2026-12-18",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.PnyAj3aipmkHjUuw2961dA&pid=News&w=1200",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "Polygon",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "GTA 6 standout vehicles list and locations",
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/",
-   "words": [],
-   "work": "GTA 6"
-  },
-  {
-   "batch": 1,
    "because": "ILLIT",
    "date": "2026-12-18",
    "hits": [],
@@ -827,6 +806,27 @@
    "url": "https://news.infoseek.co.jp/article/wowkorea_546938/",
    "words": [],
    "work": "ILLIT"
+  },
+  {
+   "batch": 1,
+   "because": "GTA 6",
+   "date": "2026-12-18",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.hqLw79j9XKfLXiVgt6ecRA&pid=News&w=1200",
+   "kind": "board",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
+   "score": 8,
+   "source": "Game Rant",
+   "taste": [
+    [
+     "作品:GTA 6",
+     6
+    ]
+   ],
+   "title": "New Grand Theft Auto 6 Theory Thinks Lucia Gets Unfair Treatment",
+   "url": "https://gamerant.com/gta-6-lucia-theory-test-results/",
+   "words": [],
+   "work": "GTA 6"
   },
   {
    "batch": 1,
@@ -1552,11 +1552,11 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]
