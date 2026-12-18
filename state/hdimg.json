@@ -1420,6 +1420,12 @@
  "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/12/4z342c_202612181029.jpg": {
   "w": 1600,
   "h": 1200,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.mediaplaynews.com/wp-content/uploads/2026/12/From_900x600.jpg": {
+  "w": 900,
+  "h": 600,
   "target": 720,
   "v": 3
  },
@@ -1754,55 +1760,55 @@
   "target": 1280,
   "v": 3
  },
- "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757684559f850af5e5e0891db4b063d534bacc59875812508e9a8c45ee4f0af99092a18c204f05285f98fa426d391855f43fd6ce8176c679": {
+ "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757684536f3bcb90ecbab282ea15b308767d443dd14feb9700d9c508244ae1531ce64d1d4426f0ff7579a8cddbddb9f0ff9dfefb69b748f4db31ca91a429c0": {
   "w": 300,
-  "h": 285,
+  "h": 300,
   "target": 1280,
   "v": 3,
-  "blur": 0.576,
-  "local": "pics/ee383a962d85df9b.webp",
+  "blur": 0.51,
+  "local": "pics/98206c7a1a892184.webp",
   "out": [
    900,
-   855
+   900
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
     4,
-    9,
-    3,
     10,
+    11,
     12,
-    15,
-    15,
+    11,
+    13,
     10,
     9,
-    3,
-    10,
-    0
+    8,
+    6,
+    5,
+    1
    ],
    [
-    6,
-    6,
-    10,
-    22,
+    1,
+    1,
+    2,
+    3,
     11,
-    5,
-    5,
-    7,
-    6,
-    5,
-    5,
-    11
+    3,
+    12,
+    12,
+    13,
+    18,
+    9,
+    16
    ]
   ],
-  "c": "#eae0ce",
+  "c": "#d8d7cd",
   "k": [
+   0.011,
    0.231,
-   0.186,
-   0.758,
-   0.387
+   0.978,
+   0.966
   ],
   "p": null
  },
@@ -1917,6 +1923,12 @@
  "https://golossokal.com.ua/wp-content/uploads/2026/12/newshub-2026-12-14-080028-1647.webp": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://greatergood.com/cdn/shop/articles/cw-cl-7-quiet-signs-of-pain-in-senior-cats-owners-often-miss-17.jpg?v=1797517831&width=1200": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
@@ -4027,6 +4039,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.406
+ },
+ "https://news.walkerplus.com/article/137001/766899_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.703,
+  "local": "pics/7e3e9530aa2a8e4d.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    8,
+    12,
+    10,
+    8,
+    1,
+    15,
+    16,
+    14,
+    3,
+    6
+   ],
+   [
+    4,
+    6,
+    14,
+    10,
+    8,
+    9,
+    10,
+    11,
+    11,
+    9,
+    5,
+    2
+   ]
+  ],
+  "c": "#c6b6a7",
+  "k": null,
+  "p": [
+   0.066,
+   0.0,
+   0.634,
+   0.776
+  ]
  },
  "https://news.walkerplus.com/article/1407513/17648997_615.jpg": {
   "w": 615,
@@ -6658,7 +6721,7 @@
  "https://substackcdn.com/image/fetch/$s_!g8bS!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftvtattle.substack.com%2Fapi%2Fv1%2Fpost_preview%2F229862862%2Ftwitter.jpg%3Fversion%3D4": {
   "w": 1600,
   "h": 800,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://sumahodigest.com/wp-content/uploads/2026/12/435245rwer.webp": {
