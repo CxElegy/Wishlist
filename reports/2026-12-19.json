@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "ea83b2523723",
+ "edit_sig": "ec8bf7132694",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -106,9 +106,8 @@
      "date": "2026-12-18",
      "headline": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
      "highlight": "",
-     "image": null,
-     "source": "アプリ島",
-     "source_icon": "https://www.google.com/s2/favicons?domain=apps-island.com&sz=128",
+     "image": "https://apps-island.com/wp-content/uploads/2026/12/buraosu1.webp",
+     "image_via": "og:image",
      "url": "https://apps-island.com/buraosu",
      "weight": "normal"
     }
@@ -503,24 +502,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 1,
-     "source": "Amazon S3 on MSN",
-     "title": "Pedro Pascal's MASSIVE 2026: The Mandalorian, Avengers: Doomsday & More!",
-     "url": "https://www.msn.com/en-us/news/other/pedro-pascals-massive-2026-the-mandalorian-avengers-doomsday-more/vi-AA2jSfzQ"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 2,
-     "source": "Bluesky",
-     "title": "Happy birthday to Emily Swallow, who plays The Armorer in The Mandalorian! May the Force be with you!",
-     "url": "https://bsky.app/profile/swholocron.bsky.social/post/3n4x7lqu3as27"
+     "headline": "Pedro Pascal's MASSIVE 2026: The Mandalorian, Avengers: Doomsday & More!",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jS8oM.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/pedro-pascals-massive-2026-the-mandalorian-avengers-doomsday-more/vi-AA2jSfzQ",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
