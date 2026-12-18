@@ -1009,12 +1009,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/158653/6b23f3064b3ee.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.murphysmultiverse.com/uploads/2026/11/AP_FANDANGO_SitOnAThron_4976_FIN05_Mech4-e1794238264487.jpg": {
   "w": 1086,
   "h": 880,
@@ -1697,55 +1691,55 @@
   "target": 1280,
   "v": 3
  },
- "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e75768454ccd9be88ee253e662b96589633682c33a824a76fdb3cbb40a399512356a60155ed74ffef9e61cf7205001ed2e12eea67ec8916c2e399543b11632b52": {
+ "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73ce783fa11d02831f78cc54da837353cbf8b3edce59c228fa38efc21dff9e8be1f6e67b29c6b67d143a406107a3855107e15d026b36c43e8639ec2e9dc84e57025ba988157e6e9d883d848": {
   "w": 300,
-  "h": 200,
+  "h": 225,
   "target": 1280,
   "v": 3,
-  "blur": 0.619,
-  "local": "pics/3db779f4e7fc004d.webp",
+  "blur": 0.646,
+  "local": "pics/d6cd1920644cca62.webp",
   "out": [
    900,
-   600
+   675
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
-    6,
-    14,
-    14,
-    13,
-    11,
-    10,
-    10,
+    7,
     11,
     8,
-    3,
-    0,
-    0
+    9,
+    8,
+    9,
+    9,
+    9,
+    7,
+    7,
+    8,
+    7
    ],
    [
-    15,
-    12,
-    22,
-    6,
-    1,
-    7,
-    8,
-    7,
-    3,
     4,
-    15,
-    3
+    11,
+    11,
+    7,
+    6,
+    6,
+    8,
+    9,
+    13,
+    13,
+    8,
+    5
    ]
   ],
-  "c": "#ececec",
+  "c": "#737b7a",
   "k": [
-   0.048,
-   0.038,
-   0.873,
-   0.875
+   0.311,
+   0.499,
+   0.561,
+   0.648
   ],
   "p": null
  },
@@ -3163,57 +3157,6 @@
   ],
   "c": "#1d413a",
   "k": null,
-  "p": null
- },
- "https://inews.gtimg.com/om_ls/OjeQ6CbcyGrxXvoviUB6XnpJeO2ZIDUPfyXW9A9JmBq7MAA/0": {
-  "w": 540,
-  "h": 720,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.498,
-  "local": "pics/d03a780a67881be1.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    5,
-    9,
-    11,
-    10,
-    11,
-    11,
-    11,
-    12,
-    10,
-    6,
-    2
-   ],
-   [
-    0,
-    25,
-    22,
-    16,
-    21,
-    1,
-    2,
-    2,
-    3,
-    4,
-    2,
-    3
-   ]
-  ],
-  "c": "#786885",
-  "k": [
-   0.0,
-   0.119,
-   0.939,
-   1.0
-  ],
   "p": null
  },
  "https://inews.gtimg.com/om_ls/Ok6ct27uG3PBsgdVu3Cjdjf_yy806aX2ScrVYIAtEOzXEAA/0": {
@@ -5816,6 +5759,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.403
+ },
+ "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
+  "w": 647,
+  "h": 809,
+  "target": 1280,
+  "v": 3
  },
  "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200": {
   "w": 1200,
@@ -8671,6 +8620,12 @@
    0.818
   ],
   "p": null
+ },
+ "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
+  "w": 900,
+  "h": 382,
+  "target": 720,
+  "v": 3
  },
  "https://x0.ifengimg.com/res/2026/2333E1038C4A44DF884723D580E0D05B3C135F6A_size302_w1020_h1360.jpg": {
   "w": 1020,
