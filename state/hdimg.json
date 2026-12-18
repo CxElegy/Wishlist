@@ -1594,12 +1594,6 @@
   "target": 1280,
   "v": 3
  },
- "https://cryptorank.io/static/pages-preview/main-page.png": {
-  "w": 1024,
-  "h": 512,
-  "target": 720,
-  "v": 3
- },
  "https://d.gamenguide.com/en/full/1726686/gta-6-ultimate-edition.jpg": {
   "w": 3840,
   "h": 2160,
@@ -3046,6 +3040,57 @@
   ],
   "c": "#1d413a",
   "k": null,
+  "p": null
+ },
+ "https://inews.gtimg.com/om_ls/OjeQ6CbcyGrxXvoviUB6XnpJeO2ZIDUPfyXW9A9JmBq7MAA/0": {
+  "w": 540,
+  "h": 720,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.498,
+  "local": "pics/d03a780a67881be1.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    5,
+    9,
+    11,
+    10,
+    11,
+    11,
+    11,
+    12,
+    10,
+    6,
+    2
+   ],
+   [
+    0,
+    25,
+    22,
+    16,
+    21,
+    1,
+    2,
+    2,
+    3,
+    4,
+    2,
+    3
+   ]
+  ],
+  "c": "#786885",
+  "k": [
+   0.0,
+   0.119,
+   0.939,
+   1.0
+  ],
   "p": null
  },
  "https://inews.gtimg.com/om_ls/Ok6ct27uG3PBsgdVu3Cjdjf_yy806aX2ScrVYIAtEOzXEAA/0": {
@@ -6758,12 +6803,6 @@
    0.525
   ]
  },
- "https://www.bing.com/th?id=ONUT.R2RpDQZUlxUAnJDJeXwjpA&pid=News&w=768": {
-  "w": 503,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700": {
   "w": 700,
   "h": 382,
@@ -6934,6 +6973,12 @@
    0.838,
    0.759
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.cVZxvmDoHBqCcRJcOCwoEQ&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
@@ -7572,12 +7617,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.hsnews.com.tw/images/2026/12/17/dsc00394_large.jpg": {
-  "w": 800,
-  "h": 600,
-  "target": 720,
-  "v": 3
- },
  "https://www.hungamaexpress.com/assets/uploads/updates/2026-12-12/57599_052234_from-fifth-and-final-season-gets-major-update_updates.jpg": {
   "w": 1200,
   "h": 686,
@@ -7723,6 +7762,12 @@
   "w": 1200,
   "h": 1000,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.sxcntv.com/imgtuku/keji/11.jpg": {
+  "w": 900,
+  "h": 561,
+  "target": 720,
   "v": 3
  },
  "https://www.sxcntv.com/imgtuku/keji/20220610113222703.jpg": {
