@@ -9,14 +9,14 @@
   "The Mandalorian": 5,
   "FROM": 5,
   "dota2": 9,
-  "A2O LITE": 5,
-  "滑雪": 4,
+  "A2O LITE": 8,
+  "滑雪": 9,
   "あつ森": 2,
   "绝区零": 5,
   "星巴克马克杯": 3,
-  "MMORPG 新作": 1,
+  "MMORPG 新作": 5,
   "猫用品": 2,
-  "ILLIT": 3,
+  "ILLIT": 6,
   "gelato pique": 3,
   "Vaundy": 1,
   "BLEACH Mirrors High": 1
@@ -519,6 +519,17 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "[공식] 이수만, A2O LITE '니온' 대박 터뜨리더니…오늘 'KBS 가요대축제' 개막 선언",
+   "highlight": "KBS 가요대축제",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    7,
+    8
+   ]
   }
  ],
  "滑雪": [
@@ -547,7 +558,27 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "headline": "大山マウンテンリゾート、リフト券プレゼントキャンペーンを実施",
+   "highlight": "リフト券プレゼント",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "北海道民限定のお得なサービスが充実！初級者から上級者まで楽しめる「星野リゾート トマム スキー場」が12月1日より営業開始",
+   "highlight": "12月1日より営業開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -603,7 +634,28 @@
    ]
   }
  ],
- "MMORPG 新作": [],
+ "MMORPG 新作": [
+  {
+   "headline": "Gravity's new MMO Requiem M launches in Europe and Turkey",
+   "highlight": "Europe and Turkey",
+   "blurb": "Gravity's dark fantasy mobile MMORPG Requiem M expands its service from Korea to Europe and Turkey.",
+   "weight": "lead",
+   "refs": [
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "headline": "Massively Overthinking: Our MMO predictions for 2027",
+   "highlight": "2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "猫用品": [],
  "ILLIT": [
   {
@@ -616,6 +668,24 @@
     1
    ],
    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jNBL6.img"
+  },
+  {
+   "headline": "ILLIT、日本作品タイトル曲にフィーチャリングアーティストの参加を発表 兵庫公演でサプライズ「誰なのか予想してみて！」",
+   "highlight": "フィーチャリングアーティストの参加を発表",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "아일릿 체포하겠어, 美 빌보드 23계단 상승",
+   "highlight": "빌보드 23계단 상승",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "gelato pique": [
