@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-18T19:07:51+00:00",
+ "checked": "2026-12-18T19:30:57+00:00",
  "fired": {
   "at": "2026-12-18T19:07:51+00:00",
   "results": {
@@ -202,27 +202,26 @@
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
-    "Astrae Oratio",
     "The Mandalorian",
-    "绝区零",
     "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "4050c1cd9363",
-   "waiting": [
-    "BLEACH Mirrors High",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 11 版面（Actions で Python が埋める）・失敗 3 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
