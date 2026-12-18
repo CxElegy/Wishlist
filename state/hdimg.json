@@ -3489,6 +3489,12 @@
   "target": 720,
   "v": 3
  },
+ "https://news.dellows.jp/wp-content/uploads/2026/12/1715140_1.jpg": {
+  "w": 1200,
+  "h": 545,
+  "target": 1280,
+  "v": 3
+ },
  "https://news.dellows.jp/wp-content/uploads/2026/12/1741978_1.jpg": {
   "w": 1026,
   "h": 611,
@@ -6743,6 +6749,57 @@
    0.357,
    0.382,
    0.544
+  ],
+  "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
+  "w": 700,
+  "h": 354,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.524,
+  "local": "pics/78c4e3d80d8b3aa5.webp",
+  "out": [
+   1280,
+   647
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    7,
+    7,
+    7,
+    13,
+    12,
+    13,
+    13,
+    7,
+    6,
+    7,
+    4
+   ],
+   [
+    1,
+    3,
+    3,
+    7,
+    8,
+    5,
+    9,
+    19,
+    15,
+    13,
+    16,
+    2
+   ]
+  ],
+  "c": "#c5c5c5",
+  "k": [
+   0.0,
+   0.529,
+   0.991,
+   0.971
   ],
   "p": null
  },

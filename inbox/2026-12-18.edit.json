@@ -15,7 +15,7 @@
   "绝区零": 5,
   "星巴克马克杯": 3,
   "MMORPG 新作": 5,
-  "猫用品": 2,
+  "猫用品": 5,
   "ILLIT": 6,
   "gelato pique": 3,
   "Vaundy": 1,
@@ -665,7 +665,26 @@
    ]
   }
  ],
- "猫用品": [],
+ "猫用品": [
+  {
+   "headline": "第5回MOFFネコ総選挙の上位猫グッズ、12月18日から販売",
+   "highlight": "12月18日から販売",
+   "blurb": "第5回MOFFネコ総選挙の上位に入った猫のグッズが、12月18日から販売される。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Giddy Kitty® Wins 2026 PEOPLE Pet Product Award for ‘Best Interactive Cat Toy’",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
  "ILLIT": [
   {
    "headline": "ILLIT、HANAメンバーとのコラボステージをテレビ初披露！「発表！今年イチバン聴いた歌」放送に期待",
