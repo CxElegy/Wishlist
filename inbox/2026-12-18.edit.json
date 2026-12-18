@@ -3,22 +3,22 @@
   "GTA 6": 113,
   "漫威电影": 186,
   "三星手机": 58,
-  "哈利波特剧集": 27,
+  "哈利波特剧集": 30,
   "周杰伦": 43,
   "チェーンソーマン": 31,
   "The Mandalorian": 5,
   "FROM": 5,
-  "dota2": 11,
-  "A2O LITE": 8,
+  "dota2": 14,
+  "A2O LITE": 12,
   "滑雪": 14,
   "あつ森": 2,
   "绝区零": 8,
   "星巴克马克杯": 3,
   "MMORPG 新作": 5,
   "猫用品": 5,
-  "ILLIT": 14,
+  "ILLIT": 20,
   "gelato pique": 3,
-  "Vaundy": 1,
+  "Vaundy": 4,
   "BLEACH Mirrors High": 1,
   "Astrae Oratio": 2
  },
@@ -328,7 +328,9 @@
     9,
     18,
     19,
-    26
+    26,
+    28,
+    30
    ],
    "event": {
     "date": "2026-12-25",
@@ -560,6 +562,15 @@
     7,
     8
    ]
+  },
+  {
+   "headline": "DOTA2 PVE通关难度大砍，全通拿取肉山宝宝信使不再是梦",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
+   ]
   }
  ],
  "A2O LITE": [
@@ -599,8 +610,24 @@
    "refs": [
     6,
     7,
-    8
+    8,
+    12
    ]
+  },
+  {
+   "headline": "「2027 SHOW! 音楽中心 in JAPAN」が3月ベルーナドームで開催決定！A2O LITEからTWSまで豪華出演",
+   "highlight": "3月ベルーナドームで開催決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9
+   ],
+   "event": {
+    "date": "2027-03-13",
+    "label": "ライブ",
+    "place": "ベルーナドーム"
+   }
   }
  ],
  "滑雪": [
@@ -820,7 +847,8 @@
    "weight": "normal",
    "refs": [
     7,
-    11
+    11,
+    15
    ]
   },
   {
@@ -832,13 +860,25 @@
     13,
     9,
     10,
-    12
+    12,
+    16,
+    18
    ],
    "event": {
     "date": "2027-03-13",
     "label": "ライブ",
     "place": "ベルーナドーム"
    }
+  },
+  {
+   "headline": "아일릿, 日 연말 가요제만 5곳 출연… ‘It’s Me’ 흥행 이어간다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20,
+    19
+   ]
   }
  ],
  "gelato pique": [
@@ -872,6 +912,15 @@
     1
    ],
    "image": "https://news.walkerplus.com/article/1332026/16357072_615.jpg"
+  },
+  {
+   "headline": "Vaundy | 第77回NHK紅白歌合戦",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "BLEACH Mirrors High": [],

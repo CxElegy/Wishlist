@@ -1360,6 +1360,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.livedoor.jp/kstyle/752a0a60c657bec51323974779b652bf_WI.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.marvel.com/content/2x/avengers_doomsday_doom_livestream_card.webp": {
   "w": 1560,
   "h": 876,
@@ -1369,6 +1375,12 @@
  "https://cdn.mediaplaynews.com/wp-content/uploads/2026/12/From_900x600.jpg": {
   "w": 900,
   "h": 600,
+  "target": 720,
+  "v": 3
+ },
+ "https://cdn.nc.press/news/photo/202612/633206_875923_2448.jpg": {
+  "w": 600,
+  "h": 420,
   "target": 720,
   "v": 3
  },
@@ -1697,57 +1709,62 @@
   "target": 1280,
   "v": 3
  },
- "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e757684559f850af5e5e0891db4b063d534bac25b009bd1c78c0a8bb22cdf7f08c8bcc9187243646186daa8c39e764d55fce166cc82e443c1": {
+ "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57b7ebcec0fe51c38d501f02c54a477211118b0d85574b58f6ce3fa52a2fae3da89482c2abdeb42861ef8fb67908b0e649ad01b99ec376b3e7b66e06a35dfc6": {
   "w": 300,
-  "h": 300,
+  "h": 203,
   "target": 1280,
   "v": 3,
-  "blur": 0.713,
-  "local": "pics/8f2ef06f01f695b6.webp",
+  "blur": 0.727,
+  "local": "pics/fc62765d63967a13.webp",
   "out": [
    900,
-   900
+   609
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
-    1,
-    4,
-    4,
-    4,
-    6,
-    13,
-    12,
-    13,
-    13,
-    12,
+    3,
+    3,
+    7,
     11,
-    6
-   ],
-   [
-    10,
-    17,
-    6,
-    6,
-    5,
-    5,
+    18,
+    14,
+    14,
+    8,
+    7,
     7,
     6,
+    2
+   ],
+   [
+    7,
+    8,
+    8,
+    7,
+    14,
+    15,
+    12,
+    10,
+    6,
+    5,
     4,
-    13,
-    22,
-    0
+    3
    ]
   ],
-  "c": "#53473f",
+  "c": "#686878",
   "k": [
-   0.066,
-   0.059,
-   0.994,
-   0.9
+   0.345,
+   0.337,
+   0.901,
+   0.624
   ],
-  "p": null
+  "p": [
+   0.309,
+   0.087,
+   0.633,
+   0.402
+  ]
  },
  "https://deadline.com/wp-content/uploads/2026/11/avengers-doomsday-dune-part-three.jpg?w=1000": {
   "w": 1000,
@@ -2543,6 +2560,12 @@
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jr5VZ.img": {
   "w": 1600,
   "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.18183.com/image/2026/12/18/dfb12f88c8a2509b6144cb82bed38806.jpg@q_80": {
+  "w": 1269,
+  "h": 474,
   "target": 1280,
   "v": 3
  },
@@ -6112,6 +6135,12 @@
   "target": 720,
   "v": 3
  },
+ "https://realsound.jp/wp-content/uploads/2026/12/20261216-rekishi-99.jpg": {
+  "w": 601,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://rurubu.jp/img_srw/andmore/images/0000759375/l_odxuTnSdDKg1rSVfIXcvvxC5Be1bilpeakjINiSr.jpg": {
   "w": 804,
   "h": 402,
@@ -8211,7 +8240,7 @@
  "https://www.nhk.or.jp/kouhaku/assets/images/og/white_vaundy.jpg": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_daytime_sports.png": {
@@ -8568,6 +8597,62 @@
    0.294,
    0.893,
    1.0
+  ]
+ },
+ "https://wx3.sinaimg.cn/orj480/006MB5saly1ik31r7u0qhj30u01hcmzr.jpg": {
+  "w": 1080,
+  "h": 1920,
+  "target": 720,
+  "v": 3,
+  "local": "pics/4a8085a059b28fcf.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    3,
+    33,
+    23,
+    4,
+    7,
+    7,
+    6,
+    4,
+    3,
+    2,
+    3,
+    3
+   ],
+   [
+    0,
+    4,
+    5,
+    7,
+    6,
+    8,
+    1,
+    3,
+    50,
+    7,
+    8,
+    0
+   ]
+  ],
+  "c": "#5e818e",
+  "k": [
+   0.0,
+   0.108,
+   0.621,
+   0.863
+  ],
+  "p": [
+   0.399,
+   0.226,
+   0.992,
+   0.668
   ]
  },
  "https://wx3.sinaimg.cn/orj480/009Qdo9Hly1ik56wj0z1dj31hc0u00v1.jpg": {
