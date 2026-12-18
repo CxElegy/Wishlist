@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-18T20:21:30+00:00",
+ "changed": true,
+ "checked": "2026-12-18T20:22:48+00:00",
  "fired": {
   "at": "2026-12-18T20:21:30+00:00",
   "results": {
@@ -153,10 +153,10 @@
    "items": [
     "The Mandalorian",
     "lib:King Gnu",
+    "lib:iPhone",
     "lib:ラーメン",
     "lib:京都",
     "lib:東京ディズニーリゾート",
-    "lib:温泉",
     "lib:無印良品",
     "lib:筋トレ",
     "lib:観葉植物",
@@ -175,7 +175,7 @@
     "滑雪",
     "猫用品"
    ],
-   "sig": "c83e15078dab",
+   "sig": "92c3c67ea6d1",
    "token_cap": 1000000,
    "tokens_today": 104216,
    "why": "整理待ちの記事 103 件（12 版面・AI 編集まで版面に載らない）"
