@@ -70,7 +70,8 @@
   "三星手机": 20,
   "哈利波特剧集": 10,
   "FROM": 7,
-  "周杰伦": 7
+  "周杰伦": 7,
+  "チェーンソーマン": 6
  },
  "GTA 6": [
   {
@@ -315,6 +316,23 @@
    "refs": [
     2
    ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+   "highlight": "事前登録受付を開始",
+   "blurb": "チェンソーマン初のスマホゲーム。3マッチパズルで、登録者数に応じて特典が増えるキャンペーンを実施。",
+   "weight": "hero",
+   "refs": [
+    2,
+    6,
+    3,
+    1,
+    4,
+    5
+   ],
+   "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
   }
  ]
 }
