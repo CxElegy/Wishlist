@@ -1,32 +1,32 @@
 {
- "admin": "de849a0e0d2f",
- "admin-ai": "2e68e85abc41",
+ "admin": "3fec9f357b0a",
+ "admin-ai": "8af4ee4e361c",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "1902fd66"
+   "75742021"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "169ca388"
+   "bdae1e3b"
   ]
  },
- "admin-boards": "aa9d359e6116",
+ "admin-boards": "836fdef2b052",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "0b7a8021"
+   "15b40b42"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "ef7dce64e318",
+ "admin-emblem": "5859a2d2bac2",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "f96e11e4"
+   "2566de28"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "316fb24cb2e5",
+ "admin-now": "0d28a8d7a914",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "a03d3c1a"
+   "a9d49a8c"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "e98b03c5"
+   "0c5f763b"
   ]
  },
- "admin-system": "3a53422009ed",
+ "admin-system": "d63e0778cdd3",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "98521ca9"
+   "7f1f2b58"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "56af08b5"
+   "a1017df9"
   ]
  },
  "admin_marks": {},
- "heat": "9ba40c4a85b7",
+ "heat": "e0abd50076c0",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "c6971e38"
+   "1c7b815a"
   ],
   "ranking": [
    "ランキング",
-   "d20e11df"
+   "b49754bd"
   ]
  },
- "index": "ed5b6e75a54f",
+ "index": "9e2b57845241",
  "index_marks": {
   "front": [
    "トップ",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "4f9264ec"
+   "b01e7d55"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "796753cd"
+   "e8f762f6"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "d652f9bf"
   ]
  },
- "updated": "12.18 20:36",
+ "updated": "12.18 20:43",
  "wishlist": "fa894f0e0fca"
 }
