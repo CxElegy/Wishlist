@@ -182,6 +182,57 @@
   "k": null,
   "p": null
  },
+ "http://wx1.sinaimg.cn/middle/008CTCXEgy1ik4ujgbbg1j30rt0xc1kx.jpg": {
+  "w": 1001,
+  "h": 1200,
+  "target": 720,
+  "v": 3,
+  "local": "pics/ec4eb87d0ab8b68e.webp",
+  "out": [
+   1001,
+   1200
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    9,
+    11,
+    9,
+    9,
+    6,
+    6,
+    9,
+    11,
+    9,
+    8,
+    6
+   ],
+   [
+    5,
+    12,
+    13,
+    10,
+    13,
+    9,
+    6,
+    7,
+    6,
+    6,
+    5,
+    8
+   ]
+  ],
+  "c": "#7f7b82",
+  "k": null,
+  "p": [
+   0.31,
+   0.053,
+   0.722,
+   0.543
+  ]
+ },
  "http://wx2.sinaimg.cn/middle/006ZneWLly1ijx9phma1fj30ol0j9qck.jpg": {
   "w": 885,
   "h": 693,
@@ -1107,6 +1158,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.359
+ },
+ "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg": {
+  "w": 600,
+  "h": 399,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.507,
+  "local": "pics/992718602d6a855a.webp",
+  "out": [
+   1280,
+   851
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    3,
+    6,
+    4,
+    20,
+    40,
+    6,
+    7,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    2,
+    13,
+    27,
+    21,
+    7,
+    6,
+    5,
+    4,
+    4,
+    5,
+    4
+   ]
+  ],
+  "c": "#4b3b4e",
+  "k": [
+   0.234,
+   0.077,
+   0.315,
+   0.435
+  ],
+  "p": [
+   0.231,
+   0.038,
+   0.768,
+   0.69
+  ]
  },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
   "w": 1280,
@@ -2166,6 +2273,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2jQ4HK.img": {
+  "w": 1198,
+  "h": 639,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jr5VZ.img": {
   "w": 1600,
   "h": 900,
@@ -3092,6 +3205,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://media.pocketgamer.com/artwork/ra-108648-1797600930/gunnar-zenless-zone-zero-orphie-magus-with-banner.jpg": {
+  "w": 1010,
+  "h": 505,
+  "target": 1280,
   "v": 3
  },
  "https://media.teepr.com/wp-content/uploads/2026/12/121406.jpg": {
@@ -6281,12 +6400,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600": {
-  "w": 600,
-  "h": 399,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.MXolkZ7fZzEoSPcmik0X3Q&pid=News&w=700": {
   "w": 700,
   "h": 393,
@@ -6770,12 +6883,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.pUikOjGmNAd2S0CBzZZAjQ&pid=News&w=768": {
-  "w": 700,
-  "h": 463,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
@@ -6838,6 +6945,19 @@
    0.542,
    0.651
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.tvoGRUU2VcfAr4kBGn8UGw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.uoSD6LZsViL8oCAwudy_ow&pid=News&w=600": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.411
  },
  "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500": {
   "w": 500,
