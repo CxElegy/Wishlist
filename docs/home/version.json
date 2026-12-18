@@ -1,32 +1,32 @@
 {
- "admin": "c3a068a8e202",
- "admin-ai": "37048e4642c4",
+ "admin": "fa60e5ed7778",
+ "admin-ai": "847e8a663001",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "dba9204d"
+   "5611fa6f"
   ],
   "tokens": [
    "AI 編集のトークン",
    "eec39e14"
   ]
  },
- "admin-boards": "49c5832dfeda",
+ "admin-boards": "e09a573baf34",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "d3ccc4d6"
+   "44c421b5"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "9ec44e901d9e",
+ "admin-emblem": "8425b4adcc25",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "774d9a77"
+   "f4255052"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "a04caf14ae9d",
+ "admin-now": "13e11f4cec41",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "0192e1fc"
+   "32f9a290"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "3ee3de96"
+   "22e89147"
   ],
   "term-panel": [
    "ライブログ",
-   "f66e181c"
+   "da97233b"
   ]
  },
- "admin-system": "71621ecb2191",
+ "admin-system": "98a35aae0a16",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "ab68cc17"
+   "4934d6f9"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "d6bd2a27"
+   "192fb222"
   ]
  },
  "admin_marks": {},
- "heat": "e30c81b4cace",
+ "heat": "149406597a58",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "e31cc0c7"
+   "6881f5cb"
   ],
   "ranking": [
    "ランキング",
-   "353183a3"
+   "3e635f43"
   ]
  },
- "index": "902d20e449a6",
+ "index": "1bd72c0188a5",
  "index_marks": {
   "front": [
    "トップ",
-   "6dee68f2"
+   "b4aeab2a"
   ],
   "picks": [
    "気になるかも？",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "ec3e0a5d"
+   "f6dedf7b"
   ],
   "w-130724c0": [
    "猫用品",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "55be7c6b"
+   "2e62a78b"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -137,7 +137,7 @@
   ],
   "w-6676e624": [
    "三星手机",
-   "6eb1d619"
+   "78f13cb8"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -196,6 +196,6 @@
    "e0eaef54"
   ]
  },
- "updated": "12.19 07:18",
+ "updated": "12.19 07:33",
  "wishlist": "77d9216dd808"
 }
