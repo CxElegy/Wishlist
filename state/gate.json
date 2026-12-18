@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-18T19:44:00+00:00",
+ "checked": "2026-12-18T20:18:05+00:00",
  "fired": {
   "at": "2026-12-18T19:07:51+00:00",
   "results": {
@@ -151,11 +151,7 @@
     "sig": "e332f1f23e50"
    },
    "items": [
-    "A2O LITE",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
     "lib:King Gnu",
     "lib:ラーメン",
     "lib:京都",
@@ -168,21 +164,21 @@
     "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-18T19:38:57+00:00",
+   "last_batch": "2026-12-18T20:10:54+00:00",
    "last_error": {},
    "need": true,
-   "prog": 144,
+   "prog": 157,
    "prog_day": "2026-12-19",
    "ripe": [
-    "A2O LITE",
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2"
+    "The Mandalorian",
+    "あつ森",
+    "滑雪",
+    "猫用品"
    ],
-   "sig": "757ce2ce1934",
+   "sig": "c83e15078dab",
    "token_cap": 1000000,
-   "tokens_today": 88554,
-   "why": "整理待ちの記事 116 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 104216,
+   "why": "整理待ちの記事 103 件（12 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -562,11 +558,11 @@
    "runs": 17
   },
   "2026-12-19": {
-   "batches": 9,
-   "cr": 2189422,
-   "cw": 78469,
-   "in": 47,
-   "out": 10038,
+   "batches": 13,
+   "cr": 3651540,
+   "cw": 89436,
+   "in": 71,
+   "out": 14709,
    "runs": 1
   }
  }
