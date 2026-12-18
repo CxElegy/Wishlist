@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-18T01:01:28+00:00",
+ "changed": true,
+ "checked": "2026-12-18T01:18:12+00:00",
  "fired": {
   "at": "2026-12-18T01:01:28+00:00",
   "results": {
@@ -151,43 +151,39 @@
     "A2O LITE",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "ILLIT",
     "Vaundy",
     "gelato pique",
-    "lib:ONE PIECE",
-    "lib:ブラッククローバー 第2期",
-    "lib:世界最強の魔女、始めました",
-    "lib:台風・天気",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:大相撲",
     "あつ森",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "星巴克马克杯",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-17T23:48:52+00:00",
+   "last_batch": "2026-12-18T01:14:23+00:00",
    "last_error": {},
    "need": true,
-   "prog": 241,
+   "prog": 270,
    "prog_day": "2026-12-18",
    "ripe": [
-    "GTA 6",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
-    "漫威电影"
+    "周杰伦"
    ],
-   "sig": "aadf25a709ce",
+   "sig": "d57bcbd1180a",
    "token_cap": 1000000,
-   "tokens_today": 188801,
-   "why": "整理待ちの記事 142 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 293118,
+   "why": "整理待ちの記事 117 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -559,12 +555,12 @@
    "runs": 13
   },
   "2026-12-18": {
-   "batches": 8,
-   "cr": 2424959,
-   "cw": 173176,
-   "in": 64,
-   "out": 15561,
-   "runs": 3
+   "batches": 10,
+   "cr": 4004161,
+   "cw": 272885,
+   "in": 108,
+   "out": 20125,
+   "runs": 5
   }
  }
 }
