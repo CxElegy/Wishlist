@@ -69,7 +69,8 @@
   "GTA 6": 28,
   "三星手机": 20,
   "哈利波特剧集": 10,
-  "FROM": 7
+  "FROM": 7,
+  "周杰伦": 7
  },
  "GTA 6": [
   {
@@ -279,6 +280,40 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "Jay Chou’s Love of Bubble Tea Inspires PHANTACi x Converse Collab",
+   "highlight": "",
+   "blurb": "The PHANTACi x Converse collection drops globally on December 21st via Converse and select retailers.",
+   "weight": "lead",
+   "refs": [
+    6
+   ],
+   "event": {
+    "date": "2026-12-21",
+    "label": "発売日"
+   },
+   "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/phantaci-converse-bubble-tea-release-date.jpg"
+  },
+  {
+   "headline": "Haidilao x Jay Chou Lucky Draw: Spend $118 for a Chance at 2 Concert Tickets (17 Dec 2026 to 6 Jan 2027)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "巨星传奇5600万投资韩国Galaxy，“周杰伦”联手“权志龙”？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
