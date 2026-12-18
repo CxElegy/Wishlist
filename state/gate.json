@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-18T11:35:29+00:00",
+ "checked": "2026-12-18T12:33:16+00:00",
  "fired": {
   "at": "2026-12-18T11:35:29+00:00",
   "results": {
@@ -148,78 +148,57 @@
     "sig": "08d7a2448eff"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
-    "Vaundy",
-    "dota2",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
     "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "日本顶级网球赛事",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-18T08:59:00+00:00",
+   "last_batch": "2026-12-18T12:00:43+00:00",
    "last_error": {},
    "need": true,
-   "prog": 544,
+   "prog": 633,
    "prog_day": "2026-12-18",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "Vaundy",
-    "dota2",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影"
+    "Astrae Oratio",
+    "星巴克马克杯"
    ],
-   "sig": "08d7a2448eff",
+   "sig": "256de7315c9c",
    "token_cap": 1000000,
-   "tokens_today": 760535,
-   "why": "整理待ちの記事 187 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 828999,
+   "why": "整理待ちの記事 102 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "绝区零",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "1a486262de69",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -568,12 +547,12 @@
    "runs": 13
   },
   "2026-12-18": {
-   "batches": 28,
-   "cr": 13460005,
-   "cw": 703538,
-   "in": 361,
-   "out": 56636,
-   "runs": 13
+   "batches": 31,
+   "cr": 14396090,
+   "cw": 766729,
+   "in": 386,
+   "out": 61884,
+   "runs": 14
   }
  }
 }
