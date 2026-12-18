@@ -60,22 +60,25 @@
     27,
     20,
     28,
-    15
+    15,
+    53,
+    63,
+    47
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 44,
-  "GTA 6": 28,
-  "三星手机": 20,
+  "漫威电影": 70,
+  "GTA 6": 39,
+  "三星手机": 26,
   "哈利波特剧集": 10,
   "FROM": 7,
-  "周杰伦": 7,
-  "チェーンソーマン": 6,
+  "周杰伦": 10,
+  "チェーンソーマン": 14,
   "绝区零": 6,
   "A2O LITE": 4,
   "ILLIT": 3,
-  "MMORPG 新作": 3,
+  "MMORPG 新作": 6,
   "dota2": 3,
   "The Mandalorian": 2,
   "滑雪": 2,
@@ -135,6 +138,16 @@
    "refs": [
     22
    ]
+  },
+  {
+   "headline": "GTA 6 Sells 32.5M Units, $3.79B on Day One",
+   "highlight": "32.5M Units",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    29,
+    35
+   ]
   }
  ],
  "三星手机": [
@@ -153,7 +166,10 @@
     18,
     5,
     11,
-    17
+    17,
+    21,
+    22,
+    24
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-080816.jpg"
   },
@@ -202,7 +218,10 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    23,
+    25,
+    26
    ]
   }
  ],
@@ -325,6 +344,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "3晚周杰伦三亚连唱，140余位艺人星光大赏落地海口，海南年末演艺经济持续升温",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -339,9 +367,24 @@
     3,
     1,
     4,
-    5
+    5,
+    7,
+    8,
+    12
    ],
    "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
+  },
+  {
+   "headline": "ADATA Japan×劇場版『チェンソーマン レゼ篇』コラボSSD＆USBメモリ登場！ レゼ＆マキマをデザイン",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    10,
+    9,
+    13
+   ]
   }
  ],
  "绝区零": [
@@ -462,6 +505,15 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Gravity、「Ragnarok Online PLUS+」の事前登録受付を開始",
+   "highlight": "事前登録受付を開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
