@@ -1,14 +1,14 @@
 {
- "admin": "05eb3a5d2d4a",
- "admin-ai": "50d25381b2a3",
+ "admin": "e83cb23c267f",
+ "admin-ai": "1293faeb7d02",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "e414e8eb"
+   "756a6da2"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "0f82a1af"
+   "9d1fb3e3"
   ]
  },
  "admin-boards": "fd54871d5678",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "af133e94789f",
+ "admin-emblem": "94a002dae16f",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "e4b3247f"
+   "cd92871c"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "77bba6a13de2",
+ "admin-now": "148a11c84608",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "eac1b182"
+   "4dd821c1"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "76280650"
+   "f26ef4cb"
   ]
  },
- "admin-system": "6bb9ca54fa6d",
+ "admin-system": "9484481bc9f4",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0df133e7"
+   "11d71576"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "8a2eb6bc"
+   "7d2e9333"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "55e491fc"
   ]
  },
- "index": "71f26ba80d2b",
+ "index": "ae1daf6860d7",
  "index_marks": {
   "front": [
    "トップ",
-   "ec020345"
+   "5d7544e9"
   ],
   "picks": [
    "気になるかも？",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "ca8e264a"
+   "cb264b5f"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "d2343691"
+   "9978a02b"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "d652f9bf"
   ]
  },
- "updated": "12.18 23:19",
+ "updated": "12.18 23:31",
  "wishlist": "fa894f0e0fca"
 }
