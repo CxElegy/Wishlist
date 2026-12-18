@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "a99b5b9c477a",
+ "edit_sig": "20bfec13fbd3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -883,29 +883,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-18",
-     "n": 15,
-     "source": "Yahoo!ニュース",
-     "title": "星野リゾート新施設「BunkLodge NEKOMA by 星野リゾート」が2027年1月12日に誕生！滑り重視のグループ旅にぴったりのスノーリゾートホテル（ウォーカープラス）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ieW1VOVBfQTViSlJEcC0zcENDdTNOVEkwREczcWJVUk5EeUJNU180aW92cW9mSnRDOXFMbWZPUWxUbnZlZjJWQnN0TXNuZmRMdDl2OEJNaDJsLVlnRUpCQVIyZTVNRmdoakdOUnQ1SWJmSVhSNUF6MWFSSFhNblU?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 16,
-     "source": "ライブドアニュース",
-     "title": "初連携で湯沢の雪山を周遊！苗場スキー場 / GALA湯沢スキー場 ゴンドラ観光・滑走セット券",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fSTF6amxQbHk3UTB2XzRicmJwWk1PcnhtV1Fac0ZEd3FFNGNyRUdONzlUTEo0QzQ0Mm9YTmtfcnotdjYzaDltWW0zNHdjaEZkWG1mWTZBaFR3S2x5TFRZ?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 17,
-     "source": "TBS NEWS DIG",
-     "title": "雪不足で2年連続でスキー場オープン延期…「大山マウンテンリゾート」シーズン祈願祭 通年型リゾートで勝負",
-     "url": "https://newsdig.tbs.co.jp/articles/-/3167150?page=3"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -980,6 +957,20 @@
      "image": "https://image.news.livedoor.com/newsimage/stf/c/e/ce844_1604_f4cce708_f678f9b7.jpg",
      "image_via": "og:image",
      "url": "https://news.livedoor.com/topics/detail/33093568/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "event": {
+      "date": "2027-01-12",
+      "label": "開業"
+     },
+     "headline": "「BunkLodge NEKOMA by 星野リゾート」が2027年1月12日に誕生！滑り重視のグループ旅にぴったりのスノーリゾートホテル",
+     "highlight": "2027年1月12日に誕生",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-01441850-tkwalk-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/aa172aa94ca7c497995b14a9317d13ad1c73e213",
      "weight": "normal"
     }
    ],
@@ -1197,7 +1188,7 @@
      "date": "2026-12-18",
      "headline": "텅 빈 전시장에 피어난 도쿄의 봄… 엔씨 '아스오라' AGF 2026 애프터 무비 공개",
      "highlight": "",
-     "image": "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57b7ebcec0fe51c38d501f02c54a477211118b0d85574b58f6ce3fa52a2fae3da89482c2abdeb42861ef8fb67908b0e649ad01b99ec376b3e7b66e06a35dfc6",
+     "image": "https://dccdn11.dcinside.co.kr/viewimage.php?id=29bed223f6c6&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cf70e2251e5c2ce7d5870e7729b94022c5c683a72e9fca8604aa636488694affa2e18722f962b40e1f794f2ae6aee42008fc95d3f724",
      "image_via": "正文图（本站保存）",
      "url": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3682&page=1",
      "weight": "normal"

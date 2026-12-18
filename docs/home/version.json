@@ -1,14 +1,14 @@
 {
- "admin": "62257de28401",
- "admin-ai": "24ecd11cf885",
+ "admin": "5029a7b7268d",
+ "admin-ai": "5c9a259a62a5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "85e0e998"
+   "f2f42874"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "bdae1e3b"
+   "a8a9cbcf"
   ]
  },
  "admin-boards": "836fdef2b052",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "7668a47f1574",
+ "admin-emblem": "529ed8983f63",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "dee79b19"
+   "8a475a3b"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "d694b441b026",
+ "admin-now": "ed244f5105f5",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "55f41e72"
+   "ede4399b"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "0c5f763b"
+   "dda2563b"
   ]
  },
- "admin-system": "e939b01580fa",
+ "admin-system": "3ac8a9953ce2",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "771d28ef"
+   "1ab24742"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "6481880b"
+   "03e4b504"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "b49754bd"
   ]
  },
- "index": "f1cf3a864233",
+ "index": "a54c90925c45",
  "index_marks": {
   "front": [
    "トップ",
@@ -141,7 +141,7 @@
   ],
   "w-79b3c280": [
    "滑雪",
-   "65e9fc2f"
+   "29adf198"
   ],
   "w-7a894105": [
    "周杰伦",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "796753cd"
+   "db687674"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "d652f9bf"
   ]
  },
- "updated": "12.18 20:53",
+ "updated": "12.18 20:59",
  "wishlist": "fa894f0e0fca"
 }
