@@ -66,7 +66,8 @@
  ],
  "_covered": {
   "漫威电影": 44,
-  "GTA 6": 28
+  "GTA 6": 28,
+  "三星手机": 20
  },
  "GTA 6": [
   {
@@ -120,6 +121,75 @@
    "weight": "normal",
    "refs": [
     22
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27、まさかのLPDDR6とUFS 5.0非対応か",
+   "highlight": "",
+   "blurb": "Galaxy S27 Ultra を含む全機種で LPDDR6 と UFS 5.0 は見送られ、LPDDR5X と UFS 4.0 のままとのリーク。",
+   "weight": "lead",
+   "refs": [
+    7,
+    10,
+    1,
+    2,
+    12,
+    15,
+    18,
+    5,
+    11,
+    17
+   ],
+   "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-080816.jpg"
+  },
+  {
+   "headline": "Galaxy S27 ProはUltraと同じディスプレイを搭載か、両フラッグシップの差は意外なほど小さく",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    4,
+    9,
+    19
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro leak: compact Ultra-style phone, no S Pen, about $1,299",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro’s Pink Color Surfaces in Trade Records",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra Camera Bump Could Be Thicker Than S27 Pro, Leaked Renders Suggest",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Exclusive: Galaxy S27 FE Development Appears to Have Started",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
