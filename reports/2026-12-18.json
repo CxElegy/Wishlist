@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "edit_sig": "8faaa0498091",
+ "edit_sig": "e9ce4dcd1e08",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -313,36 +313,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 20,
-     "source": "SamMobile",
-     "title": "SamMobile Daily Recap, December 17, 2026: Galaxy S27 Ultra’s faster chip, bigger screen for TriFold 2, and more",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XOGJQRjBzMzRyRlRMUVpLc2Q3UnNWRzJMOVgyMEVjUkU3TW11YUg5aVBuTzJGTU9UdTJjbkVIbDluYk5SUENQR0dXdkNCcnhMcWRFMEdoYkw4VDZCSXlRWEtoUERidE9fbW9LSkJkelp5ZVM1MzJzLTdn?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 21,
-     "source": "GSMArena.com",
-     "title": "Compare Huawei P30 vs. Samsung Galaxy S27 Ultra vs. Huawei Mate 20 Pro",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcW8xYVFCaENfaHNqS0N6c1FPYU1pTGtWY0l4a2lNZVRLal9JNll3T0pBOU41ZU5DUTNkbGc3ajBHMFJmaTRreUQ5TTEtT0NsUGplMjNpeEc5SDNoN0hNbzNxeDhrQU40X3J2M0VBQ1IxRzdielRuLTZxTS01dlRnNHBmcy1kNnc?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 22,
-     "source": "SammyGuru",
-     "title": "Galaxy S27 Could Be Central to Samsung’s Plan to Make More Money",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWxkYVZkYXVib1ZBTHJETkFibnJoYVBUa2dJdV9lR3dCTkpyZmVyMDktTWhpRFI1dmJOMW91TEJObGRRMnYwTG5USzVpLXloN2ZGTXZZQXMxTUl5b3hEMU5TbnJTTG1VWWlLVkF6cW83NFhQRzhtTXh5TTRnRjJ6cHVZeUpsRXZEUTg2X21faw?oc=5"
-    },
-    {
-     "date": "2026-12-13",
-     "n": 23,
-     "source": "GSMArena.com",
-     "title": "Compare Samsung Galaxy S27 Ultra vs. Xiaomi Poco F2 Pro",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rSFZkLWRLNFBEcExYTVZ3V3o3UXlYS2xGVWxJQllDMWNLUGNpQ2pMUnY1OTZmV3Z6RWNEN1JPMURaUW92LTBmYXFxWXBtWGx4UVBCOWdSekRjeHFESnBBUmpWOXA5WTl6U1JubEdwQXBIby1qZVE?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -403,6 +373,17 @@
      "image": "https://sammyguru.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-SammyGuru-57.jpg",
      "image_via": "og:image",
      "url": "https://sammyguru.com/galaxy-s27-ultra-22mp-3x-shots-without-dedicated-telephoto-camera/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-17",
+     "headline": "Galaxy S27 Could Be Central to Samsung’s Plan to Make More Money",
+     "highlight": "",
+     "image": null,
+     "source": "SammyGuru",
+     "source_icon": "https://sammyguru.com/wp-content/uploads/2026/10/sammyguru-icon-square-512-192x192.png",
+     "url": "https://sammyguru.com/galaxy-s27-could-be-central-to-samsungs-plan-to-make-more-money/",
      "weight": "normal"
     }
    ],
