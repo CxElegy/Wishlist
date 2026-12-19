@@ -867,6 +867,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -1188,62 +1194,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.359
- },
- "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg": {
-  "w": 600,
-  "h": 399,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.507,
-  "local": "pics/992718602d6a855a.webp",
-  "out": [
-   1280,
-   851
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    1,
-    3,
-    6,
-    4,
-    20,
-    40,
-    6,
-    7,
-    6,
-    3,
-    3
-   ],
-   [
-    1,
-    2,
-    13,
-    27,
-    21,
-    7,
-    6,
-    5,
-    4,
-    4,
-    5,
-    4
-   ]
-  ],
-  "c": "#4b3b4e",
-  "k": [
-   0.234,
-   0.077,
-   0.315,
-   0.435
-  ],
-  "p": [
-   0.231,
-   0.038,
-   0.768,
-   0.69
-  ]
  },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
   "w": 1280,
@@ -1676,6 +1626,12 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
+  "v": 3
+ },
+ "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
+  "w": 1600,
+  "h": 895,
+  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg": {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "a31da2fb7f9e",
+ "edit_sig": "682493e035e7",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -265,57 +265,6 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 130,
-     "source": "Koimoi",
-     "title": "Avengers: Doomsday's box office journey in China looks bleak as audience scores decline, impacting its overall success.",
-     "url": "https://www.koimoi.com/box-office/avengers-doomsday-china-box-office-70m-in-3-days-but-mixed-wom-threatens-to-deliver-one-of-the-franchises-lowest-openings/"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 131,
-     "source": "The Week",
-     "title": "'Avengers: Doomsday' Box Office Collection: Marvel epic crosses $300 million worldwide, breaks India opening records",
-     "url": "https://www.theweek.in/news/entertainment/2026/12/19/avengers-doomsday-box-office-collection-day-2.html"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 132,
-     "source": "Koimoi",
-     "title": "Avengers: Doomsday Could Be Hiding A Secret In Ant-Man’s Recipe to Cassie – Did Scott Lang Give Away A Major Secret Wars Clue?",
-     "url": "https://www.koimoi.com/hollywood-news/avengers-doomsday-could-be-hiding-a-secret-in-ant-mans-recipe-to-cassie-did-scott-lang-give-away-a-major-secret-wars-clue/"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 133,
-     "source": "ComicBookMovie.com",
-     "title": "Avengers: Doomsday's CinemaScore Revealed — And It Could Spell Trouble For Latest MCU Movie",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-cinemascore-revealed-and-it-could-spell-trouble-for-latest-mcu-movie-a231590"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 134,
-     "source": "The Dispatch",
-     "title": "Does Marvel Not See That Its New Stuff Sucks?",
-     "url": "https://thedispatch.com/article/avengers-doomsday-marvel-movie/"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 135,
-     "source": "SuperHeroHype",
-     "title": "Avengers: Doomsday Fans Are Questioning if We’re Still Getting the Thor Corps in Secret Wars",
-     "url": "https://www.superherohype.com/movies/718581-avengers-secret-wars-thor-corps-mcu-debut"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 136,
-     "source": "Forbes",
-     "title": "8 Key MCU Details To Remember Before Watching ‘Avengers: Doomsday’",
-     "url": "https://www.forbes.com/sites/oliviasingh/2026/12/18/8-key-mcu-details-to-remember-before-watching-avengers-doomsday/"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -646,9 +595,8 @@
      "date": "2026-12-17",
      "headline": "Galaxy S27 Pro leak: compact Ultra-style phone, no S Pen, about $1,299",
      "highlight": "",
-     "image": null,
-     "source": "Gagadget.com",
-     "source_icon": "https://www.google.com/s2/favicons?domain=gagadget.com&sz=128",
+     "image": "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp",
+     "image_via": "og:image",
      "url": "https://gagadget.com/en/738820-galaxy-s27-pro-leak-compact-ultra-style-phone-no-s-pen-about-1299/",
      "weight": "normal"
     },
@@ -907,22 +855,22 @@
    "stories": [
     {
      "blurb": "",
-     "date": "2026-12-18",
-     "headline": "周杰伦年度单曲播放量偏低 老歌霸榜挤压新歌空间",
-     "highlight": "",
-     "image": "https://img1.utuku.imgcdc.com/650x0/news/20261219/676921db-76f4-47b3-acc7-01b706ef6411.jpg",
-     "image_via": "正文图（4 枚から）",
-     "url": "https://news.china.com/socialgd/10000169/20261219/50062838.html",
-     "weight": "hero"
-    },
-    {
-     "blurb": "",
      "date": "2026-12-19",
      "headline": "周杰伦演唱会审美还是一言难尽",
      "highlight": "",
      "image": "https://i5.hoopchina.com.cn/bbs-editor-web/1797644485421.jpg",
      "image_via": "视频封面",
      "url": "https://m.hupu.com/bbs/644757609.html",
+     "weight": "hero"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "周杰伦年度单曲播放量偏低 老歌霸榜挤压新歌空间",
+     "highlight": "",
+     "image": "https://img1.utuku.imgcdc.com/650x0/news/20261219/676921db-76f4-47b3-acc7-01b706ef6411.jpg",
+     "image_via": "正文图（4 枚から）",
+     "url": "https://news.china.com/socialgd/10000169/20261219/50062838.html",
      "weight": "hero"
     },
     {
@@ -993,8 +941,8 @@
      "date": "2026-12-18",
      "headline": "《絕區零》台北西門地下市快閃3天落幕！羅斯凱利法場景、噴泉許願一次看！",
      "highlight": "",
-     "image": "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg",
-     "image_via": "og:image（其它来源）",
+     "image": "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png",
+     "image_via": "og:image",
      "url": "https://www.juksy.com/article/158981",
      "weight": "normal"
     },
