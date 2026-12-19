@@ -1593,12 +1593,6 @@
   "target": 720,
   "v": 3
  },
- "https://escharts.com/metaImage/tournaments/esports-world-cup-2026-dota2?v=1797632859": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -1621,6 +1615,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
+  "w": 1600,
+  "h": 895,
+  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg": {
@@ -2913,12 +2913,6 @@
   "w": 640,
   "h": 360,
   "target": 720,
-  "v": 3
- },
- "https://inews.gtimg.com/om_ls/ODEiVKIp9u8zKdOdmVgELAmzyqx_XBcKtu2vESdGmE5YEAA/0": {
-  "w": 732,
-  "h": 976,
-  "target": 1280,
   "v": 3
  },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
@@ -5033,6 +5027,62 @@
   "k": null,
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-eiga-000-1-view.jpg?exp=10800": {
+  "w": 640,
+  "h": 426,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.387,
+  "local": "pics/01eb5474b14add0b.webp",
+  "out": [
+   640,
+   426
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    4,
+    31,
+    25,
+    6,
+    7,
+    6,
+    6,
+    4,
+    4,
+    6,
+    1
+   ],
+   [
+    2,
+    3,
+    4,
+    2,
+    5,
+    5,
+    13,
+    25,
+    26,
+    9,
+    6,
+    0
+   ]
+  ],
+  "c": "#ab9da6",
+  "k": [
+   0.272,
+   0.099,
+   0.737,
+   0.713
+  ],
+  "p": [
+   0.123,
+   0.074,
+   0.898,
+   0.492
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90031746-kantelev-000-1-view.jpg?exp=10800": {
   "w": 1920,
   "h": 1080,
@@ -5781,6 +5831,57 @@
   "v": 3,
   "blur": 0.364
  },
+ "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.54,
+  "local": "pics/a23e7eaf86bebd44.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    2,
+    4,
+    4,
+    27,
+    15,
+    10,
+    10,
+    13,
+    7,
+    5,
+    3
+   ],
+   [
+    3,
+    12,
+    8,
+    12,
+    10,
+    15,
+    13,
+    6,
+    5,
+    3,
+    6,
+    5
+   ]
+  ],
+  "c": "#865c3a",
+  "k": null,
+  "p": [
+   0.359,
+   0.114,
+   0.51,
+   0.439
+  ]
+ },
  "https://static.sanyonews.jp/image/article/size1/9/1/7/9/9179248e10de5d450d706548e5be2a76_1.jpg": {
   "w": 640,
   "h": 426,
@@ -6484,6 +6585,12 @@
  "https://www.bing.com/th?id=ONUT.9s4_weKJmtokLFR9StrH2w&pid=News&w=950": {
   "w": 700,
   "h": 537,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600": {
+  "w": 600,
+  "h": 399,
   "target": 720,
   "v": 3
  },
@@ -7701,6 +7808,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.misslobang.com/images/covers/haidilao-jay-chou-concert-ticket-lucky-draw-dec-2026.jpg": {
+  "w": 1200,
+  "h": 640,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.miyazakihonto.com/wp-content/uploads/2026/12/gelato-pique-peanuts-blanket-20261218.jpg": {
+  "w": 1280,
+  "h": 706,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.mytvsuper.com/tc/scoopplus/thumbor/aQgxcDQEHysdw-PNPc5Rfqrhikw=/0x0/filters:quality(80):water(10)/public/video/first_frame/202506/515bbab4-eafd-42b1-876b-768029763a8e.jpg": {
   "w": 1920,
   "h": 1080,
@@ -8142,62 +8261,6 @@
   "h": 1360,
   "target": 1280,
   "v": 3
- },
- "https://x0.ifengimg.com/res/2026/DB9D964D56B3668988611F9D3DF349101577EE97_size175_w395_h394.png": {
-  "w": 395,
-  "h": 394,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.683,
-  "local": "pics/4510d59ba6d380c5.webp",
-  "out": [
-   1185,
-   1182
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    6,
-    9,
-    5,
-    6,
-    6,
-    10,
-    13,
-    17,
-    12,
-    7,
-    2
-   ],
-   [
-    12,
-    8,
-    10,
-    5,
-    3,
-    4,
-    6,
-    6,
-    7,
-    10,
-    13,
-    17
-   ]
-  ],
-  "c": "#a88b82",
-  "k": [
-   0.478,
-   0.232,
-   0.838,
-   0.902
-  ],
-  "p": [
-   0.254,
-   0.048,
-   0.691,
-   0.778
-  ]
  },
  "https://xn--u9jugla0b3c4ai9yif2582a27xa.jp/wp/wp-content/uploads/2026/12/luxury-card-winter-popup-lounge-ski-2026.jpg": {
   "w": 1200,
