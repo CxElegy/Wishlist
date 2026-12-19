@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-19T17:18:01+00:00",
+ "checked": "2026-12-19T17:45:38+00:00",
  "fired": {
   "at": "2026-12-19T17:19:59+00:00",
   "results": {
@@ -154,34 +154,15 @@
     "sig": "eeea24e6b70d"
    },
    "items": [
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:台風・天気",
-    "lib:牧野植物園",
-    "lib:美術館の企画展"
-   ],
-   "last_batch": "2026-12-19T16:41:36+00:00",
-   "last_error": {},
-   "need": true,
-   "prog": 7,
-   "prog_day": "2026-12-20",
-   "ripe": [],
-   "sig": "aa3f9f31eed1",
-   "token_cap": 1000000,
-   "tokens_today": 19933,
-   "why": "整理待ちの記事 30 件（5 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
     "A2O LITE",
     "FROM",
     "GTA 6",
     "The Mandalorian",
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
     "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:台風・天気",
+    "lib:牧野植物園",
+    "lib:美術館の企画展",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
@@ -202,33 +183,33 @@
     "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "eeea24e6b70d",
+   "sig": "17f8889e9c64",
    "token_cap": 1000000,
    "tokens_today": 19933,
-   "why": "整理待ちの記事 54 件（12 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 74 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零",
     "The Mandalorian",
-    "ぐでたま",
     "Vaundy",
-    "A2O LITE"
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "ac81a5d3f128",
-   "waiting": [],
-   "why": "足りない 14 版面（Actions で Python が埋める）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
