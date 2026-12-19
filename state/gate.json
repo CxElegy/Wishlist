@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-19T10:18:42+00:00",
+ "changed": true,
+ "checked": "2026-12-19T11:18:12+00:00",
  "fired": {
   "at": "2026-12-19T10:18:42+00:00",
   "results": {
@@ -151,37 +151,30 @@
     "sig": "8c8aeb7b44f4"
    },
    "items": [
-    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
     "MMORPG 新作",
-    "lib:King Gnu",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:スプラトゥーン3",
-    "lib:モンスターハンターワイルズ",
-    "lib:ユニクロ",
-    "チェーンソーマン",
-    "星巴克马克杯",
+    "lib:ブラッククローバー 第2期",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:生徒会にも穴はある！",
+    "lib:生成AI",
+    "lib:藤井風",
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-19T09:07:32+00:00",
+   "last_batch": "2026-12-19T10:24:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 442,
+   "prog": 454,
    "prog_day": "2026-12-19",
-   "ripe": [
-    "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "星巴克马克杯"
-   ],
-   "sig": "8c8aeb7b44f4",
+   "ripe": [],
+   "sig": "e488ab6a44db",
    "token_cap": 1000000,
-   "tokens_today": 536639,
-   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 583657,
+   "why": "整理待ちの記事 103 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -561,12 +554,12 @@
    "runs": 17
   },
   "2026-12-19": {
-   "batches": 34,
-   "cr": 10910805,
-   "cw": 489540,
-   "in": 271,
-   "out": 46828,
-   "runs": 9
+   "batches": 35,
+   "cr": 11473599,
+   "cw": 533793,
+   "in": 288,
+   "out": 49576,
+   "runs": 10
   }
  }
 }
