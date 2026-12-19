@@ -130,57 +130,6 @@
   "target": 720,
   "v": 3
  },
- "http://wx1.sinaimg.cn/middle/006ZneWLly1ik65zuo8k9j325o18xnpe.jpg": {
-  "w": 2000,
-  "h": 1157,
-  "target": 720,
-  "v": 3,
-  "local": "pics/8aea048a3d1e82bc.webp",
-  "out": [
-   1280,
-   740
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    9,
-    11,
-    6,
-    13,
-    14,
-    9,
-    8,
-    8,
-    6,
-    5,
-    5
-   ],
-   [
-    18,
-    8,
-    10,
-    7,
-    6,
-    8,
-    7,
-    6,
-    2,
-    11,
-    7,
-    10
-   ]
-  ],
-  "c": "#272426",
-  "k": [
-   0.5,
-   0.02,
-   0.573,
-   0.073
-  ],
-  "p": null
- },
  "http://wx1.sinaimg.cn/middle/007aRPx1ly1ijs69zo45mj30r90oggts.jpg": {
   "w": 981,
   "h": 880,
@@ -907,12 +856,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -1240,6 +1183,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.359
+ },
+ "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg": {
+  "w": 600,
+  "h": 399,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.507,
+  "local": "pics/992718602d6a855a.webp",
+  "out": [
+   1280,
+   851
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    3,
+    6,
+    4,
+    20,
+    40,
+    6,
+    7,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    2,
+    13,
+    27,
+    21,
+    7,
+    6,
+    5,
+    4,
+    4,
+    5,
+    4
+   ]
+  ],
+  "c": "#4b3b4e",
+  "k": [
+   0.234,
+   0.077,
+   0.315,
+   0.435
+  ],
+  "p": [
+   0.231,
+   0.038,
+   0.768,
+   0.69
+  ]
  },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
   "w": 1280,
@@ -1656,6 +1655,18 @@
   "target": 720,
   "v": 3
  },
+ "https://escharts.com/metaImage/tournaments/esports-world-cup-2026-dota2?v=1797632859": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://escharts.com/metaImage/tournaments/saint-petersburg-cup-2026?v=1797679644": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -1684,12 +1695,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
-  "w": 1600,
-  "h": 895,
-  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg": {
@@ -2339,12 +2344,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTD1d.img": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jTJX5.img": {
-  "w": 1024,
-  "h": 576,
   "target": 720,
   "v": 3
  },
@@ -6022,6 +6021,12 @@
   "v": 3,
   "blur": 0.375
  },
+ "https://static.leiphone.com/uploads/new/homepagerecommend/pic/202310/652208d4c94eb.jpg?imageMogr2/thumbnail/!550x393r/gravity/Center/crop/550x393/quality/90": {
+  "w": 550,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://static.sanyonews.jp/image/article/size1/1/0/1/6/10163e8bc4b56c33bcc85493c8e2556d_1.jpg": {
   "w": 640,
   "h": 431,
@@ -6810,67 +6815,29 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.AlfBVQou792uKLOSUbzfcQ&pid=News&w=1024": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600": {
   "w": 600,
   "h": 399,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.IVzR0i5F7QXaE0mCkEuENw&pid=News&w=330": {
-  "w": 330,
-  "h": 330,
+ "https://www.bing.com/th?id=ONUT.HQk5qUBhPTdnLI2ONaUnrw&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
-  "v": 3,
-  "blur": 0.55,
-  "local": "pics/88a56ee369a8a720.webp",
-  "out": [
-   720,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    3,
-    11,
-    10,
-    9,
-    10,
-    12,
-    13,
-    12,
-    11,
-    6,
-    0
-   ],
-   [
-    5,
-    6,
-    4,
-    10,
-    11,
-    12,
-    9,
-    9,
-    10,
-    9,
-    7,
-    7
-   ]
-  ],
-  "c": "#473731",
-  "k": [
-   0.381,
-   0.453,
-   0.66,
-   0.817
-  ],
-  "p": [
-   0.0,
-   0.044,
-   0.995,
-   1.0
-  ]
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.IUi3CsYCGR4-4C393i3I8Q&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
   "w": 600,
@@ -6973,12 +6940,6 @@
    0.544
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.O53YpWT-m8oAG9n_SkJ6ug&pid=News&w=768": {
-  "w": 700,
-  "h": 366,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
   "w": 700,
@@ -7133,11 +7094,51 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 474,
+ "https://www.bing.com/th?id=ONUT.S9KqBamTHm0jJ6MYn8nq9g&pid=News&w=400": {
+  "w": 400,
+  "h": 225,
   "target": 720,
-  "v": 3
+  "v": 3,
+  "blur": 0.552,
+  "local": "pics/d20aad61a6ae9e05.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    8,
+    10,
+    7,
+    10,
+    8,
+    10,
+    11,
+    12,
+    11,
+    4
+   ],
+   [
+    0,
+    15,
+    2,
+    4,
+    6,
+    13,
+    14,
+    17,
+    12,
+    7,
+    10,
+    0
+   ]
+  ],
+  "c": "#625561",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
   "w": 700,
@@ -7430,12 +7431,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.nBixM-TFvxPbBzNLUIr98g&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.nboxSg9WfVQr6gUs-A088g&pid=News&w=1200": {
   "w": 700,
   "h": 466,
@@ -7727,6 +7722,12 @@
    0.578,
    0.648
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.zS4doEDsGLt1Ribbx1dzZQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg": {
   "w": 1280,
@@ -8088,6 +8089,12 @@
   "w": 1300,
   "h": 683,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_night_sports.png": {
+  "w": 1300,
+  "h": 683,
+  "target": 720,
   "v": 3
  },
  "https://www.nikkansports.com/mono/news/img/202612030000044-w500_0.jpg": {
