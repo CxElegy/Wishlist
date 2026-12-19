@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-19T06:17:51+00:00",
+ "checked": "2026-12-19T07:18:24+00:00",
  "fired": {
   "at": "2026-12-19T05:26:36+00:00",
   "results": {
@@ -156,6 +156,14 @@
     "BLEACH Mirrors High",
     "FROM",
     "dota2",
+    "lib:SPY×FAMILY",
+    "lib:YOASOBI",
+    "lib:【推しの子】",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:鬼滅の刃",
     "チェーンソーマン",
     "星巴克马克杯",
     "滑雪",
@@ -166,11 +174,16 @@
    "need": true,
    "prog": 394,
    "prog_day": "2026-12-19",
-   "ripe": [],
-   "sig": "397675f39d08",
+   "ripe": [
+    "Astrae Oratio",
+    "FROM",
+    "滑雪",
+    "绝区零"
+   ],
+   "sig": "fcf2121b99d6",
    "token_cap": 1000000,
    "tokens_today": 440443,
-   "why": "整理待ちの記事 13 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
