@@ -55,7 +55,12 @@
   "FROM": 7,
   "GTA 6": 6,
   "周杰伦": 5,
-  "哈利波特剧集": 3
+  "哈利波特剧集": 3,
+  "猫用品": 2,
+  "A2O LITE": 1,
+  "The Mandalorian": 1,
+  "チェーンソーマン": 1,
+  "滑雪": 1
  },
  "FROM": [
   {
@@ -191,6 +196,60 @@
    "highlight": "",
    "blurb": "",
    "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "Target’s 2-in-1 Cat Rocking Chair Looks Like a Fairy Tale Throne for Your Feline",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "愛猫のごはんに苦手なドライフードを4粒混ぜた結果… 食後のお皿に驚き",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "2026 KBS歌谣大祝祭舞台YouTube播放量 A2O LITE \"NEON\"",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian & Grogu Exposed A Fundamental Problem With Star Wars In 2026",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "チェーンソーマン": [],
+ "滑雪": [
+  {
+   "headline": "アルペンスキーＷ杯男子滑降中止、伊バルガルデナで19日予定も濃霧のため",
+   "highlight": "濃霧のため",
+   "blurb": "FISは19日、イタリアのバルガルデナで予定されていたアルペンスキーW杯男子滑降が濃霧のため中止となったと発表した。",
+   "weight": "lead",
    "refs": [
     1
    ]

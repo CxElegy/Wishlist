@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "55666ef4f1f5",
+ "edit_sig": "670c21a91e78",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -232,24 +232,29 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "ParadePets",
-     "title": "Target’s 2-in-1 Cat Rocking Chair Looks Like a Fairy Tale Throne for Your Feline",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14Rk9Sd09KcTdJVVJaRkVYZDQ0aWdVWnNfZkhqbE9TdlJEX21vMk9JWUM3NHZOYy0xbm1tYWtzcTlvYVIwWmNtQUlTVWF4WTVTY252c290di1IN1M2bkYyZXNzS05SUmVqU05BOXB3WHZOSlZqVVBYOTQxbUtVSDQ?oc=5"
+     "headline": "Target’s 2-in-1 Cat Rocking Chair Looks Like a Fairy Tale Throne for Your Feline",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.R6ivP3p0nutwu-BR5g6YZw&pid=News&w=768",
+     "image_via": "转载 www.msn.com（Bing 缩略图）",
+     "url": "https://paradepets.com/shopping/target-acoinel-cat-rocking-scratcher-chair",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-16",
-     "n": 2,
-     "source": "ライブドアニュース",
-     "title": "【画像】愛猫のごはんに苦手なドライフードを4粒混ぜた結果… 食後のお皿に驚き「めっちゃバレましたね！」「利きキャットフード選手権」 - ライブドアニュース",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVY3UxdFdraktvSENCMEJSZThnVTEwd3RkUmpfTE9PM181UmxWUEt2dmxldm9lUXVYdW8xLVNOdWtlbU5vdTVHeXpGZm9kLWdoSWxhY2pWQ2MzVlJQUV81REd3TGZGNnBWZkhJbm00VUJncjc0aWhOeFFkME4?oc=5"
+     "headline": "愛猫のごはんに苦手なドライフードを4粒混ぜた結果… 食後のお皿に驚き",
+     "highlight": "",
+     "image": "https://image.news.livedoor.com/newsimage/stf/b/4/b425c_1717_d0f880da_9fa7e748.jpg",
+     "image_via": "og:image",
+     "url": "https://news.livedoor.com/article/image_detail/33072586/?img_id=58280606",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -297,53 +302,22 @@
    }
   },
   {
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
-   "facts": [
-    {
-     "changed": false,
-     "label": "播出状态",
-     "text": "[《チェンソーマン 刺客篇》](https://anilist.co/anime/204429) · 未开播 · 开播日期未定"
-    }
-   ],
-   "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 1,
-     "source": "株式会社ピクセラ",
-     "title": "劇場版『チェンソーマン レゼ篇』の配信はAmazonプライムビデオ独占｜9月19日開始",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KOVlLV1NhQ2hULWRRbzJ2TzRBWmNjNV82RU9iYVdpT1dMODJlYmdtZGRtamdOY3NxYTFBWXlaU05kNWU3UEpyV2tPU3d4NVd0aUFZY3F6QXZYMGJRMTJzZmMxdllOVzMw?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "チェンソーマン",
-   "theme": {
-    "accent": "#DD8355",
-    "alt_accent": "#AE5223",
-    "alt_bg": "#F7EDE9",
-    "alt_fg": "#1E1A18",
-    "bg": "#211712",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "SlashFilm",
-     "title": "The Mandalorian & Grogu Exposed A Fundamental Problem With Star Wars In 2026",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeDlUODRzbDN0bDh6eWlFYjBHYmlTY0xHbUVjdEVTZUJjcXFsbVpJTUtCZDdyb0NHN2dETHNvXzRYc1o3UUR3emFCWDhJRkUxQVZnSHE3Ni1MOG9DY0czc3gzLXJvcVFpZm1QOUlReUFkeURmWVhvZG1TYl9DVHI5anBhVmw5cmUtaHNr?oc=5"
+     "headline": "The Mandalorian & Grogu Exposed A Fundamental Problem With Star Wars In 2026",
+     "highlight": "",
+     "image": "https://www.slashfilm.com/img/gallery/the-mandalorian-grogu-exposed-a-fundamental-problem-with-star-wars-in-2026/l-intro-1797621949.jpg",
+     "image_via": "og:image",
+     "url": "https://www.slashfilm.com/2350913/the-mandalorian-and-grogu-star-wars-2026-problem/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -412,17 +386,19 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "2026 KBS歌谣大祝祭舞台YouTube播放量12.191️⃣ BESTie \"恋爱的条件\" — 225万 / 5.9万2️⃣ A2O LITE \"NEON\"",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pR01WVWdWM29LY3M4cFYyN21OMG9xWEFDRjJ2LTZMSktRTlk3X3FSOW5SbTVpLW9zQ0V1U2ZOQVpFdmx6TkxkaDRVT2FGWVR4bnBtVEFCQXhXM2ZlM2F1UTFidw?oc=5"
+     "headline": "2026 KBS歌谣大祝祭舞台YouTube播放量 A2O LITE \"NEON\"",
+     "highlight": "",
+     "image": "http://wx4.sinaimg.cn/middle/008eZAxIly1ik6huikxmvj30yb298x5q.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5377947599114703.html",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
@@ -439,17 +415,19 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "FISは19日、イタリアのバルガルデナで予定されていたアルペンスキーW杯男子滑降が濃霧のため中止となったと発表した。",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "日刊スポーツ",
-     "title": "アルペンスキーＷ杯男子滑降中止、伊バルガルデナで19日予定も濃霧のため",
-     "url": "https://www.nikkansports.com/sports/news/202612190001937.html"
+     "headline": "アルペンスキーＷ杯男子滑降中止、伊バルガルデナで19日予定も濃霧のため",
+     "highlight": "濃霧のため",
+     "image": "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_night_sports.png",
+     "image_via": "og:image",
+     "url": "https://www.nikkansports.com/sports/news/202612190001937.html",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -659,6 +637,31 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://chainsawman.dog/assets/portal/og/ogp.jpg?251221",
+   "facts": [],
+   "last": {
+    "date": "2026-12-19",
+    "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+    "url": "https://www.4gamer.net/games/018/G101880/20261218061/"
+   },
+   "name": "チェーンソーマン",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "チェンソーマン",
+   "theme": {
+    "accent": "#DD8355",
+    "alt_accent": "#AE5223",
+    "alt_bg": "#F7EDE9",
+    "alt_fg": "#1E1A18",
+    "bg": "#211712",
+    "fg": "#F4EEE4",
+    "font": "serif",
     "split": true
    }
   },

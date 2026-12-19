@@ -20,6 +20,7 @@
   "https://kosodate.mynavi.jp/articles/47142": "https://kosodate.mynavi.jp/uploads/article/image/47142/index7.jpg",
   "https://kotaku.com/games/bleach-mirrors-high": null,
   "https://m.hupu.com/bbs/644757609.html": "https://i5.hoopchina.com.cn/bbs-editor-web/1797644485421.jpg",
+  "https://mtnweekly.com/reviews/snowboards/never-summer-proto-type-3-teton-tested/": "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200",
   "https://news.infoseek.co.jp/article/inside_192679/": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192679_0-enlarge.jpg",
   "https://news.ltn.com.tw/news/life/breakingnews/5671753": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/5671753_2_1.jpg",
   "https://news.nicovideo.jp/watch/nw20121875?news_ref=search_search": "https://www.bing.com/th?id=ONUT.5Ob7F_t087kLOLYkvd88vQ&pid=News&w=1200",
@@ -59,7 +60,6 @@
   "https://www.msn.com/en-us/entertainment/movies/doctor-doom-stars-in-five-of-the-worst-reviewed-marvel-movies-ever/ar-AA2jWjcS": "https://www.bing.com/th?id=ONUT.fHmx0X_g9JSsefezqrjq7A&pid=News&w=768",
   "https://www.msn.com/en-us/news/other/from-is-the-latest-licensed-title-to-get-netflix-bump/ar-AA2jStS4": "https://www.bing.com/th?id=ONUT.7FCy9eDk3I7fgVzxPrsmqw&pid=News&w=768",
   "https://www.msn.com/en-us/news/other/the-walking-dead-news-avengers-doomsday-review-oscar-updates/ar-AA2jWgJ2": "https://www.bing.com/th?id=ONUT.y3if0yAYbzFsjid97rjBoQ&pid=News&w=681",
-  "https://www.nikkansports.com/sports/news/202612190001937.html": "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_night_sports.png",
   "https://www.nownews.com/amp/news/6900480": "https://media.nownews.com/nn_media/thumbnail/2026/09/1788993095038-2301026bad174f6db863f09391ca2abe-1024x682.webp?unShow=false",
   "https://www.pcmag.com/explainers/street-photography-in-gta-6-is-a-contact-sport-heres-how-to-survive-it": "https://www.bing.com/th?id=ONUT.S9KqBamTHm0jJ6MYn8nq9g&pid=News&w=400",
   "https://www.polygon.com/the-batman-part-2-chronological-filming/": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23277204/rev_1_TBM_63105r_High_Res_JPEG.jpeg?w=1600&h=900&fit=crop",
@@ -1402,21 +1402,6 @@
   },
   {
    "batch": 5,
-   "because": "滑雪",
-   "date": "2026-12-19",
-   "hits": [],
-   "image": "https://www.nikkansports.com/mod2015/img/common/sns_nikkansports_night_sports.png",
-   "kind": "board",
-   "score": 4,
-   "source": "日刊スポーツ",
-   "taste": [],
-   "title": "アルペンスキーＷ杯男子滑降中止、伊バルガルデナで19日予定も濃霧のため",
-   "url": "https://www.nikkansports.com/sports/news/202612190001937.html",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 6,
    "because": "FROM",
    "date": "2026-12-18",
    "hits": [],
@@ -1459,6 +1444,21 @@
    "url": "https://www.msn.com/en-us/news/other/from-is-the-latest-licensed-title-to-get-netflix-bump/ar-AA2jStS4",
    "words": [],
    "work": "FROM"
+  },
+  {
+   "batch": 6,
+   "because": "滑雪",
+   "date": "2026-12-17",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200",
+   "kind": "board",
+   "score": 4,
+   "source": "Mountain Weekly News",
+   "taste": [],
+   "title": "Never Summer Proto Type 3 Snowboard Review",
+   "url": "https://mtnweekly.com/reviews/snowboards/never-summer-proto-type-3-teton-tested/",
+   "words": [],
+   "work": "滑雪"
   },
   {
    "batch": 6,
@@ -1744,11 +1744,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1756,7 +1756,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
@@ -1764,7 +1764,7 @@
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
