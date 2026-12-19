@@ -1113,16 +1113,34 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbookmovie.com/images/articles/banners/avengers-secret-wars-noah-jupes-mystery-role-has-been-confirmed-and-it-could-be-game-changer-for-the-mcu-ab231591.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://contents.oricon.co.jp/upimg/news/2500000/2499868/20261117_162813_p_o_32547111.jpg": {
   "w": 1200,
   "h": 900,
   "target": 720,
   "v": 3
  },
+ "https://cosmicbook.news/wp-content/uploads/2026/12/doomsday-cinemascore-1.webp": {
+  "w": 1500,
+  "h": 844,
+  "target": 1280,
+  "v": 3
+ },
  "https://cosmicbook.news/wp-content/uploads/2026/12/russos-confirm-avengers-doomsday-post-credit-scenes.webp": {
   "w": 1500,
   "h": 844,
   "target": 1280,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
+  "w": 5000,
+  "h": 3334,
+  "target": 720,
   "v": 3
  },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
@@ -3542,6 +3560,51 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015000-lee-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 785,
+  "target": 720,
+  "v": 3,
+  "local": "pics/2310f278966aaf92.webp",
+  "out": [
+   1200,
+   785
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    1,
+    1,
+    3,
+    25,
+    21,
+    25,
+    18,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    9,
+    18,
+    12,
+    8,
+    6,
+    8,
+    12,
+    13,
+    10,
+    1
+   ]
+  ],
+  "c": "#bac0bb",
+  "k": null,
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261212-00000109-kstylens-000-1-view.jpg?exp=10800": {
   "w": 1620,
   "h": 1080,
@@ -5883,12 +5946,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.BXSJt6cPzmMiTq6ZuOJYew&pid=News&w=640": {
-  "w": 640,
-  "h": 419,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600": {
   "w": 600,
   "h": 399,
@@ -6385,6 +6442,18 @@
    0.828
   ]
  },
+ "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.fHmx0X_g9JSsefezqrjq7A&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.gkQZMu8_4eiGosLwGydn8w&pid=News&w=1200": {
   "w": 393,
   "h": 700,
@@ -6629,12 +6698,6 @@
  "https://www.bing.com/th?id=ONUT.y3if0yAYbzFsjid97rjBoQ&pid=News&w=681": {
   "w": 700,
   "h": 394,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.y8nZAmbqIc0Qm9kByrfgfQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6927,6 +6990,12 @@
   "w": 2088,
   "h": 1174,
   "target": 720,
+  "v": 3
+ },
+ "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1": {
+  "w": 1296,
+  "h": 730,
+  "target": 1280,
   "v": 3
  },
  "https://www.hotspawn.com/wp-content/uploads/2026/12/new-hero.jpg": {

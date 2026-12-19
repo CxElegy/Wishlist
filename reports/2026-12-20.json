@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "",
+ "edit_sig": "2c0bf770bb42",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -68,115 +68,59 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Avengers: Doomsday posted a record $180M opening day, topping Spider-Man: Brand New Day.",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "The Hollywood Reporter",
-     "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRW1FQnVvSjFGdHBXdk5na2w3Yzl5cW9kRGxISW92enRWZnBjcTljQnZObzVuNEo4NXF2VHNERndzLWNfRnJZS0g5NGZIRUp0akpEVWxVQ0RNX0ozUTJPaGZnQU5iT1JuaUlraXVyZVltNUxrdW05NnFHVHVpb3FmaFBvYVN3WE96Qks2VFBRQnl0c1d2LU5wVTQ3endSMElIYWZUejlOZnk4VnBJdDhEelZWVmRuYjA3UmRMbk9xNA?oc=5"
+     "headline": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+     "highlight": "Record $180M Opening Day",
+     "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1",
+     "image_via": "og:image",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 2,
-     "source": "Winter is Coming",
-     "title": "Avengers: Doomsday sets up Secret Wars for a major mistake",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObVRETlhjTE1faFZnLXpqenkwYmoxLXBpdUpTdlpXUHRaaUFxNkc5Y1NobWZJdzRYbUpMSmlfa3ZFNG9FcG9ReEtMWDQ0LTN4NFdjMDBtQTBCZjJNVjhVUTc0aEZQQ01rOUc2WEJlV0JCaWpyeElKVlFaZ1QyNHRNaVBudFA?oc=5"
+     "headline": "Avengers: Doomsday CinemaScore: The Lowest For An Avengers Movie",
+     "highlight": "The Lowest For An Avengers Movie",
+     "image": "https://cosmicbook.news/wp-content/uploads/2026/12/doomsday-cinemascore-1.webp",
+     "image_via": "og:image",
+     "url": "https://cosmicbook.news/doomsday-cinemascore",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 3,
-     "source": "ComicBookMovie.com",
-     "title": "Avengers: Secret Wars: Noah Jupe's Mystery Role Has Been Confirmed — And It Could Be Game-Changer For the MCU",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTlhzYTduTTk3ckJmLUkzNmpqN3YzWlFnVEc2REVBTkhKWWlJWktQQUNHSkFyamtWMk00ZkpiT1ZOTm1GRGROVl95NUdYQV9VZklHZ3Rod21Bcy1EWHBhb1BVVXFjZUtOVF9QR2N1Q1FGUWUwQzVTZEdYdGs3OVZMdWloQ0pLV1Frdk9jZGNFcFVQQkxLSmstNDE1V2RQRTlwTl9kQ0x5QmZxQ1AwdzNRZnFXaVVOREV5Ri1wOExya3NUaHFrVzV1WlhtQlZXeXpVTTc4ZDJBYzgtWHYtazJSYWpZZXVXdExZM0NSV1pNbVZHYmpRNEdpYWdaeW1LUQ?oc=5"
+     "headline": "Disney locks in IMAX screens to exclusively feature Avengers: Secret Wars in 2027",
+     "highlight": "Avengers: Secret Wars in 2027",
+     "image": "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp",
+     "image_via": "og:image",
+     "url": "https://www.primetimer.com/features/disney-locks-in-imax-screens-to-exclusively-feature-avengers-secret-wars-in-2027",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 4,
-     "source": "CNBC",
-     "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkFVV0V5OEhtNmFUUkx2WTlwUjJNTk93ZEo4LXpqS2hvVGg5RzNiemVuQ1VESElaY0F5WFZ1UnF3UlVQV2FXTGdFZkhTVUpORm1kSWtBWGc2a0YyM20yeHVhZFQwYlBrZUJaUzFMTkpGbmFPTVB6WVN6QjhWU0htNF92REnSAYoBQVVfeXFMT3FkUkZVVkJtaUFOODR5WG1BaEdCbG9RdmNOTXV2UDJva0kwQWNyaEtTTnNldjZNZUstRlRQRG02b0xsRFJfUEFjQnRzU0xITnFnY2g4ZDRIMG1Mak92V1ZRSFNBU2RsM05pcXlPbEhmOFN5MHRMNWpxeUNuVDNMQXFJMG5mYzhIOWN3?oc=5"
+     "headline": "Is There a Director’s Cut of ‘Avengers: Doomsday’? What the Russo Brothers Said About the Movie’s Runtime",
+     "highlight": "Director’s Cut",
+     "image": "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://hollywoodlife.com/feature/avengers-doomsday-directors-cut-russo-brothers-runtime-5591436/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 5,
-     "source": "Cosmic Book News",
-     "title": "Avengers: Doomsday CinemaScore: The Lowest For An Avengers Movie",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aZE80U29MZWl0Rzg5eFZmTjZDNnJoOHJ1VXFQZGdOR0g3ZGVqcjdVbEJUT0I5djJCcU1La25UYzduWWVvdmRnWUhOMzVUM0YtTjB5UUF2cw?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 6,
-     "source": "Hollywood Life",
-     "title": "Is There a Director’s Cut of ‘Avengers: Doomsday’? What the Russo Brothers Said About the Movie’s Runtime",
-     "url": "https://hollywoodlife.com/feature/avengers-doomsday-directors-cut-russo-brothers-runtime-5591436/"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 7,
-     "source": "Hollywood Reporter on MSN",
-     "title": "'Avengers Doomsday' Box Office: Record $180M Opening Beats Spider-Man",
-     "url": "https://www.msn.com/en-us/news/other/avengers-doomsday-box-office-record-180m-opening-beats-spider-man/ar-AA2jVZJH"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 8,
-     "source": "Bounding Into Comics on MSN",
-     "title": "Avengers: Doomsday gets a B CinemaScore, the lowest of any Avengers film",
-     "url": "https://www.msn.com/en-us/news/other/avengers-doomsday-gets-a-b-cinemascore-the-lowest-of-any-avengers-film/ar-AA2jWgQt"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 9,
-     "source": "Deadline on MSN",
-     "title": "'The Walking Dead' News, 'Avengers: Doomsday' Review & Oscar Updates",
-     "url": "https://www.msn.com/en-us/news/other/the-walking-dead-news-avengers-doomsday-review-oscar-updates/ar-AA2jWgJ2"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 10,
-     "source": "Entertainment Weekly on MSN",
-     "title": "How Patrick Stewart was honored in “Avengers: Doomsday”: Read tribute",
-     "url": "https://www.msn.com/en-us/music/news/how-patrick-stewart-was-honored-in-avengers-doomsday-read-tribute/ar-AA2jVFf8"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 11,
-     "source": "MSN",
-     "title": "Doctor Doom stars in five of the worst-reviewed Marvel movies ever",
-     "url": "https://www.msn.com/en-us/entertainment/movies/doctor-doom-stars-in-five-of-the-worst-reviewed-marvel-movies-ever/ar-AA2jWjcS"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 12,
-     "source": "PRIMETIMER",
-     "title": "Disney locks in IMAX screens to exclusively feature Avengers: Secret Wars in 2027",
-     "url": "https://www.primetimer.com/features/disney-locks-in-imax-screens-to-exclusively-feature-avengers-secret-wars-in-2027"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 13,
-     "source": "TheWrap",
-     "title": "Who Actually Died in ‘Avengers: Doomsday’? Let’s Discuss",
-     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-who-dies-and-who-lives-doom-collection/"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 14,
-     "source": "Digital Trends",
-     "title": "Why Avengers: Doomsday is a marvelous cinematic achievement",
-     "url": "https://www.digitaltrends.com/movies/avengers-doomsday-review/"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 15,
-     "source": "3DM游戏网 on MSN",
-     "title": "《复仇者联盟：毁灭之日》口碑不佳 提前场票房破影史纪录",
-     "url": "https://www.msn.com/zh-cn/entertainment/movies/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F-%E6%AF%81%E7%81%AD%E4%B9%8B%E6%97%A5-%E5%8F%A3%E7%A2%91%E4%B8%8D%E4%BD%B3-%E6%8F%90%E5%89%8D%E5%9C%BA%E7%A5%A8%E6%88%BF%E7%A0%B4%E5%BD%B1%E5%8F%B2%E7%BA%AA%E5%BD%95/ar-AA2jVnhE"
+     "headline": "Avengers: Secret Wars: Noah Jupe's Mystery Role Has Been Confirmed",
+     "highlight": "Noah Jupe's Mystery Role",
+     "image": "https://comicbookmovie.com/images/articles/banners/avengers-secret-wars-noah-jupes-mystery-role-has-been-confirmed-and-it-could-be-game-changer-for-the-mcu-ab231591.jpg",
+     "image_via": "og:image",
+     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-noah-jupes-mystery-role-has-been-confirmed-and-it-could-be-game-changer-for-the-mcu-a231591",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "Marvel Studios · MCU",
    "theme": {
     "accent": "#EC1D24",
