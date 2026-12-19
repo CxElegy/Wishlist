@@ -867,12 +867,6 @@
   "target": 720,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -1194,6 +1188,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.359
+ },
+ "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg": {
+  "w": 600,
+  "h": 399,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.507,
+  "local": "pics/992718602d6a855a.webp",
+  "out": [
+   1280,
+   851
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    3,
+    6,
+    4,
+    20,
+    40,
+    6,
+    7,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    2,
+    13,
+    27,
+    21,
+    7,
+    6,
+    5,
+    4,
+    4,
+    5,
+    4
+   ]
+  ],
+  "c": "#4b3b4e",
+  "k": [
+   0.234,
+   0.077,
+   0.315,
+   0.435
+  ],
+  "p": [
+   0.231,
+   0.038,
+   0.768,
+   0.69
+  ]
  },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
   "w": 1280,
@@ -1610,12 +1660,6 @@
   "target": 720,
   "v": 3
  },
- "https://escharts.com/metaImage/tournaments/saint-petersburg-cup-2026?v=1797657907": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -1632,12 +1676,6 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
-  "v": 3
- },
- "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
-  "w": 1600,
-  "h": 895,
-  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg": {
@@ -1847,6 +1885,12 @@
   "w": 1400,
   "h": 903,
   "target": 720,
+  "v": 3
+ },
+ "https://i5.hoopchina.com.cn/bbs-editor-web/1797644485421.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
   "v": 3
  },
  "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg": {
@@ -2838,6 +2882,13 @@
   "v": 3,
   "blur": 0.395
  },
+ "https://img1.utuku.imgcdc.com/650x0/news/20261219/676921db-76f4-47b3-acc7-01b706ef6411.jpg": {
+  "w": 650,
+  "h": 550,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.41
+ },
  "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
   "w": 1200,
   "h": 678,
@@ -3219,6 +3270,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://media.gamsgo.com/blog/2d2a2905-2794-4a9a-a0a8-5a7252c0362f.webp": {
+  "w": 1672,
+  "h": 941,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.gamsgo.com/blog/b062df7a-7e92-47f4-a673-f463eef324db.webp": {
   "w": 1200,
   "h": 630,
@@ -3352,12 +3409,6 @@
   "w": 1687,
   "h": 883,
   "target": 720,
-  "v": 3
- },
- "https://modernnotoriety.com/wp-content/uploads/2026/12/phantaci-converse-bubble-tea-release-date.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
   "v": 3
  },
  "https://news-images.tvbs.com.tw/api/v1/image/01a278a2-bdb7-730e-9cfd-7f6a9bc42d0b.jpeg?t=16x9&c=0,0,2560,1440&w=1200&h=675": {
@@ -6868,6 +6919,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.Ntgw_RYNyBUXSFJxPDhkRg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
   "w": 700,
   "h": 354,
@@ -7033,12 +7090,6 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.Sk-Z13mqag7ho1SchIuJqA&pid=News&w=768": {
-  "w": 700,
-  "h": 465,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200": {
   "w": 700,
   "h": 474,
@@ -7103,6 +7154,12 @@
   "c": "#443e3e",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.Xq8FM5-uxRaSDDSD-PNMBQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.ZjFdV3MAlHaLbHgdR3HsKQ&pid=News&w=300": {
   "w": 300,
@@ -7324,15 +7381,15 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.ocmCNt6cN-3_FZNwqzJRng&pid=News&w=768": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.qilyO7OOD5Lqds5C0sP1lg&pid=News&w=700": {
+  "w": 700,
+  "h": 392,
   "target": 720,
   "v": 3
  },
@@ -7386,12 +7443,6 @@
    0.542,
    0.651
   ]
- },
- "https://www.bing.com/th?id=ONUT.tvoGRUU2VcfAr4kBGn8UGw&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.u8SgPJdWjDRvwW1eKnobNQ&pid=News&w=480": {
   "w": 480,
@@ -7621,12 +7672,6 @@
    0.578,
    0.648
   ]
- },
- "https://www.bing.com/th?id=ONUT.zUwoFb_lqDy9904b83VKWw&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.boardoftheworld.com/wp-content/uploads/2026/12/capita-snowboards-2627-lineup-preview.jpeg": {
   "w": 1280,
@@ -7946,12 +7991,6 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
-  "v": 3
- },
- "https://www.misslobang.com/images/covers/haidilao-jay-chou-concert-ticket-lucky-draw-dec-2026.jpg": {
-  "w": 1200,
-  "h": 640,
-  "target": 720,
   "v": 3
  },
  "https://www.miyazakihonto.com/wp-content/uploads/2026/12/gelato-pique-peanuts-blanket-20261218.jpg": {
@@ -8276,6 +8315,62 @@
    0.757
   ],
   "p": null
+ },
+ "https://wx2.sinaimg.cn/orj480/0018BFiely1ik06ykuw7cj60k00zkq4602.jpg": {
+  "w": 720,
+  "h": 1280,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/f343e27ee8fe7b08.webp",
+  "out": [
+   720,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    10,
+    11,
+    10,
+    9,
+    10,
+    10,
+    10,
+    8,
+    9,
+    7,
+    2
+   ],
+   [
+    0,
+    5,
+    33,
+    23,
+    10,
+    7,
+    9,
+    11,
+    1,
+    0,
+    0,
+    0
+   ]
+  ],
+  "c": "#918580",
+  "k": [
+   0.062,
+   0.16,
+   0.896,
+   0.66
+  ],
+  "p": [
+   0.658,
+   0.44,
+   0.8,
+   0.547
+  ]
  },
  "https://wx4.sinaimg.cn/orj480/008w1153ly1ijwpek936wj30k00zkwgh.jpg": {
   "w": 720,
