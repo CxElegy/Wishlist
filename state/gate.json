@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-19T07:22:42+00:00",
+ "changed": true,
+ "checked": "2026-12-19T08:18:18+00:00",
  "fired": {
   "at": "2026-12-19T07:22:42+00:00",
   "results": {
@@ -152,38 +152,29 @@
    },
    "items": [
     "A2O LITE",
-    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "FROM",
     "dota2",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:F1",
+    "lib:Mrs. GREEN APPLE",
+    "lib:NBA",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "チェーンソーマン",
-    "星巴克马克杯",
-    "滑雪",
-    "绝区零"
+    "星巴克马克杯"
    ],
-   "last_batch": "2026-12-19T05:32:44+00:00",
+   "last_batch": "2026-12-19T07:36:04+00:00",
    "last_error": {},
    "need": true,
-   "prog": 394,
+   "prog": 409,
    "prog_day": "2026-12-19",
-   "ripe": [
-    "Astrae Oratio",
-    "FROM",
-    "滑雪",
-    "绝区零"
-   ],
-   "sig": "fcf2121b99d6",
+   "ripe": [],
+   "sig": "0e447329ccf1",
    "token_cap": 1000000,
-   "tokens_today": 440443,
-   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 486714,
+   "why": "整理待ちの記事 102 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -563,12 +554,12 @@
    "runs": 17
   },
   "2026-12-19": {
-   "batches": 27,
-   "cr": 9542038,
-   "cw": 399253,
-   "in": 230,
-   "out": 40960,
-   "runs": 7
+   "batches": 29,
+   "cr": 10042308,
+   "cw": 442965,
+   "in": 246,
+   "out": 43503,
+   "runs": 8
   }
  }
 }
