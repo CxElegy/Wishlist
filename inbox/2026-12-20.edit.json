@@ -52,7 +52,8 @@
  ],
  "_covered": {
   "漫威电影": 15,
-  "FROM": 7
+  "FROM": 7,
+  "GTA 6": 6
  },
  "FROM": [
   {
@@ -84,6 +85,44 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "GTA 6": [
+  {
+   "headline": "GTA VI Biggest Entertainment Launch: $3.79B Explained",
+   "highlight": "$3.79B",
+   "blurb": "GTA VI is being explained as the biggest entertainment launch ever, at $3.79B.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "GTA VI and a Zelda remake just gave the video game market its best November ever",
+   "highlight": "best November ever",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "GTA 6 Ultimate Edition Shop Has Easy-to-Miss Unlockables",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)",
+   "highlight": "Gold Camo",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
