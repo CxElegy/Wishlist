@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "90f192be7a0d",
+ "edit_sig": "d834cb830e6d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -352,38 +352,30 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 1,
-     "source": "网易新闻客户端",
-     "title": "歌手朴翔突发心梗去世，年仅35岁，已举行葬礼。曾是中国好声音周杰伦战队学员",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zeGFsaU5URzNDbFo0Vks3YjhFZ1dINjBUd3ZtckRFTDZVeklWNFA5Q1hvZk9rVVZuaUFzdFpyYnh5NGJ4MGZCTEU2XzdVLXVvZ1FGbEViUEFqdEVaaVZ5QlRjYjNmd3hRRUo1U0QwZ2FVRUZuUG5mOQ?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 3,
-     "source": "Sohu",
-     "title": "住四年多的豪宅被收回！周杰伦妻子昆凌以“卖房”为由请王子搬走，网友：借房是情分，底线不能破",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlIZklTQlplTFJwa1BHSU1Sa3JoazRzYWN5d0NLa0plUEtDV1p0MDZqYlVLZmdoOG5qeUUzVmVUM0doZktNMVJzZXBQREhUT2Z3YmIzN2pyWTlzYS1nZ3RSeDFMblN5YlowLTZES2JYUEJHblV6dkdsZWtRMldQNm92ZU1vdzczcXE5Mw?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 4,
-     "source": "36氪",
-     "title": "卖咖啡三年入账7亿，背靠“周杰伦”IP的巨星传奇通过上市聆讯",
-     "url": "https://www.36kr.com/p/2281018413064585"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 5,
-     "source": "36氪",
-     "title": "4天带动30亿消费，阳台票300块...周杰伦经济超越假期经济？",
-     "url": "https://www.36kr.com/p/2473742483134343"
-    }
-   ],
    "section": "演出",
    "stories": [
+    {
+     "blurb": "据港交所文件显示，周杰伦母亲叶惠美参与创立的巨星传奇通过港交所上市聆讯，此前三次递表均告失效。",
+     "date": "2026-12-19",
+     "headline": "卖咖啡三年入账7亿，背靠“周杰伦”IP的巨星传奇通过上市聆讯",
+     "highlight": "通过上市聆讯",
+     "image": null,
+     "source": "36氪",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.36kr.com&sz=128",
+     "url": "https://www.36kr.com/p/2281018413064585",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "4天带动30亿消费，阳台票300块...周杰伦经济超越假期经济？",
+     "highlight": "4天带动30亿消费",
+     "image": null,
+     "source": "36氪",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.36kr.com&sz=128",
+     "url": "https://www.36kr.com/p/2473742483134343",
+     "weight": "normal"
+    },
     {
      "blurb": "",
      "date": "2026-12-19",
@@ -393,7 +385,7 @@
      "source": "网易新闻客户端",
      "source_icon": "https://static.ws.126.net/163/frontend/images/logo-netease-144.png",
      "url": "https://c.m.163.com/news/v/VBDJ9QIRG.html",
-     "weight": "hero"
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
