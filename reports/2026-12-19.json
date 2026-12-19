@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "5448af7beef7",
+ "edit_sig": "b1223fcc4a38",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -581,15 +581,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-17",
-     "n": 3,
-     "source": "KEYE",
-     "title": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMllnWlBuTFlwYm5tRGhQUXhqWm1ydFM3WGktYTBIcHA5ejNNRE1PN2JaLXZCYnhBT2pLYWZSWnFYX2twVlNRMGl3N255bHBsaU05OThUVVRHTUF6X1E3cFRSOFN3QjczWHJOcjdOMzVWYlU5N253RDdQMjY1MVZNOV9nbC05ZFhBT1JlQWlpd2FldlZtUEFkaEFKbGdJclBsbVU4a1VFRF91XzJSQ1doLUktZTZxQUdQSDFWNE00TkQwSm5vdUI0OHNR?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -601,6 +592,16 @@
      "image_via": "AI 挑选",
      "url": "https://www.msn.com/en-us/news/other/pedro-pascals-massive-2026-the-mandalorian-avengers-doomsday-more/vi-AA2jSfzQ",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-17",
+     "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
+     "highlight": "final trailer",
+     "image": "https://cbsaustin.com/resources/media2/16x9/698/1320/157x77/90/7eb7df25-fa44-40d3-b590-89b6e1a19c5b-Screenshot20260417at10.53.28AM.png",
+     "image_via": "og:image",
+     "url": "https://cbsaustin.com/news/entertainment/gallery/star-wars-the-mandalorian-and-grogu-final-trailer-promises-epic-adventure?photo=4",
+     "weight": "normal"
     }
    ],
    "subtitle": "ザ・マンダロリアン",
@@ -611,33 +612,6 @@
     "alt_fg": "#1B1D20",
     "bg": "#14161A",
     "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-15",
-     "n": 2,
-     "source": "ｄメニューニュース",
-     "title": "『ポケモンレジェンズ Z-A』2,499円、『あつまれ どうぶつの森』2,728円、『マーベルズ ウルヴァリン』『P3R』は2,178円に！ ゲオ店舗＆ストアのブラックフライデーセールは11月21日から",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNGlublJScXlOcGRLVGd1SmNxbm52ZlZWT1hNaGJmWFZwbWI1akVGVjlMYzFNQzZ3N1dNc3o2d2h6b01ZZTZqc2FfY2xHOERJN2ZQMVJtNHR3REZrNnlmSVZjSW1heXZMNHhONW9heUZ5OXVlSFhGbTljRDBCdk5fWlUxajdRTjM5d0hV0gGHAUFVX3lxTFBEaXUzQWRRejVycklhYjhBM3lhY1FWN0Nya3FUNk9CSGU1dHpaYk9jQnRZaUFEVVhpS3kwSWV6VXNEdG8xSF90bG9qYkt1SU1zRHFJZmt2TUx1UEY1ZndLa1FFYmJveFVBYzFHUkFJRkRpaXBBb2VqQ1pwZ3AzbXFucnZjTjdkUQ?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
     "font": "serif",
     "split": true
    }
@@ -965,17 +939,19 @@
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "AGF2026でのインタビュー。女性版「主任」は本編には登場しない予定で、メディアミックスへの意欲も語られた。",
      "date": "2026-12-17",
-     "n": 1,
-     "source": "ｄメニューニュース",
-     "title": "『アストラエ・オラティオ』女性版「主任」は“本編には”登場しない予定―キャラクター制作の裏側やメディアミックスへの意欲を聞く【AGF2026】",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGtCRXBqdHJOaXlhLWIyQm5HcjBCT3pCUEtWLV84bDJHTUE0Ti1VQ1dtRVpzQm4yTy1taU56UEVRWHJCc0N6dDNLM2RaR2NEQ0tuYm11UkFoRUoxcTdQM3J3Um11RkVzVXF1NWR1dG5IaFJQNElEV3hEbjFrTDhnaDhQWEMtTWpza0FvQdIBhwFBVV95cUxNQVVldUtXSWpCWG54eUhJNnllc3NRR0dReUFyLVk5Q0dsSHhCR21LRmdCYmJpbmd2MHFOWENIa2lkTzNLRnhhQ0FPYTh1SUJfY0hVc3pBRXVmeG9YOVFfYUN2XzJ3Sk50bllQTk9GQmh4WXpLeHlRalVkQWtYYUNMRG9Gc0J3aVk?oc=5"
+     "headline": "『アストラエ・オラティオ』女性版「主任」は“本編には”登場しない予定―キャラクター制作の裏側やメディアミックスへの意欲を聞く",
+     "highlight": "“本編には”登場しない予定",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-192146.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/insidegames/trend/insidegames-192146?page=11",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -1088,6 +1064,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-12-18",
+    "headline": "「あつ森」や「フリーレン」も参戦。体験型エンタメの新たな形「ロケベ」とは",
+    "url": "https://game.watch.impress.co.jp/docs/topic/watchplus/2165272.html"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
    }
   }
  ],

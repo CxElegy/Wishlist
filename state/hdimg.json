@@ -1018,6 +1018,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cbsaustin.com/resources/media2/16x9/698/1320/157x77/90/7eb7df25-fa44-40d3-b590-89b6e1a19c5b-Screenshot20260417at10.53.28AM.png": {
+  "w": 1320,
+  "h": 743,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.digitaltoday.co.kr/news/photo/202612/722360_669483_2747.jpg": {
   "w": 700,
   "h": 393,
@@ -2698,8 +2704,9 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-192146.jpg": {
   "w": 640,
   "h": 441,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.409
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/lasisa/m_lasisa-170484.jpg": {
   "w": 600,

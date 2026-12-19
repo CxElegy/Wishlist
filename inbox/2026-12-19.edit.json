@@ -85,12 +85,13 @@
   "ILLIT": 3,
   "MMORPG 新作": 6,
   "dota2": 3,
-  "The Mandalorian": 2,
+  "The Mandalorian": 3,
   "滑雪": 4,
   "猫用品": 2,
-  "あつ森": 1,
+  "あつ森": 2,
   "ぐでたま": 1,
-  "Vaundy": 2
+  "Vaundy": 2,
+  "Astrae Oratio": 1
  },
  "GTA 6": [
   {
@@ -574,6 +575,15 @@
     1
    ],
    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jS8oM.img"
+  },
+  {
+   "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
+   "highlight": "final trailer",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "猫用品": [
@@ -654,6 +664,17 @@
    "highlight": "",
    "blurb": "",
    "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "『アストラエ・オラティオ』女性版「主任」は“本編には”登場しない予定―キャラクター制作の裏側やメディアミックスへの意欲を聞く",
+   "highlight": "“本編には”登場しない予定",
+   "blurb": "AGF2026でのインタビュー。女性版「主任」は本編には登場しない予定で、メディアミックスへの意欲も語られた。",
+   "weight": "lead",
    "refs": [
     1
    ]
