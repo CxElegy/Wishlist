@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-19T12:38:30+00:00",
+ "checked": "2026-12-19T12:49:57+00:00",
  "fired": {
   "at": "2026-12-19T12:38:30+00:00",
   "results": {
@@ -158,14 +158,14 @@
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:ONE PIECE",
     "lib:iPhone",
     "lib:ラーメン",
+    "lib:京都",
+    "lib:東京ディズニーリゾート",
     "lib:無印良品",
     "lib:筋トレ",
     "lib:薬屋のひとりごと 第3期",
     "lib:貸した魔力は【リボ払い】で強制徴収",
-    "lib:転生したら剣でした 第2期",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
@@ -187,34 +187,33 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "7a31fb7af5ea",
+   "sig": "c7c92c98bb0f",
    "token_cap": 1000000,
    "tokens_today": 647266,
    "why": "整理待ちの記事 141 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "漫威电影",
-    "GTA 6",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "22fb1f8e7a64",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集"
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
