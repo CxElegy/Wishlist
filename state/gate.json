@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-19T02:45:03+00:00",
+ "changed": true,
+ "checked": "2026-12-19T03:31:51+00:00",
  "fired": {
   "at": "2026-12-19T02:45:03+00:00",
   "results": {
@@ -153,38 +153,39 @@
    "items": [
     "Astrae Oratio",
     "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
-    "The Mandalorian",
-    "Vaundy",
     "dota2",
     "gelato pique",
-    "あつ森",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-18T23:59:33+00:00",
+   "last_batch": "2026-12-19T02:57:46+00:00",
    "last_error": {},
    "need": true,
-   "prog": 282,
+   "prog": 295,
    "prog_day": "2026-12-19",
    "ripe": [
-    "Astrae Oratio",
-    "FROM",
-    "The Mandalorian",
-    "Vaundy",
-    "あつ森",
-    "哈利波特剧集",
-    "滑雪",
-    "绝区零"
+    "GTA 6",
+    "ILLIT",
+    "gelato pique",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "漫威电影",
+    "猫用品"
    ],
-   "sig": "2830fa4f8bed",
+   "sig": "552001d3c596",
    "token_cap": 1000000,
-   "tokens_today": 263431,
-   "why": "整理待ちの記事 22 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 323262,
+   "why": "整理待ちの記事 70 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -564,12 +565,12 @@
    "runs": 17
   },
   "2026-12-19": {
-   "batches": 21,
-   "cr": 6789603,
-   "cw": 236804,
-   "in": 153,
-   "out": 26474,
-   "runs": 4
+   "batches": 24,
+   "cr": 7859351,
+   "cw": 291186,
+   "in": 182,
+   "out": 31894,
+   "runs": 5
   }
  }
 }
