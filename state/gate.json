@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-19T21:30:35+00:00",
+ "checked": "2026-12-19T21:36:50+00:00",
  "fired": {
-  "at": "2026-12-19T20:34:28+00:00",
+  "at": "2026-12-19T21:36:50+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -139,23 +139,25 @@
    "edit": 13
   },
   "2026-12-20": {
-   "edit": 3
+   "edit": 4
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-19T20:34:28+00:00",
+    "at": "2026-12-19T21:36:50+00:00",
     "attempts": 1,
     "day": "2026-12-20",
-    "prog": 54,
-    "resp": "cse_01W4x6f5NSyiwAHnbBXpnwjS",
-    "sig": "1c9b3d9ccb62"
+    "prog": 89,
+    "resp": "",
+    "sig": "9ccc5801f61b"
    },
    "items": [
+    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
+    "dota2",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
     "lib:ゼルダの伝説",
@@ -165,7 +167,10 @@
     "lib:葬送のフリーレン",
     "lib:鬼滅の刃",
     "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
@@ -174,34 +179,38 @@
    "need": true,
    "prog": 89,
    "prog_day": "2026-12-20",
-   "ripe": [],
-   "sig": "bacf8492fb18",
+   "ripe": [
+    "GTA 6",
+    "漫威电影"
+   ],
+   "sig": "9ccc5801f61b",
    "token_cap": 1000000,
    "tokens_today": 175450,
-   "why": "整理待ちの記事 103 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 118 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6"
+   ],
+   "need": true,
+   "sig": "2e0c0803a006",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 4 版面（Actions で Python が埋める）・失敗 10 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
