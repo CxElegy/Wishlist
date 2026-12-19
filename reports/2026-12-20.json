@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "d834cb830e6d",
+ "edit_sig": "55666ef4f1f5",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -183,31 +183,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "The upcoming HBO series will explore parts of the Wizarding World that the books only touched on.",
      "date": "2026-12-19",
-     "n": 1,
-     "source": "Facebook",
-     "title": "ABS-CBN News. . Francesca Gardiner on most challenging part of running the new 'Harry Potter' series",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3VEWllaOWwybFBOYTVZTlVyajNPaWFjbFdXQlUzTERIekRleHQtUEEweHdTRmxUQ1ZmeVFpRGtZRC1EYS1SMGlfQ2lWUVdxcy00cE12RGNuYlEtb3dPQXJyTkUxMXFkMGFFbGwxdmxIWmxsRnVJcDEzSmhPeko4WHRrZU8tbS00SHE1Snlfa0tfYU04UzBhelA3R1k5R2pKOHdKMXkteF9TRURpckVPeTk0THY4YUpTN1FfUzNXNm9LLThfc0Y0QTUwR3ExTllRekVLODJwdmE?oc=5"
+     "headline": "Harry Potter series: HBO reveals how new adaptation will explore Dumbledore, The Burrow and Untold Stories",
+     "highlight": "Dumbledore, The Burrow and Untold Stories",
+     "image": "https://www.bing.com/th?id=ONUT.s3Zk_NCreD3J_VTlvo3RUA&pid=News&w=620",
+     "image_via": "AI 挑选",
+     "url": "https://www.bollywoodhungama.com/news/international/harry-potter-series-hbo-reveals-how-new-adaptation-will-explore-dumbledore-the-burrow-and-untold-stories/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 2,
-     "source": "Show Snob",
-     "title": "Skydance boss issues glowing review of HBO’s Harry Potter series",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzlBX1lEdkxLU21wWThSalN6cFo0UjNFcW0ydllHdDlPQ2pna29MRHYtYVJjYXJaRmtpYnRxYzR2N3I5b1d0Wmd6Vk5pcE5vOHMyM2Z0SExVXzlFMUp2LWgzSERGc09sOVFVS3MzQ3hIVG54dGdSYU03UVFMT2VVVjhleW9EV1U?oc=5"
+     "headline": "Skydance boss issues glowing review of HBO’s Harry Potter series",
+     "highlight": "glowing review",
+     "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_332,y_109,w_1350,h_759/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/357/01ma4j0v0tepm2cnd9av.jpg",
+     "image_via": "og:image",
+     "url": "https://showsnob.com/skydance-boss-issues-glowing-review-hbo-harry-potter-series",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 3,
-     "source": "Bollywood Hungama",
-     "title": "Harry Potter series: HBO reveals how new adaptation will explore Dumbledore, The Burrow and Untold Stories",
-     "url": "https://www.bollywoodhungama.com/news/international/harry-potter-series-hbo-reveals-how-new-adaptation-will-explore-dumbledore-the-burrow-and-untold-stories/"
+     "headline": "Francesca Gardiner on most challenging part of running the new 'Harry Potter' series",
+     "highlight": "",
+     "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t15.5256-10/964536342_1174319531954168_4928605732649259159_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=Lt1EQkdirBMQ7kNvwGRvu-Z&_nc_oc=AdrRY-CPL9sg24_T26RDwl9Ak6b6qvLK-yEwhaPfVawMo2mKtdRFmUIytmUJZyEv3G8&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=dC04B4e5XiRiblWK4WQyzA&_nc_ss=7b30f&oh=00_AQU5WNDUSjHf5OuETcn9OUiqCZ8HCgkciRtYv9mPlb_6NA&oe=6B2C84E1",
+     "image_via": "og:image",
+     "url": "https://www.facebook.com/abscbnNEWS/videos/francesca-gardiner-on-most-challenging-part-of-running-the-new-harry-potter-seri/1737868874423232/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",

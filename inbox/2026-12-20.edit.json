@@ -54,7 +54,8 @@
   "漫威电影": 15,
   "FROM": 7,
   "GTA 6": 6,
-  "周杰伦": 5
+  "周杰伦": 5,
+  "哈利波特剧集": 3
  },
  "FROM": [
   {
@@ -162,6 +163,36 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter series: HBO reveals how new adaptation will explore Dumbledore, The Burrow and Untold Stories",
+   "highlight": "Dumbledore, The Burrow and Untold Stories",
+   "blurb": "The upcoming HBO series will explore parts of the Wizarding World that the books only touched on.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.s3Zk_NCreD3J_VTlvo3RUA&pid=News&w=620"
+  },
+  {
+   "headline": "Skydance boss issues glowing review of HBO’s Harry Potter series",
+   "highlight": "glowing review",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Francesca Gardiner on most challenging part of running the new 'Harry Potter' series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
