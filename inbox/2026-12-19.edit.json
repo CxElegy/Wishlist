@@ -80,15 +80,15 @@
   "哈利波特剧集": 12,
   "FROM": 9,
   "周杰伦": 16,
-  "チェーンソーマン": 17,
+  "チェーンソーマン": 20,
   "绝区零": 8,
   "A2O LITE": 8,
-  "ILLIT": 3,
-  "MMORPG 新作": 6,
-  "dota2": 3,
+  "ILLIT": 6,
+  "MMORPG 新作": 7,
+  "dota2": 4,
   "The Mandalorian": 3,
   "滑雪": 4,
-  "猫用品": 2,
+  "猫用品": 6,
   "あつ森": 2,
   "ぐでたま": 1,
   "Vaundy": 2,
@@ -392,7 +392,8 @@
     7,
     8,
     12,
-    15
+    15,
+    18
    ],
    "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
   },
@@ -406,6 +407,24 @@
     10,
     9,
     13
+   ]
+  },
+  {
+   "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Previews Jump Festa 2027 MAPPA Booth With Reze Arc Film Merch And Pochita Greeting",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19
    ]
   }
  ],
@@ -487,7 +506,8 @@
    "blurb": "収録曲「Pop」のホリデーバージョンが本日配信リリース。温かな冬の感性を表現。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    6
    ],
    "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ySAOqG1LLVxX7CF646SmdDzfxvPRqNlP7b8zHii-IqyXSb2lAwUWjorygKOhnv6CuHlJUTADWo7odg7wyPNnOPuDDQCXjXbD1jNjd1OWAc3mvadWPArC0XKNj0F38i0Bw=="
   },
@@ -498,6 +518,24 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "ILLIT、日本で２曲同時にロングヒット！ 「You’re Under Arrest」「It’s Me」が２週連続TOP５入り！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "『2027 SHOW! 音楽中心 in JAPAN』２年ぶりに開催決定！ TWICE ナヨン、ILLIT、CORTIS、NiziUら17組が出演へ",
+   "highlight": "２年ぶりに開催決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
@@ -611,6 +649,33 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "電気毛布による猫の低温火傷に注意 獣医師が冬のケアを警告",
+   "highlight": "低温火傷",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "ökocat® Expands Beyond the Litter Box with Natural Fiber Cat Toys",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Is your cat bored, tired or depressed? A vet’s guide to reading feline mood",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],

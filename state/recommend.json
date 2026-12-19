@@ -3,11 +3,11 @@
   "https://kotaku.com/games/bleach-mirrors-high": "2026-12-19",
   "https://t.co/Vc8ui2nkso": "2026-12-19",
   "https://www.androidcentral.com/phones/samsung-galaxy/save-usd1-000-on-the-samsung-galaxy-z-flip8-at-t-mobile": "2026-12-19",
-  "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707101": "2026-12-19",
   "https://www.juksy.com/article/158881": "2026-12-19"
  },
  "images": {
   "https://andro-news.com/en/openai-launches-flagship-gpt-6-3-astra/": "https://andro-news.com/wp-content/uploads/2026/12/gpt-6.3-astra.webp",
+  "https://article.auone.jp/59a58122-13ab-4825-8bdb-04876e1481c6": "https://portal.auone.jp/media/thumbnails/2026/12/18/https___news_jp_i_1506494802877022941_w700.webp",
   "https://article.auone.jp/e2f126ec-12c3-4583-9673-c4c35a38df22": "https://portal.auone.jp/media/thumbnails/2026/12/13/https___news_jp_i_1504275261012444134_w640.webp",
   "https://chejiahao.m.autohome.com.cn/info/26725879": "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png",
   "https://collabo-cafe.com/zh-hans/events/collabo/esther-bunny-mymelody-after-school-popup-lucua-osaka-2026/?amp=1": "https://collabo-cafe.com/wp-content/uploads/esther-bunny-mymelody-after-school-lucua-eyecatch.jpg",
@@ -45,7 +45,6 @@
   "https://topics.smt.docomo.ne.jp/amp/article/cocotte/trend/cocotte-661851": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661851.jpg",
   "https://topics.smt.docomo.ne.jp/article/oshitimes/trend/oshitimes-133217": "https://img.topics.smt.news.goo.ne.jp/picture/oshitimes/m_oshitimes-133217.jpg",
   "https://www.androidcentral.com/phones/samsung-galaxy/save-usd1-000-on-the-samsung-galaxy-z-flip8-at-t-mobile": null,
-  "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707101": null,
   "https://www.gamemeca.com/zh/view.php?gid=1785723": "https://cdn.gamemeca.com/gmdata/0001/785/723/gm650419_sh.webp",
   "https://www.gamevu.co.kr/news/articleView.html?idxno=63362": "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600",
   "https://www.hercampus.com/school/manhattan/why-is-everyone-obsessed-with-gta-6/": "https://www.bing.com/th?id=ONUT.Q3AYX8EJw_gBYyJ31lfcfg&pid=News&w=1200",
@@ -798,35 +797,6 @@
   },
   {
    "batch": 1,
-   "because": "猫用品",
-   "date": "2026-12-18",
-   "hits": [
-    "猫"
-   ],
-   "image": null,
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "www.famtimes.co.kr",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "電気毛布による猫の低温火傷に注意 獣医師が冬のケアを警告",
-   "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707101",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-18",
    "hits": [
@@ -880,7 +850,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-18",
    "hits": [],
@@ -920,6 +890,35 @@
    "url": "https://www.juksy.com/article/158881",
    "words": [],
    "work": "ILLIT"
+  },
+  {
+   "batch": 2,
+   "because": "猫用品",
+   "date": "2026-12-18",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://portal.auone.jp/media/thumbnails/2026/12/18/https___news_jp_i_1506494802877022941_w700.webp",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "au Webポータル",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "仰向けにされてモフモフ→されるがまま体を伸ばす猫 心理を獣医師が解説",
+   "url": "https://article.auone.jp/59a58122-13ab-4825-8bdb-04876e1481c6",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 2,
@@ -1607,11 +1606,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1623,11 +1622,11 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]
