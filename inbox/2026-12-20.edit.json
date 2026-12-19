@@ -1,10 +1,90 @@
 {
-"漫威电影": [
- {"headline":"‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’","highlight":"Record $180M Opening Day","blurb":"Avengers: Doomsday posted a record $180M opening day, topping Spider-Man: Brand New Day.","weight":"lead","refs":[1,7,15]},
- {"headline":"Avengers: Doomsday CinemaScore: The Lowest For An Avengers Movie","highlight":"The Lowest For An Avengers Movie","blurb":"","weight":"normal","refs":[5,8]},
- {"headline":"Disney locks in IMAX screens to exclusively feature Avengers: Secret Wars in 2027","highlight":"Avengers: Secret Wars in 2027","blurb":"","weight":"normal","refs":[12]},
- {"headline":"Is There a Director’s Cut of ‘Avengers: Doomsday’? What the Russo Brothers Said About the Movie’s Runtime","highlight":"Director’s Cut","blurb":"","weight":"normal","refs":[6]},
- {"headline":"Avengers: Secret Wars: Noah Jupe's Mystery Role Has Been Confirmed","highlight":"Noah Jupe's Mystery Role","blurb":"","weight":"normal","refs":[3]}
-],
-"_covered":{"漫威电影":15}
+ "漫威电影": [
+  {
+   "headline": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’",
+   "highlight": "Record $180M Opening Day",
+   "blurb": "Avengers: Doomsday posted a record $180M opening day, topping Spider-Man: Brand New Day.",
+   "weight": "lead",
+   "refs": [
+    1,
+    7,
+    15
+   ],
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1"
+  },
+  {
+   "headline": "Avengers: Doomsday CinemaScore: The Lowest For An Avengers Movie",
+   "highlight": "The Lowest For An Avengers Movie",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    8
+   ]
+  },
+  {
+   "headline": "Disney locks in IMAX screens to exclusively feature Avengers: Secret Wars in 2027",
+   "highlight": "Avengers: Secret Wars in 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "Is There a Director’s Cut of ‘Avengers: Doomsday’? What the Russo Brothers Said About the Movie’s Runtime",
+   "highlight": "Director’s Cut",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Avengers: Secret Wars: Noah Jupe's Mystery Role Has Been Confirmed",
+   "highlight": "Noah Jupe's Mystery Role",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "_covered": {
+  "漫威电影": 15,
+  "FROM": 7
+ },
+ "FROM": [
+  {
+   "headline": "No ‘FROM’ Sequel Series Talks Happening With Netflix [UPDATED]",
+   "highlight": "No ‘FROM’ Sequel Series Talks",
+   "blurb": "Reports of FROM sequel talks with Netflix are disputed: no such talks are happening.",
+   "weight": "lead",
+   "refs": [
+    5,
+    1,
+    4,
+    6
+   ],
+   "image": "https://bloody-disgusting.com/wp-content/uploads/2024/09/Harold-Perrineau-L-and-Simon-Webster--scaled.jpg"
+  },
+  {
+   "headline": "‘From’ Spinoff: What We Know So Far About the Upcoming Series",
+   "highlight": "Spinoff",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "The Netflix Success of ‘From’ Could Mean an Expansion of the Township",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }
