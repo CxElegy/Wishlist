@@ -1,883 +1,909 @@
 {
-  "漫威电影": [
-    {
-      "headline": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
-      "highlight": "Record $75M in Previews",
-      "blurb": "Avengers: Doomsday earned a record $75 million from domestic previews, topping Brand New Day; the global tally was $318M+ by Friday morning.",
-      "weight": "lead",
-      "refs": [
-        5,
-        25,
-        4,
-        18,
-        24,
-        29,
-        3,
-        125,
-        131
-      ],
-      "image": "https://thewaltdisneycompany.com/app/uploads/2026/09/Avengers_TrailerPull-scaled.jpg"
-    },
-    {
-      "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        7,
-        41,
-        11,
-        10,
-        9,
-        133
-      ]
-    },
-    {
-      "headline": "Avengers: Doomsday China box office forecast drops 49% in two days, with 1 million tickets refunded",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        16,
-        33,
-        26,
-        126,
-        128,
-        130
-      ]
-    },
-    {
-      "headline": "Kevin Feige Teases “Streamlined….Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        30,
-        36,
-        19,
-        75,
-        77
-      ]
-    },
-    {
-      "headline": "Think you saw all of ‘Avengers: Doomsday?’ Marvel hid a post-credits scene in select theaters",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        27,
-        20,
-        28,
-        15,
-        53,
-        63,
-        47,
-        84,
-        85,
-        80,
-        110,
-        121
-      ]
-    }
-  ],
-  "_covered": {
-    "漫威电影": 136,
-    "GTA 6": 68,
-    "三星手机": 52,
-    "哈利波特剧集": 15,
-    "FROM": 11,
-    "周杰伦": 24,
-    "チェーンソーマン": 20,
-    "绝区零": 10,
-    "A2O LITE": 11,
-    "ILLIT": 6,
-    "MMORPG 新作": 7,
-    "dota2": 8,
-    "The Mandalorian": 3,
-    "滑雪": 6,
-    "猫用品": 6,
-    "あつ森": 2,
-    "ぐでたま": 1,
-    "Vaundy": 2,
-    "Astrae Oratio": 2,
-    "gelato pique": 4
+ "漫威电影": [
+  {
+   "headline": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
+   "highlight": "Record $75M in Previews",
+   "blurb": "Avengers: Doomsday earned a record $75 million from domestic previews, topping Brand New Day; the global tally was $318M+ by Friday morning.",
+   "weight": "lead",
+   "refs": [
+    5,
+    25,
+    4,
+    18,
+    24,
+    29,
+    3,
+    125,
+    131
+   ],
+   "image": "https://thewaltdisneycompany.com/app/uploads/2026/09/Avengers_TrailerPull-scaled.jpg"
   },
-  "GTA 6": [
-    {
-      "headline": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060",
-      "highlight": "",
-      "blurb": "Fan ports are getting GTA VI to run on PC with no official version; fake installers are also spreading and stealing passwords.",
-      "weight": "lead",
-      "refs": [
-        14,
-        24,
-        20
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768"
-    },
-    {
-      "headline": "Grand Theft Auto VI sweeps PlayStation Blog Game of the Year 2026 Awards with nine Platinum trophies",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9,
-        1
-      ]
-    },
-    {
-      "headline": "Huge demand for Grand Theft Auto VI drives up shop sales",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        21,
-        16,
-        46
-      ]
-    },
-    {
-      "headline": "GTA 6 standout vehicles list and locations",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        11,
-        12,
-        2,
-        6
-      ]
-    },
-    {
-      "headline": "New GTA 6 Money Glitch Is the Easiest One Yet",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        22
-      ]
-    },
-    {
-      "headline": "GTA 6 Sells 32.5M Units, $3.79B on Day One",
-      "highlight": "32.5M Units",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        29,
-        35,
-        40
-      ]
-    }
-  ],
-  "三星手机": [
-    {
-      "headline": "Galaxy S27、まさかのLPDDR6とUFS 5.0非対応か",
-      "highlight": "",
-      "blurb": "Galaxy S27 Ultra を含む全機種で LPDDR6 と UFS 5.0 は見送られ、LPDDR5X と UFS 4.0 のままとのリーク。",
-      "weight": "lead",
-      "refs": [
-        7,
-        10,
-        1,
-        2,
-        12,
-        15,
-        18,
-        5,
-        11,
-        17,
-        21,
-        22,
-        24,
-        29,
-        34,
-        32,
-        37,
-        42,
-        43,
-        44
-      ],
-      "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-080816.jpg"
-    },
-    {
-      "headline": "Galaxy S27 ProはUltraと同じディスプレイを搭載か、両フラッグシップの差は意外なほど小さく",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        8,
-        4,
-        9,
-        19,
-        28,
-        39
-      ]
-    },
-    {
-      "headline": "Galaxy S27 Pro leak: compact Ultra-style phone, no S Pen, about $1,299",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        20
-      ]
-    },
-    {
-      "headline": "Galaxy S27 Pro’s Pink Color Surfaces in Trade Records",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        16
-      ]
-    },
-    {
-      "headline": "Samsung Galaxy S27 Ultra Camera Bump Could Be Thicker Than S27 Pro, Leaked Renders Suggest",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6,
-        46,
-        52
-      ]
-    },
-    {
-      "headline": "Exclusive: Galaxy S27 FE Development Appears to Have Started",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        23,
-        25,
-        26,
-        45,
-        47,
-        48,
-        51
-      ]
-    }
-  ],
-  "哈利波特剧集": [
-    {
-      "headline": "Harry Potter star Dominic McLaughlin wants to bring a sassier side to the wizard in HBO series",
-      "highlight": "",
-      "blurb": "The Scottish actor says his Harry will be more cheeky and sassy in the HBO series.",
-      "weight": "lead",
-      "refs": [
-        2,
-        8,
-        1,
-        4
-      ],
-      "image": "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768"
-    },
-    {
-      "headline": "ドラマ「ハリー・ポッター」プレミア上映、新スネイプに歓声 ─ 「不穏なスネイプを完璧に演じている」",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        12,
-        10,
-        7,
-        13
-      ]
-    },
-    {
-      "headline": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    },
-    {
-      "headline": "HBO版『ハリー・ポッター』は「10年続くシリーズ」に クリスマスに第1・2話を一挙配信",
-      "highlight": "クリスマスに第1・2話を一挙配信",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        15
-      ],
-      "event": {
-        "date": "2026-12-25",
-        "label": "配信開始"
-      }
-    },
-    {
-      "headline": "剧版《哈利波特》赫敏公开致敬艾玛·沃特森，艾玛全程零回应",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        9
-      ]
-    }
-  ],
-  "FROM": [
-    {
-      "headline": "MGM+ series ‘From’ gets nearly 8 billion viewing minutes after Netflix debut",
-      "highlight": "",
-      "blurb": "The MGM+ horror series is finding a huge new audience on Netflix after its debut there.",
-      "weight": "lead",
-      "refs": [
-        4,
-        3,
-        1,
-        6
-      ],
-      "image": "https://thestreamable.com/media/pages/news/from-mgm-plus-netflix-bounce/3c70a80478-1797601188/from-netflix-bump-1536x864-crop.jpg"
-    },
-    {
-      "headline": "Why Is ‘From’ Ending After Season 5? The Series’ Conclusion Explained",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2,
-        5,
-        7,
-        8
-      ]
-    },
-    {
-      "headline": "Netflix & MGM+ Reportedly Teaming Up For From Sequel Series",
-      "highlight": "Sequel Series",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    }
-  ],
-  "周杰伦": [
-    {
-      "headline": "Jay Chou’s Love of Bubble Tea Inspires PHANTACi x Converse Collab",
-      "highlight": "",
-      "blurb": "The PHANTACi x Converse collection drops globally on December 21st via Converse and select retailers.",
-      "weight": "lead",
-      "refs": [
-        6
-      ],
-      "event": {
-        "date": "2026-12-21",
-        "label": "発売日"
-      },
-      "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/phantaci-converse-bubble-tea-release-date.jpg"
-    },
-    {
-      "headline": "Haidilao x Jay Chou Lucky Draw: Spend $118 for a Chance at 2 Concert Tickets (17 Dec 2026 to 6 Jan 2027)",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "巨星传奇5600万投资韩国Galaxy，“周杰伦”联手“权志龙”？",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "3晚周杰伦三亚连唱，140余位艺人星光大赏落地海口，海南年末演艺经济持续升温",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    },
-    {
-      "headline": "周杰伦年度单曲播放量偏低 老歌霸榜挤压新歌空间",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        22,
-        21,
-        23
-      ]
-    }
-  ],
-  "チェーンソーマン": [
-    {
-      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
-      "highlight": "事前登録受付を開始",
-      "blurb": "チェンソーマン初のスマホゲーム。3マッチパズルで、登録者数に応じて特典が増えるキャンペーンを実施。",
-      "weight": "hero",
-      "refs": [
-        2,
-        6,
-        3,
-        1,
-        4,
-        5,
-        7,
-        8,
-        12,
-        15,
-        18
-      ],
-      "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
-    },
-    {
-      "headline": "ADATA Japan×劇場版『チェンソーマン レゼ篇』コラボSSD＆USBメモリ登場！ レゼ＆マキマをデザイン",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        11,
-        10,
-        9,
-        13
-      ]
-    },
-    {
-      "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        20
-      ]
-    },
-    {
-      "headline": "Chainsaw Man Previews Jump Festa 2027 MAPPA Booth With Reze Arc Film Merch And Pochita Greeting",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        19
-      ]
-    }
-  ],
-  "绝区零": [
-    {
-      "headline": "[영상] 붕괴: 스타레일, '젠레스 존 제로' 협업 콘텐츠는 23일부터 적용",
-      "highlight": "",
-      "blurb": "붕괴: 스타레일과 젠레스 존 제로의 협업 콘텐츠가 23일부터 적용된다.",
-      "weight": "lead",
-      "refs": [
-        5
-      ],
-      "event": {
-        "date": "2026-12-23",
-        "label": "コラボ開始"
-      },
-      "image": "https://www.bing.com/th?id=ONUT.uoSD6LZsViL8oCAwudy_ow&pid=News&w=600"
-    },
-    {
-      "headline": "《绝区零》入围 2026 Steam 大奖最佳原声音轨奖",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    },
-    {
-      "headline": "호요버스, '젠레스 존 제로' 타이베이 시먼에서 팝업 이벤트 성료",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3,
-        7
-      ]
-    },
-    {
-      "headline": "Gunnar Zenless Zone Zero Orphie & Magus glasses review - \"Sleek and durable\"",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "【12月最新】ゼンゼロ 交換コード一覧｜Ver.3.4最新コード",
-      "highlight": "Ver.3.4最新コード",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        10
-      ]
-    }
-  ],
-  "A2O LITE": [
-    {
-      "headline": "[더 시즌즈-성시경의 고막남친] 스윗소로우, A2O LITE ‘NEON’ 아카펠라 버전~! 목소리만으로 완성한 역대급 화음",
-      "highlight": "",
-      "blurb": "스윗소로우가 A2O LITE ‘NEON’의 아카펠라 버전을 선보였다.",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://entertainimg.kbsmedia.co.kr/cms/uploads/CONTENTS_20261218234140_ce683c9a8cdcb55aebefeffd137a894d_1.png"
-    },
-    {
-      "headline": "今晚A2O LITE OA KBS歌谣大祝祭饭拍，女神宝宝美成仙了！",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ]
-    },
-    {
-      "headline": "A2O SOULは3曲メドレー、A2O LITEは2曲を披露 KBS歌謡大祝祭のステージ映像を見る方法",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        10,
-        11
-      ]
-    },
-    {
-      "headline": "We Asked 38 Experts: Who Is 2026's Best Rookie? 'A2O LITE'",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        9
-      ]
-    }
-  ],
-  "ILLIT": [
-    {
-      "headline": "ILLIT、収録曲「Pop」ホリデーバージョンを本日配信リリース！温かな冬の感性を表現",
-      "highlight": "",
-      "blurb": "収録曲「Pop」のホリデーバージョンが本日配信リリース。温かな冬の感性を表現。",
-      "weight": "lead",
-      "refs": [
-        1,
-        6
-      ],
-      "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ySAOqG1LLVxX7CF646SmdDzfxvPRqNlP7b8zHii-IqyXSb2lAwUWjorygKOhnv6CuHlJUTADWo7odg7wyPNnOPuDDQCXjXbD1jNjd1OWAc3mvadWPArC0XKNj0F38i0Bw=="
-    },
-    {
-      "headline": "ILLIT社群貼文 - 어제에 이어 1위 후보 할 수 있게 해줘서 감사합니다 - MINJU",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "ILLIT、日本で２曲同時にロングヒット！ 「You’re Under Arrest」「It’s Me」が２週連続TOP５入り！",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    },
-    {
-      "headline": "『2027 SHOW! 音楽中心 in JAPAN』２年ぶりに開催決定！ TWICE ナヨン、ILLIT、CORTIS、NiziUら17組が出演へ",
-      "highlight": "２年ぶりに開催決定",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    }
-  ],
-  "MMORPG 新作": [
-    {
-      "headline": "'탈리온' 후속작 '아스발드: 잔영' 2월 26일 출시 예정",
-      "highlight": "2월 26일 출시",
-      "blurb": "게임을 종료해도 캐릭터는 필드에 남아 사냥을 이어가는 MMORPG, 2월 26일 출시 예정.",
-      "weight": "lead",
-      "refs": [
-        3
-      ],
-      "event": {
-        "date": "2027-02-26",
-        "label": "発売日"
-      },
-      "image": "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600"
-    },
-    {
-      "headline": "넥슨, 웹소설 원작 MMORPG '템빨: 오버기어드' 공개",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "Gravity、「Ragnarok Online PLUS+」の事前登録受付を開始",
-      "highlight": "事前登録受付を開始",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    }
-  ],
-  "dota2": [
-    {
-      "headline": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
-      "highlight": "",
-      "blurb": "Review of all Tier-1 winners and the best team of the 2026 Dota 2 season.",
-      "weight": "lead",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "双败淘汰制没有退路，明天 16 点 TT 对战 RG 见真章|ESL 中国区挑战赛S4",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "Esports World Cup 2026 - EWC Dota 2 - Schedule and Results",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Saint Petersburg Cup 2026 - Dota 2 - 視聴率、概要、賞金総額",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    }
-  ],
-  "The Mandalorian": [
-    {
-      "headline": "Pedro Pascal's MASSIVE 2026: The Mandalorian, Avengers: Doomsday & More!",
-      "highlight": "MASSIVE 2026",
-      "blurb": "Pedro Pascal is having one of the biggest years of his career in 2026, with major roles in two of Hollywood's biggest franchises.",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jS8oM.img"
-    },
-    {
-      "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
-      "highlight": "final trailer",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    }
-  ],
-  "猫用品": [
-    {
-      "headline": "ARM & HAMMER™ Cat Litter Launches \"Make Your Home Smell Like Home Again,\" Helping Cat Parents Welcome Guests with Confidence",
-      "highlight": "",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "猫の『鼻水』の色でわかる体調の変化4つ 考えられる原因や危険な症状、受診の目安まで",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "電気毛布による猫の低温火傷に注意 獣医師が冬のケアを警告",
-      "highlight": "低温火傷",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    },
-    {
-      "headline": "ökocat® Expands Beyond the Litter Box with Natural Fiber Cat Toys",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "Is your cat bored, tired or depressed? A vet’s guide to reading feline mood",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        4
-      ]
-    }
-  ],
-  "あつ森": [],
-  "ぐでたま": [
-    {
-      "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
-      "highlight": "常設店が梅田にオープン",
-      "blurb": "",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    }
-  ],
-  "Vaundy": [
-    {
-      "headline": "川口春奈「皆さんにとって大切な作品になってほしい」 「ママせか」大ヒット御礼舞台挨拶、Vaundyからお祝いコメントも",
-      "highlight": "Vaundyからお祝いコメント",
-      "blurb": "「ママせか」大ヒット御礼舞台挨拶で、Vaundyからお祝いコメントが届いた。",
-      "weight": "lead",
-      "refs": [
-        1
-      ],
-      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-eiga-000-1-view.jpg?exp=10800"
-    },
-    {
-      "headline": "Vaundy、スペシャル予告主題歌「しわあわせ」フルver.",
-      "highlight": "「しわあわせ」フルver.",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    }
-  ],
-  "滑雪": [
-    {
-      "headline": "「まったく雪がない」スキー場をオープンできない…「ここまでの事態は初」関係者は困惑",
-      "highlight": "「ここまでの事態は初」",
-      "blurb": "長野市の戸隠スキー場は雪がなく営業開始を延期、関係者は「ここまでの事態は初」と困惑している。",
-      "weight": "lead",
-      "refs": [
-        2
-      ],
-      "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1505116204318443076/origin_1.jpg"
-    },
-    {
-      "headline": "「大山マウンテンリゾート」として新たな体制でスキー場開き 雪不足のためオープンは延期に",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        3
-      ]
-    },
-    {
-      "headline": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "軽井沢プリンスホテルスキー場、町民デーの対象日を31日間に拡大 リフト1日券・レンタルが各3,000円に",
-      "highlight": "31日間に拡大",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        5
-      ]
-    },
-    {
-      "headline": "川場スキー場、11月20日から人工降雪 12月5日オープン予定",
-      "highlight": "12月5日オープン予定",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        6
-      ]
-    }
-  ],
-  "Astrae Oratio": [
-    {
-      "headline": "『アストラエ・オラティオ』女性版「主任」は“本編には”登場しない予定―キャラクター制作の裏側やメディアミックスへの意欲を聞く",
-      "highlight": "“本編には”登場しない予定",
-      "blurb": "AGF2026でのインタビュー。女性版「主任」は本編には登場しない予定で、メディアミックスへの意欲も語られた。",
-      "weight": "lead",
-      "refs": [
-        1
-      ]
-    },
-    {
-      "headline": "벌써 11개 클랜에 34명! 엔씨 '아스오라' 슈린가쿠인 차기간부회 키 비주얼 공개",
-      "highlight": "키 비주얼 공개",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    }
-  ],
-  "gelato pique": [
-    {
-      "headline": "志尊淳、大人っぽさとかわいらしさのギャップ披露 ジェラピケ新ビジュアル公開",
-      "highlight": "ジェラピケ新ビジュアル公開",
-      "blurb": "ジェラート ピケの最新ビジュアルに志尊淳が登場。着用アイテムも紹介されている。",
-      "weight": "lead",
-      "refs": [
-        3,
-        4
-      ],
-      "image": "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg"
-    },
-    {
-      "headline": "スヌーピーの子ども時代がかわいい！ジェラート ピケの新作発売",
-      "highlight": "新作発売",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        2
-      ]
-    },
-    {
-      "headline": "ヨレヨレの古いスウェットは捨てました モコモコであったかい『ジェラート ピケ』を部屋着にすると「家から出たくない」",
-      "highlight": "",
-      "blurb": "",
-      "weight": "normal",
-      "refs": [
-        1
-      ]
-    }
-  ]
+  {
+   "headline": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    41,
+    11,
+    10,
+    9,
+    133
+   ]
+  },
+  {
+   "headline": "Avengers: Doomsday China box office forecast drops 49% in two days, with 1 million tickets refunded",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    33,
+    26,
+    126,
+    128,
+    130
+   ]
+  },
+  {
+   "headline": "Kevin Feige Teases “Streamlined….Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    30,
+    36,
+    19,
+    75,
+    77
+   ]
+  },
+  {
+   "headline": "Think you saw all of ‘Avengers: Doomsday?’ Marvel hid a post-credits scene in select theaters",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    27,
+    20,
+    28,
+    15,
+    53,
+    63,
+    47,
+    84,
+    85,
+    80,
+    110,
+    121
+   ]
+  }
+ ],
+ "_covered": {
+  "漫威电影": 136,
+  "GTA 6": 68,
+  "三星手机": 52,
+  "哈利波特剧集": 15,
+  "FROM": 11,
+  "周杰伦": 24,
+  "チェーンソーマン": 22,
+  "绝区零": 10,
+  "A2O LITE": 11,
+  "ILLIT": 6,
+  "MMORPG 新作": 7,
+  "dota2": 8,
+  "The Mandalorian": 3,
+  "滑雪": 6,
+  "猫用品": 6,
+  "あつ森": 2,
+  "ぐでたま": 1,
+  "Vaundy": 2,
+  "Astrae Oratio": 2,
+  "gelato pique": 4,
+  "BLEACH Mirrors High": 1,
+  "星巴克马克杯": 1
+ },
+ "GTA 6": [
+  {
+   "headline": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060",
+   "highlight": "",
+   "blurb": "Fan ports are getting GTA VI to run on PC with no official version; fake installers are also spreading and stealing passwords.",
+   "weight": "lead",
+   "refs": [
+    14,
+    24,
+    20
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768"
+  },
+  {
+   "headline": "Grand Theft Auto VI sweeps PlayStation Blog Game of the Year 2026 Awards with nine Platinum trophies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    1
+   ]
+  },
+  {
+   "headline": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21,
+    16,
+    46
+   ]
+  },
+  {
+   "headline": "GTA 6 standout vehicles list and locations",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    12,
+    2,
+    6
+   ]
+  },
+  {
+   "headline": "New GTA 6 Money Glitch Is the Easiest One Yet",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
+   ]
+  },
+  {
+   "headline": "GTA 6 Sells 32.5M Units, $3.79B on Day One",
+   "highlight": "32.5M Units",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    29,
+    35,
+    40
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27、まさかのLPDDR6とUFS 5.0非対応か",
+   "highlight": "",
+   "blurb": "Galaxy S27 Ultra を含む全機種で LPDDR6 と UFS 5.0 は見送られ、LPDDR5X と UFS 4.0 のままとのリーク。",
+   "weight": "lead",
+   "refs": [
+    7,
+    10,
+    1,
+    2,
+    12,
+    15,
+    18,
+    5,
+    11,
+    17,
+    21,
+    22,
+    24,
+    29,
+    34,
+    32,
+    37,
+    42,
+    43,
+    44
+   ],
+   "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-080816.jpg"
+  },
+  {
+   "headline": "Galaxy S27 ProはUltraと同じディスプレイを搭載か、両フラッグシップの差は意外なほど小さく",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    4,
+    9,
+    19,
+    28,
+    39
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro leak: compact Ultra-style phone, no S Pen, about $1,299",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro’s Pink Color Surfaces in Trade Records",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra Camera Bump Could Be Thicker Than S27 Pro, Leaked Renders Suggest",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    46,
+    52
+   ]
+  },
+  {
+   "headline": "Exclusive: Galaxy S27 FE Development Appears to Have Started",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    23,
+    25,
+    26,
+    45,
+    47,
+    48,
+    51
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter star Dominic McLaughlin wants to bring a sassier side to the wizard in HBO series",
+   "highlight": "",
+   "blurb": "The Scottish actor says his Harry will be more cheeky and sassy in the HBO series.",
+   "weight": "lead",
+   "refs": [
+    2,
+    8,
+    1,
+    4
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768"
+  },
+  {
+   "headline": "ドラマ「ハリー・ポッター」プレミア上映、新スネイプに歓声 ─ 「不穏なスネイプを完璧に演じている」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    10,
+    7,
+    13
+   ]
+  },
+  {
+   "headline": "Why the Harry Potter TV Series Includes a Room at Hogwarts You Don’t See in the Movies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "HBO版『ハリー・ポッター』は「10年続くシリーズ」に クリスマスに第1・2話を一挙配信",
+   "highlight": "クリスマスに第1・2話を一挙配信",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "配信開始"
+   }
+  },
+  {
+   "headline": "剧版《哈利波特》赫敏公开致敬艾玛·沃特森，艾玛全程零回应",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    9
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "MGM+ series ‘From’ gets nearly 8 billion viewing minutes after Netflix debut",
+   "highlight": "",
+   "blurb": "The MGM+ horror series is finding a huge new audience on Netflix after its debut there.",
+   "weight": "lead",
+   "refs": [
+    4,
+    3,
+    1,
+    6
+   ],
+   "image": "https://thestreamable.com/media/pages/news/from-mgm-plus-netflix-bounce/3c70a80478-1797601188/from-netflix-bump-1536x864-crop.jpg"
+  },
+  {
+   "headline": "Why Is ‘From’ Ending After Season 5? The Series’ Conclusion Explained",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "headline": "Netflix & MGM+ Reportedly Teaming Up For From Sequel Series",
+   "highlight": "Sequel Series",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "Jay Chou’s Love of Bubble Tea Inspires PHANTACi x Converse Collab",
+   "highlight": "",
+   "blurb": "The PHANTACi x Converse collection drops globally on December 21st via Converse and select retailers.",
+   "weight": "lead",
+   "refs": [
+    6
+   ],
+   "event": {
+    "date": "2026-12-21",
+    "label": "発売日"
+   },
+   "image": "https://modernnotoriety.com/wp-content/uploads/2026/12/phantaci-converse-bubble-tea-release-date.jpg"
+  },
+  {
+   "headline": "Haidilao x Jay Chou Lucky Draw: Spend $118 for a Chance at 2 Concert Tickets (17 Dec 2026 to 6 Jan 2027)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "巨星传奇5600万投资韩国Galaxy，“周杰伦”联手“权志龙”？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "3晚周杰伦三亚连唱，140余位艺人星光大赏落地海口，海南年末演艺经济持续升温",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "周杰伦年度单曲播放量偏低 老歌霸榜挤压新歌空间",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22,
+    21,
+    23
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+   "highlight": "事前登録受付を開始",
+   "blurb": "チェンソーマン初のスマホゲーム。3マッチパズルで、登録者数に応じて特典が増えるキャンペーンを実施。",
+   "weight": "hero",
+   "refs": [
+    2,
+    6,
+    3,
+    1,
+    4,
+    5,
+    7,
+    8,
+    12,
+    15,
+    18,
+    21
+   ],
+   "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
+  },
+  {
+   "headline": "ADATA Japan×劇場版『チェンソーマン レゼ篇』コラボSSD＆USBメモリ登場！ レゼ＆マキマをデザイン",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    10,
+    9,
+    13
+   ]
+  },
+  {
+   "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Previews Jump Festa 2027 MAPPA Booth With Reze Arc Film Merch And Pochita Greeting",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "[영상] 붕괴: 스타레일, '젠레스 존 제로' 협업 콘텐츠는 23일부터 적용",
+   "highlight": "",
+   "blurb": "붕괴: 스타레일과 젠레스 존 제로의 협업 콘텐츠가 23일부터 적용된다.",
+   "weight": "lead",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2026-12-23",
+    "label": "コラボ開始"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.uoSD6LZsViL8oCAwudy_ow&pid=News&w=600"
+  },
+  {
+   "headline": "《绝区零》入围 2026 Steam 大奖最佳原声音轨奖",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "호요버스, '젠레스 존 제로' 타이베이 시먼에서 팝업 이벤트 성료",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "headline": "Gunnar Zenless Zone Zero Orphie & Magus glasses review - \"Sleek and durable\"",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "【12月最新】ゼンゼロ 交換コード一覧｜Ver.3.4最新コード",
+   "highlight": "Ver.3.4最新コード",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "[더 시즌즈-성시경의 고막남친] 스윗소로우, A2O LITE ‘NEON’ 아카펠라 버전~! 목소리만으로 완성한 역대급 화음",
+   "highlight": "",
+   "blurb": "스윗소로우가 A2O LITE ‘NEON’의 아카펠라 버전을 선보였다.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://entertainimg.kbsmedia.co.kr/cms/uploads/CONTENTS_20261218234140_ce683c9a8cdcb55aebefeffd137a894d_1.png"
+  },
+  {
+   "headline": "今晚A2O LITE OA KBS歌谣大祝祭饭拍，女神宝宝美成仙了！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "headline": "A2O SOULは3曲メドレー、A2O LITEは2曲を披露 KBS歌謡大祝祭のステージ映像を見る方法",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    11
+   ]
+  },
+  {
+   "headline": "We Asked 38 Experts: Who Is 2026's Best Rookie? 'A2O LITE'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT、収録曲「Pop」ホリデーバージョンを本日配信リリース！温かな冬の感性を表現",
+   "highlight": "",
+   "blurb": "収録曲「Pop」のホリデーバージョンが本日配信リリース。温かな冬の感性を表現。",
+   "weight": "lead",
+   "refs": [
+    1,
+    6
+   ],
+   "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ySAOqG1LLVxX7CF646SmdDzfxvPRqNlP7b8zHii-IqyXSb2lAwUWjorygKOhnv6CuHlJUTADWo7odg7wyPNnOPuDDQCXjXbD1jNjd1OWAc3mvadWPArC0XKNj0F38i0Bw=="
+  },
+  {
+   "headline": "ILLIT社群貼文 - 어제에 이어 1위 후보 할 수 있게 해줘서 감사합니다 - MINJU",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ILLIT、日本で２曲同時にロングヒット！ 「You’re Under Arrest」「It’s Me」が２週連続TOP５入り！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "『2027 SHOW! 音楽中心 in JAPAN』２年ぶりに開催決定！ TWICE ナヨン、ILLIT、CORTIS、NiziUら17組が出演へ",
+   "highlight": "２年ぶりに開催決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "'탈리온' 후속작 '아스발드: 잔영' 2월 26일 출시 예정",
+   "highlight": "2월 26일 출시",
+   "blurb": "게임을 종료해도 캐릭터는 필드에 남아 사냥을 이어가는 MMORPG, 2월 26일 출시 예정.",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "event": {
+    "date": "2027-02-26",
+    "label": "発売日"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600"
+  },
+  {
+   "headline": "넥슨, 웹소설 원작 MMORPG '템빨: 오버기어드' 공개",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "【ブラッドオース -宿命の刃-】評価レビュー！美麗グラで無双できる次世代爆速系MMORPG",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Gravity、「Ragnarok Online PLUS+」の事前登録受付を開始",
+   "highlight": "事前登録受付を開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 2026 Season Review: All Tier-1 Winners & Best Team",
+   "highlight": "",
+   "blurb": "Review of all Tier-1 winners and the best team of the 2026 Dota 2 season.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "双败淘汰制没有退路，明天 16 点 TT 对战 RG 见真章|ESL 中国区挑战赛S4",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Esports World Cup 2026 - EWC Dota 2 - Schedule and Results",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Saint Petersburg Cup 2026 - Dota 2 - 視聴率、概要、賞金総額",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Pedro Pascal's MASSIVE 2026: The Mandalorian, Avengers: Doomsday & More!",
+   "highlight": "MASSIVE 2026",
+   "blurb": "Pedro Pascal is having one of the biggest years of his career in 2026, with major roles in two of Hollywood's biggest franchises.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jS8oM.img"
+  },
+  {
+   "headline": "'Star Wars: The Mandalorian and Grogu' final trailer promises epic sci-fi adventure",
+   "highlight": "final trailer",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "ARM & HAMMER™ Cat Litter Launches \"Make Your Home Smell Like Home Again,\" Helping Cat Parents Welcome Guests with Confidence",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "猫の『鼻水』の色でわかる体調の変化4つ 考えられる原因や危険な症状、受診の目安まで",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "電気毛布による猫の低温火傷に注意 獣医師が冬のケアを警告",
+   "highlight": "低温火傷",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "ökocat® Expands Beyond the Litter Box with Natural Fiber Cat Toys",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Is your cat bored, tired or depressed? A vet’s guide to reading feline mood",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "あつ森": [],
+ "ぐでたま": [
+  {
+   "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+   "highlight": "常設店が梅田にオープン",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "川口春奈「皆さんにとって大切な作品になってほしい」 「ママせか」大ヒット御礼舞台挨拶、Vaundyからお祝いコメントも",
+   "highlight": "Vaundyからお祝いコメント",
+   "blurb": "「ママせか」大ヒット御礼舞台挨拶で、Vaundyからお祝いコメントが届いた。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000001-eiga-000-1-view.jpg?exp=10800"
+  },
+  {
+   "headline": "Vaundy、スペシャル予告主題歌「しわあわせ」フルver.",
+   "highlight": "「しわあわせ」フルver.",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "「まったく雪がない」スキー場をオープンできない…「ここまでの事態は初」関係者は困惑",
+   "highlight": "「ここまでの事態は初」",
+   "blurb": "長野市の戸隠スキー場は雪がなく営業開始を延期、関係者は「ここまでの事態は初」と困惑している。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1505116204318443076/origin_1.jpg"
+  },
+  {
+   "headline": "「大山マウンテンリゾート」として新たな体制でスキー場開き 雪不足のためオープンは延期に",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "軽井沢プリンスホテルスキー場、町民デーの対象日を31日間に拡大 リフト1日券・レンタルが各3,000円に",
+   "highlight": "31日間に拡大",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "川場スキー場、11月20日から人工降雪 12月5日オープン予定",
+   "highlight": "12月5日オープン予定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "『アストラエ・オラティオ』女性版「主任」は“本編には”登場しない予定―キャラクター制作の裏側やメディアミックスへの意欲を聞く",
+   "highlight": "“本編には”登場しない予定",
+   "blurb": "AGF2026でのインタビュー。女性版「主任」は本編には登場しない予定で、メディアミックスへの意欲も語られた。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "벌써 11개 클랜에 34명! 엔씨 '아스오라' 슈린가쿠인 차기간부회 키 비주얼 공개",
+   "highlight": "키 비주얼 공개",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "志尊淳、大人っぽさとかわいらしさのギャップ披露 ジェラピケ新ビジュアル公開",
+   "highlight": "ジェラピケ新ビジュアル公開",
+   "blurb": "ジェラート ピケの最新ビジュアルに志尊淳が登場。着用アイテムも紹介されている。",
+   "weight": "lead",
+   "refs": [
+    3,
+    4
+   ],
+   "image": "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg"
+  },
+  {
+   "headline": "スヌーピーの子ども時代がかわいい！ジェラート ピケの新作発売",
+   "highlight": "新作発売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ヨレヨレの古いスウェットは捨てました モコモコであったかい『ジェラート ピケ』を部屋着にすると「家から出たくない」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "BLEACH Mirrors High": [
+  {
+   "headline": "\"Bleach Mirrors High\" Pre-Registration Campaign Surpasses 700,000 Worldwide, Unlocking 3-Star Soul Reapers and More for All Players",
+   "highlight": "Surpasses 700,000",
+   "blurb": "BLEACH mobile game \"BLEACH Mirrors High\" has surpassed 700,000 pre-registered players worldwide, unlocking exclusive rewards for all players. 正式上線日は未発表。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "「可愛い色で使い勝手も◎」 スタバの“新作マグカップ“が話題 「クリスマス終わっても使えるの、かなり助かる」",
+   "highlight": "新作マグカップ",
+   "blurb": "スターバックスの新作マグカップが話題に。可愛い色で、カップを置く時に音が出ない、ふた付きで飲み口がスライドするなど使い勝手を評価する声が出ている。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797237798_4524785640993_1_m_1200x630.jpg"
+  }
+ ]
 }
