@@ -1831,6 +1831,12 @@
   ],
   "p": null
  },
+ "https://i3n.news1.kr/system/photos/2026/10/20/8170121/high.jpg": {
+  "w": 1400,
+  "h": 817,
+  "target": 720,
+  "v": 3
+ },
  "https://i3n.news1.kr/system/photos/2026/10/29/8185628/high.jpg": {
   "w": 1400,
   "h": 903,
@@ -2538,6 +2544,13 @@
   "h": 870,
   "target": 1280,
   "v": 3
+ },
+ "https://img.ltn.com.tw/Upload/news/600/2026/12/13/5671753_2_1.jpg": {
+  "w": 800,
+  "h": 449,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.388
  },
  "https://img.mydaily.co.kr/photos/2026/12/15/2026121513061896906_x.jpg": {
   "w": 1280,
@@ -7215,12 +7228,6 @@
    0.828
   ]
  },
- "https://www.bing.com/th?id=ONUT.eB_ZN-3Byus2KcBJFbILsg&pid=News&w=1200": {
-  "w": 700,
-  "h": 408,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -7688,6 +7695,12 @@
   "v": 3
  },
  "https://www.diarypoint.com/media/03819fa7-87ea-443c-b2d9-f7e312073887.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.diarypoint.com/media/de0bb511-c436-4d99-9a34-425f8b9cf704.jpg": {
   "w": 1200,
   "h": 675,
   "target": 720,
