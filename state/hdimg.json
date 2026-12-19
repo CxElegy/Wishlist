@@ -130,6 +130,57 @@
   "target": 720,
   "v": 3
  },
+ "http://wx1.sinaimg.cn/middle/006ZneWLly1ik65zuo8k9j325o18xnpe.jpg": {
+  "w": 2000,
+  "h": 1157,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8aea048a3d1e82bc.webp",
+  "out": [
+   1280,
+   740
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    9,
+    11,
+    6,
+    13,
+    14,
+    9,
+    8,
+    8,
+    6,
+    5,
+    5
+   ],
+   [
+    18,
+    8,
+    10,
+    7,
+    6,
+    8,
+    7,
+    6,
+    2,
+    11,
+    7,
+    10
+   ]
+  ],
+  "c": "#272426",
+  "k": [
+   0.5,
+   0.02,
+   0.573,
+   0.073
+  ],
+  "p": null
+ },
  "http://wx1.sinaimg.cn/middle/007aRPx1ly1ijs69zo45mj30r90oggts.jpg": {
   "w": 981,
   "h": 880,
@@ -174,57 +225,6 @@
   ],
   "c": "#1b271a",
   "k": null,
-  "p": null
- },
- "http://wx1.sinaimg.cn/middle/008EsxBagy1ik63re2c8oj31281c0e81.jpg": {
-  "w": 1376,
-  "h": 1728,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/d68700694ad120c0.webp",
-  "out": [
-   1019,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    6,
-    10,
-    14,
-    12,
-    6,
-    4,
-    5,
-    10,
-    9,
-    11,
-    10,
-    3
-   ],
-   [
-    5,
-    1,
-    2,
-    21,
-    15,
-    12,
-    8,
-    10,
-    1,
-    2,
-    8,
-    15
-   ]
-  ],
-  "c": "#67879c",
-  "k": [
-   0.224,
-   0.261,
-   0.952,
-   0.565
-  ],
   "p": null
  },
  "http://wx2.sinaimg.cn/middle/006ZneWLly1ijx9phma1fj30ol0j9qck.jpg": {
@@ -645,6 +645,52 @@
   ],
   "p": null
  },
+ "http://wx3.sinaimg.cn/middle/e9c088e7gy1ik66vaalkhj20u01g0n2d.jpg": {
+  "w": 1080,
+  "h": 1872,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/85ef48554c22f32d.webp",
+  "out": [
+   738,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    0,
+    18,
+    4,
+    4,
+    16,
+    4,
+    15,
+    12,
+    7,
+    10,
+    7,
+    2
+   ],
+   [
+    19,
+    6,
+    7,
+    11,
+    6,
+    11,
+    5,
+    10,
+    6,
+    9,
+    5,
+    5
+   ]
+  ],
+  "c": "#181c2e",
+  "k": null,
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ijvehniiumj30u02tx1kx.jpg": {
   "w": 1080,
   "h": 3669,
@@ -859,12 +905,6 @@
   "w": 1200,
   "h": 628,
   "target": 720,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
   "v": 3
  },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
@@ -1194,6 +1234,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.359
+ },
+ "https://cdn.gamevu.co.kr/news/photo/202612/63362_109087_1134.jpg": {
+  "w": 600,
+  "h": 399,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.507,
+  "local": "pics/992718602d6a855a.webp",
+  "out": [
+   1280,
+   851
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    3,
+    6,
+    4,
+    20,
+    40,
+    6,
+    7,
+    6,
+    3,
+    3
+   ],
+   [
+    1,
+    2,
+    13,
+    27,
+    21,
+    7,
+    6,
+    5,
+    4,
+    4,
+    5,
+    4
+   ]
+  ],
+  "c": "#4b3b4e",
+  "k": [
+   0.234,
+   0.077,
+   0.315,
+   0.435
+  ],
+  "p": [
+   0.231,
+   0.038,
+   0.768,
+   0.69
+  ]
  },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209121316163031040094567.jpeg/bNxwjeVq5HTzqhAyShOCUrSgo2oxenpWR5krUUeZK1E?v=w1280r16_9": {
   "w": 1280,
@@ -1610,6 +1706,18 @@
   "target": 720,
   "v": 3
  },
+ "https://escharts.com/metaImage/tournaments/esports-world-cup-2026-dota2?v=1797632859": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://escharts.com/metaImage/tournaments/saint-petersburg-cup-2026?v=1797679644": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -1638,12 +1746,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
-  "w": 1600,
-  "h": 895,
-  "target": 720,
   "v": 3
  },
  "https://game.watch.impress.co.jp/img/gmw/list/2165/272/1.jpg": {
@@ -2993,6 +3095,18 @@
   "target": 720,
   "v": 3
  },
+ "https://inews.gtimg.com/news_ls/OzlZoJjHkEm1aM1_y3mRQZ1km-URFmBpJ3xR_PIayR1YcAA/0": {
+  "w": 3840,
+  "h": 2160,
+  "target": 1280,
+  "v": 3
+ },
+ "https://inews.gtimg.com/om_ls/ODEiVKIp9u8zKdOdmVgELAmzyqx_XBcKtu2vESdGmE5YEAA/0": {
+  "w": 732,
+  "h": 976,
+  "target": 1280,
+  "v": 3
+ },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -3400,12 +3514,6 @@
   "w": 1687,
   "h": 883,
   "target": 720,
-  "v": 3
- },
- "https://modernnotoriety.com/wp-content/uploads/2026/12/phantaci-converse-bubble-tea-release-date.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
   "v": 3
  },
  "https://news-images.tvbs.com.tw/api/v1/image/01a278a2-bdb7-730e-9cfd-7f6a9bc42d0b.jpeg?t=16x9&c=0,0,2560,1440&w=1200&h=675": {
@@ -5957,6 +6065,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static.gosugamers.net/d1/b3/77/3800f094b0bb8ac1e4ad737b9adf27f505f2dfc3d7ec49cf373c1bdf48.webp?w=1600": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261217005029": {
   "w": 1000,
   "h": 667,
@@ -7214,9 +7328,9 @@
    0.759
   ]
  },
- "https://www.bing.com/th?id=ONUT.ayF5Xaj7O73mbUI2bvysXA&pid=News&w=900": {
+ "https://www.bing.com/th?id=ONUT._IkChxXafKahXSrxKd4IEg&pid=News&w=1200": {
   "w": 700,
-  "h": 525,
+  "h": 451,
   "target": 720,
   "v": 3
  },
@@ -7384,6 +7498,18 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.nBixM-TFvxPbBzNLUIr98g&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.nboxSg9WfVQr6gUs-A088g&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
@@ -7446,12 +7572,6 @@
    0.542,
    0.651
   ]
- },
- "https://www.bing.com/th?id=ONUT.reSvvWGVjWqsN2xtj9Jjkg&pid=News&w=1200": {
-  "w": 700,
-  "h": 506,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.u8SgPJdWjDRvwW1eKnobNQ&pid=News&w=480": {
   "w": 480,
@@ -8006,12 +8126,6 @@
   "w": 1200,
   "h": 1200,
   "target": 1280,
-  "v": 3
- },
- "https://www.misslobang.com/images/covers/haidilao-jay-chou-concert-ticket-lucky-draw-dec-2026.jpg": {
-  "w": 1200,
-  "h": 640,
-  "target": 720,
   "v": 3
  },
  "https://www.miyazakihonto.com/wp-content/uploads/2026/12/gelato-pique-peanuts-blanket-20261218.jpg": {
