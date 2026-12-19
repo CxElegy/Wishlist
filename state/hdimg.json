@@ -1157,12 +1157,6 @@
   "target": 720,
   "v": 3
  },
- "https://comicbookmovie.com/images/articles/banners/avengers-secret-wars-noah-jupes-mystery-role-has-been-confirmed-and-it-could-be-game-changer-for-the-mcu-ab231591.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://contents.oricon.co.jp/upimg/news/2500000/2499868/20261117_162813_p_o_32547111.jpg": {
   "w": 1200,
   "h": 900,
@@ -1179,6 +1173,12 @@
   "w": 1500,
   "h": 844,
   "target": 1280,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
+  "w": 5000,
+  "h": 3334,
+  "target": 720,
   "v": 3
  },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
@@ -1351,6 +1351,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://games.gg/api/og/content/?kind=news&key=grand-theft-auto-6overmono-%E5%89%B5%E4%BD%9C%E8%B6%85%E9%81%8E-50-%E9%A6%96%E6%AD%8C%E6%9B%B2&lang=zh-Hant&u=tqax8r&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://getnavi.jp/wp-content/uploads/2026/12/41p-Db7dZJL._AC_SY879_.jpg": {
@@ -2603,6 +2609,12 @@
   ]
  },
  "https://insidethemagic.net/wp-content/uploads/2026/07/Untitled-design-2026-07-21T103122.258.jpg": {
+  "w": 1200,
+  "h": 600,
+  "target": 720,
+  "v": 3
+ },
+ "https://insidethemagic.net/wp-content/uploads/2026/12/avengers-doomsday-marvel-heroes.jpg": {
   "w": 1200,
   "h": 600,
   "target": 720,
@@ -5106,6 +5118,12 @@
   "target": 720,
   "v": 3
  },
+ "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
+  "w": 661,
+  "h": 302,
+  "target": 720,
+  "v": 3
+ },
  "https://realsound.jp/wp-content/uploads/2026/05/20260512-astraeoratio-99.jpg": {
   "w": 1200,
   "h": 675,
@@ -5116,6 +5134,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://rockstarintel.com/wp-content/uploads/2026/12/8f43ada6-4126-4d7e-b938-ecb0b6a36243_GTAVI_SideshowAnnouncement_16x9_Deliv-copy.webp": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://s.eximg.jp/exnews/feed/nekochan/22/nekochan_cat51180/nekochan_cat51180_1.jpg": {
@@ -5202,6 +5226,12 @@
   "target": 720,
   "v": 3
  },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-pro-6-5-inch-screen-cover-e93efbfb87.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/03/Galaxy-S26-Ultra-56.jpg": {
   "w": 1900,
   "h": 1425,
@@ -5260,12 +5290,6 @@
   "w": 1280,
   "h": 654,
   "target": 1280,
-  "v": 3
- },
- "https://static.beebom.com/wp-content/uploads/2026/12/unlock-gold-camo-in-gta-6.jpeg?w=1200&quality=75": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://static.cnbetacdn.com/article/2026/1211/5b69f71babb9f3b.webp": {
@@ -6614,12 +6638,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.hGKzXJ4fGGewOvcbfzIWxw&pid=News&w=1200": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
   "h": 366,
@@ -6676,6 +6694,52 @@
   "h": 507,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.qX5n6h8IOEFiVFzQiqYhRg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.522,
+  "local": "pics/47dbfcc41cda140e.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    17,
+    14,
+    18,
+    3,
+    7,
+    11,
+    3,
+    12,
+    9,
+    4,
+    1,
+    2
+   ],
+   [
+    6,
+    7,
+    12,
+    14,
+    11,
+    6,
+    8,
+    7,
+    10,
+    10,
+    9,
+    2
+   ]
+  ],
+  "c": "#8f8f93",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.qilyO7OOD5Lqds5C0sP1lg&pid=News&w=700": {
   "w": 700,
@@ -6784,12 +6848,6 @@
    0.788,
    0.718
   ]
- },
- "https://www.bing.com/th?id=ONUT.tgQx1WV8vKQUT7DP0tz9gw&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.u8SgPJdWjDRvwW1eKnobNQ&pid=News&w=480": {
   "w": 480,
@@ -7566,6 +7624,52 @@
   "k": null,
   "p": null
  },
+ "https://wx3.sinaimg.cn/orj480/002diGk7ly8ik5wmo2oz3j60u014040j02.jpg": {
+  "w": 1080,
+  "h": 1440,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/46c815486f28e776.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    1,
+    8,
+    9,
+    1,
+    22,
+    10,
+    1,
+    8,
+    4,
+    11,
+    17
+   ],
+   [
+    12,
+    9,
+    6,
+    6,
+    8,
+    7,
+    13,
+    10,
+    6,
+    7,
+    7,
+    9
+   ]
+  ],
+  "c": "#856239",
+  "k": null,
+  "p": null
+ },
  "https://wx4.sinaimg.cn/orj480/008w1153ly1ijwpek936wj30k00zkwgh.jpg": {
   "w": 720,
   "h": 1280,
@@ -7672,12 +7776,6 @@
    0.818
   ],
   "p": null
- },
- "https://x0.ifengimg.com/res/2026/0F61DA1B865E4AD828B56027B6AB72F56F9672AB_size63_w1080_h459.jpg": {
-  "w": 1080,
-  "h": 459,
-  "target": 1280,
-  "v": 3
  },
  "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
   "w": 900,

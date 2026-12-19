@@ -8,7 +8,8 @@
    "refs": [
     1,
     7,
-    15
+    15,
+    22
    ],
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1"
   },
@@ -19,7 +20,9 @@
    "weight": "normal",
    "refs": [
     5,
-    8
+    8,
+    19,
+    23
    ]
   },
   {
@@ -41,26 +44,28 @@
    ]
   },
   {
-   "headline": "Avengers: Secret Wars: Noah Jupe's Mystery Role Has Been Confirmed",
-   "highlight": "Noah Jupe's Mystery Role",
+   "headline": "Marvel Reportedly Paused ‘Avengers: Doomsday’ Filming for Weeks of Script Rewrites",
+   "highlight": "Paused",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    29,
+    20
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 15,
+  "漫威电影": 35,
   "FROM": 7,
-  "GTA 6": 6,
-  "周杰伦": 5,
+  "GTA 6": 14,
+  "周杰伦": 9,
   "哈利波特剧集": 3,
   "猫用品": 2,
   "A2O LITE": 1,
   "The Mandalorian": 1,
   "チェーンソーマン": 1,
-  "滑雪": 1
+  "滑雪": 1,
+  "三星手机": 3
  },
  "FROM": [
   {
@@ -124,12 +129,21 @@
    ]
   },
   {
-   "headline": "How to Get Gold Camo in GTA 6 (Shootist Trophy/Achievement Guide)",
-   "highlight": "Gold Camo",
+   "headline": "Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
+   "highlight": "Collectible Figures",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    12
+   ]
+  },
+  {
+   "headline": "《Grand Theft Auto 6》歌曲：Overmono 創作超過 50 首",
+   "highlight": "Overmono",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
@@ -153,21 +167,12 @@
    ]
   },
   {
-   "headline": "男子看周杰伦演唱会，散场找不到自己的电动车了，一按钥匙整片车都响了",
-   "highlight": "",
+   "headline": "周杰伦二十首歌进年度top50，华语乐坛黄金时代歌手撑榜单",
+   "highlight": "二十首歌进年度top50",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
-   ]
-  },
-  {
-   "headline": "住四年多的豪宅被收回！周杰伦妻子昆凌以“卖房”为由请王子搬走",
-   "highlight": "昆凌",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    3
+    7
    ]
   }
  ],
@@ -252,6 +257,35 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27 Ultra Release Date: Samsung’s Price Problem Gets Worse",
+   "highlight": "Price Problem",
+   "blurb": "The Galaxy S27 Ultra is tipped to cost more but miss a key speed upgrade, while the cheaper Galaxy S27 Pro reportedly gets more.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Pro’s Screen Size Finally Becomes Clear",
+   "highlight": "Screen Size",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "SamMobile Daily Recap, December 18, 2026: A possible Galaxy S27 memory letdown, Galaxy A38 design, and more",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
