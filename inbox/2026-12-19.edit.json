@@ -56,7 +56,8 @@
     36,
     19,
     75,
-    77
+    77,
+    137
    ]
   },
   {
@@ -76,23 +77,25 @@
     85,
     80,
     110,
-    121
+    121,
+    141,
+    150
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 136,
-  "GTA 6": 68,
-  "三星手机": 52,
+  "漫威电影": 154,
+  "GTA 6": 76,
+  "三星手机": 60,
   "哈利波特剧集": 15,
   "FROM": 11,
   "周杰伦": 24,
-  "チェーンソーマン": 22,
+  "チェーンソーマン": 26,
   "绝区零": 10,
   "A2O LITE": 11,
-  "ILLIT": 6,
+  "ILLIT": 11,
   "MMORPG 新作": 7,
-  "dota2": 8,
+  "dota2": 13,
   "The Mandalorian": 3,
   "滑雪": 6,
   "猫用品": 6,
@@ -113,7 +116,9 @@
    "refs": [
     14,
     24,
-    20
+    20,
+    72,
+    70
    ],
    "image": "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768"
   },
@@ -197,7 +202,9 @@
     37,
     42,
     43,
-    44
+    44,
+    54,
+    59
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-080816.jpg"
   },
@@ -212,7 +219,9 @@
     9,
     19,
     28,
-    39
+    39,
+    57,
+    58
    ]
   },
   {
@@ -241,7 +250,8 @@
    "refs": [
     6,
     46,
-    52
+    52,
+    60
    ]
   },
   {
@@ -257,7 +267,8 @@
     45,
     47,
     48,
-    51
+    51,
+    56
    ]
   }
  ],
@@ -428,7 +439,10 @@
     12,
     15,
     18,
-    21
+    21,
+    23,
+    24,
+    25
    ],
    "image": "https://www.sankei.com/resizer/v2/5VFYCFEXE5OPDDWBQXPAICO2BY.jpg?auth=63a4919e74bb6ffed6eb62c08ac6dbe57cf6a43e0d2adbd5596c41bdbc2088cc&quality=50&smart=true&width=1200&height=675"
   },
@@ -441,7 +455,8 @@
     11,
     10,
     9,
-    13
+    13,
+    26
    ]
   },
   {
@@ -600,6 +615,25 @@
    "refs": [
     5
    ]
+  },
+  {
+   "headline": "HANA・JISOO＆MOMOKA、ILLIT公演にサプライズ登場 会場どよめき＆歓声",
+   "highlight": "サプライズ登場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "아일릿 ‘체포하겠어’ 음악방송 8관왕 등극",
+   "highlight": "8관왕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    11
+   ]
   }
  ],
  "MMORPG 新作": [
@@ -661,7 +695,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
@@ -680,6 +715,25 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  },
+  {
+   "headline": "Indonesia Faces Belarus in 2026 IESF Dota 2 Championship Final",
+   "highlight": "Indonesia Faces Belarus",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    9
+   ]
+  },
+  {
+   "headline": "Team Liquid, champion of DreamLeague Season 30 in Dota 2",
+   "highlight": "champion of DreamLeague Season 30",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
    ]
   }
  ],
