@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-17T22:50:59+00:00",
-"text": "2026-12-18 第 2 バッチを出刊：绝区零（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 1,314・キャッシュ読み 18.2万・出力 963",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.67,
-"mem_total": 16868507648,
-"mem_free": 15858798592,
-"disk_used": 10465677312,
-"disk_free": 63344844800,
-"disk_total": 73810522112,
-"peak": 728768512
-},
-"batch": 2,
-"boards": [
-"绝区零"
-],
-"stories": 1,
-"left": 0,
-"edited": 14,
-"run": 1797547062.3307297,
-"tok": {
-"in": 3,
-"cw": 1311,
-"cr": 181505,
-"out": 963,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 183782,
-"secs": 797,
-"run_tok": {
-"in": 19,
-"cw": 62436,
-"cr": 747146,
-"out": 4286,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-17T23:41:44+00:00",
 "text": "2026-12-18 第 1 バッチを出刊：MMORPG 新作（1 版面・0 本・残り 1 版面） · token 新規入力 4.3万・キャッシュ読み 36.3万・出力 1,271",
 "level": "ok",
@@ -2156,5 +2115,49 @@
 "calls": 11,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-19T05:32:44+00:00",
+"text": "2026-12-19 第 1 バッチを出刊：GTA 6、ILLIT、MMORPG 新作、The Mandalorian、Vaundy、gelato pique ほか 7（13 版面・47 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 92.3万・出力 4,507",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.53,
+"mem_total": 16868478976,
+"mem_free": 15928623104,
+"disk_used": 10458079232,
+"disk_free": 63352442880,
+"disk_total": 73810522112,
+"peak": 629227520
+},
+"batch": 1,
+"boards": [
+"GTA 6",
+"ILLIT",
+"MMORPG 新作",
+"The Mandalorian",
+"Vaundy",
+"gelato pique",
+"あつ森",
+"ぐでたま",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"漫威电影",
+"猫用品"
+],
+"stories": 47,
+"left": 0,
+"edited": 20,
+"run": null,
+"tok": {
+"in": 27,
+"cw": 53631,
+"cr": 922756,
+"out": 4507,
+"calls": 14,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 980921
 }
 ]
