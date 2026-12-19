@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-19T17:19:59+00:00",
+ "checked": "2026-12-19T17:18:01+00:00",
  "fired": {
   "at": "2026-12-19T17:19:59+00:00",
   "results": {
@@ -154,6 +154,29 @@
     "sig": "eeea24e6b70d"
    },
    "items": [
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:台風・天気",
+    "lib:牧野植物園",
+    "lib:美術館の企画展"
+   ],
+   "last_batch": "2026-12-19T16:41:36+00:00",
+   "last_error": {},
+   "need": true,
+   "prog": 7,
+   "prog_day": "2026-12-20",
+   "ripe": [],
+   "sig": "aa3f9f31eed1",
+   "token_cap": 1000000,
+   "tokens_today": 19933,
+   "why": "整理待ちの記事 30 件（5 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+  },
+  "emblem": {
+   "claude": false,
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
     "A2O LITE",
     "FROM",
     "GTA 6",
