@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-17T23:48:52+00:00",
-"text": "2026-12-18 第 2 バッチを出刊：猫用品（1 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 1,160・キャッシュ読み 7.3万・出力 389",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 1.03,
-"mem_total": 16868507648,
-"mem_free": 16037285888,
-"disk_used": 10464632832,
-"disk_free": 63345889280,
-"disk_total": 73810522112,
-"peak": 504995840
-},
-"batch": 2,
-"boards": [
-"猫用品"
-],
-"stories": 0,
-"left": 0,
-"edited": 16,
-"run": 1797550678.616927,
-"tok": {
-"in": 2,
-"cw": 1158,
-"cr": 72510,
-"out": 389,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 74059,
-"secs": 654,
-"run_tok": {
-"in": 14,
-"cw": 44348,
-"cr": 435440,
-"out": 1660,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-18T01:09:43+00:00",
 "text": "2026-12-18 第 1 バッチを出刊：MMORPG 新作、The Mandalorian、dota2、ぐでたま、哈利波特剧集、滑雪 ほか 1（7 版面・17 本・残り 4 版面） · token 新規入力 4.9万・キャッシュ読み 67.2万・出力 1,943",
 "level": "ok",
@@ -2159,5 +2118,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 400060
+},
+{
+"at": "2026-12-19T07:36:04+00:00",
+"text": "2026-12-19 第 2 バッチを出刊：Astrae Oratio（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 1,873・キャッシュ読み 14.4万・出力 810",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.5,
+"mem_total": 16868483072,
+"mem_free": 15862034432,
+"disk_used": 10468790272,
+"disk_free": 63341731840,
+"disk_total": 73810522112,
+"peak": 716320768
+},
+"batch": 2,
+"boards": [
+"Astrae Oratio"
+],
+"stories": 2,
+"left": 0,
+"edited": 20,
+"run": 1797665007.4019928,
+"tok": {
+"in": 4,
+"cw": 1869,
+"cr": 143798,
+"out": 810,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 146481,
+"secs": 757,
+"run_tok": {
+"in": 16,
+"cw": 43712,
+"cr": 500270,
+"out": 2543,
+"calls": 8,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
