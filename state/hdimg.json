@@ -844,6 +844,12 @@
   "target": 720,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/158152/6b218c79f2409.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.juksy.com/files/articles/158881/6b25e68ae033d.png": {
   "w": 1200,
   "h": 628,
@@ -1644,6 +1650,12 @@
  "https://games.gg/api/og/content/?kind=news&key=%E5%B4%A9%E5%A3%8A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%AB48%E3%81%A7%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%8C12%E6%9C%8823%E6%97%A5%E9%96%8B%E5%B9%95&lang=ja&u=tpzjhn&v=3": {
   "w": 1200,
   "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://getnavi.jp/wp-content/uploads/2026/12/41p-Db7dZJL._AC_SY879_.jpg": {
+  "w": 667,
+  "h": 879,
   "target": 1280,
   "v": 3
  },
@@ -2851,6 +2863,12 @@
   "v": 3,
   "blur": 0.395
  },
+ "https://immagini.unionesarda.it/version/c:Y2E2YzUwN2QtMDFjOC00:YWY3NzFlMjUtNTQzOS00/image.jpg?w=1200&f=16%3A9&q=0.85": {
+  "w": 1200,
+  "h": 678,
+  "target": 1280,
+  "v": 3
+ },
  "https://inews.gtimg.com/news_ls/OTTadcW-LGf_c0RIFRp0J7-qdFLb6W54SYsIir4-VcfWgAA_640360/0": {
   "w": 640,
   "h": 360,
@@ -4041,6 +4059,52 @@
    0.943,
    0.707
   ],
+  "p": null
+ },
+ "https://news.walkerplus.com/article/64449/359930_615.jpg": {
+  "w": 615,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.552,
+  "local": "pics/a9321b1297a4e45c.webp",
+  "out": [
+   1280,
+   833
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    9,
+    10,
+    11,
+    9,
+    8,
+    11,
+    9,
+    10,
+    12,
+    5,
+    2
+   ],
+   [
+    6,
+    7,
+    11,
+    11,
+    9,
+    11,
+    8,
+    9,
+    11,
+    10,
+    6,
+    1
+   ]
+  ],
+  "c": "#c47b37",
+  "k": null,
   "p": null
  },
  "https://news.walkerplus.com/article/69154/387994_615.jpg": {
@@ -7033,57 +7097,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.WPXwe3x3_yUL5fyxHiXMFw&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.56,
-  "local": "pics/6bfa04529af7b912.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    10,
-    10,
-    19,
-    13,
-    6,
-    8,
-    9,
-    10,
-    4,
-    2,
-    3
-   ],
-   [
-    9,
-    10,
-    8,
-    6,
-    6,
-    20,
-    8,
-    7,
-    7,
-    5,
-    7,
-    7
-   ]
-  ],
-  "c": "#54575b",
-  "k": [
-   0.433,
-   0.424,
-   0.597,
-   0.505
-  ],
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7490,13 +7503,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.vpKkO3jHeCVMf6GkM6a-zA&pid=News&w=1200": {
-  "w": 394,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.283
- },
  "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700": {
   "w": 700,
   "h": 400,
@@ -7760,6 +7766,12 @@
  "https://www.disneydining.com/wp-content/uploads/2024/10/the-acolyte-osha-qimir.jpg": {
   "w": 1200,
   "h": 600,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.engadget.com/img/gallery/5-of-the-most-useful-one-ui-apps-built-into-your-samsung-galaxy-phone/l-intro-1796672023.jpg": {
+  "w": 1600,
+  "h": 899,
   "target": 1280,
   "v": 3
  },
