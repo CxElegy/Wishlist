@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-19T02:18:10+00:00",
+ "changed": true,
+ "checked": "2026-12-19T02:41:27+00:00",
  "fired": {
   "at": "2026-12-18T23:55:35+00:00",
   "results": {
@@ -171,11 +171,20 @@
    "need": true,
    "prog": 282,
    "prog_day": "2026-12-19",
-   "ripe": [],
-   "sig": "29a3543f5f38",
+   "ripe": [
+    "Astrae Oratio",
+    "FROM",
+    "The Mandalorian",
+    "Vaundy",
+    "あつ森",
+    "哈利波特剧集",
+    "滑雪",
+    "绝区零"
+   ],
+   "sig": "2830fa4f8bed",
    "token_cap": 1000000,
    "tokens_today": 263431,
-   "why": "整理待ちの記事 22 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 22 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
