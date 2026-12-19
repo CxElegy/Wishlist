@@ -850,12 +850,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/158881/6b25e68ae033d.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://assets.juksy.com/files/articles/158981/6b257a0401a26.png": {
   "w": 1200,
   "h": 628,
@@ -1169,12 +1163,6 @@
   "w": 1200,
   "h": 670,
   "target": 720,
-  "v": 3
- },
- "https://cdn.gamemeca.com/gmdata/0001/785/723/gm650419_sh.webp": {
-  "w": 1200,
-  "h": 670,
-  "target": 1280,
   "v": 3
  },
  "https://cdn.gamemeca.com/gmdata/0001/785/938/gm616315_thumb__M__.webp": {
@@ -4061,52 +4049,6 @@
   ],
   "p": null
  },
- "https://news.walkerplus.com/article/64449/359930_615.jpg": {
-  "w": 615,
-  "h": 400,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.552,
-  "local": "pics/a9321b1297a4e45c.webp",
-  "out": [
-   1280,
-   833
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    9,
-    10,
-    11,
-    9,
-    8,
-    11,
-    9,
-    10,
-    12,
-    5,
-    2
-   ],
-   [
-    6,
-    7,
-    11,
-    11,
-    9,
-    11,
-    8,
-    9,
-    11,
-    10,
-    6,
-    1
-   ]
-  ],
-  "c": "#c47b37",
-  "k": null,
-  "p": null
- },
  "https://news.walkerplus.com/article/69154/387994_615.jpg": {
   "w": 615,
   "h": 402,
@@ -5859,7 +5801,7 @@
  "https://sammyguru.com/wp-content/uploads/2026/10/Galaxy-S25-FE-SammyGuru-1-scaled.jpg": {
   "w": 2880,
   "h": 1620,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://sammyguru.com/wp-content/uploads/2026/11/Galaxy-S27-Pro-and-S27-Ultra-dummy-units-2.jpg": {
