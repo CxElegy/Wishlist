@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "edit_sig": "b98936a34b2b",
+ "edit_sig": "cea1df26f318",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -1155,22 +1155,6 @@
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-16",
-     "n": 3,
-     "source": "リアルサウンド",
-     "title": "『アストラエ・オラティオ』主要キャラ情報公開 舞台となる「特区庁」の設定も明らかに",
-     "url": "https://realsound.jp/tech/2026/05/post-2392337.html"
-    },
-    {
-     "date": "2026-12-14",
-     "n": 4,
-     "source": "경향게임스",
-     "title": "[AGF 2026] ‘아스오라’ 임종규 디렉터 “20년 뒤에도 기억하는 게임 I·P 되길”",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRzJRNmxPYWZIeFFFeTFISEtkcXBZVHZqd3k2b2dNYW9VTTZWelhOdElJV1NLTGZMLVFkV3p4VGVuWWxSdkVYZl9RNzY5UHA2dGFFSkJkTnRwZTA5aXgtR2oyN2YzaGJudkFPZQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -1185,12 +1169,32 @@
     },
     {
      "blurb": "",
+     "date": "2026-12-16",
+     "headline": "『アストラエ・オラティオ』主要キャラ情報公開 舞台となる「特区庁」の設定も明らかに",
+     "highlight": "",
+     "image": "https://realsound.jp/wp-content/uploads/2026/05/20260512-astraeoratio-99.jpg",
+     "image_via": "og:image",
+     "url": "https://realsound.jp/tech/2026/05/post-2392337.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-19",
      "headline": "벌써 11개 클랜에 34명! 엔씨 '아스오라' 슈린가쿠인 차기간부회 키 비주얼 공개",
      "highlight": "키 비주얼 공개",
      "image": "https://cdn.duckhub.co.kr/news/photo/202612/3082_14000_821.jpg",
      "image_via": "og:image",
      "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3082",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-14",
+     "headline": "[AGF 2026] ‘아스오라’ 임종규 디렉터 “20년 뒤에도 기억하는 게임 I·P 되길”",
+     "highlight": "",
+     "image": "https://cdn.khgames.co.kr/news/photo/202612/311063_319847_649.jpg",
+     "image_via": "og:image",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311063",
      "weight": "normal"
     }
    ],
