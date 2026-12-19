@@ -76,20 +76,21 @@
   "漫威电影": 95,
   "GTA 6": 51,
   "三星手机": 26,
-  "哈利波特剧集": 10,
-  "FROM": 7,
+  "哈利波特剧集": 12,
+  "FROM": 9,
   "周杰伦": 10,
   "チェーンソーマン": 17,
-  "绝区零": 6,
+  "绝区零": 8,
   "A2O LITE": 8,
   "ILLIT": 3,
   "MMORPG 新作": 6,
   "dota2": 3,
   "The Mandalorian": 2,
-  "滑雪": 2,
+  "滑雪": 4,
   "猫用品": 2,
   "あつ森": 1,
-  "ぐでたま": 1
+  "ぐでたま": 1,
+  "Vaundy": 2
  },
  "GTA 6": [
   {
@@ -248,11 +249,12 @@
    "image": "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768"
   },
   {
-   "headline": "Harry Potter TV series premieres in London without fans or J.K. Rowling",
+   "headline": "ドラマ「ハリー・ポッター」プレミア上映、新スネイプに歓声 ─ 「不穏なスネイプを完璧に演じている」",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    12,
     10,
     7
    ]
@@ -295,7 +297,8 @@
    "refs": [
     4,
     3,
-    1
+    1,
+    6
    ],
    "image": "https://thestreamable.com/media/pages/news/from-mgm-plus-netflix-bounce/3c70a80478-1797601188/from-netflix-bump-1536x864-crop.jpg"
   },
@@ -307,16 +310,17 @@
    "refs": [
     2,
     5,
-    7
+    7,
+    8
    ]
   },
   {
-   "headline": "The Best Thing About 'From' Becoming a Massive Hit Is That It Happened Too Late",
-   "highlight": "",
+   "headline": "Netflix & MGM+ Reportedly Teaming Up For From Sequel Series",
+   "highlight": "Sequel Series",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    9
    ]
   }
  ],
@@ -426,7 +430,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    7
    ]
   },
   {
@@ -598,6 +603,55 @@
    "highlight": "常設店が梅田にオープン",
    "blurb": "",
    "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "川口春奈「皆さんにとって大切な作品になってほしい」 「ママせか」大ヒット御礼舞台挨拶、Vaundyからお祝いコメントも",
+   "highlight": "Vaundyからお祝いコメント",
+   "blurb": "「ママせか」大ヒット御礼舞台挨拶で、Vaundyからお祝いコメントが届いた。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Vaundy、スペシャル予告主題歌「しわあわせ」フルver.",
+   "highlight": "「しわあわせ」フルver.",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "「まったく雪がない」スキー場をオープンできない…「ここまでの事態は初」関係者は困惑",
+   "highlight": "「ここまでの事態は初」",
+   "blurb": "長野市の戸隠スキー場は雪がなく営業開始を延期、関係者は「ここまでの事態は初」と困惑している。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "「大山マウンテンリゾート」として新たな体制でスキー場開き 雪不足のためオープンは延期に",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "TOKI RESORT HAKUBA 重新開幕，新增卡拉OK、飛鏢與健身房；三家白馬村飯店將於12 月 19 日展開冬季營運",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     1
    ]
