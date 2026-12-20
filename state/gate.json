@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-20T01:30:55+00:00",
+ "changed": false,
+ "checked": "2026-12-20T01:35:25+00:00",
  "fired": {
-  "at": "2026-12-20T00:34:05+00:00",
+  "at": "2026-12-20T01:35:25+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -139,19 +139,19 @@
    "edit": 13
   },
   "2026-12-20": {
-   "edit": 5
+   "edit": 6
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-20T00:34:05+00:00",
+    "at": "2026-12-20T01:35:25+00:00",
     "attempts": 1,
     "day": "2026-12-20",
-    "prog": 105,
-    "resp": "cse_01W4x6f5aGNtU5Unwb9stie4",
-    "sig": "75ec983b30df"
+    "prog": 173,
+    "resp": "",
+    "sig": "4916d2999b74"
    },
    "items": [
     "GTA 6",
