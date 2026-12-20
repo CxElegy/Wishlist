@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T12:35:28+00:00",
+ "checked": "2026-12-20T13:18:24+00:00",
  "fired": {
   "at": "2026-12-20T12:35:28+00:00",
   "results": {
@@ -154,31 +154,29 @@
     "sig": "5ebc3354619e"
    },
    "items": [
-    "ILLIT",
     "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:ブラッククローバー 第2期",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:貸した魔力は【リボ払い】で強制徴収",
+    "lib:BTS",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:スプラトゥーン3",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:原神",
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-20T12:15:30+00:00",
+   "last_batch": "2026-12-20T12:41:39+00:00",
    "last_error": {},
    "need": true,
-   "prog": 397,
+   "prog": 406,
    "prog_day": "2026-12-20",
-   "ripe": [
-    "ILLIT",
-    "dota2"
-   ],
-   "sig": "5ebc3354619e",
+   "ripe": [],
+   "sig": "54146daa67c4",
    "token_cap": 1000000,
-   "tokens_today": 624051,
-   "why": "整理待ちの記事 68 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 666510,
+   "why": "整理待ちの記事 100 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -566,12 +564,12 @@
    "runs": 13
   },
   "2026-12-20": {
-   "batches": 41,
-   "cr": 13136551,
-   "cw": 569827,
-   "in": 345,
-   "out": 53879,
-   "runs": 12
+   "batches": 42,
+   "cr": 13500777,
+   "cw": 610935,
+   "in": 357,
+   "out": 55218,
+   "runs": 13
   }
  }
 }
