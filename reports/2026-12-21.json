@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "d2f2b8effb44",
+ "edit_sig": "c4eb42de8c3e",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -512,17 +512,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-20",
-     "n": 1,
-     "source": "LINE TODAY",
-     "title": "討論牆 | 直擊／Vaundy小巨蛋開唱嗨翻2.6萬台粉！狂喊4次台語「多謝」 突襲開IG直播獻全世界",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DWnQxaWVLVVhla2NjZk1EOERvWWoyeVRQWjIwUm1EeVpobW5HWkkwaG55bkJTeFRvSUN0Y2pXSEx4VWdfaHJPSkd5X2ZjUW1QczJzcFJpRVdNeHJPXzNSTEk2UDQ?oc=5"
+     "headline": "直擊／Vaundy小巨蛋開唱嗨翻2.6萬台粉！狂喊4次台語「多謝」 突襲開IG直播獻全世界",
+     "highlight": "2.6萬台粉",
+     "image": "https://today-obs.line-scdn.net/0hYraAIv4aBl1cOBrdjJd5CmRuCixvXhxUfldJOyttWDpwFEVeYAtVPnk6WHF5DEgPfFobO3A9WWR5CUFcNw/w1200",
+     "image_via": "og:image",
+     "url": "https://today.line.me/tw/v3/posts/list/article/DRjXzMW",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
