@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "8c7473499521",
+ "edit_sig": "ee179795f51d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,15 +75,6 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 2,
-     "source": "Games Press",
-     "title": "First-time solo developer readies fantasy MMO Ocheck’s Gates for Steam beta",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdDZ1NFQ3MVZkaTNJWVdCcmdZQnpNNjNkWkc0S2RIT2FBZ3JCdlZweXBVeE1FNVl4bDNBRnotQWxKMmtUWXRPN1duQXhONHZIbk1Lc09uMG9aaHI2QzdEV0J0QndRbl9rSmQ5eEljYWZiS2lmbV9KNTdwMlRlRVVFRncwOXF4VExyZHQ1RF9yYU0yRkNXVzZYeGNEWDh3Zw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -95,6 +86,17 @@
      "image_via": "转载 www.msn.com（Bing 缩略图）",
      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "First-time solo developer readies fantasy MMO Ocheck’s Gates for Steam beta",
+     "highlight": "Steam beta",
+     "image": null,
+     "source": "Games Press",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.gamespress.com&sz=128",
+     "url": "https://www.gamespress.com/First-time-solo-developer-readies-fantasy-MMO-Ochecks-Gates-for-Steam-",
+     "weight": "normal"
     }
    ],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
@@ -790,22 +792,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-20",
-     "n": 2,
-     "source": "Howl.link",
-     "title": "A2O LITE Fansite Fancams",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85UFNxY2V4YmFjRnJELXJQRTk4TkVNbHNQTkc3SEptdEsySFNLektxWmlXanA4Um1sR2ww?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 3,
-     "source": "微博",
-     "title": "a2olite新歌AO首唱！ ​​​​",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iTXFIeFBoY21NVzhrT2xVQmZHbk05cDJoSEZoeFEyRG02MTlqeTJNdGxjT3ZhMDk5ZWx2RlNsZm5NVTRIVzdja2NaSS1lU013dUxBakJTOWZfcFhKOWxlUEM3M1ZVdTBCazVKYg?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -817,6 +803,16 @@
      "image_via": "正文图（本站保存）",
      "url": "https://www.sina.cn/news/detail/5377947599114703.html",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "headline": "a2olite新歌AO首唱！",
+     "highlight": "新歌AO首唱",
+     "image": "https://wx4.sinaimg.cn/orj480/006LwERtgy1ik59usrwrvj30zk0k0q4b.jpg",
+     "image_via": "og:image（本站保存）",
+     "url": "https://weibo.com/2/detail/5377564556396648?utm_source=music",
+     "weight": "normal"
     }
    ],
    "subtitle": "",

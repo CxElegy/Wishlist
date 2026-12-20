@@ -93,14 +93,14 @@
   "周杰伦": 30,
   "哈利波特剧集": 10,
   "猫用品": 4,
-  "A2O LITE": 1,
+  "A2O LITE": 3,
   "The Mandalorian": 1,
   "チェーンソーマン": 38,
   "滑雪": 13,
   "三星手机": 22,
   "dota2": 34,
   "ILLIT": 7,
-  "MMORPG 新作": 1,
+  "MMORPG 新作": 2,
   "绝区零": 4,
   "Vaundy": 1,
   "星巴克马克杯": 3
@@ -367,6 +367,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "a2olite新歌AO首唱！",
+   "highlight": "新歌AO首唱",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
@@ -720,6 +729,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "First-time solo developer readies fantasy MMO Ocheck’s Gates for Steam beta",
+   "highlight": "Steam beta",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ],
