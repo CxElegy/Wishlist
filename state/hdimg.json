@@ -411,6 +411,52 @@
   ],
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/006kvRjAly1ik7ahuwn7sj31hj0u1e81.jpg": {
+  "w": 1927,
+  "h": 1081,
+  "target": 720,
+  "v": 3,
+  "local": "pics/19b22f55286908e7.webp",
+  "out": [
+   1280,
+   718
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    17,
+    9,
+    5,
+    12,
+    11,
+    11,
+    9,
+    11,
+    6,
+    2,
+    3,
+    2
+   ],
+   [
+    12,
+    3,
+    4,
+    6,
+    10,
+    6,
+    4,
+    7,
+    7,
+    8,
+    14,
+    20
+   ]
+  ],
+  "c": "#35404d",
+  "k": null,
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/008eZAxIly1ik6huikxmvj30yb298x5q.jpg": {
   "w": 1235,
   "h": 2924,
@@ -963,21 +1009,15 @@
   "target": 720,
   "v": 3
  },
- "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Man-Season-2-Assassins-Arc-Summer-2027-Anime.jpg": {
-  "w": 2400,
-  "h": 1350,
-  "target": 1280,
-  "v": 3
- },
- "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Man-Season-2-Assassins-Arc-Summer-2027-Anime.jpg?resize=2000,1125": {
-  "w": 2000,
-  "h": 1125,
-  "target": 1280,
-  "v": 3
- },
  "https://comicbookmovie.com/images/articles/banners/avengers-doomsday-tickets-are-more-expensive-than-dune-part-three-heres-how-much-youll-have-to-pay-ab231486.jpg": {
   "w": 1500,
   "h": 844,
+  "target": 720,
+  "v": 3
+ },
+ "https://comicbookmovie.com/images/articles/banners/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-ab231602.jpg": {
+  "w": 1600,
+  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -1002,6 +1042,12 @@
  "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
   "w": 5000,
   "h": 3334,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA9ZHS1CNQFCB3YKFY3C1R0D/20261220_150131_2287657022.webp": {
+  "w": 4525,
+  "h": 3016,
   "target": 720,
   "v": 3
  },
@@ -1117,6 +1163,52 @@
   "target": 720,
   "v": 3
  },
+ "https://enterjam.com/wp-content/uploads/2026/12/g2_still02.jpg": {
+  "w": 576,
+  "h": 384,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.433,
+  "local": "pics/b459f90dbde02845.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    7,
+    11,
+    5,
+    16,
+    6,
+    13,
+    5,
+    12,
+    9,
+    8,
+    6
+   ],
+   [
+    15,
+    13,
+    10,
+    13,
+    9,
+    4,
+    1,
+    1,
+    8,
+    11,
+    9,
+    6
+   ]
+  ],
+  "c": "#47394d",
+  "k": null,
+  "p": null
+ },
  "https://entertainimg.kbsmedia.co.kr/cms/uploads/CONTENTS_20261218234140_ce683c9a8cdcb55aebefeffd137a894d_1.png": {
   "w": 1518,
   "h": 880,
@@ -1171,6 +1263,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gamedrive.jp/img/common/editorial/chainsaw-kv-clean-1db546bde269dbcd95561250.png": {
+  "w": 1228,
+  "h": 1736,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E6%94%BB%E7%95%A5%E3%83%91%E3%83%83%E3%83%81742%E3%81%AE%E6%96%B0%E8%A6%8F%E5%89%8A%E9%99%A4%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0&lang=ja&u=tqbjo4&v=3": {
   "w": 1200,
   "h": 630,
@@ -1196,6 +1294,12 @@
   "v": 3
  },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness%E9%9B%A3%E6%98%93%E5%BA%A6cogs%E5%A0%B1%E9%85%AC%E3%81%BE%E3%81%A8%E3%82%81&lang=ja&u=tqbhdk&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://games.gg/api/og/content/?kind=guide&key=gta-6-bug-%E6%B8%85%E5%96%AE%E7%9B%AE%E5%89%8D%E7%99%BC%E7%8F%BE%E7%9A%84%E6%89%80%E6%9C%89%E5%95%8F%E9%A1%8C%E5%BD%99%E6%95%B4&lang=zh-Hant&u=tq9xc7&v=3": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -1782,6 +1886,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jY1dX.img": {
   "w": 1672,
   "h": 941,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jYAD7.img": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -4417,6 +4527,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/3b1ca671af8ddae9ade75dc5ae3e6c4308c4605f716d2c26503df0593500d618/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgotv_ctitv_com_tw_678%2Fb05ab25cac125fb7831f2c8f8d21e56a.jpg_up.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/484a3b28234936efda60f7695fbfd1609c540abda247f3a1d1320643dc979d99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsunmedia_664%2F5b3be4425e7a536ce5830afb5325f8b2.jpg_up.jpg": {
   "w": 1200,
   "h": 685,
@@ -4805,6 +4921,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers_doomsday.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-arthur-morgan-mod.jpg?&fit=crop": {
   "w": 1920,
   "h": 1080,
@@ -5156,6 +5278,12 @@
    0.647,
    0.425
   ]
+ },
+ "https://today-obs.line-scdn.net/0hzfiZzjI4JUlUIzgxPUVaHmx1KThnRT9AdkZuend3L3osDzYYPRB2KnkgKWVxQGRIdE0-KHFwfy4sRDYdag/w1200": {
+  "w": 1200,
+  "h": 676,
+  "target": 1280,
+  "v": 3
  },
  "https://us.oricon-group.com/upimg/detail/9000/9635/img660/shihei-lin.jpg": {
   "w": 440,
@@ -5747,6 +5875,57 @@
    0.037,
    0.938,
    1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.RlwyJgPpYElKiVH70OH1nw&pid=News&w=910": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.547,
+  "local": "pics/89428ad1937af9a5.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    8,
+    9,
+    18,
+    8,
+    8,
+    6,
+    9,
+    14,
+    13,
+    4,
+    2
+   ],
+   [
+    2,
+    5,
+    7,
+    6,
+    10,
+    13,
+    11,
+    10,
+    9,
+    11,
+    10,
+    8
+   ]
+  ],
+  "c": "#282f2b",
+  "k": null,
+  "p": [
+   0.14,
+   0.15,
+   0.837,
+   0.679
   ]
  },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
@@ -6507,6 +6686,12 @@
    0.406
   ]
  },
+ "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december20-finals-wec-dota-results-d5dae6a2e162.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-leaks.jpg": {
   "w": 1280,
   "h": 720,
@@ -6855,6 +7040,18 @@
   "w": 1024,
   "h": 576,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.vice.com/wp-content/uploads/sites/2/2026/12/GTA-6-Online-Could-Have-Crossplay-Between-PS5-and-Xbox-According-to-Datamine.png?w=1280": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Is-It-Snowing-in-GTA-6-Snow-Weather-Effect.png?w=1280": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-GTA-6-Money-Glitch-Lets-Players-Make-Millions-in-Minutes.jpg?w=1280": {
