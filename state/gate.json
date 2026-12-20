@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T20:34:14+00:00",
+ "checked": "2026-12-20T20:58:01+00:00",
  "fired": {
   "at": "2026-12-20T20:34:14+00:00",
   "results": {
@@ -166,6 +166,14 @@
     "Vaundy",
     "dota2",
     "gelato pique",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ラーメン",
+    "lib:東京ディズニーリゾート",
+    "lib:無印良品",
+    "lib:筋トレ",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
@@ -190,34 +198,33 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "b0c8d2889d10",
+   "sig": "39689cfd41d9",
    "token_cap": 1000000,
    "tokens_today": 115525,
-   "why": "整理待ちの記事 64 件（17 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 160 件（25 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+    "FROM",
     "GTA 6",
     "The Mandalorian",
-    "绝区零",
     "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "ad90c83e5942",
-   "waiting": [
-    "Astrae Oratio",
-    "FROM",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 10 版面（Actions で Python が埋める）・失敗 4 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
