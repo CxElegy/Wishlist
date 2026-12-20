@@ -232,7 +232,8 @@
   "绝区零": 5,
   "ぐでたま": 2,
   "Vaundy": 10,
-  "ILLIT": 4
+  "ILLIT": 4,
+  "FROM": 2
  },
  "三星手机": [
   {
@@ -453,6 +454,18 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "FROM Spinoff Update Finally Addressed by MGM After Netflix Domination",
+   "highlight": "",
+   "blurb": "MGM addressed the long-awaited FROM spinoff after the series' Netflix success.",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
    ]
   }
  ]
