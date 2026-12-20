@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T14:34:12+00:00",
+ "checked": "2026-12-20T15:21:36+00:00",
  "fired": {
   "at": "2026-12-20T14:34:12+00:00",
   "results": {
@@ -156,19 +156,18 @@
    "items": [
     "A2O LITE",
     "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:iPhone",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:台風・天気",
+    "lib:牧野植物園",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:転生したら剣でした 第2期",
     "ぐでたま",
     "チェーンソーマン",
     "三星手机",
@@ -178,46 +177,44 @@
     "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-20T12:41:39+00:00",
+   "last_batch": "2026-12-20T14:54:51+00:00",
    "last_error": {},
    "need": true,
-   "prog": 406,
+   "prog": 377,
    "prog_day": "2026-12-20",
    "ripe": [
     "GTA 6",
-    "ILLIT",
-    "チェーンソーマン",
     "周杰伦",
+    "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "b760e46a6866",
+   "sig": "070d14cc8dec",
    "token_cap": 1000000,
-   "tokens_today": 666510,
-   "why": "整理待ちの記事 141 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 720822,
+   "why": "整理待ちの記事 118 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "ぐでたま",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "e0b5e530aea1",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -582,12 +579,12 @@
    "runs": 13
   },
   "2026-12-20": {
-   "batches": 42,
-   "cr": 13500777,
-   "cw": 610935,
-   "in": 357,
-   "out": 55218,
-   "runs": 13
+   "batches": 44,
+   "cr": 14543236,
+   "cw": 661360,
+   "in": 386,
+   "out": 59076,
+   "runs": 14
   }
  }
 }
