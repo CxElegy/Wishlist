@@ -13,7 +13,13 @@
     10,
     12,
     28,
-    2
+    2,
+    40,
+    46,
+    48,
+    44,
+    47,
+    49
    ],
    "image": "https://www.bing.com/th?id=ONUT.RlwyJgPpYElKiVH70OH1nw&pid=News&w=910"
   },
@@ -36,7 +42,8 @@
     19,
     20,
     4,
-    33
+    33,
+    50
    ]
   },
   {
@@ -101,6 +108,15 @@
    "weight": "normal",
    "refs": [
     15
+   ]
+  },
+  {
+   "headline": "《GTA 6》NPC專屬眼鏡太香遭瘋搶 女髮配音歪樓求饒：記得錄我",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
    ]
   }
  ],
@@ -193,12 +209,12 @@
   }
  ],
  "_covered": {
-  "漫威电影": 35,
-  "GTA 6": 18,
+  "漫威电影": 52,
+  "GTA 6": 27,
   "チェーンソーマン": 11,
   "dota2": 7,
   "周杰伦": 7,
-  "三星手机": 5,
+  "三星手机": 10,
   "哈利波特剧集": 5,
   "A2O LITE": 3,
   "滑雪": 3,
@@ -206,7 +222,8 @@
   "gelato pique": 2,
   "绝区零": 2,
   "ぐでたま": 2,
-  "Vaundy": 1
+  "Vaundy": 10,
+  "ILLIT": 4
  },
  "三星手机": [
   {
@@ -227,6 +244,24 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Proは国内ではドコモ専売の可能性 認証通過が確認",
+   "highlight": "ドコモ専売の可能性",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Samsung ElectronicsのExynos、Galaxy S27 Ultra搭載を検討…Qualcomm独占体制に変化か",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -357,8 +392,45 @@
  ],
  "Vaundy": [
   {
+   "headline": "Vaundyが本作のために書き下ろした新曲「琥珀」が主題歌に決定！ポスタービジュアルも初解禁！",
+   "highlight": "新曲「琥珀」が主題歌に決定",
+   "blurb": "1月期金曜ドラマ『台風の目』（磯村勇斗主演）の主題歌にVaundyの新曲「琥珀」が決定。ポスタービジュアルも初解禁された。",
+   "weight": "lead",
+   "refs": [
+    10,
+    6,
+    8,
+    7,
+    4,
+    9,
+    2,
+    3,
+    5
+   ]
+  },
+  {
    "headline": "直擊／Vaundy小巨蛋開唱嗨翻2.6萬台粉！狂喊4次台語「多謝」 突襲開IG直播獻全世界",
    "highlight": "2.6萬台粉",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT、日本の伝説雑誌『FRUiTS』とコラボ 日本ストリートカルチャーで“ILLITコア”表現",
+   "highlight": "『FRUiTS』とコラボ",
+   "blurb": "ILLITが日本の伝説的ストリート雑誌『FRUiTS』とコラボし、日本のストリートカルチャーで“ILLITコア”を表現した。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "TXT, Stray Kids, ATEEZ, aespa, ILLIT, CORTIS, ENHYPEN, BTS, P1Harmony, And More Sweep Top Spots On Billboard World Albums Chart",
+   "highlight": "Billboard World Albums Chart",
    "blurb": "",
    "weight": "normal",
    "refs": [
