@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "9c24f2242182",
+ "edit_sig": "7cbb2d3d9353",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -493,33 +493,6 @@
    }
   },
   {
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
-   "facts": [],
-   "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 1,
-     "source": "Howl.link",
-     "title": "【#ゼンゼロ 】120周してもまだ出ないセヴェリアン単騎ベーグル図鑑埋め雑談",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OUzBGSHBhdVV5bEZ3N3RlM2p6XzhrMFFDMzJOeFFZY1h0V1M1cHJZQm9aVkVXdU9zQ1Y0?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "ゼンレスゾーンゼロ",
-   "theme": {
-    "accent": "#A9898A",
-    "alt_accent": "#856062",
-    "alt_bg": "#F2EDEE",
-    "alt_fg": "#1E1A18",
-    "bg": "#1E1516",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
@@ -891,6 +864,31 @@
     "alt_fg": "#1C1826",
     "bg": "#15131C",
     "fg": "#EEEAF4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
+   "facts": [],
+   "last": {
+    "date": "2026-12-19",
+    "headline": "[영상] 붕괴: 스타레일, '젠레스 존 제로' 협업 콘텐츠는 23일부터 적용",
+    "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63175"
+   },
+   "name": "绝区零",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "ゼンレスゾーンゼロ",
+   "theme": {
+    "accent": "#A9898A",
+    "alt_accent": "#856062",
+    "alt_bg": "#F2EDEE",
+    "alt_fg": "#1E1A18",
+    "bg": "#1E1516",
+    "fg": "#F4EEE4",
     "font": "serif",
     "split": true
    }
