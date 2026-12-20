@@ -5,6 +5,12 @@
   "target": 1280,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
+  "w": 1773,
+  "h": 2364,
+  "target": 1280,
+  "v": 3
+ },
  "http://n.sinaimg.cn/sinakd20261216ac/320/w480h640/20261216/e937-25b0ae142b642c565123e75d1af793ee.jpg": {
   "w": 480,
   "h": 640,
@@ -405,52 +411,6 @@
    0.976,
    0.901
   ]
- },
- "http://wx3.sinaimg.cn/middle/e9c088e7gy1ik66vaalkhj20u01g0n2d.jpg": {
-  "w": 1080,
-  "h": 1872,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/85ef48554c22f32d.webp",
-  "out": [
-   738,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    0,
-    18,
-    4,
-    4,
-    16,
-    4,
-    15,
-    12,
-    7,
-    10,
-    7,
-    2
-   ],
-   [
-    19,
-    6,
-    7,
-    11,
-    6,
-    11,
-    5,
-    10,
-    6,
-    9,
-    5,
-    5
-   ]
-  ],
-  "c": "#181c2e",
-  "k": null,
-  "p": null
  },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ijvehniiumj30u02tx1kx.jpg": {
   "w": 1080,
@@ -1195,6 +1155,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cinema.ne.jp/wp-content/uploads/2026/12/chainsaw-man-jump-festa-2027-0323-1024x683.jpg": {
+  "w": 1024,
+  "h": 683,
+  "target": 720,
+  "v": 3
+ },
  "https://cinema.ne.jp/wp-content/uploads/2026/12/csm-assassins-teaser.jpg": {
   "w": 842,
   "h": 1190,
@@ -1372,62 +1338,6 @@
   "h": 630,
   "target": 720,
   "v": 3
- },
- "https://enterjam.com/wp-content/uploads/2026/12/g4_group.jpg": {
-  "w": 576,
-  "h": 486,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.433,
-  "local": "pics/ceedb1cd8099ddf0.webp",
-  "out": [
-   1280,
-   1080
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    5,
-    4,
-    14,
-    36,
-    13,
-    2,
-    6,
-    4,
-    5,
-    5,
-    3
-   ],
-   [
-    2,
-    5,
-    5,
-    5,
-    3,
-    5,
-    4,
-    5,
-    11,
-    31,
-    22,
-    3
-   ]
-  ],
-  "c": "#5f5953",
-  "k": [
-   0.564,
-   0.802,
-   0.946,
-   0.882
-  ],
-  "p": [
-   0.059,
-   0.014,
-   1.0,
-   1.0
-  ]
  },
  "https://entertainimg.kbsmedia.co.kr/cms/uploads/CONTENTS_20261218234140_ce683c9a8cdcb55aebefeffd137a894d_1.png": {
   "w": 1518,
@@ -2232,12 +2142,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img.etimg.com/thumb/width-1200,height-675,imgsize-125972,resizemode-75,msid-136896275/entertainment/ott/chainsaw-man-season-2-when-will-new-season-air-see-assassins-arcs-release-window-trailer-crew-new-characters-and-what-to-expect.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://img.etimg.com/thumb/width-1200,height-675,imgsize-64384,resizemode-75,msid-136734951/entertainment/ott/who-is-arabella-stanton-the-new-hermione-in-hbos-harry-potter-series-12-year-old-hopes-to-meet-emma-watson-as-daniel-radcliff-and-rupert-grint-write-letters-to-new-cast.jpg": {
   "w": 1200,
   "h": 675,
@@ -2713,12 +2617,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.395
- },
- "https://inews.gtimg.com/news_ls/O3gCrenbYshcY45pQKOmZ5vcVUEdOV44dDAzRsYqxuTC4AA/0": {
-  "w": 1440,
-  "h": 1920,
-  "target": 1280,
-  "v": 3
  },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
   "w": 330,
@@ -7555,6 +7453,12 @@
  "https://www.disneydining.com/wp-content/uploads/2024/10/the-acolyte-osha-qimir.jpg": {
   "w": 1200,
   "h": 600,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.enewko.com/wp-content/uploads/2026/12/39735-illit-official-cdtv-arrest.jpg": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },

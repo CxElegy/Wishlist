@@ -22,6 +22,7 @@
   "https://gnn.gamer.com.tw/detail.php?sn=317096": "https://p2.bahamut.com.tw/B/2KU/30/236cde387dc866689453e35ac521kse5.JPG",
   "https://hea.china.com/hea/20261214/202612141995725.html": "https://techchina.nancai.net/2026/1119/36a6e06631b55b0.jpg",
   "https://hea.china.com/hea/20261215/202612151997029.html": "https://techchina.nancai.net/2026/1119/36a6e06631b55b0.jpg",
+  "https://k.sina.com.cn/article_1371631875_m51c1710303301cpii.html": "http://n.sinaimg.cn/sinakd20261220ac/532/w480h852/20261220/75db-d12bb82a15575b134dd57c9f22fef4b0.jpg",
   "https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u7jg.html": "http://n.sinaimg.cn/sinakd20261220ac/320/w480h640/20261220/9407-ae716508f11279f9457364f4270ac26a.jpg",
   "https://kosodate.mynavi.jp/articles/47142": "https://kosodate.mynavi.jp/uploads/article/image/47142/index7.jpg",
   "https://kotaku.com/games/bleach-mirrors-high": null,
@@ -67,7 +68,6 @@
   "https://www.polygon.com/the-batman-part-2-chronological-filming/": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23277204/rev_1_TBM_63105r_High_Res_JPEG.jpeg?w=1600&h=900&fit=crop",
   "https://www.setn.com/news/1958003": "https://attach.setn.com/newsimages/2026/12/18/5831230-PH.jpg",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
-  "https://www.sina.cn/news/detail/5377851884830780.html": "http://wx3.sinaimg.cn/middle/e9c088e7gy1ik66vaalkhj20u01g0n2d.jpg",
   "https://www.tcpttw.com/article/ebb6c57d-1d92-4bb4-9f94-bfef1c949706": "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Fimports%2F58163795-5fcc-4527-b033-6daf1e1a6eec.jpg&w=1200&q=75",
   "https://www.thepaper.cn/newsDetail_forward_34691575": "https://www.thepaper.cn/_next/static/media/wechat.ebe50fdd.png",
   "https://www.thetelegramnews.com/articles/flavored-canned-peanuts-sale-to-benefit-local-dogs-and-cats-2/": "https://www.thetelegramnews.com/wp-content/uploads/2026/12/Stockmeister-Nuts-2026-1200x628.jpg",
@@ -1013,6 +1013,27 @@
    "because": "周杰伦",
    "date": "2026-12-20",
    "hits": [],
+   "image": "http://n.sinaimg.cn/sinakd20261220ac/532/w480h852/20261220/75db-d12bb82a15575b134dd57c9f22fef4b0.jpg",
+   "kind": "board",
+   "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
+   "score": 7,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:周杰伦",
+     3
+    ]
+   ],
+   "title": "周杰伦出道20年 演唱会引怀念 晴天5700万播放排第三",
+   "url": "https://k.sina.com.cn/article_1371631875_m51c1710303301cpii.html",
+   "words": [],
+   "work": "周杰伦"
+  },
+  {
+   "batch": 4,
+   "because": "周杰伦",
+   "date": "2026-12-20",
+   "hits": [],
    "image": "http://n.sinaimg.cn/sinakd20261220ac/320/w480h640/20261220/9407-ae716508f11279f9457364f4270ac26a.jpg",
    "kind": "board",
    "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
@@ -1026,27 +1047,6 @@
    ],
    "title": "网友晒周杰伦演唱会现场随拍，新发型亮相人潮涌动",
    "url": "https://k.sina.com.cn/article_7879923674_m1d5ae17da03301u7jg.html",
-   "words": [],
-   "work": "周杰伦"
-  },
-  {
-   "batch": 4,
-   "because": "周杰伦",
-   "date": "2026-12-19",
-   "hits": [],
-   "image": "http://wx3.sinaimg.cn/middle/e9c088e7gy1ik66vaalkhj20u01g0n2d.jpg",
-   "kind": "board",
-   "liked": "周杰伦亮相上海，打卡这处宝藏地标！好看、好玩，还有免费大师课！",
-   "score": 7,
-   "source": "手机新浪网",
-   "taste": [
-    [
-     "作品:周杰伦",
-     3
-    ]
-   ],
-   "title": "26 年了，榜单上还是他：不是天花板下降，是起跑线没画出来|周杰伦|新专辑|播放数据榜_新浪新闻",
-   "url": "https://www.sina.cn/news/detail/5377851884830780.html",
    "words": [],
    "work": "周杰伦"
   },
@@ -1699,11 +1699,11 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
