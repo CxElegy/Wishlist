@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T18:02:14+00:00",
+ "checked": "2026-12-20T18:33:22+00:00",
  "fired": {
   "at": "2026-12-20T18:02:14+00:00",
   "results": {
@@ -157,79 +157,59 @@
     "sig": "17ea078620bd"
    },
    "items": [
-    "A2O LITE",
     "FROM",
-    "GTA 6",
     "ILLIT",
-    "The Mandalorian",
     "Vaundy",
-    "dota2",
     "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ONE PIECE",
+    "lib:Ado",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
     "lib:iPhone",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:台風・天気",
-    "lib:牧野植物園",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-20T14:54:51+00:00",
+   "last_batch": "2026-12-20T18:17:06+00:00",
    "last_error": {},
    "need": true,
-   "prog": 8,
+   "prog": 104,
    "prog_day": "2026-12-21",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
+    "ぐでたま",
     "绝区零"
    ],
-   "sig": "17ea078620bd",
+   "sig": "bcb42cc141e3",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 187 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 71035,
+   "why": "整理待ちの記事 108 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
     "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
     "哈利波特剧集",
     "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零",
-    "Vaundy",
-    "A2O LITE"
+    "绝区零"
    ],
-   "need": true,
-   "sig": "6a2fba1d59cc",
-   "waiting": [
-    "FROM",
-    "The Mandalorian",
-    "ぐでたま"
-   ],
-   "why": "足りない 11 版面（Actions で Python が埋める）・失敗 3 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -600,6 +580,14 @@
    "in": 386,
    "out": 59076,
    "runs": 14
+  },
+  "2026-12-21": {
+   "batches": 2,
+   "cr": 1403996,
+   "cw": 63407,
+   "in": 34,
+   "out": 7594,
+   "runs": 1
   }
  }
 }
