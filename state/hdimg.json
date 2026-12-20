@@ -648,12 +648,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/159090/6b2648538a148.png": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -733,12 +727,6 @@
   "w": 2560,
   "h": 1703,
   "target": 1280,
-  "v": 3
- },
- "https://books.r10s.jp/fan/images/oshiraku-images/nhkkouhaku_main_e7d511f75b.png?fitin=838:628": {
-  "w": 838,
-  "h": 472,
-  "target": 720,
   "v": 3
  },
  "https://buzzap.net/images/2026/12/17/s27u-design/top.jpg": {
@@ -1022,6 +1010,12 @@
   "w": 1720,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://charagoo.jp/wp-content/uploads/2026/12/D123348_01.webp": {
+  "w": 1000,
+  "h": 1000,
+  "target": 1280,
   "v": 3
  },
  "https://chitra-api.kreatio.com/api/v1/wps/0340d80/27702e3d-aef4-4228-86c5-cc6648865610/0/XxjpbeE000188-20261220-PEPFN0A001-600x315.jpg": {
@@ -1510,16 +1504,16 @@
   "target": 720,
   "v": 3
  },
- "https://hk.on.cc/hk/bkn/cnt/entertainment/20261219/photo/bkn-20261219140151569-1219_00862_001_02b.jpg?20261219095126": {
-  "w": 780,
-  "h": 1040,
-  "target": 720,
-  "v": 3
- },
  "https://hobby.watch.impress.co.jp/img/hbw/list/2164/329/main.jpg": {
   "w": 1920,
   "h": 1280,
   "target": 1280,
+  "v": 3
+ },
+ "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199815-822e1572f59d.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/HWvlLbbujsnkmar.jpg": {
@@ -2743,12 +2737,6 @@
   "target": 1280,
   "v": 3
  },
- "https://magmix.jp/wp-content/uploads/2027/12/261208-mukakouengi-01.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://massivelyop.com/wp-content/uploads/2022/06/legends-of-runeterra-spyglass-aimed-at-a-pvp-future.jpg": {
   "w": 880,
   "h": 290,
@@ -3120,6 +3108,13 @@
   "target": 1280,
   "v": 3,
   "blur": 0.304
+ },
+ "https://news.walkerplus.com/article/1454947/19073017_615.jpg": {
+  "w": 615,
+  "h": 769,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.363
  },
  "https://news.walkerplus.com/article/198076/1194751_615.jpg": {
   "w": 615,
@@ -4276,6 +4271,61 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010002-realsound-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 849,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/8e001ddca72a6b63.webp",
+  "out": [
+   1200,
+   849
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    11,
+    16,
+    4,
+    13,
+    25,
+    5,
+    4,
+    4,
+    4,
+    6,
+    5
+   ],
+   [
+    6,
+    13,
+    6,
+    5,
+    26,
+    16,
+    3,
+    3,
+    5,
+    7,
+    9,
+    2
+   ]
+  ],
+  "c": "#7d8382",
+  "k": [
+   0.016,
+   0.026,
+   0.999,
+   0.959
+  ],
+  "p": [
+   0.105,
+   0.029,
+   0.91,
+   0.71
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
   "h": 835,
@@ -5417,15 +5467,15 @@
    0.425
   ]
  },
- "https://today-obs.line-scdn.net/0hYraAIv4aBl1cOBrdjJd5CmRuCixvXhxUfldJOyttWDpwFEVeYAtVPnk6WHF5DEgPfFobO3A9WWR5CUFcNw/w1200": {
-  "w": 1067,
-  "h": 600,
-  "target": 1280,
-  "v": 3
- },
  "https://today-obs.line-scdn.net/0hzfiZzjI4JUlUIzgxPUVaHmx1KThnRT9AdkZuend3L3osDzYYPRB2KnkgKWVxQGRIdE0-KHFwfy4sRDYdag/w1200": {
   "w": 1200,
   "h": 676,
+  "target": 1280,
+  "v": 3
+ },
+ "https://topics.tbs.co.jp/files/topics/23328_ext_01_0.jpg": {
+  "w": 1000,
+  "h": 563,
   "target": 1280,
   "v": 3
  },
@@ -6649,12 +6699,6 @@
    0.648
   ]
  },
- "https://www.bing.com/th?id=ORMS.c9bb4e7ba1a39ec6e6f440b469616b49&pid=News&w=980": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
   "w": 500,
   "h": 333,
@@ -7078,6 +7122,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.thefirsttimes.jp/admin/wp-content/uploads/2026/12/20261220-atm-195601-1200x630.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.thepaper.cn/_next/static/media/wechat.ebe50fdd.png": {
   "w": 468,
   "h": 528,
@@ -7314,6 +7364,57 @@
    0.667,
    0.57
   ]
+ },
+ "https://wx4.sinaimg.cn/orj480/008kyCEhly1ik6jv9wy3sj31hc0u040a.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/d2e363f3b6fbfe4a.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    11,
+    10,
+    14,
+    13,
+    13,
+    13,
+    10,
+    7,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    1,
+    4,
+    7,
+    10,
+    5,
+    5,
+    37,
+    14,
+    16
+   ]
+  ],
+  "c": "#394554",
+  "k": [
+   0.023,
+   0.792,
+   0.718,
+   0.979
+  ],
+  "p": null
  },
  "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
   "w": 900,
