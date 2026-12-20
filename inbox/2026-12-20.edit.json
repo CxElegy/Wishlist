@@ -75,7 +75,7 @@
   "チェーンソーマン": 21,
   "滑雪": 5,
   "三星手机": 16,
-  "dota2": 22,
+  "dota2": 30,
   "ILLIT": 4,
   "MMORPG 新作": 1,
   "绝区零": 1
@@ -435,20 +435,25 @@
  ],
  "dota2": [
   {
-   "headline": "Dota 2 Items Guide: New and Removed Items in Patch 7.42",
+   "headline": "Dota 2アイテム攻略：パッチ7.42の新規・削除アイテム",
    "highlight": "Patch 7.42",
    "blurb": "Guide to the items added and removed in Dota 2 Patch 7.42.",
    "weight": "lead",
    "refs": [
-    2
-   ]
+    28,
+    2,
+    26,
+    27
+   ],
+   "image": "https://games.gg/api/og/content/?kind=guide&key=dota-2%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E6%94%BB%E7%95%A5%E3%83%91%E3%83%83%E3%83%81742%E3%81%AE%E6%96%B0%E8%A6%8F%E5%89%8A%E9%99%A4%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0&lang=ja&u=tqbjo4&v=3"
   },
   {
-   "headline": "Dota 2 DreamLeague Season 30 Results and Prize Money",
-   "highlight": "Results and Prize Money",
+   "headline": "Dota 2 DreamLeague Season 30の大会最終結果と賞金配分",
+   "highlight": "大会最終結果と賞金配分",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    29,
     6,
     21,
     20
@@ -474,12 +479,14 @@
    ]
   },
   {
-   "headline": "Dota 2: New Zealand vs Belarus (BO1) - IESF World Championship Group B",
+   "headline": "Dota 2: How to Gift Items, Gift Wrap Steps and Rules",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    23,
+    24,
+    25
    ]
   }
  ],
