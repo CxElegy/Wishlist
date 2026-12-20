@@ -5658,12 +5658,6 @@
   "target": 720,
   "v": 3
  },
- "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1123nekocookie_ogp_08.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://www.4gamer.net/games/645/G064586/20261214015/SS/002.jpg": {
   "w": 1188,
   "h": 756,
@@ -6601,6 +6595,57 @@
   ],
   "c": "#535b57",
   "k": null,
+  "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.uLgiMFt_xoDWbZT89Wwtsg&pid=News&w=768": {
+  "w": 560,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.47,
+  "local": "pics/05301f91ef05d73e.webp",
+  "out": [
+   1024,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    10,
+    14,
+    15,
+    11,
+    11,
+    7,
+    7,
+    9,
+    7,
+    6,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    5,
+    12,
+    24,
+    21,
+    21,
+    9,
+    5,
+    0,
+    0
+   ]
+  ],
+  "c": "#cfc4c3",
+  "k": [
+   0.109,
+   0.408,
+   0.451,
+   0.651
+  ],
   "p": null
  },
  "https://www.bing.com/th?id=ONUT.uoSD6LZsViL8oCAwudy_ow&pid=News&w=600": {
