@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-19T05:32:44+00:00",
-"text": "2026-12-19 第 1 バッチを出刊：GTA 6、ILLIT、MMORPG 新作、The Mandalorian、Vaundy、gelato pique ほか 7（13 版面・47 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 92.3万・出力 4,507",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.53,
-"mem_total": 16868478976,
-"mem_free": 15928623104,
-"disk_used": 10458079232,
-"disk_free": 63352442880,
-"disk_total": 73810522112,
-"peak": 629227520
-},
-"batch": 1,
-"boards": [
-"GTA 6",
-"ILLIT",
-"MMORPG 新作",
-"The Mandalorian",
-"Vaundy",
-"gelato pique",
-"あつ森",
-"ぐでたま",
-"三星手机",
-"周杰伦",
-"哈利波特剧集",
-"漫威电影",
-"猫用品"
-],
-"stories": 47,
-"left": 0,
-"edited": 20,
-"run": null,
-"tok": {
-"in": 27,
-"cw": 53631,
-"cr": 922756,
-"out": 4507,
-"calls": 14,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 980921
-},
-{
 "at": "2026-12-19T07:28:07+00:00",
 "text": "2026-12-19 第 1 バッチを出刊：滑雪（1 版面・5 本・残り 2 版面） · token 新規入力 4.2万・キャッシュ読み 35.6万・出力 1,733",
 "level": "ok",
@@ -2128,5 +2084,41 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 927512
+},
+{
+"at": "2026-12-20T18:17:06+00:00",
+"text": "2026-12-21 第 2 バッチを出刊：A2O LITE、The Mandalorian、三星手机、哈利波特剧集、滑雪（5 版面・10 本・残り 2 版面） · token 新規入力 4,232・キャッシュ読み 54.1万・出力 2,420",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.4,
+"mem_total": 16868478976,
+"mem_free": 15905808384,
+"disk_used": 10465951744,
+"disk_free": 63344570368,
+"disk_total": 73810522112,
+"peak": 633298944
+},
+"batch": 2,
+"boards": [
+"A2O LITE",
+"The Mandalorian",
+"三星手机",
+"哈利波特剧集",
+"滑雪"
+],
+"stories": 10,
+"left": 2,
+"edited": 10,
+"run": 1797789771.3230252,
+"tok": {
+"in": 11,
+"cw": 4221,
+"cr": 540867,
+"out": 2420,
+"calls": 6,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 547519
 }
 ]

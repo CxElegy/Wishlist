@@ -197,6 +197,116 @@
   "GTA 6": 18,
   "チェーンソーマン": 11,
   "dota2": 7,
-  "周杰伦": 7
- }
+  "周杰伦": 7,
+  "三星手机": 5,
+  "哈利波特剧集": 5,
+  "A2O LITE": 3,
+  "滑雪": 3,
+  "The Mandalorian": 2
+ },
+ "三星手机": [
+  {
+   "headline": "次期最上級スマホ「Galaxy S27 Ultra」が技適通過！NTTドコモ版「SC-54H」やソフトバンク版「SM-S958Z」、メーカー版「SM-S958Q」",
+   "highlight": "技適通過",
+   "blurb": "次期最上級スマホ「Galaxy S27 Ultra」が技適を通過し、ドコモ版・ソフトバンク版・メーカー版の型番が判明した。",
+   "weight": "lead",
+   "refs": [
+    5,
+    1,
+    2
+   ]
+  },
+  {
+   "headline": "三星中階手機逆襲旗艦！電池傳衝上6,000mAh 超越S27 Ultra",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "John Lithgow on HBO's Harry Potter: 'There was this brand new thread of Harry Potter that had never been dramatized'",
+   "highlight": "",
+   "blurb": "The makers of HBO's Harry Potter have unveiled a behind-the-scenes look at the series.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Who Plays Hermione Granger In HBO's Harry Potter Series? Meet Arabella Stanton",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "HBO’s Harry Potter Series New Minerva McGonagall Addresses J.K. Rowling Controversies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Quadball Australia Calls for Boycott of Harry Potter TV Show",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "シム・ウンギョン、「言い訳GO授賞式」でA2O LITEのダンスを披露",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2,
+    1,
+    3
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "たざわ湖スキー場で安全祈願祭 積雪不足、オープンは延期",
+   "highlight": "積雪不足、オープンは延期",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "アソビュー！、2027年3月まで「ファミ雪」 参加スキー場で子どものリフト券や雪遊びエリアの入場券が無料に",
+   "highlight": "無料に",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian Season 4 & 8 Other Star Wars Shows That Need To Happen",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
