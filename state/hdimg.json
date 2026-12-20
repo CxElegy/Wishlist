@@ -5,6 +5,12 @@
   "target": 1280,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
+  "w": 1773,
+  "h": 2364,
+  "target": 1280,
+  "v": 3
+ },
  "http://n.sinaimg.cn/sinakd20261216ac/320/w480h640/20261216/e937-25b0ae142b642c565123e75d1af793ee.jpg": {
   "w": 480,
   "h": 640,
@@ -1175,6 +1181,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
+  "w": 5000,
+  "h": 3334,
+  "target": 720,
+  "v": 3
+ },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
   "w": 1200,
   "h": 630,
@@ -1746,12 +1758,6 @@
   "w": 4206,
   "h": 2804,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i3CPP.img": {
-  "w": 2000,
-  "h": 1125,
-  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
@@ -2588,12 +2594,6 @@
   "k": null,
   "p": null
  },
- "https://inews.gtimg.com/om_ls/OlmnBhEP0VF48Rsf0wp6kG7DEgTFZ85DxRfxYol-mD69wAA/0": {
-  "w": 732,
-  "h": 976,
-  "target": 1280,
-  "v": 3
- },
  "https://inews.gtimg.com/om_ls/OvDGfYG1sOkEjmnElos4qfiLoH5Lm5hVIO5ylxD9PwAzkAA_330330/0": {
   "w": 330,
   "h": 330,
@@ -2877,6 +2877,12 @@
   "w": 1200,
   "h": 600,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3257385_0-enlarge.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
   "v": 3
  },
  "https://media.ixbt.games/1600x900/smart/jpeg/ixbt-images/1754187/media-5cf9b10218164360610183f9f14fc1100c120f3ce6bc4ed8c3cd353b46c50306.png": {
@@ -4321,6 +4327,56 @@
    0.704
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000010-niigatatvv-000-2-view.jpg?exp=10800": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3,
+  "local": "pics/3e34be154cf323f6.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    4,
+    7,
+    9,
+    7,
+    6,
+    7,
+    11,
+    13,
+    12,
+    9,
+    9,
+    6
+   ],
+   [
+    8,
+    9,
+    6,
+    9,
+    6,
+    4,
+    5,
+    6,
+    10,
+    10,
+    16,
+    11
+   ]
+  ],
+  "c": "#898588",
+  "k": [
+   0.084,
+   0.037,
+   0.858,
+   0.965
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000104-kstylens-000-1-view.jpg?exp=10800": {
   "w": 1407,
   "h": 1080,
@@ -5163,6 +5219,12 @@
  "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
+  "w": 661,
+  "h": 302,
   "target": 720,
   "v": 3
  },
@@ -6598,9 +6660,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.T1fNwVkFGWdYt2oxRSmjGQ&pid=News&w=640": {
-  "w": 640,
-  "h": 480,
+ "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 474,
   "target": 720,
   "v": 3
  },
@@ -7701,6 +7763,12 @@
   "v": 3
  },
  "https://www.wowkorea.jp/img/news/107/539728/456491_1280W.webp": {
+  "w": 1280,
+  "h": 960,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.wowkorea.jp/img/news/109/547014/465758_1280W.webp": {
   "w": 1280,
   "h": 960,
   "target": 720,

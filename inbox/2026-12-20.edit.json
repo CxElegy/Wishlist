@@ -11,7 +11,8 @@
     15,
     22,
     53,
-    43
+    43,
+    55
    ],
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1"
   },
@@ -63,18 +64,18 @@
   }
  ],
  "_covered": {
-  "漫威电影": 53,
+  "漫威电影": 56,
   "FROM": 7,
-  "GTA 6": 26,
-  "周杰伦": 17,
+  "GTA 6": 30,
+  "周杰伦": 21,
   "哈利波特剧集": 6,
   "猫用品": 4,
   "A2O LITE": 1,
   "The Mandalorian": 1,
   "チェーンソーマン": 2,
-  "滑雪": 1,
+  "滑雪": 5,
   "三星手机": 7,
-  "dota2": 17,
+  "dota2": 22,
   "ILLIT": 4,
   "MMORPG 新作": 1,
   "绝区零": 1
@@ -191,6 +192,15 @@
     15,
     17
    ]
+  },
+  {
+   "headline": "周杰伦三亚演唱会即将开唱，三亚开通9条保障专线，覆盖市区、三大度假区和凤凰机场",
+   "highlight": "三亚演唱会即将开唱",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -306,6 +316,33 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "【特集】将来は全国でわずか7カ所に？深刻化する雪不足 スキー場に迫る危機と存続への戦略",
+   "highlight": "全国でわずか7カ所に？",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "日本でも韓国でも雪不足によりスキー場オープンできず＝韓国報道",
+   "highlight": "雪不足",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "天然温泉付きスキー場「ウイングヒルズ白鳥リゾート」がオープン",
+   "highlight": "オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "三星手机": [
@@ -357,7 +394,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    21,
+    20
    ]
   },
   {
@@ -366,7 +405,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    18
    ]
   },
   {
