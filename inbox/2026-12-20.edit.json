@@ -89,7 +89,7 @@
  "_covered": {
   "漫威电影": 74,
   "FROM": 9,
-  "GTA 6": 47,
+  "GTA 6": 59,
   "周杰伦": 30,
   "哈利波特剧集": 11,
   "猫用品": 4,
@@ -148,7 +148,8 @@
    "refs": [
     1,
     33,
-    43
+    43,
+    49
    ]
   },
   {
@@ -196,7 +197,9 @@
     39,
     38,
     37,
-    45
+    45,
+    57,
+    48
    ]
   },
   {
@@ -206,6 +209,16 @@
    "weight": "normal",
    "refs": [
     42
+   ]
+  },
+  {
+   "headline": "Grand Theft Auto VI Review: Rockstar Earns Its Long Wait",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    51,
+    52
    ]
   }
  ],
