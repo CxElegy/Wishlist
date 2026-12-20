@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T22:51:55+00:00",
+ "checked": "2026-12-20T23:34:13+00:00",
  "fired": {
   "at": "2026-12-20T22:21:33+00:00",
   "results": {
@@ -159,30 +159,43 @@
    "items": [
     "A2O LITE",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
     "The Mandalorian",
+    "Vaundy",
     "dota2",
     "gelato pique",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:京都",
     "lib:宇宙・ロケット",
     "lib:将棋",
-    "lib:広島旅行",
     "lib:恐竜",
     "lib:温泉",
     "lib:生成AI",
+    "lib:観葉植物",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
-    "滑雪"
+    "滑雪",
+    "漫威电影"
    ],
    "last_batch": "2026-12-20T22:38:11+00:00",
    "last_error": {},
    "need": true,
    "prog": 191,
    "prog_day": "2026-12-21",
-   "ripe": [],
-   "sig": "50f70282ab12",
+   "ripe": [
+    "GTA 6",
+    "ILLIT",
+    "Vaundy",
+    "哈利波特剧集",
+    "漫威电影"
+   ],
+   "sig": "dc0b5d7432fd",
    "token_cap": 1000000,
    "tokens_today": 227230,
-   "why": "整理待ちの記事 104 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 144 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
