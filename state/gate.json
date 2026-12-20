@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-20T11:21:48+00:00",
+ "changed": true,
+ "checked": "2026-12-20T12:29:18+00:00",
  "fired": {
   "at": "2026-12-20T11:21:48+00:00",
   "results": {
@@ -154,33 +154,33 @@
     "sig": "fad2818d32bd"
    },
    "items": [
-    "FROM",
     "ILLIT",
+    "The Mandalorian",
     "dota2",
-    "lib:SPY×FAMILY",
+    "gelato pique",
+    "lib:ブラッククローバー 第2期",
     "lib:ポケモンGO",
     "lib:ミャクミャク",
-    "lib:呪術廻戦",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
     "lib:羽生善治",
-    "lib:葬送のフリーレン",
-    "lib:藤井風",
-    "lib:鬼滅の刃",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集"
+    "lib:貸した魔力は【リボ払い】で強制徴収",
+    "滑雪",
+    "绝区零"
    ],
-   "last_batch": "2026-12-20T08:50:16+00:00",
+   "last_batch": "2026-12-20T12:15:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 349,
+   "prog": 394,
    "prog_day": "2026-12-20",
    "ripe": [
-    "FROM",
-    "哈利波特剧集"
+    "ILLIT",
+    "dota2"
    ],
-   "sig": "fad2818d32bd",
+   "sig": "1f00e37037ad",
    "token_cap": 1000000,
-   "tokens_today": 565695,
+   "tokens_today": 624051,
    "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
@@ -569,12 +569,12 @@
    "runs": 13
   },
   "2026-12-20": {
-   "batches": 33,
-   "cr": 11706744,
-   "cw": 517003,
-   "in": 306,
-   "out": 48386,
-   "runs": 11
+   "batches": 41,
+   "cr": 13136551,
+   "cw": 569827,
+   "in": 345,
+   "out": 53879,
+   "runs": 12
   }
  }
 }
