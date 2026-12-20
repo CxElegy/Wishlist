@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-20T05:39:48+00:00",
+ "changed": true,
+ "checked": "2026-12-20T06:18:16+00:00",
  "fired": {
   "at": "2026-12-20T05:39:48+00:00",
   "results": {
@@ -155,32 +155,27 @@
    },
    "items": [
     "A2O LITE",
-    "ILLIT",
     "MMORPG 新作",
-    "Vaundy",
-    "lib:Ado",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:モンスターハンターワイルズ",
-    "lib:大相撲",
-    "lib:大谷翔平",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ラーメン",
+    "lib:東京ディズニーリゾート",
+    "lib:無印良品",
+    "lib:筋トレ",
     "绝区零"
    ],
-   "last_batch": "2026-12-20T05:27:28+00:00",
+   "last_batch": "2026-12-20T05:54:46+00:00",
    "last_error": {},
    "need": true,
-   "prog": 254,
+   "prog": 266,
    "prog_day": "2026-12-20",
-   "ripe": [
-    "ILLIT",
-    "Vaundy"
-   ],
-   "sig": "15fa4d53b53e",
+   "ripe": [],
+   "sig": "df59cff02e69",
    "token_cap": 1000000,
-   "tokens_today": 410738,
-   "why": "整理待ちの記事 105 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 454338,
+   "why": "整理待ちの記事 101 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -568,12 +563,12 @@
    "runs": 13
   },
   "2026-12-20": {
-   "batches": 27,
-   "cr": 9368319,
-   "cw": 373043,
-   "in": 238,
-   "out": 37457,
-   "runs": 8
+   "batches": 29,
+   "cr": 9794787,
+   "cw": 414601,
+   "in": 252,
+   "out": 39485,
+   "runs": 9
   }
  }
 }
