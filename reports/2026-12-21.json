@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "e5460a38de66",
+ "edit_sig": "d2f2b8effb44",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -399,24 +399,29 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "声優が吸血音や『ぐでたま』の効果音まで自前で演じ、無加工の芝居にファンが驚いた。",
      "date": "2026-12-20",
-     "n": 1,
-     "source": "三立新聞",
-     "title": "「不想上班～」慵懶風當道蛋黃哥主題餐廳將進駐台北東區| 生活",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qRVpMUnlDSVNTX1BQbWVzZXQ4ajQxaXBydk03TUdBM0sxM2F2RmhrU3VTWW80WkFBSGVwZ3NFbXQ3T0dPdzlN?oc=5"
+     "headline": "ファンが騒然となった声優の「効果音」 吸血音も『ぐでたま』も自前 無加工の芝居に驚き",
+     "highlight": "『ぐでたま』も自前",
+     "image": "https://magmix.jp/wp-content/uploads/2027/12/261208-mukakouengi-01.jpg",
+     "image_via": "og:image",
+     "url": "https://magmix.jp/post/391122/2",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-20",
-     "n": 2,
-     "source": "マグミクス",
-     "title": "ファンが騒然となった声優の「効果音」 吸血音も『ぐでたま』も自前 無加工の芝居に驚き（2/2 ページ）",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01Tm00N1hQSm80ejQzNF8xVUtsMHhmVHktWXRmb2xTU1hzU2ZWX3p5WFhzYV9iR2dBTVNyZl9ETTRQeDVQSmc?oc=5"
+     "headline": "「不想上班～」慵懶風當道蛋黃哥主題餐廳將進駐台北東區",
+     "highlight": "",
+     "image": "https://attach.setn.com/newsimages/2016/06/04/549320-PH.jpg",
+     "image_via": "og:image",
+     "url": "https://www.setn.com/news/152854",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
