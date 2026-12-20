@@ -5,12 +5,6 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
-  "w": 1773,
-  "h": 2364,
-  "target": 1280,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261216ac/320/w480h640/20261216/e937-25b0ae142b642c565123e75d1af793ee.jpg": {
   "w": 480,
   "h": 640,
@@ -128,6 +122,13 @@
    1.0,
    1.0
   ]
+ },
+ "http://n.sinaimg.cn/sinakd20261220s/300/w720h380/20261220/31c9-92946a7af1722539df4dc21124537cdc.jpg": {
+  "w": 720,
+  "h": 380,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.32
  },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b2157731394f12bc21112a8/1797526676492/Kevin+Feige+Reveals+Marvel+Already+Shot+Parts+of+AVENGERS-+SECRET+WARS+While+Filming+DOOMSDAY.jpg?format=1500w": {
   "w": 1920,
@@ -1231,12 +1232,6 @@
   "target": 720,
   "v": 3
  },
- "https://cosmicbook.news/wp-content/uploads/2026/12/doomsday-cinemascore-1.webp": {
-  "w": 1500,
-  "h": 844,
-  "target": 1280,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/russos-confirm-avengers-doomsday-post-credit-scenes.webp": {
   "w": 1500,
   "h": 844,
@@ -1542,12 +1537,6 @@
   "target": 720,
   "v": 3
  },
- "https://hk.on.cc/hk/bkn/cnt/entertainment/20261219/photo/bkn-20261219140151569-1219_00862_001_02b.jpg?20261219095126": {
-  "w": 780,
-  "h": 1040,
-  "target": 720,
-  "v": 3
- },
  "https://hobby.watch.impress.co.jp/img/hbw/list/2164/329/main.jpg": {
   "w": 1920,
   "h": 1280,
@@ -1581,6 +1570,12 @@
  "https://i.ytimg.com/vi/JeGWEx_avtA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJ-UlLZXQcKwFRKjE8MXLE9Lb24g&days_since_epoch=20807": {
   "w": 480,
   "h": 270,
+  "target": 720,
+  "v": 3
+ },
+ "https://i2.ytimg.com/vi/aFNA6XWX8Uo/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
   "target": 720,
   "v": 3
  },
@@ -2071,6 +2066,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jW24R.img": {
   "w": 3000,
   "h": 1695,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWt3U.img": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -4740,6 +4741,61 @@
    1.0
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-manetatsun-000-1-view.jpg?exp=10800": {
+  "w": 800,
+  "h": 585,
+  "target": 720,
+  "v": 3,
+  "local": "pics/541409d94fc331d0.webp",
+  "out": [
+   800,
+   585
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    5,
+    8,
+    11,
+    7,
+    6,
+    13,
+    11,
+    10,
+    6,
+    7,
+    11,
+    5
+   ],
+   [
+    4,
+    8,
+    9,
+    5,
+    6,
+    8,
+    12,
+    9,
+    11,
+    14,
+    12,
+    4
+   ]
+  ],
+  "c": "#8f9eb5",
+  "k": [
+   0.038,
+   0.082,
+   0.539,
+   0.325
+  ],
+  "p": [
+   0.55,
+   0.363,
+   0.87,
+   0.6
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000011-yomosaka-000-3-view.jpg?exp=10800": {
   "w": 378,
   "h": 500,
@@ -5293,12 +5349,6 @@
  "https://r3.whistleout.com.au/public/images/articles/2026/12/Samsung-Galaxy-S26-MWC.jpg?w=1200&h=630&fit=fill&fill=blur": {
   "w": 1200,
   "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
-  "w": 661,
-  "h": 302,
   "target": 720,
   "v": 3
  },
@@ -6457,6 +6507,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.DsiwUVYExt_wBUMRO4LvRg&pid=News&w=1009": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.EvbJog85gLxaZXmLyi8v8Q&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6782,12 +6838,6 @@
    1.0
   ]
  },
- "https://www.bing.com/th?id=ONUT.Sbi7e4-C-_SxEwkU_RuR0w&pid=News&w=1200": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6977,18 +7027,18 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.g6H1G4bZhka5RaYn0SZgKA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
   "target": 1280,
   "v": 3,
   "blur": 0.351
+ },
+ "https://www.bing.com/th?id=ONUT.jM8qjEU79SdSZJdlCoqO-w&pid=News&w=1023": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
@@ -7710,6 +7760,12 @@
  "https://www.pcguide.com/wp-content/uploads/2026/11/GTA-6-errors-and-crashing-guide.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.sammobile.com/wp-content/uploads/2026/12/SamMobile-app.jpg": {
+  "w": 2560,
+  "h": 1437,
   "target": 720,
   "v": 3
  },
