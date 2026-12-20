@@ -667,12 +667,6 @@
   ],
   "p": null
  },
- "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
-  "w": 618,
-  "h": 348,
-  "target": 720,
-  "v": 3
- },
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
@@ -1613,6 +1607,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Fimports%2F58163795-5fcc-4527-b033-6daf1e1a6eec.jpg&w=1200&q=75": {
+  "w": 1066,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/3/e/3e950_1767_f655e5e0_29c8d9ae.jpg": {
@@ -2882,6 +2882,12 @@
  "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3257385_0-enlarge.jpg": {
   "w": 1200,
   "h": 800,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2500965_0-enlarge.jpg": {
+  "w": 640,
+  "h": 426,
   "target": 720,
   "v": 3
  },
@@ -7219,12 +7225,6 @@
   "blur": 0.374
  },
  "https://www.sammyfans.com/wp-content/uploads/2026/10/galaxy-s27-series-img.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://www.sankei.com/resizer/v2/23S2GOR26RJSLBDIOA2DHE4T2M.jpg?auth=10d10f42ccc4da447961c73b90af8e43855c44673073e9fec7f09bea81de46e4&quality=50&smart=true&width=1200&height=675": {
   "w": 1200,
   "h": 675,
   "target": 720,
