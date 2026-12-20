@@ -1427,6 +1427,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5%E5%A6%82%E4%BD%95%E8%B5%A0%E9%80%81%E7%89%A9%E5%93%81%E5%8C%85%E8%A3%85%E7%A4%BC%E7%89%A9%E5%8F%8A%E7%9B%B8%E5%85%B3%E8%A7%84%E5%88%99&lang=zh-CN&u=tqboy7&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-dreamleague-season-30-results-prize-money&u=tqbeh4&v=3": {
   "w": 1200,
   "h": 630,
@@ -6502,12 +6508,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.AlfBVQou792uKLOSUbzfcQ&pid=News&w=1024": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.CflqtfIkWlMYvfJEhS9oew&pid=News&w=600": {
   "w": 600,
   "h": 399,
@@ -7258,6 +7258,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.411
+ },
+ "https://www.bing.com/th?id=ONUT.usr9zN4bHzozUb9zXvw1Yw&pid=News&w=720": {
+  "w": 700,
+  "h": 469,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.v4uU9CKnAbTpPYH-eraxDA&pid=News&w=500": {
   "w": 500,

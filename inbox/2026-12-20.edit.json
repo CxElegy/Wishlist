@@ -97,10 +97,10 @@
   "チェーンソーマン": 32,
   "滑雪": 9,
   "三星手机": 22,
-  "dota2": 30,
+  "dota2": 34,
   "ILLIT": 7,
   "MMORPG 新作": 1,
-  "绝区零": 1,
+  "绝区零": 4,
   "Vaundy": 1
  },
  "FROM": [
@@ -596,7 +596,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    17
+    17,
+    34
    ]
   },
   {
@@ -608,6 +609,15 @@
     23,
     24,
     25
+   ]
+  },
+  {
+   "headline": "Indonesia Wins DOTA 2 Gold at IESF World Esports Championship 2026",
+   "highlight": "Indonesia Wins DOTA 2 Gold",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    31
    ]
   }
  ],
@@ -669,7 +679,27 @@
    ]
   }
  ],
- "绝区零": [],
+ "绝区零": [
+  {
+   "headline": "スターレイルとゼンゼロのコラボPV「キング・オブ・ドラマ」公開",
+   "highlight": "コラボPV",
+   "blurb": "スターレイルとゼンゼロのコラボPV「キング・オブ・ドラマ」が公開された。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "绝区零三测开启，准备好进入新艾利都了吗",
+   "highlight": "三测开启",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
  "Vaundy": [
   {
    "headline": "Vaundy、自身初のライブ音源を配信へ 東京ドーム公演での“圧倒的な歌唱力”を収録",

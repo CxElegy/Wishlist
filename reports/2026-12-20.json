@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "edit_sig": "f5be63b10dd8",
+ "edit_sig": "b7b3db294da0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -627,35 +627,30 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 2,
-     "source": "网易新闻客户端",
-     "title": "绝区零三测开启，准备好进入新艾利都了吗",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01QXNkT3pvTkhMUHNyMDN4S092UVJ2VEV2V3lOazk1cmhwMS13RzVGU0dVQ044VGM5UV9hWG04dzZWX2xKRVVDSGZ2RGVqSmt1Z2IwM0NOeUU5dnRxSF84b05rR18?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 3,
-     "source": "网易新闻客户端",
-     "title": "【绝区零首曝PV】世界全剧终，欢迎来到新艾利都「调律测试」招募",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQU9yNU9pT2hDT2ZXcTJvQ3NlT013WnFaZU42YnlicjQxNE05dW8yUFpBYk9FclRwdmJnM0VWZTZQMjJXNjhvTjh5SVVhTWljaEY4ZDJNa19sR04wZDF1ZFhkclk?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "スターレイルとゼンゼロのコラボPV「キング・オブ・ドラマ」が公開された。",
      "date": "2026-12-20",
      "headline": "スターレイルとゼンゼロのコラボPV「キング・オブ・ドラマ」公開",
-     "highlight": "",
+     "highlight": "コラボPV",
      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
      "image_via": "作品封面",
      "source": "X",
      "source_icon": "https://www.google.com/s2/favicons?domain=x.com&sz=128",
      "url": "https://x.com/i/trending/2134511756554711520",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "绝区零三测开启，准备好进入新艾利都了吗",
+     "highlight": "三测开启",
+     "image": null,
+     "source": "网易新闻客户端",
+     "source_icon": "https://static.ws.126.net/163/frontend/images/logo-netease-144.png",
+     "url": "https://c.m.163.com/news/v/VAV519QNN.html?spss=sps_sem",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
@@ -674,36 +669,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 31,
-     "source": "Tempo.co English",
-     "title": "Indonesia Wins DOTA 2 Gold at IESF World Esports Championship 2026",
-     "url": "https://en.tempo.co/read/2126012/indonesia-wins-dota-2-gold-at-iesf-world-esports-championship-2026"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 32,
-     "source": "Decrypt",
-     "title": "Dota 2: Cloud Rising vs Team Tidebound (BO3) - ESL Challenger China Playoffs",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0g1RVo5cTRhRmdqUG5WUmpBTTB3Z0FIcnAxSGVhNE1kMFhBNjJGMU9kMEZTTnFIbjNkX2ZwRzdRUzl0U21Ca0xScmw5aFpYc29UTkFxWXBfR0txOXEtaS1MZ3d0eHdxV2ZYQ1c2Nm4yeWo3NkxPWFRoNmVBemZSYkdKRUdXQU56bUZjbnp5MzRJaHVBVXNpcVFDb3ZGVENQN04yMmFkUF8?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 33,
-     "source": "Decrypt",
-     "title": "Dota 2: Xtreme Gaming vs Yakult Brothers (BO3) - ESL Challenger China Playoffs",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUNxbDhrM3M1NnRHWFdBUFlDNFFxczJDY3MtTkNPU2VSNGgtYUttV2V2elA1c3YxUzhtWlIzZ0gtRFV1ejBNOEFPSVp3bDJmcDM4bmJpY19jbUhvYkQ1TEdIZGRSdDNkcVRwa1pOR2FRUVJmRFJsbXNocHJUOXItbjRXU25Ickc1SU5BUkZGSTMwMWh5SVQ3bW52R1BZdlJDUE9TeE0tVUJYY2c?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 34,
-     "source": "Esports Charts",
-     "title": "1win Essence III - Dota 2 - Viewership, Overview, Prize Pool",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMbVhydUY0dHo3WWEtSGs2clVzMHZVR25TQUZacDFlRnhLZi1iVEE2RzdpbS1qZ1dLNjRXNnZQYTFGTDBnTER0LThWc2VXUzl6bmdpQzE2X3I3R09Ocmt3RFVOa0lGQQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -755,6 +720,16 @@
      "image": "https://games.gg/api/og/content/?kind=guide&key=dota-2-how-to-gift-items-gift-wrap-rules&u=tqbkkx&v=3",
      "image_via": "og:image",
      "url": "https://games.gg/dota-2/guides/dota-2-how-to-gift-items-gift-wrap-rules/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "Indonesia Wins DOTA 2 Gold at IESF World Esports Championship 2026",
+     "highlight": "Indonesia Wins DOTA 2 Gold",
+     "image": "https://www.bing.com/th?id=ONUT.usr9zN4bHzozUb9zXvw1Yw&pid=News&w=720",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://en.tempo.co/read/2126012/indonesia-wins-dota-2-gold-at-iesf-world-esports-championship-2026",
      "weight": "normal"
     }
    ],
@@ -1063,7 +1038,7 @@
    }
   },
   {
-   "cover": null,
+   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "last": {
     "date": "2026-12-19",
