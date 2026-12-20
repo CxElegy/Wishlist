@@ -5,12 +5,6 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
-  "w": 1773,
-  "h": 2364,
-  "target": 1280,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261216ac/320/w480h640/20261216/e937-25b0ae142b642c565123e75d1af793ee.jpg": {
   "w": 480,
   "h": 640,
@@ -70,6 +64,62 @@
    0.295,
    0.0,
    0.907,
+   1.0
+  ]
+ },
+ "http://n.sinaimg.cn/sinakd20261220ac/320/w480h640/20261220/9407-ae716508f11279f9457364f4270ac26a.jpg": {
+  "w": 480,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.529,
+  "local": "pics/dda4e793a836e9d0.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    6,
+    6,
+    8,
+    5,
+    10,
+    10,
+    10,
+    11,
+    11,
+    9,
+    7
+   ],
+   [
+    9,
+    11,
+    8,
+    15,
+    14,
+    12,
+    13,
+    11,
+    2,
+    1,
+    1,
+    1
+   ]
+  ],
+  "c": "#958f95",
+  "k": [
+   0.309,
+   0.191,
+   0.478,
+   0.4
+  ],
+  "p": [
+   0.182,
+   0.097,
+   1.0,
    1.0
   ]
  },
@@ -934,12 +984,6 @@
   ],
   "p": null
  },
- "https://cdn.essential-japan.com/wp-content/uploads/2026/12/chainsaw-man-assassin-arc.avif": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.frame-less.co.kr/news/photo/202612/6496_17397_2637.jpg": {
   "w": 960,
   "h": 640,
@@ -1187,12 +1231,6 @@
   "target": 720,
   "v": 3
  },
- "https://cosmicbook.news/wp-content/uploads/2026/12/doomsday-cinemascore-1.webp": {
-  "w": 1500,
-  "h": 844,
-  "target": 1280,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/russos-confirm-avengers-doomsday-post-credit-scenes.webp": {
   "w": 1500,
   "h": 844,
@@ -1359,12 +1397,6 @@
   "target": 720,
   "v": 3
  },
- "https://fukuoka-leapup.jp/app/wp-content/uploads/2026/12/a98b1120712ae2558c294773114e59b3-7.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://gagadget.com/media/cache/99/d6/99d6604189591a27fed22872280de6c4.webp": {
   "w": 1600,
   "h": 895,
@@ -1381,12 +1413,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5%E5%A6%82%E4%BD%95%E8%B5%A0%E9%80%81%E7%89%A9%E5%93%81%E5%8C%85%E8%A3%85%E7%A4%BC%E7%89%A9%E5%8F%8A%E7%9B%B8%E5%85%B3%E8%A7%84%E5%88%99&lang=zh-CN&u=tqboy7&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
   "v": 3
  },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-dreamleague-season-30-results-prize-money&u=tqbeh4&v=3": {
@@ -1682,6 +1708,57 @@
   "target": 720,
   "v": 3
  },
+ "https://image.news.livedoor.com/newsimage/stf/c/6/c66e8_760_2501006_20261220_123444_size640wh_93273532.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.528,
+  "local": "pics/3592cae440363e99.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    3,
+    4,
+    18,
+    20,
+    10,
+    12,
+    6,
+    7,
+    6,
+    8
+   ],
+   [
+    6,
+    7,
+    9,
+    9,
+    10,
+    10,
+    12,
+    8,
+    8,
+    8,
+    7,
+    6
+   ]
+  ],
+  "c": "#b18d85",
+  "k": [
+   0.443,
+   0.177,
+   0.853,
+   0.941
+  ],
+  "p": null
+ },
  "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
   "w": 1200,
   "h": 800,
@@ -1785,6 +1862,12 @@
   "v": 3
  },
  "https://images2.minutemediacdn.com/image/upload/c_crop,x_332,y_109,w_1350,h_759/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/357/01ma4j0v0tepm2cnd9av.jpg": {
+  "w": 1440,
+  "h": 810,
+  "target": 1280,
+  "v": 3
+ },
+ "https://images2.minutemediacdn.com/image/upload/c_crop,x_378,y_181,w_2002,h_1126/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ImageExchange/mmsport/308/01ma8pj8zq144ne4eas3.png": {
   "w": 1440,
   "h": 810,
   "target": 1280,
@@ -2028,6 +2111,12 @@
   "w": 3000,
   "h": 1695,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jWt3U.img": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jXTjZ.img": {
@@ -2589,6 +2678,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.toy-people.com/member/179774632067.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://img1.mydrivers.com/img/20261217/Sd1def7bd-da9c-4c57-87b8-d705d5d77c34.jpg": {
   "w": 600,
   "h": 366,
@@ -2699,12 +2794,6 @@
   ]
  },
  "https://insidethemagic.net/wp-content/uploads/2026/07/Untitled-design-2026-07-21T103122.258.jpg": {
-  "w": 1200,
-  "h": 600,
-  "target": 720,
-  "v": 3
- },
- "https://insidethemagic.net/wp-content/uploads/2026/12/avengers-doomsday-marvel-heroes.jpg": {
   "w": 1200,
   "h": 600,
   "target": 720,
@@ -5321,12 +5410,6 @@
   "target": 720,
   "v": 3
  },
- "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
-  "w": 661,
-  "h": 302,
-  "target": 720,
-  "v": 3
- },
  "https://realsound.jp/wp-content/uploads/2026/05/20260512-astraeoratio-99.jpg": {
   "w": 1200,
   "h": 675,
@@ -5336,6 +5419,12 @@
  "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797237798_4524785640993_1_m_1200x630.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://research.image.itmedia.co.jp/wp-content/uploads/2026/12/1797315463_4524785640542_5_m.jpeg": {
+  "w": 1200,
+  "h": 1200,
   "target": 1280,
   "v": 3
  },
@@ -6320,6 +6409,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.6jOeopOAkdQ1zHa1iZ-OIg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.7FCy9eDk3I7fgVzxPrsmqw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6437,6 +6532,12 @@
  "https://www.bing.com/th?id=ONUT.9s4_weKJmtokLFR9StrH2w&pid=News&w=950": {
   "w": 700,
   "h": 537,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.AlfBVQou792uKLOSUbzfcQ&pid=News&w=1024": {
+  "w": 700,
+  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -6835,12 +6936,6 @@
   "c": "#443e3e",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.Xq8FM5-uxRaSDDSD-PNMBQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.ZjFdV3MAlHaLbHgdR3HsKQ&pid=News&w=300": {
   "w": 300,
@@ -7705,6 +7800,12 @@
  "https://www.pcguide.com/wp-content/uploads/2026/11/GTA-6-errors-and-crashing-guide.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.sammobile.com/wp-content/uploads/2026/12/SamMobile-app.jpg": {
+  "w": 2560,
+  "h": 1437,
   "target": 720,
   "v": 3
  },
