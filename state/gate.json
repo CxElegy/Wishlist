@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-20T15:21:36+00:00",
+ "checked": "2026-12-20T16:18:06+00:00",
  "fired": {
   "at": "2026-12-20T14:34:12+00:00",
   "results": {
@@ -154,12 +154,6 @@
     "sig": "b760e46a6866"
    },
    "items": [
-    "A2O LITE",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "gelato pique",
     "lib:FINAL FANTASY VII REBIRTH",
     "lib:ONE PIECE",
     "lib:iPhone",
@@ -167,31 +161,18 @@
     "lib:台風・天気",
     "lib:牧野植物園",
     "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "lib:転生したら剣でした 第2期"
    ],
    "last_batch": "2026-12-20T14:54:51+00:00",
    "last_error": {},
    "need": true,
-   "prog": 377,
-   "prog_day": "2026-12-20",
-   "ripe": [
-    "GTA 6",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
-   ],
-   "sig": "070d14cc8dec",
+   "prog": 8,
+   "prog_day": "2026-12-21",
+   "ripe": [],
+   "sig": "349fe77679f0",
    "token_cap": 1000000,
-   "tokens_today": 720822,
-   "why": "整理待ちの記事 118 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 79 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
