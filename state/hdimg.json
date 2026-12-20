@@ -5,12 +5,6 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
-  "w": 1773,
-  "h": 2364,
-  "target": 1280,
-  "v": 3
- },
  "http://n.sinaimg.cn/sinakd20261216ac/320/w480h640/20261216/e937-25b0ae142b642c565123e75d1af793ee.jpg": {
   "w": 480,
   "h": 640,
@@ -1181,12 +1175,6 @@
   "target": 1280,
   "v": 3
  },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
-  "w": 5000,
-  "h": 3334,
-  "target": 720,
-  "v": 3
- },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
   "w": 1200,
   "h": 630,
@@ -1365,7 +1353,7 @@
   "target": 720,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E6%8E%A7%E5%88%B6%E5%8F%B0%E5%8F%8A%E5%AE%9E%E7%94%A8%E5%91%BD%E4%BB%A4&lang=zh-CN&u=tqbg4d&v=3": {
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2%E7%96%AF%E7%8B%82%E5%98%89%E5%B9%B4%E5%8D%8E%E6%94%BB%E7%95%A5%E9%9A%BE%E5%BA%A6%E9%BD%BF%E8%BD%AE%E4%B8%8E%E5%A5%96%E5%8A%B1&lang=zh-CN&u=tqbhdk&v=3": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -1758,6 +1746,12 @@
   "w": 4206,
   "h": 2804,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i3CPP.img": {
+  "w": 2000,
+  "h": 1125,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
@@ -2593,6 +2587,12 @@
   "c": "#1d413a",
   "k": null,
   "p": null
+ },
+ "https://inews.gtimg.com/om_ls/OlmnBhEP0VF48Rsf0wp6kG7DEgTFZ85DxRfxYol-mD69wAA/0": {
+  "w": 732,
+  "h": 976,
+  "target": 1280,
+  "v": 3
  },
  "https://inews.gtimg.com/om_ls/OvDGfYG1sOkEjmnElos4qfiLoH5Lm5hVIO5ylxD9PwAzkAA_330330/0": {
   "w": 330,
@@ -5166,12 +5166,6 @@
   "target": 720,
   "v": 3
  },
- "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
-  "w": 661,
-  "h": 302,
-  "target": 720,
-  "v": 3
- },
  "https://realsound.jp/wp-content/uploads/2026/05/20260512-astraeoratio-99.jpg": {
   "w": 1200,
   "h": 675,
@@ -5389,6 +5383,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.364
+ },
+ "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
+  "w": 640,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.47,
+  "local": "pics/71e7c7feba0a2247.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    6,
+    11,
+    3,
+    9,
+    7,
+    9,
+    10,
+    12,
+    11,
+    10,
+    8
+   ],
+   [
+    0,
+    4,
+    10,
+    11,
+    11,
+    11,
+    10,
+    12,
+    9,
+    8,
+    8,
+    5
+   ]
+  ],
+  "c": "#5f3323",
+  "k": null,
+  "p": [
+   0.438,
+   0.182,
+   0.816,
+   0.838
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/7/a/9/8/7a9874075471c27e646838f53ce747be_1.jpg": {
   "w": 640,
@@ -6553,9 +6598,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.TZgUXG1s8wHE5WM_rRYJNQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 474,
+ "https://www.bing.com/th?id=ONUT.T1fNwVkFGWdYt2oxRSmjGQ&pid=News&w=640": {
+  "w": 640,
+  "h": 480,
   "target": 720,
   "v": 3
  },
