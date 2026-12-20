@@ -67,15 +67,16 @@
   "FROM": 7,
   "GTA 6": 26,
   "周杰伦": 17,
-  "哈利波特剧集": 3,
-  "猫用品": 2,
+  "哈利波特剧集": 6,
+  "猫用品": 4,
   "A2O LITE": 1,
   "The Mandalorian": 1,
-  "チェーンソーマン": 1,
+  "チェーンソーマン": 2,
   "滑雪": 1,
-  "三星手机": 3,
+  "三星手机": 7,
   "dota2": 17,
-  "ILLIT": 4
+  "ILLIT": 4,
+  "MMORPG 新作": 1
  },
  "FROM": [
   {
@@ -198,7 +199,8 @@
    "blurb": "The upcoming HBO series will explore parts of the Wizarding World that the books only touched on.",
    "weight": "lead",
    "refs": [
-    3
+    3,
+    6
    ],
    "image": "https://www.bing.com/th?id=ONUT.s3Zk_NCreD3J_VTlvo3RUA&pid=News&w=620"
   },
@@ -208,7 +210,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    4
    ]
   },
   {
@@ -217,7 +220,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    5
    ]
   }
  ],
@@ -238,6 +242,24 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "Wayfair’s Otherworldly Solid Wood Cat Tree Brings the Forest Indoors",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "ARM & HAMMER Sets January for U.S. Cat Litter Rollout",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],
@@ -263,7 +285,17 @@
    ]
   }
  ],
- "チェーンソーマン": [],
+ "チェーンソーマン": [
+  {
+   "headline": "『チェンソーマン デビルクラッシュ』全世界で事前登録が開始！3マッチパズルで悪魔に挑む新作スマホゲーム",
+   "highlight": "事前登録が開始",
+   "blurb": "『チェンソーマン デビルクラッシュ』が全世界で事前登録を開始。3マッチパズルで悪魔に挑む新作スマホゲーム。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
  "滑雪": [
   {
    "headline": "アルペンスキーＷ杯男子滑降中止、伊バルガルデナで19日予定も濃霧のため",
@@ -282,7 +314,10 @@
    "blurb": "The Galaxy S27 Ultra is tipped to cost more but miss a key speed upgrade, while the cheaper Galaxy S27 Pro reportedly gets more.",
    "weight": "lead",
    "refs": [
-    3
+    3,
+    5,
+    6,
+    4
    ]
   },
   {
@@ -291,7 +326,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    7
    ]
   },
   {
@@ -368,6 +404,17 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "My Christmas list of dream MMOs that'll probably never happen",
+   "highlight": "",
+   "blurb": "A Christmas wish list of dream MMOs that will probably never happen.",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

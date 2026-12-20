@@ -5042,6 +5042,12 @@
   "v": 3,
   "blur": 0.363
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/18/https___news_jp_i_1506494802877022941_w700.webp": {
+  "w": 700,
+  "h": 381,
+  "target": 720,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/10088/7948/10088-7948-ed8eee926f75aff076414bfb019f11e6-960x642.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 960,
   "h": 642,
@@ -5817,6 +5823,12 @@
   ],
   "p": null
  },
+ "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/2026/12/19163624/news_image_001-49.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://thefilmgordon.com/wp-content/uploads/2026/12/doomsday-still.avif": {
   "w": 1280,
   "h": 720,
@@ -5970,6 +5982,12 @@
  "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/18/1797557557937_galaxy-s27-ultra-co-nguy-co-thua-xa-flagship-trung-quoc-3411.png": {
   "w": 1380,
   "h": 740,
+  "target": 1280,
+  "v": 3
+ },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797719637385_samfan-vo-mong-galaxy-s27-ultra-bi-huy-them-hai-nang-cap-quan-trong-1704.png": {
+  "w": 1920,
+  "h": 1005,
   "target": 1280,
   "v": 3
  },
@@ -6203,6 +6221,57 @@
   "h": 399,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.EvbJog85gLxaZXmLyi8v8Q&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.483,
+  "local": "pics/53f4399c9d85a87f.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    4,
+    6,
+    5,
+    6,
+    25,
+    36,
+    5,
+    4,
+    3,
+    2
+   ],
+   [
+    2,
+    5,
+    25,
+    31,
+    19,
+    5,
+    4,
+    4,
+    2,
+    3,
+    1,
+    1
+   ]
+  ],
+  "c": "#443227",
+  "k": null,
+  "p": [
+   0.348,
+   0.088,
+   1.0,
+   0.619
+  ]
  },
  "https://www.bing.com/th?id=ONUT.FgpptxeMRnQW_b7-vII6Sw&pid=News&w=1200": {
   "w": 700,
@@ -6694,8 +6763,9 @@
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.351
  },
  "https://www.bing.com/th?id=ONUT.jXrNyb65-B12Duk618daDw&pid=News&w=700": {
   "w": 700,
@@ -6759,52 +6829,6 @@
   "h": 507,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.qX5n6h8IOEFiVFzQiqYhRg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.522,
-  "local": "pics/47dbfcc41cda140e.webp",
-  "out": [
-   1280,
-   719
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    17,
-    14,
-    18,
-    3,
-    7,
-    11,
-    3,
-    12,
-    9,
-    4,
-    1,
-    2
-   ],
-   [
-    6,
-    7,
-    12,
-    14,
-    11,
-    6,
-    8,
-    7,
-    10,
-    10,
-    9,
-    2
-   ]
-  ],
-  "c": "#8f8f93",
-  "k": null,
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.qilyO7OOD5Lqds5C0sP1lg&pid=News&w=700": {
   "w": 700,
