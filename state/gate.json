@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-20T12:29:18+00:00",
+ "checked": "2026-12-20T12:35:28+00:00",
  "fired": {
-  "at": "2026-12-20T11:21:48+00:00",
+  "at": "2026-12-20T12:35:28+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -139,19 +139,19 @@
    "edit": 13
   },
   "2026-12-20": {
-   "edit": 11
+   "edit": 12
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-20T11:21:48+00:00",
+    "at": "2026-12-20T12:35:28+00:00",
     "attempts": 1,
     "day": "2026-12-20",
-    "prog": 349,
-    "resp": "cse_01W4x6f7H2rNkkiefePzAzDF",
-    "sig": "fad2818d32bd"
+    "prog": 397,
+    "resp": "",
+    "sig": "5ebc3354619e"
    },
    "items": [
     "ILLIT",
@@ -159,12 +159,9 @@
     "dota2",
     "gelato pique",
     "lib:ブラッククローバー 第2期",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
     "lib:宮崎駿",
     "lib:星野源",
     "lib:生徒会にも穴はある！",
-    "lib:羽生善治",
     "lib:貸した魔力は【リボ払い】で強制徴収",
     "滑雪",
     "绝区零"
@@ -172,16 +169,16 @@
    "last_batch": "2026-12-20T12:15:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 394,
+   "prog": 397,
    "prog_day": "2026-12-20",
    "ripe": [
     "ILLIT",
     "dota2"
    ],
-   "sig": "1f00e37037ad",
+   "sig": "5ebc3354619e",
    "token_cap": 1000000,
    "tokens_today": 624051,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 68 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
