@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-20T00:17:55+00:00",
+ "changed": true,
+ "checked": "2026-12-20T00:34:05+00:00",
  "fired": {
-  "at": "2026-12-19T21:36:50+00:00",
+  "at": "2026-12-20T00:34:05+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -139,21 +139,22 @@
    "edit": 13
   },
   "2026-12-20": {
-   "edit": 4
+   "edit": 5
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-19T21:36:50+00:00",
+    "at": "2026-12-20T00:34:05+00:00",
     "attempts": 1,
     "day": "2026-12-20",
-    "prog": 89,
-    "resp": "cse_01W4x6f82T3HkunbMoK2wfMT",
-    "sig": "9ccc5801f61b"
+    "prog": 105,
+    "resp": "",
+    "sig": "75ec983b30df"
    },
    "items": [
+    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "dota2",
@@ -169,6 +170,8 @@
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
@@ -177,34 +180,47 @@
    "need": true,
    "prog": 105,
    "prog_day": "2026-12-20",
-   "ripe": [],
-   "sig": "b07f4a1d972c",
+   "ripe": [
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "dota2",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
+   ],
+   "sig": "75ec983b30df",
    "token_cap": 1000000,
    "tokens_today": 220565,
-   "why": "整理待ちの記事 107 件（17 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 157 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6"
+   ],
+   "need": true,
+   "sig": "2e0c0803a006",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 4 版面（Actions で Python が埋める）・失敗 10 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
