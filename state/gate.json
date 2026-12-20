@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-20T19:18:13+00:00",
+ "changed": true,
+ "checked": "2026-12-20T20:19:00+00:00",
  "fired": {
   "at": "2026-12-20T19:18:13+00:00",
   "results": {
@@ -159,31 +159,18 @@
    "items": [
     "FROM",
     "ILLIT",
-    "Vaundy",
-    "lib:Ado",
-    "lib:F1",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "ぐでたま",
     "星巴克马克杯"
    ],
-   "last_batch": "2026-12-20T18:20:19+00:00",
+   "last_batch": "2026-12-20T19:27:02+00:00",
    "last_error": {},
    "need": true,
-   "prog": 116,
+   "prog": 127,
    "prog_day": "2026-12-21",
-   "ripe": [
-    "Vaundy",
-    "ぐでたま"
-   ],
-   "sig": "147be6b393fc",
+   "ripe": [],
+   "sig": "b558b9a343bc",
    "token_cap": 1000000,
-   "tokens_today": 72923,
-   "why": "整理待ちの記事 97 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 115525,
+   "why": "整理待ちの記事 5 件（3 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -579,12 +566,12 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 3,
-   "cr": 1683080,
-   "cw": 64375,
-   "in": 40,
-   "out": 8508,
-   "runs": 1
+   "batches": 5,
+   "cr": 2040162,
+   "cw": 105155,
+   "in": 52,
+   "out": 10318,
+   "runs": 2
   }
  }
 }
