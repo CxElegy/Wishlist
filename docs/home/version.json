@@ -1,14 +1,14 @@
 {
- "admin": "6beded4f43e2",
- "admin-ai": "038b1bceece9",
+ "admin": "a116710c71db",
+ "admin-ai": "3d92a24d7d6a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "3383995f"
+   "d516b251"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "c84f1fe9"
+   "26d8cd6a"
   ]
  },
  "admin-boards": "698e13e881c5",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "a34118209640",
+ "admin-emblem": "5b4d7dbd5f5c",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "9e5bb2e6"
+   "1b4bf312"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "64b8ac186971",
+ "admin-now": "711baee3bd38",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "14ac3432"
+   "578a2b9e"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "0bd36533"
+   "e720aba1"
   ]
  },
- "admin-system": "c922e0fc53e5",
+ "admin-system": "42d93add8219",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "9acdf0a8"
+   "500de6f6"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "8c3aa9fd"
+   "7ba103ae"
   ]
  },
  "admin_marks": {},
- "heat": "e74699d254c4",
+ "heat": "34375b35acd9",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "8850095b"
+   "5b50ec94"
   ],
   "ranking": [
    "ランキング",
-   "d2e5c15f"
+   "5cd1f4a0"
   ]
  },
- "index": "209d61170ef4",
+ "index": "de4ac81a8ba8",
  "index_marks": {
   "front": [
    "トップ",
-   "878498d7"
+   "cd13d738"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "4f54ad05"
+   "b1968ddd"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "daaf41b0"
+   "f1c47f62"
   ],
   "w-b867582f": [
    "あつ森",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "839f2ba9"
+   "7a3f644d"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -196,6 +196,6 @@
    "a2dc4970"
   ]
  },
- "updated": "12.20 13:35",
+ "updated": "12.20 13:41",
  "wishlist": "2a2506b419eb"
 }

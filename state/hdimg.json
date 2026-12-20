@@ -1139,6 +1139,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cinema.ne.jp/wp-content/uploads/2026/12/csm-assassins-teaser.jpg": {
+  "w": 842,
+  "h": 1190,
+  "target": 1280,
+  "v": 3
+ },
  "https://cloud.sixthtone.com/image/202612/dffd69c0e3824f8087f3c3f750e730ba.jpg": {
   "w": 2500,
   "h": 1250,
@@ -1191,6 +1197,12 @@
   "w": 1500,
   "h": 844,
   "target": 1280,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
+  "w": 5000,
+  "h": 3334,
+  "target": 720,
   "v": 3
  },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
@@ -1658,57 +1670,6 @@
   "target": 720,
   "v": 3
  },
- "https://image.news.livedoor.com/newsimage/stf/c/6/c66e8_760_2501006_20261220_123444_size640wh_93273532.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.528,
-  "local": "pics/3592cae440363e99.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    3,
-    3,
-    4,
-    18,
-    20,
-    10,
-    12,
-    6,
-    7,
-    6,
-    8
-   ],
-   [
-    6,
-    7,
-    9,
-    9,
-    10,
-    10,
-    12,
-    8,
-    8,
-    8,
-    7,
-    6
-   ]
-  ],
-  "c": "#b18d85",
-  "k": [
-   0.443,
-   0.177,
-   0.853,
-   0.941
-  ],
-  "p": null
- },
  "https://image.news.livedoor.com/newsimage/stf/c/7/c7e5f_1604_a2758f41_2bb2dfe8.jpg": {
   "w": 1200,
   "h": 800,
@@ -1821,12 +1782,6 @@
   "w": 4206,
   "h": 2804,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i3CPP.img": {
-  "w": 2000,
-  "h": 1125,
-  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2i64C6.img": {
@@ -2592,57 +2547,6 @@
   ],
   "p": null
  },
- "https://img.topics.smt.news.goo.ne.jp/picture/oricon/m_oricon-2501006.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.528,
-  "local": "pics/dbf1b015b694e5f1.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    3,
-    3,
-    4,
-    18,
-    20,
-    10,
-    12,
-    6,
-    7,
-    6,
-    8
-   ],
-   [
-    6,
-    7,
-    9,
-    9,
-    10,
-    10,
-    12,
-    8,
-    8,
-    8,
-    7,
-    6
-   ]
-  ],
-  "c": "#b18d85",
-  "k": [
-   0.443,
-   0.177,
-   0.853,
-   0.941
-  ],
-  "p": null
- },
  "https://img.topics.smt.news.goo.ne.jp/picture/sweetweb/m_sweetweb-189983.jpg": {
   "w": 640,
   "h": 640,
@@ -2667,12 +2571,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.395
- },
- "https://img2.animatetimes.com/2026/12/7670c66199d02ed98f4c14a994af437f6b275044a18f52_60434356_2b5ff3bcaaf3f0d616658bf4f15afcda0978e591.jpg": {
-  "w": 1280,
-  "h": 864,
-  "target": 1280,
-  "v": 3
  },
  "https://inews.gtimg.com/om_ls/OHo5nCNqF-jeoFoJhBtrmNVmhtaVYlq7EhKeM2LCypulIAA_330330/0": {
   "w": 330,
@@ -5398,6 +5296,12 @@
   "target": 720,
   "v": 3
  },
+ "https://readysteadycut.com/wp-content/uploads/2026/12/From-Key-Art.webp": {
+  "w": 661,
+  "h": 302,
+  "target": 720,
+  "v": 3
+ },
  "https://realsound.jp/wp-content/uploads/2026/05/20260512-astraeoratio-99.jpg": {
   "w": 1200,
   "h": 675,
@@ -7028,12 +6932,6 @@
  "https://www.bing.com/th?id=ONUT.g6H1G4bZhka5RaYn0SZgKA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.gkQZMu8_4eiGosLwGydn8w&pid=News&w=1200": {
-  "w": 393,
-  "h": 700,
   "target": 720,
   "v": 3
  },
