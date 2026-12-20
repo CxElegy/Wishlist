@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "d21da1f73fbb",
+ "edit_sig": "e5460a38de66",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -370,24 +370,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
-     "date": "2026-12-20",
-     "n": 1,
-     "source": "Howl.link",
-     "title": "あみさんとジェラピケカフェいってきた🧁🤎 かわいいだらけだった🐻‍💭 #ジェラピケカフェ #カフェ活 #アイドル",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51OXFQcVNmUF9YdWJGZDFtSDh6dGFqNWJGWDlVbE00a3VxRFQtc19hWDlVUjFfQWxFLW40?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 2,
-     "source": "JUKSY 街星",
-     "title": "日本史努比聯名一波接一波！gelato pique第2彈、羅森抽獎、寢具通通有",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JWHVWREY2RFdqSks1QnlqRHo0TjFhbklPcnNKbFFDRVVySmRGYmxKSVhMVWQtdlVfR2ZwQmRyLUdtUmw4RVZiX0R0NWo?oc=5"
+     "headline": "日本史努比聯名一波接一波！gelato pique第2彈、羅森抽獎、寢具通通有",
+     "highlight": "gelato pique第2彈",
+     "image": "https://assets.juksy.com/files/articles/159090/6b2648538a148.png",
+     "image_via": "og:image",
+     "url": "https://www.juksy.com/article/159090",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
@@ -590,24 +585,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-17",
-     "n": 1,
-     "source": "网易新闻客户端",
-     "title": "举报重返未来1999主播违规行为，排行榜第2名直播其他游戏绝区零",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42dlNHc0lyV2l3MWlmbkNmbjdfZTRQcVIyUnkyMUYweEdhTF9CRTI1ak5zT1A2YVhLdk5iR3Aybkk2WmNpZzhUMGQ2NXVCZzkwMkxCMlB4aVhiMGZqUHRMXzFmdw?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 2,
-     "source": "神ゲー攻略",
-     "title": "【2026年】ゼンレスゾーンゼロ向けタブレットおすすめ8選！推奨スペック早見表と落ちるときの対処法",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBa1dWUHg2eHMtYUp3QVA5dVdHSEowcXpJRnQ4VUVTT1p5NG92VURzOXhieHdfa1oxRF9hdDZpVW1ack5Kd2lBZkhPTEZzZw?oc=5"
+     "headline": "【2026年】ゼンレスゾーンゼロ向けタブレットおすすめ8選！推奨スペック早見表と落ちるときの対処法",
+     "highlight": "",
+     "image": "https://ec-image.kamigame.jp/image/upload/f_auto,w_600/default/47862536c08ec649d6ec1af81710cdfe494995fa",
+     "image_via": "og:image",
+     "url": "https://kamigame.jp/gaming/36747.html",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",

@@ -648,6 +648,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/159090/6b2648538a148.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -1156,6 +1162,57 @@
   "h": 481,
   "target": 1280,
   "v": 3
+ },
+ "https://ec-image.kamigame.jp/image/upload/f_auto,w_600/default/47862536c08ec649d6ec1af81710cdfe494995fa": {
+  "w": 600,
+  "h": 364,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.481,
+  "local": "pics/f568003d222e2de5.webp",
+  "out": [
+   1280,
+   777
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    5,
+    9,
+    8,
+    15,
+    15,
+    14,
+    8,
+    7,
+    7,
+    4
+   ],
+   [
+    0,
+    12,
+    7,
+    9,
+    3,
+    13,
+    19,
+    15,
+    7,
+    7,
+    10,
+    0
+   ]
+  ],
+  "c": "#a5a4b9",
+  "k": [
+   0.265,
+   0.138,
+   0.733,
+   0.804
+  ],
+  "p": null
  },
  "https://entametalk.com/wp-content/uploads/2026/03/ogp.jpg": {
   "w": 1200,
