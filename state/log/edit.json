@@ -1,48 +1,5 @@
 [
 {
-"at": "2026-12-19T02:57:46+00:00",
-"text": "2026-12-19 第 3 バッチを出刊：Astrae Oratio、The Mandalorian、あつ森（3 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 1,528・キャッシュ読み 24.9万・出力 1,080",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.85,
-"mem_total": 16868478976,
-"mem_free": 15969374208,
-"disk_used": 10464825344,
-"disk_free": 63345696768,
-"disk_total": 73810522112,
-"peak": 580308992
-},
-"batch": 3,
-"boards": [
-"Astrae Oratio",
-"The Mandalorian",
-"あつ森"
-],
-"stories": 3,
-"left": 0,
-"edited": 19,
-"run": 1797648342.5275962,
-"tok": {
-"in": 6,
-"cw": 1522,
-"cr": 248510,
-"out": 1080,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 251118,
-"secs": 724,
-"run_tok": {
-"in": 29,
-"cw": 54382,
-"cr": 1069748,
-"out": 5420,
-"calls": 15,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-19T04:28:16+00:00",
 "text": "2026-12-19 第 1 バッチを出刊：GTA 6、gelato pique、三星手机、周杰伦、漫威电影（5 版面・24 本・残り 5 版面） · token 新規入力 5.1万・キャッシュ読み 51.6万・出力 2,931",
 "level": "ok",
@@ -2143,5 +2100,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 406685
+},
+{
+"at": "2026-12-20T14:43:26+00:00",
+"text": "2026-12-20 第 1 バッチを出刊：GTA 6（1 版面・9 本・残り 4 版面） · token 新規入力 4.2万・キャッシュ読み 29.6万・出力 1,478",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.61,
+"mem_total": 16868474880,
+"mem_free": 16008548352,
+"disk_used": 10458255360,
+"disk_free": 63352266752,
+"disk_total": 73810522112,
+"peak": 666808320
+},
+"batch": 1,
+"boards": [
+"GTA 6"
+],
+"stories": 9,
+"left": 4,
+"edited": 17,
+"run": 1797777299.8723383,
+"tok": {
+"in": 10,
+"cw": 41639,
+"cr": 296192,
+"out": 1478,
+"calls": 5,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 339319
 }
 ]
