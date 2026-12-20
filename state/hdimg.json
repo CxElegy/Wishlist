@@ -678,12 +678,6 @@
   "target": 720,
   "v": 3
  },
- "https://attach.setn.com/newsimages/2026/12/18/5831230-PH.jpg": {
-  "w": 800,
-  "h": 450,
-  "target": 720,
-  "v": 3
- },
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
@@ -6358,12 +6352,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.0L5tSl8g5h6Erwuor33GlA&pid=News&w=920": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.6jOeopOAkdQ1zHa1iZ-OIg&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6483,12 +6471,6 @@
    0.737,
    0.832
   ]
- },
- "https://www.bing.com/th?id=ONUT.9s03shzwYQAeB31RPQ1vYQ&pid=News&w=898": {
-  "w": 700,
-  "h": 367,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.9s4_weKJmtokLFR9StrH2w&pid=News&w=950": {
   "w": 700,
@@ -6774,6 +6756,12 @@
    0.758,
    0.525
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.QjONJRo6f86di4KNvt8X5Q&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.R6ivP3p0nutwu-BR5g6YZw&pid=News&w=768": {
   "w": 700,
@@ -7308,6 +7296,62 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.yMxlwkaMD6IUpPBFGrl84w&pid=News&w=404": {
+  "w": 404,
+  "h": 227,
+  "target": 720,
+  "v": 3,
+  "blur": 0.611,
+  "local": "pics/5addad0244959fa0.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    3,
+    9,
+    14,
+    9,
+    5,
+    12,
+    9,
+    7,
+    11,
+    9,
+    8
+   ],
+   [
+    3,
+    8,
+    12,
+    11,
+    11,
+    10,
+    9,
+    9,
+    9,
+    7,
+    6,
+    4
+   ]
+  ],
+  "c": "#434c52",
+  "k": [
+   0.023,
+   0.85,
+   0.099,
+   0.91
+  ],
+  "p": [
+   0.088,
+   0.0,
+   1.0,
+   1.0
+  ]
  },
  "https://www.bing.com/th?id=ONUT.z4oS93vzZrdxzKGuhUqfUw&pid=News&w=1200": {
   "w": 700,
