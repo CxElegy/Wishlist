@@ -9,7 +9,9 @@
     1,
     7,
     15,
-    22
+    22,
+    53,
+    43
    ],
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1"
   },
@@ -22,7 +24,8 @@
     5,
     8,
     19,
-    23
+    23,
+    48
    ]
   },
   {
@@ -33,7 +36,9 @@
    "refs": [
     12,
     39,
-    40
+    40,
+    51,
+    52
    ]
   },
   {
@@ -52,22 +57,25 @@
    "weight": "normal",
    "refs": [
     29,
-    20
+    20,
+    50
    ]
   }
  ],
  "_covered": {
-  "漫威电影": 41,
+  "漫威电影": 53,
   "FROM": 7,
-  "GTA 6": 19,
-  "周杰伦": 9,
+  "GTA 6": 26,
+  "周杰伦": 17,
   "哈利波特剧集": 3,
   "猫用品": 2,
   "A2O LITE": 1,
   "The Mandalorian": 1,
   "チェーンソーマン": 1,
   "滑雪": 1,
-  "三星手机": 3
+  "三星手机": 3,
+  "dota2": 17,
+  "ILLIT": 4
  },
  "FROM": [
   {
@@ -174,7 +182,12 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    16,
+    10,
+    11,
+    15,
+    17
    ]
   }
  ],
@@ -288,6 +301,73 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Dota 2 Items Guide: New and Removed Items in Patch 7.42",
+   "highlight": "Patch 7.42",
+   "blurb": "Guide to the items added and removed in Dota 2 Patch 7.42.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Dota 2 DreamLeague Season 30 Results and Prize Money",
+   "highlight": "Results and Prize Money",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Dota 2 Midway of Madness：難易度とCogs、報酬のまとめ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "1win Essence II Brings Together Top Dota 2 Teams as Tournament Gets Underway",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
+  },
+  {
+   "headline": "Dota 2: New Zealand vs Belarus (BO1) - IESF World Championship Group B",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "K-POP最大の授賞式『MMA』第2弾ラインナップ発表 NCT 127、TWS、ILLIT、RESCENEら",
+   "highlight": "第2弾ラインナップ発表",
+   "blurb": "K-POP最大の授賞式『MMA』の第2弾ラインナップにILLITが名を連ねた。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ILLIT・WONHEE＆IROHA、ハンサムな魅力披露 最近よく聴く楽曲も紹介",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
