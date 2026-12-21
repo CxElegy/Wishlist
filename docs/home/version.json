@@ -1,10 +1,10 @@
 {
- "admin": "37701942ee49",
- "admin-ai": "69e5b0c6a604",
+ "admin": "ab428ada0dd9",
+ "admin-ai": "b6c3e9e3be20",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "406be0ba"
+   "adb274a0"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "222b8eb19b50",
+ "admin-emblem": "acac3d3b67f0",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "470393cb"
+   "278c0b2e"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "3fc1e0bc7c1f",
+ "admin-now": "cfa482632361",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "895b6eee"
+   "8d7e7c4b"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "f55feff4"
   ]
  },
- "admin-system": "d4d4d34e1648",
+ "admin-system": "140515708c52",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "a126d493"
+   "461a5fde"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -93,7 +93,7 @@
    "4971451f"
   ]
  },
- "index": "012b8effca93",
+ "index": "7866daa925f5",
  "index_marks": {
   "front": [
    "トップ",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "ff88e1c4"
+   "4171ad19"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "202a5c03"
+   "b5729344"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "de0ae8f2"
   ]
  },
- "updated": "12.21 22:47",
+ "updated": "12.21 22:56",
  "wishlist": "b3cf588a1a3a"
 }
