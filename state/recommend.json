@@ -5,7 +5,6 @@
  },
  "images": {
   "https://3c.ltn.com.tw/news/68730": "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080",
-  "https://article.auone.jp/f82ed5f4-3784-43e0-89fb-8f7758b2fbb3": "https://portal.auone.jp/media/thumbnails/2026/12/20/https___news_jp_i_1507219552888357058_w699.webp",
   "https://casabrutus.com/categories/food/496942": "https://wp2022.casabrutus.com/wp-content/uploads/2027/11/1123nekocookie_ogp_08.jpg",
   "https://collabo-cafe.com/zh-hant/events/collabo/dearlit-cafe-sweets-paradise-2026/": "https://collabo-cafe.com/wp-content/uploads/dearlit-cafe-sweets-paradise-2026-featured.jpg",
   "https://collider.com/avengers-doomsday-secret-wars-mysteries/": "https://www.bing.com/th?id=ONUT.dTHjy0fkx4yosMEYOH0A1w&pid=News&w=1200",
@@ -27,6 +26,7 @@
   "https://news.yahoo.co.jp/articles/6b718f7792cec8812b31e3c0c74aa15dde8997c4": "https://www.bing.com/th?id=ONUT.i-T3juJMfKzRlS9O57jh7w&pid=News&w=320",
   "https://news.yahoo.co.jp/articles/782d8ed065309707c2901f38255790397b1efd60": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-01306314-autocar-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/bbe883b15b73a45dff1a51f469dfbde9f13b5754": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015015-huffpost-000-1-view.jpg?exp=10800",
+  "https://news.yahoo.co.jp/articles/c9d72e822125b4d50bae94281fde5ff15612b652": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90031746-kantelev-000-2-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/ffb8e647430db85f76bbc28472105b2e7877dc42": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015000-lee-000-1-view.jpg?exp=10800",
   "https://nlab.itmedia.co.jp/research/articles/4149805/2/": "https://research.image.itmedia.co.jp/wp-content/uploads/2025/12/1766395979_218e0679f5fe33bcf811897cc212d50e.jpg",
   "https://sammyguru.com/galaxy-tab-s11-256gb-300-off-amazon-deal/": "https://sammyguru.com/wp-content/uploads/2026/12/samsung-galaxy-tab-s11-256gb-wifi-android-tablet-galaxy-ai-ip68-gray-sammyguru.jpg",
@@ -933,35 +933,6 @@
   },
   {
    "batch": 2,
-   "because": "猫用品",
-   "date": "2026-12-20",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://portal.auone.jp/media/thumbnails/2026/12/20/https___news_jp_i_1507219552888357058_w699.webp",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "au Webポータル",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "「最高にいい顔」帰宅後の飼い主さんを待ち構える猫の表情の理由を獣医師が解説！",
-   "url": "https://article.auone.jp/f82ed5f4-3784-43e0-89fb-8f7758b2fbb3",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 2,
    "because": "星巴克马克杯",
    "date": "2026-12-19",
    "hits": [
@@ -992,6 +963,35 @@
     "starbucks"
    ],
    "work": "星巴克马克杯"
+  },
+  {
+   "batch": 2,
+   "because": "猫用品",
+   "date": "2026-12-18",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90031746-kantelev-000-2-view.jpg?exp=10800",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "Yahoo!ニュース",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "「空腹になると狂暴に…」“ラスカル”と名付けアライグマにエサやりする人 “ネコに餌付け”で大阪市内の住宅街にキツネまで 野生動物は感染症など病気の恐れも 「エサやり禁止条例」なく市は規制強化を検討（関西テレビ）",
+   "url": "https://news.yahoo.co.jp/articles/c9d72e822125b4d50bae94281fde5ff15612b652",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
   },
   {
    "batch": 3,
@@ -1594,11 +1594,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1606,7 +1606,7 @@
    8
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ],
   [
@@ -1614,7 +1614,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ]
  ]
