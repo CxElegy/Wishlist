@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "007ef74d956f",
+ "edit_sig": "9c0c6b6a8cc0",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -264,16 +264,6 @@
    "section": "影视",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-20",
-     "headline": "From Season 5 Release Date: The Final Season Has Wrapped for 2027, and Season 4 Is Already Waiting on MGM+",
-     "highlight": "",
-     "image": "https://www.mcgoo.com.au/wp-content/uploads/2026/12/from-season-5-release-date.webp",
-     "image_via": "og:image",
-     "url": "https://www.mcgoo.com.au/from-season-5-release-date/",
-     "weight": "hero"
-    },
-    {
      "blurb": "MGM addressed the long-awaited FROM spinoff after the series' Netflix success.",
      "date": "2026-12-20",
      "headline": "FROM Spinoff Update Finally Addressed by MGM After Netflix Domination",
@@ -282,6 +272,16 @@
      "image_via": "og:image",
      "url": "https://fandomwire.com/from-spinoff-update-addressed-by-mgm-plus-netflix/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-20",
+     "headline": "From Season 5 Release Date: The Final Season Has Wrapped for 2027, and Season 4 Is Already Waiting on MGM+",
+     "highlight": "",
+     "image": "https://www.mcgoo.com.au/wp-content/uploads/2026/12/from-season-5-release-date.webp",
+     "image_via": "og:image",
+     "url": "https://www.mcgoo.com.au/from-season-5-release-date/",
+     "weight": "normal"
     }
    ],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
