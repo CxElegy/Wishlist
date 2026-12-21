@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-21T13:32:54+00:00",
+ "checked": "2026-12-21T13:39:43+00:00",
  "fired": {
-  "at": "2026-12-21T12:37:57+00:00",
+  "at": "2026-12-21T13:39:43+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -142,23 +142,22 @@
    "edit": 13
   },
   "2026-12-21": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-21T12:37:57+00:00",
+    "at": "2026-12-21T13:39:43+00:00",
     "attempts": 1,
     "day": "2026-12-21",
-    "prog": 458,
-    "resp": "cse_01W4x6f7m5K9FENp7kNWFtyF",
-    "sig": "daea7bc45a86"
+    "prog": 518,
+    "resp": "",
+    "sig": "52e56555e616"
    },
    "items": [
     "Astrae Oratio",
-    "FROM",
     "ILLIT",
     "Vaundy",
     "dota2",
@@ -167,31 +166,26 @@
     "lib:NBA",
     "lib:Nintendo Switch 2",
     "lib:ガンプラ",
-    "lib:サッカー日本代表",
     "lib:ユニクロ",
-    "lib:大相撲",
     "lib:無印良品",
     "ぐでたま",
     "チェーンソーマン",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-21T13:11:22+00:00",
+   "last_batch": "2026-12-21T13:21:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 509,
+   "prog": 518,
    "prog_day": "2026-12-21",
    "ripe": [
     "Astrae Oratio",
-    "FROM",
     "gelato pique",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "sig": "611d006049fb",
+   "sig": "52e56555e616",
    "token_cap": 1000000,
-   "tokens_today": 747460,
-   "why": "整理待ちの記事 116 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 750010,
+   "why": "整理待ちの記事 85 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -587,11 +581,11 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 41,
-   "cr": 13037738,
-   "cw": 690591,
-   "in": 345,
-   "out": 56524,
+   "batches": 43,
+   "cr": 13204585,
+   "cw": 692480,
+   "in": 349,
+   "out": 57181,
    "runs": 13
   }
  }
