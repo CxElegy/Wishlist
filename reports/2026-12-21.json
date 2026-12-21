@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "f5d52205688f",
+ "edit_sig": "8ad167faf5e4",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -292,43 +292,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-18",
-     "n": 6,
-     "source": "Good e-Reader",
-     "title": "New Harry Potter HBO show debuts on Christmas",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm1OeTZyc0JySFJtY3dOeUo5WjNHemI1MS1zRTdKSEY4YXVlbFl0T2swNEVCTFZZNzZuem9lOVNhaUgwS2k0bl9ENTREaVhnRXFwYWs1a291WENHcVFkZFlrWFc4NmFGczIwZTN2R3VhWG44VmlpeWxMdWNfenJtTmcxOWFaSXJkckYzTHZR?oc=5"
-    },
-    {
-     "date": "2026-12-17",
-     "n": 7,
-     "source": "CBS News",
-     "title": "New \"Harry Potter\" boy wizard Dominic McLaughlin prepares for fame: \"I'll take it as it comes\"",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamtkVUktVksxVTFzZ3EwMmtPT1Y3dWltNGxsMnVqOV8ydHFzT1JxX2NVR2xNLVcyMzlpLUowTmFkeExzbXFhVFRFX2V6SFRiaWF4VUFpbzRaY19uS0ExYlRBQTB5RVNSQ2ZYdHFEWmg0MUxWblhobWE0WTJfaS1MOUxpdkczbDBSQ2Y3dHJPLVo1d3U5ZWRBeE1Xci1nVmwxR0xtRGlEbGdIR3RqUE9GX0xQRjBuTXpENkVJ?oc=5"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 8,
-     "source": "Collider",
-     "title": "HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind",
-     "url": "https://collider.com/harry-potter-series-new-scenes-bel-powley-daniel-rigby/"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 9,
-     "source": "Yahoo",
-     "title": "First Harry Potter HBO Series Reactions Have Everyone Saying The Same Thing",
-     "url": "https://www.yahoo.com/entertainment/videos/first-harry-potter-hbo-series-023000874.html"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 10,
-     "source": "www.diarypoint.com",
-     "title": "HBO版《哈利波特》聖誕首播，前兩集同日上線",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2VBSHFVbS0tc3RUZ1hkTkdrckxyWFRQelR1cHkzeWxjTEt0ZEdrMThpLTRUaDZEVnEyQ2loaVBUVzdTZ0pGSGZpSkRNUzN4X0NscjJYOXAxOURWclhOU0g2emJNSUkxZFhVMTNfNUZBeW5ucVRlV1JTMG8wYU51RXdCSDY0SC1sNlQ2X1l5X3VWQlJIazdkY3hpRlpGZGRlSFJPbDc2M1FkaEI1SUM2cDNR?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -369,6 +332,20 @@
      "image": "https://www.thepinknews.com/wp-content/uploads/2026/12/recap-harry-potter-oxford-street-trans-rights-protest.jpg",
      "image_via": "og:image",
      "url": "https://www.thepinknews.com/2026/12/20/harry-potter-boycott-2026/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-18",
+     "event": {
+      "date": "2026-12-25",
+      "label": "放送開始"
+     },
+     "headline": "New Harry Potter HBO show debuts on Christmas",
+     "highlight": "debuts on Christmas",
+     "image": "https://media.goodereader.com/blog/uploads/images/2026/12/18143539/img-6409.jpg",
+     "image_via": "og:image",
+     "url": "https://goodereader.com/blog/technology/new-harry-potter-hbo-show-debuts-on-christmas",
      "weight": "normal"
     }
    ],
