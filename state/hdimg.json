@@ -1044,12 +1044,6 @@
   "target": 1280,
   "v": 3
  },
- "https://comicbook.com/wp-content/images/png/google-g.png": {
-  "w": 960,
-  "h": 960,
-  "target": 720,
-  "v": 3
- },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Jujutsu-Kaisen-The-Culling-Game-Part-2-Sukuna.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1584,12 +1578,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i2.ytimg.com/vi/aFNA6XWX8Uo/hqdefault.jpg": {
-  "w": 480,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg": {
   "w": 800,
   "h": 450,
@@ -2070,6 +2058,13 @@
   "h": 1439,
   "target": 1280,
   "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k0TV0.img": {
+  "w": 650,
+  "h": 414,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.378
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
   "w": 690,
@@ -7352,6 +7347,12 @@
    0.821
   ]
  },
+ "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
+  "w": 1200,
+  "h": 744,
+  "target": 720,
+  "v": 3
+ },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit_break_even_eyecatch.webp": {
   "w": 1200,
   "h": 801,
@@ -7470,6 +7471,12 @@
  "https://www.sponichi.co.jp/entertainment/news/2026/12/14/jpeg/20261214s10041000099000p_view.webp": {
   "w": 1200,
   "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.sportsworldi.com/content/image/2026/12/21/20261221508059.jpg": {
+  "w": 800,
+  "h": 2000,
   "target": 1280,
   "v": 3
  },
