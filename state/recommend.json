@@ -21,6 +21,7 @@
   "https://m.newsen.com/news_view.php?uid=202612211321350310": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k0TV0.img",
   "https://n.yam.com/Article/20261216912060": "https://ni.yam.com/20261216/20261216145623-c8065cda3d5746e8.webp",
   "https://news.infoseek.co.jp/article/inside_192679/": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_192679_0-enlarge.jpg",
+  "https://news.yahoo.co.jp/articles/0779545fd473b098d8abe6799b94e80515d3b4ab": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010000-huffpost-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/0ec4e683a8a3c29d8fc20eed047a8898544fb260": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000014-isd-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/5e3089c096f2ea2056e57f5b9376d8f1042bd37b/images/000": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_rA53s3XjyHNiYIVxyEMo7ETvKgEvdvxuZ2YtsReZoE2QLbaRKlbzRTDRv0vcu4ZDngzAMa3-8_p5NA_M-BSBPKbNHh3kj3NksTQoXvdyRN",
   "https://news.yahoo.co.jp/articles/6b718f7792cec8812b31e3c0c74aa15dde8997c4": "https://www.bing.com/th?id=ONUT.i-T3juJMfKzRlS9O57jh7w&pid=News&w=320",
@@ -64,7 +65,6 @@
   "https://www.upscalelivingmag.com/style/children-baby/luxury-teddy-bears-timeless-companions-with-extraordinary-heritage/": "https://www.upscalelivingmag.com/wp-content/uploads/2026/12/Ritz-Paris-Best-Friend-Bear-Range-1.webp",
   "https://www.vice.com/en/article/is-it-snowing-in-gta-6/": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Is-It-Snowing-in-GTA-6-Snow-Weather-Effect.png?w=1280",
   "https://www.vietnam.vn/ko/galaxy-s27-ultra-co-nguy-co-thua-xa-flagship-trung-quoc": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/18/1797557557937_galaxy-s27-ultra-co-nguy-co-thua-xa-flagship-trung-quoc-3411.png",
-  "https://www.walkerland.com.tw/subject/view/426051": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1797730907537-5e22e0b7c8d047d48ec32d4764af5614-850x446.webp",
   "https://www.walkerplus.com/article/194270/image1168656.html": "https://news.walkerplus.com/article/194270/1168653_615.jpg",
   "https://www.walkerplus.com/article/28517/image127177.html": "https://news.walkerplus.com/article/28517/127165_615.jpg",
   "https://www.walkerplus.com/article/50037/image269984.html": "https://news.walkerplus.com/article/50037/269978_615.jpg",
@@ -152,39 +152,6 @@
   },
   {
    "batch": 0,
-   "because": "小熊維尼蜂蜜罐馬克杯（Winnie the Pooh 聯名系列）",
-   "date": "2026-12-21",
-   "hits": [
-    "星巴克",
-    "马克杯"
-   ],
-   "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1797730907537-5e22e0b7c8d047d48ec32d4764af5614-850x446.webp",
-   "kind": "wish",
-   "score": 9,
-   "source": "WalkerLand 窩客島",
-   "taste": [
-    [
-     "作品:星巴克马克杯",
-     19
-    ],
-    [
-     "星巴克",
-     8
-    ],
-    [
-     "starbucks",
-     8
-    ]
-   ],
-   "title": "歐洲星巴克聖誕狗狗杯萌翻了！紅帽小狗變身立體馬克杯，深綠吸管杯集結毛孩開變裝趴|生活",
-   "url": "https://www.walkerland.com.tw/subject/view/426051",
-   "words": [
-    "starbucks"
-   ],
-   "work": "星巴克马克杯"
-  },
-  {
-   "batch": 0,
    "because": "ちいかわ まじかるちいかわ ふんわりもっちり ごろりん抱きぬいぐるみ（強くなったうさぎ）",
    "date": "2026-12-20",
    "hits": [
@@ -207,6 +174,34 @@
     "ちいかわ"
    ],
    "work": "ちいかわ まじかるちいかわ ふんわりもっちり ごろりん抱きぬいぐるみ（強くなったうさぎ）"
+  },
+  {
+   "batch": 0,
+   "because": "小熊維尼蜂蜜罐馬克杯（Winnie the Pooh 聯名系列）",
+   "date": "2026-12-19",
+   "hits": [
+    "星巴克"
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010000-huffpost-000-1-view.jpg?exp=10800",
+   "kind": "wish",
+   "score": 6,
+   "source": "Yahoo!ニュース",
+   "taste": [
+    [
+     "星巴克",
+     8
+    ],
+    [
+     "starbucks",
+     8
+    ]
+   ],
+   "title": "スタバの「限定1400円タンブラー」が即買い級の可愛さ！2026年に買ってよかった、”季節限定グッズ”を5つご紹介！《購入レビュー》（ハフポスト日本版）",
+   "url": "https://news.yahoo.co.jp/articles/0779545fd473b098d8abe6799b94e80515d3b4ab",
+   "words": [
+    "starbucks"
+   ],
+   "work": "星巴克马克杯"
   },
   {
    "batch": 0,
@@ -1634,15 +1629,15 @@
    8
   ],
   [
-   "三星 Galaxy",
-   7
-  ],
-  [
    "galaxy",
    7
   ],
   [
    "作品:三星手机",
+   7
+  ],
+  [
+   "三星 Galaxy",
    7
   ]
  ]
