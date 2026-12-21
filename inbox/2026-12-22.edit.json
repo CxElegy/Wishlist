@@ -251,7 +251,12 @@
   "ぐでたま": 3,
   "チェーンソーマン": 3,
   "滑雪": 3,
-  "Vaundy": 2
+  "Vaundy": 2,
+  "dota2": 2,
+  "绝区零": 2,
+  "FROM": 1,
+  "gelato pique": 1,
+  "あつ森": 1
  },
  "三星手机": [
   {
@@ -342,6 +347,62 @@
     2
    ],
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00196590-crankinn-000-1-view.jpg?exp=10800"
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "网吧里看不见打DOTA2的女生，真不是她们不存在",
+   "highlight": "",
+   "blurb": "网吧里很难见到打DOTA2的女生，DOTA2区连坐满一排男玩家都不容易。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "What time does Honkai Star Rail version 4.8 release in your time zone?",
+   "highlight": "version 4.8",
+   "blurb": "Honkai: Star Rail version 4.8 is coming soon, bringing the Zenless Zone Zero crossover collaboration with it.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "Is a From spin-off TV series happening? Rumours and reports explained",
+   "highlight": "",
+   "blurb": "Rumours of a From sequel series bringing back Harold Perrineau made headlines, but MGM+ has disputed them.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "【ジェラート ピケ カフェ】もこもこのひつじになりきったピケベアが主役！新作クレープが登場♪",
+   "highlight": "新作クレープ",
+   "blurb": "甘夏＆塩レモンチーズホイップの爽やかな酸味と、チョコレートの甘みが織りなすハーモニーを楽しめる新作クレープが登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "任天堂「あつ森」に人も企業も集合 歴代1位マリオに届く勢い",
+   "highlight": "歴代1位マリオに届く勢い",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }

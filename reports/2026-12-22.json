@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "de07a4cba736",
+ "edit_sig": "358c5db579c8",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -402,17 +402,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "甘夏＆塩レモンチーズホイップの爽やかな酸味と、チョコレートの甘みが織りなすハーモニーを楽しめる新作クレープが登場。",
      "date": "2026-12-21",
-     "n": 1,
-     "source": "Emo!miu",
-     "title": "【ジェラート ピケ カフェ】もこもこのひつじになりきったピケベアが主役！甘夏＆塩レモンチーズホイップの爽やかな酸味と、チョコレートの甘みが織りなすハーモニーを楽しめる新作クレープが登場♪",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9Wc2gtc0JjZll6UTI1OFl2ZEJrZ2xQNm1sUmZNNWtmbkpyYzdDWUZYTXVNSW1oZXRaZ2hHcm9Td2pHblh5?oc=5"
+     "headline": "【ジェラート ピケ カフェ】もこもこのひつじになりきったピケベアが主役！新作クレープが登場♪",
+     "highlight": "新作クレープ",
+     "image": "https://emomiu.jp/wp/wp-content/uploads/2026/12/【gelato-pique-cafe】PIQUE-BEARひつじクレープ-　メイン.jpg",
+     "image_via": "og:image",
+     "url": "https://emomiu.jp/news/277612/",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
@@ -503,17 +505,19 @@
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-20",
-     "n": 1,
-     "source": "日経クロストレンド",
-     "title": "任天堂「あつ森」に人も企業も集合 歴代1位マリオに届く勢い （2ページ目）",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONkRHZm5wcDRoc1QwcG12d0VaeFBQbWdmRUk0V1pSVFYxemxaR1ZmX0UzVjN5MFFmS0xVOUFzR3dFTnhqRUdFZ1pGV2hYaTZGQnFqMk1ydEJ3Z1NVTUxyQlV2eFdvMzhQeUd6Z0wxaU5adEpSQzQtVU1NZVpaV2haOVdVdWtyTkZyQjNiQjlhems1WldzR3c?oc=5"
+     "headline": "任天堂「あつ森」に人も企業も集合 歴代1位マリオに届く勢い",
+     "highlight": "歴代1位マリオに届く勢い",
+     "image": "https://xtrend.nikkei.com/atcl/contents/18/00379/00006/top_m.jpg",
+     "image_via": "og:image",
+     "url": "https://xtrend.nikkei.com/atcl/contents/18/00379/00006/?P=2&i_cid=nbpnxr_nextpage_child_nxr",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -598,24 +602,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Honkai: Star Rail version 4.8 is coming soon, bringing the Zenless Zone Zero crossover collaboration with it.",
      "date": "2026-12-21",
-     "n": 1,
-     "source": "JUKSY 街星",
-     "title": "《崩壞：星穹鐵道》聯動《絕區零》預告「戲劇之王」釋出！艾蓮、耀嘉音、阿哈、爻光、帕姆配音卡司公開！",
-     "url": "https://www.juksy.com/article/159632"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 2,
-     "source": "Polygon",
-     "title": "What time does Honkai Star Rail version 4.8 release in your time zone?",
-     "url": "https://www.polygon.com/honkai-star-rail-version-4-8-release-times-maintenance-end/"
+     "headline": "What time does Honkai Star Rail version 4.8 release in your time zone?",
+     "highlight": "version 4.8",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/en.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://www.polygon.com/honkai-star-rail-version-4-8-release-times-maintenance-end/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
@@ -632,24 +631,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-21",
-     "n": 1,
-     "source": "Bluesky",
-     "title": "Windranger | Dota 2 #windranger #dota2 #fanart #kimono",
-     "url": "https://bsky.app/profile/lyashuu.bsky.social/post/3n564crovgs2s"
-    },
-    {
+     "blurb": "网吧里很难见到打DOTA2的女生，DOTA2区连坐满一排男玩家都不容易。",
      "date": "2026-12-20",
-     "n": 2,
-     "source": "腾讯网",
-     "title": "网吧里看不见打DOTA2的女生，真不是她们不存在",
-     "url": "https://news.qq.com/rain/a/20261221A0G5ND00"
+     "headline": "网吧里看不见打DOTA2的女生，真不是她们不存在",
+     "highlight": "",
+     "image": "https://inews.gtimg.com/om_ls/OVQoxWGs9evDxkB48KkbkW_ndoHfYRk_mtCIS7S2vqw_8AA_330330/0",
+     "image_via": "og:image",
+     "url": "https://news.qq.com/rain/a/20261221A0G5ND00",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
@@ -666,17 +660,19 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Rumours of a From sequel series bringing back Harold Perrineau made headlines, but MGM+ has disputed them.",
      "date": "2026-12-21",
-     "n": 1,
-     "source": "Radio Times",
-     "title": "Is a From spin-off TV series happening? Rumours and reports explained",
-     "url": "https://www.radiotimes.com/tv/sci-fi/from-spin-off-rumours-explained-newsupdate/"
+     "headline": "Is a From spin-off TV series happening? Rumours and reports explained",
+     "highlight": "",
+     "image": "https://images.production.immediate.co.uk/volatile/sites/3/2026/06/1005FROMS04-aa85443-e1791991230699.jpg?resize=1200%2C630",
+     "image_via": "og:image",
+     "url": "https://www.radiotimes.com/tv/sci-fi/from-spin-off-rumours-explained-newsupdate/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
