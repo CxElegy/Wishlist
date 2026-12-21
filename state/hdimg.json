@@ -700,6 +700,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/159090/6b2648538a148.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -784,6 +790,12 @@
  "https://buzzap.net/images/2026/12/17/s27u-design/top.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cassette.sphdigital.com.sg/image/zaobao/6bc4625c9ee358adbdef9b687a637a5e6d7644d844a554b081f12156933f888b": {
+  "w": 1023,
+  "h": 682,
   "target": 1280,
   "v": 3
  },
@@ -1786,6 +1798,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.hothardware.com/contentimages/newsitem/72383/content/16x9_2133x1200_highres-samsung-galaxy-s25-ultra.jpg": {
+  "w": 2133,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://images.jkn.co.kr/data/images/full/116/97/1169786.jpg?v=1797771216&width=1200": {
   "w": 1080,
   "h": 1440,
@@ -2092,6 +2110,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jYAD7.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jZsJR.img": {
   "w": 1920,
   "h": 1095,
@@ -2201,11 +2225,25 @@
   "target": 720,
   "v": 3
  },
+ "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.0e858d2d9136459ba08c48179c5c9aca_P1.jpg": {
+  "w": 700,
+  "h": 394,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.321
+ },
  "https://img.etnews.com/news/article/2026/10/21/cms_temp_stats_1792559279575513877.jpg": {
   "w": 700,
   "h": 1050,
   "target": 720,
   "v": 3
+ },
+ "https://img.etnews.com/news/article/2026/12/06/news-p.v1.20261206.d95d524e19334ea296f97d27c9134c73_P1.jpg": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.386
  },
  "https://img.famtimes.co.kr/famtimes/2026/12/4e39d10c-4ec9-40f4-a36d-96937ed4621a-8b86580e-og16x9.webp": {
   "w": 1200,
@@ -2902,6 +2940,12 @@
   "v": 3
  },
  "https://m-cdn.phonearena.com/images/article/185625-wide-two_1200/Partial-Galaxy-S27-Ultra-render-shows-another-change-over-S26-Ultra.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://magmix.jp/wp-content/uploads/2027/12/261208-mukakouengi-01.jpg": {
   "w": 1200,
   "h": 675,
   "target": 1280,
@@ -4757,6 +4801,56 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010066-realsound-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/36796ed37c1523fd.webp",
+  "out": [
+   1200,
+   675
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    3,
+    3,
+    4,
+    18,
+    19,
+    10,
+    12,
+    6,
+    8,
+    6,
+    8
+   ],
+   [
+    6,
+    7,
+    9,
+    9,
+    10,
+    11,
+    12,
+    8,
+    8,
+    8,
+    7,
+    6
+   ]
+  ],
+  "c": "#b28e86",
+  "k": [
+   0.441,
+   0.167,
+   0.86,
+   0.949
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
   "h": 835,
@@ -5331,12 +5425,6 @@
  "https://s.yimg.com/lo/mysterio/api/49d77c87a94290226d0b72cefe96154ba84225d02b4ffd242d687449d20e0be7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F418f362c2ccac7e38459ee10f27ff2d4": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://s.yimg.com/lo/mysterio/api/52cab25515fcf372c1d023e4cd02c6e795600a11f0e69a7a60d70423b361125d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F15942300ccd199b5e034e6cf32049882.jpg_up.jpg": {
-  "w": 1200,
-  "h": 676,
   "target": 1280,
   "v": 3
  },
@@ -6303,6 +6391,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.1VdkXc1gdxY8DMXkX-MMLg&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6594,12 +6688,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.O-Xs8ltfa0lNC2gBEJPfPA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
   "w": 700,
   "h": 354,
@@ -6650,6 +6738,62 @@
    0.971
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.P4Bwozeo9jqbNtV81hQFLg&pid=News&w=800": {
+  "w": 700,
+  "h": 467,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.439,
+  "local": "pics/26e93b821f3bb213.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    4,
+    8,
+    9,
+    9,
+    7,
+    5,
+    7,
+    8,
+    12,
+    12,
+    12
+   ],
+   [
+    3,
+    4,
+    7,
+    7,
+    8,
+    7,
+    9,
+    10,
+    10,
+    12,
+    13,
+    11
+   ]
+  ],
+  "c": "#9a8b8f",
+  "k": [
+   0.178,
+   0.112,
+   0.511,
+   0.992
+  ],
+  "p": [
+   0.283,
+   0.336,
+   0.498,
+   0.769
+  ]
  },
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
@@ -7766,12 +7910,6 @@
    0.821
   ]
  },
- "https://www.israelhayom.com/wp-content/uploads/2026/12/israel-hayom-cutout-1200x802-1-1-e1797774080306.png": {
-  "w": 1200,
-  "h": 688,
-  "target": 1280,
-  "v": 3
- },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
   "w": 1200,
   "h": 744,
@@ -7875,12 +8013,6 @@
   "v": 3,
   "blur": 0.374
  },
- "https://www.sammobile.com/wp-content/uploads/2026/02/S26-series-hands-on-6.jpg": {
-  "w": 2560,
-  "h": 1438,
-  "target": 720,
-  "v": 3
- },
  "https://www.sammyfans.com/wp-content/uploads/2026/10/galaxy-s27-series-img.jpg": {
   "w": 1200,
   "h": 675,
@@ -7928,6 +8060,52 @@
   "h": 2000,
   "target": 1280,
   "v": 3
+ },
+ "https://www.sxcntv.com/imgtuku/keji/17.jpg": {
+  "w": 480,
+  "h": 300,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.451,
+  "local": "pics/46fd2e0eba31a113.webp",
+  "out": [
+   1280,
+   800
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    7,
+    8,
+    8,
+    22,
+    22,
+    10,
+    10,
+    8,
+    4,
+    0
+   ],
+   [
+    0,
+    3,
+    7,
+    8,
+    10,
+    18,
+    16,
+    11,
+    9,
+    9,
+    8,
+    1
+   ]
+  ],
+  "c": "#1a2e7f",
+  "k": null,
+  "p": null
  },
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {
   "w": 1200,

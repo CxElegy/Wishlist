@@ -46,7 +46,10 @@
     134,
     129,
     124,
-    125
+    125,
+    142,
+    145,
+    144
    ],
    "image": "https://www.bing.com/th?id=ONUT.RlwyJgPpYElKiVH70OH1nw&pid=News&w=910"
   },
@@ -78,7 +81,8 @@
     77,
     89,
     108,
-    130
+    130,
+    155
    ]
   },
   {
@@ -94,7 +98,10 @@
     96,
     102,
     103,
-    120
+    120,
+    143,
+    146,
+    151
    ]
   },
   {
@@ -110,7 +117,8 @@
     99,
     106,
     131,
-    132
+    132,
+    148
    ]
   },
   {
@@ -120,6 +128,24 @@
    "weight": "normal",
    "refs": [
     117
+   ]
+  },
+  {
+   "headline": "Avengers: Doomsday Faces Harsh Reviews and B CinemaScore, Raising Stakes for ‘Secret Wars’",
+   "highlight": "B CinemaScore",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    150
+   ]
+  },
+  {
+   "headline": "《復仇者聯盟：末日崛起》台灣首週狂賣1.7億！漫威3大英雄交鋒片段曝光",
+   "highlight": "台灣首週狂賣1.7億",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    140
    ]
   }
  ],
@@ -145,7 +171,10 @@
     55,
     52,
     64,
-    80
+    80,
+    84,
+    87,
+    91
    ]
   },
   {
@@ -161,7 +190,8 @@
     44,
     56,
     68,
-    77
+    77,
+    85
    ]
   },
   {
@@ -192,6 +222,15 @@
     62,
     79
    ]
+  },
+  {
+   "headline": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    92
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -220,7 +259,10 @@
     30,
     25,
     29,
-    26
+    26,
+    33,
+    32,
+    35
    ],
    "image": "https://enterjam.com/wp-content/uploads/2026/12/g2_still02.jpg"
   },
@@ -250,6 +292,15 @@
    "refs": [
     23,
     24
+   ]
+  },
+  {
+   "headline": "『チェンソーマン』は“『ジャンプ』の中のサブカル”だ 『刺客篇』の前衛表現をどう映像化？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    34
    ]
   }
  ],
@@ -315,7 +366,8 @@
     25,
     28,
     30,
-    34
+    34,
+    37
    ]
   },
   {
@@ -345,15 +397,33 @@
    "refs": [
     33
    ]
+  },
+  {
+   "headline": "周杰倫大巨蛋演唱會第一天特別嘉賓揭曉！天后江蕙驚喜現身合唱",
+   "highlight": "江蕙驚喜現身",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    38
+   ]
+  },
+  {
+   "headline": "王兴兴见到周杰伦笑容藏不住 机器人综艺秀引发热议",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    36
+   ]
   }
  ],
  "_covered": {
-  "漫威电影": 139,
-  "GTA 6": 83,
-  "チェーンソーマン": 31,
+  "漫威电影": 159,
+  "GTA 6": 95,
+  "チェーンソーマン": 35,
   "dota2": 15,
-  "周杰伦": 35,
-  "三星手机": 35,
+  "周杰伦": 39,
+  "三星手机": 43,
   "哈利波特剧集": 20,
   "A2O LITE": 10,
   "滑雪": 12,
@@ -420,7 +490,9 @@
    "weight": "normal",
    "refs": [
     15,
-    31
+    31,
+    36,
+    38
    ]
   },
   {
@@ -432,7 +504,10 @@
     22,
     21,
     34,
-    32
+    32,
+    37,
+    43,
+    42
    ]
   },
   {
@@ -452,7 +527,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    24
+    24,
+    41
+   ]
+  },
+  {
+   "headline": "Samsung Reportedly Negotiates Discounted Snapdragon 8 Elite Extreme Gen 6 Chips for S27 Ultra",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    40
    ]
   }
  ],
