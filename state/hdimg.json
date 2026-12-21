@@ -940,11 +940,12 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.images.express.co.uk/img/dynamic/20/1200x630/7282788.jpg": {
-  "w": 1200,
-  "h": 630,
+ "https://cdn.images.express.co.uk/img/dynamic/20/590x/secondary/MixCollage-05-Sep-2026-02-22-PM-1503-7282791.jpg?r=1797870854130": {
+  "w": 590,
+  "h": 350,
   "target": 1280,
-  "v": 3
+  "v": 3,
+  "blur": 0.385
  },
  "https://cdn.khgames.co.kr/news/photo/202612/311063_319847_649.jpg": {
   "w": 600,
@@ -4973,11 +4974,61 @@
   "target": 720,
   "v": 3
  },
- "https://q6.itc.cn/q_70/images03/20261221/f89e1136661544ec93146471caecaca5.jpeg": {
-  "w": 1922,
-  "h": 2560,
+ "https://q7.itc.cn/q_70/images03/20261221/d2f72c5ff33940ecb9c426fa70bbd274.jpeg": {
+  "w": 761,
+  "h": 630,
   "target": 1280,
-  "v": 3
+  "v": 3,
+  "blur": 0.504,
+  "local": "pics/4048904289fcd065.webp",
+  "out": [
+   1280,
+   1060
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    12,
+    11,
+    10,
+    9,
+    14,
+    11,
+    10,
+    13,
+    8,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    5,
+    8,
+    12,
+    13,
+    13,
+    11,
+    10,
+    9,
+    3,
+    5,
+    10
+   ]
+  ],
+  "c": "#7c7d6f",
+  "k": [
+   0.34,
+   0.895,
+   0.641,
+   0.964
+  ],
+  "p": [
+   0.005,
+   0.144,
+   0.726,
+   0.35
+  ]
  },
  "https://q8.itc.cn/q_70/images03/20261215/95a592b68fe242bfb28bf73e865975b8.jpeg": {
   "w": 900,
