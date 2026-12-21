@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "9c102cc0f206",
+ "edit_sig": "bb2418926faf",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -529,36 +529,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-21",
-     "n": 24,
-     "source": "SamMobile",
-     "title": "Samsung plans to put existing Galaxy users first with the Galaxy S27",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV29URW5Vd0xuaDVKd3VYYjZMbjVfQW1qRkY3X0d4dHFJcmR6LXRydC1VbWJYZ24wOUhJNHZOVm1zR1NrQmtyVmxOYXpPT1pGQWJ5RUxOeWtpcGhaYjdMLXBsOFhnbVdaQXh0Ny1FN2Y1R01XNnBnVzJQSU9qc3QyeEt5RTJ2QVJmamdBdThpcFRhTWxlM0hNVU5GLXJWdUFWelE?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 25,
-     "source": "PhoneArena",
-     "title": "This Galaxy S27 model is already stealing the spotlight before launch",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc3hLU1ctVkxjamFDUHpVZ1RYaDVGUTY1NzhFTEJHeE41ZHlyV1pRQW8yeFBGUGtJNjFxblp6c1NvUGoxU3lOZGh5VENwTXd0REg4OHhBWDFQRjNSUEVzMWNLMjdfNFQ0azVoMnJqcWtGaUVMaDdud3IyWWdwLU80cnFoOHNqOHNoSWNBVTEtR0NwT05NQ2c0OE44WE1jcENWQ0NQWkUzbDhQeXN0UVlZ?oc=5"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 26,
-     "source": "뉴스핌 on MSN",
-     "title": "갤럭시S27, AI 유료화 보류 가닥…삼성 MX 수익성 고민 그대로",
-     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EA%B0%A4%EB%9F%AD%EC%8B%9Cs27-ai-%EC%9C%A0%EB%A3%8C%ED%99%94-%EB%B3%B4%EB%A5%98-%EA%B0%80%EB%8B%A5-%EC%82%BC%EC%84%B1-mx-%EC%88%98%EC%9D%B5%EC%84%B1-%EA%B3%A0%EB%AF%BC-%EA%B7%B8%EB%8C%80%EB%A1%9C/ar-AA2k1k3O"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 27,
-     "source": "PhoneArena",
-     "title": "Galaxy S26 Ultra gets an eye-popping discount, but it won't last long",
-     "url": "https://www.phonearena.com/news/galaxy-s26-ultra-eye-popping-discount_id185697"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -629,6 +599,17 @@
      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-fe-development/-1220x526/gsmarena_001.jpg",
      "image_via": "JSON-LD",
      "url": "https://www.gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "Samsung plans to put existing Galaxy users first with the Galaxy S27",
+     "highlight": "",
+     "image": null,
+     "source": "SamMobile",
+     "source_icon": null,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV29URW5Vd0xuaDVKd3VYYjZMbjVfQW1qRkY3X0d4dHFJcmR6LXRydC1VbWJYZ24wOUhJNHZOVm1zR1NrQmtyVmxOYXpPT1pGQWJ5RUxOeWtpcGhaYjdMLXBsOFhnbVdaQXh0Ny1FN2Y1R01XNnBnVzJQSU9qc3QyeEt5RTJ2QVJmamdBdThpcFRhTWxlM0hNVU5GLXJWdUFWelE?oc=5",
      "weight": "normal"
     }
    ],
