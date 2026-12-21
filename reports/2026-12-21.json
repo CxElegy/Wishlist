@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "9c0c6b6a8cc0",
+ "edit_sig": "6b1f60a86fed",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -106,17 +106,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "ネットマーブルは12月16日にアップデートを実施し、新規クランコンテンツ「召喚の儀式」と成長システム「スキルカード」を実装した。",
      "date": "2026-12-15",
-     "n": 1,
-     "source": "時事ドットコム",
-     "title": "ヴァンパイアMMORPG『ヴァンピール(VAMPIR)』新規クランコンテンツ「召喚の儀式」および新たな成長システム「スキルカード」を実装！",
-     "url": "https://www.jiji.com/jc/article?k=000002677.000007736&g=prt"
+     "headline": "ヴァンパイアMMORPG『ヴァンピール(VAMPIR)』新規クランコンテンツ「召喚の儀式」および新たな成長システム「スキルカード」を実装！",
+     "highlight": "スキルカード",
+     "image": "https://prcdn.freetls.fastly.net/release_image/7736/2677/7736-2677-691046247a366a9268a3b74505313cb1-1920x1080.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.jiji.com/jc/article?k=000002677.000007736&g=prt",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

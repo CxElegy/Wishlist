@@ -2098,5 +2098,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 336923
+},
+{
+"at": "2026-12-21T04:33:09+00:00",
+"text": "2026-12-21 第 2 バッチを出刊：MMORPG 新作（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 3,093・キャッシュ読み 35.6万・出力 1,299",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.63,
+"mem_total": 16868470784,
+"mem_free": 16036102144,
+"disk_used": 10463129600,
+"disk_free": 63347392512,
+"disk_total": 73810522112,
+"peak": 533045248
+},
+"batch": 2,
+"boards": [
+"MMORPG 新作"
+],
+"stories": 1,
+"left": 0,
+"edited": 19,
+"run": 1797826971.9752588,
+"tok": {
+"in": 9,
+"cw": 3084,
+"cr": 355600,
+"out": 1299,
+"calls": 5,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 359992,
+"secs": 618,
+"run_tok": {
+"in": 19,
+"cw": 43488,
+"cr": 650728,
+"out": 2680,
+"calls": 10,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
