@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T13:39:43+00:00",
+ "checked": "2026-12-21T14:18:16+00:00",
  "fired": {
   "at": "2026-12-21T13:39:43+00:00",
   "results": {
@@ -157,35 +157,30 @@
     "sig": "52e56555e616"
    },
    "items": [
-    "Astrae Oratio",
     "ILLIT",
     "Vaundy",
     "dota2",
-    "gelato pique",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:ユニクロ",
-    "lib:無印良品",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ミャクミャク",
+    "lib:ラーメン",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
     "ぐでたま",
-    "チェーンソーマン",
-    "猫用品"
+    "チェーンソーマン"
    ],
-   "last_batch": "2026-12-21T13:21:30+00:00",
+   "last_batch": "2026-12-21T14:03:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 518,
+   "prog": 528,
    "prog_day": "2026-12-21",
-   "ripe": [
-    "Astrae Oratio",
-    "gelato pique",
-    "猫用品"
-   ],
-   "sig": "52e56555e616",
+   "ripe": [],
+   "sig": "6c07bc0842ee",
    "token_cap": 1000000,
-   "tokens_today": 750010,
-   "why": "整理待ちの記事 85 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 798394,
+   "why": "整理待ちの記事 105 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -581,12 +576,12 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 43,
-   "cr": 13204585,
-   "cw": 692480,
-   "in": 349,
-   "out": 57181,
-   "runs": 13
+   "batches": 46,
+   "cr": 14115028,
+   "cw": 737612,
+   "in": 376,
+   "out": 60406,
+   "runs": 14
   }
  }
 }
