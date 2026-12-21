@@ -359,11 +359,11 @@
   "滑雪": 12,
   "The Mandalorian": 3,
   "gelato pique": 8,
-  "绝区零": 10,
+  "绝区零": 14,
   "ぐでたま": 3,
   "Vaundy": 18,
   "ILLIT": 19,
-  "FROM": 3,
+  "FROM": 6,
   "星巴克马克杯": 2,
   "BLEACH Mirrors High": 1,
   "MMORPG 新作": 2,
@@ -822,7 +822,8 @@
    "weight": "lead",
    "refs": [
     1,
-    2
+    2,
+    5
    ],
    "image": "https://decider.com/wp-content/uploads/2026/12/from-season-4.jpg?quality=75&strip=all&w=1200"
   },
@@ -833,6 +834,16 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "‘From’ Season 5: How Does Fromville Still Have Alcohol Despite Its Food Shortages?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    6
    ]
   }
  ],
