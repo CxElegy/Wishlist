@@ -267,7 +267,8 @@
   "gelato pique": 1,
   "あつ森": 1,
   "日本顶级网球赛事": 1,
-  "MMORPG 新作": 3
+  "MMORPG 新作": 3,
+  "星巴克马克杯": 3
  },
  "三星手机": [
   {
@@ -435,7 +436,8 @@
    "weight": "lead",
    "refs": [
     1
-   ]
+   ],
+   "image": "https://massivelyop.com/wp-content/uploads/2026/12/fractured-conquest.jpg"
   },
   {
    "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
@@ -453,6 +455,36 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "出雲大社店限定！スタバがオシャレなご当地マグカップを発売",
+   "highlight": "出雲大社店限定",
+   "blurb": "スターバックス出雲大社店限定のご当地マグカップが発売された。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/49841/268597_615.jpg"
+  },
+  {
+   "headline": "40cm10kg！スタバ“どでか”マグカップが登場",
+   "highlight": "40cm10kg",
+   "blurb": "高さ40cm・重さ10kgという“どでか”サイズのスターバックスのマグカップが登場。",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "熊本のスターバックス発、パートナーの声を形にした限定マグカップを体験してきた",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

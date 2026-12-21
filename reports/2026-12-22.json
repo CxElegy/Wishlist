@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "62288e8c1cd3",
+ "edit_sig": "232c3c47c28f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -959,36 +959,37 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "＜画像23 / 32＞熊本のスターバックス発、パートナーの声を形にした限定マグカップを体験してきた",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wd2ZQcUFxVVNKTjh1WEpVbzNMOWZoYVBXYWhRMnF1NTlTVmFGWFViTGxHN2dPbEp3N2JnTXI0VXFJWmFTelhvZ3JwWDhnS0E5VlVoT2VKYXB2SmxPYkV5cXBDNHQzNVlKbXBJ?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "スターバックス出雲大社店限定のご当地マグカップが発売された。",
      "date": "2026-12-21",
-     "headline": "＜画像2 / 5＞出雲大社店限定！スタバがオシャレなご当地マグカップを発売",
-     "highlight": "",
+     "headline": "出雲大社店限定！スタバがオシャレなご当地マグカップを発売",
+     "highlight": "出雲大社店限定",
      "image": "https://news.walkerplus.com/article/49841/268597_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/49841/image268598.html",
-     "weight": "hero"
+     "weight": "lead"
     },
     {
-     "blurb": "",
+     "blurb": "高さ40cm・重さ10kgという“どでか”サイズのスターバックスのマグカップが登場。",
      "date": "2026-12-21",
-     "headline": "＜画像2 / 4＞40cm10kg！スタバ“どでか”マグカップが登場",
-     "highlight": "",
+     "headline": "40cm10kg！スタバ“どでか”マグカップが登場",
+     "highlight": "40cm10kg",
      "image": "https://news.walkerplus.com/article/68792/385520_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/68792/image385522.html",
-     "weight": "hero"
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "熊本のスターバックス発、パートナーの声を形にした限定マグカップを体験してきた",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/198145/1195520_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/198145/image1195513.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
