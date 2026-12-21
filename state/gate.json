@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T01:23:42+00:00",
+ "checked": "2026-12-21T02:19:09+00:00",
  "fired": {
   "at": "2026-12-21T01:23:42+00:00",
   "results": {
@@ -157,39 +157,28 @@
     "sig": "44eabcd8b501"
    },
    "items": [
-    "BLEACH Mirrors High",
     "FROM",
     "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:呪術廻戦",
-    "lib:温泉",
-    "lib:葬送のフリーレン",
-    "lib:観葉植物",
-    "lib:鬼滅の刃",
-    "チェーンソーマン",
-    "滑雪"
+    "lib:ポケモンGO",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:生成AI",
+    "lib:羽生善治",
+    "lib:藤井風",
+    "チェーンソーマン"
    ],
-   "last_batch": "2026-12-21T00:49:42+00:00",
+   "last_batch": "2026-12-21T01:33:15+00:00",
    "last_error": {},
    "need": true,
-   "prog": 244,
+   "prog": 259,
    "prog_day": "2026-12-21",
-   "ripe": [
-    "BLEACH Mirrors High",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "滑雪"
-   ],
-   "sig": "44eabcd8b501",
+   "ripe": [],
+   "sig": "883c368a2780",
    "token_cap": 1000000,
-   "tokens_today": 298484,
-   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 347486,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -585,12 +574,12 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 14,
-   "cr": 5454519,
-   "cw": 275482,
-   "in": 139,
-   "out": 22863,
-   "runs": 5
+   "batches": 15,
+   "cr": 5883883,
+   "cw": 322075,
+   "in": 153,
+   "out": 25258,
+   "runs": 6
   }
  }
 }
