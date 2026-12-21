@@ -24,7 +24,13 @@
     74,
     71,
     72,
-    78
+    78,
+    82,
+    88,
+    91,
+    85,
+    86,
+    83
    ],
    "image": "https://www.bing.com/th?id=ONUT.RlwyJgPpYElKiVH70OH1nw&pid=News&w=910"
   },
@@ -35,7 +41,8 @@
    "weight": "normal",
    "refs": [
     14,
-    59
+    59,
+    90
    ]
   },
   {
@@ -50,7 +57,8 @@
     4,
     33,
     50,
-    77
+    77,
+    89
    ]
   },
   {
@@ -61,7 +69,8 @@
    "refs": [
     7,
     32,
-    18
+    18,
+    80
    ]
   },
   {
@@ -71,7 +80,8 @@
    "weight": "normal",
    "refs": [
     25,
-    30
+    30,
+    94
    ]
   }
  ],
@@ -91,7 +101,11 @@
     42,
     43,
     45,
-    50
+    50,
+    53,
+    54,
+    55,
+    52
    ]
   },
   {
@@ -104,7 +118,8 @@
     10,
     31,
     32,
-    44
+    44,
+    56
    ]
   },
   {
@@ -239,21 +254,21 @@
   }
  ],
  "_covered": {
-  "漫威电影": 79,
-  "GTA 6": 51,
+  "漫威电影": 94,
+  "GTA 6": 59,
   "チェーンソーマン": 20,
   "dota2": 9,
   "周杰伦": 20,
   "三星手机": 19,
-  "哈利波特剧集": 10,
+  "哈利波特剧集": 15,
   "A2O LITE": 7,
   "滑雪": 8,
   "The Mandalorian": 3,
-  "gelato pique": 3,
+  "gelato pique": 8,
   "绝区零": 5,
   "ぐでたま": 2,
   "Vaundy": 16,
-  "ILLIT": 8,
+  "ILLIT": 12,
   "FROM": 3,
   "星巴克马克杯": 1,
   "BLEACH Mirrors High": 1,
@@ -316,7 +331,8 @@
    "blurb": "The makers of HBO's Harry Potter have unveiled a behind-the-scenes look at the series.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    11
    ]
   },
   {
@@ -334,7 +350,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    14,
+    15
    ]
   },
   {
@@ -353,7 +371,8 @@
    "weight": "normal",
    "refs": [
     6,
-    10
+    10,
+    12
    ],
    "event": {
     "date": "2026-12-25",
@@ -443,6 +462,27 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "ジェラート ピケ カフェ、もこもこホイップの「ひつじクレープ」ひつじの着ぐるみ姿のベアチャームも",
+   "highlight": "ひつじクレープ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "headline": "街で恐れられる熊、一方で今冬の人気は「クマ」？ ジェラピケからラルフ ローレンまで",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
    ]
   }
  ],
@@ -546,7 +586,35 @@
    "weight": "normal",
    "refs": [
     5,
-    6
+    6,
+    10
+   ]
+  },
+  {
+   "headline": "今夜『CDTV』にINI、JO1、TXT、ILLIT、NCT WISHら出演！ BoA＆ILLIT ミンジュが「メリクリ」で夢の共演",
+   "highlight": "BoA＆ILLIT ミンジュ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "발렌시아가, 아일릿 민주&윤아와 함께한 르 시티 백 파파라치 컷 공개",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "유노윤호 투어스 아일릿 ‘2027 쇼! 음악중심 in JAPAN’ 1차 라인업 공개",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],

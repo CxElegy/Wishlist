@@ -598,6 +598,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/159090/6b2648538a148.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
   "w": 1280,
   "h": 669,
@@ -1092,6 +1098,12 @@
   "target": 720,
   "v": 3
  },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA9ZHS1CNQFCB3YKFY3C1R0D/20261220_150131_2287657022.webp": {
+  "w": 4525,
+  "h": 3016,
+  "target": 720,
+  "v": 3
+ },
  "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/65593/og_image.jpg": {
   "w": 1200,
   "h": 630,
@@ -1352,12 +1364,6 @@
  "https://foro3d.com/2026/diciembre/imagenes/team-liquid-campeon-de-la-dreamleague-season-30-de-dota-2.webp": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://fwmedia.fandomwire.com/wp-content/uploads/2026/12/20123248/avengers-secret-wars-will-reset-mcu-movie-slate-plans.jpg": {
-  "w": 1600,
-  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -2044,8 +2050,9 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k0TV0.img": {
   "w": 650,
   "h": 414,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.378
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
   "w": 690,
@@ -6221,6 +6228,62 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.P4Bwozeo9jqbNtV81hQFLg&pid=News&w=800": {
+  "w": 700,
+  "h": 467,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.439,
+  "local": "pics/26e93b821f3bb213.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    4,
+    8,
+    9,
+    9,
+    7,
+    5,
+    7,
+    8,
+    12,
+    12,
+    12
+   ],
+   [
+    3,
+    4,
+    7,
+    7,
+    8,
+    7,
+    9,
+    10,
+    10,
+    12,
+    13,
+    11
+   ]
+  ],
+  "c": "#9a8b8f",
+  "k": [
+   0.178,
+   0.112,
+   0.511,
+   0.992
+  ],
+  "p": [
+   0.283,
+   0.336,
+   0.498,
+   0.769
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.QI-IZJD67oXC1qQqIlbbWw&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7048,6 +7111,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.fashion-press.net/img/news/154944/top.jpg?1797822343": {
+  "w": 1080,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december14-dreamleague-final-86ad569c1d3c-400x240.jpg": {
   "w": 400,
   "h": 240,
@@ -7266,10 +7335,10 @@
    0.821
   ]
  },
- "https://www.israelhayom.com/wp-content/uploads/2026/12/israel-hayom-cutout-1200x802-1-1-e1797774080306.png": {
+ "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
   "w": 1200,
-  "h": 688,
-  "target": 1280,
+  "h": 744,
+  "target": 720,
   "v": 3
  },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit_break_even_eyecatch.webp": {
@@ -7393,6 +7462,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.sportsworldi.com/content/image/2026/12/21/20261221508059.jpg": {
+  "w": 800,
+  "h": 2000,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {
   "w": 1200,
   "h": 630,
@@ -7402,6 +7477,12 @@
  "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-18-image-10.jpg": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.thefirsttimes.jp/admin/wp-content/uploads/5026/12/20261220-atm-162001-1200x630.jpg": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
