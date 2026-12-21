@@ -20,7 +20,6 @@
   "https://kosodate.mynavi.jp/articles/47142": "https://kosodate.mynavi.jp/uploads/article/image/47142/index7.jpg",
   "https://m.newsen.com/news_view.php?uid=202612211321350310": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k0TV0.img",
   "https://n.yam.com/Article/20261216912060": "https://ni.yam.com/20261216/20261216145623-c8065cda3d5746e8.webp",
-  "https://news.nicovideo.jp/watch/nw20157976?news_ref=search_search": "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768",
   "https://news.yahoo.co.jp/articles/0779545fd473b098d8abe6799b94e80515d3b4ab": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010000-huffpost-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/0ec4e683a8a3c29d8fc20eed047a8898544fb260": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000014-isd-000-1-view.jpg?exp=10800",
   "https://news.yahoo.co.jp/articles/5e3089c096f2ea2056e57f5b9376d8f1042bd37b/images/000": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_rA53s3XjyHNiYIVxyEMo7ETvKgEvdvxuZ2YtsReZoE2QLbaRKlbzRTDRv0vcu4ZDngzAMa3-8_p5NA_M-BSBPKbNHh3kj3NksTQoXvdyRN",
@@ -43,6 +42,7 @@
   "https://www.gamsgo.com/ja/blog/hsr-4-8-banner": "https://media.gamsgo.com/blog/2d2a2905-2794-4a9a-a0a8-5a7252c0362f.webp",
   "https://www.huffingtonpost.jp/entry/story_jp_6b262bc9e4b0df74abc39714": "https://www.bing.com/th?id=ONUT._IkChxXafKahXSrxKd4IEg&pid=News&w=1200",
   "https://www.imdb.com/news/ni62697664/": null,
+  "https://www.mk.co.kr/jp/society/12238329": "https://www.bing.com/th?id=ONUT.qilyO7OOD5Lqds5C0sP1lg&pid=News&w=700",
   "https://www.msn.com/en-us/entertainment/movies/5-harry-potter-spinoff-series-hbo-should-make/ar-AA2k33Jb": "https://www.bing.com/th?id=ONUT.leSg5XUa63n3Cj29IDyg2w&pid=News&w=768",
   "https://www.msn.com/en-us/entertainment/tv/10-harry-potter-moments-the-movies-missed-but-the-hbo-series-must-include/vi-AA2jYQUi": "https://www.bing.com/th?id=ONUT.yMxlwkaMD6IUpPBFGrl84w&pid=News&w=404",
   "https://www.msn.com/ko-kr/news/living/%EC%9B%90%ED%94%BC%EC%8A%A4-%EC%B2%B4%EC%9D%B8%EC%86%8C%EB%A7%A8-%ED%95%98%EC%9D%B4%ED%81%90-2027%EB%85%84-%E6%97%A5%EC%95%A0%EB%8B%88-%EB%8C%80%EC%9E%91-%EC%8F%9F%EC%95%84%EC%A7%84%EB%8B%A4/ar-AA2k0c5N": "https://www.bing.com/th?id=ONUT.-4WAxEyEyH1pxlFWULGR6A&pid=News&w=550",
@@ -1336,21 +1336,6 @@
    "because": "滑雪",
    "date": "2026-12-21",
    "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768",
-   "kind": "board",
-   "score": 4,
-   "source": "ニコニコニュース",
-   "taste": [],
-   "title": "【スキー場は恵みの雪に？】大雪に関する早期天候情報 日本海側で大雪に注意",
-   "url": "https://news.nicovideo.jp/watch/nw20157976?news_ref=search_search",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 6,
-   "because": "滑雪",
-   "date": "2026-12-21",
-   "hits": [],
    "image": "https://furosauna.com/wp-content/uploads/2026/12/main2-2-scaled.jpg",
    "kind": "board",
    "score": 4,
@@ -1390,6 +1375,21 @@
    "url": "https://www.complex.com/tag/harold-perrineau",
    "words": [],
    "work": "FROM"
+  },
+  {
+   "batch": 6,
+   "because": "滑雪",
+   "date": "2026-12-18",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.qilyO7OOD5Lqds5C0sP1lg&pid=News&w=700",
+   "kind": "board",
+   "score": 4,
+   "source": "Maeil Business Newspaper",
+   "taste": [],
+   "title": "「今冬の商売はもうダメだ」…途方に暮れるスキー場、1月オープンだって？",
+   "url": "https://www.mk.co.kr/jp/society/12238329",
+   "words": [],
+   "work": "滑雪"
   },
   {
    "batch": 0,
@@ -1644,15 +1644,15 @@
    8
   ],
   [
+   "三星 Galaxy",
+   7
+  ],
+  [
    "galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "三星 Galaxy",
    7
   ]
  ]
