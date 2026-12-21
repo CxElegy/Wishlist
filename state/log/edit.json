@@ -1950,171 +1950,47 @@
 "tokens": 661156
 },
 {
-"at": "2026-12-21T01:27:15+00:00",
-"text": "2026-12-21 第 5 バッチを出刊：dota2（1 版面・2 本・残り 4 版面） · token 新規入力 4,342・キャッシュ読み 78.1万・出力 1,889",
+"at": "2026-12-21T01:33:15+00:00",
+"text": "2026-12-21 第 1 バッチを出刊：BLEACH Mirrors High、The Mandalorian、dota2、gelato pique、滑雪（5 版面・9 本・今日の整理待ちは全部終わり） · token 新規入力 4.7万・キャッシュ読み 42.9万・出力 2,395",
 "level": "ok",
 "res": {
 "cpu": 4,
-"load": 0.65,
+"load": 0.56,
 "mem_total": 16868483072,
-"mem_free": 16036577280,
-"disk_used": 10507051008,
-"disk_free": 63303471104,
+"mem_free": 16001994752,
+"disk_used": 10459090944,
+"disk_free": 63351431168,
 "disk_total": 73810522112,
-"peak": 540958720
+"peak": 566902784
 },
-"batch": 5,
+"batch": 1,
 "boards": [
-"dota2"
-],
-"stories": 2,
-"left": 4,
-"edited": 17,
-"run": 1797809837.815844,
-"tok": {
-"in": 15,
-"cw": 4327,
-"cr": 780839,
-"out": 1889,
-"calls": 8,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 787070
-},
-{
-"at": "2026-12-21T01:35:18+00:00",
-"text": "2026-12-21 第 6 バッチを出刊：滑雪（1 版面・3 本・残り 3 版面） · token 新規入力 1,945・キャッシュ読み 30.2万・出力 708",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.82,
-"mem_total": 16868483072,
-"mem_free": 16036581376,
-"disk_used": 10517405696,
-"disk_free": 63293116416,
-"disk_total": 73810522112,
-"peak": 543813632
-},
-"batch": 6,
-"boards": [
+"BLEACH Mirrors High",
+"The Mandalorian",
+"dota2",
+"gelato pique",
 "滑雪"
 ],
-"stories": 3,
-"left": 3,
-"edited": 17,
-"run": 1797809837.815844,
-"tok": {
-"in": 6,
-"cw": 1939,
-"cr": 301900,
-"out": 708,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 304553
-},
-{
-"at": "2026-12-21T01:39:13+00:00",
-"text": "2026-12-21 第 7 バッチを出刊：BLEACH Mirrors High（1 版面・1 本・残り 2 版面） · token 新規入力 793・キャッシュ読み 20.4万・出力 507",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.85,
-"mem_total": 16868483072,
-"mem_free": 16053657600,
-"disk_used": 10520993792,
-"disk_free": 63289528320,
-"disk_total": 73810522112,
-"peak": 517017600
-},
-"batch": 7,
-"boards": [
-"BLEACH Mirrors High"
-],
-"stories": 1,
-"left": 2,
-"edited": 18,
-"run": 1797809837.815844,
-"tok": {
-"in": 3,
-"cw": 790,
-"cr": 204257,
-"out": 507,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 205557
-},
-{
-"at": "2026-12-21T01:42:49+00:00",
-"text": "2026-12-21 第 8 バッチを出刊：The Mandalorian（1 版面・1 本・残り 1 版面） · token 新規入力 833・キャッシュ読み 20.6万・出力 459",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.55,
-"mem_total": 16868483072,
-"mem_free": 16063250432,
-"disk_used": 10524540928,
-"disk_free": 63285981184,
-"disk_total": 73810522112,
-"peak": 514199552
-},
-"batch": 8,
-"boards": [
-"The Mandalorian"
-],
-"stories": 1,
-"left": 1,
-"edited": 18,
-"run": 1797809837.815844,
-"tok": {
-"in": 4,
-"cw": 829,
-"cr": 205850,
-"out": 459,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 207142
-},
-{
-"at": "2026-12-21T01:46:18+00:00",
-"text": "2026-12-21 第 9 バッチを出刊：gelato pique（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 720・キャッシュ読み 20.7万・出力 515",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.68,
-"mem_total": 16868483072,
-"mem_free": 16067956736,
-"disk_used": 10527997952,
-"disk_free": 63282524160,
-"disk_total": 73810522112,
-"peak": 515821568
-},
-"batch": 9,
-"boards": [
-"gelato pique"
-],
-"stories": 2,
+"stories": 9,
 "left": 0,
 "edited": 18,
-"run": 1797809837.815844,
+"run": 1797816263.7975845,
 "tok": {
-"in": 4,
-"cw": 716,
-"cr": 207410,
-"out": 515,
-"calls": 2,
+"in": 14,
+"cw": 46593,
+"cr": 429364,
+"out": 2395,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 },
-"tokens": 208645,
-"secs": 7740,
+"tokens": 478366,
+"secs": 532,
 "run_tok": {
-"in": 71,
-"cw": 74787,
-"cr": 3348969,
-"out": 9107,
-"calls": 37,
+"in": 14,
+"cw": 46593,
+"cr": 429364,
+"out": 2395,
+"calls": 7,
 "model": "claude-sonnet-5-5"
 }
 }
