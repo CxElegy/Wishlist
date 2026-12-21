@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-21T01:18:19+00:00",
+ "checked": "2026-12-21T01:23:42+00:00",
  "fired": {
-  "at": "2026-12-20T23:36:38+00:00",
+  "at": "2026-12-21T01:23:42+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -142,19 +142,19 @@
    "edit": 13
   },
   "2026-12-21": {
-   "edit": 5
+   "edit": 6
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-20T23:36:38+00:00",
+    "at": "2026-12-21T01:23:42+00:00",
     "attempts": 1,
     "day": "2026-12-21",
-    "prog": 191,
-    "resp": "cse_01W4x6f85Lfna2c4eTwaZ6Ut",
-    "sig": "dc0b5d7432fd"
+    "prog": 244,
+    "resp": "",
+    "sig": "44eabcd8b501"
    },
    "items": [
     "BLEACH Mirrors High",
@@ -172,26 +172,24 @@
     "lib:観葉植物",
     "lib:鬼滅の刃",
     "チェーンソーマン",
-    "三星手机",
     "滑雪"
    ],
    "last_batch": "2026-12-21T00:49:42+00:00",
    "last_error": {},
    "need": true,
-   "prog": 241,
+   "prog": 244,
    "prog_day": "2026-12-21",
    "ripe": [
     "BLEACH Mirrors High",
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "三星手机",
     "滑雪"
    ],
-   "sig": "99abecf44a71",
+   "sig": "44eabcd8b501",
    "token_cap": 1000000,
    "tokens_today": 298484,
-   "why": "整理待ちの記事 110 件（17 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
