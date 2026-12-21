@@ -246,6 +246,102 @@
   "GTA 6": 24,
   "哈利波特剧集": 9,
   "周杰伦": 8,
-  "ILLIT": 6
- }
+  "ILLIT": 6,
+  "三星手机": 5,
+  "ぐでたま": 3,
+  "チェーンソーマン": 3,
+  "滑雪": 3,
+  "Vaundy": 2
+ },
+ "三星手机": [
+  {
+   "headline": "Galaxy S27 Proのバッテリー容量は5240mAhと判明 S27 Ultraは5700mAhと60W充電に対応の可能性",
+   "highlight": "5240mAh",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2,
+    5,
+    1
+   ]
+  },
+  {
+   "headline": "サムスンのGalaxy S27 ProとUltra、輝度向上のプライバシーディスプレイ搭載か＝報道",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "아쉬운 소식: Galaxy S27 시리즈, UFS 5.0과 LPDDR6 탑재되지 않을 수도",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「ぐでたま」がついに宇宙へ！5周年記念コラボカフェが池袋にオープン",
+   "highlight": "宇宙へ",
+   "blurb": "ぐでたま5周年を記念したコラボカフェが池袋にオープン。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/150620/858239_615.jpg"
+  },
+  {
+   "headline": "タカラトミー×サンリオ「寿司トミカ さんりおきゃらくたぁず」全6種！ハローキティがマグロ、ぐでたまが玉子に変身",
+   "highlight": "全6種",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2,
+    3
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "Chainsaw Man Assassins Arc Announces 2027 Release, And New Cast Members",
+   "highlight": "2027 Release",
+   "blurb": "アニメ第2期（暗殺編）の2027年公開と新キャストが発表された。",
+   "weight": "lead",
+   "refs": [
+    3,
+    2,
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200"
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "スキー・スノーボードの滑走距離が寄付になる 「RIDE FOR GOOD」、2年目は参画スキー場が9から19へ",
+   "highlight": "9から19へ",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "Vaundy、磯村勇斗主演ドラマ『台風の目』主題歌を書き下ろし！ コメント到着",
+   "highlight": "主題歌",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00196590-crankinn-000-1-view.jpg?exp=10800"
+  }
+ ]
 }

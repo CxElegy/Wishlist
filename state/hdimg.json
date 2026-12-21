@@ -1204,12 +1204,6 @@
   "target": 1280,
   "v": 3
  },
- "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/ride-for-good-2026-27-yukiyama.png": {
-  "w": 840,
-  "h": 473,
-  "target": 720,
-  "v": 3
- },
  "https://ec-image.kamigame.jp/image/upload/f_auto,w_600/default/47862536c08ec649d6ec1af81710cdfe494995fa": {
   "w": 600,
   "h": 364,
@@ -2183,6 +2177,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.biggo.com/lA6U6g7-MhN_J3JjAhYYFihJgCb9H4_-9TwnT2idh5o/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2E3MmVjZDhkLTEwZjctNDRhZS1iNzc2LTRhZjEzNjEzMGMzZl8xNzkzNjQzNzczX2RlZmF1bHQuanBn.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://img.etimg.com/thumb/width-1200,height-675,imgsize-64384,resizemode-75,msid-136734951/entertainment/ott/who-is-arabella-stanton-the-new-hermione-in-hbos-harry-potter-series-12-year-old-hopes-to-meet-emma-watson-as-daniel-radcliff-and-rupert-grint-write-letters-to-new-cast.jpg": {
   "w": 1200,
   "h": 675,
@@ -2617,7 +2617,7 @@
  "https://img.toy-people.com/member/179785304751_1200.png": {
   "w": 1200,
   "h": 618,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://img.toy-people.com/member/179787303063_1200.png": {
@@ -4512,6 +4512,52 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00196590-crankinn-000-1-view.jpg?exp=10800": {
+  "w": 650,
+  "h": 434,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.399,
+  "local": "pics/e4c2afbbefe867ed.webp",
+  "out": [
+   650,
+   434
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    1,
+    1,
+    5,
+    17,
+    28,
+    32,
+    12,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    6,
+    14,
+    19,
+    20,
+    15,
+    13,
+    8,
+    1,
+    1
+   ]
+  ],
+  "c": "#740c06",
+  "k": null,
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -5192,6 +5238,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://samsungmagazine.eu/wp-content/uploads/2026/05/Galaxy-S26-100.jpg": {
+  "w": 1900,
+  "h": 1425,
+  "target": 720,
+  "v": 3
+ },
  "https://samsungmagazine.eu/wp-content/uploads/2026/11/Galaxy-S27-Ultra-cover.png": {
   "w": 1556,
   "h": 1011,
@@ -5725,6 +5777,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/34534rwe.webp": {
+  "w": 1240,
+  "h": 772,
+  "target": 1280,
+  "v": 3
+ },
  "https://sumahodigest.com/wp-content/uploads/2026/12/435245rwer.webp": {
   "w": 1050,
   "h": 864,
@@ -5899,6 +5957,12 @@
  "https://www.appbank.net/wp-content/uploads/2026/12/20261216_193601_531_01.webp": {
   "w": 1024,
   "h": 640,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.atpress.ne.jp/releases/660104/img_660104_1.png": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -6204,6 +6268,13 @@
    1.0,
    0.619
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.387
  },
  "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
   "w": 600,
