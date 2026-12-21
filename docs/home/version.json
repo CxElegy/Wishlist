@@ -1,14 +1,14 @@
 {
- "admin": "9d78bb0cd8dc",
- "admin-ai": "f6ef1de17939",
+ "admin": "862b9fd2ff52",
+ "admin-ai": "c3f46cdbb3d9",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "dca2cb07"
+   "6726847c"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "ee260f22"
+   "84e70c0c"
   ]
  },
  "admin-boards": "f835e9295646",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "7a45345f5e6b",
+ "admin-emblem": "3a7950ad17f9",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "de4ad221"
+   "f1290d94"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "4420734193ae",
+ "admin-now": "670e08dc2051",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "888a6c5a"
+   "5b5b25b3"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "78d3ed8f"
+   "a8ba97a0"
   ]
  },
- "admin-system": "80d5bf7f446b",
+ "admin-system": "4f53f023c974",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "4610a9f9"
+   "a4eca6b5"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "9df6a402"
+   "efd14381"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "ab20be91"
   ]
  },
- "index": "1c3989bddd1d",
+ "index": "362c8c05f0fc",
  "index_marks": {
   "front": [
    "トップ",
@@ -161,7 +161,7 @@
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
-   "fd790909"
+   "cdd57cb3"
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
@@ -196,6 +196,6 @@
    "6ba5d860"
   ]
  },
- "updated": "12.21 10:34",
+ "updated": "12.21 10:38",
  "wishlist": "496fc6b05a63"
 }
