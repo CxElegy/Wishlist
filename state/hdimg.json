@@ -1634,12 +1634,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i2.ytimg.com/vi/aFNA6XWX8Uo/hqdefault.jpg": {
-  "w": 480,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg": {
   "w": 800,
   "h": 450,
@@ -1698,12 +1692,6 @@
  "https://image.news.livedoor.com/newsimage/stf/3/e/3e950_1767_f655e5e0_29c8d9ae.jpg": {
   "w": 512,
   "h": 466,
-  "target": 720,
-  "v": 3
- },
- "https://image.news.livedoor.com/newsimage/stf/a/a/aaf4d_1682_00fbbeef_5bec5b44.jpg": {
-  "w": 1200,
-  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -7663,6 +7651,12 @@
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
   "w": 1200,
   "h": 744,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-3.webp": {
+  "w": 1200,
+  "h": 763,
   "target": 720,
   "v": 3
  },
