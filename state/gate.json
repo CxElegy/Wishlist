@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T10:18:03+00:00",
+ "checked": "2026-12-21T11:18:21+00:00",
  "fired": {
   "at": "2026-12-21T09:39:21+00:00",
   "results": {
@@ -157,47 +157,30 @@
     "sig": "4ab70d0ea446"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
-    "MMORPG 新作",
-    "Vaundy",
-    "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
-    "lib:大谷翔平",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:サッカー日本代表",
+    "lib:ユニクロ",
+    "lib:大相撲",
+    "lib:無印良品",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-21T10:03:18+00:00",
+   "last_batch": "2026-12-21T11:10:08+00:00",
    "last_error": {},
    "need": true,
-   "prog": 425,
+   "prog": 458,
    "prog_day": "2026-12-21",
-   "ripe": [
-    "A2O LITE",
-    "MMORPG 新作",
-    "Vaundy",
-    "dota2",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯"
-   ],
-   "sig": "00b3b1a83a64",
+   "ripe": [],
+   "sig": "63794aeb0466",
    "token_cap": 1000000,
-   "tokens_today": 671145,
-   "why": "整理待ちの記事 126 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 689327,
+   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -593,11 +576,11 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 27,
-   "cr": 10440327,
-   "cw": 623866,
-   "in": 282,
-   "out": 46997,
+   "batches": 35,
+   "cr": 11979620,
+   "cw": 637187,
+   "in": 316,
+   "out": 51824,
    "runs": 12
   }
  }
