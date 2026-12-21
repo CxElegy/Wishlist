@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T09:39:21+00:00",
+ "checked": "2026-12-21T09:51:24+00:00",
  "fired": {
   "at": "2026-12-21T09:39:21+00:00",
   "results": {
@@ -198,37 +198,37 @@
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
+    "哈利波特剧集",
     "星巴克马克杯",
     "漫威电影"
    ],
-   "sig": "4ab70d0ea446",
+   "sig": "e28597dc2091",
    "token_cap": 1000000,
    "tokens_today": 616821,
    "why": "整理待ちの記事 173 件（25 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "96fee9406cf0",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "哈利波特剧集"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
