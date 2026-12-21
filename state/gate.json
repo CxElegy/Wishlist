@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T22:35:59+00:00",
+ "checked": "2026-12-21T23:34:26+00:00",
  "fired": {
   "at": "2026-12-21T22:35:59+00:00",
   "results": {
@@ -168,65 +168,64 @@
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:iPhone",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:東京ディズニーリゾート",
-    "lib:温泉",
-    "lib:生成AI",
-    "lib:観葉植物",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:スプラトゥーン3",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:モンスターハンターワイルズ",
+    "lib:原神",
+    "ぐでたま",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
-    "日本顶级网球赛事",
     "星巴克马克杯",
     "滑雪",
     "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-21T20:27:20+00:00",
+   "last_batch": "2026-12-21T22:41:09+00:00",
    "last_error": {},
    "need": true,
-   "prog": 111,
+   "prog": 169,
    "prog_day": "2026-12-22",
    "ripe": [
     "GTA 6",
-    "三星手机",
-    "哈利波特剧集",
-    "日本顶级网球赛事",
-    "漫威电影"
+    "MMORPG 新作",
+    "星巴克马克杯",
+    "漫威电影",
+    "猫用品"
    ],
-   "sig": "ad5257b26a94",
+   "sig": "bf67f3634a79",
    "token_cap": 1000000,
-   "tokens_today": 108941,
-   "why": "整理待ちの記事 167 件（26 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 163664,
+   "why": "整理待ちの記事 138 件（26 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
     "The Mandalorian",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "10f8c6652c04",
-   "waiting": [
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
     "Vaundy",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -607,12 +606,12 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 4,
-   "cr": 1381883,
-   "cw": 99927,
-   "in": 39,
-   "out": 8975,
-   "runs": 2
+   "batches": 5,
+   "cr": 1835998,
+   "cw": 151986,
+   "in": 53,
+   "out": 11625,
+   "runs": 3
   }
  }
 }
