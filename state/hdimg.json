@@ -2921,12 +2921,6 @@
   "target": 1280,
   "v": 3
  },
- "https://media.trilltrill.jp/articles/5277896/featured-image.7465862ba54d81ec052043453eaf7f92?w=1200": {
-  "w": 1024,
-  "h": 682,
-  "target": 1280,
-  "v": 3
- },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1797731966649-ca78c95373164c36968a0ae9a7a43c71-850x446.webp": {
   "w": 850,
   "h": 446,
@@ -5854,11 +5848,56 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.-N5FKd59z1WqwPE07YLJFg&pid=News&w=536": {
+ "https://www.bing.com/th?id=ONUT.5o5g3G-kqapZhbXrlgGU5Q&pid=News&w=536": {
   "w": 536,
   "h": 356,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.46,
+  "local": "pics/cffae4a2295eba6f.webp",
+  "out": [
+   1280,
+   850
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    7,
+    14,
+    15,
+    13,
+    12,
+    9,
+    8,
+    7,
+    5,
+    4
+   ],
+   [
+    1,
+    1,
+    2,
+    3,
+    5,
+    5,
+    9,
+    15,
+    10,
+    14,
+    16,
+    18
+   ]
+  ],
+  "c": "#9cafc1",
+  "k": [
+   0.246,
+   0.141,
+   0.813,
+   0.826
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.6jOeopOAkdQ1zHa1iZ-OIg&pid=News&w=1200": {
   "w": 700,

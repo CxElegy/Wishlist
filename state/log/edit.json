@@ -2025,5 +2025,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 706357
+},
+{
+"at": "2026-12-21T02:53:18+00:00",
+"text": "2026-12-21 第 2 バッチを出刊：Vaundy（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 1,999・キャッシュ読み 23.6万・出力 737",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.48,
+"mem_total": 16868483072,
+"mem_free": 15844003840,
+"disk_used": 10471682048,
+"disk_free": 63338840064,
+"disk_total": 73810522112,
+"peak": 715608064
+},
+"batch": 2,
+"boards": [
+"Vaundy"
+],
+"stories": 2,
+"left": 0,
+"edited": 18,
+"run": 1797820517.9130604,
+"tok": {
+"in": 6,
+"cw": 1993,
+"cr": 236035,
+"out": 737,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 238771,
+"secs": 1081,
+"run_tok": {
+"in": 25,
+"cw": 50775,
+"cr": 890558,
+"out": 3770,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
