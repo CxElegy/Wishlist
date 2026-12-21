@@ -1044,6 +1044,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://comicbook.com/wp-content/images/png/google-g.png": {
+  "w": 960,
+  "h": 960,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Jujutsu-Kaisen-The-Culling-Game-Part-2-Sukuna.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1108,6 +1114,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://damonge.com/cld/t_ogp/MediaImage/zenless-zone-zero-steam-main-capsule": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://danmee.jp/wp-content/uploads/2026/12/tp-ILLIT6.jpg": {
@@ -1570,6 +1582,12 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
+  "v": 3
+ },
+ "https://i2.ytimg.com/vi/aFNA6XWX8Uo/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
   "v": 3
  },
  "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg": {
@@ -2052,13 +2070,6 @@
   "h": 1439,
   "target": 1280,
   "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k0TV0.img": {
-  "w": 650,
-  "h": 414,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.378
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
   "w": 690,
@@ -6006,12 +6017,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.AlfBVQou792uKLOSUbzfcQ&pid=News&w=1024": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.BcGaDqoswl1ROynGqYkC-g&pid=News&w=768": {
   "w": 700,
   "h": 466,
@@ -7347,12 +7352,6 @@
    0.821
   ]
  },
- "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
-  "w": 1200,
-  "h": 744,
-  "target": 720,
-  "v": 3
- },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit_break_even_eyecatch.webp": {
   "w": 1200,
   "h": 801,
@@ -7474,11 +7473,56 @@
   "target": 1280,
   "v": 3
  },
- "https://www.sportsworldi.com/content/image/2026/12/21/20261221508059.jpg": {
-  "w": 800,
-  "h": 2000,
-  "target": 1280,
-  "v": 3
+ "https://www.sxcntv.com/imgtuku/keji/18.jpg": {
+  "w": 388,
+  "h": 242,
+  "target": 720,
+  "v": 3,
+  "blur": 0.469,
+  "local": "pics/24271f735cf2d3be.webp",
+  "out": [
+   720,
+   449
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    2,
+    6,
+    7,
+    10,
+    23,
+    25,
+    17,
+    7,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    18,
+    14,
+    14,
+    4,
+    7,
+    7,
+    9,
+    12,
+    9,
+    3
+   ]
+  ],
+  "c": "#5173e5",
+  "k": [
+   0.456,
+   0.177,
+   0.682,
+   0.384
+  ],
+  "p": null
  },
  "https://www.talkesport.com/wp-content/uploads/te-wiki-cards/136236-b08ba991d3.jpg": {
   "w": 1200,
@@ -7689,6 +7733,12 @@
    0.57
   ]
  },
+ "https://x0.ifengimg.com/res/2026/0DE43A788595FF9B37E30530BB047103CDD1339E_size86_w1080_h460.jpg": {
+  "w": 1080,
+  "h": 460,
+  "target": 1280,
+  "v": 3
+ },
  "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
   "w": 900,
   "h": 382,
@@ -7698,6 +7748,12 @@
  "https://x0.ifengimg.com/res/2026/2333E1038C4A44DF884723D580E0D05B3C135F6A_size302_w1020_h1360.jpg": {
   "w": 1020,
   "h": 1360,
+  "target": 1280,
+  "v": 3
+ },
+ "https://x0.ifengimg.com/res/2026/FD37ADECBC82CAFDEA8C2166A0192B9A24862DF1_size55_w1080_h459.jpg": {
+  "w": 1080,
+  "h": 459,
   "target": 1280,
   "v": 3
  }

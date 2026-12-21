@@ -1,32 +1,32 @@
 {
- "admin": "2d70fd3a2a18",
- "admin-ai": "c38ddc57f185",
+ "admin": "453a73c235b1",
+ "admin-ai": "ab5e8e0beb75",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "d3a8a473"
+   "1db32761"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "942b8af1"
+   "cf9e8180"
   ]
  },
- "admin-boards": "8661a7822f75",
+ "admin-boards": "b4e136574100",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "b288c812"
+   "2b62ee58"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "a9a15ea6fa02",
+ "admin-emblem": "6aa22d441e61",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "4bb102ca"
+   "e37ca702"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "17907d12964b",
+ "admin-now": "2aa6770bb286",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "0eb4b421"
+   "bb6b77a4"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "8a50e8d5"
+   "2142b274"
   ],
   "term-panel": [
    "ライブログ",
-   "4e5a921a"
+   "cac5193c"
   ]
  },
- "admin-system": "ca246b75e343",
+ "admin-system": "4c6de929a627",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "4dee1bd4"
+   "21de8ea2"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "df7f5723"
+   "8f3f2d33"
   ]
  },
  "admin_marks": {},
- "heat": "3a13a3b9c265",
+ "heat": "df03df5c70fa",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "3794d353"
+   "d617236d"
   ],
   "ranking": [
    "ランキング",
-   "9adec5a1"
+   "89eda400"
   ]
  },
- "index": "8812b31f18a4",
+ "index": "874ecd99ad32",
  "index_marks": {
   "front": [
    "トップ",
-   "bf7a628c"
+   "0688d268"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "f2f8d81d"
+   "b1f22a88"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "b42540e1"
+   "969381b4"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "2e8325b8"
+   "bc66155a"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "6ba5d860"
   ]
  },
- "updated": "12.21 14:47",
+ "updated": "12.21 14:55",
  "wishlist": "df8c0b0de771"
 }
