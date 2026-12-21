@@ -1,14 +1,14 @@
 {
- "admin": "e8a79944bd21",
- "admin-ai": "957ca0a954fb",
+ "admin": "6fda2a7e533a",
+ "admin-ai": "ec45eac81927",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "4160a00b"
+   "c9ee9e47"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "ba1ff9d8"
+   "da0b5893"
   ]
  },
  "admin-boards": "bb7edf12511f",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "64370a4b4b40",
+ "admin-emblem": "79fdd8940b15",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "f4c82e53"
+   "a271b572"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "386d71e50537",
+ "admin-now": "4ef9dbc4d232",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "b1191842"
+   "8b1a6dad"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "27cb7524"
+   "91b09106"
   ]
  },
- "admin-system": "84dbd24353cf",
+ "admin-system": "00da70d5d57d",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "51ee1d01"
+   "8239ba56"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "613c63f5"
+   "32d50643"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "1d07c966"
   ]
  },
- "index": "6b02c642de82",
+ "index": "e2ca350e1986",
  "index_marks": {
   "front": [
    "トップ",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "704d7b25"
+   "8e6cbccc"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -137,7 +137,7 @@
   ],
   "w-6676e624": [
    "三星手机",
-   "6d077f56"
+   "646e6b90"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -196,6 +196,6 @@
    "0265fa2c"
   ]
  },
- "updated": "12.22 07:37",
+ "updated": "12.22 07:41",
  "wishlist": "7e98211987c1"
 }

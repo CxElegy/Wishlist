@@ -24,7 +24,9 @@
     11,
     18,
     4,
-    3
+    3,
+    43,
+    52
    ]
   },
   {
@@ -58,7 +60,9 @@
    "weight": "normal",
    "refs": [
     32,
-    30
+    30,
+    33,
+    45
    ]
   }
  ],
@@ -85,12 +89,12 @@
    ]
   },
   {
-   "headline": "'GTA 6' has snow, but there's a catch",
-   "highlight": "",
+   "headline": "Iran bans GTA 6, citing violence and sexual content",
+   "highlight": "Iran bans GTA 6",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    37
    ]
   },
   {
@@ -99,7 +103,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    28
    ]
   },
   {
@@ -153,7 +158,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    12
    ]
   },
   {
@@ -242,12 +248,12 @@
   }
  ],
  "_covered": {
-  "漫威电影": 32,
-  "GTA 6": 24,
-  "哈利波特剧集": 9,
+  "漫威电影": 57,
+  "GTA 6": 37,
+  "哈利波特剧集": 14,
   "周杰伦": 8,
   "ILLIT": 6,
-  "三星手机": 5,
+  "三星手机": 11,
   "ぐでたま": 3,
   "チェーンソーマン": 3,
   "滑雪": 3,
@@ -256,7 +262,8 @@
   "绝区零": 2,
   "FROM": 1,
   "gelato pique": 1,
-  "あつ森": 1
+  "あつ森": 1,
+  "日本顶级网球赛事": 1
  },
  "三星手机": [
   {
@@ -285,7 +292,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    6
+   ]
+  },
+  {
+   "headline": "차기 '갤럭시S27 FE' 추정 모델 포착…미국 통신사 모델 번호 등장",
+   "highlight": "갤럭시S27 FE",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
@@ -404,5 +421,6 @@
     1
    ]
   }
- ]
+ ],
+ "日本顶级网球赛事": []
 }
