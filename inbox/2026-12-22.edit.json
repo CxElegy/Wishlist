@@ -266,7 +266,8 @@
   "FROM": 1,
   "gelato pique": 1,
   "あつ森": 1,
-  "日本顶级网球赛事": 1
+  "日本顶级网球赛事": 1,
+  "MMORPG 新作": 3
  },
  "三星手机": [
   {
@@ -425,5 +426,34 @@
    ]
   }
  ],
- "日本顶级网球赛事": []
+ "日本顶级网球赛事": [],
+ "MMORPG 新作": [
+  {
+   "headline": "PvP MMO Fractured Conquest plans a ‘weekend war’ for its closed alpha January playtest",
+   "highlight": "closed alpha January playtest",
+   "blurb": "Fractured Conquest is planning a 'weekend war' event for its closed alpha playtest in January.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "韓国ゲーム業界、脱モバイルMMORPG PC・コンソール軸に事業多角化",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ]
 }

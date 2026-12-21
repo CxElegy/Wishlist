@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "fd8a21510e32",
+ "edit_sig": "62288e8c1cd3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,31 +75,39 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Fractured Conquest is planning a 'weekend war' event for its closed alpha playtest in January.",
      "date": "2026-12-21",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "PvP MMO Fractured Conquest plans a ‘weekend war’ for its closed alpha January playtest",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeTJDOFAxQWU1WFU5YV8zNHZTa2gzSlBkWkhJMVN3U0RvMlh4RTI2V3dkSjNBYlNKbThLbG1xZ3Z5OXJCTmlsWi1JUERYbFR1YUZqMzBCSkJSTEZMczRERWI1ZEdsTnpMYU4tbDYxbWZJVDdvUmVNMEFRTjlySWRMSkg1Qnl5RWRGdzUtejZyRXkyTXQ5cFFmd29aUHRNUUJCbnNackRYOGdsSkdzRjJWamM3R25fUFJPek1Keg?oc=5"
+     "headline": "PvP MMO Fractured Conquest plans a ‘weekend war’ for its closed alpha January playtest",
+     "highlight": "closed alpha January playtest",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/fractured-conquest.jpg",
+     "image_via": "og:image",
+     "url": "https://massivelyop.com/2026/12/21/pvp-mmo-fractured-conquest-plans-a-weekend-war-for-its-closed-alpha-january-playtest/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 2,
-     "source": "Dexerto",
-     "title": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2ViVHdqS3VuRFpRY1NtWGtScW5xSkw5MHZkQWxmcWN5N0E2SnZsRWY0NXNsT3B6a0hldWx5MXFCTGc0Wk5ucG9GV0t3QmhEOUlWVG8yc1VIUGVwa0hIeUN5ckU1MEU3N0g3b0VuSHhxUk8tV2tCTUt2dnRJcUNnTDhyZG1BVE0zXzhScGtVaFpReWk2VWJxdg?oc=5"
+     "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2021/01/everything-we-know-about-league-of-legends-mmo-rpg-riot-games-release-date-regions-more.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/league-of-legends/league-of-legends-riot-mmo-regions-classes-1488806/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-21",
-     "n": 3,
-     "source": "디지털투데이",
-     "title": "韓国ゲーム業界、脱モバイルMMORPG PC・コンソール軸に事業多角化",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWJGVUNyY0hCcEFRcUZhcXVvWnMwVWU3Zk0yeGxVWmdrMnFNLUYwdUU0eGNaVE9PeEtZODFQQTJNcDJYMmhUMzNaaEowOUhESEVUQ2tWLWR5ZjVrV0JmdTIza1FNYVhhaUxqajVnVU1uNjVYXzRhVE5VSjRERVZfaUF4UzJ1Q0pOVXpiX0k5aHFQOXMzUl9KQmxaeVVFZEZ3S3ZSVFVwQ1BJUkRrdTh2R0xn?oc=5"
+     "headline": "韓国ゲーム業界、脱モバイルMMORPG PC・コンソール軸に事業多角化",
+     "highlight": "",
+     "image": "https://cdn.digitaltoday.co.kr/news/photo/202612/723849_670943_5545.png",
+     "image_via": "og:image",
+     "url": "https://www.digitaltoday.co.kr/jp/view/142191/korean-game-industry-growth-formula-shaken-restructuring-speeds-up",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
