@@ -1113,7 +1113,7 @@
  "https://damonge.com/cld/t_ogp/MediaImage/zenless-zone-zero-steam-main-capsule": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://danmee.jp/wp-content/uploads/2026/12/tp-ILLIT6.jpg": {
@@ -1483,6 +1483,12 @@
   "blur": 0.407
  },
  "https://happygamer.com/wp-content/uploads/2026/12/heroes-fighting-near-a-river-in-a-dota-2-match.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://happygamer.com/wp-content/uploads/2026/12/honkai-star-rail-x-zenless-zone-zero-trailer-brings-two-giveaways.jpg": {
   "w": 1200,
   "h": 675,
   "target": 1280,
@@ -2125,6 +2131,20 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.0e858d2d9136459ba08c48179c5c9aca_P1.jpg": {
+  "w": 700,
+  "h": 394,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.321
+ },
+ "https://img.etnews.com/news/article/2026/12/06/news-p.v1.20261206.d95d524e19334ea296f97d27c9134c73_P1.jpg": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.386
  },
  "https://img.famtimes.co.kr/famtimes/2026/12/4e39d10c-4ec9-40f4-a36d-96937ed4621a-8b86580e-og16x9.webp": {
   "w": 1200,
@@ -4273,6 +4293,61 @@
    0.492
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-90031746-kantelev-000-2-view.jpg?exp=10800": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3,
+  "local": "pics/e90265da0a02edde.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    6,
+    11,
+    9,
+    7,
+    7,
+    6,
+    7,
+    11,
+    12,
+    8,
+    9,
+    7
+   ],
+   [
+    5,
+    11,
+    13,
+    9,
+    9,
+    7,
+    6,
+    9,
+    9,
+    10,
+    9,
+    3
+   ]
+  ],
+  "c": "#7e5c6f",
+  "k": [
+   0.016,
+   0.017,
+   0.989,
+   0.958
+  ],
+  "p": [
+   0.385,
+   0.521,
+   0.667,
+   1.0
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-manetatsun-000-1-view.jpg?exp=10800": {
   "w": 800,
   "h": 585,
@@ -4883,7 +4958,7 @@
  "https://s.tgstc.com/ogp3/e78c94f9aad089b1c24355620f9d383a-1200x630.jpeg": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/484a3b28234936efda60f7695fbfd1609c540abda247f3a1d1320643dc979d99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsunmedia_664%2F5b3be4425e7a536ce5830afb5325f8b2.jpg_up.jpg": {
@@ -7422,6 +7497,12 @@
  "https://www.notebookcheck-cn.com/fileadmin/Notebooks/News/_nc5/Galaxy-S27-Pro.png.jpg": {
   "w": 2000,
   "h": 1589,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/adata-legend-900-pro-chainsaw-man-reze-ps5-ssd.jpg": {
+  "w": 1200,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
