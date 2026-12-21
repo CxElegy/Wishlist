@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-21T22:18:18+00:00",
+ "changed": true,
+ "checked": "2026-12-21T22:35:59+00:00",
  "fired": {
-  "at": "2026-12-21T20:21:35+00:00",
+  "at": "2026-12-21T22:35:59+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -145,21 +145,29 @@
    "edit": 14
   },
   "2026-12-22": {
-   "edit": 2
+   "edit": 3
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-21T20:21:35+00:00",
+    "at": "2026-12-21T22:35:59+00:00",
     "attempts": 1,
     "day": "2026-12-22",
-    "prog": 104,
-    "resp": "cse_01W4x6f5Y1hmD9kW9k8n9JNb",
-    "sig": "b0a7f58f5588"
+    "prog": 111,
+    "resp": "",
+    "sig": "ad5257b26a94"
    },
    "items": [
+    "A2O LITE",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "The Mandalorian",
+    "dota2",
+    "gelato pique",
     "lib:iPhone",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:京都",
@@ -168,41 +176,57 @@
     "lib:温泉",
     "lib:生成AI",
     "lib:観葉植物",
-    "猫用品"
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "日本顶级网球赛事",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-21T20:27:20+00:00",
    "last_error": {},
    "need": true,
    "prog": 111,
    "prog_day": "2026-12-22",
-   "ripe": [],
-   "sig": "a36cd0b1123d",
+   "ripe": [
+    "GTA 6",
+    "三星手机",
+    "哈利波特剧集",
+    "日本顶级网球赛事",
+    "漫威电影"
+   ],
+   "sig": "ad5257b26a94",
    "token_cap": 1000000,
    "tokens_today": 108941,
-   "why": "整理待ちの記事 97 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 167 件（26 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
+   "items": [
+    "チェーンソーマン",
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
     "FROM",
     "GTA 6",
     "The Mandalorian",
-    "Vaundy",
-    "dota2",
-    "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "绝区零",
+    "A2O LITE"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "10f8c6652c04",
+   "waiting": [
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
+    "Vaundy",
+    "あつ森",
+    "ぐでたま"
+   ],
+   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
