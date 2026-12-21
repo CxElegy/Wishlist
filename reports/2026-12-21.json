@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "0c5e1f016836",
+ "edit_sig": "d17a30ad7078",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -501,36 +501,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-21",
-     "n": 20,
-     "source": "GSMArena.com",
-     "title": "Samsung might have already started working on the Galaxy S27 FE - GSMArena.com news",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ekFZa3JGX20xM2N3aVJoaldhVHVpS0NGd3U4VkJnU3MyLVJ2blJNZXZtTFZlUlFsRHVnOXMxOXZLb1hnSU8zWG1uTXpsSXEwbFR1UTFhM296ektLdWhyY2x4cV9ZLTVCZmIzQngtSHY4T0UxSl82MXRiOUZtQdIBekFVX3lxTE9kMHhEc2hNV21WbVp3UG1qWWk1TEhURWtnTlU4QVVSM0Rvb1lRelprZjlRYllFd1BhYWRURmM1WnlqNzZpOHZnLXNLMl9YallUblV4SVppaE9Tbnluc1hsXy02N2pjeC1BWkJzbXVRZkxrYVZ6NWJscTZR?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 21,
-     "source": "BigGo Finance",
-     "title": "Galaxy S27 Ultra to Keep Same RAM and Storage as Predecessor… LPDDR6 and UFS 5.0 Adoption Uncertain",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5adjA0a1FPOVJ6N0JNX2hSeFQzUHVtRjM0SW04bFItM3BhMnlHR2VVZTROZ3kyUjEwYS1yVjVzWHN3bDVxVzVVMFUtSjFfQzBYaWJxdjRCbmtMYjhVM3h1bDVhdHV4c0Vpb3hlUWpFSjM0RGN0dWc?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 22,
-     "source": "BigGo ファイナンス",
-     "title": "Galaxy S27 Ultra、RAM・ストレージはそのまま…LPDDR6・UFS 5.0採用は不透明",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaFE1bTU3RXVQWENSQnJOUTNZMzhpOVY5MjBlQU1uRFlCRHZMRnZ6ZU8yMGQyb3JDeGtpclFDM0dlRnJTVG1ZdkNOaUhRSEVDWUJBVUR6N3dYOXdSZUZNbm9HODlMcGYyTzN4aV9ScmJfMks2?oc=5"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 23,
-     "source": "My Mobile India",
-     "title": "Samsung Galaxy S27 Ultra, S27 Pro Leaks Reveal Thinner Bezels, 60W Charging; S27 FE Also Spotted",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlVSUlQzbnFpcElseUlSUTRxVjRndUtCemg5RzIyUTFvYjZKY29sTml3TFhtRGtScWU0UGFqeUNFci12UVJJQ3dnZTdyT0tnQUl5cWZ6TGhial9PcGYyMFRoNGM1YUVvam4xVmlIcXpLN3gyS3U4Z0V5Q056UGk2SHVQcHRqNW5RZTdWZE5YZUdIQUpjT3RiSGstVFdKSTl4cGZaYUplLUIwaVVoTmxYUE9VQTJmMVdqZndobk01VVFPQQ?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -581,6 +551,26 @@
      "image": "https://gazlog.jp/wp-content/uploads/2026/12/image-120.png",
      "image_via": "og:image",
      "url": "https://gazlog.jp/entry/galaxy-s27-fe-spotted-in-trade-record-exynos-2600/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "Galaxy S27 Ultra、RAM・ストレージはそのまま…LPDDR6・UFS 5.0採用は不透明",
+     "highlight": "",
+     "image": "https://img.biggo.com/7GeqXjELMfgWq7aSlS1Jq2RPodXkNGAfSU5hIi2el58/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzFkZDkwNzNmLWNjOTgtNGVhMS05Nzc0LWFkMjkxNjNhMDBlOF8xNzk3ODE4NDUxX2RlZmF1bHQuanBn.jpg",
+     "image_via": "og:image",
+     "url": "https://finance.biggo.jp/news/1dd9073f-cc98-4ea1-9774-ad29163a00e8",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "Samsung might have already started working on the Galaxy S27 FE",
+     "highlight": "",
+     "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-fe-development/-1220x526/gsmarena_001.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://www.gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php",
      "weight": "normal"
     }
    ],
@@ -866,29 +856,6 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-21",
-     "n": 21,
-     "source": "Niusnews妞新聞",
-     "title": "周董同款「珍奶鞋」！CONVERSE聯名PHANTACI「2雙超台珍珠奶茶帆布鞋」台灣開賣| 美人計",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mLVFhZUZlTXNObk1BRlFFMVBrSmlKdDNKWHpBdEFFYXhQeXpCY1FHS3NZMlNMLTVfZ2Jta01hWkdZRU5QM2N2Z0ZLSQ?oc=5"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 22,
-     "source": "网易新闻客户端",
-     "title": "周杰伦大赞杭州叫花鸡好吃",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5la1FXZUJ1R0VNeXhaMkRlTExIcVdCS0tpd3JqYzJzLXlDZHhYNzNPVHZCX2RJRTIyT3BmSGZkX0JXeVhwdktEdjlQTEJ1bWRENE9F?oc=5"
-    },
-    {
-     "date": "2026-12-19",
-     "n": 23,
-     "source": "微博",
-     "title": "感慨林俊杰周杰伦邓紫棋歌曲二创为天才",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jZ1V1MDlzTFFpNzlyOUIwZXg2Wmo3QlBDWHFZaEZyVUVMNXRfVXliYjBJZnhTTU5VUy1hX0Fva3otdjdWZEtnMlRaa2Zpd0RfSVhrNjlfUkE5NVFQN1Q3SVMyYnRnSmdXTjlLNQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
