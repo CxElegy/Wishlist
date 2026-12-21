@@ -73,12 +73,6 @@
    1.0
   ]
  },
- "http://n.sinaimg.cn/sinakd20261220ac/536/w480h856/20261220/101f-c01fcf225af0d64305b36cd695a1f1c6.jpg": {
-  "w": 480,
-  "h": 856,
-  "target": 1280,
-  "v": 3
- },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b2157731394f12bc21112a8/1797526676492/Kevin+Feige+Reveals+Marvel+Already+Shot+Parts+of+AVENGERS-+SECRET+WARS+While+Filming+DOOMSDAY.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -1113,6 +1107,12 @@
   "target": 720,
   "v": 3
  },
+ "https://comicbook.com/wp-content/images/png/google-g.png": {
+  "w": 960,
+  "h": 960,
+  "target": 720,
+  "v": 3
+ },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Jujutsu-Kaisen-The-Culling-Game-Part-2-Sukuna.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1158,12 +1158,6 @@
  "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
   "w": 5000,
   "h": 3334,
-  "target": 720,
-  "v": 3
- },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01MA9ZHS1CNQFCB3YKFY3C1R0D/20261220_150131_2287657022.webp": {
-  "w": 4525,
-  "h": 3016,
   "target": 720,
   "v": 3
  },
@@ -6359,6 +6353,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.54D6jgimI65aTgecqHiOqg&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
+  "target": 720,
+  "v": 3,
+  "blur": 0.499,
+  "local": "pics/e985a4980606de26.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    6,
+    3,
+    6,
+    11,
+    24,
+    25,
+    11,
+    3,
+    3,
+    4,
+    2
+   ],
+   [
+    1,
+    4,
+    4,
+    4,
+    7,
+    23,
+    22,
+    14,
+    6,
+    5,
+    6,
+    6
+   ]
+  ],
+  "c": "#66848b",
+  "k": null,
+  "p": [
+   0.323,
+   0.331,
+   0.693,
+   0.85
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.5o5g3G-kqapZhbXrlgGU5Q&pid=News&w=536": {
   "w": 536,
   "h": 356,
@@ -6860,12 +6905,6 @@
   "v": 3,
   "blur": 0.24
  },
- "https://www.bing.com/th?id=ONUT.RT7kNhqYjJkoHl3vt61EBA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.RlnC3580rJ-Om2F53EBaWw&pid=News&w=700": {
   "w": 700,
   "h": 382,
@@ -7086,6 +7125,12 @@
  "https://www.bing.com/th?id=ONUT._IkChxXafKahXSrxKd4IEg&pid=News&w=1200": {
   "w": 700,
   "h": 451,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT._ndIgXNiSQaIbkBbDFjf8w&pid=News&w=1200": {
+  "w": 700,
+  "h": 544,
   "target": 720,
   "v": 3
  },
@@ -7428,6 +7473,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.w7hB_UvE_yJd2PU-3HbkIg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.wPt1hln8sI2JqCmQJTXZwA&pid=News&w=700": {
   "w": 700,
   "h": 400,
@@ -7673,12 +7724,6 @@
   "w": 1200,
   "h": 600,
   "target": 1280,
-  "v": 3
- },
- "https://www.dlh.net/public/data/Articles/6973/image-6b29373ee090a.png": {
-  "w": 940,
-  "h": 529,
-  "target": 720,
   "v": 3
  },
  "https://www.enewko.com/wp-content/uploads/2026/12/39735-illit-official-cdtv-arrest.jpg": {
@@ -8327,6 +8372,12 @@
   "w": 1020,
   "h": 1360,
   "target": 1280,
+  "v": 3
+ },
+ "https://xtrend.nikkei.com/atcl/contents/18/00379/00006/top_m.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  }
 }
