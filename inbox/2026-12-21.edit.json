@@ -136,7 +136,8 @@
     53,
     54,
     55,
-    52
+    52,
+    64
    ]
   },
   {
@@ -150,7 +151,8 @@
     31,
     32,
     44,
-    56
+    56,
+    68
    ]
   },
   {
@@ -179,6 +181,24 @@
    "weight": "normal",
    "refs": [
     20
+   ]
+  },
+  {
+   "headline": "Xbox One S Can Stream GTA VI: 50 Cloud Hours, $11.99",
+   "highlight": "$11.99",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    66
+   ]
+  },
+  {
+   "headline": "《GTA6》發售一個月玩家通關率僅約10％ 近半數玩家仍在罪惡市遊蕩",
+   "highlight": "通關率僅約10％",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    62
    ]
   }
  ],
@@ -298,7 +318,7 @@
  ],
  "_covered": {
   "漫威电影": 123,
-  "GTA 6": 59,
+  "GTA 6": 69,
   "チェーンソーマン": 23,
   "dota2": 9,
   "周杰伦": 23,
