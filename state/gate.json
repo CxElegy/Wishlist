@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T12:37:57+00:00",
+ "checked": "2026-12-21T13:32:54+00:00",
  "fired": {
   "at": "2026-12-21T12:37:57+00:00",
   "results": {
@@ -159,7 +159,6 @@
    "items": [
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
     "ILLIT",
     "Vaundy",
     "dota2",
@@ -174,57 +173,48 @@
     "lib:無印良品",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-21T11:10:08+00:00",
+   "last_batch": "2026-12-21T13:11:22+00:00",
    "last_error": {},
    "need": true,
-   "prog": 458,
+   "prog": 509,
    "prog_day": "2026-12-21",
    "ripe": [
+    "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
+    "gelato pique",
+    "猫用品",
     "绝区零"
    ],
-   "sig": "daea7bc45a86",
+   "sig": "611d006049fb",
    "token_cap": 1000000,
-   "tokens_today": 689327,
-   "why": "整理待ちの記事 167 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 747460,
+   "why": "整理待ちの記事 116 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "绝区零",
-    "ぐでたま",
-    "Vaundy"
-   ],
-   "need": true,
-   "sig": "9a4d7f52f44c",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
-    "あつ森"
+    "Vaundy",
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -597,12 +587,12 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 35,
-   "cr": 11979620,
-   "cw": 637187,
-   "in": 316,
-   "out": 51824,
-   "runs": 12
+   "batches": 41,
+   "cr": 13037738,
+   "cw": 690591,
+   "in": 345,
+   "out": 56524,
+   "runs": 13
   }
  }
 }
