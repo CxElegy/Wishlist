@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "edit_sig": "e8c843bcd075",
+ "edit_sig": "390ce98254d6",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -129,22 +129,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-20",
-     "n": 4,
-     "source": "HotelBank",
-     "title": "ニセコのホテル価格、1月8.2万円・3月4.1万円｜月別・宿タイプ別の料金表【2026-27冬】",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmZxM3RiUzRfc2pDR0pXbEZfcHhKUVFkbXVZbnB6anNjTlVsdTIzYXg4OF9PUWp5ZC1mUml2OXQyUGpMZEF4d1RSa1pVajFCdHY1OEJnOWtYSzVFV1ZTdkR2UEI5REg4RGFhNFFVbEE5bzdodm1LZ3U3Z1d1VjVUSFhuZjl2a3dqSUNORFZlOV9Cem8?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 5,
-     "source": "domingo.ne.jp",
-     "title": "北海道でJAPOWの最高峰を満喫！世界が注目するパウダースノーの聖地「北海道パウダーベルト」で極上のスキー・スノーボード体験",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53M0laMzBrTmh2V1otV0E0cGdjYjZHOGNlbWI2bEJoaEpCN1Q4TnRkaGxCWDJfdW92dS1TdVBseVVfV19nM1U3ZXFEZw?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -165,6 +149,16 @@
      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000003-manetatsun-000-1-view.jpg?exp=10800",
      "image_via": "og:image",
      "url": "https://news.yahoo.co.jp/articles/0b14c1be8b1151214e11e2283ab3b0cbd406b4f1",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-20",
+     "headline": "ニセコのホテル価格、1月8.2万円・3月4.1万円｜月別・宿タイプ別の料金表【2026-27冬】",
+     "highlight": "1月8.2万円・3月4.1万円",
+     "image": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199815-822e1572f59d.jpg",
+     "image_via": "og:image",
+     "url": "https://hotelbank.jp/lifestyle/niseko-hotel-price-winter-monthly-by-lodging-type-2026-27/",
      "weight": "normal"
     }
    ],
