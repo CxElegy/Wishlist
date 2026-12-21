@@ -1483,12 +1483,6 @@
   "target": 720,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=gta-6-bug-%E6%B8%85%E5%96%AE%E7%9B%AE%E5%89%8D%E7%99%BC%E7%8F%BE%E7%9A%84%E6%89%80%E6%9C%89%E5%95%8F%E9%A1%8C%E5%BD%99%E6%95%B4&lang=zh-Hant&u=tq9xc7&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://games.gg/api/og/content/?kind=news&key=%E5%B4%A9%E5%A3%8A%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%AB48%E3%81%A7%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD%E3%82%B3%E3%83%A9%E3%83%9C%E3%81%8C12%E6%9C%8823%E6%97%A5%E9%96%8B%E5%B9%95&lang=ja&u=tpzjhn&v=3": {
   "w": 1200,
   "h": 630,
@@ -2155,6 +2149,12 @@
  "https://img.18183.com/image/2026/12/18/dfb12f88c8a2509b6144cb82bed38806.jpg@q_80": {
   "w": 1269,
   "h": 474,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.4gamers.com.tw/news-image/987cca23-e515-4c0c-b484-6794be2f5d28.jpg": {
+  "w": 1600,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -4721,62 +4721,6 @@
    0.446
   ]
  },
- "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00196560-crankinn-000-1-view.jpg?exp=10800": {
-  "w": 650,
-  "h": 549,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.421,
-  "local": "pics/35ad3032498ea6d3.webp",
-  "out": [
-   1280,
-   1081
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    3,
-    5,
-    4,
-    14,
-    36,
-    13,
-    3,
-    6,
-    4,
-    5,
-    5,
-    3
-   ],
-   [
-    2,
-    4,
-    5,
-    5,
-    3,
-    5,
-    4,
-    5,
-    10,
-    31,
-    23,
-    3
-   ]
-  ],
-  "c": "#605a54",
-  "k": [
-   0.566,
-   0.804,
-   0.944,
-   0.879
-  ],
-  "p": [
-   0.06,
-   0.014,
-   1.0,
-   1.0
-  ]
- },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/ishiimasumi/02787908/title-1797296146306.jpeg?exp=10800": {
   "w": 1486,
   "h": 835,
@@ -5403,6 +5347,12 @@
  "https://shattered.io/wp-content/uploads/2026/12/gta-vi-3-79-billion-biggest-entertainment-launch-what-record-counts-dec-19-img13.webp": {
   "w": 1880,
   "h": 1058,
+  "target": 1280,
+  "v": 3
+ },
+ "https://shattered.io/wp-content/uploads/2026/12/xbox-one-s-gta-vi-xbox-cloud-gaming-50-hours-11-99-dec-21-img13.webp": {
+  "w": 1920,
+  "h": 1080,
   "target": 1280,
   "v": 3
  },
