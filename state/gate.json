@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-21T04:21:41+00:00",
+ "changed": true,
+ "checked": "2026-12-21T05:18:15+00:00",
  "fired": {
   "at": "2026-12-21T04:21:41+00:00",
   "results": {
@@ -158,34 +158,30 @@
    },
    "items": [
     "Astrae Oratio",
-    "FROM",
     "ILLIT",
-    "MMORPG 新作",
-    "lib:ポケモンGO",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:生成AI",
-    "lib:羽生善治",
-    "lib:藤井風",
+    "lib:BTS",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:スプラトゥーン3",
+    "lib:ブラッククローバー 第2期",
+    "lib:ミャクミャク",
+    "lib:宮崎駿",
+    "lib:星野源",
     "ぐでたま",
     "哈利波特剧集",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-21T02:53:18+00:00",
+   "last_batch": "2026-12-21T04:33:09+00:00",
    "last_error": {},
    "need": true,
-   "prog": 305,
+   "prog": 314,
    "prog_day": "2026-12-21",
-   "ripe": [
-    "FROM",
-    "MMORPG 新作"
-   ],
-   "sig": "e034a894ffef",
+   "ripe": [],
+   "sig": "5f09f57ea8c1",
    "token_cap": 1000000,
-   "tokens_today": 402056,
-   "why": "整理待ちの記事 93 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 448243,
+   "why": "整理待ちの記事 103 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -581,12 +577,12 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 17,
-   "cr": 6774441,
-   "cw": 372850,
-   "in": 178,
-   "out": 29028,
-   "runs": 7
+   "batches": 19,
+   "cr": 7425169,
+   "cw": 416338,
+   "in": 197,
+   "out": 31708,
+   "runs": 8
   }
  }
 }
