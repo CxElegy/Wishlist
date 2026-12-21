@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-21T00:24:39+00:00",
+ "checked": "2026-12-21T01:18:19+00:00",
  "fired": {
   "at": "2026-12-20T23:36:38+00:00",
   "results": {
@@ -157,13 +157,10 @@
     "sig": "dc0b5d7432fd"
    },
    "items": [
-    "A2O LITE",
     "BLEACH Mirrors High",
     "FROM",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "Vaundy",
     "dota2",
     "gelato pique",
     "lib:SPY×FAMILY",
@@ -176,32 +173,25 @@
     "lib:鬼滅の刃",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "滑雪"
    ],
-   "last_batch": "2026-12-20T23:59:04+00:00",
+   "last_batch": "2026-12-21T00:49:42+00:00",
    "last_error": {},
    "need": true,
-   "prog": 220,
+   "prog": 241,
    "prog_day": "2026-12-21",
    "ripe": [
-    "A2O LITE",
     "BLEACH Mirrors High",
-    "ILLIT",
     "The Mandalorian",
-    "Vaundy",
     "dota2",
     "gelato pique",
     "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "滑雪"
    ],
-   "sig": "de0aee83ad50",
+   "sig": "99abecf44a71",
    "token_cap": 1000000,
-   "tokens_today": 288482,
-   "why": "整理待ちの記事 131 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 298484,
+   "why": "整理待ちの記事 110 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -597,11 +587,11 @@
    "runs": 14
   },
   "2026-12-21": {
-   "batches": 12,
-   "cr": 4437204,
-   "cw": 268275,
-   "in": 118,
-   "out": 20089,
+   "batches": 14,
+   "cr": 5454519,
+   "cw": 275482,
+   "in": 139,
+   "out": 22863,
    "runs": 5
   }
  }
