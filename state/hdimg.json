@@ -667,6 +667,12 @@
   ],
   "p": null
  },
+ "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
+  "w": 618,
+  "h": 348,
+  "target": 720,
+  "v": 3
+ },
  "https://biz-journal.jp/wp-content/uploads/2026/12/post_396972_hakuba.jpg": {
   "w": 1225,
   "h": 850,
@@ -688,12 +694,6 @@
  "https://buzzap.net/images/2026/12/17/s27u-design/top.jpg": {
   "w": 1200,
   "h": 900,
-  "target": 1280,
-  "v": 3
- },
- "https://cassette.sphdigital.com.sg/image/zaobao/6bc4625c9ee358adbdef9b687a637a5e6d7644d844a554b081f12156933f888b": {
-  "w": 1023,
-  "h": 682,
   "target": 1280,
   "v": 3
  },
@@ -1050,12 +1050,6 @@
   "target": 1280,
   "v": 3
  },
- "https://comicbook.com/wp-content/images/png/google-g.png": {
-  "w": 960,
-  "h": 960,
-  "target": 720,
-  "v": 3
- },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/08/Jujutsu-Kaisen-The-Culling-Game-Part-2-Sukuna.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1107,6 +1101,12 @@
  "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
   "w": 5000,
   "h": 3334,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MA9ZHS1CNQFCB3YKFY3C1R0D/20261220_150131_2287657022.webp": {
+  "w": 4525,
+  "h": 3016,
   "target": 720,
   "v": 3
  },
@@ -2882,12 +2882,6 @@
  "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3257385_0-enlarge.jpg": {
   "w": 1200,
   "h": 800,
-  "target": 720,
-  "v": 3
- },
- "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2500965_0-enlarge.jpg": {
-  "w": 640,
-  "h": 426,
   "target": 720,
   "v": 3
  },
@@ -4737,12 +4731,6 @@
   "target": 720,
   "v": 3
  },
- "https://q0.itc.cn/images01/20261220/fe360d79ff70441db0f155ea03e0b355.jpeg": {
-  "w": 1080,
-  "h": 920,
-  "target": 1280,
-  "v": 3
- },
  "https://q1.itc.cn/images01/20261209/cb8c12dcb7d94834930e1a21d47df876.png": {
   "w": 1120,
   "h": 630,
@@ -4789,6 +4777,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://s-max.jp/wp-content/uploads/2026/12/20_galaxys27ultra_01.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "target": 1280,
   "v": 3
  },
  "https://s.eximg.jp/exnews/feed/nekochan/22/nekochan_cat51180/nekochan_cat51180_1.jpg": {
@@ -5445,6 +5439,12 @@
  "https://sumahodigest.com/wp-content/uploads/2026/12/S27-Pro-camera-design-in-Samsung-FCC-paperwork.webp": {
   "w": 1331,
   "h": 859,
+  "target": 720,
+  "v": 3
+ },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-125126.jpg": {
+  "w": 1650,
+  "h": 1053,
   "target": 720,
   "v": 3
  },
@@ -7133,12 +7133,6 @@
    0.821
   ]
  },
- "https://www.israelhayom.com/wp-content/uploads/2026/12/israel-hayom-cutout-1200x802-1-1-e1797774080306.png": {
-  "w": 1200,
-  "h": 688,
-  "target": 1280,
-  "v": 3
- },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit_break_even_eyecatch.webp": {
   "w": 1200,
   "h": 801,
@@ -7225,6 +7219,12 @@
   "blur": 0.374
  },
  "https://www.sammyfans.com/wp-content/uploads/2026/10/galaxy-s27-series-img.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.sankei.com/resizer/v2/23S2GOR26RJSLBDIOA2DHE4T2M.jpg?auth=10d10f42ccc4da447961c73b90af8e43855c44673073e9fec7f09bea81de46e4&quality=50&smart=true&width=1200&height=675": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -7468,57 +7468,6 @@
    0.667,
    0.57
   ]
- },
- "https://wx4.sinaimg.cn/orj480/008kyCEhly1ik6jv9wy3sj31hc0u040a.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3,
-  "local": "pics/d2e363f3b6fbfe4a.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    9,
-    11,
-    10,
-    14,
-    13,
-    13,
-    13,
-    10,
-    7,
-    1,
-    0,
-    0
-   ],
-   [
-    0,
-    0,
-    1,
-    1,
-    4,
-    7,
-    10,
-    5,
-    5,
-    37,
-    14,
-    16
-   ]
-  ],
-  "c": "#394554",
-  "k": [
-   0.023,
-   0.792,
-   0.718,
-   0.979
-  ],
-  "p": null
  },
  "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
   "w": 900,
