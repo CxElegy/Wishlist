@@ -195,7 +195,9 @@
     3,
     9,
     10,
-    11
+    11,
+    13,
+    14
    ]
   },
   {
@@ -283,7 +285,7 @@
   "漫威电影": 59,
   "GTA 6": 31,
   "三星手机": 24,
-  "周杰伦": 11,
+  "周杰伦": 15,
   "哈利波特剧集": 8,
   "MMORPG 新作": 4,
   "滑雪": 3,
@@ -292,7 +294,8 @@
   "The Mandalorian": 1,
   "绝区零": 3,
   "dota2": 3,
-  "ILLIT": 3
+  "ILLIT": 3,
+  "A2O LITE": 3
  },
  "MMORPG 新作": [
   {
@@ -451,6 +454,35 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE 메르시, '모태 프린세스'",
+   "highlight": "",
+   "blurb": "전자신문 포토: A2O LITE 메르시의 화보컷.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "A2O LITE 라다, '화사한 비주얼'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "A2O LITE 아윤, '청순미 흩날리며'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

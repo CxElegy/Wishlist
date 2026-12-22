@@ -40,6 +40,7 @@
   "https://t.co/ZGbTMbpVMY": null,
   "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-661851": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-661851.jpg",
   "https://travel.mdpr.jp/travel/detail/4886428": "https://img-mdpr.freetls.fastly.net/article/ufuO/nm/ufuOpvjCzW9JeVrjOppwupacghFdDjWcfym0SmpcFdw.jpg?width=1400&disable=upscale&auto=webp",
+  "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/": "https://www.bing.com/th?id=ONUT.gA4cDOWolYM1LT5ye-cWpQ&pid=News&w=1000",
   "https://www.4gamers.com.tw/news/detail/84144/not-your-typical-reincarnation-story-animation": "https://img.4gamers.com.tw/news-image/ce8af312-dd0d-40ce-a16e-057aa34cad28.jpg",
   "https://www.bgr.com/2347005/disadvantages-galaxy-buds-live-translation/": "https://www.bgr.com/img/gallery/5-disadvantages-of-using-galaxy-buds-live-translation/l-intro-1797358922.jpg",
   "https://www.foxnews.com/outkick-culture/dad-bod-era-over-chris-hemsworth-avengers-doomsday-performance-proof": "https://www.bing.com/th?id=ONUT.2g3a-Q_SSeKGp537gdhz1A&pid=News&w=1200",
@@ -1127,6 +1128,27 @@
   },
   {
    "batch": 3,
+   "because": "漫威电影",
+   "date": "2026-12-22",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.gA4cDOWolYM1LT5ye-cWpQ&pid=News&w=1000",
+   "kind": "board",
+   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
+   "score": 6,
+   "source": "Variety",
+   "taste": [
+    [
+     "作品:漫威电影",
+     2
+    ]
+   ],
+   "title": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
+   "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054/",
+   "words": [],
+   "work": "漫威电影"
+  },
+  {
+   "batch": 3,
    "because": "哈利波特剧集",
    "date": "2026-12-22",
    "hits": [],
@@ -1189,7 +1211,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "A2O LITE",
    "date": "2026-12-20",
    "hits": [],
@@ -1288,7 +1310,7 @@
    "work": "滑雪"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "滑雪",
    "date": "2026-12-22",
    "hits": [],
@@ -1501,7 +1523,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
@@ -1509,7 +1531,7 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]
