@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "84099408710b",
+ "edit_sig": "bed6c5a25999",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -124,34 +124,8 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-21",
-     "n": 4,
-     "source": "鉄道チャンネル on MSN",
-     "title": "安比高原スキー場（岩手）2026-27シーズン開幕! 開業45周年＆年越し花火も! 盛岡駅からはバスでアクセス",
-     "url": "https://www.msn.com/ja-jp/news/other/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E5%B2%A9%E6%89%8B-2026-27%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E9%96%8B%E5%B9%95-%E9%96%8B%E6%A5%AD45%E5%91%A8%E5%B9%B4-%E5%B9%B4%E8%B6%8A%E3%81%97%E8%8A%B1%E7%81%AB%E3%82%82-%E7%9B%9B%E5%B2%A1%E9%A7%85%E3%81%8B%E3%82%89%E3%81%AF%E3%83%90%E3%82%B9%E3%81%A7%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/ar-AA2k4izB"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 5,
-     "source": "OUTSiDERS - 戶外風格誌",
-     "title": "白馬雪季提前開跑，輕裝上山這樣租",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ISm13cEhIMDh1eEFTWExEM2ZMWjBndlhfX0Y5SHdhNXM5S3hOckpPUWNybWptLU9uMTBld3FwZnVrZjJ1Q0ljbS00OXQtMEIwSG9KckJR?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-22",
-     "headline": "車山高原SKYPARKスキー場、12月23日に今季の営業開始。キッズパークも同日オープン",
-     "highlight": "",
-     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-skypark-opening-2026-27.jpg",
-     "image_via": "og:image",
-     "url": "https://dmksnowboard.com/kurumayama-skypark-opening-2026-27/",
-     "weight": "hero"
-    },
     {
      "blurb": "",
      "date": "2026-12-21",
@@ -161,6 +135,30 @@
      "image_via": "og:image",
      "url": "https://sportsmania.jp/372736/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "event": {
+      "date": "2026-12-23",
+      "label": "営業開始"
+     },
+     "headline": "車山高原SKYPARKスキー場、12月23日に今季の営業開始。キッズパークも同日オープン",
+     "highlight": "12月23日",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/kurumayama-skypark-opening-2026-27.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/kurumayama-skypark-opening-2026-27/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "安比高原スキー場（岩手）2026-27シーズン開幕! 開業45周年＆年越し花火も!",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k51PR.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/ja-jp/news/other/%E5%AE%89%E6%AF%94%E9%AB%98%E5%8E%9F%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E5%B2%A9%E6%89%8B-2026-27%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E9%96%8B%E5%B9%95-%E9%96%8B%E6%A5%AD45%E5%91%A8%E5%B9%B4-%E5%B9%B4%E8%B6%8A%E3%81%97%E8%8A%B1%E7%81%AB%E3%82%82-%E7%9B%9B%E5%B2%A1%E9%A7%85%E3%81%8B%E3%82%89%E3%81%AF%E3%83%90%E3%82%B9%E3%81%A7%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/ar-AA2k4izB",
+     "weight": "normal"
     }
    ],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
