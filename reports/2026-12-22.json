@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "6d7a7f651ebd",
+ "edit_sig": "49b890b66596",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -603,15 +603,6 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 4,
-     "source": "ウォーカープラス",
-     "title": "＜画像8 / 8＞ぐでたまが渋谷をジャック！ぐでたまストリートが1週間限定で出現",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jSklqM0lZMnNBc1RCRmltMW9ZYnJzbjB0eE1vZ3hRaFpMYXVmOUwtdXhTMzMwX0s3ZnpxdmFHRk9BeUhhQkJyQ01LUmFxSktsR0ZyZkUwS1ZjLVlzTU5JY2pYbUJEX2lNVmc?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -632,6 +623,16 @@
      "image": "https://img.toy-people.com/member/179785304751_1200.png",
      "image_via": "og:image",
      "url": "https://www.toy-people.com/jp/?p=117971",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "ぐでたまが渋谷をジャック！ぐでたまストリートが1週間限定で出現",
+     "highlight": "1週間限定",
+     "image": "https://news.walkerplus.com/article/143748/810695_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/143748/image810701.html",
      "weight": "normal"
     }
    ],
