@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-22T02:09:28+00:00",
+ "checked": "2026-12-22T02:28:48+00:00",
  "fired": {
   "at": "2026-12-22T02:09:28+00:00",
   "results": {
@@ -169,13 +169,13 @@
     "dota2",
     "gelato pique",
     "lib:BTS",
-    "lib:ポケモンGO",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:ユニクロ",
+    "lib:大相撲",
     "lib:大谷翔平",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:羽生善治",
-    "lib:藤井風",
     "ぐでたま",
     "チェーンソーマン",
     "三星手机",
@@ -193,45 +193,48 @@
    "prog_day": "2026-12-22",
    "ripe": [
     "A2O LITE",
+    "FROM",
     "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
+    "gelato pique",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影"
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "4988ee1b40ce",
+   "sig": "54f60527c3b6",
    "token_cap": 1000000,
    "tokens_today": 220518,
    "why": "整理待ちの記事 190 件（25 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "4f57f6fce16f",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
