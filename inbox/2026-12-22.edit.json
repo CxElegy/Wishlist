@@ -314,24 +314,25 @@
  "_covered": {
   "漫威电影": 87,
   "GTA 6": 49,
-  "哈利波特剧集": 14,
+  "哈利波特剧集": 17,
   "周杰伦": 15,
   "ILLIT": 24,
-  "三星手机": 11,
+  "三星手机": 15,
   "ぐでたま": 3,
   "チェーンソーマン": 3,
   "滑雪": 3,
   "Vaundy": 2,
-  "dota2": 2,
+  "dota2": 6,
   "绝区零": 2,
   "FROM": 1,
   "gelato pique": 1,
   "あつ森": 1,
   "日本顶级网球赛事": 1,
-  "MMORPG 新作": 3,
+  "MMORPG 新作": 9,
   "星巴克马克杯": 3,
   "猫用品": 1,
-  "A2O LITE": 9
+  "A2O LITE": 9,
+  "The Mandalorian": 3
  },
  "三星手机": [
   {
@@ -371,6 +372,33 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "갤럭시 S27 기본 모델, 128GB 없이 256GB부터 시작",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
+   ]
+  },
+  {
+   "headline": "갤럭시S27 시리즈 중 가장 인기 끌 모델은? 울트라 압도적 1위",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "애플 '아이폰 18' 배터리 20% 늘어나나…갤럭시S27 용량과 비교해보니",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
    ]
   }
  ],
@@ -443,6 +471,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "Best Dota 2 Heroes for Beginners in 7.42a: Picks for All 5 Roles",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Dota 2 ranks explained: Seasonal medals, MMR distribution, & more",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "绝区零": [
@@ -493,6 +539,18 @@
  "日本顶级网球赛事": [],
  "MMORPG 新作": [
   {
+   "headline": "브이파이브 게임즈, 모바일 MMORPG '드로이얀M' 사전예약 시작",
+   "highlight": "사전예약 시작",
+   "blurb": "브이파이브 게임즈가 엠게임 '드로이얀 온라인' IP 기반 SF 판타지 MMORPG '드로이얀M'의 사전예약을 22일 시작했다.",
+   "weight": "hero",
+   "refs": [
+    4,
+    6,
+    9
+   ],
+   "image": "https://image.inews24.com/v1/3eeaba35d93f1f.jpg"
+  },
+  {
    "headline": "PvP MMO Fractured Conquest plans a ‘weekend war’ for its closed alpha January playtest",
    "highlight": "closed alpha January playtest",
    "blurb": "Fractured Conquest is planning a 'weekend war' event for its closed alpha playtest in January.",
@@ -501,15 +559,6 @@
     1
    ],
    "image": "https://massivelyop.com/wp-content/uploads/2026/12/fractured-conquest.jpg"
-  },
-  {
-   "headline": "Everything we know about Riot’s new League of Legends MMO: Raids & more",
-   "highlight": "",
-   "blurb": "",
-   "weight": "normal",
-   "refs": [
-    2
-   ]
   },
   {
    "headline": "韓国ゲーム業界、脱モバイルMMORPG PC・コンソール軸に事業多角化",
@@ -586,6 +635,26 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian and Grogu trailer revealed at CinemaCon and you can watch it right now!",
+   "highlight": "trailer revealed",
+   "blurb": "The Mandalorian and Grogu trailer was revealed at CinemaCon and is available to watch now.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Grogu meets Stewie in a short crossover clip of Family Guy and The Mandalorian and Grogu",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

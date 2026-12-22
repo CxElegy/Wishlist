@@ -805,6 +805,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.digitalfocus.news/news/photo/202612/26695_29240_160.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.digitaltoday.co.kr/news/photo/202612/723849_670943_5545.png": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.duckhub.co.kr/news/photo/202612/3002_13674_560.jpg": {
   "w": 600,
   "h": 600,
@@ -1518,6 +1530,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/dota-2-heroes-beginner-players-25547.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/dota-2-ranks-mmr-seasonal-medals-ranking-23633.jpg": {
   "w": 1200,
   "h": 628,
@@ -1956,6 +1974,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iSaWM.img": {
   "w": 540,
   "h": 304,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2ijat3.img": {
+  "w": 640,
+  "h": 363,
   "target": 720,
   "v": 3
  },
@@ -6435,6 +6459,57 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Da8h6WQ3qnT-0vrB21M5YQ&pid=News&w=1200": {
+  "w": 681,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.422,
+  "local": "pics/1464d4186c0b7861.webp",
+  "out": [
+   1245,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    1,
+    8,
+    15,
+    10,
+    21,
+    13,
+    11,
+    14,
+    6,
+    1,
+    0
+   ],
+   [
+    14,
+    25,
+    3,
+    2,
+    1,
+    13,
+    8,
+    4,
+    2,
+    13,
+    11,
+    3
+   ]
+  ],
+  "c": "#e1e3e3",
+  "k": [
+   0.458,
+   0.922,
+   0.542,
+   0.976
+  ],
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.EvbJog85gLxaZXmLyi8v8Q&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7179,12 +7254,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.pNtX66Z5XAd4JjgnxK9ZIw&pid=News&w=640": {
-  "w": 640,
-  "h": 363,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768": {
   "w": 700,
   "h": 466,
@@ -7489,7 +7558,7 @@
   "target": 1280,
   "v": 3
  },
- "https://www.dexerto.com/cdn-image/wp-content/uploads/2021/01/everything-we-know-about-league-of-legends-mmo-rpg-riot-games-release-date-regions-more.jpg": {
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/2021/12/11/Dexerto-Header.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -7535,6 +7604,12 @@
   "w": 1200,
   "h": 600,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.dlh.net/public/data/Articles/6973/image-6b29373ee090a.png": {
+  "w": 940,
+  "h": 529,
+  "target": 720,
   "v": 3
  },
  "https://www.enewko.com/wp-content/uploads/2026/12/39735-illit-official-cdtv-arrest.jpg": {
