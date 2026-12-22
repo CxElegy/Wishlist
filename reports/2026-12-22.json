@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "edit_sig": "31503a4ec295",
+ "edit_sig": "c938249a9b9b",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
@@ -962,22 +962,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 5,
-     "source": "手机新浪网",
-     "title": "绝区零：当挽昼之名被画下，风好像都静止了|Arkilide|绝区零|挽昼之名",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yVFpMYU5WSkxJR0VuTmZmN3Z6aUpSZGNXeUZpanpaYjFEMTFSZnN5UWdUdWdoMF9fejNCVUNVSkNZalkxZG1RckZOZHQwa3hpT3V3RGNaY05mb1VDQXBGWXZxOA?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 6,
-     "source": "HappyGamer",
-     "title": "Zenless Zone Zero Operation Maximum Decibels Starts December 23",
-     "url": "https://happygamer.com/zenless-zone-zero-operation-maximum-decibels-december-23-199591/"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -989,6 +973,20 @@
      "image_via": "og:image",
      "url": "https://www.polygon.com/honkai-star-rail-version-4-8-release-times-maintenance-end/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "event": {
+      "date": "2026-12-23",
+      "label": "イベント開始"
+     },
+     "headline": "Zenless Zone Zero Operation Maximum Decibels Starts December 23",
+     "highlight": "December 23",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-operation-maximum-decibels-starts-december-23.jpg",
+     "image_via": "og:image",
+     "url": "https://happygamer.com/zenless-zone-zero-operation-maximum-decibels-december-23-199591/",
+     "weight": "normal"
     }
    ],
    "subtitle": "ゼンレスゾーンゼロ",
@@ -1075,22 +1073,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 10,
-     "source": "마이데일리",
-     "title": "기안84·소연→A2O LITE, `MBC 방송연예대상` 축하 무대 선다",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xZHY3RlB4NTdVSE1LWDhUVkdyYjBBR1FVbWJ4YTFRckdLanVuZndvbGt3Rm53ZURQT3BfQ1ZJYnk1R25lZlRjRGpjSjlxcWRabUIxeEkyOHk2V3ZtbE1hdnZlZWR2UQ?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 11,
-     "source": "마이데일리",
-     "title": "\"눈 돈 거 봐\"…`핑계고` 심은경 반전 댄스 실력, A2O LITE 아이찡 빙의에 반응 폭발 [마데핫리뷰]",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1maldpUmFWTjkta3hveUVoVjhtQXJOU3VQb3o2aTJnbWRkQ214dTJRcENaM2F3TDNwTUFoRWVidDliWXhfazU3ODF5cVRyM2dQakx4MWpEWFRtOGxHTUJfTQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1159,15 +1141,6 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 4,
-     "source": "ファッションプレス",
-     "title": "スターバックス“ひつじの星座”白黒マグや御朱印帳、リザーブ ロースタリー 東京27年新年グッズ",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqelJlVTcxSTVIOHkyRWsweUJGVHZYVWw3Mm1jNlR2alM4NXRxNEZXMXNhX1lYMjRLWjE1SW5CSWtEY2FpcUlrSFFIT2hLT0M3RDdF?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -1198,6 +1171,16 @@
      "image": "https://news.walkerplus.com/article/198145/1195520_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/198145/image1195513.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "スターバックス“ひつじの星座”白黒マグや御朱印帳、リザーブ ロースタリー 東京27年新年グッズ",
+     "highlight": "ひつじの星座",
+     "image": "https://www.fashion-press.net/img/news/155011/top.jpg?1797913359",
+     "image_via": "og:image",
+     "url": "https://www.fashion-press.net/news/155011",
      "weight": "normal"
     }
    ],

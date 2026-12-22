@@ -18,7 +18,6 @@
   "https://gnn.gamer.com.tw/detail.php?sn=316815": "https://p2.bahamut.com.tw/B/2KU/99/c68c29d045c26327d4462fcec021idf5.WEBP",
   "https://gnn.gamer.com.tw/detail.php?sn=317096": "https://p2.bahamut.com.tw/B/2KU/30/236cde387dc866689453e35ac521kse5.JPG",
   "https://gnn.gamer.com.tw/detail.php?sn=317215": "https://p2.bahamut.com.tw/B/2KU/39/d541fd07704943be9941508c2f21ln75.JPG",
-  "https://happygamer.com/zenless-zone-zero-operation-maximum-decibels-december-23-199591/": "https://www.bing.com/th?id=ONUT.4eR91RP3nyCqSOVz6u7Tiw&pid=News&w=1200",
   "https://kosodate.mynavi.jp/articles/47142": "https://kosodate.mynavi.jp/uploads/article/image/47142/index7.jpg",
   "https://mashable.com/entertainment/gta-6-snow-will-it-happen": "https://helios-i.mashable.com/imagery/articles/07puh3ccHqsjE7Ru2EgW3Z1/hero-image.fill.size_1200x675.v1797873069.jpg",
   "https://n.yam.com/Article/20261216912060": "https://ni.yam.com/20261216/20261216145623-c8065cda3d5746e8.webp",
@@ -61,6 +60,7 @@
   "https://www.sanyonews.jp/article/1957324?rct=movie_animation&kw=%E7%A6%8F%E7%A5%81": "https://static.sanyonews.jp/image/article/size1/8/7/2/5/872530ef1373b99e54582a4c6a5180a3_1.jpg",
   "https://www.sanyonews.jp/article/2009959?kw=.izgh": "https://static.sanyonews.jp/image/article/size1/1/a/c/2/1ac2ec86f590b58e40d75365fa1af1e0_1.jpg",
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
+  "https://www.sina.cn/news/detail/5378553793482260.html": "http://wx2.sinaimg.cn/middle/90b10eb9ly1ik8fh9ab97j21ae1kv4qp.jpg",
   "https://www.sina.cn/news/detail/5378853620416714.html": "http://wx2.sinaimg.cn/middle/008EAvNagy1ik1bx9f48dj33341p47wh.jpg",
   "https://www.sportsworldi.com/newsView/20261222503602": "https://www.bing.com/th?id=ONUT.2_Ebmx2ws7rPYIvFsMFIXQ&pid=News&w=1200",
   "https://www.swindonadvertiser.co.uk/news/26831204.rare-benjamin-bunny-beatrix-potter-50p-listed-ebay-25-000/": "https://www.swindonadvertiser.co.uk/resources/images/21718773.jpg?type=og-image",
@@ -1037,27 +1037,6 @@
   },
   {
    "batch": 2,
-   "because": "绝区零",
-   "date": "2026-12-21",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.4eR91RP3nyCqSOVz6u7Tiw&pid=News&w=1200",
-   "kind": "board",
-   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
-   "score": 8,
-   "source": "HappyGamer",
-   "taste": [
-    [
-     "作品:绝区零",
-     8
-    ]
-   ],
-   "title": "Zenless Zone Zero Operation Maximum Decibels Starts December 23",
-   "url": "https://happygamer.com/zenless-zone-zero-operation-maximum-decibels-december-23-199591/",
-   "words": [],
-   "work": "绝区零"
-  },
-  {
-   "batch": 2,
    "because": "ILLIT",
    "date": "2026-12-21",
    "hits": [],
@@ -1076,6 +1055,27 @@
    "url": "https://www.sportsworldi.com/newsView/20261222503602",
    "words": [],
    "work": "ILLIT"
+  },
+  {
+   "batch": 2,
+   "because": "绝区零",
+   "date": "2026-12-21",
+   "hits": [],
+   "image": "http://wx2.sinaimg.cn/middle/90b10eb9ly1ik8fh9ab97j21ae1kv4qp.jpg",
+   "kind": "board",
+   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
+   "score": 8,
+   "source": "手机新浪网",
+   "taste": [
+    [
+     "作品:绝区零",
+     8
+    ]
+   ],
+   "title": "#绝区零# みです。 @ midesyoo ​",
+   "url": "https://www.sina.cn/news/detail/5378553793482260.html",
+   "words": [],
+   "work": "绝区零"
   },
   {
    "batch": 2,
@@ -1605,7 +1605,7 @@
    8
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ],
   [
@@ -1613,7 +1613,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ]
  ]

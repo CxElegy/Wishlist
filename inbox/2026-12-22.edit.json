@@ -355,15 +355,15 @@
   "滑雪": 11,
   "Vaundy": 2,
   "dota2": 9,
-  "绝区零": 4,
+  "绝区零": 6,
   "FROM": 2,
   "gelato pique": 6,
   "あつ森": 1,
   "日本顶级网球赛事": 1,
   "MMORPG 新作": 21,
-  "星巴克马克杯": 3,
+  "星巴克马克杯": 4,
   "猫用品": 4,
-  "A2O LITE": 9,
+  "A2O LITE": 11,
   "The Mandalorian": 3
  },
  "三星手机": [
@@ -624,6 +624,19 @@
     2,
     1
    ]
+  },
+  {
+   "headline": "Zenless Zone Zero Operation Maximum Decibels Starts December 23",
+   "highlight": "December 23",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ],
+   "event": {
+    "date": "2026-12-23",
+    "label": "イベント開始"
+   }
   }
  ],
  "FROM": [
@@ -748,6 +761,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "スターバックス“ひつじの星座”白黒マグや御朱印帳、リザーブ ロースタリー 東京27年新年グッズ",
+   "highlight": "ひつじの星座",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "猫用品": [
@@ -783,7 +805,8 @@
     8,
     3,
     6,
-    9
+    9,
+    10
    ],
    "image": "https://cdn.topstarnews.net/news/photo/202612/16306703_2124215_3337_crop.jpg"
   },
