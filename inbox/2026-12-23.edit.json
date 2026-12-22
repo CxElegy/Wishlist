@@ -268,6 +268,174 @@
   "GTA 6": 22,
   "三星手机": 24,
   "周杰伦": 11,
-  "哈利波特剧集": 8
- }
+  "哈利波特剧集": 8,
+  "MMORPG 新作": 4,
+  "滑雪": 3,
+  "猫用品": 4,
+  "チェーンソーマン": 3,
+  "The Mandalorian": 1,
+  "绝区零": 3,
+  "dota2": 3,
+  "ILLIT": 3
+ },
+ "MMORPG 新作": [
+  {
+   "headline": "Long-running MMORPG Aion is shutting down in North America next year",
+   "highlight": "shutting down",
+   "blurb": "長寿 MMORPG『Aion』が来年北米でサービス終了する。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "엔씨, 내년 신작 10종 글로벌 출시…선봉장엔 '리니지'",
+   "highlight": "신작 10종",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Forgotten 2011 MMO Earthrise resurfaces over a decade later with new engine",
+   "highlight": "Earthrise",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "MMORPG《傳奇 4》歡慶歲末迎新舉辦大規模玩家感謝活動",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "【西日本最速】１１月１３日～４月１１日のスキー場オープン！人工降雪機を「１０基」追加して合計５５基へ！",
+   "highlight": "西日本最速",
+   "blurb": "人工降雪機を 10 基追加し合計 55 基に。11/13〜4/11 営業。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "長野縣「白馬雪拉度假飯店」開設期間限定迴轉壽司店，營業至 2027 年 2 月",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "TOKYO MX共催の猫フェスが前売り、喉の音を収めたレコードも",
+   "highlight": "猫フェス",
+   "blurb": "TOKYO MX 共催の猫フェスの前売りが始まり、猫の喉の音を収めたレコードも登場。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "くらはしれいの展覧会が松屋銀座で、鍵穴をくぐって“レトロかわいい”絵本世界へ没入＆黒猫グッズも",
+   "highlight": "松屋銀座",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "アニメ『チェンソーマン』初のスマホゲーム、メインビジュアルとティザーPVが公開",
+   "highlight": "初のスマホゲーム",
+   "blurb": "アニメ『チェンソーマン』初のスマホゲームのメインビジュアルとティザー PV が公開された。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "鏈鋸人蕾潔篇快閃店，12/25開幕！望月けい聯名、台灣先行商品一次看！",
+   "highlight": "12/25開幕",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian and Grogu Leads Star Wars Movie Slate",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "ゼンゼロ ロビン｜スタレコラボの性能・音動機・編成",
+   "highlight": "ロビン",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "ゼンゼロ レミエール編成｜フィオニーは引くべき？",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "DOTA2国服PVE荣登世界第一，国服数据年报12月24日即将上线",
+   "highlight": "12月24日",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "아일릿, 일본 연말 특집 무대·차트 석권…2026년 맹활약 이어가",
+   "highlight": "일본 연말 특집 무대",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "ILLITのミンジュとユナ、Balenciaga「Le City」25周年の顔",
+   "highlight": "Balenciaga",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }

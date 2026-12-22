@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-21T04:33:09+00:00",
-"text": "2026-12-21 第 2 バッチを出刊：MMORPG 新作（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 3,093・キャッシュ読み 35.6万・出力 1,299",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.63,
-"mem_total": 16868470784,
-"mem_free": 16036102144,
-"disk_used": 10463129600,
-"disk_free": 63347392512,
-"disk_total": 73810522112,
-"peak": 533045248
-},
-"batch": 2,
-"boards": [
-"MMORPG 新作"
-],
-"stories": 1,
-"left": 0,
-"edited": 19,
-"run": 1797826971.9752588,
-"tok": {
-"in": 9,
-"cw": 3084,
-"cr": 355600,
-"out": 1299,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 359992,
-"secs": 618,
-"run_tok": {
-"in": 19,
-"cw": 43488,
-"cr": 650728,
-"out": 2680,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-21T05:41:06+00:00",
 "text": "2026-12-21 第 1 バッチを出刊：A2O LITE、BLEACH Mirrors High、FROM、GTA 6、ILLIT、The Mandalorian ほか 5（11 版面・34 本・残り 2 版面） · token 新規入力 4.8万・キャッシュ読み 44.4万・出力 3,210",
 "level": "ok",
@@ -2110,5 +2069,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 761284
+},
+{
+"at": "2026-12-22T20:48:34+00:00",
+"text": "2026-12-23 第 2 バッチを出刊：MMORPG 新作（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 3,217・キャッシュ読み 26.2万・出力 1,994",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.48,
+"mem_total": 16868519936,
+"mem_free": 15562264576,
+"disk_used": 10528473088,
+"disk_free": 63337148416,
+"disk_total": 73865621504,
+"peak": 987496448
+},
+"batch": 2,
+"boards": [
+"MMORPG 新作"
+],
+"stories": 4,
+"left": 0,
+"edited": 13,
+"run": 1797971630.4032528,
+"tok": {
+"in": 6,
+"cw": 3211,
+"cr": 261868,
+"out": 1994,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 267079,
+"secs": 884,
+"run_tok": {
+"in": 25,
+"cw": 60441,
+"cr": 960683,
+"out": 7214,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
