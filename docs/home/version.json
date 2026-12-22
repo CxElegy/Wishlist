@@ -1,32 +1,32 @@
 {
- "admin": "6501b69c7bfb",
- "admin-ai": "9a5bd7d30cbc",
+ "admin": "9c632cc492f6",
+ "admin-ai": "a2877a44be76",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "1d013ff2"
+   "c94180c4"
   ],
   "tokens": [
    "AI 編集のトークン",
    "22825600"
   ]
  },
- "admin-boards": "bd1f4ce2c4fd",
+ "admin-boards": "d8b0f3a806c1",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "918ba9cf"
+   "4092e314"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "1706aa95786d",
+ "admin-emblem": "f48241dfd4e8",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "60c8a855"
+   "8ec0764f"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "51a4b4505125",
+ "admin-now": "5cba5afe981e",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "92b3124c"
+   "6480300d"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "ae2fc972"
+   "22ce79c5"
   ],
   "term-panel": [
    "ライブログ",
-   "77c102e7"
+   "8db01e03"
   ]
  },
- "admin-system": "53139bf0ae99",
+ "admin-system": "b1b6e859ede8",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "b6b0712a"
+   "e3f8d6af"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "465555d4"
+   "2d9404a7"
   ]
  },
  "admin_marks": {},
- "heat": "82ac88916527",
+ "heat": "e60fda4dc72d",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "9fc31338"
+   "09365093"
   ],
   "ranking": [
    "ランキング",
-   "4e17e3da"
+   "2695ca55"
   ]
  },
- "index": "38fe70cbf7e4",
+ "index": "36a948456a04",
  "index_marks": {
   "front": [
    "トップ",
-   "cc936904"
+   "4773d902"
   ],
   "picks": [
    "気になるかも？",
@@ -121,7 +121,7 @@
   ],
   "w-3f993d04": [
    "漫威电影",
-   "20218f50"
+   "713c0dc4"
   ],
   "w-5417e9f1": [
    "日本顶级网球赛事",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "f0c8d1c7"
+   "c0cfe054"
   ],
   "w-b867582f": [
    "あつ森",
@@ -165,11 +165,11 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "3d3c9822"
+   "d07fe881"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "e7cedc8a"
+   "51033791"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -196,6 +196,6 @@
    "637c8047"
   ]
  },
- "updated": "12.23 06:36",
+ "updated": "12.23 06:44",
  "wishlist": "e34fe12a675e"
 }

@@ -530,12 +530,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/160038/6b2a75f1e6375.jpg": {
-  "w": 1194,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
   "w": 1200,
   "h": 799,
@@ -2837,6 +2831,12 @@
   "w": 1600,
   "h": 855,
   "target": 720,
+  "v": 3
+ },
+ "https://media.gamsgo.com/blog/654276f0-b1a4-4283-925d-d561f8061ea5.webp": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://media.gamsgo.com/blog/8c867a6b-2bcb-4f1c-a0a1-ff5e1d76c55a.webp": {
@@ -5408,12 +5408,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/hnrskgmxmaauuvu-1.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/ian-mckellen-as-magneto-looking-intense-in-avengers-doomsday.jpg?&fit=crop": {
   "w": 1920,
   "h": 1080,
@@ -5774,6 +5768,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.2g3a-Q_SSeKGp537gdhz1A&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.3goA3GgeX_vRW6erDYhgvQ&pid=News&w=1200": {
   "w": 700,
   "h": 367,
@@ -5925,6 +5925,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.Iq7HPUVM76X2l-wJhGSslA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
   "w": 600,
   "h": 338,
@@ -5975,12 +5981,6 @@
    0.085
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.LLe7XPbZFKZo1yNcUojkQw&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.NhDHsOzQiJHMjL6GNdsZBw&pid=News&w=800": {
   "w": 560,
@@ -6329,12 +6329,6 @@
  "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
   "w": 700,
   "h": 394,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.gA4cDOWolYM1LT5ye-cWpQ&pid=News&w=1000": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },
