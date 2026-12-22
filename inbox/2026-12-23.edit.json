@@ -9,7 +9,11 @@
     5,
     17,
     18,
-    3
+    3,
+    44,
+    45,
+    47,
+    48
    ],
    "image": "https://www.bing.com/th?id=ONUT.xvPOrXAa5MBzVhJxNAfhpA&pid=News&w=1200"
   },
@@ -74,7 +78,8 @@
    "weight": "normal",
    "refs": [
     15,
-    10
+    10,
+    23
    ]
   },
   {
@@ -92,7 +97,18 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    9
+    9,
+    28
+   ]
+  },
+  {
+   "headline": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
+   "highlight": "Over 500 Cut Songs",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    26,
+    25
    ]
   }
  ],
@@ -264,8 +280,8 @@
   }
  ],
  "_covered": {
-  "漫威电影": 43,
-  "GTA 6": 22,
+  "漫威电影": 59,
+  "GTA 6": 31,
   "三星手机": 24,
   "周杰伦": 11,
   "哈利波特剧集": 8,
