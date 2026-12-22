@@ -11,7 +11,8 @@
     2,
     7,
     29,
-    8
+    8,
+    81
    ],
    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/doomsday-mural.jpg?w=1600&h=900&fit=crop"
   },
@@ -107,7 +108,9 @@
    "weight": "normal",
    "refs": [
     7,
-    28
+    28,
+    43,
+    49
    ]
   },
   {
@@ -117,6 +120,15 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "'GTA 6' has gamers sacrificing sleep, meals, and relationships just to play, survey finds",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    48
    ]
   }
  ],
@@ -184,7 +196,9 @@
    "refs": [
     2,
     1,
-    8
+    8,
+    11,
+    12
    ],
    "image": "https://q7.itc.cn/q_70/images03/20261221/d2f72c5ff33940ecb9c426fa70bbd274.jpeg"
   },
@@ -195,6 +209,16 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "不想回家的夜晚，他在蓝色灯海里连唱了16 首歌",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14,
+    13
    ]
   }
  ],
@@ -248,14 +272,51 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "ILLIT『It’s Me』、CDTV年間ランキング6位…海外曲最高",
+   "highlight": "年間ランキング6位",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14,
+    9,
+    12,
+    13,
+    15,
+    16,
+    11,
+    17,
+    20,
+    22
+   ]
+  },
+  {
+   "headline": "ILLIT、「It's Me」が自身3作目の累積再生数1億回突破【オリコンランキング】",
+   "highlight": "1億回突破",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "BoAとILLITミンジュが「メリクリ」で世代を超えた共演",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21,
+    18
+   ]
   }
  ],
  "_covered": {
-  "漫威电影": 67,
-  "GTA 6": 41,
+  "漫威电影": 87,
+  "GTA 6": 49,
   "哈利波特剧集": 14,
-  "周杰伦": 8,
-  "ILLIT": 6,
+  "周杰伦": 15,
+  "ILLIT": 24,
   "三星手机": 11,
   "ぐでたま": 3,
   "チェーンソーマン": 3,
@@ -269,7 +330,8 @@
   "日本顶级网球赛事": 1,
   "MMORPG 新作": 3,
   "星巴克马克杯": 3,
-  "猫用品": 1
+  "猫用品": 1,
+  "A2O LITE": 9
  },
  "三星手机": [
   {
@@ -497,6 +559,33 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE→아이들 소연X기안84, 'MBC 연예대상' 축하 무대 출격",
+   "highlight": "축하 무대",
+   "blurb": "A2O LITE가 소연·기안84와 함께 2026 MBC 방송연예대상 축하 무대에 오른다. 데뷔 후 처음 연말 시상식 무대.",
+   "weight": "lead",
+   "refs": [
+    4,
+    5,
+    7,
+    8,
+    3,
+    6,
+    9
+   ],
+   "image": "https://cdn.topstarnews.net/news/photo/202612/16306703_2124215_3337_crop.jpg"
+  },
+  {
+   "headline": "유노윤호부터 A2O LITE까지...'쇼!음악중심 in JAPAN' 1차 라인업",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
