@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-22T13:18:25+00:00",
+ "changed": true,
+ "checked": "2026-12-22T13:37:18+00:00",
  "fired": {
-  "at": "2026-12-22T11:21:36+00:00",
+  "at": "2026-12-22T13:37:18+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -145,30 +145,38 @@
    "edit": 14
   },
   "2026-12-22": {
-   "edit": 10
+   "edit": 11
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-22T11:21:36+00:00",
+    "at": "2026-12-22T13:37:18+00:00",
     "attempts": 1,
     "day": "2026-12-22",
-    "prog": 416,
-    "resp": "cse_01W4x6f8BZxuUB8cYNfATeBE",
-    "sig": "6ec2d6068003"
+    "prog": 493,
+    "resp": "",
+    "sig": "ce10faefd5e8"
    },
    "items": [
     "Astrae Oratio",
     "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
     "lib:Mrs. GREEN APPLE",
     "lib:YOASOBI",
     "lib:ポケットモンスター",
     "lib:美術館の企画展",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
     "绝区零"
    ],
    "last_batch": "2026-12-22T11:38:49+00:00",
@@ -176,34 +184,44 @@
    "need": true,
    "prog": 493,
    "prog_day": "2026-12-22",
-   "ripe": [],
-   "sig": "ae7d61dae680",
+   "ripe": [
+    "FROM",
+    "GTA 6",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影"
+   ],
+   "sig": "ce10faefd5e8",
    "token_cap": 1000000,
    "tokens_today": 560061,
-   "why": "整理待ちの記事 47 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 111 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "FROM",
+    "GTA 6",
+    "绝区零"
+   ],
+   "need": true,
+   "sig": "36c04363d7fa",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
-    "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "ぐでたま"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
