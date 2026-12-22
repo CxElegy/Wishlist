@@ -135,52 +135,6 @@
    0.987
   ]
  },
- "http://wx2.sinaimg.cn/middle/008EAvNagy1ik1bx9f48dj33341p47wh.jpg": {
-  "w": 2000,
-  "h": 1100,
-  "target": 720,
-  "v": 3,
-  "local": "pics/9d600d09e45e95c0.webp",
-  "out": [
-   1280,
-   704
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    2,
-    8,
-    7,
-    11,
-    11,
-    12,
-    11,
-    9,
-    11,
-    11,
-    4,
-    3
-   ],
-   [
-    5,
-    9,
-    10,
-    12,
-    10,
-    12,
-    11,
-    9,
-    7,
-    7,
-    6,
-    3
-   ]
-  ],
-  "c": "#8b7751",
-  "k": null,
-  "p": null
- },
  "http://wx2.sinaimg.cn/middle/008aSFtqly1ik35l1h9rwj30t8100tjh.jpg": {
   "w": 1052,
   "h": 1296,
@@ -599,57 +553,6 @@
   ],
   "p": null
  },
- "http://wx4.sinaimg.cn/middle/86632d42gy1ik8g1o14dej22u335r4m0.jpg": {
-  "w": 2000,
-  "h": 2229,
-  "target": 720,
-  "v": 3,
-  "local": "pics/c9c3a327b2870973.webp",
-  "out": [
-   1148,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    7,
-    8,
-    6,
-    6,
-    7,
-    7,
-    5,
-    9,
-    8,
-    18,
-    13
-   ],
-   [
-    1,
-    6,
-    5,
-    3,
-    7,
-    7,
-    7,
-    9,
-    20,
-    16,
-    11,
-    9
-   ]
-  ],
-  "c": "#1a2a40",
-  "k": null,
-  "p": [
-   0.127,
-   0.296,
-   0.357,
-   0.575
-  ]
- },
  "https://0.soompi.io/wp-content/uploads/2026/12/21000019/TXT-Stray-Kids-ATEEZ-aespa.jpg": {
   "w": 1200,
   "h": 800,
@@ -738,12 +641,6 @@
   "w": 1200,
   "h": 628,
   "target": 1280,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/159675/6b2950816aaf4.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
   "v": 3
  },
  "https://assets.st-note.com/production/uploads/images/346362126/rectangle_large_type_2_a87add26f4e3068ca5170b820e61969c.jpeg?fit=bounds&quality=85&width=1280": {
@@ -1515,12 +1412,6 @@
   "target": 1280,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2-items-new-removed-7-42&u=tqbglz&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness%E9%9B%A3%E6%98%93%E5%BA%A6cogs%E5%A0%B1%E9%85%AC%E3%81%BE%E3%81%A8%E3%82%81&lang=ja&u=tqbhdk&v=3": {
   "w": 1200,
   "h": 630,
@@ -1624,6 +1515,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/saksa-explains-team-yandex-players-communicate-25198.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://helios-i.mashable.com/imagery/articles/03H3DSGaN2Fik23XA1eSPBO/hero-image.fill.size_1200x675.v1797435348.jpg": {
   "w": 1200,
   "h": 675,
@@ -1631,12 +1528,6 @@
   "v": 3
  },
  "https://helios-i.mashable.com/imagery/articles/03QT4BSh3l67WUeVBLACAD7/hero-image.fill.size_1200x675.v1797439438.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/07puh3ccHqsjE7Ru2EgW3Z1/hero-image.fill.size_1200x675.v1797873069.jpg": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -1949,12 +1840,6 @@
   "w": 1200,
   "h": 668,
   "target": 1280,
-  "v": 3
- },
- "https://images.complex.com/complex/image/upload/c_crop,h_1076,w_1919,x_0,y_0/g_auto:aoi_768_431_384_215,ar_1.91,c_fill,q_auto,w_1200/sanity-new/ijnhdijfiegzxv62r0ta": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
   "v": 3
  },
  "https://images.filmibeat.com/img/2026/12/fromseason5releasedated1-26351797343871.jpg": {
@@ -2328,6 +2213,18 @@
   "w": 1920,
   "h": 1080,
   "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k6PEn.img": {
+  "w": 1920,
+  "h": 1282,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k6tdY.img": {
+  "w": 1456,
+  "h": 819,
+  "target": 1280,
   "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
@@ -5148,6 +5045,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://p3-sign.toutiaoimg.com/tos-cn-i-6w9my0ksvp/e0e7eea5b25c4dc8a9dfb80436b426cb~tplv-tt-shrink:640:0.image?lk3s=06827d14&traceid=2026122109520976B1C10D93012D4E850F&x-expires=2147483647&x-signature=893%2BBR1sazzuRyD5kLfhTv9fc7k%3D": {
+  "w": 640,
+  "h": 427,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.396
+ },
  "https://perfectworld.tokyo/news/wp-content/uploads/2026/12/8d9aa0aecc23d3bd26a036026479c5f7.png": {
   "w": 1200,
   "h": 1200,
@@ -5321,6 +5225,57 @@
   "h": 1024,
   "target": 720,
   "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/31800/237/31800-237-7bb186a58469e86df49b3a3fc96b33e7-450x298.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 450,
+  "h": 298,
+  "target": 720,
+  "v": 3,
+  "blur": 0.458,
+  "local": "pics/9ad8ac7116ab2f01.webp",
+  "out": [
+   720,
+   477
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    10,
+    8,
+    8,
+    13,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    12
+   ],
+   [
+    7,
+    10,
+    19,
+    20,
+    14,
+    10,
+    3,
+    6,
+    4,
+    2,
+    0,
+    5
+   ]
+  ],
+  "c": "#aaa9b3",
+  "k": [
+   0.651,
+   0.586,
+   0.77,
+   0.673
+  ],
+  "p": null
  },
  "https://prcdn.freetls.fastly.net/release_image/42346/742/42346-742-07faf8cf650a9f567503a8e3cf79605b-980x653.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 980,
@@ -6485,6 +6440,18 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.2lAhEsWV1S2wDspZZ963SA&pid=News&w=1167": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.37L7Xq38aB4z03KAaHBRCQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6662,12 +6629,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.EBy09twqgWq07C6HiJfx9A&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.EvbJog85gLxaZXmLyi8v8Q&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6725,6 +6686,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.387
+ },
+ "https://www.bing.com/th?id=ONUT.IfCIOwJQoXKlxTMUuJMYsw&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
   "w": 600,
@@ -6833,6 +6800,12 @@
    0.544
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.NhDHsOzQiJHMjL6GNdsZBw&pid=News&w=800": {
+  "w": 560,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
   "w": 700,
@@ -7101,6 +7074,18 @@
    0.679
   ]
  },
+ "https://www.bing.com/th?id=ONUT.SOVSIiEwRkyzmzSXfbHHlQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.SRYmWHA-cqD8JhR32aNnhg&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7273,12 +7258,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT._ndIgXNiSQaIbkBbDFjf8w&pid=News&w=1200": {
-  "w": 700,
-  "h": 544,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.dP_aY2QLGuuT95mXSEUPAQ&pid=News&w=700": {
   "w": 700,
   "h": 466,
@@ -7341,6 +7320,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.e90YRG4ED641Hlq-y906tg&pid=News&w=465": {
+  "w": 465,
+  "h": 621,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
@@ -7398,12 +7383,6 @@
    0.802
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.mEVDz5eDv3Fw6HSu0LWMUg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080": {
   "w": 700,
@@ -8223,12 +8202,6 @@
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-GTA-6-Money-Glitch-Lets-Players-Make-Millions-in-Minutes.jpg?w=1280": {
   "w": 1280,
   "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://www.visitsado.com/media/images/common/ogp_en.jpg": {
-  "w": 1200,
-  "h": 630,
   "target": 720,
   "v": 3
  },
