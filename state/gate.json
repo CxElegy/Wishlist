@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-22T18:22:12+00:00",
+ "changed": true,
+ "checked": "2026-12-22T19:18:11+00:00",
  "fired": {
   "at": "2026-12-22T18:22:12+00:00",
   "results": {
@@ -177,20 +177,11 @@
    "need": true,
    "prog": 2,
    "prog_day": "2026-12-23",
-   "ripe": [
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃"
-   ],
-   "sig": "16a36ce3be0f",
+   "ripe": [],
+   "sig": "1cd77e3d18a9",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
