@@ -319,13 +319,13 @@
   "ILLIT": 24,
   "三星手机": 15,
   "ぐでたま": 3,
-  "チェーンソーマン": 3,
+  "チェーンソーマン": 5,
   "滑雪": 6,
   "Vaundy": 2,
   "dota2": 6,
-  "绝区零": 2,
-  "FROM": 1,
-  "gelato pique": 1,
+  "绝区零": 4,
+  "FROM": 2,
+  "gelato pique": 3,
   "あつ森": 1,
   "日本顶级网球赛事": 1,
   "MMORPG 新作": 9,
@@ -436,6 +436,15 @@
     1
    ],
    "image": "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200"
+  },
+  {
+   "headline": "Jump Festa Day 2: All Trailers and Announcements - \"Chainsaw Man,\" \"SpyXFamily,\" \"One Piece,\" and More",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "滑雪": [
@@ -532,7 +541,8 @@
    "blurb": "Rumours of a From sequel series bringing back Harold Perrineau made headlines, but MGM+ has disputed them.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    2
    ]
   }
  ],
@@ -544,6 +554,24 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "ジェラートピケと旭山動物園のスペシャルコラボが実現！動物モチーフの親子向けアイテムが登場",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Mrs. GREEN APPLE×ジェラート ピケ初コラボ！オリジナルキャラクター“グリベア”をデザインしたルームウェア＆雑貨が登場",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
