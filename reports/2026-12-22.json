@@ -1,36 +1,34 @@
 {
  "date": "2026-12-22",
- "edit_sig": "f1242be5fd94",
+ "edit_sig": "647bd52a8b69",
  "items": [
   {
    "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
    "facts": [],
    "name": "BLEACH Mirrors High",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "新キャラクター「［天鎖斬月］黒崎 一護」が期間限定で登場。カードイラスト全種と必殺技が公開された。",
      "date": "2026-12-22",
-     "n": 1,
-     "source": "Howl.link",
-     "title": "\"Arena Season 9\" Is Here! | BLEACH Mirrors High Database",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4tMjMySnd0MXFIM0J1clRrN1BtdHpkSkZTVHU0NTJuWU5USEo4amQ5Uk16UHZVRXp3Uk93?oc=5"
+     "headline": "「BLEACH Mirrors High」に「［天鎖斬月］黒崎 一護」が登場！カードイラスト全種と必殺技が公開",
+     "highlight": "黒崎 一護",
+     "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/15255/rectangle/67762.png?t=1797928033",
+     "image_via": "og:image（其它来源）",
+     "url": "https://www.gamer.ne.jp/news/202612220046/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-22",
-     "n": 2,
-     "source": "Gamer",
-     "title": "「BLEACH Mirrors High」に「［天鎖斬月］黒崎 一護」が登場！カードイラスト全種と必殺技が公開",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kc0tmTEtORDk3bWpIcjY0RFFoX3lIX1FMWTFpLS1IS3Q1MmgzaFNvVm81ZE1RUEdGcDVyZFpTWFB0elpuM0JYU1liNTRndkFqaDA1Yw?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 3,
-     "source": "ゲームウィズ",
-     "title": "『BLEACH Mirrors High』新キャラクター「[天鎖斬月]黒崎 一護」が期間限定で登場！",
-     "url": "https://gamewith.jp/gamedb/15255/articles/67762"
+     "headline": "\"Arena Season 9\" Is Here! | BLEACH Mirrors High Database",
+     "highlight": "",
+     "image": "https://bleachmh.com/embed.php?news=154&v=8c48c75c9a",
+     "image_via": "og:image",
+     "url": "https://t.co/zPPMUGvcoi",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "死神 新作手游",
    "theme": {
     "accent": "#9A550E",
@@ -181,29 +179,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 12,
-     "source": "さど観光ナビ",
-     "title": "佐渡のスキー場情報を更新しました！ | 佐渡觀光導航",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zS0o4ZE5rWGRZOHdxSlozMFptMmlVd2xKdDM4N244c2s2UGJGT3lldFZBZ3FGUWdWMGM5OUhrcEp3Wm5BeFh3Yjhvc2VOOXBJWVd6b3UzRkd5SzQ?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 13,
-     "source": "DMKsnowboard",
-     "title": "湯沢エリア4スキー場を結ぶ共通シャトルバスが有料化。スマホで1日乗車券を購入可能に",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03bzFFYUxJUGE2RUlMSGRtc0s1S0M1UUhaUE9SaVoyM3FyaW9XZzVGeVFQVVRRSWd3YjdTS0hDeUNQbE04QlpiWGo1S2ZyNjRnekoyVGNXemdmNnpwYlU2Z2VaY0xkTTZ1Q2tfUVRtRTRLOW9K?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 14,
-     "source": "PR TIMES",
-     "title": "【鹿島槍スキー場】2026-2027シーズン新展開！ツリーラン開放や対象者限定の平日税込3,000円リフト券、新グルメ登場などの新施策でパワーアップ",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LZUphX3QtQ1BlaGJpM2pfbDdKZmlseXJYVi1sMUJmdTdMNzhVLWJvWGF5NGlneUloVk4tZXZKQUktZlhoem9KdTFaUkNFTWMwbEp2Y09nX011Zkl4SEpXVHhsQTdWb0Y0cEVF?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -268,6 +243,26 @@
      "image": "https://prtimes.jp/img/197087/1/resize/d197087-1-289d59c3a7f8011d8cdd-0.jpg",
      "image_via": "JSON-LD",
      "url": "https://koubo.jp/press-release/prtimes/c197087_r1",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "湯沢エリア4スキー場を結ぶ共通シャトルバスが有料化。スマホで1日乗車券を購入可能に",
+     "highlight": "有料化",
+     "image": "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/yuzawa-four-ski-resorts-shuttle-bus-2026.jpg",
+     "image_via": "og:image",
+     "url": "https://dmksnowboard.com/yuzawa-four-ski-resorts-shuttle-bus-2026/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "【鹿島槍スキー場】2026-2027シーズン新展開！ツリーラン開放や対象者限定の平日税込3,000円リフト券、新グルメ登場などの新施策でパワーアップ",
+     "highlight": "",
+     "image": "https://prcdn.freetls.fastly.net/release_image/31800/237/31800-237-7bb186a58469e86df49b3a3fc96b33e7-450x298.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.com/main/html/rd/p/000000237.000031800.html",
      "weight": "normal"
     }
    ],
@@ -442,29 +437,6 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 32,
-     "source": "아이즈(ize)",
-     "title": "ILLIT's \"It's Me\" ranks sixth on CDTV's Japan annual chart, the highest for an overseas act",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RYk5SRy1RYVd3dW1BRzFmN1ZTdWl2VDIxQ0p1RkVILXdKakozRDZFS2N0Z2pwTGU3VzVEcDkwX0RqcVFTbWtra0ZNT2JaQ1hKNFVYUFJpcHFDR1RpM3NtcVAxQ1Y1Zw?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 33,
-     "source": "PAP Magazine",
-     "title": "Balenciaga Le City at 25: ILLIT's Minju and Yunah",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHNxd0V3NHpZQTNtdGhITjBVYWdyMlZJX3ptS2JIbW42ZXV0Y2FsSjNNbHJOR3pTX3pJSFFob2tDcmJpcjZTbmRQeS01blZpLVFuNlZZMVZ6dlV3c3VxTFRrRDQ5ZjM0UG4tVzltcXU2dGwybFVzNDRzQ05tcGVQd2RUS2RrYVdZRjZLWWVrTWpqTzFLbUFmdQ?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 34,
-     "source": "Weverse",
-     "title": "ILLIT 위버스 LIVE - 노윤아이스티는내맛최애였잖아 - 윤아",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRX0pTZllPZUZXVjZSa3N3MkhQbWRkM0ZlT29KM1poUTB6bldveklXbzRpWmlBcTk0MFViMjEzZHhJenFMQWNQV3FhSWFxa3RCQnVnaHl6X0dqMXc?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -513,12 +485,12 @@
     },
     {
      "blurb": "",
-     "date": "2026-12-21",
-     "headline": "발렌시아가, 르 시티 백 25주년…아일릿 민주·윤아와 함께",
+     "date": "2026-12-22",
+     "headline": "Balenciaga Le City at 25: ILLIT's Minju and Yunah",
      "highlight": "",
      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwJc0cFPWFOzpU8EwIeYYiiFPNb2xEUdAH4sts-1zOpFR1JhF8bVdAtdCayaOakfeYFff3MZt6j_90fAqXrxycyZ5-9LgYSghb7grW3YgzISG-b9Vq0ewCyKmL6lQw8SEtWczfLVkezpxjvPdQLY84rnYtX7OjAZBCXjVYwFs94wDfKoAwJHn1Pp-mH6g/w1200-h630-p-k-no-nu/BALENCIAGA-%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84%EA%B0%80-%EC%95%84%EC%9D%BC%EB%A6%BF-%EB%AF%BC%EC%A3%BC-%EC%9C%A4%EC%95%84-ILLIT-Minju-Yunah-1.jpg",
      "image_via": "og:image",
-     "url": "https://www.peoplegate.co.kr/2026/12/news-balenciaga-le-city-bag-25th-anniversary-illit-minju-yunah-2026.html",
+     "url": "https://www.pap-magazine.com/en/article/balenciaga-le-city-25th-anniversary-illit-minju-yunah",
      "weight": "normal"
     },
     {
@@ -548,7 +520,7 @@
      "highlight": "",
      "image": null,
      "source": "Howl.link",
-     "source_icon": "https://www.google.com/s2/favicons?domain=t.co&sz=128",
+     "source_icon": null,
      "url": "https://t.co/r72DnJ3C6N",
      "weight": "normal"
     }
@@ -569,22 +541,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 5,
-     "source": "ｄメニューニュース",
-     "title": "新しい猫用ハウスを大小2つ並べた結果→小さい方に2匹がぎゅうぎゅう！ 「狭いのがいいのか」「猫飼いならわかるはず」",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEVuNDMxZHN1ZEpGb19vemUxQ0NsSG5fcnJjR1lxaVVYdkhKcm5NOTBYNnA1NG13ZWQxSGw2UUwtX09Yd2d4eTlyTDJkVlFzUzl4WjlLYzFJS3RIeVhndzB3d3lGdmNGMGFvdjBfczY2bi1HVF9HSTJjRkRVQ29scEZ1WEvSAYoBQVVfeXFMT3VGS3FnNzNHNzFXUDV1eExwUUEtNnMxbFQ3cEZva0RNYkJSSVZBbVlqTEgxNkFFVjc3QzJyR1VGT3k2WVV3Y0lCc0N2Wm9qNHVDM0cxdTgwdURUSk9XQWkxcnZIdmp1YVk0aGJKQ1pNWXhXZm94OXZIV0hSbW9VSEI4OXNDY3hoX2hB?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 6,
-     "source": "CNET Japan",
-     "title": "麻布大学、手術や抗がん剤が難しい高齢猫に、補助療法という選択肢を報告",
-     "url": "https://japan.cnet.com/release/31235143/"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -605,6 +561,26 @@
      "image": "https://www.bing.com/th?id=ONUT.ZukFK-Tg5dl9J87Vb9Gvew&pid=News&w=536",
      "image_via": "转载 www.jiji.com（Bing 缩略图）",
      "url": "https://news.nicovideo.jp/watch/nw20160826?news_ref=20_20",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "新しい猫用ハウスを大小2つ並べた結果→小さい方に2匹がぎゅうぎゅう！ 「狭いのがいいのか」「猫飼いならわかるはず」",
+     "highlight": "",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/maidonanews/m_maidonanews-17089813.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/maidonanews/trend/maidonanews-17089813",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "麻布大学、手術や抗がん剤が難しい高齢猫に、補助療法という選択肢を報告",
+     "highlight": "",
+     "image": "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg",
+     "image_via": "正文图（6 枚から）",
+     "url": "https://japan.cnet.com/release/31235143/",
      "weight": "normal"
     }
    ],
@@ -662,7 +638,7 @@
      "headline": "Samsung Is Already Preparing the Galaxy S27 FE: The Smartphone Appears in Customs Documents",
      "highlight": "",
      "image": "https://www.bing.com/th?id=ONUT.W06olRr5Kq6DNc58xt1EuA&pid=News&w=1000",
-     "image_via": "Bing 缩略图",
+     "image_via": "条目自带（Bing 缩略图）",
      "url": "https://root-nation.com/en/news-en/it-news-en/en-galaxy-s27-fe-development-appears-to-have-started/",
      "weight": "normal"
     },
@@ -1077,22 +1053,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-15",
-     "n": 10,
-     "source": "Hawk Live",
-     "title": "BetBoom Team Dota 2 2026: Last Roster and Where the Players Went",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9acFk0eXhmZzUzMXIzVXI4UGtZeDhqM2Q2d1p2NW5SckNyNm9RMHYyQlpEUFNtcmJCSnBqTU5CZlJVV2VIR3B2RC1hcDRtRGhrUkhMQThrMC10OFNXaE9JWFhmamhpNnFLbEFQR0hETVk?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 11,
-     "source": "Hawk Live",
-     "title": "Insider: Saksa to Leave the Dota 2 Pro Scene",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ibWlIck84TnNFdUlWejgzTTJYUHlEX3RLeFNVQlZOOHEtam9ua3ViY0RsbjQ2N2pldlRfYmVhVEduY2gwUWI0TnZYSm5VM1FQeF9YTlNqVjZISzN1S1huQVhJeEJkbkEzOWNPdw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -1133,6 +1093,16 @@
      "image": "https://hawk.live/storage/images/posts/dota-2-midlane-rubick-25511.jpg",
      "image_via": "og:image",
      "url": "https://hawk.live/posts/dota-2-hardest-heroes",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "Insider: Saksa to Leave the Dota 2 Pro Scene",
+     "highlight": "",
+     "image": "https://hawk.live/storage/images/posts/saksa-explains-team-yandex-players-communicate-25198.jpg",
+     "image_via": "og:image",
+     "url": "https://hawk.live/posts/insider-saksa-leave-dota-2-pro-scene",
      "weight": "normal"
     }
    ],

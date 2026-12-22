@@ -327,7 +327,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    33
    ]
   },
   {
@@ -351,7 +352,8 @@
     30,
     31,
     25,
-    26
+    26,
+    32
    ]
   },
   {
@@ -379,13 +381,13 @@
   "GTA 6": 66,
   "哈利波特剧集": 20,
   "周杰伦": 34,
-  "ILLIT": 31,
+  "ILLIT": 34,
   "三星手机": 35,
   "ぐでたま": 4,
   "チェーンソーマン": 12,
-  "滑雪": 11,
+  "滑雪": 14,
   "Vaundy": 2,
-  "dota2": 9,
+  "dota2": 11,
   "绝区零": 6,
   "FROM": 2,
   "gelato pique": 6,
@@ -393,9 +395,10 @@
   "日本顶级网球赛事": 1,
   "MMORPG 新作": 21,
   "星巴克马克杯": 4,
-  "猫用品": 4,
+  "猫用品": 6,
   "A2O LITE": 11,
-  "The Mandalorian": 3
+  "The Mandalorian": 3,
+  "BLEACH Mirrors High": 3
  },
  "三星手机": [
   {
@@ -633,6 +636,24 @@
    "refs": [
     8
    ]
+  },
+  {
+   "headline": "湯沢エリア4スキー場を結ぶ共通シャトルバスが有料化。スマホで1日乗車券を購入可能に",
+   "highlight": "有料化",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  },
+  {
+   "headline": "【鹿島槍スキー場】2026-2027シーズン新展開！ツリーラン開放や対象者限定の平日税込3,000円リフト券、新グルメ登場などの新施策でパワーアップ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
+   ]
   }
  ],
  "Vaundy": [
@@ -682,6 +703,15 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "Insider: Saksa to Leave the Dota 2 Pro Scene",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
@@ -861,6 +891,24 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "新しい猫用ハウスを大小2つ並べた結果→小さい方に2匹がぎゅうぎゅう！ 「狭いのがいいのか」「猫飼いならわかるはず」",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "麻布大学、手術や抗がん剤が難しい高齢猫に、補助療法という選択肢を報告",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "A2O LITE": [
@@ -903,6 +951,27 @@
   },
   {
    "headline": "Grogu meets Stewie in a short crossover clip of Family Guy and The Mandalorian and Grogu",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "BLEACH Mirrors High": [
+  {
+   "headline": "「BLEACH Mirrors High」に「［天鎖斬月］黒崎 一護」が登場！カードイラスト全種と必殺技が公開",
+   "highlight": "黒崎 一護",
+   "blurb": "新キャラクター「［天鎖斬月］黒崎 一護」が期間限定で登場。カードイラスト全種と必殺技が公開された。",
+   "weight": "lead",
+   "refs": [
+    2,
+    3
+   ]
+  },
+  {
+   "headline": "\"Arena Season 9\" Is Here! | BLEACH Mirrors High Database",
    "highlight": "",
    "blurb": "",
    "weight": "normal",

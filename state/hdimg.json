@@ -761,13 +761,13 @@
  "https://bleachmh.com/embed.php?news=154&v=8c48c75c9a": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwJc0cFPWFOzpU8EwIeYYiiFPNb2xEUdAH4sts-1zOpFR1JhF8bVdAtdCayaOakfeYFff3MZt6j_90fAqXrxycyZ5-9LgYSghb7grW3YgzISG-b9Vq0ewCyKmL6lQw8SEtWczfLVkezpxjvPdQLY84rnYtX7OjAZBCXjVYwFs94wDfKoAwJHn1Pp-mH6g/w1200-h630-p-k-no-nu/BALENCIAGA-%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84%EA%B0%80-%EC%95%84%EC%9D%BC%EB%A6%BF-%EB%AF%BC%EC%A3%BC-%EC%9C%A4%EC%95%84-ILLIT-Minju-Yunah-1.jpg": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://blogs.itmedia.co.jp/agile/11924747_10153270908464125_7526024301937049531_n.jpg": {
@@ -1235,6 +1235,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/yuzawa-four-ski-resorts-shuttle-bus-2026.jpg": {
+  "w": 1152,
+  "h": 850,
+  "target": 720,
+  "v": 3
+ },
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-27941595a8881b979f241e837a3e4cc8-20261218-9aa442.jpg": {
   "w": 1200,
   "h": 675,
@@ -1458,6 +1464,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2-items-new-removed-7-42&u=tqbglz&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness%E9%9B%A3%E6%98%93%E5%BA%A6cogs%E5%A0%B1%E9%85%AC%E3%81%BE%E3%81%A8%E3%82%81&lang=ja&u=tqbhdk&v=3": {
   "w": 1200,
   "h": 630,
@@ -1564,7 +1576,7 @@
  "https://hawk.live/storage/images/posts/saksa-explains-team-yandex-players-communicate-25198.jpg": {
   "w": 1200,
   "h": 628,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://helios-i.mashable.com/imagery/articles/03H3DSGaN2Fik23XA1eSPBO/hero-image.fill.size_1200x675.v1797435348.jpg": {
@@ -1831,6 +1843,12 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/01ce2553-78ff-45b3-9f15-4b0c4265490d.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/a53d088c-4cb4-4f05-b17c-e3c6e82f5b60.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 720,
@@ -2319,6 +2337,52 @@
   "target": 720,
   "v": 3
  },
+ "https://img.gamewith.jp/article/thumbnail/gamearticle/15255/rectangle/67762.png?t=1797928033": {
+  "w": 600,
+  "h": 315,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.585,
+  "local": "pics/e2c32fa04850eac8.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    7,
+    10,
+    12,
+    13,
+    9,
+    10,
+    17,
+    5,
+    4,
+    3,
+    4
+   ],
+   [
+    5,
+    4,
+    6,
+    7,
+    8,
+    8,
+    9,
+    10,
+    10,
+    9,
+    13,
+    11
+   ]
+  ],
+  "c": "#95734f",
+  "k": null,
+  "p": null
+ },
  "https://img.huffingtonpost.com/asset/6b18cd7d1600003d4fba2a1a.png?ops=1200_630": {
   "w": 1200,
   "h": 630,
@@ -2703,8 +2767,9 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/maidonanews/m_maidonanews-17089813.jpg": {
   "w": 600,
   "h": 600,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.386
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/oricon/m_oricon-2495944.jpg": {
   "w": 640,
@@ -2922,6 +2987,12 @@
  "https://insidethemagic.net/wp-content/uploads/2026/12/avengers-doomsday-marvel-heroes.jpg": {
   "w": 1200,
   "h": 600,
+  "target": 720,
+  "v": 3
+ },
+ "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg": {
+  "w": 584,
+  "h": 438,
   "target": 720,
   "v": 3
  },
@@ -7199,12 +7270,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.e90YRG4ED641Hlq-y906tg&pid=News&w=465": {
-  "w": 465,
-  "h": 621,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
@@ -8081,6 +8146,12 @@
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-GTA-6-Money-Glitch-Lets-Players-Make-Millions-in-Minutes.jpg?w=1280": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.visitsado.com/media/images/common/ogp_en.jpg": {
+  "w": 1200,
+  "h": 630,
   "target": 720,
   "v": 3
  },
