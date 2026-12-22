@@ -502,57 +502,6 @@
   ],
   "p": null
  },
- "http://wx4.sinaimg.cn/middle/86632d42gy1ik8g1o14dej22u335r4m0.jpg": {
-  "w": 2000,
-  "h": 2229,
-  "target": 720,
-  "v": 3,
-  "local": "pics/c9c3a327b2870973.webp",
-  "out": [
-   1148,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    5,
-    7,
-    8,
-    6,
-    6,
-    7,
-    7,
-    5,
-    9,
-    8,
-    18,
-    13
-   ],
-   [
-    1,
-    6,
-    5,
-    3,
-    7,
-    7,
-    7,
-    9,
-    20,
-    16,
-    11,
-    9
-   ]
-  ],
-  "c": "#1a2a40",
-  "k": null,
-  "p": [
-   0.127,
-   0.296,
-   0.357,
-   0.575
-  ]
- },
  "https://0.soompi.io/wp-content/uploads/2026/12/21000019/TXT-Stray-Kids-ATEEZ-aespa.jpg": {
   "w": 1200,
   "h": 800,
@@ -640,6 +589,18 @@
  "https://assets.juksy.com/files/articles/159090/6b2648538a148.png": {
   "w": 1200,
   "h": 628,
+  "target": 1280,
+  "v": 3
+ },
+ "https://assets.juksy.com/files/articles/159675/6b2950816aaf4.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
+ "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
+  "w": 1200,
+  "h": 799,
   "target": 1280,
   "v": 3
  },
@@ -752,12 +713,6 @@
   "w": 1320,
   "h": 743,
   "target": 720,
-  "v": 3
- },
- "https://cdn.digitalfocus.news/news/photo/202612/26695_29240_160.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://cdn.duckhub.co.kr/news/photo/202612/3002_13674_560.jpg": {
@@ -905,6 +860,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://cdn.hk01.com/di/media/images/dw/20261222/1212097756248674304791384.jpeg/NcRKZ1QJd5ABeXpZHWM3UDa6dQx7NZH3fMnIxXzJyMU": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://cdn.images.express.co.uk/img/dynamic/20/590x/secondary/MixCollage-05-Sep-2026-02-22-PM-1503-7282791.jpg?r=1797870854130": {
@@ -1623,12 +1584,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i0.wp.com/playday.one/wp-content/uploads/2026/08/Jason_and_Lucia_02-scaled.jpg?fit=2048%2C1152&ssl=1": {
-  "w": 2048,
-  "h": 1152,
-  "target": 720,
-  "v": 3
- },
  "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg": {
   "w": 800,
   "h": 450,
@@ -1803,12 +1758,6 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/01ce2553-78ff-45b3-9f15-4b0c4265490d.jpeg": {
-  "w": 1200,
-  "h": 685,
-  "target": 720,
-  "v": 3
- },
- "https://image.sunmedia.tw/banners/305950ea-8891-4f48-8dfc-20fad1b22f56.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 720,
@@ -2254,6 +2203,12 @@
   "v": 3
  },
  "https://img.biggo.com/D6rhVSfiT3VWfvZMvW4HmizYuUT7i5IVNwJ0xiT81tc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2U0M2RlNTc1LWQxZmYtNDYyNC1iNzcwLTUwZDdhMjBkMWZiNF8xNzk3MzgxODc4X2RlZmF1bHQuanBn.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.biggo.com/S6E51FPGWoIT-QhU2zvL5cEBGtTxjFn7YzUHsqUAcjQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QyZDE4OWE5LTY5NTctNGZkYy1hYTkxLTA1MjNjMmNiZDU2OF8xNzk3OTM3MDk2X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
   "target": 1280,
@@ -5283,12 +5238,6 @@
   "target": 1280,
   "v": 3
  },
- "https://qooah.com/wp-content/uploads/2026/12/234578969621228671233.webp": {
-  "w": 1200,
-  "h": 627,
-  "target": 720,
-  "v": 3
- },
  "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/marvel-comics-supervillain-doctor-doom-122126-1200x630.jpg": {
   "w": 1200,
   "h": 630,
@@ -5899,10 +5848,10 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/arabella-stanton-hermione-dominic-mclaughlin-harry-alastair-stout-ron-walk-down-hallway-hogwarts-in-robes-harry-potter-hbo.jpg?w=1600&h=900&fit=crop": {
+ "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-arthur-morgan-mod.jpg?&fit=crop": {
@@ -6238,6 +6187,12 @@
  "https://www.androidauthority.com/wp-content/uploads/2026/12/Exynos-2700-Samsung-edited.jpg": {
   "w": 2540,
   "h": 1370,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Exynos-Modem-2700-official.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -6980,12 +6935,6 @@
    0.679
   ]
  },
- "https://www.bing.com/th?id=ONUT.SOVSIiEwRkyzmzSXfbHHlQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7094,6 +7043,12 @@
   "c": "#443e3e",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.Xhf2LjDWmf7pdP1fWrg0Mg&pid=News&w=952": {
+  "w": 549,
+  "h": 700,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.ZjFdV3MAlHaLbHgdR3HsKQ&pid=News&w=300": {
   "w": 300,
@@ -7379,6 +7334,12 @@
   "c": "#d8d2dd",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
+  "w": 677,
+  "h": 507,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qm_wLnYCs70Aox7BfhmlgA&pid=News&w=768": {
   "w": 700,
@@ -7911,12 +7872,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.joblo.com/wp-content/uploads/2026/05/Stewie-and-Grogu.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
   "w": 1200,
   "h": 744,
@@ -8159,6 +8114,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://www.vice.com/wp-content/uploads/sites/2/2026/12/is-gta-6-down-xbox.jpg?w=1280": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.whatmobile.com.pk/control/news/assets/14122026/48fce18a74661df663fcc035282f2957_meta.jpg": {
