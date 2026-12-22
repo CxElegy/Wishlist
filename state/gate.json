@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-22T06:57:54+00:00",
+ "checked": "2026-12-22T07:27:15+00:00",
  "fired": {
   "at": "2026-12-22T06:57:54+00:00",
   "results": {
@@ -179,51 +179,48 @@
     "周杰伦",
     "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-22T05:56:35+00:00",
+   "last_batch": "2026-12-22T07:06:38+00:00",
    "last_error": {},
    "need": true,
-   "prog": 370,
+   "prog": 382,
    "prog_day": "2026-12-22",
    "ripe": [
     "GTA 6",
     "MMORPG 新作",
     "gelato pique",
     "チェーンソーマン",
-    "周杰伦",
-    "漫威电影"
+    "周杰伦"
    ],
-   "sig": "f31f996c20ff",
+   "sig": "45449139165d",
    "token_cap": 1000000,
-   "tokens_today": 395527,
-   "why": "整理待ちの記事 139 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 441516,
+   "why": "整理待ちの記事 127 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "漫威电影",
-    "GTA 6",
-    "绝区零"
-   ],
-   "need": true,
-   "sig": "96231057ae56",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
-    "哈利波特剧集"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -604,12 +601,12 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 17,
-   "cr": 5963208,
-   "cw": 365197,
-   "in": 161,
-   "out": 30169,
-   "runs": 7
+   "batches": 18,
+   "cr": 6251681,
+   "cw": 409815,
+   "in": 171,
+   "out": 31530,
+   "runs": 8
   }
  }
 }
