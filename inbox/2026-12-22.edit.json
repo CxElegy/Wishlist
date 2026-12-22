@@ -32,7 +32,9 @@
     88,
     92,
     103,
-    108
+    108,
+    15,
+    122
    ]
   },
   {
@@ -75,7 +77,9 @@
     93,
     106,
     107,
-    109
+    109,
+    113,
+    125
    ]
   }
  ],
@@ -89,7 +93,8 @@
     11,
     12,
     13,
-    56
+    56,
+    62
    ],
    "image": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg?width=1280&format=jpg&auto=webp&quality=80"
   },
@@ -99,7 +104,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    15
+    15,
+    60
    ]
   },
   {
@@ -140,6 +146,16 @@
    "weight": "normal",
    "refs": [
     48
+   ]
+  },
+  {
+   "headline": "Forget PC, Someone Is Already Playing GTA 6 on a Pregnancy Test",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    65,
+    64
    ]
   }
  ],
@@ -223,7 +239,9 @@
     23,
     24,
     20,
-    22
+    22,
+    26,
+    27
    ],
    "image": "https://q7.itc.cn/q_70/images03/20261221/d2f72c5ff33940ecb9c426fa70bbd274.jpeg"
   },
@@ -234,7 +252,10 @@
    "weight": "normal",
    "refs": [
     5,
-    19
+    19,
+    32,
+    33,
+    34
    ]
   },
   {
@@ -245,6 +266,16 @@
    "refs": [
     14,
     13
+   ]
+  },
+  {
+   "headline": "又一专属“杰”作!周杰伦曝光Chrome Hearts特制十字皮贴网球拍袋",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25,
+    31
    ]
   }
  ],
@@ -344,14 +375,14 @@
   }
  ],
  "_covered": {
-  "漫威电影": 109,
-  "GTA 6": 58,
+  "漫威电影": 129,
+  "GTA 6": 66,
   "哈利波特剧集": 20,
-  "周杰伦": 24,
+  "周杰伦": 34,
   "ILLIT": 31,
-  "三星手机": 21,
+  "三星手机": 35,
   "ぐでたま": 4,
-  "チェーンソーマン": 8,
+  "チェーンソーマン": 12,
   "滑雪": 11,
   "Vaundy": 2,
   "dota2": 9,
@@ -395,7 +426,9 @@
    "refs": [
     4,
     6,
-    16
+    16,
+    28,
+    31
    ]
   },
   {
@@ -404,7 +437,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    26
    ]
   },
   {
@@ -422,7 +456,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    15
+    15,
+    22
    ]
   },
   {
@@ -443,7 +478,31 @@
     17,
     18,
     19,
-    20
+    20,
+    24,
+    32,
+    34
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 UltraのSIMフリーモデルがJATE通過",
+   "highlight": "JATE通過",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25,
+    27
+   ]
+  },
+  {
+   "headline": "Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    35,
+    23,
+    33
    ]
   }
  ],
@@ -488,7 +547,9 @@
     3,
     2,
     1,
-    6
+    6,
+    9,
+    12
    ],
    "image": "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200"
   },
@@ -500,6 +561,16 @@
    "refs": [
     4,
     7
+   ]
+  },
+  {
+   "headline": "T-SPARK COLLEKAZARO \"Chainsaw Man – The Movie: Reze Arc\" 3.75-Inch Action Figures Revealed—But Where’s Reze?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11,
+    10
    ]
   }
  ],
