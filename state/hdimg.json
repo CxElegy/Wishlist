@@ -2142,12 +2142,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k6PEn.img": {
-  "w": 1920,
-  "h": 1282,
-  "target": 1280,
-  "v": 3
- },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
   "w": 690,
   "h": 1227,
@@ -3074,6 +3068,57 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://m.ceoscoredaily.com/photos/2026/12/22/2026122213404834640_l.png": {
+  "w": 640,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.46,
+  "local": "pics/f5d5a24408578870.webp",
+  "out": [
+   1280,
+   900
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    10,
+    9,
+    8,
+    7,
+    7,
+    8,
+    7,
+    12,
+    12,
+    9,
+    6
+   ],
+   [
+    5,
+    9,
+    11,
+    11,
+    8,
+    6,
+    4,
+    9,
+    13,
+    12,
+    8,
+    4
+   ]
+  ],
+  "c": "#666678",
+  "k": null,
+  "p": [
+   0.708,
+   0.554,
+   0.824,
+   0.758
+  ]
  },
  "https://magmix.jp/wp-content/uploads/2027/12/261208-mukakouengi-01.jpg": {
   "w": 1200,
@@ -4962,6 +5007,12 @@
    0.539
   ]
  },
+ "https://ppc.land/content/images/2026/12/mgm-plus-from-netflix-bounce-1-8-billion-minutes-luminate-giant-ball-trampoline-butterfly-net.jpg": {
+  "w": 2000,
+  "h": 1125,
+  "target": 1280,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/10088/7948/10088-7948-ed8eee926f75aff076414bfb019f11e6-960x642.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 960,
   "h": 642,
@@ -5487,6 +5538,12 @@
  "https://static.hokkaido-np.co.jp/image/article/size1/d/7/c/b/d7cb472ebd8f8634ef1fc26124fa29cf_1.webp?20261217005029": {
   "w": 1000,
   "h": 667,
+  "target": 1280,
+  "v": 3
+ },
+ "https://static.inven.co.kr/column/2026/12/22/news/i1390583546.jpg": {
+  "w": 1920,
+  "h": 1349,
   "target": 1280,
   "v": 3
  },

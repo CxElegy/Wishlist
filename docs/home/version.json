@@ -1,32 +1,32 @@
 {
- "admin": "e7780c9435d8",
- "admin-ai": "72c9d402e66e",
+ "admin": "ce52cccc95c4",
+ "admin-ai": "d8e33c819eaa",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "970475be"
+   "62a23ab0"
   ],
   "tokens": [
    "AI 編集のトークン",
    "5f654705"
   ]
  },
- "admin-boards": "f8def9753464",
+ "admin-boards": "55c5446e829b",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "1af96a31"
+   "db6c7d6f"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "f8a1ade4c6a7",
+ "admin-emblem": "66f5b75625d6",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "34c8b73e"
+   "47be7f34"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "c996a85fad00",
+ "admin-now": "91c8a6b87cbb",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "5661ebe9"
+   "8356fb11"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "674094e1"
   ]
  },
- "admin-system": "5b72f67b42ba",
+ "admin-system": "f35b2b03b12f",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "3add90c0"
+   "f6faacad"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "45d3891b"
+   "3d3cec9a"
   ]
  },
  "admin_marks": {},
- "heat": "699af3aabb9b",
+ "heat": "7a513e63ce2b",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "cd3a62e9"
+   "11d65b48"
   ],
   "ranking": [
    "ランキング",
-   "ba8f879a"
+   "fa54368a"
   ]
  },
- "index": "e1d613bc764a",
+ "index": "06b3f141cae1",
  "index_marks": {
   "front": [
    "トップ",
-   "1c794ba4"
+   "fba2e949"
   ],
   "picks": [
    "気になるかも？",
@@ -133,11 +133,11 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "d89d28ef"
+   "88c462e1"
   ],
   "w-6676e624": [
    "三星手机",
-   "6453bff0"
+   "b64a07c2"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "3e4f3831"
+   "3c9e28f6"
   ],
   "w-b867582f": [
    "あつ森",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "87d55538"
+   "f0ea161b"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "8fc025cb"
+   "2a989bdc"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "0265fa2c"
   ]
  },
- "updated": "12.22 22:48",
+ "updated": "12.22 22:58",
  "wishlist": "c3ec14a408aa"
 }

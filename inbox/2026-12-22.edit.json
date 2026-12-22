@@ -349,20 +349,21 @@
   "三星手机": 47,
   "ぐでたま": 4,
   "チェーンソーマン": 12,
-  "滑雪": 14,
+  "滑雪": 18,
   "Vaundy": 2,
   "dota2": 11,
-  "绝区零": 6,
-  "FROM": 2,
+  "绝区零": 8,
+  "FROM": 5,
   "gelato pique": 6,
   "あつ森": 1,
   "日本顶级网球赛事": 1,
   "MMORPG 新作": 21,
-  "星巴克马克杯": 4,
+  "星巴克马克杯": 7,
   "猫用品": 6,
   "A2O LITE": 11,
   "The Mandalorian": 3,
-  "BLEACH Mirrors High": 3
+  "BLEACH Mirrors High": 3,
+  "Astrae Oratio": 2
  },
  "三星手机": [
   {
@@ -702,7 +703,18 @@
    "weight": "lead",
    "refs": [
     1,
-    2
+    2,
+    5
+   ]
+  },
+  {
+   "headline": "MGM+ drama From hits 1.8 billion minutes in first Netflix week",
+   "highlight": "1.8 billion minutes",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    4
    ]
   }
  ],
@@ -823,7 +835,10 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    5,
+    6,
+    7
    ]
   }
  ],
@@ -931,6 +946,26 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "엔씨·디나미스 원 ‘아스오라’, 글로벌 흥행 기대감↑… 내년 1분기 출격",
+   "highlight": "내년 1분기 출격",
+   "blurb": "내년 1분기 출시를 앞두고 글로벌 흥행에 대한 기대감이 높아지고 있다.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "[아스오라 정보 ⑪] 전국무녀연맹의 다음 세대를 키우는 무녀 클랜, '슈린가쿠인 차기간부회'",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
