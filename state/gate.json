@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-22T07:36:25+00:00",
+ "checked": "2026-12-22T08:20:03+00:00",
  "fired": {
   "at": "2026-12-22T06:57:54+00:00",
   "results": {
@@ -163,35 +163,27 @@
     "A2O LITE",
     "BLEACH Mirrors High",
     "dota2",
-    "gelato pique",
-    "lib:ONE PIECE",
-    "lib:ブラッククローバー 第2期",
-    "lib:台風・天気",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:羽生善治",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
-    "チェーンソーマン",
+    "lib:Ado",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:世界最強の魔女、始めました",
+    "lib:牧野植物園",
+    "lib:美術館の企画展",
     "三星手机",
     "星巴克马克杯",
     "滑雪",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-22T07:28:22+00:00",
+   "last_batch": "2026-12-22T07:42:54+00:00",
    "last_error": {},
    "need": true,
-   "prog": 394,
+   "prog": 408,
    "prog_day": "2026-12-22",
-   "ripe": [
-    "gelato pique",
-    "チェーンソーマン"
-   ],
-   "sig": "fbe9ed10f82c",
+   "ripe": [],
+   "sig": "e73a9f9908a0",
    "token_cap": 1000000,
-   "tokens_today": 449406,
-   "why": "整理待ちの記事 115 件（18 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 452718,
+   "why": "整理待ちの記事 56 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -595,11 +587,11 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 21,
-   "cr": 6633764,
-   "cw": 415776,
-   "in": 180,
-   "out": 33450,
+   "batches": 23,
+   "cr": 6877024,
+   "cw": 418139,
+   "in": 186,
+   "out": 34393,
    "runs": 8
   }
  }
