@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-22T11:21:36+00:00",
+ "changed": true,
+ "checked": "2026-12-22T12:18:20+00:00",
  "fired": {
   "at": "2026-12-22T11:21:36+00:00",
   "results": {
@@ -161,51 +161,26 @@
    },
    "items": [
     "Astrae Oratio",
-    "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
-    "dota2",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:京都",
-    "lib:宇宙・ロケット",
-    "lib:東京ディズニーリゾート",
-    "lib:温泉",
-    "lib:生成AI",
-    "lib:観葉植物",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
+    "lib:Mrs. GREEN APPLE",
+    "lib:YOASOBI",
+    "lib:ポケットモンスター",
+    "lib:美術館の企画展",
     "哈利波特剧集",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-22T09:50:25+00:00",
+   "last_batch": "2026-12-22T11:38:49+00:00",
    "last_error": {},
    "need": true,
-   "prog": 416,
+   "prog": 493,
    "prog_day": "2026-12-22",
-   "ripe": [
-    "BLEACH Mirrors High",
-    "GTA 6",
-    "ILLIT",
-    "dota2",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影",
-    "猫用品"
-   ],
-   "sig": "6ec2d6068003",
+   "ripe": [],
+   "sig": "ae7d61dae680",
    "token_cap": 1000000,
-   "tokens_today": 497500,
-   "why": "整理待ちの記事 169 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 560061,
+   "why": "整理待ちの記事 47 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -609,12 +584,12 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 24,
-   "cr": 7444213,
-   "cw": 460877,
-   "in": 203,
-   "out": 36420,
-   "runs": 9
+   "batches": 26,
+   "cr": 8901380,
+   "cw": 517360,
+   "in": 241,
+   "out": 42460,
+   "runs": 10
   }
  }
 }
