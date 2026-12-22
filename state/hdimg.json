@@ -135,6 +135,57 @@
    0.987
   ]
  },
+ "http://wx2.sinaimg.cn/middle/006kvRjAly1ik9oocfipkj31wg0yg7wi.jpg": {
+  "w": 2000,
+  "h": 1006,
+  "target": 720,
+  "v": 3,
+  "local": "pics/fb8a38d61494f8c1.webp",
+  "out": [
+   1280,
+   644
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    8,
+    6,
+    10,
+    6,
+    3,
+    10,
+    5,
+    11,
+    8,
+    13,
+    10,
+    10
+   ],
+   [
+    6,
+    11,
+    12,
+    9,
+    9,
+    7,
+    7,
+    9,
+    8,
+    10,
+    6,
+    6
+   ]
+  ],
+  "c": "#281e28",
+  "k": [
+   0.142,
+   0.356,
+   0.585,
+   0.573
+  ],
+  "p": null
+ },
  "http://wx2.sinaimg.cn/middle/008aSFtqly1ik35l1h9rwj30t8100tjh.jpg": {
   "w": 1052,
   "h": 1296,
@@ -590,12 +641,6 @@
   "w": 1200,
   "h": 628,
   "target": 1280,
-  "v": 3
- },
- "https://assets.juksy.com/files/articles/159675/6b2950816aaf4.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
   "v": 3
  },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
@@ -1373,12 +1418,6 @@
   "target": 1280,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2-items-new-removed-7-42&u=tqbglz&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness%E9%9B%A3%E6%98%93%E5%BA%A6cogs%E5%A0%B1%E9%85%AC%E3%81%BE%E3%81%A8%E3%82%81&lang=ja&u=tqbhdk&v=3": {
   "w": 1200,
   "h": 630,
@@ -1758,6 +1797,12 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/01ce2553-78ff-45b3-9f15-4b0c4265490d.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/305950ea-8891-4f48-8dfc-20fad1b22f56.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 720,
@@ -2164,6 +2209,12 @@
   "w": 1269,
   "h": 474,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.18183.com/image/2026/12/22/93dc669906867fc3e57271c6a28ff92d.jpg@q_80": {
+  "w": 1120,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://img.4gamers.com.tw/news-image/987cca23-e515-4c0c-b484-6794be2f5d28.jpg": {
@@ -5151,12 +5202,6 @@
   "target": 720,
   "v": 3
  },
- "https://prcdn.freetls.fastly.net/release_image/96645/19/96645-19-3286e693735483e2035bf3cb9f0b96dd-1200x800.png": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
-  "v": 3
- },
  "https://prtimes.jp/img/163718/92/resize/d163718-92-d0693976e94b79c8ef12-0.jpg": {
   "w": 650,
   "h": 488,
@@ -5346,6 +5391,12 @@
  "https://rollercoaster.ie/wp-content/uploads/2019/10/last-minute-halloween-costumes-for-grown-ups.jpg": {
   "w": 900,
   "h": 650,
+  "target": 1280,
+  "v": 3
+ },
+ "https://root-nation.com/wp-content/uploads/2026/12/tablet-20261012173436-frame-10-59-samsung-galaxy-s27-leaks-20261221-101632-6b28e068d49d6.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -6358,12 +6409,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.2lAhEsWV1S2wDspZZ963SA&pid=News&w=1167": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6420,6 +6465,12 @@
    0.826
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.6hHvsnD2qaD1OshLVMJ_8A&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.6jOeopOAkdQ1zHa1iZ-OIg&pid=News&w=1200": {
   "w": 700,
@@ -6496,60 +6547,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Da8h6WQ3qnT-0vrB21M5YQ&pid=News&w=1200": {
-  "w": 681,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.422,
-  "local": "pics/1464d4186c0b7861.webp",
-  "out": [
-   1245,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    1,
-    8,
-    15,
-    10,
-    21,
-    13,
-    11,
-    14,
-    6,
-    1,
-    0
-   ],
-   [
-    14,
-    25,
-    3,
-    2,
-    1,
-    13,
-    8,
-    4,
-    2,
-    13,
-    11,
-    3
-   ]
-  ],
-  "c": "#e1e3e3",
-  "k": [
-   0.458,
-   0.922,
-   0.542,
-   0.976
-  ],
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.ED98i0Vw-ZwT7WJRXsddsw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.EG2EgCXB8_zP8xtkVyfO4A&pid=News&w=660": {
+  "w": 660,
+  "h": 277,
   "target": 720,
   "v": 3
  },
@@ -6999,62 +7005,6 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.W06olRr5Kq6DNc58xt1EuA&pid=News&w=1000": {
-  "w": 700,
-  "h": 350,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.459,
-  "local": "pics/df75757cb64f9c1f.webp",
-  "out": [
-   1280,
-   640
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    7,
-    9,
-    10,
-    11,
-    14,
-    11,
-    7,
-    6,
-    9,
-    8,
-    3
-   ],
-   [
-    10,
-    14,
-    7,
-    9,
-    8,
-    24,
-    12,
-    6,
-    6,
-    1,
-    1,
-    1
-   ]
-  ],
-  "c": "#acbfbd",
-  "k": [
-   0.025,
-   0.051,
-   0.961,
-   0.585
-  ],
-  "p": [
-   0.395,
-   0.101,
-   0.636,
-   0.634
-  ]
- },
  "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7340,9 +7290,9 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.nRw8SsSjYyJIkbULueLh7A&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.mysBzvUaAqTPgPZtaEUgRw&pid=News&w=1200": {
   "w": 700,
-  "h": 466,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7744,12 +7694,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.dlh.net/public/data/Articles/6973/image-6b29373ee090a.png": {
-  "w": 940,
-  "h": 529,
-  "target": 720,
-  "v": 3
- },
  "https://www.enewko.com/wp-content/uploads/2026/12/39735-illit-official-cdtv-arrest.jpg": {
   "w": 1280,
   "h": 720,
@@ -7760,6 +7704,12 @@
   "w": 1000,
   "h": 544,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.fashion-press.net//img/news/147357/zDY.jpg": {
+  "w": 1187,
+  "h": 900,
+  "target": 720,
   "v": 3
  },
  "https://www.fashion-press.net/img/news/154944/top.jpg?1797822343": {
@@ -7924,6 +7874,12 @@
   ]
  },
  "https://www.investify.pk/api/og/company/BNL": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.joblo.com/wp-content/uploads/2026/05/Stewie-and-Grogu.jpg": {
   "w": 1200,
   "h": 630,
   "target": 1280,

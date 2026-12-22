@@ -1,32 +1,32 @@
 {
- "admin": "9aab5a75c240",
- "admin-ai": "0f55530bb5bf",
+ "admin": "294f6f4ecbb4",
+ "admin-ai": "76e6b21ddaf1",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "0b9abde9"
+   "cd0ca894"
   ],
   "tokens": [
    "AI 編集のトークン",
    "e1b463e9"
   ]
  },
- "admin-boards": "057fa68c9904",
+ "admin-boards": "ac8563f31fa7",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "97e5c8d3"
+   "835517f8"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "adcb9d143e1d",
+ "admin-emblem": "ba3728a0b7b8",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "f035a19a"
+   "265937e0"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "01b3cb71869e",
+ "admin-now": "690150bada8e",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "b56717e8"
+   "9515ff09"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "217c0999"
+   "004e6492"
   ],
   "term-panel": [
    "ライブログ",
-   "513b8077"
+   "68476869"
   ]
  },
- "admin-system": "9a1e423b1398",
+ "admin-system": "d3ef98fefe84",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "4701060e"
+   "2bd2b7c3"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "a2b7dbf7"
+   "f2c4ee52"
   ]
  },
  "admin_marks": {},
- "heat": "7a513e63ce2b",
+ "heat": "20c5c4f10798",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "11d65b48"
+   "2db267a9"
   ],
   "ranking": [
    "ランキング",
-   "fa54368a"
+   "a9f4e3fe"
   ]
  },
- "index": "0734cf0d9cb1",
+ "index": "3dcee64360b0",
  "index_marks": {
   "front": [
    "トップ",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "cafac29e"
+   "6d93a164"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -137,7 +137,7 @@
   ],
   "w-6676e624": [
    "三星手机",
-   "b64a07c2"
+   "01866816"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "8fc025cb"
+   "2a989bdc"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -177,7 +177,7 @@
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "d6301461"
+   "5efa955e"
   ],
   "w-da15ac21": [
    "Vaundy",
@@ -196,6 +196,6 @@
    "0265fa2c"
   ]
  },
- "updated": "12.23 00:18",
+ "updated": "12.23 01:06",
  "wishlist": "c3ec14a408aa"
 }
