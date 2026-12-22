@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-22T22:15:50+00:00",
+ "checked": "2026-12-22T22:24:45+00:00",
  "fired": {
   "at": "2026-12-22T21:47:39+00:00",
   "results": {
@@ -163,42 +163,33 @@
     "sig": "165c5af2f321"
    },
    "items": [
-    "A2O LITE",
-    "GTA 6",
     "dota2",
     "gelato pique",
-    "lib:BTS",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:NBA",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
+    "lib:Ado",
+    "lib:Nintendo Switch 2",
+    "lib:iPhone",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:無印良品",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-22T20:48:34+00:00",
+   "last_batch": "2026-12-22T21:53:55+00:00",
    "last_error": {},
    "need": true,
-   "prog": 142,
+   "prog": 182,
    "prog_day": "2026-12-23",
-   "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "周杰伦",
-    "漫威电影"
-   ],
-   "sig": "165c5af2f321",
+   "ripe": [],
+   "sig": "ab5abe6d27b3",
    "token_cap": 1000000,
-   "tokens_today": 67680,
-   "why": "整理待ちの記事 139 件（20 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 119754,
+   "why": "整理待ちの記事 107 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -610,12 +601,12 @@
    "runs": 11
   },
   "2026-12-23": {
-   "batches": 2,
-   "cr": 960683,
-   "cw": 60441,
-   "in": 25,
-   "out": 7214,
-   "runs": 1
+   "batches": 3,
+   "cr": 1953788,
+   "cw": 108967,
+   "in": 54,
+   "out": 10733,
+   "runs": 2
   }
  }
 }
