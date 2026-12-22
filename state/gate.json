@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-22T09:40:10+00:00",
+ "changed": true,
+ "checked": "2026-12-22T10:33:57+00:00",
  "fired": {
   "at": "2026-12-22T09:40:10+00:00",
   "results": {
@@ -160,34 +160,44 @@
     "sig": "3154e26081e2"
    },
    "items": [
-    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "dota2",
-    "lib:Ado",
     "lib:FINAL FANTASY VII REBIRTH",
-    "lib:世界最強の魔女、始めました",
-    "lib:牧野植物園",
     "lib:美術館の企画展",
+    "チェーンソーマン",
     "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-22T07:42:54+00:00",
+   "last_batch": "2026-12-22T09:50:25+00:00",
    "last_error": {},
    "need": true,
-   "prog": 408,
+   "prog": 416,
    "prog_day": "2026-12-22",
    "ripe": [
-    "A2O LITE",
-    "星巴克马克杯",
-    "绝区零"
+    "BLEACH Mirrors High",
+    "GTA 6",
+    "ILLIT",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "3154e26081e2",
+   "sig": "62b34af346f1",
    "token_cap": 1000000,
-   "tokens_today": 452718,
-   "why": "整理待ちの記事 56 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 497500,
+   "why": "整理待ちの記事 88 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -591,12 +601,12 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 23,
-   "cr": 6877024,
-   "cw": 418139,
-   "in": 186,
-   "out": 34393,
-   "runs": 8
+   "batches": 24,
+   "cr": 7444213,
+   "cw": 460877,
+   "in": 203,
+   "out": 36420,
+   "runs": 9
   }
  }
 }
