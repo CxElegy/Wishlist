@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-22T02:28:48+00:00",
+ "checked": "2026-12-22T03:18:34+00:00",
  "fired": {
   "at": "2026-12-22T02:09:28+00:00",
   "results": {
@@ -160,58 +160,29 @@
     "sig": "4988ee1b40ce"
    },
    "items": [
-    "A2O LITE",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "lib:BTS",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:ユニクロ",
-    "lib:大相撲",
-    "lib:大谷翔平",
+    "lib:ガンプラ",
+    "lib:ポケモンGO",
+    "lib:ミャクミャク",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:無印良品",
+    "lib:藤井風",
     "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-21T23:59:26+00:00",
+   "last_batch": "2026-12-22T02:55:14+00:00",
    "last_error": {},
    "need": true,
-   "prog": 198,
+   "prog": 298,
    "prog_day": "2026-12-22",
    "ripe": [
-    "A2O LITE",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "ぐでたま"
    ],
-   "sig": "54f60527c3b6",
+   "sig": "d1dbf5dcc1a4",
    "token_cap": 1000000,
-   "tokens_today": 220518,
-   "why": "整理待ちの記事 190 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 296938,
+   "why": "整理待ちの記事 98 件（10 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -615,12 +586,12 @@
    "runs": 15
   },
   "2026-12-22": {
-   "batches": 10,
-   "cr": 2984593,
-   "cw": 204407,
-   "in": 84,
-   "out": 16027,
-   "runs": 4
+   "batches": 14,
+   "cr": 4994414,
+   "cw": 271713,
+   "in": 131,
+   "out": 25094,
+   "runs": 5
   }
  }
 }
