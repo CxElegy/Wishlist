@@ -1,32 +1,32 @@
 {
- "admin": "6ee8c971eb83",
- "admin-ai": "d5ff5bec684b",
+ "admin": "85f71ee1f5b5",
+ "admin-ai": "36a22f400989",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "5edcf129"
+   "51ca45aa"
   ],
   "tokens": [
    "AI 編集のトークン",
    "11dd45b1"
   ]
  },
- "admin-boards": "2fd61431a2d0",
+ "admin-boards": "f8def9753464",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "87631250"
+   "1af96a31"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "25219e3d9f5d",
+ "admin-emblem": "cd60410577b0",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "df6158bc"
+   "6cc23551"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "c8aa6d6a3dcd",
+ "admin-now": "d085c80c9276",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "6f9269d2"
+   "a84926c7"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "43d94c1d"
+   "95ae8900"
   ],
   "term-panel": [
    "ライブログ",
-   "98bb9cdb"
+   "65604564"
   ]
  },
- "admin-system": "c4354b7ae9fb",
+ "admin-system": "974896ac6f15",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "2236b605"
+   "eb9c4c88"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "3501e674"
+   "6eb1ab94"
   ]
  },
  "admin_marks": {},
- "heat": "0798be73876d",
+ "heat": "699af3aabb9b",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "b783eb31"
+   "cd3a62e9"
   ],
   "ranking": [
    "ランキング",
-   "99b2721f"
+   "ba8f879a"
   ]
  },
- "index": "632d63d2c4fc",
+ "index": "11c6cba7c7ef",
  "index_marks": {
   "front": [
    "トップ",
@@ -117,7 +117,7 @@
   ],
   "w-34f2ed9f": [
    "GTA 6",
-   "e01ecd07"
+   "1ce3a898"
   ],
   "w-3f993d04": [
    "漫威电影",
@@ -177,7 +177,7 @@
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "d6301461"
+   "5efa955e"
   ],
   "w-da15ac21": [
    "Vaundy",
@@ -196,6 +196,6 @@
    "0265fa2c"
   ]
  },
- "updated": "12.22 22:18",
+ "updated": "12.22 22:33",
  "wishlist": "c3ec14a408aa"
 }
