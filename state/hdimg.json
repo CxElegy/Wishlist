@@ -1537,6 +1537,12 @@
   "target": 720,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/dota-2-midlane-rubick-25511.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/dota-2-ranks-mmr-seasonal-medals-ranking-23633.jpg": {
   "w": 1200,
   "h": 628,
@@ -1871,6 +1877,12 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/01ce2553-78ff-45b3-9f15-4b0c4265490d.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/a53d088c-4cb4-4f05-b17c-e3c6e82f5b60.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 720,
@@ -2252,6 +2264,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k51PR.img": {
   "w": 1200,
   "h": 633,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k5rke.img": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -2977,6 +2995,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.396
+ },
+ "https://k.sinaimg.cn/n/news/transform/310/w710h400/20261220/39ea-9e3953a874525e1386deeda30a31bf1b.jpg/w710h400z1l50t1q7578d.jpg?by=comos": {
+  "w": 710,
+  "h": 400,
+  "target": 720,
+  "v": 3
  },
  "https://kagit-media.atreez.cc/uploads/2026-10-22/zrdkuvxctzo8hdvcl57qng4l.jpg": {
   "w": 1600,
@@ -4842,6 +4866,56 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/matsurayumaex/02793032/title-1797909741657.jpeg?exp=10800": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3,
+  "local": "pics/ca32900845906a7d.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    9,
+    10,
+    16,
+    11,
+    6,
+    7,
+    7,
+    7,
+    6,
+    3,
+    8,
+    11
+   ],
+   [
+    6,
+    15,
+    15,
+    8,
+    6,
+    5,
+    6,
+    9,
+    11,
+    9,
+    7,
+    2
+   ]
+  ],
+  "c": "#c5cdd6",
+  "k": [
+   0.132,
+   0.056,
+   0.306,
+   0.219
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/sunaoshitakahisa/02786057/title-1797035874518.jpeg?exp=10800": {
   "w": 960,
   "h": 540,
@@ -5230,9 +5304,53 @@
  "https://prtimes.jp/img/197087/1/resize/d197087-1-289d59c3a7f8011d8cdd-0.jpg": {
   "w": 319,
   "h": 450,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "blur": 0.337
+  "blur": 0.465,
+  "local": "pics/dd25a941921315ff.webp",
+  "out": [
+   907,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    5,
+    7,
+    10,
+    14,
+    13,
+    12,
+    10,
+    9,
+    8,
+    5,
+    4
+   ],
+   [
+    8,
+    12,
+    8,
+    13,
+    8,
+    15,
+    19,
+    5,
+    7,
+    3,
+    2,
+    0
+   ]
+  ],
+  "c": "#c4c7d2",
+  "k": [
+   0.111,
+   0.046,
+   0.887,
+   0.535
+  ],
+  "p": null
  },
  "https://prtimes.jp/img/24668/4239/resize/d24668-4239-724ba63a27b2f4864143-0.png": {
   "w": 650,
@@ -7044,8 +7162,53 @@
  "https://www.bing.com/th?id=ONUT.ZukFK-Tg5dl9J87Vb9Gvew&pid=News&w=536": {
   "w": 536,
   "h": 261,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.463,
+  "local": "pics/747cfe653cee0886.webp",
+  "out": [
+   1280,
+   623
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    13,
+    7,
+    6,
+    9,
+    10,
+    10,
+    11,
+    8,
+    8,
+    7,
+    4
+   ],
+   [
+    5,
+    12,
+    10,
+    7,
+    8,
+    6,
+    10,
+    4,
+    11,
+    10,
+    11,
+    7
+   ]
+  ],
+  "c": "#d2987a",
+  "k": [
+   0.015,
+   0.0,
+   0.993,
+   0.989
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT._NOmLQZ-i_5Jgbemj8dC1Q&pid=News&w=1080": {
   "w": 525,
@@ -7852,6 +8015,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.outsiders.com.tw/wp-content/uploads/2026/12/hakuba-1-snow-car.webp": {
+  "w": 1536,
+  "h": 1152,
+  "target": 720,
+  "v": 3
+ },
  "https://www.pcguide.com/wp-content/uploads/2026/11/GTA-6-errors-and-crashing-guide.jpg": {
   "w": 1200,
   "h": 675,
@@ -8085,12 +8254,6 @@
    0.667,
    0.57
   ]
- },
- "https://x0.ifengimg.com/res/2026/097164CFC871F07B59819F0E981C05D16F53C669_size75_w720_h380.webp": {
-  "w": 720,
-  "h": 380,
-  "target": 720,
-  "v": 3
  },
  "https://x0.ifengimg.com/res/2026/189EE658893A0698E4F8AD85E3446DC9ADF26ACC_size19_w900_h382.jpg": {
   "w": 900,
