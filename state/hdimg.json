@@ -1131,6 +1131,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T120228.807.png?w=1000": {
+  "w": 1000,
+  "h": 563,
+  "target": 1280,
+  "v": 3
+ },
  "https://decider.com/wp-content/uploads/2026/12/from-season-4.jpg?quality=75&strip=all&w=1200": {
   "w": 1200,
   "h": 800,
@@ -2198,12 +2204,6 @@
  "https://img.biggo.com/S6E51FPGWoIT-QhU2zvL5cEBGtTxjFn7YzUHsqUAcjQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QyZDE4OWE5LTY5NTctNGZkYy1hYTkxLTA1MjNjMmNiZDU2OF8xNzk3OTM3MDk2X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://img.biggo.com/ar-sgskzl7QcwnBowFYfTMHtgyrjWNTrwXDMs8t64is/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QzNWM3NjBhLTY2MjktNDI0MC05YTk1LTcyZmIzMGRiZjQ0Ml8xNzk3Nzg0NTg3X2RlZmF1bHQud2VicA.jpg": {
-  "w": 1200,
-  "h": 583,
   "target": 1280,
   "v": 3
  },
@@ -4630,12 +4630,6 @@
   "target": 720,
   "v": 3
  },
- "https://picture01.52hrttpic.com/image/infoImage/202607/20/da92db114398846c59c1f951a2bb7decc.jpeg": {
-  "w": 1080,
-  "h": 608,
-  "target": 1280,
-  "v": 3
- },
  "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
   "w": 647,
   "h": 809,
@@ -5211,6 +5205,62 @@
   "h": 426,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/3/0/e/3/30e36e1abb14ddc5e79734b0291fa558_1.jpg": {
+  "w": 640,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.436,
+  "local": "pics/396093fde1d82329.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    11,
+    9,
+    10,
+    8,
+    7,
+    6,
+    8,
+    9,
+    8,
+    9,
+    8
+   ],
+   [
+    9,
+    13,
+    9,
+    5,
+    6,
+    7,
+    5,
+    9,
+    7,
+    10,
+    15,
+    6
+   ]
+  ],
+  "c": "#c7b28c",
+  "k": [
+   0.05,
+   0.035,
+   0.879,
+   0.951
+  ],
+  "p": [
+   0.201,
+   0.326,
+   0.618,
+   0.836
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
   "w": 640,
@@ -5872,6 +5922,12 @@
  "https://www.betanews.net/data/beta/image/2026/12/20/beta20261220000043.png": {
   "w": 1672,
   "h": 941,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.bgr.com/img/gallery/can-your-samsung-galaxy-buds-play-lossless-audio/l-intro-1797022125.jpg": {
+  "w": 1600,
+  "h": 899,
   "target": 1280,
   "v": 3
  },

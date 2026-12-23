@@ -324,20 +324,21 @@
   "GTA 6": 56,
   "三星手机": 52,
   "周杰伦": 33,
-  "哈利波特剧集": 12,
+  "哈利波特剧集": 14,
   "MMORPG 新作": 11,
   "滑雪": 10,
   "猫用品": 7,
   "チェーンソーマン": 6,
-  "The Mandalorian": 1,
+  "The Mandalorian": 2,
   "绝区零": 12,
   "dota2": 6,
   "ILLIT": 14,
   "A2O LITE": 3,
-  "gelato pique": 1,
-  "星巴克马克杯": 1,
+  "gelato pique": 2,
+  "星巴克马克杯": 3,
   "Astrae Oratio": 3,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "FROM": 1
  },
  "MMORPG 新作": [
   {
@@ -505,6 +506,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "When does The Mandalorian Season 3 take place? Star Wars timeline explained",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ],
@@ -677,7 +687,8 @@
    "blurb": "",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    2
    ]
   }
  ],
@@ -689,6 +700,24 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "【スタバ リザーブ】御朱印帳に白河だるまも! 干支「未」のマグなど新年を彩る縁起物アイテムが登場",
+   "highlight": "干支「未」のマグ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "スターバックス ニューイヤーコレクション",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
@@ -722,5 +751,16 @@
    ]
   }
  ],
- "Vaundy": []
+ "Vaundy": [],
+ "FROM": [
+  {
+   "headline": "‘The Murder Of JonBenét Ramsey’ Weekly Audience Grows 52% To No. 1 In Netflix TV; ‘From’ Sneaks To Third Place",
+   "highlight": "‘From’ Sneaks To Third Place",
+   "blurb": "Netflix の週間視聴ランキングで「FROM」が3位に入った。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ]
 }
