@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "cff165c4ecbc",
+ "edit_sig": "ddd9717dcc41",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,45 +75,39 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "스마일게이트는 ‘로스트아크’ 겨울 시즌 대규모 업데이트 ‘신들의 전쟁’을 23일부터 순차적으로 선보인다.",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "Massively Overpowered",
-     "title": "MassivelyOP’s 2026 Awards: Best MMO Housing",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0NwUWtoYUZLYkhPaGNwTHM3aFRJRjJDT3FmLXg3ZjI0TF9IYW0yZzQ2OTJ5S1VkblNRSW1kb25ZOW5Wcl95dk5lbWNMaVFTQWhPNFNEZ0c5dTR4RlZ0cS13Z0Mxc1YtS2MxS3ZPSDhoanhYNlFId3JreU1zaV9BSkxjSQ?oc=5"
+     "headline": "‘로스트아크’, 신규 클래스 ‘트레이서’ 출시 및 성장 지원 시스템 개편",
+     "highlight": "신규 클래스 ‘트레이서’",
+     "image": "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600",
+     "image_via": "AI 挑选",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311656",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 2,
-     "source": "조선일보",
-     "title": "예전만 못해진 MMORPG 위상… 리니지로 큰 엔씨마저 총 들었네",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakRsUXQxZUF1QkMzYnNueEF6Y1BiSEI4cmp6LUNFdEJIbzA5X21GSDFkUlJSdlNZWm40WWFxdm5MWnpUTy1pY1E1VHlzUW5YbzNGZkhhSkNwekRBQURSb2plT0ZWdlV2S0JkQnZ6Q3B0OEpWYVJKRnN3X3NOLWpXUWVqNA?oc=5"
+     "headline": "MMORPG 추천작 제우스 오만의 신, 서사시 확장과 신규 클래스 그래플러 공개",
+     "highlight": "신규 클래스 그래플러",
+     "image": "https://cdn.gamemeca.com/gmboard/mobile_free/2026/12/23/20261223194553_163443.png",
+     "image_via": "正文图（3 枚から）",
+     "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786267",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 3,
-     "source": "게임메카",
-     "title": "MMORPG 추천작 제우스 오만의 신, 서사시 확장과 신규 클래스 그래플러 공개",
-     "url": "https://www.gamemeca.com/smart.php?rts=board&gcode=mobile_free&gid=1786267"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 4,
-     "source": "경향게임스",
-     "title": "‘로스트아크’, 신규 클래스 ‘트레이서’ 출시 및 성장 지원 시스템 개편",
-     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311656"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 5,
-     "source": "Massively Overpowered",
-     "title": "End-of-Year Eleven: The 11 best MMO expansions and updates of 2026",
-     "url": "https://massivelyop.com/2026/12/23/end-of-year-eleven-the-11-best-mmo-expansions-and-updates-of-2026/"
+     "headline": "End-of-Year Eleven: The 11 best MMO expansions and updates of 2026",
+     "highlight": "",
+     "image": "https://massivelyop.com/wp-content/uploads/2026/12/swtor.jpg",
+     "image_via": "og:image",
+     "url": "https://massivelyop.com/2026/12/23/end-of-year-eleven-the-11-best-mmo-expansions-and-updates-of-2026/",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

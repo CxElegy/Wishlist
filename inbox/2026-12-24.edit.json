@@ -65,7 +65,8 @@
  "_covered": {
   "漫威电影": 26,
   "GTA 6": 13,
-  "哈利波特剧集": 7
+  "哈利波特剧集": 7,
+  "MMORPG 新作": 5
  },
  "GTA 6": [
   {
@@ -167,6 +168,37 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "‘로스트아크’, 신규 클래스 ‘트레이서’ 출시 및 성장 지원 시스템 개편",
+   "highlight": "신규 클래스 ‘트레이서’",
+   "blurb": "스마일게이트는 ‘로스트아크’ 겨울 시즌 대규모 업데이트 ‘신들의 전쟁’을 23일부터 순차적으로 선보인다.",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600"
+  },
+  {
+   "headline": "MMORPG 추천작 제우스 오만의 신, 서사시 확장과 신규 클래스 그래플러 공개",
+   "highlight": "신규 클래스 그래플러",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "End-of-Year Eleven: The 11 best MMO expansions and updates of 2026",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    1
    ]
   }
  ]
