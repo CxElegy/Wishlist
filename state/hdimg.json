@@ -594,12 +594,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/160038/6b2a75f1e6375.jpg": {
-  "w": 1194,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
   "w": 1200,
   "h": 799,
@@ -1179,6 +1173,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-f8fb3c1ce399a0eadc41e9f465bdd3c4-20261223-e5cb7b.jpg": {
+  "w": 1600,
+  "h": 896,
+  "target": 1280,
+  "v": 3
+ },
  "https://ec-image.kamigame.jp/image/upload/f_auto,w_600/default/47862536c08ec649d6ec1af81710cdfe494995fa": {
   "w": 600,
   "h": 364,
@@ -1423,12 +1423,6 @@
  "https://greatergood.com/cdn/shop/articles/cw-cl-7-quiet-signs-of-pain-in-senior-cats-owners-often-miss-17.jpg?v=1797517831&width=1200": {
   "w": 1200,
   "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://hao.cnyes.com/download_image.ashx?file=%2FUpload%2Fe4936b3887c74c62bd762f8609a07264.jpg": {
-  "w": 1200,
-  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -2186,6 +2180,12 @@
  "https://img.biggo.com/S6E51FPGWoIT-QhU2zvL5cEBGtTxjFn7YzUHsqUAcjQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QyZDE4OWE5LTY5NTctNGZkYy1hYTkxLTA1MjNjMmNiZDU2OF8xNzk3OTM3MDk2X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.biggo.com/ar-sgskzl7QcwnBowFYfTMHtgyrjWNTrwXDMs8t64is/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QzNWM3NjBhLTY2MjktNDI0MC05YTk1LTcyZmIzMGRiZjQ0Ml8xNzk3Nzg0NTg3X2RlZmF1bHQud2VicA.jpg": {
+  "w": 1200,
+  "h": 583,
   "target": 1280,
   "v": 3
  },
@@ -4550,6 +4550,12 @@
   "target": 720,
   "v": 3
  },
+ "https://picture01.52hrttpic.com/image/infoImage/202607/20/da92db114398846c59c1f951a2bb7decc.jpeg": {
+  "w": 1080,
+  "h": 608,
+  "target": 1280,
+  "v": 3
+ },
  "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
   "w": 647,
   "h": 809,
@@ -5113,62 +5119,6 @@
   "h": 426,
   "target": 720,
   "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/3/0/e/3/30e36e1abb14ddc5e79734b0291fa558_1.jpg": {
-  "w": 640,
-  "h": 640,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.436,
-  "local": "pics/396093fde1d82329.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    11,
-    9,
-    10,
-    8,
-    7,
-    6,
-    8,
-    9,
-    8,
-    9,
-    8
-   ],
-   [
-    9,
-    13,
-    9,
-    5,
-    6,
-    7,
-    5,
-    9,
-    7,
-    10,
-    15,
-    6
-   ]
-  ],
-  "c": "#c7b28c",
-  "k": [
-   0.05,
-   0.035,
-   0.879,
-   0.951
-  ],
-  "p": [
-   0.201,
-   0.326,
-   0.618,
-   0.836
-  ]
  },
  "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
   "w": 640,
@@ -5779,6 +5729,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.appbank.net/wp-content/uploads/2026/12/official-site-6aedd74bc0896864.jpg": {
+  "w": 1200,
+  "h": 620,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.asahi.com/and/ogp/ogp_and.png": {
   "w": 1200,
   "h": 630,
@@ -5824,12 +5780,6 @@
  "https://www.betanews.net/data/beta/image/2026/12/20/beta20261220000043.png": {
   "w": 1672,
   "h": 941,
-  "target": 1280,
-  "v": 3
- },
- "https://www.bgr.com/img/gallery/can-your-samsung-galaxy-buds-play-lossless-audio/l-intro-1797022125.jpg": {
-  "w": 1600,
-  "h": 899,
   "target": 1280,
   "v": 3
  },
@@ -5962,6 +5912,12 @@
  "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650": {
   "w": 650,
   "h": 341,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.BsCnmVNRJEYA2y99jd6AWg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6270,12 +6226,6 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.VvHgVwchg--MekiEuEaSBQ&pid=News&w=987": {
-  "w": 700,
-  "h": 444,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6397,6 +6347,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.351
+ },
+ "https://www.bing.com/th?id=ONUT.no66lPszRZnIjVNAIXX1PQ&pid=News&w=1024": {
+  "w": 700,
+  "h": 525,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080": {
   "w": 700,
