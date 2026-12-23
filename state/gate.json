@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-23T22:38:03+00:00",
+ "checked": "2026-12-23T23:32:58+00:00",
  "fired": {
   "at": "2026-12-23T22:38:03+00:00",
   "results": {
@@ -167,75 +167,56 @@
    },
    "items": [
     "A2O LITE",
-    "FROM",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
     "gelato pique",
-    "lib:ブラッククローバー 第2期",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:羽生善治",
-    "lib:薬屋のひとりごと 第3期",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
+    "lib:SPY×FAMILY",
+    "lib:【推しの子】",
+    "lib:ゼルダの伝説",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:葬送のフリーレン",
+    "lib:転生したら剣でした 第2期",
+    "lib:鬼滅の刃",
     "滑雪",
-    "漫威电影",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-23T20:23:41+00:00",
+   "last_batch": "2026-12-23T22:53:39+00:00",
    "last_error": {},
    "need": true,
-   "prog": 128,
+   "prog": 204,
    "prog_day": "2026-12-24",
    "ripe": [
-    "FROM",
-    "GTA 6",
-    "MMORPG 新作",
-    "dota2",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "猫用品"
+    "gelato pique",
+    "绝区零"
    ],
-   "sig": "2a01066d4ae8",
+   "sig": "4adfe519199f",
    "token_cap": 1000000,
-   "tokens_today": 126842,
-   "why": "整理待ちの記事 172 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 185918,
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
     "The Mandalorian",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "10f8c6652c04",
-   "waiting": [
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
     "Vaundy",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -632,12 +613,12 @@
    "runs": 12
   },
   "2026-12-24": {
-   "batches": 17,
-   "cr": 3211618,
-   "cw": 111952,
-   "in": 89,
-   "out": 14801,
-   "runs": 2
+   "batches": 19,
+   "cr": 3997845,
+   "cw": 167450,
+   "in": 113,
+   "out": 18355,
+   "runs": 3
   }
  }
 }
