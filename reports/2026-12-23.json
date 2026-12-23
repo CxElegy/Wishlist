@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "edit_sig": "b0e843f52594",
+ "edit_sig": "723739c22ae6",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -123,36 +123,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 4,
-     "source": "MICE TIMES ONLINE",
-     "title": "長野県小谷村に「Trinity Villa HAKUBA」2026年12月22日開業。栂池ゴンドラリフトから徒歩約7分、半露天風呂とテラスを備えた3つの貸切ヴィラ",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GNVRjUHVLd25BOGU0STdqS2hPT1R1MkhLeXNhUWJXTEdXR3ZlZElLZHlXZkJjc1piTnVNVWU2SHp6M1A1c0VTc3dvUUFKMlpBa3F5dg?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 5,
-     "source": "北國新聞",
-     "title": "スキー場やきもき 暖冬傾向の富山県内 1月以降も少雪見込み",
-     "url": "https://www.hokkoku.co.jp/articles/tym/2329990"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 6,
-     "source": "Dellows News",
-     "title": "富士見高原スキー場に新エリア「COFUJI FAMILY VILLAGE」",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pNGtRVmhKWnR3U29WVlFjT0FTZDgtLU1DV2ZwZlpwRkFsR2N3TmEyVUg3NWhHLXpqdVJPVlBEOEdocWQ3WThF?oc=5"
-    },
-    {
-     "date": "2026-12-18",
-     "n": 7,
-     "source": "マイベスト",
-     "title": "メンズスノーボードウェアのおすすめ人気ランキング【2026年12月】",
-     "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9fZEptQ1QtWFhPZWdXcFBpYzdSZDJrY0RIMGxIb0Y2MzVFTnA4OURmUVZFWlhDMTV3a20wQQ?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -173,6 +143,26 @@
      "image": "https://assets.hldycdn.com/6a87bd32-6578-4755-a05d-8fefd9f9211c.jpeg",
      "image_via": "og:image",
      "url": "https://www.haveagood-holiday.com/zh-TW/articles/hotel-sierra-resort-hakuba-conveyor-belt-sushi-2026-27",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "スキー場やきもき 暖冬傾向の富山県内 1月以降も少雪見込み",
+     "highlight": "1月以降も少雪見込み",
+     "image": "https://hokkoku.ismcdn.jp/mwimgs/1/e/1200wm/img_1e79a77f4423f52061fe89148eec7fa9222830.jpg",
+     "image_via": "og:image",
+     "url": "https://www.hokkoku.co.jp/articles/tym/2329990",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "富士見高原スキー場に新エリア「COFUJI FAMILY VILLAGE」",
+     "highlight": "新エリア",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1755567_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1755567/",
      "weight": "normal"
     }
    ],
