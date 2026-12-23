@@ -747,13 +747,6 @@
   ],
   "p": null
  },
- "https://attach.setn.com/newsimages/2017/11/23/1147958-PH.jpg": {
-  "w": 440,
-  "h": 248,
-  "target": 720,
-  "v": 3,
-  "blur": 0.41
- },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -3283,10 +3276,123 @@
   "v": 3,
   "blur": 0.404
  },
+ "https://news.walkerplus.com/article/1133751/11694997_615.jpg": {
+  "w": 615,
+  "h": 323,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.489,
+  "local": "pics/6d8f572f20bd47d2.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    4,
+    6,
+    4,
+    28,
+    33,
+    3,
+    6,
+    5,
+    5,
+    5,
+    0
+   ],
+   [
+    0,
+    7,
+    4,
+    0,
+    16,
+    33,
+    12,
+    7,
+    7,
+    6,
+    4,
+    2
+   ]
+  ],
+  "c": "#d7cac0",
+  "k": [
+   0.117,
+   0.079,
+   0.886,
+   0.194
+  ],
+  "p": [
+   0.159,
+   0.341,
+   0.902,
+   0.664
+  ]
+ },
+ "https://news.walkerplus.com/article/114103/628731_615.jpg": {
+  "w": 615,
+  "h": 574,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.442,
+  "local": "pics/d5ad1ab86ee4fec7.webp",
+  "out": [
+   1280,
+   1195
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    3,
+    4,
+    21,
+    20,
+    12,
+    10,
+    10,
+    9,
+    5,
+    3,
+    1
+   ],
+   [
+    2,
+    17,
+    30,
+    10,
+    5,
+    4,
+    5,
+    6,
+    8,
+    8,
+    3,
+    2
+   ]
+  ],
+  "c": "#d8c6a5",
+  "k": [
+   0.273,
+   0.101,
+   0.406,
+   0.191
+  ],
+  "p": null
+ },
  "https://news.walkerplus.com/article/1308460/15685674_615.jpg": {
   "w": 615,
   "h": 410,
   "target": 720,
+  "v": 3
+ },
+ "https://news.walkerplus.com/article/1317098/15915699_615.jpg": {
+  "w": 615,
+  "h": 870,
+  "target": 1280,
   "v": 3
  },
  "https://news.walkerplus.com/article/1332026/16357072_615.jpg": {
@@ -3346,6 +3452,57 @@
    0.634,
    0.776
   ]
+ },
+ "https://news.walkerplus.com/article/139337/781089_615.jpg": {
+  "w": 615,
+  "h": 331,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.469,
+  "local": "pics/dfb39ba6f01121b3.webp",
+  "out": [
+   1280,
+   689
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    10,
+    7,
+    11,
+    7,
+    8,
+    8,
+    6,
+    8,
+    12,
+    12,
+    5
+   ],
+   [
+    11,
+    7,
+    4,
+    4,
+    7,
+    8,
+    9,
+    6,
+    9,
+    11,
+    15,
+    7
+   ]
+  ],
+  "c": "#c3b787",
+  "k": [
+   0.015,
+   0.079,
+   0.917,
+   0.941
+  ],
+  "p": null
  },
  "https://news.walkerplus.com/article/1407513/17648997_615.jpg": {
   "w": 615,
@@ -3577,6 +3734,57 @@
    0.206,
    0.926,
    0.812
+  ],
+  "p": null
+ },
+ "https://news.walkerplus.com/article/56657/312478_615.jpg": {
+  "w": 615,
+  "h": 608,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.517,
+  "local": "pics/df13a73ba65aa3b8.webp",
+  "out": [
+   1280,
+   1265
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    4,
+    7,
+    10,
+    15,
+    18,
+    15,
+    13,
+    7,
+    7,
+    3,
+    1
+   ],
+   [
+    0,
+    1,
+    17,
+    13,
+    1,
+    5,
+    9,
+    12,
+    12,
+    14,
+    13,
+    3
+   ]
+  ],
+  "c": "#bdb88d",
+  "k": [
+   0.076,
+   0.103,
+   0.806,
+   0.576
   ],
   "p": null
  },
@@ -4444,6 +4652,12 @@
  "https://p2.bahamut.com.tw/HOME/creationCover/99/0006450899_B.JPG?v=1797559764": {
   "w": 1200,
   "h": 843,
+  "target": 1280,
+  "v": 3
+ },
+ "https://people.com/thmb/bX-aiAptvR9yzyWqJwM1DJSy4k0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Harry-Potter-set-visit-2-112426-e13ab358fb0347f8aa2691d88e7f1b4a.jpg": {
+  "w": 1500,
+  "h": 1000,
   "target": 1280,
   "v": 3
  },
@@ -5547,6 +5761,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://thegww.com/wp-content/uploads/2026/12/7-2.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://thestreamable.com/media/pages/news/from-mgm-plus-netflix-bounce/3c70a80478-1797601188/from-netflix-bump-1536x864-crop.jpg": {
   "w": 1536,
   "h": 864,
@@ -5896,6 +6116,12 @@
  "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650": {
   "w": 650,
   "h": 341,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.DO3Bg569dTlI1r5yX59RPw&pid=News&w=637": {
+  "w": 637,
+  "h": 358,
   "target": 720,
   "v": 3
  },
@@ -6444,12 +6670,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.nw6a7xuvJlO-joggImrpxg&pid=News&w=1024": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080": {
   "w": 700,
   "h": 442,
@@ -6706,57 +6926,6 @@
    0.198,
    0.694,
    1.0
-  ]
- },
- "https://www.bing.com/th?id=ONUT.znGYRxdbCXDM5eyDj2RIGg&pid=News&w=768": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.516,
-  "local": "pics/50dec816a48c4049.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    4,
-    2,
-    2,
-    5,
-    22,
-    41,
-    4,
-    5,
-    5,
-    3,
-    3
-   ],
-   [
-    5,
-    29,
-    28,
-    6,
-    5,
-    5,
-    4,
-    4,
-    4,
-    4,
-    5,
-    3
-   ]
-  ],
-  "c": "#2f2d29",
-  "k": null,
-  "p": [
-   0.0,
-   0.0,
-   0.804,
-   0.454
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
