@@ -302,7 +302,7 @@
   "猫用品": 4,
   "チェーンソーマン": 6,
   "The Mandalorian": 1,
-  "绝区零": 3,
+  "绝区零": 6,
   "dota2": 6,
   "ILLIT": 9,
   "A2O LITE": 3
@@ -459,7 +459,8 @@
    "blurb": "",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    4
    ]
   },
   {
@@ -468,7 +469,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    5
+   ]
+  },
+  {
+   "headline": "ゼンゼロ カフカ最新情報：実装時期・性能リーク・おすすめ編成",
+   "highlight": "実装時期",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "edit_sig": "f6fe56992144",
+ "edit_sig": "c96c50ffeba2",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -683,34 +683,8 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-21",
-     "n": 5,
-     "source": "GamsGo",
-     "title": "【ゼンゼロ】フィオニー最新リーク＆ビルド｜編成・素材",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94REZlYVVta1d2NUJmOFNRdU9ZWHk5bE03eUtfeHZMLWtSSmJLVXNWZWZJYjgxMmZna1NsekM1NXJ6aFFBYll6QnZhRmNDcUtJNkRCM2dTMjM0TklOS1NR?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 6,
-     "source": "GamsGo",
-     "title": "ゼンゼロ カフカ最新情報：実装時期・性能リーク・おすすめ編成",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UMzFHeU0xbjRiQ2NId3pTX1VUSjNVcWxaWEhNcGh0SzJqV2NUbmZzNWRfR1hXYmdobDg3U0ZDdWxaNzVwcGcxODNOMFh2WWxMLUc3enA4ZkZZNXkt?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-21",
-     "headline": "ゼンゼロ スタレコラボ｜ロビンはエーテル・防護最新リーク",
-     "highlight": "",
-     "image": "https://media.gamsgo.com/blog/654276f0-b1a4-4283-925d-d561f8061ea5.webp",
-     "image_via": "og:image",
-     "url": "https://www.gamsgo.com/ja/blog/zzz-3-4-hsr-collab",
-     "weight": "hero"
-    },
     {
      "blurb": "",
      "date": "2026-12-21",
@@ -729,6 +703,16 @@
      "image": "https://media.gamsgo.com/blog/64241367-10a6-46de-9d53-bc1f380a3aae.webp",
      "image_via": "og:image",
      "url": "https://www.gamsgo.com/ja/blog/zzz-remielle-velina-team",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "ゼンゼロ カフカ最新情報：実装時期・性能リーク・おすすめ編成",
+     "highlight": "実装時期",
+     "image": "https://media.gamsgo.com/blog/abafe793-a5f8-40e8-a0c3-60c2c5b37a26.webp",
+     "image_via": "og:image",
+     "url": "https://www.gamsgo.com/ja/blog/zzz-kafka-preview",
      "weight": "normal"
     }
    ],
