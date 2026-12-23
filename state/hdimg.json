@@ -1753,7 +1753,7 @@
  "https://images.complex.com/complex/image/upload/g_face,q_auto,f_avif,c_fill,ar_1.00,w_2048/v1778797432/CS_BrandArtist_Desktop_ILLIT2_21x7_yuecxk": {
   "w": 2048,
   "h": 2048,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://images.jkn.co.kr/data/images/full/116/97/1169786.jpg?v=1797771216&width=1200": {
@@ -2126,6 +2126,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8pjl.img": {
   "w": 1600,
   "h": 898,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kaCyL.img": {
+  "w": 1500,
+  "h": 1125,
   "target": 720,
   "v": 3
  },
@@ -4722,6 +4728,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://prcdn.freetls.fastly.net/release_image/137984/198/137984-198-281391b8c3496b8e81074e8126e86e18-1000x666.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1000,
+  "h": 666,
+  "target": 1280,
+  "v": 3
+ },
  "https://prcdn.freetls.fastly.net/release_image/23729/121/23729-121-8f77b909c573043ec3cf28de1512b81c-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1536,
   "h": 1024,
@@ -5179,6 +5191,12 @@
   "w": 1920,
   "h": 1349,
   "target": 1280,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/0/d/d/e/0ddeb8507dc4512b73f1d74d7b12d868_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
   "v": 3
  },
  "https://static.sanyonews.jp/image/article/size1/1/a/c/2/1ac2ec86f590b58e40d75365fa1af1e0_1.jpg": {

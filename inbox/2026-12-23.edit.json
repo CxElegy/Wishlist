@@ -325,14 +325,14 @@
   "三星手机": 52,
   "周杰伦": 33,
   "哈利波特剧集": 12,
-  "MMORPG 新作": 7,
-  "滑雪": 7,
+  "MMORPG 新作": 11,
+  "滑雪": 10,
   "猫用品": 7,
   "チェーンソーマン": 6,
   "The Mandalorian": 1,
   "绝区零": 12,
   "dota2": 6,
-  "ILLIT": 9,
+  "ILLIT": 14,
   "A2O LITE": 3,
   "gelato pique": 1,
   "星巴克马克杯": 1,
@@ -376,6 +376,16 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "「DROIYAN M」，事前登録の受付を韓国で開始。PC向けに登場したMMORPGがスマートフォンで復活",
+   "highlight": "事前登録",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9
+   ]
   }
  ],
  "滑雪": [
@@ -414,6 +424,19 @@
    "refs": [
     6
    ]
+  },
+  {
+   "headline": "富士山のスキー場「ふじてんスノーリゾート」2026-2027シーズン12月24日（木）営業開始！",
+   "highlight": "12月24日（木）営業開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ],
+   "event": {
+    "date": "2026-12-24",
+    "label": "営業開始"
+   }
   }
  ],
  "猫用品": [
@@ -576,15 +599,18 @@
    ]
   },
   {
-   "headline": "아일릿, 모카 합류한 완전체 리믹스곡 공개… “팝 팝(Pop Pop)” (‘Pop (Holiday Ver.)’)",
+   "headline": "活動再開を予告したモカの姿も！ILLIT、『Pop (Holiday Ver.)』スペシャルフィルム公開",
    "highlight": "모카 합류",
    "blurb": "",
    "weight": "normal",
    "refs": [
+    13,
+    10,
     4,
     7,
     5,
-    6
+    6,
+    12
    ]
   },
   {
@@ -594,6 +620,24 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "【MMA2026】ILLIT、“逮捕しちゃうぞっ！”と狙い撃ち 「NOT CUTE ANYMORE」なレッドカーペット",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "ILLIT opens last-minute ticket sale for four 'Press Start' encore shows in Japan",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],
