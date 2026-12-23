@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "",
+ "edit_sig": "be4ae7e61bba",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -176,192 +176,63 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Avengers: Doomsday continues to break box-office records after release.",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "Entertainment Weekly",
-     "title": "‘Avengers: Doomsday’ ending surprise was partly Robert Downey Jr.’s idea",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1B1WGZIWFpRLUwxeUo3ZWNCSG1FNDUyU2FoSVplWUJGZnU2VEpyS1VKMlFiMURPWkRCSjBOZHBfX3ZjdnpKUGhvUTczdGVyaHhqRTZUdTAyLWc4SjhVTnUyQzlBUEJuSlVLbEx0X0YxLTVRVEVJa3Y4TURwRmxHRWtiRWZ3OFhmMXdlTG9hXzlXY216dXdzTFBxNXU?oc=5"
+     "headline": "Avengers: Doomsday Scores Biggest Tuesday Ever As MCU Movie Continues Breaking Records",
+     "highlight": "Biggest Tuesday Ever",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kdeHR.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.imdb.com/news/ni66165541/?ref_=int_nwr_1",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 2,
-     "source": "www.5news.com.hk",
-     "title": "Russo Brothers 確認《Avengers: Doomsday》冇導演剪接版並透露Tony Stark 變體同Tom Holland 角色線索",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzBLVWhrblY3U3pyNGp0TkdwQW84aUxWS1RxVTBkSGlIdTRROTV4dHFsS0xMUGx6UmxqLUlwaDV6aTB5d3lfMm01WUp2ZXhGOFdSLW1pU3BRY1plY1d3a2NSZlRDWW5qU3h5VWpPdV9WYXcwTExnczBpSlpDZElfY3B4NVN2SHJDUGtMaDVpeV9rSWdPZUY2bHZidw?oc=5"
+     "headline": "‘Avengers: Doomsday’ ending surprise was partly Robert Downey Jr.’s idea",
+     "highlight": "",
+     "image": "https://www.syfy.com/sites/syfy/files/2026/12/article-promotes-1825x1217_20.jpg",
+     "image_via": "og:image（其它来源）",
+     "url": "https://ew.com/avengers-doomsday-tony-stark-variant-reveal-partly-robert-downey-jr-idea-12403101",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 3,
-     "source": "InSession Film",
-     "title": "Op-Ed: Thor is the MVP of ‘Avengers: Doomsday’ and the Marvel Cinematic Universe",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56S3N5dzBQRVdDa0IyRFhEYkhhZTgtcHJEdzFpajliLU9mVUFaeVNTcDNscE5vRS0tbE1YUENiTVp1aEdha1NiLXA4MmloWlVZa1ZjYVY3c1hLUGxtNUE?oc=5"
+     "headline": "Tom Holland’s Avengers: Secret Wars Fate Confirmed After Spider-Man’s Doomsday Absence",
+     "highlight": "Fate Confirmed",
+     "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tom-holland-s-spider-man-taking-his-hands-to-his-head-in-spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://screenrant.com/avengers-secret-wars-tom-holland-spiderman-return-doomsday-absence-confirmed/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 4,
-     "source": "IMDb",
-     "title": "Avengers: Doomsday Scores Biggest Tuesday Ever As MCU Movie Continues Breaking Records",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPN2xGTENjTWhuRHJMNEFTbWRyZF8zOEQ5cjJBaXJxNzJnMW9DeUV4bjZqak1lWGgxUjNWNy1PcWxydkRobEpqS3ZqbmVCSHkwcThfSW5WeW5WOVlnWWVkOWNB?oc=5"
+     "event": {
+      "date": "2027-12-17",
+      "label": "公開日"
+     },
+     "headline": "‘Avengers: Secret Wars’ Directors Tease a 3-Hour Runtime and a “New Beginning” for Marvel",
+     "highlight": "3-Hour Runtime",
+     "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-secret-wars-runtime.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://collider.com/avengers-secret-wars-runtime-russo-brothers/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 5,
-     "source": "Collider",
-     "title": "‘Avengers: Secret Wars’ Directors Tease a 3-Hour Runtime and a “New Beginning” for Marvel",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51WG5DQ2tSaHBPbTctUUdWcElHbUY0UHp3dHlNaUxqV2tVV0JOVHBpcWV4Y0lXdXZFWU5uc0xzRDV4R3dGRXFsZlJVYjdoOWJQWVFidHZYOTlwZ21zY2JqRGVPbl82elJ0UmFtdVNWMTdpZnc?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 6,
-     "source": "SYFY",
-     "title": "Russo Brothers Explain Why They’re Bringing Back [SPOILER] in Avengers: Secret Wars",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWJtalRSdjNIVnpHdl9OUDlyNW1NRU9jSWVSWGptQldhMVMxSDJaNkR4cmU5S3lZeFF4Q1BlemNPbVB0cVNQeXFxdmpWd1RtX21HdjFQd3lRdnZBb1VCc3VEQW9tclRQNlpFSDhtZkdQVFJWRGZpTmRpTXpxTlBFM2FDZVhrMVhWQTlTYTA0OGtuYk5uWGZ0cEpFNy1BbU4zdU0yVklCWTc5TXB5R1hjeQ?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 7,
-     "source": "ScreenRant",
-     "title": "Tom Holland’s Avengers: Secret Wars Fate Confirmed After Spider-Man’s Doomsday Absence",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2RkRm9pbGVwZ2V0eHBrRnJDaEJtSDl2SG5fRGNyX2lqX1BmX0dBQkdRSGZYajhxczZYbHVIRVhJMFpyejc5bFY1aTZkd0hVeC1UYmlYMm1WQWRvUHZrcDY5WjdrT3M3Wkp2N2JSLTdpNFByU05NMmRNb1Fma3dDeWNpNlRtNE5xSmpTMWlVWnVnTmVLb2o4ZktXTlZFYllIZ2c?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 8,
-     "source": "玩具人 TOY PEOPLE",
-     "title": "《復仇者聯盟5》劇情太破碎，粉絲跪求加長版！但羅素兄弟導演堅決表示：現在上映的就是最終版",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HaTdsaVlhWjRvRmt0VDd2dnowN0lzRzh4bEhEVVJLcVJTR3hPUjU5LU1RWWJCSTRGS0dNLXFYb3Rod2RiZnhBSTlVX18?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 9,
-     "source": "Dao Insights",
-     "title": "Did Walmart slip up by collaborating with a flop of an Avengers film?",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02WHBDYUlKSllJRnBabG9RQVY1MWxzdEtTMV9JRXJqYUU2bEUzelpNc3JWT2x5NEs5VTZTQVpQWWZfM3J3TDNoM2VieEcyNV9QclJldlRONWM2dVpXazJ1Uk5hWHdiS3pVbG9sZzJ3?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 10,
-     "source": "The New York Times",
-     "title": "The Russo Brothers Talk ‘Avengers: Doomsday’ and the Return of Robert Downey Jr.",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWx5Y1RJRDh0SWwwbGZTaHBTVU5JcWZJTGl4ZFVGQzFDclZiVTV1c0NrZ1ViRkJ6YWdLek1DNTM5b0hzY3ByRmJGSWZwWlcxckVkN0hkRWdfZ2ROT3g5NC1zb292amZTV21OSkNUUFc0REQ2R2VwOW1TaVBGM1ZSSEZURVh4V3BPNWY2Szk3X2NieVFyVUtnc1VMT0E?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 11,
-     "source": "Gizmodo",
-     "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
-     "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 12,
-     "source": "Comic Book Movie",
-     "title": "Avengers: Doomsday Directors On Stark Solutions And Whether Doctor Doom Is An Iron Man Variant — Spoilers",
-     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-directors-on-stark-solutions-and-whether-doctor-doom-is-an-iron-man-variant-spoilers-a231675"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 13,
-     "source": "Yahoo",
-     "title": "‘Avengers: Doomsday’ Directors Address Extended Cut Rumors After Backlash",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-directors-address-extended-171659179.html"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 14,
-     "source": "Bounding Into Comics on MSN",
-     "title": "Avengers: Doomsday needs about $2.53 billion to break even, Forbes analysis estimates",
-     "url": "https://www.msn.com/en-us/money/other/avengers-doomsday-needs-about-2-53-billion-to-break-even-forbes-analysis-estimates/ar-AA2kdeHV"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 15,
-     "source": "SuperHeroHype",
-     "title": "Avengers: Secret Wars Will Be a Major Turning Point of the MCU, Kevin Feige Explains How",
-     "url": "https://www.superherohype.com/movies/720517-avengers-secret-wars-simpler-marvel-universe"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 16,
-     "source": "Forbes",
-     "title": "It’s Confirmed Whether Tom Holland’s Spider-Man Is In ‘Avengers: Secret Wars’",
-     "url": "https://www.forbes.com/sites/paultassi/2026/12/23/its-confirmed-whether-tom-hollands-spider-man-is-in-avengers-secret-wars/"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 17,
-     "source": "GeekTyrant",
-     "title": "AVENGERS: DOOMSDAY Reveals the Fate of the Beyonders, and It’s a Major Departure From SECRET WARS",
-     "url": "https://geektyrant.com/news/avengers-doomsday-reveals-the-fate-of-the-beyonders-and-its-a-major-departure-from-secret-wars"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 18,
-     "source": "Variety on MSN",
-     "title": "Avengers Doomsday: Tony Stark, Tom Holland explained by Russo Bros.",
-     "url": "https://www.msn.com/en-us/entertainment/movies/avengers-doomsday-tony-stark-tom-holland-explained-by-russo-bros/ar-AA2kdIcG"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 19,
-     "source": "SuperHeroHype",
-     "title": "How MCU Movies Serve a Bigger Purpose Beyond Superhero Entertainment, Kevin Feige Explains",
-     "url": "https://www.superherohype.com/movies/720508-kevin-feige-marvel-movies-bigger-purpose"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 20,
-     "source": "Collider",
-     "title": "‘Avengers: Doomsday’ Directors Push Back on Runtime Rumors: “There’s Never a Mandate About Runtime Ever”",
-     "url": "https://collider.com/avengers-doomsday-extended-cut-runtime-russo-brothers/"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 21,
-     "source": "Collider",
-     "title": "‘Avengers: Doomsday’ Directors Reveal Why Only One Legacy Spider-Man Made the Cut",
-     "url": "https://collider.com/avengers-doomsday-tobey-maguire-spider-man-wolverine-hugh-jackman-fight/"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 22,
-     "source": "Collider",
-     "title": "‘Avengers: Secret Wars’ Filming Schedule Officially Revealed",
-     "url": "https://collider.com/avengers-secret-wars-filming-start-end-date-london-russo-brothers/"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 23,
-     "source": "BGR on MSN",
-     "title": "Avengers: Doomsday's ending may have quietly confirmed a major Secret Wars return",
-     "url": "https://www.msn.com/en-us/news/other/avengers-doomsdays-ending-may-have-quietly-confirmed-a-major-secret-wars-return/ar-AA2kcTUN"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 24,
-     "source": "游民星空 on MSN",
-     "title": "漫威官宣灭霸回归！大战初代复仇者 不是电影",
-     "url": "https://www.msn.com/zh-cn/entertainment/%E6%BC%AB%E7%94%BB/%E6%BC%AB%E5%A8%81%E5%AE%98%E5%AE%A3%E7%81%AD%E9%9C%B8%E5%9B%9E%E5%BD%92-%E5%A4%A7%E6%88%98%E5%88%9D%E4%BB%A3%E5%A4%8D%E4%BB%87%E8%80%85-%E4%B8%8D%E6%98%AF%E7%94%B5%E5%BD%B1/ar-AA2kcOj9"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 25,
-     "source": "CINEMABLEND on MSN",
-     "title": "All the Marvel movies ranked, so far",
-     "url": "https://www.msn.com/en-us/entertainment/movies/all-the-marvel-movies-ranked-so-far/ar-AA1JBYSH"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 26,
-     "source": "FandomWire",
-     "title": "Secret Wars Officially Confirms Tobey Maguire’s Spider-Man Successor",
-     "url": "https://fandomwire.com/tom-holland-spider-man-avengers-secret-wars-return/"
+     "headline": "‘Avengers: Doomsday’ Directors Address Extended Cut Rumors After Backlash",
+     "highlight": "Extended Cut",
+     "image": "https://s.yimg.com/lo/mysterio/api/6aa6c25e40d1d42b5a9ff594c67dfb484b1f93e50597b9433598897b90576810/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F6d4ca589c4c53c1c685520d4f0d9abaf.png",
+     "image_via": "og:image",
+     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-directors-address-extended-171659179.html",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "Marvel Studios · MCU",
    "theme": {
     "accent": "#EC1D24",
