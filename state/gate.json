@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-23T18:29:18+00:00",
+ "checked": "2026-12-23T19:34:31+00:00",
  "fired": {
   "at": "2026-12-23T18:29:18+00:00",
   "results": {
@@ -172,65 +172,69 @@
     "ILLIT",
     "MMORPG 新作",
     "dota2",
-    "lib:YOASOBI",
-    "lib:ポケットモンスター",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:筋トレ",
-    "lib:観葉植物",
+    "gelato pique",
+    "lib:台風・天気",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:温泉",
+    "lib:生成AI",
+    "lib:藤井風",
+    "ぐでたま",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
     "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-23T15:59:13+00:00",
+   "last_batch": "2026-12-23T19:02:53+00:00",
    "last_error": {},
    "need": true,
-   "prog": 8,
+   "prog": 78,
    "prog_day": "2026-12-24",
    "ripe": [
+    "Astrae Oratio",
+    "FROM",
     "GTA 6",
-    "MMORPG 新作",
-    "三星手机",
+    "ILLIT",
+    "ぐでたま",
+    "チェーンソーマン",
     "周杰伦",
+    "星巴克马克杯",
+    "滑雪",
+    "漫威电影"
+   ],
+   "sig": "e246e956e11c",
+   "token_cap": 1000000,
+   "tokens_today": 67313,
+   "why": "整理待ちの記事 145 件（24 版面・AI 編集まで版面に載らない）"
+  },
+  "emblem": {
+   "claude": false,
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
     "哈利波特剧集",
     "漫威电影",
     "绝区零"
    ],
-   "sig": "9df4dd1506bf",
-   "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 168 件（22 版面・AI 編集まで版面に載らない）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [
-    "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "あつ森",
-    "The Mandalorian",
-    "Astrae Oratio",
-    "绝区零",
-    "ぐでたま",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "486492a1aeb0",
-   "waiting": [
-    "Vaundy"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -625,6 +629,14 @@
    "in": 312,
    "out": 52796,
    "runs": 12
+  },
+  "2026-12-24": {
+   "batches": 7,
+   "cr": 1965626,
+   "cw": 59120,
+   "in": 53,
+   "out": 8140,
+   "runs": 1
   }
  }
 }
