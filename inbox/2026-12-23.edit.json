@@ -92,7 +92,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    48
    ]
   },
   {
@@ -102,7 +103,8 @@
    "weight": "normal",
    "refs": [
     9,
-    28
+    28,
+    49
    ]
   },
   {
@@ -129,7 +131,8 @@
     12,
     13,
     16,
-    22
+    22,
+    42
    ],
    "image": "https://mobidevices.com/images/2026/12/samsung-exynos-2700.jpg"
   },
@@ -150,7 +153,8 @@
    "refs": [
     15,
     25,
-    28
+    28,
+    39
    ]
   },
   {
@@ -183,7 +187,9 @@
     21,
     14,
     32,
-    35
+    35,
+    38,
+    40
    ]
   }
  ],
@@ -209,7 +215,8 @@
     10,
     11,
     13,
-    14
+    14,
+    21
    ]
   },
   {
@@ -218,7 +225,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    17
    ]
   },
   {
@@ -295,11 +303,11 @@
  ],
  "_covered": {
   "漫威电影": 85,
-  "GTA 6": 40,
-  "三星手机": 36,
-  "周杰伦": 15,
+  "GTA 6": 49,
+  "三星手机": 43,
+  "周杰伦": 24,
   "哈利波特剧集": 12,
-  "MMORPG 新作": 4,
+  "MMORPG 新作": 7,
   "滑雪": 7,
   "猫用品": 4,
   "チェーンソーマン": 6,
@@ -309,15 +317,17 @@
   "ILLIT": 9,
   "A2O LITE": 3,
   "gelato pique": 1,
-  "星巴克马克杯": 1
+  "星巴克马克杯": 1,
+  "Astrae Oratio": 3
  },
  "MMORPG 新作": [
   {
-   "headline": "Long-running MMORPG Aion is shutting down in North America next year",
-   "highlight": "shutting down",
-   "blurb": "長寿 MMORPG『Aion』が来年北米でサービス終了する。",
+   "headline": "NCソフト、「AION」北米サービス終了へ 開始から17年",
+   "highlight": "北米サービス終了",
+   "blurb": "エヌ・シー・ソフトは「AION」の北米サービスを終了する。北米で正式サービスを開始してから約17年。",
    "weight": "lead",
    "refs": [
+    7,
     1
    ]
   },
@@ -596,6 +606,35 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "\"내년 1분기 서브컬처 판도 흔든다\"…엔씨 '아스오라', 글로벌 팬덤 형성 속 출시 기대감 고조",
+   "highlight": "내년 1분기",
+   "blurb": "엔씨 '아스트라 오라티오'가 글로벌 팬덤을 형성하며 내년 1분기 출시 기대감이 높아지고 있다.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "출시 전에도 꾸준한 담금질! 엔씨 '아스오라' 비주얼 개선 미리보기",
+   "highlight": "비주얼 개선",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "마도서에 지갑을 털어 넣는 낙천적인 유학생, 엔씨 '아스오라' 루치아 아르키벨로 공개",
+   "highlight": "루치아 아르키벨로 공개",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

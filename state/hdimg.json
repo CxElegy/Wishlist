@@ -663,6 +663,12 @@
   "target": 720,
   "v": 3
  },
+ "https://biz.chosun.com/resizer/v2/HA4WIMLGMM4TKZLFGI2DMNJSMQ.jpg?auth=44e4fd6a0d8bf0208a648d57690ba472f60182e75f6364b4db48713004c50099&width=1200&height=630&smart=true": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://bleachmh.com/embed.php?news=154&v=8c48c75c9a": {
   "w": 1200,
   "h": 630,
@@ -818,6 +824,20 @@
    0.89
   ],
   "p": null
+ },
+ "https://cdn.duckhub.co.kr/news/photo/202612/3147_14399_2910.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.371
+ },
+ "https://cdn.duckhub.co.kr/news/photo/202612/3150_14412_550.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.385
  },
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/ADATA-x-Chainsaw-Man-Collab-1.webp": {
   "w": 1920,
@@ -2101,12 +2121,6 @@
   "w": 1600,
   "h": 898,
   "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k9TO3.img": {
-  "w": 1600,
-  "h": 1200,
-  "target": 1280,
   "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
@@ -4530,6 +4544,12 @@
   "v": 3,
   "blur": 0.403
  },
+ "https://pic.bkcimg.com/uploads/image/202612/23/1797959511540969.webp": {
+  "w": 554,
+  "h": 834,
+  "target": 720,
+  "v": 3
+ },
  "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
   "w": 647,
   "h": 809,
@@ -5678,6 +5698,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.66wz.com/wendu/images/download_code.png": {
+  "w": 400,
+  "h": 400,
+  "target": 720,
+  "v": 3,
+  "blur": 0.61,
+  "local": "pics/112f20566cfad287.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    10,
+    9,
+    9,
+    10,
+    9,
+    9,
+    9,
+    8,
+    8,
+    8,
+    5
+   ],
+   [
+    6,
+    9,
+    10,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    8,
+    4
+   ]
+  ],
+  "c": "#a39d9c",
+  "k": [
+   0.012,
+   0.021,
+   0.973,
+   0.973
+  ],
+  "p": null
+ },
  "https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg": {
   "w": 1920,
   "h": 1161,
@@ -6134,57 +6205,6 @@
    0.769
   ]
  },
- "https://www.bing.com/th?id=ONUT.PcjgovCt7R61TDMJGKwtHg&pid=News&w=661": {
-  "w": 661,
-  "h": 654,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.446,
-  "local": "pics/526a284f206ea052.webp",
-  "out": [
-   1280,
-   1266
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    2,
-    4,
-    6,
-    14,
-    28,
-    24,
-    8,
-    5,
-    3,
-    2,
-    2
-   ],
-   [
-    5,
-    19,
-    26,
-    22,
-    5,
-    6,
-    6,
-    4,
-    2,
-    2,
-    2,
-    1
-   ]
-  ],
-  "c": "#4e534b",
-  "k": null,
-  "p": [
-   0.329,
-   0.089,
-   0.647,
-   0.491
-  ]
- },
  "https://www.bing.com/th?id=ONUT.R6ivP3p0nutwu-BR5g6YZw&pid=News&w=768": {
   "w": 700,
   "h": 700,
@@ -6362,6 +6382,12 @@
  "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
   "w": 700,
   "h": 394,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.fDIJI0gKB4jxH0Zz6u7-4g&pid=News&w=768": {
+  "w": 700,
+  "h": 504,
   "target": 720,
   "v": 3
  },
@@ -7090,6 +7116,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/16.jpg?resize=1200,630": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://www.raonnews.com/data/photos/20261252/art_17978323302519_56c604.jpg": {
   "w": 790,
   "h": 503,
@@ -7268,6 +7300,13 @@
   "target": 720,
   "v": 3
  },
+ "https://www.youthdaily.co.kr/data/photos/20261252/art_1797929557775_89b1e1.jpg": {
+  "w": 750,
+  "h": 527,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.324
+ },
  "https://wx4.sinaimg.cn/orj480/006LwERtgy1ik59usrwrvj30zk0k0q4b.jpg": {
   "w": 1280,
   "h": 720,
@@ -7333,12 +7372,6 @@
  "https://x0.ifengimg.com/res/2026/2333E1038C4A44DF884723D580E0D05B3C135F6A_size302_w1020_h1360.jpg": {
   "w": 1020,
   "h": 1360,
-  "target": 1280,
-  "v": 3
- },
- "https://x0.ifengimg.com/res/2026/2C055E4675DBD965306304D348DDA1CAD9B882EE_size126_w1080_h797.jpg": {
-  "w": 1080,
-  "h": 797,
   "target": 1280,
   "v": 3
  },
