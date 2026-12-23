@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-23T06:18:15+00:00",
+ "checked": "2026-12-23T07:18:09+00:00",
  "fired": {
   "at": "2026-12-23T05:32:01+00:00",
   "results": {
@@ -184,11 +184,17 @@
    "need": true,
    "prog": 371,
    "prog_day": "2026-12-23",
-   "ripe": [],
-   "sig": "6fd88fa606ba",
+   "ripe": [
+    "FROM",
+    "The Mandalorian",
+    "gelato pique",
+    "哈利波特剧集",
+    "星巴克马克杯"
+   ],
+   "sig": "b14d1f8adc72",
    "token_cap": 1000000,
    "tokens_today": 351465,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
