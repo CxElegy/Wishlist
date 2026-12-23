@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-23T00:35:10+00:00",
+ "checked": "2026-12-23T01:30:48+00:00",
  "fired": {
   "at": "2026-12-23T00:35:10+00:00",
   "results": {
@@ -164,12 +164,8 @@
    },
    "items": [
     "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "Vaundy",
-    "dota2",
-    "gelato pique",
     "lib:Ado",
     "lib:Nintendo Switch 2",
     "lib:iPhone",
@@ -178,62 +174,45 @@
     "lib:コーヒー",
     "lib:ユニクロ",
     "lib:無印良品",
-    "チェーンソーマン",
-    "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-22T21:53:55+00:00",
+   "last_batch": "2026-12-23T01:14:00+00:00",
    "last_error": {},
    "need": true,
-   "prog": 182,
+   "prog": 243,
    "prog_day": "2026-12-23",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "dota2",
-    "gelato pique",
-    "チェーンソーマン",
-    "三星手机",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "星巴克马克杯"
    ],
-   "sig": "772c98664a33",
+   "sig": "c00321de82c5",
    "token_cap": 1000000,
-   "tokens_today": 119754,
-   "why": "整理待ちの記事 165 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 184460,
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "绝区零",
-    "Vaundy"
-   ],
-   "need": true,
-   "sig": "f43a871ccf9a",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -622,12 +601,12 @@
    "runs": 11
   },
   "2026-12-23": {
-   "batches": 3,
-   "cr": 1953788,
-   "cw": 108967,
-   "in": 54,
-   "out": 10733,
-   "runs": 2
+   "batches": 13,
+   "cr": 3693609,
+   "cw": 166428,
+   "in": 103,
+   "out": 17929,
+   "runs": 3
   }
  }
 }
