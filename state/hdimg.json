@@ -983,6 +983,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.thetab.com/uploads/2026/12/claudias-canva-chaos-viii-2026-12-23T165606.036.png": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.topstarnews.net/news/photo/202612/16306703_2124215_3337_crop.jpg": {
   "w": 1200,
   "h": 675,
@@ -1065,6 +1071,12 @@
   "w": 3840,
   "h": 2160,
   "target": 720,
+  "v": 3
+ },
+ "https://d.techtimes.com/en/full/480245/harry-potter-hbo-series.png": {
+  "w": 1681,
+  "h": 945,
+  "target": 1280,
   "v": 3
  },
  "https://d1rldr9jdodfaa.cloudfront.net/images/01MA71B420XP6AAWTVZ1K9VZJ5/20261219_113507_2163996764.webp": {
@@ -6257,12 +6269,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.a5d-p93ocslBF9C5-4jwUw&pid=News&w=940": {
-  "w": 700,
-  "h": 357,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.dCwxrW7AcUXqNQhlXjtKZg&pid=News&w=1200": {
   "w": 700,
   "h": 394,
@@ -6556,6 +6562,57 @@
    0.198,
    0.694,
    1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.znGYRxdbCXDM5eyDj2RIGg&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.516,
+  "local": "pics/50dec816a48c4049.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    2,
+    2,
+    5,
+    22,
+    41,
+    4,
+    5,
+    5,
+    3,
+    3
+   ],
+   [
+    5,
+    29,
+    28,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+   ]
+  ],
+  "c": "#2f2d29",
+  "k": null,
+  "p": [
+   0.0,
+   0.0,
+   0.804,
+   0.454
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
@@ -6854,6 +6911,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-16T102721.203.jpg?w=1440&h=810&crop=1": {
+  "w": 1440,
+  "h": 810,
+  "target": 720,
+  "v": 3
+ },
  "https://www.hotspawn.com/wp-content/uploads/2026/12/indonesia-iesf-wec-2026.jpg": {
   "w": 1199,
   "h": 675,
@@ -6997,6 +7060,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.syfy.com/sites/syfy/files/2026/12/article-promjotes-1825x1217.jpg": {
+  "w": 1825,
+  "h": 1217,
+  "target": 720,
   "v": 3
  },
  "https://www.syfy.com/sites/syfy/files/2026/12/article-promotes-1825x1217_20.jpg": {

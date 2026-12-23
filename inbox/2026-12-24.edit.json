@@ -64,7 +64,8 @@
  ],
  "_covered": {
   "漫威电影": 26,
-  "GTA 6": 13
+  "GTA 6": 13,
+  "哈利波特剧集": 7
  },
  "GTA 6": [
   {
@@ -112,6 +113,60 @@
    "refs": [
     4,
     10
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "Harry Potter TV Series Season 1: When will new season air in US? Here's episode schedule and cast",
+   "highlight": "episode schedule",
+   "blurb": "Episode schedule and cast for HBO's Harry Potter series season 1.",
+   "weight": "lead",
+   "refs": [
+    2,
+    4,
+    7
+   ],
+   "event": {
+    "date": "2026-12-25",
+    "label": "放送開始"
+   },
+   "image": "https://d.techtimes.com/en/full/480245/harry-potter-hbo-series.png"
+  },
+  {
+   "headline": "Step Inside the Enchanting Harry Potter Series Set",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "How HBO's Dominic McLaughlin's Harry Potter Differs from Daniel Radcliffe's",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Paapa Essiedu and Janet McTeer Aren’t Emulating ‘Harry Potter’ Icons Alan Rickman, Maggie Smith — But They Are Paying Poignant Tributes",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "The Harry Potter TV show’s colour scheme is meant to be more ‘realistic’ than the films",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ]
