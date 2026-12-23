@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "f3b06f2eda07",
+ "edit_sig": "169a4aa8b018",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -485,53 +485,57 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "＜画像11 / 12＞ぐでたまふぇすてぃばる！ゆる～い“卵キャラ”がピューロランドをジャック",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pbF9NcEdETVhIeF9LeWlwQzhlNXg3WUFaT3IwZ19nUFoyQUFLNWxCWUJ1M0hIbzlzbE1JS1AwNGJfMHhKYnFFUWJ6R05YLWQwNnFnVWt0RlM0eXhfazR1b0VrdEVINlVn?oc=5"
-    },
-    {
-     "date": "2026-12-20",
-     "n": 5,
-     "source": "ウォーカープラス",
-     "title": "＜画像2 / 5＞ぐでたまのアニメがYouTubeで復活！“売れた理由”や“出禁騒動”を本人が語りまくる",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yNUZseE54d05ocFNuOFFGNjhXYldYYXJ0TGk2TmY4b044VlJiSkhoQ1c4a2IyXzFwQmh1UVpRXzFpV3lyVlhCUDZoaE1ZYWNXU0p3Z0lCVngwVDctLVA0alJxZWl2LVFXZzYteWRn?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "なんばパークスで、トロピカルリゾートをテーマにした「ぐでたま」コラボカフェが登場。",
      "date": "2026-12-22",
-     "headline": "＜画像4 / 4＞テーマはトロピカルリゾート！なんばパークス「ぐでたま」コラボカフェ",
+     "headline": "テーマはトロピカルリゾート！なんばパークス「ぐでたま」コラボカフェ",
      "highlight": "",
      "image": "https://news.walkerplus.com/article/114103/628731_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/114103/image628734.html",
-     "weight": "hero"
+     "weight": "lead"
     },
     {
      "blurb": "",
      "date": "2026-12-22",
-     "headline": "＜画像2 / 6＞パッケージにも注目！ブルボンから「ぐでたま」をデザインした「ぐでたまのおもち」新発売",
+     "headline": "ぐでたまふぇすてぃばる！ゆる～い“卵キャラ”がピューロランドをジャック",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/75130/431003_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/75130/image431011.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "ブルボンから「ぐでたま」をデザインした「ぐでたまのおもち」新発売",
      "highlight": "",
      "image": "https://news.walkerplus.com/article/139337/781089_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/139337/image781091.html",
-     "weight": "hero"
+     "weight": "normal"
     },
     {
      "blurb": "",
      "date": "2026-12-21",
-     "headline": "＜画像1 / 2＞ぐでたまがすすめるクラシック音楽とは？コンピCD発売",
+     "headline": "ぐでたまがすすめるクラシック音楽とは？コンピCD発売",
      "highlight": "",
      "image": "https://news.walkerplus.com/article/56657/312478_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/56657/image312478.html",
-     "weight": "hero"
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-20",
+     "headline": "ぐでたまのアニメがYouTubeで復活！“売れた理由”や“出禁騒動”を本人が語りまくる",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/1018080/10157455_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1018080/image10157456.html",
+     "weight": "normal"
     }
    ],
    "subtitle": "Gudetama",
