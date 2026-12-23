@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "893620f83ad0",
+ "edit_sig": "02ce179d1a0b",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -424,33 +424,27 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-23",
-     "n": 1,
-     "source": "36氪",
-     "title": "“周杰伦下架事件”复盘：网易云音乐做错了什么？",
-     "url": "https://www.36kr.com/p/1722410008577"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 2,
-     "source": "三立新聞",
-     "title": "周杰倫搶男主角！喊話韓版《不能說的秘密》 還揪昆凌演…",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iQUlGbVVRc19TRjVHSEdheWduRDdjdm5BMmluWlk3NXV1b0t6SktKV3RpM1YzSUFNamlpeXM1TkpXYXVtZWFF0gFLQVVfeXFMTnk5QWR3Z1M3M1FrYmJLeEF3OHFVVW9fTmJzTF82SGpEejN2dU1EZjZ1em5qakg2TmV4a1V2ZGZxQlBpY3ZjRGlNVDgw?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "周杰伦嘉年华演唱会 2026 年最后一站在三亚落幕。",
      "date": "2026-12-20",
-     "headline": "2026 最后一站三亚，在晚风里唱完黑色毛衣|周杰伦|演唱会|嘉年华|三亚_新浪新闻",
-     "highlight": "",
+     "headline": "2026 最后一站三亚，在晚风里唱完黑色毛衣",
+     "highlight": "2026 最后一站三亚",
      "image": "http://wx1.sinaimg.cn/middle/6215e14cgy1ik7nolm865j21xg33te1g.jpg",
      "image_via": "正文图（本站保存）",
      "url": "https://www.sina.cn/news/detail/5378312021215214.html",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "周杰倫搶男主角！喊話韓版《不能說的秘密》 還揪昆凌演…",
+     "highlight": "",
+     "image": "https://attach.setn.com/newsimages/2017/11/23/1147958-PH.jpg",
+     "image_via": "og:image",
+     "url": "https://www.setn.com/news/318222",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
