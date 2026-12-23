@@ -607,6 +607,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/053/2026-1219-122952.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://animehunch.com/wp-content/uploads/2022/10/Denji-Chainsawman.jpg": {
   "w": 980,
   "h": 550,
@@ -930,6 +936,12 @@
   "v": 3,
   "blur": 0.385
  },
+ "https://cdn.essential-japan.com/wp-content/uploads/2026/12/ADATA-x-Chainsaw-Man-Collab-1.webp": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.gamemeca.com/gmboard/mobile_free/2026/06/11/20260611121448_238682.png": {
   "w": 700,
   "h": 393,
@@ -1152,6 +1164,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://daebak.tokyo/wp-content/uploads/2026/12/thumb_2_thumb_2__20261223_222934.153_20261223_20261223.webp": {
+  "w": 355,
+  "h": 200,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.668,
+  "local": "pics/30de0f66466c71b8.webp",
+  "out": [
+   1065,
+   600
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    2,
+    5,
+    5,
+    9,
+    32,
+    28,
+    5,
+    5,
+    5,
+    1,
+    0
+   ],
+   [
+    5,
+    5,
+    5,
+    10,
+    18,
+    17,
+    11,
+    10,
+    3,
+    4,
+    5,
+    6
+   ]
+  ],
+  "c": "#41445b",
+  "k": null,
+  "p": [
+   0.345,
+   0.191,
+   0.662,
+   1.0
+  ]
+ },
  "https://damonge.com/cld/t_ogp/MediaImage/zenless-zone-zero-steam-main-capsule": {
   "w": 1200,
   "h": 630,
@@ -1209,12 +1272,6 @@
    0.879
   ],
   "p": null
- },
- "https://dcusoqhsuupgy.cloudfront.net/cover/O2oqe000_cover_with_play_icon.jpg": {
-  "w": 1080,
-  "h": 1080,
-  "target": 1280,
-  "v": 3
  },
  "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD042_f31521.jpg": {
   "w": 3000,
@@ -2310,12 +2367,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k8pjl.img": {
   "w": 1600,
   "h": 898,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kaCyL.img": {
-  "w": 1500,
-  "h": 1125,
   "target": 720,
   "v": 3
  },
@@ -6236,57 +6287,6 @@
   "h": 640,
   "target": 1280,
   "v": 3
- },
- "https://www.appbank.net/wp-content/uploads/2026/12/official-site-6aedd74bc0896864-640x331.jpg": {
-  "w": 640,
-  "h": 331,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.423,
-  "local": "pics/d7e4dee441eef4d6.webp",
-  "out": [
-   1280,
-   662
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    6,
-    10,
-    14,
-    10,
-    9,
-    7,
-    12,
-    7,
-    7,
-    7,
-    9
-   ],
-   [
-    22,
-    7,
-    7,
-    6,
-    5,
-    5,
-    5,
-    6,
-    7,
-    13,
-    12,
-    5
-   ]
-  ],
-  "c": "#4b524c",
-  "k": [
-   0.094,
-   0.016,
-   0.61,
-   0.904
-  ],
-  "p": null
  },
  "https://www.appbank.net/wp-content/uploads/2026/12/official-site-6aedd74bc0896864.jpg": {
   "w": 1200,
