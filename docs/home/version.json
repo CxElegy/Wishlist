@@ -1,32 +1,32 @@
 {
- "admin": "7d662a8aae9b",
- "admin-ai": "ee9e0218b3ab",
+ "admin": "4a18b22988ea",
+ "admin-ai": "51672434010a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "68deea03"
+   "55972032"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "c71e840d"
+   "36bffba2"
   ]
  },
- "admin-boards": "c42bd79c4227",
+ "admin-boards": "b93cc231490d",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "365a78da"
+   "83bdfb96"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "69d0b249b697",
+ "admin-emblem": "aa3a16c9525a",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "7ed99963"
+   "2f87de6a"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "fdbebdf0a895",
+ "admin-now": "d515f8213e73",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "4eedbd27"
+   "dabdcae0"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "56655546"
+   "380e4577"
   ],
   "term-panel": [
    "ライブログ",
-   "f02ab4db"
+   "b418908e"
   ]
  },
- "admin-system": "8ee6f381192f",
+ "admin-system": "3eceae699ac0",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "7d94b8d8"
+   "cb21a867"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "ed8f1504"
+   "0164d5cd"
   ]
  },
  "admin_marks": {},
- "heat": "896cace9743b",
+ "heat": "5541652ff614",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "e151b550"
+   "ab0f5456"
   ],
   "ranking": [
    "ランキング",
-   "5e7413b7"
+   "f59e19fa"
   ]
  },
- "index": "74998b3b888b",
+ "index": "9e5d6c79db02",
  "index_marks": {
   "front": [
    "トップ",
-   "d01cb6fb"
+   "cb772d51"
   ],
   "picks": [
    "気になるかも？",
@@ -133,7 +133,7 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "b3c4da0a"
+   "5ee7eb9a"
   ],
   "w-6676e624": [
    "三星手机",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "e0c488b5"
+   "804a8852"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -196,6 +196,6 @@
    "835bca22"
   ]
  },
- "updated": "12.23 16:29",
+ "updated": "12.23 17:30",
  "wishlist": "ede241b0da32"
 }

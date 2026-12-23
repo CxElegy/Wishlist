@@ -594,12 +594,6 @@
   "target": 1280,
   "v": 3
  },
- "https://assets.juksy.com/files/articles/160038/6b2a75f1e6375.jpg": {
-  "w": 1194,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
   "w": 1200,
   "h": 799,
@@ -2141,6 +2135,18 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kbrHC.img": {
+  "w": 1280,
+  "h": 821,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kbuln.img": {
+  "w": 1080,
+  "h": 1920,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2jDxu7.img": {
   "w": 690,
   "h": 1227,
@@ -2204,6 +2210,12 @@
  "https://img.biggo.com/S6E51FPGWoIT-QhU2zvL5cEBGtTxjFn7YzUHsqUAcjQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QyZDE4OWE5LTY5NTctNGZkYy1hYTkxLTA1MjNjMmNiZDU2OF8xNzk3OTM3MDk2X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img.biggo.com/ar-sgskzl7QcwnBowFYfTMHtgyrjWNTrwXDMs8t64is/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QzNWM3NjBhLTY2MjktNDI0MC05YTk1LTcyZmIzMGRiZjQ0Ml8xNzk3Nzg0NTg3X2RlZmF1bHQud2VicA.jpg": {
+  "w": 1200,
+  "h": 583,
   "target": 1280,
   "v": 3
  },
@@ -2466,6 +2478,12 @@
    0.987
   ],
   "p": null
+ },
+ "https://img.kai-you.net/storage/2026/12/14f040f4-8636-41d5-99e3-72d4edc74e06/main/6b.webp": {
+  "w": 1920,
+  "h": 1008,
+  "target": 720,
+  "v": 3
  },
  "https://img.mydaily.co.kr/photos/2026/12/15/2026121513073473544_x.jpg": {
   "w": 1280,
@@ -4630,6 +4648,12 @@
   "target": 720,
   "v": 3
  },
+ "https://picture01.52hrttpic.com/image/infoImage/202607/20/da92db114398846c59c1f951a2bb7decc.jpeg": {
+  "w": 1080,
+  "h": 608,
+  "target": 1280,
+  "v": 3
+ },
  "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
   "w": 647,
   "h": 809,
@@ -4795,6 +4819,12 @@
   "w": 1260,
   "h": 1260,
   "target": 1280,
+  "v": 3
+ },
+ "https://prcdn.freetls.fastly.net/release_image/55787/1105/55787-1105-32183154ee67c7e59f434ffe8e28485b-2198x1602.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
+  "w": 1729,
+  "h": 1260,
+  "target": 720,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/7736/2677/7736-2677-691046247a366a9268a3b74505313cb1-1920x1080.jpg": {
@@ -5109,12 +5139,6 @@
   "target": 720,
   "v": 3
  },
- "https://sgbonline.com/wp-content/uploads/2026/12/ARCTERYX-SNOW-HUB-NISEKO-.png": {
-  "w": 900,
-  "h": 501,
-  "target": 720,
-  "v": 3
- },
  "https://shattered.io/wp-content/uploads/2026/12/gta-vi-3-79-billion-biggest-entertainment-launch-what-record-counts-dec-19-img13.webp": {
   "w": 1880,
   "h": 1058,
@@ -5205,62 +5229,6 @@
   "h": 426,
   "target": 720,
   "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/3/0/e/3/30e36e1abb14ddc5e79734b0291fa558_1.jpg": {
-  "w": 640,
-  "h": 640,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.436,
-  "local": "pics/396093fde1d82329.webp",
-  "out": [
-   1280,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    11,
-    9,
-    10,
-    8,
-    7,
-    6,
-    8,
-    9,
-    8,
-    9,
-    8
-   ],
-   [
-    9,
-    13,
-    9,
-    5,
-    6,
-    7,
-    5,
-    9,
-    7,
-    10,
-    15,
-    6
-   ]
-  ],
-  "c": "#c7b28c",
-  "k": [
-   0.05,
-   0.035,
-   0.879,
-   0.951
-  ],
-  "p": [
-   0.201,
-   0.326,
-   0.618,
-   0.836
-  ]
  },
  "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
   "w": 640,
@@ -5925,12 +5893,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.bgr.com/img/gallery/can-your-samsung-galaxy-buds-play-lossless-audio/l-intro-1797022125.jpg": {
-  "w": 1600,
-  "h": 899,
-  "target": 1280,
-  "v": 3
- },
  "https://www.billboard-japan.com/common/sys/img/news/00000168/168582/image.jpg": {
   "w": 800,
   "h": 534,
@@ -6063,15 +6025,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.BsCnmVNRJEYA2y99jd6AWg&pid=News&w=768": {
+ "https://www.bing.com/th?id=ONUT.D3aC_CxjmbsTZ2S-WJRFeA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.D3aC_CxjmbsTZ2S-WJRFeA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.D7G3BkPtari81uQSsZyXsw&pid=News&w=600": {
+  "w": 600,
+  "h": 315,
   "target": 720,
   "v": 3
  },
@@ -6125,12 +6087,6 @@
    1.0,
    0.619
   ]
- },
- "https://www.bing.com/th?id=ONUT.GdmR-31qsVBlo-CSwIVbnA&pid=News&w=1024": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200": {
   "w": 700,
@@ -6496,6 +6452,12 @@
   "v": 3,
   "blur": 0.351
  },
+ "https://www.bing.com/th?id=ONUT.idrZZVixCOGH89Dlg4qIEg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.no66lPszRZnIjVNAIXX1PQ&pid=News&w=1024": {
   "w": 700,
   "h": 525,
@@ -6820,6 +6782,57 @@
    0.198,
    0.694,
    1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.ym5x_bLXywu5wPFBlz1c6g&pid=News&w=768": {
+  "w": 700,
+  "h": 391,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.49,
+  "local": "pics/2b29675580c95bd2.webp",
+  "out": [
+   1280,
+   715
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    5,
+    3,
+    3,
+    4,
+    2,
+    10,
+    13,
+    13,
+    18,
+    18,
+    11
+   ],
+   [
+    6,
+    7,
+    9,
+    8,
+    12,
+    5,
+    5,
+    3,
+    11,
+    15,
+    14,
+    4
+   ]
+  ],
+  "c": "#d2a994",
+  "k": null,
+  "p": [
+   0.64,
+   0.45,
+   0.734,
+   0.656
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
