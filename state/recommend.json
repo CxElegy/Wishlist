@@ -45,7 +45,6 @@
   "https://www.inven.co.kr/board/party/6553/790": "https://www.bing.com/th?id=ONUT.NhDHsOzQiJHMjL6GNdsZBw&pid=News&w=800",
   "https://www.investify.pk/company/BNL/profile": "https://www.investify.pk/api/og/company/BNL",
   "https://www.kochinews.co.jp/article/detail/1076309": "https://img.cf.47news.jp/public/photo/43650570651b09835da6e2b2fa99bb0c/photo.jpg",
-  "https://www.msn.com/en-us/news/other/kevin-feige-promises-mcu-will-simplify-down-to-a-singular-universe-following-release-of-avengers-secret-wars/ar-AA2k9ivV": "https://www.bing.com/th?id=ONUT.ThSk6SQq4ipNmtWsoh8BAg&pid=News&w=1200",
   "https://www.msn.com/en-us/news/other/who-plays-vernon-dursley-in-hbos-harry-potter-tv-series/ar-AA2k7v1q": "https://www.bing.com/th?id=ONUT.6hHvsnD2qaD1OshLVMJ_8A&pid=News&w=1200",
   "https://www.msn.com/zh-tw/entertainment/%E5%90%8D%E4%BA%BA/%E4%BA%94%E6%9C%88%E5%A4%A9%E4%B8%8A%E6%B5%B7%E9%9B%B6%E5%BA%A6%E9%96%8B%E5%94%B1-%E6%80%AA%E7%8D%B8%E6%89%8B%E6%8C%87%E5%87%8D%E5%88%B0%E5%A4%B1%E5%8E%BB%E7%9F%A5%E8%A6%BA-%E5%91%A8%E6%9D%B0%E5%80%AB%E6%9A%96%E5%BF%83%E6%87%89%E6%8F%B4%E7%AB%9F%E9%80%81%E9%80%99%E4%B8%80%E5%91%B3/ar-AA2k6rkD": "https://www.bing.com/th?id=ONUT.IfCIOwJQoXKlxTMUuJMYsw&pid=News&w=768",
   "https://www.mydaily.co.kr/page/view/2026122211445124990": "https://img.mydaily.co.kr/photos/2026/12/22/2026122211525625349_x.jpg",
@@ -1066,27 +1065,6 @@
   },
   {
    "batch": 2,
-   "because": "漫威电影",
-   "date": "2026-12-22",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.ThSk6SQq4ipNmtWsoh8BAg&pid=News&w=1200",
-   "kind": "board",
-   "liked": "Avengers Doomsday final trailer update! Deaths teased & character removed?",
-   "score": 6,
-   "source": "TheWrap on MSN",
-   "taste": [
-    [
-     "作品:漫威电影",
-     2
-    ]
-   ],
-   "title": "Kevin Feige Promises MCU Will 'Simplify Down to a Singular Universe' Following Release of 'Avengers: Secret Wars'",
-   "url": "https://www.msn.com/en-us/news/other/kevin-feige-promises-mcu-will-simplify-down-to-a-singular-universe-following-release-of-avengers-secret-wars/ar-AA2k9ivV",
-   "words": [],
-   "work": "漫威电影"
-  },
-  {
-   "batch": 3,
    "because": "哈利波特剧集",
    "date": "2026-12-22",
    "hits": [],
@@ -1191,7 +1169,7 @@
    "work": "The Mandalorian"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "dota2",
    "date": "2026-12-22",
    "hits": [],
@@ -1449,11 +1427,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1461,7 +1439,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1469,7 +1447,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
