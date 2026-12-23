@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-23T04:22:20+00:00",
+ "changed": true,
+ "checked": "2026-12-23T05:18:21+00:00",
  "fired": {
   "at": "2026-12-23T04:22:20+00:00",
   "results": {
@@ -163,47 +163,33 @@
     "sig": "d15f15d87d96"
    },
    "items": [
-    "Astrae Oratio",
     "FROM",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
-    "Vaundy",
     "gelato pique",
-    "lib:YOASOBI",
-    "lib:ポケットモンスター",
-    "lib:ユニバーサル・スタジオ・ジャパン",
-    "lib:ラーメン",
-    "lib:京都",
-    "lib:東京ディズニーリゾート",
-    "lib:筋トレ",
-    "lib:観葉植物",
-    "三星手机",
-    "周杰伦",
+    "lib:台風・天気",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:温泉",
+    "lib:生成AI",
+    "lib:藤井風",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-23T02:42:40+00:00",
+   "last_batch": "2026-12-23T04:42:05+00:00",
    "last_error": {},
    "need": true,
-   "prog": 262,
+   "prog": 305,
    "prog_day": "2026-12-23",
-   "ripe": [
-    "Astrae Oratio",
-    "GTA 6",
-    "MMORPG 新作",
-    "三星手机",
-    "周杰伦",
-    "猫用品"
-   ],
-   "sig": "d15f15d87d96",
+   "ripe": [],
+   "sig": "4e11da045977",
    "token_cap": 1000000,
-   "tokens_today": 233815,
-   "why": "整理待ちの記事 140 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 293398,
+   "why": "整理待ちの記事 105 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -615,12 +601,12 @@
    "runs": 11
   },
   "2026-12-23": {
-   "batches": 15,
-   "cr": 4185287,
-   "cw": 213694,
-   "in": 118,
-   "out": 20003,
-   "runs": 4
+   "batches": 19,
+   "cr": 5249412,
+   "cw": 267943,
+   "in": 149,
+   "out": 25306,
+   "runs": 5
   }
  }
 }
