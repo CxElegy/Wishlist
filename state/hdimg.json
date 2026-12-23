@@ -594,6 +594,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/160038/6b2a75f1e6375.jpg": {
+  "w": 1194,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
   "w": 1200,
   "h": 799,
@@ -2159,12 +2165,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k5rke.img": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k7MSJ.img": {
-  "w": 1205,
-  "h": 678,
   "target": 720,
   "v": 3
  },
@@ -4717,6 +4717,12 @@
   "target": 720,
   "v": 3
  },
+ "https://ogre.natalie.mu/media/news/music/2026/1223/nhkkouhaku2026_DreamEntertainmentShow.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://p2.bahamut.com.tw/B/2KU/29/60c3d8f4a42f8634dd66ba4fbb21j8t5.PNG": {
   "w": 1077,
   "h": 606,
@@ -4741,56 +4747,6 @@
   "target": 1280,
   "v": 3
  },
- "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35639558.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&sl=W&fw=1200&exp=3600": {
-  "w": 1199,
-  "h": 800,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/2b707d9cc59e80df.webp",
-  "out": [
-   1199,
-   800
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    1,
-    3,
-    4,
-    9,
-    41,
-    24,
-    6,
-    2,
-    3,
-    5,
-    2,
-    1
-   ],
-   [
-    1,
-    3,
-    14,
-    24,
-    26,
-    8,
-    4,
-    4,
-    5,
-    4,
-    3,
-    5
-   ]
-  ],
-  "c": "#63678c",
-  "k": null,
-  "p": [
-   0.302,
-   0.152,
-   0.534,
-   0.654
-  ]
- },
  "https://phinf.wevpstatic.net/MjAyNjA1MTZfMjAg/MDAxNzc4OTI1NzM4ODM1.R9uyAX204wy3GUSOh_8Gk8KT1Sh9VzWdEVqbQjqXAisg.FHWjWG_103Jqj1axq9L0-n3tpDu2gLtsMBQI-sWtn2kg.JPEG/image.jpg?type=w1414": {
   "w": 1414,
   "h": 1061,
@@ -4803,6 +4759,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.403
+ },
+ "https://pic.bkcimg.com/uploads/image/202612/23/1797959511540969.webp": {
+  "w": 554,
+  "h": 834,
+  "target": 720,
+  "v": 3
  },
  "https://picture01.52hrttpic.com/image/infoImage/202607/20/da92db114398846c59c1f951a2bb7decc.jpeg": {
   "w": 1080,
@@ -5902,6 +5864,12 @@
   "target": 720,
   "v": 3
  },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/23/1798020308518_img_8f5acc95.jpeg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://wimg.heraldcorp.com/news/cms/2026/12/16/news-p.v1.20261102.dce5fa3134a14ca18b8e9bd31d270296_P1.jpg": {
   "w": 1200,
   "h": 800,
@@ -5919,6 +5887,57 @@
   "h": 756,
   "target": 1280,
   "v": 3
+ },
+ "https://www.66wz.com/wendu/images/download_code.png": {
+  "w": 400,
+  "h": 400,
+  "target": 720,
+  "v": 3,
+  "blur": 0.61,
+  "local": "pics/112f20566cfad287.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    10,
+    9,
+    9,
+    10,
+    9,
+    9,
+    9,
+    8,
+    8,
+    8,
+    5
+   ],
+   [
+    6,
+    9,
+    10,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    8,
+    4
+   ]
+  ],
+  "c": "#a39d9c",
+  "k": [
+   0.012,
+   0.021,
+   0.973,
+   0.973
+  ],
+  "p": null
  },
  "https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg": {
   "w": 1920,
@@ -6194,6 +6213,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650": {
   "w": 650,
   "h": 341,
@@ -6203,6 +6228,12 @@
  "https://www.bing.com/th?id=ONUT.D3aC_CxjmbsTZ2S-WJRFeA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.D6u-v6KTZM0axd0iFpS-Kw&pid=News&w=1199": {
+  "w": 700,
+  "h": 467,
   "target": 720,
   "v": 3
  },
@@ -6505,12 +6536,6 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.VwwtlA8BwjUOQprvwis6Mg&pid=News&w=768": {
-  "w": 700,
-  "h": 700,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Wg44XskYLBlDbiEKLthmKw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6617,12 +6642,6 @@
  "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
   "w": 700,
   "h": 394,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.fDIJI0gKB4jxH0Zz6u7-4g&pid=News&w=768": {
-  "w": 700,
-  "h": 504,
   "target": 720,
   "v": 3
  },
