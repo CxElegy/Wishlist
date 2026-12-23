@@ -747,6 +747,13 @@
   ],
   "p": null
  },
+ "https://attach.setn.com/newsimages/2017/11/23/1147958-PH.jpg": {
+  "w": 440,
+  "h": 248,
+  "target": 720,
+  "v": 3,
+  "blur": 0.41
+ },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -1650,12 +1657,6 @@
   "w": 1200,
   "h": 630,
   "target": 720,
-  "v": 3
- },
- "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/UYdHzDbukqjixFA.webp": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
   "v": 3
  },
  "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=744fe04f94d8360b112041883ddede98": {
@@ -4655,12 +4656,6 @@
   "target": 1280,
   "v": 3
  },
- "https://people.com/thmb/bX-aiAptvR9yzyWqJwM1DJSy4k0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Harry-Potter-set-visit-2-112426-e13ab358fb0347f8aa2691d88e7f1b4a.jpg": {
-  "w": 1500,
-  "h": 1000,
-  "target": 1280,
-  "v": 3
- },
  "https://perfectworld.tokyo/news/wp-content/uploads/2026/12/8d9aa0aecc23d3bd26a036026479c5f7.png": {
   "w": 1200,
   "h": 1200,
@@ -6926,6 +6921,57 @@
    0.198,
    0.694,
    1.0
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.znGYRxdbCXDM5eyDj2RIGg&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.516,
+  "local": "pics/50dec816a48c4049.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    2,
+    2,
+    5,
+    22,
+    41,
+    4,
+    5,
+    5,
+    3,
+    3
+   ],
+   [
+    5,
+    29,
+    28,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+   ]
+  ],
+  "c": "#2f2d29",
+  "k": null,
+  "p": [
+   0.0,
+   0.0,
+   0.804,
+   0.454
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
