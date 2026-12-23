@@ -81,7 +81,8 @@
   "周杰伦": 3,
   "绝区零": 3,
   "ぐでたま": 5,
-  "チェーンソーマン": 4
+  "チェーンソーマン": 4,
+  "FROM": 3
  },
  "GTA 6": [
   {
@@ -372,6 +373,27 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "Harold Perrineau Warns Final 'FROM' Season Will Be a Bloodbath: “A Lot Of People Will Die”",
+   "highlight": "",
+   "blurb": "Harold Perrineau says the fifth and final season will be a bloodbath, with a large death count.",
+   "weight": "lead",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "headline": "Harold Perrineau Celebrates 'From's Billions Of Views On Netflix",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
