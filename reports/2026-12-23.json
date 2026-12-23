@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "edit_sig": "5a15fad8c046",
+ "edit_sig": "1cba5e0446b9",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -640,33 +640,6 @@
    }
   },
   {
-   "cover": "https://vaundy.jp/og_image.png",
-   "facts": [],
-   "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-23",
-     "n": 1,
-     "source": "www.caranddriver.co.jp",
-     "title": "米津玄師もVaundyも難しくない！50代から楽しむ最新ヒット曲の聴き方とは？",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZWjhGc0hON1pRRE5La2hiS1JXT2M4b1g3Z25DNkdsSWZqLXVCWUxqMnhqWllmTGdaTWxrVlpFMkhILXFlVkVONUFhVVhDZVc4M1E?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "演唱会",
-   "theme": {
-    "accent": "#B9A6F2",
-    "alt_accent": "#5B43A8",
-    "alt_bg": "#F1EEF8",
-    "alt_fg": "#1C1826",
-    "bg": "#15131C",
-    "fg": "#EEEAF4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -1109,6 +1082,31 @@
     "alt_fg": "#F4EEE4",
     "bg": "#F7EFE9",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://vaundy.jp/og_image.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-22",
+    "headline": "Vaundy、磯村勇斗主演ドラマ『台風の目』主題歌を書き下ろし！ コメント到着",
+    "url": "https://news.yahoo.co.jp/articles/15b5b121f6342d3b25eb2684b6e869cddfaee2a0"
+   },
+   "name": "Vaundy",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "演唱会",
+   "theme": {
+    "accent": "#B9A6F2",
+    "alt_accent": "#5B43A8",
+    "alt_bg": "#F1EEF8",
+    "alt_fg": "#1C1826",
+    "bg": "#15131C",
+    "fg": "#EEEAF4",
     "font": "serif",
     "split": true
    }
