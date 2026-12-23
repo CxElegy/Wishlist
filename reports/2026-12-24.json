@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "ccd78d8e5fe3",
+ "edit_sig": "f3cecba74d73",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -318,31 +318,31 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "ILLIT performed 'You're Under Arrest' with all five members for the first time in Japan.",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "Weverse",
-     "title": "ILLIT Community Post - 내가 오늘 세상에서 제일 행복한 사람이야🎀 - MOKA",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mUHpnSWl2OVMyaXVkb3E3aDJPQ1hEbjhFYnp2a0g2RXZaNjhEVkNOUjNNVXpFWVN3ZmFpWUlZd045UGVXLW1pRjMtamthSnN1dnpmS21B?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 2,
-     "source": "entersia.net",
-     "title": "아일릿, 완전체로 전한 선물…‘Pop (Holiday Ver.)’ 스페셜 필름 공개",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xQXZGVVcwdm9falRFZ0ZudE5kYjBzUnRja3VvRUNDdkZMM21ZWUNVNnBlcXFhVTN1cUM2M19VajNIekZTaVZla3E0cTZ2elpWN3lJ?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 3,
+     "headline": "ILLIT Performs 'You're Under Arrest' with All Five Members for First Time in Japan",
+     "highlight": "",
+     "image": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
+     "image_via": "作品封面",
      "source": "X",
-     "title": "ILLIT Performs 'You're Under Arrest' with All Five Members for First Time in Japan",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85TnAxbHJVVXVEcUFDTWx2MWVBRlAzRXZOQXZjQkppOVEteTl3emJJeGpRV2s4LWdaLXdIbGx1X3V0TUJ2Z0k2NjlDbkk3cndsUDZmcXJVbw?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=x.com&sz=128",
+     "url": "https://x.com/i/trending/2135703633430036660",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-23",
+     "headline": "아일릿, 완전체로 전한 선물…‘Pop (Holiday Ver.)’ 스페셜 필름 공개",
+     "highlight": "",
+     "image": "https://cdn.coenworks.com/Files/515/News/202612/8881_20261223114122155.jpg",
+     "image_via": "og:image",
+     "url": "https://entersia.net/View.aspx?No=4371292",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
