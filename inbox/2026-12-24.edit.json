@@ -83,17 +83,19 @@
   "漫威电影": 69,
   "GTA 6": 29,
   "哈利波特剧集": 13,
-  "MMORPG 新作": 5,
+  "MMORPG 新作": 8,
   "三星手机": 9,
-  "周杰伦": 6,
+  "周杰伦": 10,
   "绝区零": 3,
   "ぐでたま": 5,
-  "チェーンソーマン": 4,
+  "チェーンソーマン": 7,
   "FROM": 8,
   "ILLIT": 3,
   "滑雪": 2,
   "Astrae Oratio": 1,
-  "星巴克马克杯": 1
+  "星巴克马克杯": 1,
+  "dota2": 3,
+  "猫用品": 1
  },
  "GTA 6": [
   {
@@ -248,6 +250,15 @@
     5,
     1
    ]
+  },
+  {
+   "headline": "Pearl Abyss Reveals New Desert Series MMO Following Crimson Desert",
+   "highlight": "Desert Series MMO",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "三星手机": [
@@ -330,6 +341,15 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "宇树科技王兴兴上《周游记4》见周杰伦：最想把机器人送给他",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
   }
  ],
  "绝区零": [
@@ -398,7 +418,8 @@
    "weight": "hero",
    "refs": [
     3,
-    1
+    1,
+    6
    ]
   },
   {
@@ -498,5 +519,17 @@
     1
    ]
   }
- ]
+ ],
+ "dota2": [
+  {
+   "headline": "ESIC issues sanctions against two players from Dota 2 team “The Warriors”",
+   "highlight": "sanctions",
+   "blurb": "ESIC issues sanctions against two players from Dota 2 team The Warriors.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": []
 }

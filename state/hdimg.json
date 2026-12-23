@@ -760,6 +760,12 @@
   "v": 3,
   "blur": 0.41
  },
+ "https://attach.setn.com/newsimages/2019/02/23/1794676-PH.jpg": {
+  "w": 650,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
@@ -5003,62 +5009,6 @@
   "target": 720,
   "v": 3
  },
- "https://q4.itc.cn/q_70/images03/20261223/710bd53a965b4196a5dca9336da35322.png": {
-  "w": 505,
-  "h": 627,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.478,
-  "local": "pics/9532cac1523b0d06.webp",
-  "out": [
-   1031,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    3,
-    4,
-    5,
-    10,
-    17,
-    16,
-    13,
-    11,
-    8,
-    6,
-    4
-   ],
-   [
-    28,
-    23,
-    2,
-    2,
-    4,
-    3,
-    6,
-    4,
-    4,
-    4,
-    11,
-    9
-   ]
-  ],
-  "c": "#756666",
-  "k": [
-   0.133,
-   0.023,
-   0.875,
-   0.94
-  ],
-  "p": [
-   0.491,
-   0.149,
-   0.939,
-   0.626
-  ]
- },
  "https://q7.itc.cn/q_70/images03/20261221/d2f72c5ff33940ecb9c426fa70bbd274.jpeg": {
   "w": 761,
   "h": 630,
@@ -7521,6 +7471,12 @@
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/musiccore_2027_eyecatch.webp": {
   "w": 1200,
   "h": 1200,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.lawinsport.com/media/zoo/images/Esports_Commission_5284a862f83a0be02ad5b403c26fdf73.jpg": {
+  "w": 900,
+  "h": 623,
   "target": 1280,
   "v": 3
  },
