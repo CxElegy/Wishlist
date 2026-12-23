@@ -2930,7 +2930,7 @@
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/8660a6c9f9131f13a5fd58b2a6099a63.jpg": {
   "w": 1921,
   "h": 1081,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://k-plaza.com/wp-content/uploads/2026/12/1527b362bed6a3a9b5b9e6a374b521d1.jpg": {
@@ -6108,6 +6108,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.3goA3GgeX_vRW6erDYhgvQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 367,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7177,6 +7183,12 @@
  "https://www.chosun.com/resizer/v2/MJTDMMZWG4ZWKMBYMFRDOYZQMU.jpg?auth=5ce0469032ee2bfcd94f77779e74d1526e0cb378d24ab35fc22c3f28b45b17fe&width=650&height=341&smart=true": {
   "w": 650,
   "h": 341,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg": {
+  "w": 1200,
+  "h": 800,
   "target": 720,
   "v": 3
  },

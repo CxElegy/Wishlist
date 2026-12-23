@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "944a7a5e791d",
+ "edit_sig": "3690abd265b1",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -720,24 +720,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "上越妙高タウン情報",
-     "title": "＜スキー場情報 2026-2027＞ 斑尾高原スキー場（長野県飯山市）",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYRXdqMTEyd1NhUE14eGljZllybnRldEJSai1ldTlwOS1pLTFjTzB4dGM1Y3lEWUV6OG4wQW1RZ0dCNV9PZFQ0YXY4VmtBNnA5TGp1QVRXNUtLQQ?oc=5"
+     "headline": "＜スキー場情報 2026-2027＞ 斑尾高原スキー場（長野県飯山市）",
+     "highlight": "",
+     "image": "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/8660a6c9f9131f13a5fd58b2a6099a63.jpg",
+     "image_via": "og:image",
+     "url": "https://joetsu.yukiguni.town/recommend/345423/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 2,
-     "source": "City AM",
-     "title": "Ski holidays 2026/27: The 7 Alpine resorts we rate",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yVS1WNkVXT1Q1RDdGODFXTUc2SkRRVGtLbzVvS1pOdXJ6ZndQQmlsZHRUa2hVV3Y2V0JlU0lGa3ZSamQxbDd3YlpzcXo?oc=5"
+     "headline": "Ski holidays 2026/27: The 7 Alpine resorts we rate",
+     "highlight": "",
+     "image": "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg",
+     "image_via": "og:image",
+     "url": "https://www.cityam.com/ski-holidays/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
