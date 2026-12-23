@@ -401,18 +401,18 @@
   "周杰伦": 44,
   "哈利波特剧集": 17,
   "MMORPG 新作": 11,
-  "滑雪": 10,
+  "滑雪": 15,
   "猫用品": 7,
   "チェーンソーマン": 9,
   "The Mandalorian": 2,
   "绝区零": 18,
-  "dota2": 6,
+  "dota2": 9,
   "ILLIT": 27,
   "A2O LITE": 3,
   "gelato pique": 2,
   "星巴克马克杯": 6,
   "Astrae Oratio": 7,
-  "Vaundy": 1,
+  "Vaundy": 4,
   "FROM": 1,
   "日本顶级网球赛事": 2
  },
@@ -508,12 +508,31 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    10,
+    14
    ],
    "event": {
     "date": "2026-12-24",
     "label": "営業開始"
    }
+  },
+  {
+   "headline": "積雪ゼロの中で『安全祈願祭』雪不足は深刻 いまオープンしているスキー場は3か所だけ 新潟県",
+   "highlight": "雪不足は深刻",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "【ニセコ東急 グラン・ヒラフ】世界最高峰のマウンテンリゾート「アスペン・スノーマス」と相互連携に関する契約を締結",
+   "highlight": "相互連携",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
   }
  ],
  "猫用品": [
@@ -678,6 +697,24 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  },
+  {
+   "headline": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit Seed Stage Group A",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "Saksa Has Left Team Yandex's Dota 2 Roster",
+   "highlight": "Saksa Has Left",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -903,7 +940,17 @@
    ]
   }
  ],
- "Vaundy": [],
+ "Vaundy": [
+  {
+   "headline": "あいみょん甲子園・Vaundy・ちゃんみな・Ado・超特急｜2026年の“取れなかった席”をU-NEXT独占で取り返す",
+   "highlight": "U-NEXT独占",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "FROM": [
   {
    "headline": "‘The Murder Of JonBenét Ramsey’ Weekly Audience Grows 52% To No. 1 In Netflix TV; ‘From’ Sneaks To Third Place",
