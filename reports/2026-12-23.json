@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "edit_sig": "932ef99834c8",
+ "edit_sig": "07d6cc8b45a9",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -43,8 +43,8 @@
      "date": "2026-12-22",
      "headline": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
      "highlight": "Rockstar explains",
-     "image": "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg",
-     "image_via": "og:image",
+     "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-cameo-explained.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image（其它来源）",
      "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
      "weight": "normal"
     },
@@ -1143,24 +1143,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "錦織圭が22日、内山靖崇のYouTube「Courtside Cafe」に出演し、フェデラーやジョコビッチとの対戦を振り返った。",
      "date": "2026-12-22",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭 フェデラーに「苦手意識なかった」 ジョコビッチのミス「地球上で一番少ない」＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/b62ce5855d7c5dac12f9dd3a1bab3fa6461aaff6"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭がビッグ4との対戦を回顧！ フェデラーのサービスは「本当に読めない」、ジョコビッチ相手だと「心が折れかける」＜SMASH＞",
-     "url": "https://news.yahoo.co.jp/articles/352a7c109ec7798cb1352ae259db82efa3c38521"
+     "headline": "錦織圭 フェデラーに「苦手意識なかった」 ジョコビッチのミス「地球上で一番少ない」",
+     "highlight": "苦手意識なかった",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00015002-tennisnet-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/b62ce5855d7c5dac12f9dd3a1bab3fa6461aaff6",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",

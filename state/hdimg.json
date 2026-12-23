@@ -4430,6 +4430,61 @@
   "k": null,
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00015002-tennisnet-000-1-view.jpg?exp=10800": {
+  "w": 2100,
+  "h": 1500,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/6a42bb787b6c2dc6.webp",
+  "out": [
+   1280,
+   914
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    4,
+    11,
+    12,
+    4,
+    4,
+    13,
+    11,
+    5,
+    9,
+    13,
+    11,
+    3
+   ],
+   [
+    4,
+    19,
+    23,
+    22,
+    8,
+    5,
+    5,
+    5,
+    3,
+    3,
+    2,
+    2
+   ]
+  ],
+  "c": "#6b7076",
+  "k": [
+   0.505,
+   0.047,
+   0.561,
+   0.105
+  ],
+  "p": [
+   0.019,
+   0.012,
+   0.954,
+   0.631
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -5584,6 +5639,12 @@
  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-arthur-morgan-mod.jpg?&fit=crop": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/gta-6-niko-bellic-cameo-explained.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
   "target": 720,
   "v": 3
  },
@@ -7454,12 +7515,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
   "v": 3
  },
  "https://www.whatmobile.com.pk/control/news/assets/14122026/48fce18a74661df663fcc035282f2957_meta.jpg": {
