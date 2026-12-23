@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "ddd9717dcc41",
+ "edit_sig": "893620f83ad0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -365,45 +365,49 @@
    "cover": null,
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Samsung’s Exynos 2700 promises improved cooling and faster performance.",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "SammyGuru",
-     "title": "Exclusive: Here Are the Cases Samsung Could Launch for Galaxy S27 Series",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pLUhrUHJvdC1ka1J6Zi1LYUVVNVg4bGhyR28wTUdGcVgySXJMMjNWQWZrZjNSSHpRZmxoUVpzOTcyQml4anlzYTQ2RFNTcUZ1RGNyVE1ZRFk2VzdEUVpwOGdaRzV3LXpYUTctbWQ1d1k?oc=5"
+     "headline": "Samsung Unveils Exynos 2700: What It Could Mean for the Galaxy S27",
+     "highlight": "Exynos 2700",
+     "image": "https://www.bing.com/th?id=ONUT.Dlqa-kt7-KbsB66XFIdoZA&pid=News&w=1024",
+     "image_via": "AI 挑选",
+     "url": "https://www.techrepublic.com/article/news-samsung-exynos-2700-galaxy-s27/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 2,
-     "source": "Android Headlines",
-     "title": "Galaxy S27 Ocean Mode Could Be a Big Upgrade for Divers and Snorkelers",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEh2azRoUlFOWlZnejNHMUxuVWNOaEVVejhFN1ctcExkVzZ3VS1SVGFvSUVNeVN6dndseGp5aHQxOGVLLXJENDBuRmlRX1dTZjBxaWZkcUhDWnRIckMyb0oyLXkzdG9ubEpNdXU0REFhVS1JeHhsdGI1TEh0bzZGX1FNRlVoRGtBaWsxeFJmUWk?oc=5"
+     "headline": "三星S27 Geekbench跑分曝光：多核成绩达10745分",
+     "highlight": "",
+     "image": "https://x0.ifengimg.com/res/2026/914B03823CB650831A4D355E0A6099A01148614A_size25_w600_h464.jpg",
+     "image_via": "og:image",
+     "url": "https://feng.ifeng.com/c/8z5YgDceW9G",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 3,
-     "source": "위키트리 on MSN",
-     "title": "갤럭시 S27 기본형, 긱벤치 멀티 1만745점…프로와 격차는 2%에 그쳤다",
-     "url": "https://www.msn.com/ko-kr/news/other/%EA%B0%A4%EB%9F%AD%EC%8B%9C-s27-%EA%B8%B0%EB%B3%B8%ED%98%95-%EA%B8%B1%EB%B2%A4%EC%B9%98-%EB%A9%80%ED%8B%B0-1%EB%A7%8C745%EC%A0%90-%ED%94%84%EB%A1%9C%EC%99%80-%EA%B2%A9%EC%B0%A8%EB%8A%94-2-%EC%97%90-%EA%B7%B8%EC%B3%A4%EB%8B%A4/ar-AA2kd9zm"
+     "headline": "Galaxy S27 Ocean Mode Could Be a Big Upgrade for Divers and Snorkelers",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.jJeOAmmU2WYbJqC8Kh1bgQ&pid=News&w=768",
+     "image_via": "转载 www.msn.com（Bing 缩略图）",
+     "url": "https://www.androidheadlines.com/2026/12/galaxy-s27-ocean-mode-4k-underwater-video.html",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 4,
-     "source": "TechRepublic",
-     "title": "Samsung Unveils Exynos 2700: What It Could Mean for the Galaxy S27",
-     "url": "https://www.techrepublic.com/article/news-samsung-exynos-2700-galaxy-s27/"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 5,
-     "source": "凤凰网",
-     "title": "三星S27 Geekbench跑分曝光：多核成绩达10745分",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93M1dSck0wdTR6c18xN3duN1ZrV25yZVVnUHVEM1IyYndMaXhRcGFURGlRTkNCal96LXM1VkFtQzA3cDljZ3pyYVd5Umw?oc=5"
+     "headline": "Exclusive: Here Are the Cases Samsung Could Launch for Galaxy S27 Series",
+     "highlight": "",
+     "image": "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-linen.jpg",
+     "image_via": "og:image",
+     "url": "https://sammyguru.com/exclusive-galaxy-s27-series-case-options/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

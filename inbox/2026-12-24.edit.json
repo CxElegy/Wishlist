@@ -66,7 +66,8 @@
   "漫威电影": 26,
   "GTA 6": 13,
   "哈利波特剧集": 7,
-  "MMORPG 新作": 5
+  "MMORPG 新作": 5,
+  "三星手机": 5
  },
  "GTA 6": [
   {
@@ -198,6 +199,46 @@
    "weight": "normal",
    "refs": [
     5,
+    1
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Unveils Exynos 2700: What It Could Mean for the Galaxy S27",
+   "highlight": "Exynos 2700",
+   "blurb": "Samsung’s Exynos 2700 promises improved cooling and faster performance.",
+   "weight": "lead",
+   "refs": [
+    4
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.Dlqa-kt7-KbsB66XFIdoZA&pid=News&w=1024"
+  },
+  {
+   "headline": "갤럭시 S27 기본형, 긱벤치 멀티 1만745점…프로와 격차는 2%에 그쳤다",
+   "highlight": "멀티 1만745점",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    5
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ocean Mode Could Be a Big Upgrade for Divers and Snorkelers",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Exclusive: Here Are the Cases Samsung Could Launch for Galaxy S27 Series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
     1
    ]
   }
