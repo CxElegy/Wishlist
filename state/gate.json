@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-23T16:29:10+00:00",
+ "checked": "2026-12-23T18:14:00+00:00",
  "fired": {
   "at": "2026-12-23T15:38:58+00:00",
   "results": {
@@ -162,17 +162,26 @@
     "resp": "cse_01W4x6f5kmR5W8hWmq9epHXA",
     "sig": "c27b82a5cc01"
    },
-   "items": [],
+   "items": [
+    "lib:YOASOBI",
+    "lib:ポケットモンスター",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ラーメン",
+    "lib:京都",
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
+    "lib:観葉植物"
+   ],
    "last_batch": "2026-12-23T15:59:13+00:00",
    "last_error": {},
-   "need": false,
+   "need": true,
    "prog": 8,
    "prog_day": "2026-12-24",
    "ripe": [],
-   "sig": "a80fc5f308c4",
+   "sig": "ccebdd3d1713",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "今日の新着はすべて AI 編集済み"
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
