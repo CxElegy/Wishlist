@@ -146,7 +146,8 @@
     22,
     42,
     46,
-    47
+    47,
+    59
    ],
    "image": "https://mobidevices.com/images/2026/12/samsung-exynos-2700.jpg"
   },
@@ -204,7 +205,8 @@
     32,
     35,
     38,
-    40
+    40,
+    58
    ]
   },
   {
@@ -213,7 +215,11 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    45
+    45,
+    54,
+    55,
+    57,
+    56
    ]
   }
  ],
@@ -329,26 +335,35 @@
     7,
     6
    ]
+  },
+  {
+   "headline": "‘Harry Potter’ Star Paapa Essiedu Says He’s Drawing from Books More Than Movies for His Portrayal of Snape (Exclusive)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16
+   ]
   }
  ],
  "_covered": {
   "漫威电影": 123,
   "GTA 6": 61,
-  "三星手机": 52,
+  "三星手机": 62,
   "周杰伦": 37,
-  "哈利波特剧集": 14,
+  "哈利波特剧集": 17,
   "MMORPG 新作": 11,
   "滑雪": 10,
   "猫用品": 7,
   "チェーンソーマン": 9,
   "The Mandalorian": 2,
-  "绝区零": 12,
+  "绝区零": 18,
   "dota2": 6,
   "ILLIT": 21,
   "A2O LITE": 3,
   "gelato pique": 2,
-  "星巴克马克杯": 3,
-  "Astrae Oratio": 3,
+  "星巴克马克杯": 6,
+  "Astrae Oratio": 7,
   "Vaundy": 1,
   "FROM": 1
  },
@@ -549,7 +564,12 @@
    "weight": "lead",
    "refs": [
     8,
-    9
+    9,
+    13,
+    14,
+    15,
+    17,
+    18
    ],
    "image": "https://img.gamewith.jp/article/thumbnail/gamearticle/7132/rectangle/67799.png?t=1797999176"
   },
@@ -754,6 +774,21 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "【スタバ新作グッズ】2027年の干支「ひつじ」が登場 ベアリスタやマグ、リユーザブルカップが勢ぞろい",
+   "highlight": "2027年の干支「ひつじ」",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    5,
+    6
+   ],
+   "event": {
+    "date": "2026-12-26",
+    "label": "発売日"
+   }
   }
  ],
  "Astrae Oratio": [
@@ -783,6 +818,26 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "엔씨 '아스트라에 오라티오' 세계관, 도쿄를 넘어서다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "'김택진 원톱' 엔씨, 신작 10종 글로벌 승부…'아스오라' 선봉",
+   "highlight": "신작 10종",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    5,
+    6
    ]
   }
  ],

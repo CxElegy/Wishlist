@@ -1,32 +1,32 @@
 {
- "admin": "2cc3b12da56c",
- "admin-ai": "53cd0dc72fc6",
+ "admin": "1aa375f68f48",
+ "admin-ai": "e2fa3b946820",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "ce366c32"
+   "5e49cddd"
   ],
   "tokens": [
    "AI 編集のトークン",
    "d25b3aba"
   ]
  },
- "admin-boards": "b93cc231490d",
+ "admin-boards": "ad9e43193479",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "83bdfb96"
+   "0b9a5eb3"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "7046880a5594",
+ "admin-emblem": "db0fce2ec27d",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "84793ada"
+   "e1fb525d"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "23ad3c1ca35c",
+ "admin-now": "1617748902f8",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "a9a7a752"
+   "3b3b240d"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "2c6bd7eb"
   ]
  },
- "admin-system": "0d3974ed9bd6",
+ "admin-system": "a6ea49651694",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "9e64b5f5"
+   "76d9ab5e"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "61029c89"
+   "894113ef"
   ]
  },
  "admin_marks": {},
- "heat": "5541652ff614",
+ "heat": "85f55f8a5dc1",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "ab0f5456"
+   "cfcc84c7"
   ],
   "ranking": [
    "ランキング",
-   "f59e19fa"
+   "5679bc7b"
   ]
  },
- "index": "a154db0c3c86",
+ "index": "b0fa2c8e5f6b",
  "index_marks": {
   "front": [
    "トップ",
-   "c440e2dc"
+   "61874efc"
   ],
   "picks": [
    "気になるかも？",
@@ -133,7 +133,7 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "5ee7eb9a"
+   "f2b69477"
   ],
   "w-6676e624": [
    "三星手机",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "dc8bdf47"
+   "06319c38"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "3d3c9822"
+   "d5df5e1e"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "835bca22"
   ]
  },
- "updated": "12.23 17:41",
+ "updated": "12.23 17:51",
  "wishlist": "ede241b0da32"
 }

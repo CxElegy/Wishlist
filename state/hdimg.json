@@ -878,6 +878,12 @@
   "v": 3,
   "blur": 0.389
  },
+ "https://cdn.gameple.co.kr/news/photo/202612/217355_252570_2821.jpg": {
+  "w": 800,
+  "h": 562,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.hk01.com/di/media/images/dw/20261214/1209191698836492288238791.jpeg/_-_S89Ag7ukdftvtKlWMY9cb-aMt7DHuJxW0_icVtP4": {
   "w": 1200,
   "h": 675,
@@ -1626,6 +1632,12 @@
   "target": 720,
   "v": 3
  },
+ "https://image.fnnews.com/resource/media/image/2026/12/23/202612231426171218_e.jpg": {
+  "w": 1200,
+  "h": 707,
+  "target": 720,
+  "v": 3
+ },
  "https://image.gallery.play.jp/nkt-news/articles/92153af92d3243f099211d1b71210c01/65e3e30c-15f2-4e51-9ccc-0980740dbf93.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -1701,6 +1713,57 @@
   "h": 466,
   "target": 720,
   "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/4/f/4f97e_760_2501816_20261223_140645_size640wh_17569032.jpg": {
+  "w": 640,
+  "h": 358,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.47,
+  "local": "pics/411e467c60cb3125.webp",
+  "out": [
+   1280,
+   716
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    5,
+    3,
+    3,
+    4,
+    2,
+    10,
+    13,
+    13,
+    18,
+    18,
+    11
+   ],
+   [
+    6,
+    7,
+    9,
+    8,
+    12,
+    5,
+    5,
+    4,
+    11,
+    15,
+    14,
+    3
+   ]
+  ],
+  "c": "#d1a993",
+  "k": null,
+  "p": [
+   0.64,
+   0.443,
+   0.743,
+   0.674
+  ]
  },
  "https://image.news.livedoor.com/newsimage/stf/b/4/b425c_1717_d0f880da_9fa7e748.jpg": {
   "w": 600,
@@ -2139,12 +2202,6 @@
   "w": 1500,
   "h": 1125,
   "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kbrHC.img": {
-  "w": 1280,
-  "h": 821,
-  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kbuln.img": {
