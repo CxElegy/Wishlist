@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "a951b26f1c2b",
+ "edit_sig": "36da03c809af",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -759,17 +759,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Starbucks plans to redo more than 2,000 cafes, add delivery to its own app and test AI in the drive-thru next year.",
      "date": "2026-12-23",
-     "n": 1,
-     "source": "Pirates & Princesses on MSN",
-     "title": "Starbucks changes in 2027: delivery in the app and new mugs",
-     "url": "https://www.msn.com/en-us/news/other/starbucks-changes-in-2027-delivery-in-the-app-and-new-mugs/ar-AA2kcnAX"
+     "headline": "Starbucks changes in 2027: delivery in the app and new mugs",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kcnAB.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/starbucks-changes-in-2027-delivery-in-the-app-and-new-mugs/ar-AA2kcnAX",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",

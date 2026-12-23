@@ -1,14 +1,14 @@
 {
- "admin": "6ee8c971eb83",
- "admin-ai": "f3a21a525caa",
+ "admin": "ce52cccc95c4",
+ "admin-ai": "f325e0d82ba1",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "73cefffc"
+   "a82d4e26"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "7e8512f0"
+   "8e7922a6"
   ]
  },
  "admin-boards": "33eea72e6d8a",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "f56156abac00",
+ "admin-emblem": "b7cbe9ebbfb2",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "4a0559b6"
+   "b6b55372"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "9038b1ad9d4b",
+ "admin-now": "f868af711cbb",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "be62b2d3"
+   "269f4ff7"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "c007ffa3"
+   "b08e682a"
   ]
  },
- "admin-system": "0cd6bcd3fe43",
+ "admin-system": "34949119f6ec",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "61e2c00b"
+   "4610a9f9"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "ee9290d3"
+   "9af1c418"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "e28a7d86"
   ]
  },
- "index": "c786a5a604c9",
+ "index": "20c84bea6538",
  "index_marks": {
   "front": [
    "トップ",
-   "2942f0e8"
+   "a2b038d9"
   ],
   "picks": [
    "気になるかも？",
@@ -133,7 +133,7 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "2aadbb17"
+   "934dea75"
   ],
   "w-6676e624": [
    "三星手机",
@@ -196,6 +196,6 @@
    "1f69d17a"
   ]
  },
- "updated": "12.24 05:18",
- "wishlist": "7ab6f4e0c18c"
+ "updated": "12.24 05:22",
+ "wishlist": "d9dcd07a418b"
 }
