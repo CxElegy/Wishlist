@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "edit_sig": "02ce179d1a0b",
+ "edit_sig": "07d30aa8be72",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -463,31 +463,21 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-23",
-     "n": 1,
-     "source": "4Gamer.net",
-     "title": "LINEで4Gamerアカウントを登録",
-     "url": "https://www.4gamer.net/games/599/G059954/20261223015/index_2.html"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 2,
-     "source": "Howl.link",
-     "title": "【ゼンゼロ】 #135 イベントなど！(※ネタバレ注意！)【 #なつ生",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tdzBSTzI3QkFqQ2xNVWF4S3FHWEtRdEFDTnNtalNOckptY0VvRnlZYWEycFVQSUxYN0pV?oc=5"
-    },
-    {
+     "blurb": "米哈游在上海举办“萌物大乱斗”线下展览，帕姆与伊埃斯巨型雕像的胜负由玩家投票决定。",
      "date": "2026-12-22",
-     "n": 3,
+     "headline": "星穹铁道 × 绝区零联动：帕姆与伊埃斯雕像投票开启",
+     "highlight": "雕像投票开启",
+     "image": "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/UYdHzDbukqjixFA.webp",
+     "image_via": "同一件事的别家报道 news.17173.com",
      "source": "搜狐",
-     "title": "星穹铁道 × 绝区零联动：帕姆与伊埃斯雕像投票开启",
-     "url": "https://www.sohu.com/a/1118931313_122348420"
+     "source_icon": "https://statics.itc.cn/web/static/images/pic/sohu-logo/logo-144.png",
+     "url": "https://www.sohu.com/a/1118931313_122348420",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
