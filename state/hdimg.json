@@ -1442,6 +1442,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-ocean-mode-video-leak/-1220x526/gsmarena_00.jpg": {
+  "w": 1220,
+  "h": 526,
+  "target": 720,
+  "v": 3
+ },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
   "w": 1200,
   "h": 675,
@@ -1875,6 +1881,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/01ce2553-78ff-45b3-9f15-4b0c4265490d.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
   "v": 3
  },
  "https://image.sunmedia.tw/banners/305950ea-8891-4f48-8dfc-20fad1b22f56.jpeg": {
@@ -4731,12 +4743,6 @@
   "target": 1280,
   "v": 3
  },
- "https://people.com/thmb/bX-aiAptvR9yzyWqJwM1DJSy4k0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Harry-Potter-set-visit-2-112426-e13ab358fb0347f8aa2691d88e7f1b4a.jpg": {
-  "w": 1500,
-  "h": 1000,
-  "target": 1280,
-  "v": 3
- },
  "https://perfectworld.tokyo/news/wp-content/uploads/2026/12/8d9aa0aecc23d3bd26a036026479c5f7.png": {
   "w": 1200,
   "h": 1200,
@@ -5191,6 +5197,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://s.yimg.com/lo/mysterio/api/6aa6c25e40d1d42b5a9ff594c67dfb484b1f93e50597b9433598897b90576810/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F6d4ca589c4c53c1c685520d4f0d9abaf.png": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://s.yimg.com/lo/mysterio/api/8aee819640108d66a6b18e6ba471824bf763db4b7291e30ba0c7b358f2793c2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftinsel_buzz_844%2F772de16461115da6f6f50fa6d0f313fd.jpg_up.jpg": {
@@ -5789,12 +5801,6 @@
   "w": 1600,
   "h": 900,
   "target": 720,
-  "v": 3
- },
- "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/secret-wars-alex-ross.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
   "v": 3
  },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25052951/fallguy3.jpg?w=1600&h=900&fit=crop": {
@@ -6658,12 +6664,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT._ngfBSkerTKY7w4Zj97C5A&pid=News&w=1024": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.a1rTkxZW9zQGr2zdiOscdA&pid=News&w=640": {
   "w": 640,
   "h": 360,
@@ -6718,6 +6718,12 @@
  "https://www.bing.com/th?id=ONUT.bvpW-rm1t62Sz0CnjhS4yg&pid=News&w=768": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.dCwxrW7AcUXqNQhlXjtKZg&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
   "target": 720,
   "v": 3
  },
@@ -6789,12 +6795,6 @@
    0.342,
    0.668
   ]
- },
- "https://www.bing.com/th?id=ONUT.jJeOAmmU2WYbJqC8Kh1bgQ&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kjxQyVsvR3NO8FIwoPNkDQ&pid=News&w=1200": {
   "w": 700,
@@ -7127,6 +7127,57 @@
    0.45,
    0.734,
    0.656
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.znGYRxdbCXDM5eyDj2RIGg&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.516,
+  "local": "pics/50dec816a48c4049.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    2,
+    2,
+    5,
+    22,
+    41,
+    4,
+    5,
+    5,
+    3,
+    3
+   ],
+   [
+    5,
+    29,
+    28,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+   ]
+  ],
+  "c": "#2f2d29",
+  "k": null,
+  "p": [
+   0.0,
+   0.0,
+   0.804,
+   0.454
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
