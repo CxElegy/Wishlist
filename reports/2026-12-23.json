@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "edit_sig": "723739c22ae6",
+ "edit_sig": "1b3e5fefe2dc",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -751,29 +751,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-19",
-     "n": 4,
-     "source": "games.gg",
-     "title": "Dota 2 Midway of Madness: Difficulties, Cogs and Rewards",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5MTBBUVY5WnlBeXJHTlg1MXBJbnpqRFQ3Ymk4bHlOZndnUklaLVhZd3hhaUVtYzkzVFY4NEQ1ZEFoTDl5TkFFZ1JVcDRiZ25rTWlvMzZjdU9EbE1ZZlpXc1I0TVh5Y0tCZU5qNHNjcw?oc=5"
-    },
-    {
-     "date": "2026-12-16",
-     "n": 5,
-     "source": "GosuGamers",
-     "title": "CasinOK vs Team Lynx Live Score on 2026-12-16 of Dota 2 EPL Masters IV",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2tjVTI4NzNHTzJzUFE3SWVmMl80ZUkzeW9UX0dPbl9XYzUwUnFfdllKMEJSQ20xMGdnZkt5ZXEyTmFPT2pHYS1uUFBmOHJpN3JEMmh6QTdDeTBRUTIxRGxDeUZ5LXBZdkdkTHdjWFRZS0FYXzlpYlo2Mk9UdExuRDA4TnRIZkM0Mngwb1V4UlhfWjlVYkd4UTRYODVJbHN3UGFn?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 6,
-     "source": "Decrypt",
-     "title": "Dota 2: Troll Division vs V (BO3) - Esports Pro Circuit Seed Stage Group B",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcG0tVXUwTWI4am1pZExfTjJlRC1BMTIyYlhzVjlvaEVFSktxdkYtbUFtY19pTVpqY2VaZWNRcFpid0w1aDFwVGF6UHB0SGlyWEg1aTRDQTRaQTB3WXdGSGljUzVSdDFlSm9fQVR1WW02RmEtSk93S01yd19TNDZSMHFlbThRMGRGTXlxQTVsYktfNnpvYUhpM2xzaVpoUWI0U215TzZn?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -785,6 +762,16 @@
      "image_via": "og:image",
      "url": "https://news.18183.com/yxxw/202612/9272272.html",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-19",
+     "headline": "Dota 2 Midway of Madness: Difficulties, Cogs and Rewards",
+     "highlight": "Midway of Madness",
+     "image": "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness-guide&u=tqbf68&v=3",
+     "image_via": "og:image",
+     "url": "https://games.gg/dota-2/guides/dota-2-midway-of-madness-guide/",
+     "weight": "normal"
     }
    ],
    "subtitle": "Dota 2",
