@@ -594,6 +594,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://assets.juksy.com/files/articles/160038/6b2a75f1e6375.jpg": {
+  "w": 1194,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://assets.newsweek.com/wp-content/uploads/2026/12/What-HBO-s-Harry-Potter-Cast-Has-Said-About-J-K-Rowling-s-Views.png?w=1200&crop=1": {
   "w": 1200,
   "h": 799,
@@ -1328,6 +1334,12 @@
   "w": 1220,
   "h": 526,
   "target": 720,
+  "v": 3
+ },
+ "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-geekbench/-1220x526/gsmarena_000.jpg": {
+  "w": 1220,
+  "h": 526,
+  "target": 1280,
   "v": 3
  },
  "https://fictionhorizon.com/wp-content/uploads/2026/11/doomsda.webp": {
@@ -2291,6 +2303,62 @@
   "k": null,
   "p": null
  },
+ "https://img.gamewith.jp/article/thumbnail/gamearticle/7132/rectangle/67799.png?t=1797999176": {
+  "w": 600,
+  "h": 315,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.503,
+  "local": "pics/ba2ec0a3091744a5.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    8,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    7,
+    7,
+    8,
+    4
+   ],
+   [
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    6,
+    13,
+    9
+   ]
+  ],
+  "c": "#888eb1",
+  "k": [
+   0.036,
+   0.851,
+   0.444,
+   0.959
+  ],
+  "p": [
+   0.23,
+   0.082,
+   0.34,
+   0.365
+  ]
+ },
  "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1505116204318443076/origin_1.jpg": {
   "w": 360,
   "h": 203,
@@ -2957,6 +3025,12 @@
   "w": 1728,
   "h": 910,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.gamsgo.com/blog/0af74082-3c34-44d5-bb2e-b33196912ef2.webp": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://media.gamsgo.com/blog/4f20d427-5521-4a4c-b168-62c1314b304b.webp": {
