@@ -1,4 +1,50 @@
 {
+ "http://imgc.eximg.jp/i=https%253A%252F%252Fs.eximg.jp%252Fexnews%252Ffeed%252FFNN%252F79%252FFNN_1508437599011947031%252FFNN_1508437599011947031_1.jpg,zoom=560x320,quality=100,type=jpg": {
+  "w": 560,
+  "h": 316,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.598,
+  "local": "pics/96e6735ff3885a4a.webp",
+  "out": [
+   1280,
+   722
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    3,
+    3,
+    23,
+    17,
+    6,
+    10,
+    10,
+    11,
+    2,
+    6,
+    6
+   ],
+   [
+    4,
+    5,
+    6,
+    19,
+    7,
+    3,
+    6,
+    16,
+    9,
+    7,
+    9,
+    8
+   ]
+  ],
+  "c": "#718b42",
+  "k": null,
+  "p": null
+ },
  "http://n.sinaimg.cn/sinakd/sni/137/w1773h2364/20261219/df58-0021fa4781f065d9bbde3584d07ca774.jpg": {
   "w": 1773,
   "h": 2364,
@@ -1604,6 +1650,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hips.hearstapps.com/hmg-prod/images/2eb7f1de-65e5-4c5e-b524-5a6cb50ec98b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*": {
+  "w": 1200,
+  "h": 600,
+  "target": 1280,
+  "v": 3
+ },
  "https://hk.on.cc/hk/bkn/cnt/entertainment/20261217/photo/bkn-20261217140125343-1217_00862_001_02b.jpg?20261217145428": {
   "w": 780,
   "h": 1026,
@@ -1686,7 +1738,7 @@
  "https://image.enuchi.jp/upload/20261223/images/thumb_shobido_pandorobou_pet.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://image.fnnews.com/resource/media/image/2026/12/23/202612231426171218_e.jpg": {
@@ -1871,6 +1923,12 @@
   "v": 3
  },
  "https://image.sunmedia.tw/banners/305950ea-8891-4f48-8dfc-20fad1b22f56.jpeg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.sunmedia.tw/banners/54d71a94-8383-43e1-a783-67ce807a5880.jpeg": {
   "w": 1200,
   "h": 685,
   "target": 720,
@@ -2324,12 +2382,6 @@
  "https://img.biggo.com/S6E51FPGWoIT-QhU2zvL5cEBGtTxjFn7YzUHsqUAcjQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QyZDE4OWE5LTY5NTctNGZkYy1hYTkxLTA1MjNjMmNiZDU2OF8xNzk3OTM3MDk2X2RlZmF1bHQuanBn.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://img.biggo.com/ar-sgskzl7QcwnBowFYfTMHtgyrjWNTrwXDMs8t64is/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QzNWM3NjBhLTY2MjktNDI0MC05YTk1LTcyZmIzMGRiZjQ0Ml8xNzk3Nzg0NTg3X2RlZmF1bHQud2VicA.jpg": {
-  "w": 1200,
-  "h": 583,
   "target": 1280,
   "v": 3
  },
@@ -3219,6 +3271,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.image.infoseek.co.jp/isnews/photos/bsn/bsn_3178228_0-enlarge.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4153401_0-enlarge.jpg": {
   "w": 2448,
   "h": 2032,
@@ -3290,13 +3348,6 @@
   "h": 628,
   "target": 1280,
   "v": 3
- },
- "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_rA53s3XjyHNiYIVxyEMo7ETvKgEvdvxuZ2YtsReZoE2QLbaRKlbzRTDRv0vcu4ZDngzAMa3-8_p5NA_M-BSBPKbNHh3kj3NksTQoXvdyRN": {
-  "w": 562,
-  "h": 702,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.335
  },
  "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4ySAOqG1LLVxX7CF646SmdDzfxvPRqNlP7b8zHii-IqyXSb2lAwUWjorygKOhnv6CuHlJUTADWo7odg7wyPNnOPuDDQCXjXbD1jNjd1OWAc3mvadWPArC0XKNj0F38i0Bw==": {
   "w": 934,
@@ -3554,50 +3605,55 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/28517/127165_615.jpg": {
+ "https://news.walkerplus.com/article/207076/1262581_615.jpg": {
   "w": 615,
-  "h": 267,
+  "h": 410,
   "target": 1280,
   "v": 3,
-  "blur": 0.44,
-  "local": "pics/731f3f9f1dc87418.webp",
+  "blur": 0.455,
+  "local": "pics/9029c5c1e271a332.webp",
   "out": [
    1280,
-   556
+   853
   ],
   "why": "看不清",
   "m": [
    [
-    0,
-    0,
+    3,
+    2,
+    2,
+    5,
+    7,
     8,
-    18,
+    11,
     12,
-    10,
+    12,
+    12,
     14,
-    19,
-    14,
-    6,
-    0,
-    0
+    13
    ],
    [
-    0,
-    0,
-    1,
+    8,
+    7,
+    7,
     5,
-    15,
-    15,
-    16,
-    16,
-    16,
-    12,
-    3,
-    0
+    5,
+    7,
+    7,
+    7,
+    6,
+    5,
+    4,
+    33
    ]
   ],
-  "c": "#e0d1cd",
-  "k": null,
+  "c": "#d0cd8c",
+  "k": [
+   0.253,
+   0.919,
+   0.994,
+   0.996
+  ],
   "p": null
  },
  "https://news.walkerplus.com/article/49841/268597_615.jpg": {
@@ -4481,6 +4537,56 @@
   "k": null,
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000415-oric-000-1-view.jpg?exp=10800": {
+  "w": 678,
+  "h": 960,
+  "target": 720,
+  "v": 3,
+  "local": "pics/0c70a52f090fd430.webp",
+  "out": [
+   678,
+   960
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    6,
+    7,
+    9,
+    9,
+    10,
+    9,
+    9,
+    9,
+    9,
+    8,
+    8,
+    8
+   ],
+   [
+    9,
+    11,
+    8,
+    9,
+    7,
+    8,
+    10,
+    9,
+    9,
+    11,
+    6,
+    4
+   ]
+  ],
+  "c": "#c1bbd0",
+  "k": [
+   0.151,
+   0.635,
+   0.812,
+   0.949
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00015002-tennisnet-000-1-view.jpg?exp=10800": {
   "w": 2100,
   "h": 1500,
@@ -4737,12 +4843,6 @@
   ],
   "p": null
  },
- "https://newsdig.ismcdn.jp/mwimgs/e/6/1200xm/img_e6b39f39da1b58a94b6919a8752d03bc150713.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://ni.yam.com/20261221/20261221105655-ee9bab468d13c4d8.webp": {
   "w": 800,
   "h": 554,
@@ -4750,9 +4850,9 @@
   "v": 3,
   "blur": 0.364
  },
- "https://ni.yam.com/20261222/54d71a94-8383-43e1-a783-67ce807a5880-83e2c9d4a9b75559.webp": {
-  "w": 1200,
-  "h": 685,
+ "https://ni.yam.com/20261223/pet-prt-56056-277-1-261223005659118-2b276a01d0f8ef69.webp": {
+  "w": 1500,
+  "h": 730,
   "target": 720,
   "v": 3
  },
@@ -4829,12 +4929,6 @@
   "target": 720,
   "v": 3
  },
- "https://picture01.52hrttpic.com/image/infoImage/202607/20/da92db114398846c59c1f951a2bb7decc.jpeg": {
-  "w": 1080,
-  "h": 608,
-  "target": 1280,
-  "v": 3
- },
  "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261218.82817c8978644ac587965bd9605f3df3_R.png": {
   "w": 647,
   "h": 809,
@@ -4850,6 +4944,12 @@
  "https://players.com.ua/wp-content/uploads/2026/12/Gemini_Generated_Image_f567b756673fd-m-ready.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg": {
+  "w": 1200,
+  "h": 1600,
   "target": 720,
   "v": 3
  },
@@ -4988,12 +5088,6 @@
   "w": 980,
   "h": 653,
   "target": 720,
-  "v": 3
- },
- "https://prcdn.freetls.fastly.net/release_image/46804/28/46804-28-e71a4881fd6bb58141e4d5f906fb5fce-2100x2100.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
-  "w": 1260,
-  "h": 1260,
-  "target": 1280,
   "v": 3
  },
  "https://prcdn.freetls.fastly.net/release_image/55787/1105/55787-1105-32183154ee67c7e59f434ffe8e28485b-2198x1602.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
@@ -5284,12 +5378,6 @@
   "target": 720,
   "v": 3
  },
- "https://sammyguru.com/wp-content/uploads/2026/12/samsung-galaxy-tab-s11-256gb-wifi-android-tablet-galaxy-ai-ip68-gray-sammyguru.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://samsungmagazine.eu/wp-content/uploads/2026/04/Aktualizace-cover.jpg": {
   "w": 1900,
   "h": 1425,
@@ -5398,18 +5486,67 @@
   "target": 720,
   "v": 3
  },
- "https://static.sanyonews.jp/image/article/size1/1/a/c/2/1ac2ec86f590b58e40d75365fa1af1e0_1.jpg": {
-  "w": 640,
-  "h": 535,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.408
- },
  "https://static.sanyonews.jp/image/article/size1/1/e/0/d/1e0d2095580507b3e9abebc10c592444_1.jpg": {
   "w": 640,
   "h": 426,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/3/0/e/3/30e36e1abb14ddc5e79734b0291fa558_1.jpg": {
+  "w": 640,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.436,
+  "local": "pics/396093fde1d82329.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    11,
+    9,
+    10,
+    8,
+    7,
+    6,
+    8,
+    9,
+    8,
+    9,
+    8
+   ],
+   [
+    9,
+    13,
+    9,
+    5,
+    6,
+    7,
+    5,
+    9,
+    7,
+    10,
+    15,
+    6
+   ]
+  ],
+  "c": "#c7b28c",
+  "k": [
+   0.05,
+   0.035,
+   0.879,
+   0.951
+  ],
+  "p": [
+   0.201,
+   0.326,
+   0.618,
+   0.836
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
   "w": 640,
@@ -5465,8 +5602,58 @@
  "https://static.sanyonews.jp/image/article/size1/6/0/3/2/6032cfeacda3c113bcd011bb633901b5_1.jpg": {
   "w": 640,
   "h": 501,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.427,
+  "local": "pics/a0bc60d04d68b3d1.webp",
+  "out": [
+   1280,
+   1002
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    7,
+    8,
+    8,
+    16,
+    16,
+    15,
+    11,
+    4,
+    6,
+    5,
+    2
+   ],
+   [
+    0,
+    0,
+    6,
+    11,
+    11,
+    11,
+    11,
+    6,
+    3,
+    9,
+    15,
+    15
+   ]
+  ],
+  "c": "#74645f",
+  "k": [
+   0.833,
+   0.912,
+   0.997,
+   0.972
+  ],
+  "p": [
+   0.187,
+   0.035,
+   0.785,
+   1.0
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/7/a/9/8/7a9874075471c27e646838f53ce747be_1.jpg": {
   "w": 640,
@@ -6144,6 +6331,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.bgr.com/img/gallery/can-your-samsung-galaxy-buds-play-lossless-audio/l-intro-1797022125.jpg": {
+  "w": 1600,
+  "h": 899,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.billboard-japan.com/common/sys/img/news/00000168/168582/image.jpg": {
   "w": 800,
   "h": 534,
@@ -6198,12 +6391,6 @@
  "https://www.bing.com/th?id=ONUT.2_Ebmx2ws7rPYIvFsMFIXQ&pid=News&w=1200": {
   "w": 700,
   "h": 525,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.3goA3GgeX_vRW6erDYhgvQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 367,
   "target": 720,
   "v": 3
  },
@@ -6285,6 +6472,12 @@
  "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650": {
   "w": 650,
   "h": 341,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.D6u-v6KTZM0axd0iFpS-Kw&pid=News&w=1199": {
+  "w": 700,
+  "h": 467,
   "target": 720,
   "v": 3
  },
@@ -6689,6 +6882,57 @@
   "h": 700,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.a1rTkxZW9zQGr2zdiOscdA&pid=News&w=640": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.446,
+  "local": "pics/d3ae58e230b60226.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    11,
+    9,
+    9,
+    8,
+    9,
+    11,
+    8,
+    9,
+    12,
+    10,
+    2
+   ],
+   [
+    1,
+    3,
+    8,
+    9,
+    13,
+    11,
+    13,
+    11,
+    10,
+    10,
+    8,
+    2
+   ]
+  ],
+  "c": "#bacbce",
+  "k": [
+   0.298,
+   0.206,
+   0.69,
+   0.282
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
   "w": 700,
@@ -7217,6 +7461,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.cnet.com/wp-content/uploads/sites/2/DSC01421.jpeg": {
+  "w": 6192,
+  "h": 3480,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/HBOs-Harry-Potter-TV-Show-Gives-Fans-3-New-Ways-to-Experience-the-Magic.jpg?resize=1200,630": {
   "w": 1200,
   "h": 630,
@@ -7386,12 +7636,6 @@
   "w": 1199,
   "h": 675,
   "target": 720,
-  "v": 3
- },
- "https://www.investify.pk/api/og/company/BNL": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://www.joblo.com/wp-content/uploads/2026/05/Stewie-and-Grogu.jpg": {
