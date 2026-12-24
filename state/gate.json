@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-24T01:27:41+00:00",
+ "checked": "2026-12-24T03:18:17+00:00",
  "fired": {
   "at": "2026-12-24T00:41:30+00:00",
   "results": {
@@ -170,8 +170,11 @@
     "MMORPG 新作",
     "The Mandalorian",
     "gelato pique",
+    "lib:NBA",
     "lib:ONE PIECE",
+    "lib:世界最強の魔女、始めました",
     "lib:牧野植物園",
+    "lib:美術館の企画展",
     "猫用品",
     "绝区零"
    ],
@@ -180,11 +183,14 @@
    "need": true,
    "prog": 274,
    "prog_day": "2026-12-24",
-   "ripe": [],
-   "sig": "0896916520c1",
+   "ripe": [
+    "A2O LITE",
+    "The Mandalorian"
+   ],
+   "sig": "00ec2f8a00ce",
    "token_cap": 1000000,
    "tokens_today": 607898,
-   "why": "整理待ちの記事 27 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 53 件（11 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
