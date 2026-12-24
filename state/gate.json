@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-24T12:22:47+00:00",
+ "changed": true,
+ "checked": "2026-12-24T13:31:03+00:00",
  "fired": {
   "at": "2026-12-24T12:22:47+00:00",
   "results": {
@@ -169,7 +169,12 @@
     "A2O LITE",
     "Astrae Oratio",
     "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "The Mandalorian",
+    "dota2",
+    "gelato pique",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
     "lib:ゼルダの伝説",
@@ -179,7 +184,14 @@
     "lib:葬送のフリーレン",
     "lib:鬼滅の刃",
     "あつ森",
-    "星巴克马克杯"
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
    "last_batch": "2026-12-24T09:48:40+00:00",
    "last_error": {},
@@ -187,13 +199,26 @@
    "prog": 484,
    "prog_day": "2026-12-24",
    "ripe": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
-    "あつ森"
+    "gelato pique",
+    "あつ森",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "6a48b45e55f9",
+   "sig": "93001ad27736",
    "token_cap": 1000000,
    "tokens_today": 886713,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 188 件（26 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
