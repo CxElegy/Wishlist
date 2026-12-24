@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-22T07:42:54+00:00",
-"text": "2026-12-22 第 6 バッチを出刊：チェーンソーマン（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 1,307・キャッシュ読み 16.3万・出力 589",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.71,
-"mem_total": 16868700160,
-"mem_free": 16025841664,
-"disk_used": 10548518912,
-"disk_free": 63317102592,
-"disk_total": 73865621504,
-"peak": 524591104
-},
-"batch": 6,
-"boards": [
-"チェーンソーマン"
-],
-"stories": 2,
-"left": 0,
-"edited": 21,
-"run": 1797922735.6364803,
-"tok": {
-"in": 4,
-"cw": 1303,
-"cr": 163225,
-"out": 589,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 165121,
-"secs": 2639,
-"run_tok": {
-"in": 25,
-"cw": 52942,
-"cr": 913816,
-"out": 4224,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-22T09:50:25+00:00",
 "text": "2026-12-22 第 1 バッチを出刊：星巴克马克杯（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.3万・キャッシュ読み 56.7万・出力 2,027",
 "level": "ok",
@@ -2123,5 +2082,46 @@
 "calls": 5,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-24T00:47:43+00:00",
+"text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、Vaundy、dota2、あつ森 ほか 4（10 版面・17 本・残り 6 版面） · token 新規入力 4.5万・キャッシュ読み 40.5万・出力 1,746",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.88,
+"mem_total": 16868499456,
+"mem_free": 15862857728,
+"disk_used": 10519760896,
+"disk_free": 63345860608,
+"disk_total": 73865621504,
+"peak": 710488064
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"Vaundy",
+"dota2",
+"あつ森",
+"ぐでたま",
+"チェーンソーマン",
+"星巴克马克杯",
+"漫威电影"
+],
+"stories": 17,
+"left": 6,
+"edited": 17,
+"run": null,
+"tok": {
+"in": 14,
+"cw": 45310,
+"cr": 404547,
+"out": 1746,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 451617
 }
 ]

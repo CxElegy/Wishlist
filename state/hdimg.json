@@ -4805,12 +4805,6 @@
   "target": 1280,
   "v": 3
  },
- "https://people.com/thmb/bX-aiAptvR9yzyWqJwM1DJSy4k0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Harry-Potter-set-visit-2-112426-e13ab358fb0347f8aa2691d88e7f1b4a.jpg": {
-  "w": 1500,
-  "h": 1000,
-  "target": 1280,
-  "v": 3
- },
  "https://perfectworld.tokyo/news/wp-content/uploads/2026/12/8d9aa0aecc23d3bd26a036026479c5f7.png": {
   "w": 1200,
   "h": 1200,
@@ -7139,6 +7133,57 @@
    0.45,
    0.734,
    0.656
+  ]
+ },
+ "https://www.bing.com/th?id=ONUT.znGYRxdbCXDM5eyDj2RIGg&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.516,
+  "local": "pics/50dec816a48c4049.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    2,
+    2,
+    5,
+    22,
+    41,
+    4,
+    5,
+    5,
+    3,
+    3
+   ],
+   [
+    5,
+    29,
+    28,
+    6,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    3
+   ]
+  ],
+  "c": "#2f2d29",
+  "k": null,
+  "p": [
+   0.0,
+   0.0,
+   0.804,
+   0.454
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026121321423525.jpg": {
