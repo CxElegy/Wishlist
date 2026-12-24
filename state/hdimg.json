@@ -1541,6 +1541,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://i1.ytimg.com/vi/h9XklpLrpRs/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "https://i3.gamebiz.jp/media/0643f701-ce92-4d9d-8178-c84330c73068.jpg": {
   "w": 800,
   "h": 450,
@@ -1804,12 +1810,6 @@
  "https://images.thedirect.com/media/article_full/avengers-doomsdays-historic-rotten-tomatoes-score-is-the-worst-case-scenari_4ziFatW.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/LADAKH23-1797501044950.jpg": {
-  "w": 2000,
-  "h": 1000,
   "target": 720,
   "v": 3
  },
@@ -2156,15 +2156,15 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2keC8q.img": {
-  "w": 946,
-  "h": 532,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kejB3.img": {
   "w": 1200,
   "h": 808,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kfce1.img": {
+  "w": 946,
+  "h": 532,
   "target": 720,
   "v": 3
  },
@@ -5139,13 +5139,6 @@
    0.35
   ]
  },
- "https://q8.itc.cn/images01/20261223/9379148a357e4efdb34321da96c9b285.png": {
-  "w": 750,
-  "h": 795,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.299
- },
  "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/marvel-comics-supervillain-doctor-doom-122126-1200x630.jpg": {
   "w": 1200,
   "h": 630,
@@ -5332,12 +5325,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static.gamsgocdn.com/image/6c3711be7311eca84264b97eac463371.webp": {
-  "w": 1672,
-  "h": 941,
-  "target": 720,
-  "v": 3
- },
  "https://static.gamsgocdn.com/image/917b2f1132a6430c12255253aa98dee3.webp": {
   "w": 900,
   "h": 473,
@@ -5360,6 +5347,12 @@
   "w": 1920,
   "h": 1349,
   "target": 1280,
+  "v": 3
+ },
+ "https://static.invenglobal.com/upload/image/2026/12/23/i1798043767874054.jpeg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
   "v": 3
  },
  "https://static.sanyonews.jp/image/article/size1/0/d/d/e/0ddeb8507dc4512b73f1d74d7b12d868_1.jpg": {
@@ -6207,12 +6200,6 @@
    0.534
   ]
  },
- "https://www.bing.com/th?id=ONUT.2_Ebmx2ws7rPYIvFsMFIXQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6289,18 +6276,6 @@
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650": {
-  "w": 650,
-  "h": 341,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.DYJIZAmKwWd62EJhKVnHeA&pid=News&w=1024": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6764,6 +6739,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.fwYJ0IWj26EGlAcjuOlokg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
@@ -6827,9 +6808,9 @@
    0.668
   ]
  },
- "https://www.bing.com/th?id=ONUT.kjxQyVsvR3NO8FIwoPNkDQ&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.jX8IbLwgSUv1_hWV9CAewQ&pid=News&w=865": {
   "w": 700,
-  "h": 466,
+  "h": 492,
   "target": 720,
   "v": 3
  },
@@ -6998,6 +6979,18 @@
    0.788,
    0.718
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.sNjrkkTegvgVk6rVpALVJg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.srbIrNmESgXechmaLYzM6w&pid=News&w=640": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.u8SgPJdWjDRvwW1eKnobNQ&pid=News&w=480": {
   "w": 480,
@@ -7515,6 +7508,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.kpopmonster.jp/wp-content/uploads/2026/12/01.webp": {
+  "w": 1200,
+  "h": 965,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit01-2.webp": {
   "w": 1200,
   "h": 744,
@@ -7530,12 +7529,6 @@
  "https://www.kpopmonster.jp/wp-content/uploads/2026/12/illit_break_even_eyecatch.webp": {
   "w": 1200,
   "h": 801,
-  "target": 1280,
-  "v": 3
- },
- "https://www.kpopmonster.jp/wp-content/uploads/2026/12/moka_test.webp": {
-  "w": 1200,
-  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -7567,6 +7560,12 @@
   "w": 1280,
   "h": 706,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/mori-goods-261224_000.jpg": {
+  "w": 768,
+  "h": 432,
+  "target": 720,
   "v": 3
  },
  "https://www.nhk.or.jp/kouhaku/assets/images/og/white_vaundy.jpg": {
@@ -7675,12 +7674,6 @@
  "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-18-image-10.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://www.thenews.com.pk/assets/uploads/2026-12-23/1428799_103815_updates.jpg": {
-  "w": 1200,
-  "h": 686,
   "target": 720,
   "v": 3
  },
