@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-23T23:38:45+00:00",
+ "changed": true,
+ "checked": "2026-12-24T00:18:19+00:00",
  "fired": {
   "at": "2026-12-23T23:38:45+00:00",
   "results": {
@@ -169,31 +169,26 @@
     "A2O LITE",
     "ILLIT",
     "The Mandalorian",
-    "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:転生したら剣でした 第2期",
-    "lib:鬼滅の刃",
-    "滑雪",
-    "绝区零"
+    "lib:BTS",
+    "lib:F1",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:サッカー日本代表",
+    "lib:スプラトゥーン3",
+    "lib:大相撲",
+    "lib:大谷翔平",
+    "滑雪"
    ],
-   "last_batch": "2026-12-23T22:53:39+00:00",
+   "last_batch": "2026-12-23T23:47:41+00:00",
    "last_error": {},
    "need": true,
-   "prog": 204,
+   "prog": 215,
    "prog_day": "2026-12-24",
-   "ripe": [
-    "gelato pique",
-    "绝区零"
-   ],
-   "sig": "4adfe519199f",
+   "ripe": [],
+   "sig": "bcf9971b3220",
    "token_cap": 1000000,
-   "tokens_today": 185918,
-   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 229857,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -613,12 +608,12 @@
    "runs": 12
   },
   "2026-12-24": {
-   "batches": 19,
-   "cr": 3997845,
-   "cw": 167450,
-   "in": 113,
-   "out": 18355,
-   "runs": 3
+   "batches": 21,
+   "cr": 4268437,
+   "cw": 209678,
+   "in": 123,
+   "out": 20056,
+   "runs": 4
   }
  }
 }
