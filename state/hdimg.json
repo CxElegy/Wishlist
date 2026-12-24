@@ -85,6 +85,57 @@
   "target": 720,
   "v": 3
  },
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ikav76uryfj317f0qfk68.jpg": {
+  "w": 1563,
+  "h": 951,
+  "target": 720,
+  "v": 3,
+  "local": "pics/495917331a8a1fde.webp",
+  "out": [
+   1280,
+   779
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    9,
+    10,
+    11,
+    10,
+    8,
+    9,
+    13,
+    8,
+    2,
+    6,
+    6
+   ],
+   [
+    1,
+    5,
+    9,
+    6,
+    15,
+    23,
+    1,
+    21,
+    7,
+    3,
+    3,
+    6
+   ]
+  ],
+  "c": "#2a343a",
+  "k": [
+   0.019,
+   0.074,
+   1.0,
+   0.997
+  ],
+  "p": null
+ },
  "http://wx2.sinaimg.cn/middle/006ZneWLly1ikbabknc4jj31ox5ipb29.jpg": {
   "w": 2000,
   "h": 6523,
@@ -717,6 +768,13 @@
   "v": 3,
   "blur": 0.385
  },
+ "https://cdn.ebn.co.kr/news/photo/202612/1735172_772409_2756.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.382
+ },
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/ADATA-x-Chainsaw-Man-Collab-1.webp": {
   "w": 1920,
   "h": 1080,
@@ -886,6 +944,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://collabo-cafe.com/wp-content/uploads/zenless-shop-tieup-miraiya-shoten-fair-2026-featured.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://comicbook.com/wp-content/images/png/google-g.png": {
@@ -2083,6 +2147,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kejB3.img": {
+  "w": 1200,
+  "h": 808,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kf4Vy.img": {
   "w": 1456,
   "h": 819,
@@ -2093,6 +2163,12 @@
   "w": 946,
   "h": 532,
   "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khfSY.img": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khi3D.img": {
@@ -2118,6 +2194,13 @@
   "h": 484,
   "target": 1280,
   "v": 3
+ },
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2kfDdP.img": {
+  "w": 584,
+  "h": 793,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.384
  },
  "https://img.18183.com/image/2026/12/18/dfb12f88c8a2509b6144cb82bed38806.jpg@q_80": {
   "w": 1269,
@@ -2422,6 +2505,12 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/entabe/m_entabe-62327.jpg": {
   "w": 640,
   "h": 480,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/gtv/m_gtv-kVbNIs1oqOY.jpg": {
+  "w": 480,
+  "h": 360,
   "target": 720,
   "v": 3
  },
@@ -2777,10 +2866,10 @@
   "target": 720,
   "v": 3
  },
- "https://kahoku.news/images/2026/12/24/JY77S412RXKHN/001_size7.jpg?timestamp=20261225013246": {
+ "https://kahoku.news/images/2026/12/24/JY77S412RXKHN/001_size7.jpg?timestamp=20261225015949": {
   "w": 1200,
   "h": 901,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://korepo.com/wp-content/uploads/2026/12/f991d903eb4278a0a18b6a120d065653.jpg": {
@@ -2981,6 +3070,12 @@
   "target": 720,
   "v": 3
  },
+ "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4164707_0-enlarge.jpg": {
+  "w": 1200,
+  "h": 700,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3257385_0-enlarge.jpg": {
   "w": 1200,
   "h": 800,
@@ -3027,12 +3122,6 @@
   "w": 850,
   "h": 446,
   "target": 1280,
-  "v": 3
- },
- "https://memeburn.com/wp-content/uploads/2026/12/Galaxy-S27-Pro-vs-Galaxy-S27-The-New-Model-Makes-the-Plus-Hard-to-Justify.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
   "v": 3
  },
  "https://metromode.se/files/2026/12/harry-potter-serien-bojkott-stora-salen-hero.jpg": {
@@ -6358,6 +6447,12 @@
    0.833
   ]
  },
+ "https://www.bing.com/th?id=ONUT.K-GU0Wb3syVT3hMqVZJ27w&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.K1qgFrWZCiN0zXFS6MBbYA&pid=News&w=600": {
   "w": 600,
   "h": 338,
@@ -6648,6 +6743,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.387
+ },
+ "https://www.bing.com/th?id=ONUT.Z_wgwFKFMyHnwAuQkGdtDw&pid=News&w=1200": {
+  "w": 700,
+  "h": 392,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.453,
+  "local": "pics/637840a12cb61e59.webp",
+  "out": [
+   1280,
+   717
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    5,
+    3,
+    3,
+    4,
+    2,
+    10,
+    13,
+    13,
+    18,
+    18,
+    11
+   ],
+   [
+    6,
+    7,
+    9,
+    8,
+    12,
+    5,
+    6,
+    4,
+    11,
+    15,
+    14,
+    3
+   ]
+  ],
+  "c": "#d1a994",
+  "k": null,
+  "p": [
+   0.638,
+   0.444,
+   0.742,
+   0.67
+  ]
  },
  "https://www.bing.com/th?id=ONUT.ZukFK-Tg5dl9J87Vb9Gvew&pid=News&w=536": {
   "w": 536,
@@ -7402,12 +7548,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.yXbWb0_j5tIyrj3IHd2SSg&pid=News&w=781": {
-  "w": 700,
-  "h": 343,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.ym5x_bLXywu5wPFBlz1c6g&pid=News&w=768": {
   "w": 700,
   "h": 391,
@@ -7588,6 +7728,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.fanbolt.com/main/webp-express/webp-images/uploads/2026/12/from-season-4-jack-bender-harold-perrineau-bts-1200x750-1.jpg.webp": {
+  "w": 1200,
+  "h": 750,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.fashion-press.net//img/news/147357/zDY.jpg": {
   "w": 1187,
   "h": 900,
@@ -7699,8 +7845,9 @@
  "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/mori-goods-261224_000.jpg": {
   "w": 768,
   "h": 432,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.356
  },
  "https://www.nhk.or.jp/kouhaku/assets/images/og/white_vaundy.jpg": {
   "w": 1200,

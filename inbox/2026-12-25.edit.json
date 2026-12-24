@@ -1,6 +1,6 @@
 {
  "_covered": {
-  "猫用品": 4
+  "Astrae Oratio": 1
  },
  "漫威电影": [
   {
@@ -443,6 +443,143 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Jon Favreau says The Mandalorian is in pre-production",
+   "highlight": "in pre-production",
+   "blurb": "Jon Favreau says The Mandalorian is already in pre-production and that he has been looking at art for the next chapter.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Valve starts handing out 10-year bans to Dota 2 bug abusers and cheaters after patching gold dupe vulnerability",
+   "highlight": "10-year bans",
+   "blurb": "Valve is handing out 10-year bans to Dota 2 bug abusers and cheaters after patching the gold dupe vulnerability.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "How to get Divine augments from Rubick in Midway of Madness. Secret augment tier guide in Dota 2",
+   "highlight": "Divine augments",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "完美DOTA2年度报告今日上线：1.78亿场对局里，藏着你的2026",
+   "highlight": "年度报告今日上线",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "宮城・大崎の上野々スキー場が雪不足で今季の営業を休止",
+   "highlight": "今季の営業を休止",
+   "blurb": "宮城県大崎市の上野々スキー場が、雪不足のため今季の営業を休止する。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "＜スキー場情報2026-2027＞ 野沢温泉マウンテンリゾート（長野県野沢温泉村）",
+   "highlight": "野沢温泉マウンテンリゾート",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "スキー場にサンタ登場 子どもたちにお菓子プレゼント 群馬・草津町",
+   "highlight": "サンタ登場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "A2O LITE": [],
+ "あつ森": [
+  {
+   "headline": "エンスカイより『あつまれ どうぶつの森』のスタッキングマグが2027年2月に再登場！ 全3種のラインナップ",
+   "highlight": "2027年2月に再登場",
+   "blurb": "エンスカイの『あつまれ どうぶつの森』スタッキングマグが2027年2月に再登場。全3種。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://www.ndw.jp/ndw/wordpress/wp-content/uploads/2026/12/mori-goods-261224_000.jpg"
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "【スタバ】2027年の干支「ひつじ」グッズが登場! 日本初の干支リユーザブルカップやベアリスタ、マグなど全18種",
+   "highlight": "12月26日",
+   "blurb": "スターバックスが12月26日に2027年の干支「ひつじ」グッズ全18種を発売。日本初の干支リユーザブルカップ（600円）やひつじ姿のベアリスタ、マグが登場する。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "event": {
+    "date": "2026-12-26",
+    "label": "発売日"
+   },
+   "price": {
+    "now": "¥600"
+   },
+   "image": "https://www.bing.com/th?id=ONUT.Z_wgwFKFMyHnwAuQkGdtDw&pid=News&w=1200"
+  },
+  {
+   "headline": "スタバの“ブラックマグ“が好評！ 「陶器より断然軽い」",
+   "highlight": "ブラックマグ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "ゼンレスゾーンゼロ × 未来屋書店 12月26日よりフェア開催!",
+   "highlight": "12月26日よりフェア開催",
+   "blurb": "ゼンレスゾーンゼロと未来屋書店のコラボフェアが12月26日から開催。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2026-12-26",
+    "label": "フェア開始",
+    "place": "未来屋書店"
+   }
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "중국 독주 서브컬처 시장…엔씨 '아스오라'로 반격",
+   "highlight": "엔씨 '아스오라'로 반격",
+   "blurb": "중국이 독주하는 서브컬처 게임 시장에서 엔씨가 '아스오라'로 반격에 나선다.",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]
