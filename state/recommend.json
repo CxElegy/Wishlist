@@ -13,7 +13,6 @@
  "images": {
   "https://3c.ltn.com.tw/news/68730": "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080",
   "https://80.lv/articles/studio-behind-crimson-desert-released-gameplay-trailer-for-its-pok-mon-style-open-world-adventure": "https://cdn.80.lv/api/upload/meta/51546/images/6b25223c90772/contain_1200x630.jpg",
-  "https://ascii.jp/elem/000/004/463/4463402/": "https://ascii.jp/img/2026/12/23/4569542/xl/6f7299d24dd548aa.jpg?20200122",
   "https://biz.chosun.com/distribution/food/2026/12/24/YLMYIQV5JJCR3DJVUQI4S25RDQ/": "https://biz.chosun.com/resizer/v2/5KPEXUN45JB4LDGVVPWVSFYGP4.jpg?auth=ff709c0e069bc7889a2fdd5bbf3fcc0dfa637176c0894db465fa4cdfd6c5985f&width=1169&height=613&smart=true",
   "https://biz.chosun.com/en/en-entertainment/2026/12/22/SUFWQXADCBBXFBS5Q2YL46OZ4E/": "https://www.bing.com/th?id=ONUT.BRXWgqDhwSya94F2fbtvfA&pid=News&w=650",
   "https://cj.sina.cn/articles/view/7879777292/1d5abdc0c06801jhan?froms=ggmp&vt=4": "https://k.sinaimg.cn/n/default/f8781c75/20260807/shouji_016.jpeg/w700d1q75cms.jpg",
@@ -77,7 +76,8 @@
   "https://www.womenshealthmag.com/jp/culture/a74635602/starbucks-bearista-cup-car-seat-cupholder-20261220/": "https://hips.hearstapps.com/hmg-prod/images/46607ef6-3605-415c-a3c1-96a8ad7496c1.jpeg?crop=0.567xw:0.638xh;0.259xw,0.322xh&resize=1200:*",
   "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ella-ivy-her-content-journey-230411694.html": "https://www.bing.com/th?id=ONUT.ku36ro853bbnicOMpCBb9Q&pid=News&w=1200",
   "https://x.com/intent/like?tweet_id=2134454193591308663": null,
-  "https://xtrend.nikkei.com/atcl/contents/18/01427/": "https://xtrend.nikkei.com/atcl/contents/18/01427/nxr_m.jpg"
+  "https://xtrend.nikkei.com/atcl/contents/18/01427/": "https://xtrend.nikkei.com/atcl/contents/18/01427/nxr_m.jpg",
+  "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/LADAKH23-1797501044950.jpg"
  },
  "picks": [
   {
@@ -916,35 +916,6 @@
   {
    "batch": 1,
    "because": "猫用品",
-   "date": "2026-12-24",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://ascii.jp/img/2026/12/23/4569542/xl/6f7299d24dd548aa.jpg?20200122",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "ASCII.jp",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "犬の認知機能やネコの腎臓病治療に「知財」が貢献！ 特許庁広報誌「とっきょ」Vol.71「『家族』や『パートナー』へと進化する関係 知財が見守る人とペットの新しい絆」",
-   "url": "https://ascii.jp/elem/000/004/463/4463402/",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 1,
-   "because": "猫用品",
    "date": "2026-12-23",
    "hits": [],
    "image": null,
@@ -1025,6 +996,27 @@
    "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
    "words": [],
    "work": "GTA 6"
+  },
+  {
+   "batch": 1,
+   "because": "猫用品",
+   "date": "2026-12-23",
+   "hits": [],
+   "image": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/LADAKH23-1797501044950.jpg",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "YourStory.com",
+   "taste": [
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "From pet sherwanis to premium cat food: India's pet shopping trends in 2026",
+   "url": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026",
+   "words": [],
+   "work": "猫用品"
   },
   {
    "batch": 2,
@@ -1707,11 +1699,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [

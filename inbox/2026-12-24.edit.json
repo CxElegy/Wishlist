@@ -121,19 +121,19 @@
   "漫威电影": 106,
   "GTA 6": 48,
   "哈利波特剧集": 18,
-  "MMORPG 新作": 8,
+  "MMORPG 新作": 12,
   "三星手机": 20,
   "周杰伦": 23,
   "绝区零": 12,
   "ぐでたま": 5,
-  "チェーンソーマン": 7,
+  "チェーンソーマン": 10,
   "FROM": 8,
-  "ILLIT": 6,
+  "ILLIT": 10,
   "滑雪": 6,
   "Astrae Oratio": 1,
   "星巴克马克杯": 1,
   "dota2": 3,
-  "猫用品": 1,
+  "猫用品": 4,
   "gelato pique": 1,
   "A2O LITE": 1,
   "The Mandalorian": 1
@@ -325,6 +325,33 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  },
+  {
+   "headline": "엔씨, 2027년까지 신작 10종 글로벌 출시…김택진 단독대표 체제 전환",
+   "highlight": "신작 10종",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
+  },
+  {
+   "headline": "《New World》存續專案 Project Azoth 收到法律通知中止 團隊轉做原創 MMORPG",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "Journey of revenge begins, mobile MMO Cheonma: Avengers officially released",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
@@ -554,6 +581,16 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "MAPPA Highlights 13 of Its 2026 Animation Productions in Special Video Featuring Jujutsu Kaisen, Chainsaw Man, and Hell's Paradise",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    8
+   ]
   }
  ],
  "FROM": [
@@ -610,6 +647,28 @@
     6,
     5
    ]
+  },
+  {
+   "headline": "ILLIT モカがサプライズ登場！ ５人そろったクリスマス特別映像を公開、活動再開を発表して以来初の公式コンテンツに",
+   "highlight": "活動再開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "TXT、ILLITら出演！12月28日放送「発表！今年イチバン聴いた歌」タイムテーブル解禁",
+   "highlight": "12月28日",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ],
+   "event": {
+    "date": "2026-12-28",
+    "label": "放送"
+   }
   }
  ],
  "滑雪": [
@@ -674,7 +733,27 @@
    ]
   }
  ],
- "猫用品": [],
+ "猫用品": [
+  {
+   "headline": "猫の療法食は獣医師の診断に基づき単独で与えることが不可欠",
+   "highlight": "獣医師の診断",
+   "blurb": "猫の療法食は、獣医師の診断に基づいて単独で与えることが重要だと伝えている。",
+   "weight": "lead",
+   "refs": [
+    4,
+    2
+   ]
+  },
+  {
+   "headline": "犬の認知機能やネコの腎臓病治療に「知財」が貢献！ 特許庁広報誌「とっきょ」Vol.71",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "gelato pique": [
   {
    "headline": "スヌーピー×ジェラピケの新作コラボアイテムが登場！おうち時間を幸せにするルームウェアをももクロが着こなす",
