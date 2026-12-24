@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-22T14:04:12+00:00",
-"text": "2026-12-22 第 3 バッチを出刊：MMORPG 新作（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 2,318・キャッシュ読み 17.7万・出力 616",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.36,
-"mem_total": 16868696064,
-"mem_free": 16038588416,
-"disk_used": 10526064640,
-"disk_free": 63339556864,
-"disk_total": 73865621504,
-"peak": 499974144
-},
-"batch": 3,
-"boards": [
-"MMORPG 新作"
-],
-"stories": 3,
-"left": 0,
-"edited": 23,
-"run": 1797946694.837072,
-"tok": {
-"in": 3,
-"cw": 2315,
-"cr": 176782,
-"out": 616,
-"calls": 2,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 179716,
-"secs": 1558,
-"run_tok": {
-"in": 34,
-"cw": 60419,
-"cr": 1328957,
-"out": 6569,
-"calls": 18,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-22T20:38:12+00:00",
 "text": "2026-12-23 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 8 版面） · token 新規入力 5.7万・キャッシュ読み 69.9万・出力 5,220",
 "level": "ok",
@@ -2161,5 +2120,52 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 1035167
+},
+{
+"at": "2026-12-24T01:15:36+00:00",
+"text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、Vaundy ほか 10（16 版面・44 本・今日の整理待ちは全部終わり） · token 新規入力 5.4万・キャッシュ読み 105.4万・出力 4,921",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.61,
+"mem_total": 16868499456,
+"mem_free": 16046239744,
+"disk_used": 10548621312,
+"disk_free": 63317000192,
+"disk_total": 73865621504,
+"peak": 517373952
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"Vaundy",
+"dota2",
+"あつ森",
+"ぐでたま",
+"チェーンソーマン",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"星巴克马克杯",
+"滑雪",
+"漫威电影"
+],
+"stories": 44,
+"left": 0,
+"edited": 17,
+"run": null,
+"tok": {
+"in": 31,
+"cw": 54181,
+"cr": 1053783,
+"out": 4921,
+"calls": 16,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1112916
 }
 ]
