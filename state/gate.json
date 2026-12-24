@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-24T07:18:07+00:00",
+ "checked": "2026-12-24T08:17:57+00:00",
  "fired": {
   "at": "2026-12-24T06:14:25+00:00",
   "results": {
@@ -188,11 +188,15 @@
    "need": true,
    "prog": 405,
    "prog_day": "2026-12-24",
-   "ripe": [],
-   "sig": "de4c9dee79f3",
+   "ripe": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM"
+   ],
+   "sig": "436e32c02625",
    "token_cap": 1000000,
    "tokens_today": 777814,
-   "why": "整理待ちの記事 105 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 105 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
