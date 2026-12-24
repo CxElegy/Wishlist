@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-24T16:38:18+00:00",
+ "checked": "2026-12-24T17:32:29+00:00",
  "fired": {
   "at": "2026-12-24T16:38:18+00:00",
   "results": {
@@ -169,88 +169,48 @@
     "sig": "9586cf56bfce"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:【推しの子】",
-    "lib:ゼルダの伝説",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:Ado",
+    "lib:BTS",
+    "lib:F1",
+    "lib:King Gnu",
+    "lib:サッカー日本代表",
+    "lib:スプラトゥーン3",
+    "lib:大相撲",
+    "lib:大谷翔平"
    ],
-   "last_batch": "2026-12-24T09:48:40+00:00",
+   "last_batch": "2026-12-24T17:03:58+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 9,
    "prog_day": "2026-12-25",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
-    "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
-   ],
-   "sig": "9586cf56bfce",
+   "ripe": [],
+   "sig": "22458e74dc1c",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 243 件（27 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 88043,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
     "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
     "哈利波特剧集",
     "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零",
-    "Vaundy",
-    "ぐでたま",
-    "A2O LITE"
+    "绝区零"
    ],
-   "need": true,
-   "sig": "8b8c72a0758b",
-   "waiting": [
-    "FROM",
-    "The Mandalorian"
-   ],
-   "why": "足りない 12 版面（Actions で Python が埋める）・失敗 2 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -653,6 +613,14 @@
    "in": 414,
    "out": 62979,
    "runs": 16
+  },
+  "2026-12-25": {
+   "batches": 4,
+   "cr": 2733455,
+   "cw": 75308,
+   "in": 64,
+   "out": 12671,
+   "runs": 1
   }
  }
 }
