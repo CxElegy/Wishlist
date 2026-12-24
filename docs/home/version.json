@@ -1,32 +1,32 @@
 {
- "admin": "5149b46d9cd7",
- "admin-ai": "86c41a27ac7f",
+ "admin": "18de2ae2b474",
+ "admin-ai": "d5455715d2ac",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "2eb0dc48"
+   "fdddda80"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "99bf81fb"
+   "3c62f90e"
   ]
  },
- "admin-boards": "90ae2a993e7e",
+ "admin-boards": "bdd19adfaa5f",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "5b78c5c1"
+   "b621f784"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "f9ff391abdba",
+ "admin-emblem": "2792a571e8ea",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "eddb8af4"
+   "7af5705c"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "572895f34101",
+ "admin-now": "fcfc7c29956d",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "e97c57b7"
+   "db302860"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "9b3aa34a"
+   "1129490b"
   ],
   "term-panel": [
    "ライブログ",
-   "4f4168e5"
+   "33939e14"
   ]
  },
- "admin-system": "e7082b1aaa86",
+ "admin-system": "e5434fab4a26",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "c4f54186"
+   "ec5a7071"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "b5e98009"
+   "f07c3b65"
   ]
  },
  "admin_marks": {},
- "heat": "0e21b6495821",
+ "heat": "7836b9835b22",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "cad9a748"
+   "0cb39ecc"
   ],
   "ranking": [
    "ランキング",
-   "3784953c"
+   "f07b90cd"
   ]
  },
- "index": "3d962112c78c",
+ "index": "1bcec0374bd7",
  "index_marks": {
   "front": [
    "トップ",
-   "7d0a70ed"
+   "d409b81d"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "33574135"
+   "8196aa39"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -137,7 +137,7 @@
   ],
   "w-6676e624": [
    "三星手机",
-   "fcc779ec"
+   "9329912e"
   ],
   "w-79b3c280": [
    "滑雪",
@@ -196,6 +196,6 @@
    "48578dc1"
   ]
  },
- "updated": "12.25 02:03",
+ "updated": "12.25 02:29",
  "wishlist": "2caacfd7af52"
 }

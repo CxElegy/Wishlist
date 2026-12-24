@@ -479,8 +479,8 @@
      "date": "2026-12-24",
      "headline": "Galaxy S27 Pro: The New Model Makes the Plus Hard to Justify",
      "highlight": "Hard to Justify",
-     "image": "https://www.bing.com/th?id=ONUT.K-GU0Wb3syVT3hMqVZJ27w&pid=News&w=1200",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "https://memeburn.com/wp-content/uploads/2026/12/Galaxy-S27-Pro-vs-Galaxy-S27-The-New-Model-Makes-the-Plus-Hard-to-Justify.jpg",
+     "image_via": "og:image",
      "url": "https://memeburn.com/galaxy-s27-pro-the-new-model-makes-the-plus-hard-to-justify/",
      "weight": "normal"
     }
@@ -548,6 +548,55 @@
     "bg": "#FFF6F3",
     "fg": "#5A4049",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "name": "ぐでたま",
+   "section": "好物",
+   "stories": [
+    {
+     "blurb": "",
+     "date": "2026-12-23",
+     "headline": "＜画像1 / 7＞店頭が“ぐでたま”だらけ！ローソン春の新商品続々登場",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/56484/311454_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/56484/image311454.html",
+     "weight": "hero"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "＜画像1 / 2＞“ぐでたま哲学キャンディ”第二弾が登場！",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/63163/351953_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/63163/image351953.html",
+     "weight": "hero"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-20",
+     "headline": "＜画像1 / 7＞“ぐでたま”を丸かじり！コラボメニュー満載の期間限定カフェがオープン",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/50773/274537_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/50773/image274537.html",
+     "weight": "hero"
+    }
+   ],
+   "subtitle": "Gudetama",
+   "theme": {
+    "accent": "#885D0C",
+    "alt_accent": "#EEB444",
+    "alt_bg": "#211C12",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7F2E9",
+    "fg": "#1E1A18",
+    "font": "sans",
     "split": true
    }
   },
@@ -957,31 +1006,6 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
-   }
-  },
-  {
-   "cover": null,
-   "facts": [],
-   "last": {
-    "date": "2026-12-24",
-    "headline": "テーマはトロピカルリゾート！なんばパークス「ぐでたま」コラボカフェ",
-    "url": "https://www.walkerplus.com/article/114103/image628734.html"
-   },
-   "name": "ぐでたま",
-   "quiet": true,
-   "section": "好物",
-   "status": "",
-   "stories": [],
-   "subtitle": "Gudetama",
-   "theme": {
-    "accent": "#885D0C",
-    "alt_accent": "#EEB444",
-    "alt_bg": "#211C12",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7F2E9",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
    }
   },
   {
