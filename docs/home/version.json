@@ -1,32 +1,32 @@
 {
- "admin": "6ee8c971eb83",
- "admin-ai": "9a8123a724bf",
+ "admin": "65436d83aeb5",
+ "admin-ai": "9158502c95c5",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "fdb76006"
+   "c9681e30"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "6221728d"
+   "3bcb0b63"
   ]
  },
- "admin-boards": "2ed8e261038c",
+ "admin-boards": "85dee9f5fca4",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "5ae1ed24"
+   "428c924f"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "356313e43d02",
+ "admin-emblem": "4bbcd2097084",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "d1162aba"
+   "963d67f6"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "c9e8b601f625",
+ "admin-now": "223943d92965",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "1fa24bd9"
+   "0311d337"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "5d4a9848"
+   "d033fcf5"
   ],
   "term-panel": [
    "ライブログ",
-   "3bcc7725"
+   "6e1ca848"
   ]
  },
- "admin-system": "9b0e0cdf45a7",
+ "admin-system": "4f0062bbbfc0",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "65a0fe3b"
+   "68d315d6"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "c7464fcb"
+   "82c71284"
   ]
  },
  "admin_marks": {},
- "heat": "cac3b149e4d3",
+ "heat": "0edcc01cc00f",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "4f2c44a5"
+   "cb3ccfac"
   ],
   "ranking": [
    "ランキング",
-   "10b112eb"
+   "2507b720"
   ]
  },
- "index": "932001bdcc8a",
+ "index": "2fc326e4a696",
  "index_marks": {
   "front": [
    "トップ",
@@ -141,7 +141,7 @@
   ],
   "w-79b3c280": [
    "滑雪",
-   "48fd6b99"
+   "06472722"
   ],
   "w-7a894105": [
    "周杰伦",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "2e7c1bc5"
+   "d95fde40"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -185,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "d6fd8eb5"
+   "9bc1d51c"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "f6b8812a"
   ]
  },
- "updated": "12.24 21:18",
+ "updated": "12.24 21:31",
  "wishlist": "7facbe6a2f49"
 }
