@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-22T13:59:23+00:00",
-"text": "2026-12-22 第 2 バッチを出刊：滑雪（1 版面・8 本・残り 1 版面） · token 新規入力 3,260・キャッシュ読み 25.4万・出力 1,578",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.63,
-"mem_total": 16868696064,
-"mem_free": 15792566272,
-"disk_used": 10522173440,
-"disk_free": 63343448064,
-"disk_total": 73865621504,
-"peak": 758124544
-},
-"batch": 2,
-"boards": [
-"滑雪"
-],
-"stories": 8,
-"left": 1,
-"edited": 23,
-"run": 1797946694.837072,
-"tok": {
-"in": 6,
-"cw": 3254,
-"cr": 254213,
-"out": 1578,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 259051
-},
-{
 "at": "2026-12-22T14:04:12+00:00",
 "text": "2026-12-22 第 3 バッチを出刊：MMORPG 新作（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 2,318・キャッシュ読み 17.7万・出力 616",
 "level": "ok",
@@ -2147,5 +2115,51 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 958287
+},
+{
+"at": "2026-12-24T01:11:52+00:00",
+"text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、Vaundy、dota2 ほか 9（15 版面・41 本・残り 1 版面） · token 新規入力 5.3万・キャッシュ読み 97.7万・出力 4,469",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.6,
+"mem_total": 16868499456,
+"mem_free": 16025542656,
+"disk_used": 10545053696,
+"disk_free": 63320567808,
+"disk_total": 73865621504,
+"peak": 523993088
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"Vaundy",
+"dota2",
+"あつ森",
+"ぐでたま",
+"チェーンソーマン",
+"三星手机",
+"周杰伦",
+"哈利波特剧集",
+"星巴克马克杯",
+"滑雪",
+"漫威电影"
+],
+"stories": 41,
+"left": 1,
+"edited": 17,
+"run": null,
+"tok": {
+"in": 29,
+"cw": 53242,
+"cr": 977427,
+"out": 4469,
+"calls": 15,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1035167
 }
 ]
