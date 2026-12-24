@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-22T20:48:34+00:00",
-"text": "2026-12-23 第 2 バッチを出刊：MMORPG 新作（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 3,217・キャッシュ読み 26.2万・出力 1,994",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.48,
-"mem_total": 16868519936,
-"mem_free": 15562264576,
-"disk_used": 10528473088,
-"disk_free": 63337148416,
-"disk_total": 73865621504,
-"peak": 987496448
-},
-"batch": 2,
-"boards": [
-"MMORPG 新作"
-],
-"stories": 4,
-"left": 0,
-"edited": 13,
-"run": 1797971630.4032528,
-"tok": {
-"in": 6,
-"cw": 3211,
-"cr": 261868,
-"out": 1994,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 267079,
-"secs": 884,
-"run_tok": {
-"in": 25,
-"cw": 60441,
-"cr": 960683,
-"out": 7214,
-"calls": 13,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-22T21:53:55+00:00",
 "text": "2026-12-23 第 1 バッチを出刊：A2O LITE（1 版面・3 本・今日の整理待ちは全部終わり） · token 新規入力 4.9万・キャッシュ読み 99.3万・出力 3,519",
 "level": "ok",
@@ -2167,5 +2126,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 389868
+},
+{
+"at": "2026-12-24T03:31:41+00:00",
+"text": "2026-12-24 第 2 バッチを出刊：The Mandalorian（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 2,037・キャッシュ読み 28.1万・出力 1,090",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.77,
+"mem_total": 16868503552,
+"mem_free": 16016674816,
+"disk_used": 10522857472,
+"disk_free": 63342764032,
+"disk_total": 73865621504,
+"peak": 532238336
+},
+"batch": 2,
+"boards": [
+"The Mandalorian"
+],
+"stories": 1,
+"left": 0,
+"edited": 19,
+"run": 1798082566.1997893,
+"tok": {
+"in": 7,
+"cw": 2030,
+"cr": 280817,
+"out": 1090,
+"calls": 4,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 283944,
+"secs": 536,
+"run_tok": {
+"in": 19,
+"cw": 48301,
+"cr": 622853,
+"out": 2639,
+"calls": 10,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
