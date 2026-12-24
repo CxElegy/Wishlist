@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-24T20:18:11+00:00",
+ "changed": true,
+ "checked": "2026-12-24T21:31:46+00:00",
  "fired": {
   "at": "2026-12-24T17:40:35+00:00",
   "results": {
@@ -171,10 +171,10 @@
    "items": [
     "lib:NBA",
     "lib:Nintendo Switch 2",
+    "lib:YOASOBI",
     "lib:ガンプラ",
     "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ポケモンGO",
+    "lib:ポケットモンスター",
     "lib:ユニクロ",
     "lib:無印良品"
    ],
@@ -184,7 +184,7 @@
    "prog": 20,
    "prog_day": "2026-12-25",
    "ripe": [],
-   "sig": "b285acac2f37",
+   "sig": "a53897fbd8f0",
    "token_cap": 1000000,
    "tokens_today": 135919,
    "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
