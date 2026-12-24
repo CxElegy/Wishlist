@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-24T03:22:05+00:00",
+ "changed": true,
+ "checked": "2026-12-24T03:58:36+00:00",
  "fired": {
   "at": "2026-12-24T03:22:05+00:00",
   "results": {
@@ -167,30 +167,43 @@
    },
    "items": [
     "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "gelato pique",
-    "lib:NBA",
-    "lib:ONE PIECE",
-    "lib:世界最強の魔女、始めました",
-    "lib:牧野植物園",
-    "lib:美術館の企画展",
+    "lib:モンスターハンターワイルズ",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-24T01:15:36+00:00",
+   "last_batch": "2026-12-24T03:31:41+00:00",
    "last_error": {},
    "need": true,
-   "prog": 274,
+   "prog": 281,
    "prog_day": "2026-12-24",
    "ripe": [
-    "A2O LITE",
-    "The Mandalorian"
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
-   "sig": "00ec2f8a00ce",
+   "sig": "010c345804de",
    "token_cap": 1000000,
-   "tokens_today": 607898,
-   "why": "整理待ちの記事 53 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 658857,
+   "why": "整理待ちの記事 83 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -610,12 +623,12 @@
    "runs": 12
   },
   "2026-12-24": {
-   "batches": 28,
-   "cr": 9801684,
-   "cw": 563556,
-   "in": 291,
-   "out": 44051,
-   "runs": 11
+   "batches": 30,
+   "cr": 10424537,
+   "cw": 611857,
+   "in": 310,
+   "out": 46690,
+   "runs": 12
   }
  }
 }
