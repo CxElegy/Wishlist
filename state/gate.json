@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-24T22:18:06+00:00",
+ "changed": false,
+ "checked": "2026-12-24T22:34:00+00:00",
  "fired": {
-  "at": "2026-12-24T17:40:35+00:00",
+  "at": "2026-12-24T22:34:00+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -154,19 +154,19 @@
    "edit": 13
   },
   "2026-12-25": {
-   "edit": 2
+   "edit": 3
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-24T17:40:35+00:00",
+    "at": "2026-12-24T22:34:00+00:00",
     "attempts": 1,
     "day": "2026-12-25",
-    "prog": 9,
-    "resp": "cse_01W4x6f4qzu2xGeZTs5qN5vq",
-    "sig": "f088e85bc108"
+    "prog": 20,
+    "resp": "",
+    "sig": "690201ea54c4"
    },
    "items": [
     "lib:NBA",
