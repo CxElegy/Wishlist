@@ -134,7 +134,7 @@
  "_covered": {
   "漫威电影": 134,
   "GTA 6": 63,
-  "哈利波特剧集": 23,
+  "哈利波特剧集": 26,
   "MMORPG 新作": 12,
   "三星手机": 25,
   "周杰伦": 41,
@@ -143,12 +143,12 @@
   "チェーンソーマン": 15,
   "FROM": 10,
   "ILLIT": 23,
-  "滑雪": 9,
+  "滑雪": 13,
   "Astrae Oratio": 2,
   "星巴克马克杯": 1,
   "dota2": 3,
-  "猫用品": 4,
-  "gelato pique": 2,
+  "猫用品": 7,
+  "gelato pique": 5,
   "A2O LITE": 2,
   "The Mandalorian": 5
  },
@@ -261,7 +261,9 @@
     10,
     11,
     18,
-    21
+    21,
+    24,
+    25
    ],
    "event": {
     "date": "2026-12-25",
@@ -308,6 +310,15 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  },
+  {
+   "headline": "ハリー・ポッターがドラマで復活、HBOの巨額投資は実を結ぶのか",
+   "highlight": "25日",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    26
    ]
   }
  ],
@@ -795,6 +806,24 @@
     7,
     8
    ]
+  },
+  {
+   "headline": "2026～2027スキー場 冬の雪の見通し 年末年始は雪もその後は降雪少ない傾向",
+   "highlight": "年末年始は雪",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ]
+  },
+  {
+   "headline": "雪不足で新見市のスキー場が暖冬の影響で営業開始を再延期 25日夜からの寒気に期待し準備進める",
+   "highlight": "営業開始を再延期",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
+   ]
   }
  ],
  "Astrae Oratio": [
@@ -848,7 +877,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    3
+    3,
+    6
    ]
   }
  ],
@@ -860,6 +890,17 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "gelato pique cafe（ジェラート ピケ カフェ）毎年好評の福袋「NEW YEAR BAG 2027」が今年も登場！",
+   "highlight": "NEW YEAR BAG 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    5,
+    3
    ]
   }
  ],
