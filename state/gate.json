@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-24T17:54:57+00:00",
+ "checked": "2026-12-24T18:03:04+00:00",
  "fired": {
   "at": "2026-12-24T17:40:35+00:00",
   "results": {
@@ -169,28 +169,25 @@
     "sig": "f088e85bc108"
    },
    "items": [
-    "lib:Ado",
-    "lib:BTS",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:サッカー日本代表",
-    "lib:スプラトゥーン3",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "ぐでたま"
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ポケモンGO",
+    "lib:ユニクロ",
+    "lib:無印良品"
    ],
-   "last_batch": "2026-12-24T17:03:58+00:00",
+   "last_batch": "2026-12-24T17:46:07+00:00",
    "last_error": {},
    "need": true,
-   "prog": 9,
+   "prog": 20,
    "prog_day": "2026-12-25",
-   "ripe": [
-    "ぐでたま"
-   ],
-   "sig": "f088e85bc108",
+   "ripe": [],
+   "sig": "b285acac2f37",
    "token_cap": 1000000,
-   "tokens_today": 88043,
-   "why": "整理待ちの記事 99 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 135919,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -618,12 +615,12 @@
    "runs": 16
   },
   "2026-12-25": {
-   "batches": 4,
-   "cr": 2733455,
-   "cw": 75308,
-   "in": 64,
-   "out": 12671,
-   "runs": 1
+   "batches": 5,
+   "cr": 3139555,
+   "cw": 121234,
+   "in": 78,
+   "out": 14607,
+   "runs": 2
   }
  }
 }
