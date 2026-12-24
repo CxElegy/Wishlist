@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-24T15:18:11+00:00",
+ "changed": true,
+ "checked": "2026-12-24T16:18:25+00:00",
  "fired": {
   "at": "2026-12-24T13:34:50+00:00",
   "results": {
@@ -166,15 +166,6 @@
     "sig": "93001ad27736"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "gelato pique",
     "lib:Mrs. GREEN APPLE",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
@@ -182,43 +173,18 @@
     "lib:原神",
     "lib:呪術廻戦",
     "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "lib:鬼滅の刃"
    ],
    "last_batch": "2026-12-24T09:48:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 407,
-   "prog_day": "2026-12-24",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "FROM",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "gelato pique",
-    "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "55963c803e59",
+   "prog": 0,
+   "prog_day": "2026-12-25",
+   "ripe": [],
+   "sig": "355ad73d947b",
    "token_cap": 1000000,
-   "tokens_today": 886713,
-   "why": "整理待ちの記事 188 件（26 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
