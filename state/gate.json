@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-24T21:31:46+00:00",
+ "checked": "2026-12-24T22:18:06+00:00",
  "fired": {
   "at": "2026-12-24T17:40:35+00:00",
   "results": {
@@ -183,11 +183,20 @@
    "need": true,
    "prog": 20,
    "prog_day": "2026-12-25",
-   "ripe": [],
-   "sig": "a53897fbd8f0",
+   "ripe": [
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:YOASOBI",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:ポケットモンスター",
+    "lib:ユニクロ",
+    "lib:無印良品"
+   ],
+   "sig": "690201ea54c4",
    "token_cap": 1000000,
    "tokens_today": 135919,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
