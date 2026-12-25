@@ -233,6 +233,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://attach.setn.com/newsimages/2016/06/01/545782-PH.jpg": {
+  "w": 650,
+  "h": 366,
+  "target": 720,
+  "v": 3
+ },
  "https://attach.setn.com/newsimages/2016/06/04/549320-PH.jpg": {
   "w": 650,
   "h": 366,
@@ -300,6 +306,12 @@
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
+  "target": 720,
+  "v": 3
+ },
+ "https://attach.setn.com/newsimages/2026/10/28/5766149-PH.jpg": {
+  "w": 800,
+  "h": 450,
   "target": 720,
   "v": 3
  },
@@ -2249,57 +2261,6 @@
    0.557
   ]
  },
- "https://inews.gtimg.com/news_ls/OyEvymmjG_9DgG9XpAXIp4p4kSqX2vBlagZdK4TFxjmycAA/0": {
-  "w": 576,
-  "h": 768,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.567,
-  "local": "pics/564820378e055f67.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    15,
-    27,
-    14,
-    3,
-    6,
-    6,
-    8,
-    6,
-    5,
-    3,
-    5,
-    2
-   ],
-   [
-    5,
-    8,
-    11,
-    8,
-    11,
-    10,
-    10,
-    7,
-    5,
-    4,
-    15,
-    5
-   ]
-  ],
-  "c": "#433d42",
-  "k": null,
-  "p": [
-   0.5,
-   0.043,
-   0.701,
-   0.293
-  ]
- },
  "https://inews.gtimg.com/om_ls/OVQoxWGs9evDxkB48KkbkW_ndoHfYRk_mtCIS7S2vqw_8AA_330330/0": {
   "w": 330,
   "h": 330,
@@ -2703,6 +2664,57 @@
   "h": 628,
   "target": 1280,
   "v": 3
+ },
+ "https://n.sinaimg.cn/front20261225ac/291/w765h326/20261225/c4b2-60a2814f2bb51cff323f53bd4f7ecebb.jpg": {
+  "w": 765,
+  "h": 326,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.553,
+  "local": "pics/00abea027a15d31d.webp",
+  "out": [
+   1280,
+   545
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    8,
+    10,
+    8,
+    9,
+    6,
+    13,
+    15,
+    6,
+    5,
+    7,
+    5
+   ],
+   [
+    7,
+    8,
+    9,
+    8,
+    7,
+    7,
+    6,
+    9,
+    12,
+    10,
+    9,
+    8
+   ]
+  ],
+  "c": "#58484a",
+  "k": null,
+  "p": [
+   0.098,
+   0.0,
+   0.669,
+   0.47
+  ]
  },
  "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_AqeCF_jgfBjNnzGFYqXcFnsF76yulpTo-ghGyroJBFDs7gEPX0vgZ9zY5WsjOkuxkx_wvH1Pz-Ym5itw_PXb-7h6rOdskeQnqSlEOlhM8D": {
   "w": 640,
