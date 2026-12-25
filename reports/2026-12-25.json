@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "edit_sig": "ad384ed72453",
+ "edit_sig": "05d87253f678",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -56,33 +56,6 @@
     "alt_fg": "#1E1A18",
     "bg": "#211212",
     "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
-   "facts": [],
-   "name": "BLEACH Mirrors High",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "Howl.link",
-     "title": "Notice from the Management Team | BLEACH Mirrors High | Bandai Namco Entertainment Official Site",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBITEtSV1lCRDJYQXVDS29hNldGTk1BX2ttYndGRnM2c2NVUTVXR0VLbkxYS2dLM0EtdkZz?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "死神 新作手游",
-   "theme": {
-    "accent": "#9A550E",
-    "alt_accent": "#EE9944",
-    "alt_bg": "#211A12",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7F0E9",
-    "fg": "#1E1A18",
     "font": "serif",
     "split": true
    }
@@ -1049,6 +1022,31 @@
     "alt_fg": "#F6F1E7",
     "bg": "#F6F1E7",
     "fg": "#1E3932",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-12-22",
+    "headline": "「BLEACH Mirrors High」に「［天鎖斬月］黒崎 一護」が登場！カードイラスト全種と必殺技が公開",
+    "url": "https://www.gamer.ne.jp/news/202612220046/"
+   },
+   "name": "BLEACH Mirrors High",
+   "quiet": true,
+   "section": "游戏",
+   "status": "事前登录中 · 官方称 2026 年内上线，具体日期未定",
+   "stories": [],
+   "subtitle": "死神 新作手游",
+   "theme": {
+    "accent": "#9A550E",
+    "alt_accent": "#EE9944",
+    "alt_bg": "#211A12",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7F0E9",
+    "fg": "#1E1A18",
     "font": "serif",
     "split": true
    }
