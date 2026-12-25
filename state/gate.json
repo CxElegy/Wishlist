@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-25T04:18:32+00:00",
+ "changed": true,
+ "checked": "2026-12-25T05:18:27+00:00",
  "fired": {
   "at": "2026-12-25T04:18:32+00:00",
   "results": {
@@ -169,28 +169,25 @@
     "sig": "61261fc8ce65"
    },
    "items": [
-    "Vaundy",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:台風・天気",
-    "lib:将棋",
-    "lib:広島旅行",
-    "lib:恐竜",
-    "lib:羽生善治",
-    "lib:藤井風"
+    "lib:Mrs. GREEN APPLE",
+    "lib:SPY×FAMILY",
+    "lib:【推しの子】",
+    "lib:ゼルダの伝説",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:葬送のフリーレン",
+    "lib:鬼滅の刃"
    ],
-   "last_batch": "2026-12-25T02:46:53+00:00",
+   "last_batch": "2026-12-25T04:23:27+00:00",
    "last_error": {},
    "need": true,
-   "prog": 39,
+   "prog": 48,
    "prog_day": "2026-12-25",
-   "ripe": [
-    "Vaundy"
-   ],
-   "sig": "61261fc8ce65",
+   "ripe": [],
+   "sig": "355ad73d947b",
    "token_cap": 1000000,
-   "tokens_today": 185721,
-   "why": "整理待ちの記事 97 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 229887,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -618,12 +615,12 @@
    "runs": 16
   },
   "2026-12-25": {
-   "batches": 6,
-   "cr": 3798454,
-   "cw": 167977,
-   "in": 99,
-   "out": 17645,
-   "runs": 3
+   "batches": 7,
+   "cr": 4180906,
+   "cw": 210470,
+   "in": 113,
+   "out": 19304,
+   "runs": 4
   }
  }
 }
