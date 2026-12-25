@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "81b0dee0e12a",
+ "edit_sig": "e0ad6739f665",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -688,40 +688,6 @@
    }
   },
   {
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
-   "facts": [],
-   "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-24",
-     "n": 1,
-     "source": "Decrypt",
-     "title": "Dota 2: NS Club vs GPK Club (BO3) - Winline Star Series Playoffs",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0pxZWFxVzMyZThQUWlvTUpPNzhvZElsN3JodENlVlZJZURrc2pQbjJDTm1YWS1aR3p6N1R6ZWtwVVc3aUc1a0xUWlBiRFA3Z0dQNE9UWUxla2Z6cEZrYmNINXFhcXpYSEpMajlsQkVBWDJRak1aLXFjSGlQUEtQemxCNjg3R3FxMmR4a1pPNUtab1c2QVlpUA?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 2,
-     "source": "A 90s Kid",
-     "title": "Alchemist reaches 354,900 net worth in 16-minute Dota 2 ranked match",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFRQd0MtU2JXYUswTkJmc1NjWEptclV4M0ZYVm5DTFJDbHdkTFpCSUZleUV6elRtZXBKZXkzal9yODF2MzVLR1BWOHJva3BtQnAxMlVwcXlMdTVRV09kNlRMZmhqeUQwOVBsT2cwN3p6NUJDVE9LYm1EWVo0eC0tZTE3V3FfMGxVbG0zcWVDMTRTXzJJcS1DZw?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "Dota 2",
-   "theme": {
-    "accent": "#E0503C",
-    "alt_accent": "#A63A28",
-    "alt_bg": "#F6EDEA",
-    "alt_fg": "#1E1A18",
-    "bg": "#17100F",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
@@ -978,6 +944,31 @@
     "alt_bg": "#F2EDEE",
     "alt_fg": "#1E1A18",
     "bg": "#1E1516",
+    "fg": "#F4EEE4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+   "facts": [],
+   "last": {
+    "date": "2026-12-25",
+    "headline": "Valve starts handing out 10-year bans to Dota 2 bug abusers and cheaters after patching gold dupe vulnerability",
+    "url": "https://escorenews.com/en/dota-2/news/83672-valve-starts-handing-out-10-year-bans-to-dota-2-bug-abusers-and-cheaters-after-patching-gold-dupe-vulnerability"
+   },
+   "name": "dota2",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "Dota 2",
+   "theme": {
+    "accent": "#E0503C",
+    "alt_accent": "#A63A28",
+    "alt_bg": "#F6EDEA",
+    "alt_fg": "#1E1A18",
+    "bg": "#17100F",
     "fg": "#F4EEE4",
     "font": "serif",
     "split": true
