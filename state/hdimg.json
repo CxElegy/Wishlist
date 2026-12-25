@@ -2128,7 +2128,7 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khyT5.img": {
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kjagT.img": {
   "w": 640,
   "h": 960,
   "target": 720,
@@ -4560,6 +4560,56 @@
    0.666,
    0.627,
    0.833
+  ],
+  "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00010010-finders-000-1-view.jpg?exp=10800": {
+  "w": 2200,
+  "h": 1237,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/85618da6e0380a4f.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    8,
+    7,
+    9,
+    10,
+    8,
+    8,
+    8,
+    6,
+    11,
+    20,
+    6
+   ],
+   [
+    10,
+    13,
+    10,
+    8,
+    8,
+    8,
+    6,
+    8,
+    9,
+    7,
+    2,
+    9
+   ]
+  ],
+  "c": "#575b59",
+  "k": [
+   0.108,
+   0.069,
+   0.879,
+   0.599
   ],
   "p": null
  },

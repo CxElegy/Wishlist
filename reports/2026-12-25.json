@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "edit_sig": "10a9306211fd",
+ "edit_sig": "ad384ed72453",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -657,7 +657,7 @@
      "date": "2026-12-24",
      "headline": "米津玄師アリーナツアーに宇多田ヒカルが参戦！「チェンソーマン レゼ篇」EDでコラボ",
      "highlight": "宇多田ヒカルが参戦",
-     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2khyT5.img",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kjagT.img",
      "image_via": "MSN 接口",
      "url": "https://www.msn.com/ja-jp/news/other/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%84%E3%82%A2%E3%83%BC%E3%81%AB%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB%E3%81%8C%E5%8F%82%E6%88%A6-%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%9E%E3%83%B3-%E3%83%AC%E3%82%BC%E7%AF%87-ed%E3%81%A7%E3%82%B3%E3%83%A9%E3%83%9C-iris-out%E3%81%A7%E3%81%AF-%E3%82%B5%E3%83%A1-%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%A6%E6%AD%8C%E5%94%B1-%E3%83%AC%E3%83%9D/ar-AA2kfNo4",
      "weight": "normal"
@@ -762,17 +762,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "CDTVでのVaundy 11曲の演出照明が国際デザイン賞を受賞。闇と光を使った演出が評価された。",
      "date": "2026-12-24",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "CDTVの照明に国際デザイン賞 Vaundyの11曲を闇と光で演出（FINDERS）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQbWVEZ2FUNE4wNjJVQ1M0dHpIOFFxUVR6U1JzUF9xX0tTWHNfZHNtSnQ1UzFxaWh6Z1F3bzlJdjNTMDZya0pWRHlFWVRxTjZGa1c3YS1vQ3RueXczRHE1ZVZRNlpTMklQdHR1RWdyVW1HaTZiUzY1X0V2ZmtWdU0?oc=5"
+     "headline": "CDTVの照明に国際デザイン賞 Vaundyの11曲を闇と光で演出",
+     "highlight": "国際デザイン賞",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00010010-finders-000-1-view.jpg?exp=10800",
+     "image_via": "AI 挑选",
+     "url": "https://news.yahoo.co.jp/articles/eedd271876d4428ba1732051afcf2792354a26b7",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
