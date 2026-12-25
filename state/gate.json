@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-25T16:30:52+00:00",
+ "changed": true,
+ "checked": "2026-12-25T16:46:04+00:00",
  "fired": {
-  "at": "2026-12-25T13:34:17+00:00",
+  "at": "2026-12-25T16:46:04+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -155,20 +155,28 @@
   },
   "2026-12-25": {
    "edit": 8
+  },
+  "2026-12-26": {
+   "edit": 1
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-25T13:34:17+00:00",
+    "at": "2026-12-25T16:46:04+00:00",
     "attempts": 1,
-    "day": "2026-12-25",
-    "prog": 66,
-    "resp": "cse_01W4x6f52erZTiWneDjsHSuR",
-    "sig": "16b6f4838f2e"
+    "day": "2026-12-26",
+    "prog": 0,
+    "resp": "",
+    "sig": "4859d8728cb2"
    },
    "items": [
+    "A2O LITE",
+    "GTA 6",
+    "MMORPG 新作",
+    "The Mandalorian",
+    "dota2",
     "lib:コーヒー",
     "lib:ユニバーサル・スタジオ・ジャパン",
     "lib:ラーメン",
@@ -176,41 +184,54 @@
     "lib:東京ディズニーリゾート",
     "lib:温泉",
     "lib:筋トレ",
-    "lib:観葉植物"
+    "lib:観葉植物",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "猫用品"
    ],
    "last_batch": "2026-12-25T13:39:35+00:00",
    "last_error": {},
    "need": true,
    "prog": 0,
    "prog_day": "2026-12-26",
-   "ripe": [],
-   "sig": "20b4a7907bbf",
+   "ripe": [
+    "A2O LITE",
+    "GTA 6",
+    "三星手机",
+    "哈利波特剧集",
+    "漫威电影"
+   ],
+   "sig": "4859d8728cb2",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 155 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
+   "items": [
     "BLEACH Mirrors High",
+    "チェーンソーマン",
+    "dota2",
+    "哈利波特剧集",
+    "漫威电影",
     "FROM",
     "GTA 6",
     "The Mandalorian",
+    "Astrae Oratio",
+    "绝区零",
     "Vaundy",
-    "dota2",
-    "あつ森",
     "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "A2O LITE"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "1db4f3244621",
+   "waiting": [
+    "あつ森"
+   ],
+   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
