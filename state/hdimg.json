@@ -346,12 +346,6 @@
   "target": 720,
   "v": 3
  },
- "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1026807_2057725_7668.jpg": {
-  "w": 900,
-  "h": 1260,
-  "target": 720,
-  "v": 3
- },
  "https://akiba-pc.watch.impress.co.jp/img/ah/list/2167/053/2026-1219-122952.jpg": {
   "w": 1600,
   "h": 900,
@@ -582,6 +576,12 @@
   "w": 980,
   "h": 654,
   "target": 1280,
+  "v": 3
+ },
+ "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://cassette.sphdigital.com.sg/image/zaobao/6bc4625c9ee358adbdef9b687a637a5e6d7644d844a554b081f12156933f888b": {
@@ -1521,6 +1521,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://i.dailymail.com/1s/2026/12/23/11/113248883-0-image-m-49_1798026685800.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=744fe04f94d8360b112041883ddede98": {
@@ -4801,6 +4807,12 @@
   "v": 3,
   "blur": 0.364
  },
+ "https://nihonkai.ismcdn.jp/mwimgs/5/0/-/img_50333c4b73b1a15234ff70d91ee51b201796865.png": {
+  "w": 1471,
+  "h": 1103,
+  "target": 720,
+  "v": 3
+ },
  "https://nihonkai.ismcdn.jp/mwimgs/6/c/-/img_6cfb89969767cbd6fd91a5196e66889b4163326.jpg": {
   "w": 5007,
   "h": 3338,
@@ -5423,6 +5435,62 @@
   "h": 426,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/3/0/e/3/30e36e1abb14ddc5e79734b0291fa558_1.jpg": {
+  "w": 640,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.436,
+  "local": "pics/396093fde1d82329.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    11,
+    9,
+    10,
+    8,
+    7,
+    6,
+    8,
+    9,
+    8,
+    9,
+    8
+   ],
+   [
+    9,
+    13,
+    9,
+    5,
+    6,
+    7,
+    5,
+    9,
+    7,
+    10,
+    15,
+    6
+   ]
+  ],
+  "c": "#c7b28c",
+  "k": [
+   0.05,
+   0.035,
+   0.879,
+   0.951
+  ],
+  "p": [
+   0.201,
+   0.326,
+   0.618,
+   0.836
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/5/7/6/e/576eccefb71ec7aa4f1e22b3d4cfeadd_1.jpg": {
   "w": 640,
@@ -6259,12 +6327,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.5Gcu7sqrQeukI3FdfuLTPg&pid=News&w=512": {
-  "w": 512,
-  "h": 288,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.5o5g3G-kqapZhbXrlgGU5Q&pid=News&w=536": {
   "w": 536,
   "h": 356,
@@ -6316,9 +6378,9 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.6Yi3wJ5DJ9zvbWhdsZUEVQ&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.67umSmB1LzLQD4_73AfhXw&pid=News&w=1200": {
   "w": 700,
-  "h": 394,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6329,6 +6391,12 @@
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Bkl9--UP4sEs5ad_jJin3w&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6797,6 +6865,12 @@
    0.679
   ]
  },
+ "https://www.bing.com/th?id=ONUT.T0z_gwb0H4rf6q1f6KRszw&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.U31z4WKqucfmsz665Od5Eg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7008,6 +7082,12 @@
    0.282
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616": {
+  "w": 616,
+  "h": 315,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.bngJBoxsQV58dmLRMyNiug&pid=News&w=850": {
   "w": 700,
@@ -7813,6 +7893,12 @@
   "w": 1600,
   "h": 900,
   "target": 720,
+  "v": 3
+ },
+ "https://www.joblo.com/wp-content/uploads/2026/04/mandalorian-and-grogu-cinemacon.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
   "v": 3
  },
  "https://www.joblo.com/wp-content/uploads/2026/05/Stewie-and-Grogu.jpg": {
