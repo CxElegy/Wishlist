@@ -229,9 +229,19 @@
    "refs": [
     3,
     2,
-    1
+    1,
+    4
    ],
    "image": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/25/6b2e7639bd9f148b948e1999/thumbnail/6b2e7639bd9f148b948e1999_upload_1798207408697.jpg"
+  },
+  {
+   "headline": "From A2O LITE to LNGSHOT: Which New K-pop Groups Ruled 2026 and Became the Industry's Biggest Rookies?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "_covered": {
@@ -239,15 +249,18 @@
   "漫威电影": 66,
   "GTA 6": 41,
   "三星手机": 14,
-  "A2O LITE": 3,
+  "A2O LITE": 5,
   "周杰伦": 11,
   "あつ森": 3,
-  "滑雪": 3,
+  "滑雪": 6,
   "猫用品": 3,
   "MMORPG 新作": 3,
   "The Mandalorian": 2,
   "dota2": 2,
-  "gelato pique": 4
+  "gelato pique": 4,
+  "FROM": 3,
+  "ぐでたま": 2,
+  "チェーンソーマン": 2
  },
  "周杰伦": [
   {
@@ -344,7 +357,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    4
    ]
   },
   {
@@ -354,6 +368,24 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "スキー場に迫る大きな岐路 老朽化や赤字で営業休止に追い込まれる岩手の町営・村営スキー場",
+   "highlight": "営業休止",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "富士見高原リゾートスキー場に雪降ったぞ 12/26 OPEN",
+   "highlight": "12/26 OPEN",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
@@ -449,6 +481,75 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "From’s final season comes with a body-count warning from Harold Perrineau",
+   "highlight": "body-count warning",
+   "blurb": "Harold Perrineau warns that the final season of From will carry a high body count.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "‘From’ Season 5: Release Date, Cast, Plot & All Updates on the Final Chapter",
+   "highlight": "Season 5",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "From Season 5 Takes Away the Only Safe Place Left",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "ぐでたまが駅員に変身！東京駅に期間限定ショップがオープン",
+   "highlight": "期間限定ショップ",
+   "blurb": "ぐでたまが駅員姿に変身し、東京駅に期間限定ショップがオープン。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "ペコちゃんが“ぐでたま”にコスプレ！新スイーツ登場",
+   "highlight": "新スイーツ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "Chainsaw Man already has a release date for its second season, but it faces a potential problem: another anime",
+   "highlight": "release date for its second season",
+   "blurb": "Softonic reports Chainsaw Man season 2 has a release date, but may clash with another anime.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "T-SPARK「COLLEKAZARO」劇場版『チェンソーマン レゼ篇』3.75インチ可動フィギュアが商品化決定！",
+   "highlight": "商品化決定",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

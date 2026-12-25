@@ -393,6 +393,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.data.ibtimes.sg/en/full/95089/tuide.jpg?w=1200&h=630?q=60": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.duckhub.co.kr/news/photo/202612/3082_14000_821.jpg": {
   "w": 600,
   "h": 422,
@@ -759,6 +765,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://creepycatalog.com/wp-content/uploads/sites/2/2026/12/are-the-characters-in-from-actually-in-hell.jpg?w=1200&h=630&crop=1": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://d.techtimes.com/en/full/478692/gta-6.jpg": {
   "w": 3840,
   "h": 2160,
@@ -873,7 +885,7 @@
  "https://digg.com/entertainment/mbeuikfh/opengraph-image?d05e320490a96d63": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://digg.com/gaming/p96nxss2/opengraph-image?d05e320490a96d63": {
@@ -1818,6 +1830,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kk9Dm.img": {
   "w": 1600,
   "h": 899,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kkAEb.img": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -5577,6 +5595,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://tokyochips.tokyo/contents/wp-content/uploads/2026/12/fujimikogen_cofuji_fv_7.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 720,
+  "v": 3
+ },
  "https://tu.duoduocdn.com/v/img/261222/2384888_01235936590.jpg": {
   "w": 720,
   "h": 1280,
@@ -6125,8 +6149,53 @@
  "https://www.bing.com/th?id=ONUT.QhPCIRhShOtXGfeXoyIo3w&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.429,
+  "local": "pics/c17619ed4429f706.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    2,
+    3,
+    14,
+    22,
+    28,
+    24,
+    6,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    7,
+    13,
+    16,
+    14,
+    10,
+    11,
+    9,
+    4,
+    5,
+    7,
+    3
+   ]
+  ],
+  "c": "#38362e",
+  "k": null,
+  "p": [
+   0.283,
+   0.0,
+   0.779,
+   1.0
+  ]
  },
  "https://www.bing.com/th?id=ONUT.R6ivP3p0nutwu-BR5g6YZw&pid=News&w=768": {
   "w": 700,
@@ -6495,12 +6564,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.351
- },
- "https://www.bing.com/th?id=ONUT.hH1uwMeJp6xyUHqzv8N3qQ&pid=News&w=736": {
-  "w": 700,
-  "h": 439,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600": {
   "w": 600,

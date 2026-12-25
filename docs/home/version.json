@@ -1,32 +1,32 @@
 {
- "admin": "6fda2a7e533a",
- "admin-ai": "36098ad0c862",
+ "admin": "62257de28401",
+ "admin-ai": "d6625e3be01a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "a8bd3d30"
+   "40d8f3a9"
   ],
   "tokens": [
    "AI 編集のトークン",
    "78e5a3b7"
   ]
  },
- "admin-boards": "c8de334efee6",
+ "admin-boards": "2012cd622cfd",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "ef144bda"
+   "9536ad95"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "d30646c37cd3",
+ "admin-emblem": "550cf33f1c08",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "fe4dd7d0"
+   "195a5051"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "a8bef73a742c",
+ "admin-now": "edc16f4c32c0",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "88dc7230"
+   "580c0fc0"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "52d2ee9e"
   ]
  },
- "admin-system": "55500f5b79d9",
+ "admin-system": "43b128ce3ad0",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "d78ff9f1"
+   "771d28ef"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "30e69950"
+   "04f912dd"
   ]
  },
  "admin_marks": {},
- "heat": "6d11d1c9bed4",
+ "heat": "85e9ee11b6ff",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "7d91b5c7"
+   "a366720d"
   ],
   "ranking": [
    "ランキング",
-   "20cce127"
+   "2bf3817d"
   ]
  },
- "index": "a4ece759401f",
+ "index": "4727818bc726",
  "index_marks": {
   "front": [
    "トップ",
-   "8e2e33c0"
+   "549e1ae1"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "dc722baa"
+   "b4b3efd8"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -129,7 +129,7 @@
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "25e8a067"
+   "c6d5105d"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
@@ -141,7 +141,7 @@
   ],
   "w-79b3c280": [
    "滑雪",
-   "d9212fde"
+   "0846f251"
   ],
   "w-7a894105": [
    "周杰伦",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "32119085"
+   "d10fe853"
   ],
   "w-b867582f": [
    "あつ森",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "85d97645"
+   "96210a51"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -181,7 +181,7 @@
   ],
   "w-da15ac21": [
    "Vaundy",
-   "ef247cf3"
+   "2a5f74bc"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
@@ -196,6 +196,6 @@
    "bebf42e4"
   ]
  },
- "updated": "12.26 08:35",
+ "updated": "12.26 08:41",
  "wishlist": "568bbe6c35ca"
 }
