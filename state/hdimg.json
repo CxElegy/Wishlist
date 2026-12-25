@@ -854,6 +854,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.webeconomy.co.kr/news/photo/202612/2429825_1242101_531.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.411
+ },
  "https://cdn2.ettoday.net/images/9062/e9062944.jpg": {
   "w": 960,
   "h": 960,
@@ -7992,8 +7999,53 @@
  "https://www.youthdaily.co.kr/data/photos/20261252/art_17980731247826_82d7a7.jpg": {
   "w": 750,
   "h": 500,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.421,
+  "local": "pics/121826ce4d7a59a3.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    9,
+    10,
+    9,
+    9,
+    10,
+    6,
+    8,
+    11,
+    10,
+    8,
+    5
+   ],
+   [
+    4,
+    8,
+    9,
+    9,
+    10,
+    11,
+    9,
+    11,
+    8,
+    9,
+    8,
+    4
+   ]
+  ],
+  "c": "#827e92",
+  "k": [
+   0.612,
+   0.219,
+   0.919,
+   0.891
+  ],
+  "p": null
  },
  "https://www.yukiguni-journey.jp/wp-content/uploads/2024/12/イメージ-800x534.jpg": {
   "w": 800,

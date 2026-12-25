@@ -1,6 +1,6 @@
 {
  "_covered": {
-  "Astrae Oratio": 1,
+  "Astrae Oratio": 4,
   "ぐでたま": 3
  },
  "漫威电影": [
@@ -575,12 +575,32 @@
  ],
  "Astrae Oratio": [
   {
-   "headline": "중국 독주 서브컬처 시장…엔씨 '아스오라'로 반격",
-   "highlight": "엔씨 '아스오라'로 반격",
-   "blurb": "중국이 독주하는 서브컬처 게임 시장에서 엔씨가 '아스오라'로 반격에 나선다.",
+   "headline": "アストラエ・オラティオの配信日と事前登録情報",
+   "highlight": "配信日と事前登録情報",
+   "blurb": "韓国メディアはNCのグローバル版が2027年第1四半期に配信予定と報じている。",
    "weight": "lead",
    "refs": [
+    3,
+    2
+   ],
+   "image": "https://cdn.webeconomy.co.kr/news/photo/202612/2429825_1242101_531.jpg"
+  },
+  {
+   "headline": "중국 독주 서브컬처 시장…엔씨 '아스오라'로 반격",
+   "highlight": "엔씨 '아스오라'로 반격",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
     1
+   ]
+  },
+  {
+   "headline": "\"같은 뿌리, 다른 전장\"…'아스오라' vs '블루 아카이브', 2027년 서브컬처 \"격돌\"",
+   "highlight": "2027년",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],

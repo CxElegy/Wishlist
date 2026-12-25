@@ -1,45 +1,42 @@
 {
  "date": "2026-12-25",
- "edit_sig": "1ac0f348d25b",
+ "edit_sig": "10a9306211fd",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-24",
-     "n": 2,
-     "source": "웹이코노미",
-     "title": "엔씨, 서브컬처 신작 '아스트라에 오라티오' 내년 1분기 글로벌 출시",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FbTkwSEpDdGZZWXRmM1BiODJhaUlqcFNLSE14TGh1R21OeDZzWUdYb0VyM2w2aUNjQVRBVmNfTS14MnBNNEc1ZXplZmxNdDRQQ0NiQTlyMGJ3WXJGQW5zT3BWMlp0eExjOHRoYU9fTElQQQ?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 3,
-     "source": "GameWith",
-     "title": "アストラエ・オラティオの配信日と事前登録情報",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ZWjlzVkpQVEdYa29Hcm9iQUwxclQzWWduNHIwbHZIeHhyTGJQYlpqNTRhaFA5cG1URjI2ZnVvbWt6WFFWbkdB?oc=5"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 4,
-     "source": "청년일보",
-     "title": "\"같은 뿌리, 다른 전장\"…'아스오라' vs '블루 아카이브', 2027년 서브컬처 \"격돌\"",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5elFCbnJxYkFmZk5zRVlmNE1rWFpWQlM4XzZDQjd4a0Y3cFVkTW1mVktOaHQ3Wkx6dHBuSV9zMV9fMG04NXFoeEJfaHc0QVQ4MVVLX29KNEl0S3FqRlItR1RtS2NjMDA?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "중국이 독주하는 서브컬처 게임 시장에서 엔씨가 '아스오라'로 반격에 나선다.",
+     "blurb": "韓国メディアはNCのグローバル版が2027年第1四半期に配信予定と報じている。",
+     "date": "2026-12-23",
+     "headline": "アストラエ・オラティオの配信日と事前登録情報",
+     "highlight": "配信日と事前登録情報",
+     "image": "https://cdn.webeconomy.co.kr/news/photo/202612/2429825_1242101_531.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://gamewith.jp/gamedb/16721",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-24",
      "headline": "중국 독주 서브컬처 시장…엔씨 '아스오라'로 반격",
      "highlight": "엔씨 '아스오라'로 반격",
      "image": "https://cdn.ebn.co.kr/news/photo/202612/1735172_772409_2756.jpg",
      "image_via": "JSON-LD",
      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735172",
-     "weight": "lead"
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "\"같은 뿌리, 다른 전장\"…'아스오라' vs '블루 아카이브', 2027년 서브컬처 \"격돌\"",
+     "highlight": "2027년",
+     "image": "https://www.youthdaily.co.kr/data/photos/20261252/art_17980731247826_82d7a7.jpg",
+     "image_via": "og:image",
+     "url": "https://www.youthdaily.co.kr/news/article.html?no=231590",
+     "weight": "normal"
     }
    ],
    "subtitle": "アストラエ・オラティオ",
