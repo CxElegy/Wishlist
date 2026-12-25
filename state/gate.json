@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-25T10:36:20+00:00",
+ "changed": true,
+ "checked": "2026-12-25T11:07:10+00:00",
  "fired": {
   "at": "2026-12-25T10:36:20+00:00",
   "results": {
@@ -170,30 +170,25 @@
    },
    "items": [
     "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "ぐでたま"
+    "lib:ブラッククローバー 第2期",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:筋トレ",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:観葉植物",
+    "lib:貸した魔力は【リボ払い】で強制徴収"
    ],
-   "last_batch": "2026-12-25T04:23:27+00:00",
+   "last_batch": "2026-12-25T10:45:13+00:00",
    "last_error": {},
    "need": true,
-   "prog": 56,
+   "prog": 66,
    "prog_day": "2026-12-25",
-   "ripe": [
-    "BLEACH Mirrors High",
-    "ぐでたま"
-   ],
-   "sig": "001f7af847ad",
+   "ripe": [],
+   "sig": "782097cc0dda",
    "token_cap": 1000000,
-   "tokens_today": 229887,
-   "why": "整理待ちの記事 99 件（11 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 274793,
+   "why": "整理待ちの記事 97 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -621,12 +616,12 @@
    "runs": 16
   },
   "2026-12-25": {
-   "batches": 7,
-   "cr": 4180906,
-   "cw": 210470,
-   "in": 113,
-   "out": 19304,
-   "runs": 4
+   "batches": 9,
+   "cr": 4452402,
+   "cw": 253871,
+   "in": 123,
+   "out": 20799,
+   "runs": 5
   }
  }
 }
