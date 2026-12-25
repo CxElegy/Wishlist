@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-25T13:34:17+00:00",
+ "changed": true,
+ "checked": "2026-12-25T14:21:36+00:00",
  "fired": {
   "at": "2026-12-25T13:34:17+00:00",
   "results": {
@@ -169,28 +169,25 @@
     "sig": "16b6f4838f2e"
    },
    "items": [
-    "Astrae Oratio",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:YOASOBI",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:ポケットモンスター",
-    "lib:ユニクロ",
-    "lib:無印良品"
+    "lib:ブラッククローバー 第2期",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:筋トレ",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:観葉植物",
+    "lib:貸した魔力は【リボ払い】で強制徴収"
    ],
-   "last_batch": "2026-12-25T10:45:13+00:00",
+   "last_batch": "2026-12-25T13:39:35+00:00",
    "last_error": {},
    "need": true,
-   "prog": 66,
+   "prog": 75,
    "prog_day": "2026-12-25",
-   "ripe": [
-    "Astrae Oratio"
-   ],
-   "sig": "16b6f4838f2e",
+   "ripe": [],
+   "sig": "8b07a7cd0005",
    "token_cap": 1000000,
-   "tokens_today": 274793,
-   "why": "整理待ちの記事 97 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 317679,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -618,12 +615,12 @@
    "runs": 16
   },
   "2026-12-25": {
-   "batches": 9,
-   "cr": 4452402,
-   "cw": 253871,
-   "in": 123,
-   "out": 20799,
-   "runs": 5
+   "batches": 10,
+   "cr": 4714339,
+   "cw": 295652,
+   "in": 133,
+   "out": 21894,
+   "runs": 6
   }
  }
 }
