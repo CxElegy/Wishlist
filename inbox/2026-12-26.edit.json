@@ -229,7 +229,8 @@
   "周杰伦": 11,
   "あつ森": 3,
   "滑雪": 3,
-  "猫用品": 3
+  "猫用品": 3,
+  "MMORPG 新作": 3
  },
  "周杰伦": [
   {
@@ -366,6 +367,27 @@
   {
    "headline": "ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
    "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "펄어비스, 북미 MMORPG 어워드서 5관왕 기록",
+   "highlight": "5관왕",
+   "blurb": "펄어비스가 북미 MMORPG 어워드에서 5관왕을 기록했다.",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
+  },
+  {
+   "headline": "MMORPG 매드 월드, 10월 25일 알파 테스트",
+   "highlight": "10월 25일",
    "blurb": "",
    "weight": "normal",
    "refs": [

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "c28cc4123e37",
+ "edit_sig": "c97e4d680ef0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,31 +75,29 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-22",
-     "n": 1,
-     "source": "게임메카",
-     "title": "펄어비스, 북미 MMORPG 어워드서 5관왕 기록",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lTk0tVTd1U3oyUkNrYndhMnNZaC10S1NvVXotMlZuLW1CSnAzYVVTN0REQWZIUDliRGRIMDZnblludWZsOTJ6bHZlTGR3cDlOZy15MEg4RHfSAVtBVV95cUxNdHNEdEYtVGMtQkM0ckVzTnRweEh0WW5DZW82SFVsZUZlM0dYcWxnRXNDN1lzY3N6TWFPUlZvc0VLd3JDRWwzUDNmRVJZQ0RKU2RlMkU4Q0VJX0ZF?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-18",
-     "n": 2,
-     "source": "MMORPG.com",
-     "title": "MMORPG.com's Players' Choice Awards - See All The Winners From Our Readers Poll!",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPak9qRXdFZEU4YUJDdEJfMDd4MGtacnJGR05qTkFvWXpJZlVOQ1AtLXVWTG1wMm5hVm92bzFPOU1xYXpqTThWanYxNURIMHBQVmJyNWphMk5EWDBXeXpnbHJYNGtsUXNWc0NJR21BRmVNb2RNUWRXYmFZQUFmZkQwU1FvUXF6MGZscURSX0F3WS02eGdHS0VZNk4tOGNoUFNNekhpeFphUVk5WUJOMDE3b2lpd1AzQdIBwgFBVV95cUxQWmViNlBDR3dveElSLU5iNmZla3ZlRGthd1paNDVZWU0xY2ZBRFZ6R1JwamxlYUZEeGloS1p5QWh0bUQyc1dOV3dKYXA3cnJrOWRRbFVpZ202dFFlS21BUGM2OC1EMmV1RUl2Ukk2ME8wWDdWcklXVjVjcGVVUTM0alFpN0hxNmlpWk9MTDFxRnhOYVoyVjcyMkFuZ2MtU0wyYlJGZ3YzTHdmVVpidEpndi1xelNoXzRCVjlBVjB5ZEN5QQ?oc=5"
+     "headline": "MMORPG.com's Players' Choice Awards - See All The Winners From Our Readers Poll!",
+     "highlight": "",
+     "image": "https://cdn.gamemeca.com/gmdata/0001/786/145/gm593946_thumb___.webp",
+     "image_via": "og:image（其它来源）",
+     "url": "https://www.mmorpg.com/awards/mmorpgcoms-players-choice-awards-see-all-the-winners-from-our-readers-poll-2000139529",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 3,
-     "source": "게임인사이트",
-     "title": "MMORPG 매드 월드, 10월 25일 알파 테스트",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUm1FNmFfY3E3REd1T1hRT3NWb21XNlc1TVNPVVJZY0RLd0dTRm1hNXlIQlJLTWlEcEptWW1yR0QzTFh1cUtVMmFBMEtIZ2NOeGIzYjg0Y1VqZDMyUjRjVS16djVvanRQVHliQUktUUjSAXRBVV95cUxOUXVpLVgxa0RodnFLUUlvaE55YXptclhFNFl2el9ZdlBaU1htMVhPN3E3RE5mWHRSRDU2YWx1a1IyQWdBZzRfVXpaMUl1cmFjTHU4ZkpaV3FXY01LR19NNVptNEVUR09xNjhIYVZwTjg1aWVJRQ?oc=5"
+     "headline": "MMORPG 매드 월드, 10월 25일 알파 테스트",
+     "highlight": "10월 25일",
+     "image": "https://cdn.gameinsight.co.kr/news/photo/202110/23564_60199_31.jpg",
+     "image_via": "og:image",
+     "url": "https://www.gameinsight.co.kr/news/articleView.html?idxno=23564",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
