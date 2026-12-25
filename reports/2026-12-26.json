@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "3f7851bfc48a",
+ "edit_sig": "eaab72775900",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -678,17 +678,19 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "SWEET LOVE SHOWER 2026が3日間の日程を終え閉幕。Vaundyら96組が出演した。",
      "date": "2026-12-24",
-     "n": 1,
-     "source": "Mikiki by TOWER RECORDS",
-     "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5"
+     "headline": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
+     "highlight": "96組が集結",
+     "image": "https://mikiki.ismcdn.jp/mwimgs/b/2/-/img_b2fa3fc067ee835b6f7be52cada3919b993648.jpg",
+     "image_via": "og:image",
+     "url": "https://mikiki.tokyo.jp/articles/-/45989",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "演唱会",
    "theme": {
     "accent": "#B9A6F2",
@@ -829,9 +831,8 @@
      "date": "2026-12-25",
      "headline": "From Season 5 Takes Away the Only Safe Place Left",
      "highlight": "",
-     "image": null,
-     "source": "Horror Obsessive",
-     "source_icon": "https://www.google.com/s2/favicons?domain=horrorobsessive.com&sz=128",
+     "image": "https://horrorobsessive.com/wp-content/uploads/2026/12/from-season-5-takes-away-the-only-safe-place-left-featured-scaled.webp",
+     "image_via": "og:image",
      "url": "https://horrorobsessive.com/2026/12/25/from-season-5-takes-away-the-only-safe-place-left/",
      "weight": "normal"
     }
@@ -852,17 +853,19 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "ILLITのYUNAH・MINJUらが「有吉の壁復活SP」に出演する。",
      "date": "2026-12-22",
-     "n": 1,
-     "source": "au Webポータル",
-     "title": "ILLITのYUNAH・MINJU、KEY TO LIT猪狩蒼弥、モナキら「 有吉の壁復活SP」に出演",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14bGhCd3VFSDlaNUI0aU1sYnFhNldnVDZqVTBrRFAyb2dsWWpGOFRYWFc2R0F6Y3B4UjFDTzhnSlhILWNOUWpzVDIweXJ5Z0JBQkwzY3NZUzlQaGUzSzJQY3dTeUxKSVdqc3Z0MUN3?oc=5"
+     "headline": "ILLITのYUNAH・MINJU、KEY TO LIT猪狩蒼弥、モナキら「有吉の壁復活SP」に出演",
+     "highlight": "有吉の壁復活SP",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/12/22/https___news_jp_i_1508238533374329762_w1200.webp",
+     "image_via": "og:image",
+     "url": "https://article.auone.jp/60890ad0-761f-4163-bd0e-3fc257a0a380",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -879,17 +882,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "東建コーポレーションが東レ パン パシフィック オープン 2026に協賛する。",
      "date": "2026-12-22",
-     "n": 1,
-     "source": "Dellows News",
-     "title": "東建コーポレーション、東レ パン パシフィック オープン 2026に協賛へ",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yX1VrSGJHQ3Z3d04yNFZfNzUtTFZ0bHZCUm54bWVEU3JCOGZzRFZ0V3RCWXNjdWo1MHZYNXhlUEtDZUgtdUE?oc=5"
+     "headline": "東建コーポレーション、東レ パン パシフィック オープン 2026に協賛へ",
+     "highlight": "協賛",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/10/627780_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/627780/",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
