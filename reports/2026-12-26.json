@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "c97e4d680ef0",
+ "edit_sig": "81b0dee0e12a",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -563,40 +563,6 @@
    }
   },
   {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "Best of Film on MSN",
-     "title": "If you loved ‘The Mandalorian’, stream these 10 space adventure series next",
-     "url": "https://www.msn.com/en-us/entertainment/tv/if-you-loved-the-mandalorian-stream-these-10-space-adventure-series-next/vi-AA2kjXCC"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 2,
-     "source": "Bluesky",
-     "title": "Honestly, I really don't care if someone liked Doomsday. Or if they liked Supergirl. Or the He-Man. Or the Mandalorian and Grogu... Hell, my favorite movie this year that wasn't Godzilla was Street Fi",
-     "url": "https://bsky.app/profile/machsabre.bsky.social/post/3n5dxc7s4as2f"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
@@ -963,6 +929,31 @@
     "alt_fg": "#F6F1E7",
     "bg": "#F6F1E7",
     "fg": "#1E3932",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-25",
+    "headline": "Jon Favreau says The Mandalorian is in pre-production",
+    "url": "https://www.msn.com/en-us/news/other/jon-favreau-says-the-mandalorian-is-in-pre-production/vi-AA2kgR70"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
     "font": "serif",
     "split": true
    }
