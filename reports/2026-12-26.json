@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "1969faadf2be",
+ "edit_sig": "a68c2f7a288d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -352,36 +352,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 5,
-     "source": "Gizmochina",
-     "title": "Galaxy S27 series leak hints at underwater video recording in Samsung’s Ocean Mode",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeE5tdXBIOHNEV1VhTXBMdjRXRkE4T0d1TnFHNUVRR1VQWjBWNjV3QjZLRmhzcV9Bb1pRTDBuTzdxNVNjX2ZKOGdIVHIzcFpYM20wZV9hYzc5bDluajIzcWhYSzJYSlFPbVZTOUY5Vi1VXzdnVW1WeUpCRFBDQldKTUZxcGM2MEFTUVlkR3RDNW1odEs0U2NvMm9TYjFobTBmM2d4U2trNXFRNUxwU2pqWVRudDBFZUJCdTgtSg?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 6,
-     "source": "Arageek",
-     "title": "Samsung tests AI app summaries in the Galaxy Store ahead of a likely Galaxy S27 debut",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXZYWTBPd212NjNDVXpYVTBld2hKa0otTThYcnFXVmRiV3pBSGNMbnhXbHJZOGJ2RWhzV0tqZy02NVlZTEVTd2M3cVdoTHM1Tm1jN0QtTW9TVzEwbUZENWQtWHVEVC1oenA0RWNXNmhYeXV4blFBZW9ibGRZYmVOMWNjTDhrZFMwdFBHREVKM2FJR09tYU9NLVJreWgzbmtzbENoemUzRWhkNlh0U1IwMWdR?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 7,
-     "source": "PhoneArena",
-     "title": "Samsung Galaxy S27 release date expectations, price estimates, and upgrades",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zOFRjMXFYRk1PdmhGd1p5UkZ6bV92WW1HOEFrUVE3c0s4a3hTMGpCOGJxYWpjcGMzRHdkQjBBbW1PeDJCRmxiMkpQeS1jUUVHUzlJNTRnOURmcDRLTzRZcjlhNEVlaE9MRnh6RkZQZ0F0VUV5V0FBY0pB?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 8,
-     "source": "光通信Pro",
-     "title": "Galaxy S27 系列手机专享，三星 One UI 9.5 Beta 曝光 36 项 AI 新功能- 产业链",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wRF9SdWF5LVVyeThBb2JUZE1FODQyVldSYkFSY3R5b1V2RG0yMzRKZEQ2M2J1MHJCYXA5WG1hRVMxVE1rdDJXbmpTUk5VNWxGOEFLN1o2UQ?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -402,6 +372,27 @@
      "image": "https://memeburn.com/wp-content/uploads/2026/12/The-Galaxy-S27-Reportedly-Keeps-256GB-of-Storage.-Youd-Be-Paying-140-More-for-It-Than-Two-Years-Ago.jpg",
      "image_via": "og:image",
      "url": "https://memeburn.com/galaxy-s27-reportedly-keeps-256gb-of-storage-but-youd-be-paying-140-more-for-it/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "Galaxy S27 series leak hints at underwater video recording in Samsung’s Ocean Mode",
+     "highlight": "",
+     "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-leak-hints-at-a-dedicated-ocean-mode-for-underwater-video.jpg",
+     "image_via": "og:image",
+     "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "Samsung Galaxy S27 release date expectations, price estimates, and upgrades",
+     "highlight": "",
+     "image": null,
+     "source": "PhoneArena",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.phonearena.com&sz=128",
+     "url": "https://www.phonearena.com/galaxy-s27-release-date-price-features-news",
      "weight": "normal"
     }
    ],
