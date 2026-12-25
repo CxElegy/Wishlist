@@ -187,57 +187,6 @@
    0.901
   ]
  },
- "http://wx4.sinaimg.cn/middle/006NULOEgy1ikbrvtz4qmj323w1kwtx1.jpg": {
-  "w": 2000,
-  "h": 1499,
-  "target": 720,
-  "v": 3,
-  "local": "pics/e36236d080d7a226.webp",
-  "out": [
-   1280,
-   959
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    2,
-    11,
-    8,
-    9,
-    10,
-    8,
-    10,
-    11,
-    8,
-    11,
-    9,
-    2
-   ],
-   [
-    0,
-    6,
-    16,
-    14,
-    5,
-    2,
-    6,
-    22,
-    14,
-    11,
-    4,
-    0
-   ]
-  ],
-  "c": "#f2f2f2",
-  "k": null,
-  "p": [
-   0.501,
-   0.122,
-   0.688,
-   0.43
-  ]
- },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ik7ahuwn7sj31hj0u1e81.jpg": {
   "w": 1927,
   "h": 1081,
@@ -597,6 +546,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://bleach-mh.bn-ent.net/ogp/ogp-en-0a955d37.jpg": {
+  "w": 1200,
+  "h": 624,
+  "target": 720,
   "v": 3
  },
  "https://bleachmh.com/embed.php?news=154&v=8c48c75c9a": {
@@ -1117,6 +1072,12 @@
  "https://digg.com/gaming/p96nxss2/opengraph-image?d05e320490a96d63": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://dispatch.cdnser.be/cms-content/uploads/2026/12/25/0bec56aa-4557-4798-9e98-ec7de592a64a.jpg": {
+  "w": 1000,
+  "h": 1499,
   "target": 720,
   "v": 3
  },
@@ -6021,6 +5982,12 @@
   "target": 720,
   "v": 3
  },
+ "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/25/6e5db9a2-3350-4fe6-860e-bc879fd2e5e4.jpg": {
+  "w": 800,
+  "h": 1120,
+  "target": 720,
+  "v": 3
+ },
  "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/2026/12/19163624/news_image_001-49.jpg": {
   "w": 1200,
   "h": 630,
@@ -6610,12 +6577,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.K5tISoBadFr5AVgnUau1fA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.OVo2IVHboHc_xtCmu5Z4wA&pid=News&w=788": {
   "w": 700,
   "h": 354,
@@ -7123,18 +7084,18 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.eatro8dt8CGNSh-Fza_B0g&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.h4Tvr9uYjCCboS-AvXn3ow&pid=News&w=1200": {
   "w": 700,
   "h": 700,
   "target": 1280,
   "v": 3,
   "blur": 0.351
+ },
+ "https://www.bing.com/th?id=ONUT.hgwVAXE6FhdmjdK37fxPfA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600": {
   "w": 600,
@@ -7351,6 +7312,57 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.q94CdZEG1P5JZQtANvtOog&pid=News&w=750": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.483,
+  "local": "pics/c90d572cf2eec081.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    9,
+    10,
+    8,
+    9,
+    10,
+    6,
+    8,
+    11,
+    11,
+    8,
+    5
+   ],
+   [
+    4,
+    8,
+    8,
+    9,
+    11,
+    12,
+    9,
+    11,
+    8,
+    9,
+    8,
+    4
+   ]
+  ],
+  "c": "#827e92",
+  "k": [
+   0.593,
+   0.162,
+   0.841,
+   0.84
+  ],
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
@@ -7563,6 +7575,12 @@
   "c": "#c7cedf",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.xW2GTcBBSJ3QOBag12Kyhg&pid=News&w=1200": {
+  "w": 700,
+  "h": 350,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.xvPOrXAa5MBzVhJxNAfhpA&pid=News&w=1200": {
   "w": 700,
@@ -8091,57 +8109,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.324
- },
- "https://www.youthdaily.co.kr/data/photos/20261252/art_17980731247826_82d7a7.jpg": {
-  "w": 750,
-  "h": 500,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.421,
-  "local": "pics/121826ce4d7a59a3.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    6,
-    9,
-    10,
-    9,
-    9,
-    10,
-    6,
-    8,
-    11,
-    10,
-    8,
-    5
-   ],
-   [
-    4,
-    8,
-    9,
-    9,
-    10,
-    11,
-    9,
-    11,
-    8,
-    9,
-    8,
-    4
-   ]
-  ],
-  "c": "#827e92",
-  "k": [
-   0.612,
-   0.219,
-   0.919,
-   0.891
-  ],
-  "p": null
  },
  "https://wx4.sinaimg.cn/orj480/006LwERtgy1ik59usrwrvj30zk0k0q4b.jpg": {
   "w": 1280,

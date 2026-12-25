@@ -1,32 +1,32 @@
 {
- "admin": "03263f8ed08c",
- "admin-ai": "e55cdfff4c09",
+ "admin": "25111a3c0a54",
+ "admin-ai": "33e12b467fe2",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "779521c0"
+   "844671ea"
   ],
   "tokens": [
    "AI 編集のトークン",
    "92dcbb1c"
   ]
  },
- "admin-boards": "8a96ca02f830",
+ "admin-boards": "54033aad6f0e",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "8f1b37d5"
+   "c4a96377"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "99d9f0404a07",
+ "admin-emblem": "13f832c7be3f",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "47b21ace"
+   "f35d15e2"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "2106809c0593",
+ "admin-now": "f7610c8af5d8",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "c6299f05"
+   "ba552929"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "fafe01ed"
+   "e01742df"
   ],
   "term-panel": [
    "ライブログ",
-   "85ad0c39"
+   "8f8b8ba0"
   ]
  },
- "admin-system": "121a132ca954",
+ "admin-system": "090ddaa26144",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "0a4d829c"
+   "e865701b"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "49756f02"
+   "a613e807"
   ]
  },
  "admin_marks": {},
- "heat": "18d52ea11ff9",
+ "heat": "106c8644145b",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,14 +86,14 @@
   ],
   "movers": [
    "前週比",
-   "b2e0a9c4"
+   "ac7ede8b"
   ],
   "ranking": [
    "ランキング",
-   "c99a2c7b"
+   "1d1f002a"
   ]
  },
- "index": "b99b8836cbb2",
+ "index": "21586f20219c",
  "index_marks": {
   "front": [
    "トップ",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "5b75578b"
+   "aaac4de4"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "ce466fd9"
   ]
  },
- "updated": "12.25 15:02",
+ "updated": "12.25 15:13",
  "wishlist": "2caacfd7af52"
 }

@@ -33,8 +33,8 @@
      "date": "2026-12-24",
      "headline": "\"같은 뿌리, 다른 전장\"…'아스오라' vs '블루 아카이브', 2027년 서브컬처 \"격돌\"",
      "highlight": "2027년",
-     "image": "https://www.youthdaily.co.kr/data/photos/20261252/art_17980731247826_82d7a7.jpg",
-     "image_via": "og:image",
+     "image": "https://www.bing.com/th?id=ONUT.q94CdZEG1P5JZQtANvtOog&pid=News&w=750",
+     "image_via": "Bing 缩略图",
      "url": "https://www.youthdaily.co.kr/news/article.html?no=231590",
      "weight": "normal"
     }
@@ -47,6 +47,33 @@
     "alt_fg": "#1E1A18",
     "bg": "#211212",
     "fg": "#F4EEE4",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
+   "facts": [],
+   "name": "BLEACH Mirrors High",
+   "pending": [
+    {
+     "date": "2026-12-25",
+     "n": 1,
+     "source": "Howl.link",
+     "title": "Notice from the Management Team | BLEACH Mirrors High | Bandai Namco Entertainment Official Site",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBITEtSV1lCRDJYQXVDS29hNldGTk1BX2ttYndGRnM2c2NVUTVXR0VLbkxYS2dLM0EtdkZz?oc=5"
+    }
+   ],
+   "section": "游戏",
+   "stories": [],
+   "subtitle": "死神 新作手游",
+   "theme": {
+    "accent": "#9A550E",
+    "alt_accent": "#EE9944",
+    "alt_bg": "#211A12",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7F0E9",
+    "fg": "#1E1A18",
     "font": "serif",
     "split": true
    }
@@ -1013,31 +1040,6 @@
     "alt_fg": "#F6F1E7",
     "bg": "#F6F1E7",
     "fg": "#1E3932",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://bleach-mh.bn-ent.net/ogp/ogp-ja-0a955d37.jpg",
-   "facts": [],
-   "last": {
-    "date": "2026-12-22",
-    "headline": "「BLEACH Mirrors High」に「［天鎖斬月］黒崎 一護」が登場！カードイラスト全種と必殺技が公開",
-    "url": "https://www.gamer.ne.jp/news/202612220046/"
-   },
-   "name": "BLEACH Mirrors High",
-   "quiet": true,
-   "section": "游戏",
-   "status": "事前登录中 · 官方称 2026 年内上线，具体日期未定",
-   "stories": [],
-   "subtitle": "死神 新作手游",
-   "theme": {
-    "accent": "#9A550E",
-    "alt_accent": "#EE9944",
-    "alt_bg": "#211A12",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7F0E9",
-    "fg": "#1E1A18",
     "font": "serif",
     "split": true
    }
