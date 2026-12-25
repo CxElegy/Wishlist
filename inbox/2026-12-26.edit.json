@@ -222,7 +222,8 @@
   "A2O LITE": 3,
   "周杰伦": 7,
   "あつ森": 3,
-  "滑雪": 3
+  "滑雪": 3,
+  "猫用品": 3
  },
  "周杰伦": [
   {
@@ -328,6 +329,40 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "累計動員200万人超の猫の祭典「ねこ休み展 冬 2027」が浅草橋で開催",
+   "highlight": "2027年1月22日から2月23日",
+   "blurb": "「ねこ休み展 冬 2027」が2027年1月22日から2月23日まで東京・浅草橋のTODAYS GALLERY STUDIO.で開催。新たなスター猫のデビューや昭和レトロな空間の特別イベントなど。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "event": {
+    "date": "2027-01-22",
+    "label": "開催",
+    "place": "東京・浅草橋"
+   }
+  },
+  {
+   "headline": "Popular frozen raw cat food recalled in 17 states and DC over salmonella risk",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

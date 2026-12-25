@@ -1306,6 +1306,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://il.beauty321.com/gallery/articleIMG/AL_74042.jpg?t=20261223022432": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://image.enuchi.jp/upload/20261223/images/thumb_shobido_pandorobou_pet.jpg": {
   "w": 1280,
   "h": 720,
@@ -3207,6 +3213,12 @@
   "v": 3,
   "blur": 0.401
  },
+ "https://news.walkerplus.com/article/40701/210689_615.jpg": {
+  "w": 615,
+  "h": 409,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/49841/268597_615.jpg": {
   "w": 615,
   "h": 409,
@@ -4313,6 +4325,12 @@
   "w": 5007,
   "h": 3338,
   "target": 720,
+  "v": 3
+ },
+ "https://nypost.com/wp-content/uploads/sites/2/2026/12/153053726.jpg?quality=75&strip=all&w=1024": {
+  "w": 1024,
+  "h": 682,
+  "target": 1280,
   "v": 3
  },
  "https://ogre.natalie.mu/media/news/comic/2026/1220/chainsawman00001.jpg?impolicy=ogp_face_crop": {
@@ -5637,6 +5655,57 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
+  "w": 525,
+  "h": 700,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.473,
+  "local": "pics/2b03a705f292ef13.webp",
+  "out": [
+   960,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    7,
+    10,
+    9,
+    8,
+    7,
+    9,
+    10,
+    11,
+    6,
+    10,
+    7
+   ],
+   [
+    0,
+    2,
+    6,
+    7,
+    7,
+    5,
+    6,
+    6,
+    6,
+    7,
+    7,
+    41
+   ]
+  ],
+  "c": "#ab9882",
+  "k": [
+   0.008,
+   0.941,
+   0.985,
+   0.985
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.4bpHuP3sp6nei020Sl4EbA&pid=News&w=768": {
   "w": 700,

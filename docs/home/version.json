@@ -1,14 +1,14 @@
 {
- "admin": "6fda2a7e533a",
- "admin-ai": "3a3d7eb594ef",
+ "admin": "be5b4c09ba85",
+ "admin-ai": "3c3b8f10f670",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "c2eb4825"
+   "e112f9a5"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "8396490e"
+   "8afacba8"
   ]
  },
  "admin-boards": "7eebd6016e25",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "9370d9ef8ff8",
+ "admin-emblem": "4c11a225689c",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "41e64ded"
+   "e791e2de"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "7fa5cf8461af",
+ "admin-now": "9e7e2a125b7f",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "533bb09b"
+   "5561c278"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "2472a0b1"
+   "ecd30866"
   ]
  },
- "admin-system": "b1c9e7588872",
+ "admin-system": "e707b49345f9",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "d78ff9f1"
+   "965f5b48"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "245403a6"
+   "ee609292"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "acfe9b0a"
   ]
  },
- "index": "ddd63662b46f",
+ "index": "cb06de2883a8",
  "index_marks": {
   "front": [
    "トップ",
-   "3e92b8cf"
+   "b77cfcde"
   ],
   "picks": [
    "気になるかも？",
@@ -109,7 +109,7 @@
   ],
   "w-130724c0": [
    "猫用品",
-   "26edd6e2"
+   "f3f8ea6e"
   ],
   "w-2309d720": [
    "ぐでたま",
@@ -196,6 +196,6 @@
    "bebf42e4"
   ]
  },
- "updated": "12.26 05:02",
+ "updated": "12.26 05:05",
  "wishlist": "568bbe6c35ca"
 }

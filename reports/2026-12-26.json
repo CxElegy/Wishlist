@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "6d89382f8a1f",
+ "edit_sig": "8bdf4da4cfca",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -297,31 +297,44 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "「ねこ休み展 冬 2027」が2027年1月22日から2月23日まで東京・浅草橋のTODAYS GALLERY STUDIO.で開催。新たなスター猫のデビューや昭和レトロな空間の特別イベントなど。",
      "date": "2026-12-24",
-     "n": 1,
-     "source": "J-CAST ニュース",
-     "title": "累計動員200万人超の猫の祭典「ねこ休み展 冬 2027」が浅草橋で開催",
-     "url": "https://www.j-cast.com/news/provider/atPress_news/661610"
+     "event": {
+      "date": "2027-01-22",
+      "label": "開催",
+      "place": "東京・浅草橋"
+     },
+     "headline": "累計動員200万人超の猫の祭典「ねこ休み展 冬 2027」が浅草橋で開催",
+     "highlight": "2027年1月22日から2月23日",
+     "image": "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.j-cast.com/news/provider/atPress_news/661610",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 2,
-     "source": "New York Post",
-     "title": "Popular frozen raw cat food recalled in 17 states and DC over salmonella risk",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUnBnN3J5TTlpdjRNVXdoQlhjYVVsazBRbTEzNm9uQ2JiV0tYd1lNMUxfd21Pbk1VNEhZVGFzS183Zm1weGtldEpsY1pnUjdtcGZyTXI1TXJJVWNwTWF4U0pmT0t5U3RoVmxKc09GRGtBVEJXdG84VzJMXzR2V3hjN0kwS3l6TEk5ZHdCb1ZKaUZzclFSTnpSRVpNUG11Y19oS0JUVklhTHdjcGs3NlVfT0czcEM3MzVjZmwyQkRoWE5Ja1Z4M2t1TmRfazR3VldncE9HNmdBWTdpN3JWamxPb1NmRFRPdm5hSEMyZjZ2LTd0SHc?oc=5"
+     "headline": "Popular frozen raw cat food recalled in 17 states and DC over salmonella risk",
+     "highlight": "",
+     "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153053726.jpg?quality=75&strip=all&w=1024",
+     "image_via": "og:image",
+     "url": "https://nypost.com/2026/12/25/business/frozen-raw-cat-food-like-a-lion-recalled-in-17-states-and-dc-over-salmonella-risk/?utm_campaign=nypost&utm_medium=referral",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-23",
-     "n": 3,
-     "source": "ウォーカープラス",
-     "title": "＜画像13 / 18＞ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91Q0l0ODlHbF94UFU0QWlmc25xb1J5X3A5VGpxYVJWXzNTbXZ1WHBJTGxQXzVaWlhsU1o0NlN3bVgwYUNNSTFoaVJfOFRkTUhVSE1yb2tRbThDZ2FXSUs5M3JEVy1wVW9S?oc=5"
+     "headline": "ペットイベント「インターペット」でわんにゃんWalker表紙パネル展を開催中",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/40701/210689_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/40701/image210701.html",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
