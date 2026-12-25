@@ -607,6 +607,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_jay1226.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.sisafocus.co.kr/news/thumbnail/202612/369367_453706_3552_v150.jpg": {
   "w": 300,
   "h": 200,
@@ -904,6 +910,12 @@
   "w": 1600,
   "h": 896,
   "target": 1280,
+  "v": 3
+ },
+ "https://dw-media.wenweipo.com/dams/wwpproduct/image/202612/24/6b2d13a0e4b08bfc2109dfe41.jpg": {
+  "w": 1170,
+  "h": 1448,
+  "target": 720,
   "v": 3
  },
  "https://ec-image.kamigame.jp/image/upload/f_auto,w_600/default/47862536c08ec649d6ec1af81710cdfe494995fa": {
@@ -1276,6 +1288,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://i.ytimg.com/vi/FaViJ3WPDpg/maxresdefault.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://i0.wp.com/cula.jp/wp-content/uploads/2026/12/snape_thumb.jpg?fit=1200%2C800&ssl=1": {
   "w": 1200,
   "h": 800,
@@ -1325,6 +1343,12 @@
   "v": 3
  },
  "https://image.enuchi.jp/upload/20261223/images/thumb_shobido_pandorobou_pet.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://image.enuchi.jp/upload/20261225/images/thumb_fukubukuro_minecraft_piquecafe.jpg": {
   "w": 1280,
   "h": 720,
   "target": 1280,
@@ -2090,6 +2114,57 @@
   "h": 540,
   "target": 1280,
   "v": 3
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/bgmania/m_bgmania-704571.jpg": {
+  "w": 640,
+  "h": 427,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.572,
+  "local": "pics/19a352330257f2c5.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    7,
+    14,
+    18,
+    17,
+    10,
+    6,
+    4,
+    7,
+    9,
+    4,
+    1
+   ],
+   [
+    0,
+    7,
+    8,
+    9,
+    4,
+    7,
+    9,
+    11,
+    16,
+    1,
+    14,
+    12
+   ]
+  ],
+  "c": "#dfd9c4",
+  "k": [
+   0.205,
+   0.526,
+   0.959,
+   0.973
+  ],
+  "p": null
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/entabe/m_entabe-62327.jpg": {
   "w": 640,
@@ -3038,6 +3113,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.355
+ },
+ "https://news.walkerplus.com/article/1251612/14248863_615.jpg": {
+  "w": 615,
+  "h": 681,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/126356/700368_615.jpg": {
   "w": 615,
@@ -5968,12 +6049,6 @@
   "p": null
  },
  "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.O7Z4PLl6GuRBIRpCzZw7gA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,

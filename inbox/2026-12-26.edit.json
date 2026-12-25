@@ -9,7 +9,8 @@
     17,
     6,
     7,
-    23
+    23,
+    24
    ],
    "image": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg?width=1280&format=jpg&auto=webp&quality=80"
   },
@@ -22,7 +23,8 @@
     4,
     3,
     8,
-    21
+    21,
+    25
    ]
   },
   {
@@ -31,7 +33,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    26
    ]
   },
   {
@@ -50,7 +53,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    18
+    18,
+    32
    ]
   }
  ],
@@ -65,7 +69,10 @@
     3,
     17,
     22,
-    34
+    34,
+    36,
+    41,
+    42
    ],
    "image": "https://r2-media.wdwnt.com/2026/12/doomsday-poster-2-edited-1536x864-1-1024x576.jpg"
   },
@@ -79,7 +86,9 @@
     6,
     9,
     25,
-    26
+    26,
+    38,
+    40
    ]
   },
   {
@@ -123,7 +132,9 @@
    "weight": "lead",
    "refs": [
     4,
-    1
+    1,
+    31,
+    36
    ],
    "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GTA-VI-Faster-Startup.jpg"
   },
@@ -174,7 +185,9 @@
    "refs": [
     1,
     3,
-    2
+    2,
+    9,
+    13
    ],
    "image": "https://paidfreedroid.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-confirmed-changes-cover.webp"
   },
@@ -193,7 +206,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    12
    ]
   },
   {
@@ -221,10 +235,10 @@
   }
  ],
  "_covered": {
-  "哈利波特剧集": 23,
-  "漫威电影": 35,
-  "GTA 6": 27,
-  "三星手机": 8,
+  "哈利波特剧集": 32,
+  "漫威电影": 66,
+  "GTA 6": 41,
+  "三星手机": 14,
   "A2O LITE": 3,
   "周杰伦": 11,
   "あつ森": 3,
@@ -232,7 +246,8 @@
   "猫用品": 3,
   "MMORPG 新作": 3,
   "The Mandalorian": 2,
-  "dota2": 2
+  "dota2": 2,
+  "gelato pique": 4
  },
  "周杰伦": [
   {
@@ -398,5 +413,43 @@
   }
  ],
  "The Mandalorian": [],
- "dota2": []
+ "dota2": [],
+ "gelato pique": [
+  {
+   "headline": "ジェラピケ×セサミストリートのコラボアイテム新作が発売！本田翼の着こなしがかわいすぎるルームウェアなど全67アイテム",
+   "highlight": "全67アイテム",
+   "blurb": "ジェラート ピケとセサミストリートのコラボ新作が発売。本田翼さん着用のルームウェアなど全67アイテムが登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "【ジェラート ピケ カフェ】もこもこひつじ姿のピケベアが主役！新作クレープ＆グッズが可愛すぎる...",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "マインクラフト・ジェラート ピケ カフェ・mizutamaのグッズが入る福袋3選",
+   "highlight": "福袋3選",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "スヌーピーデザインとくまのチャームがとってもキュート！マルチに使える【ジェラートピケ】のポーチがAmazonに登場中",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }

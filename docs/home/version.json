@@ -1,32 +1,32 @@
 {
- "admin": "b0e21e550df4",
- "admin-ai": "9a9679aa9f2a",
+ "admin": "6fda2a7e533a",
+ "admin-ai": "36098ad0c862",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "5b4cdc70"
+   "a8bd3d30"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "addef91e"
+   "78e5a3b7"
   ]
  },
- "admin-boards": "30e6e7ff1ba8",
+ "admin-boards": "c8de334efee6",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "5837d361"
+   "ef144bda"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "bb875ab96c2d",
+ "admin-emblem": "d30646c37cd3",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0be78bf8"
+   "fe4dd7d0"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "e8d12573bf31",
+ "admin-now": "a8bef73a742c",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "cd2057da"
+   "88dc7230"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "43003c07"
+   "52d2ee9e"
   ]
  },
- "admin-system": "c08eb5ddd05c",
+ "admin-system": "55500f5b79d9",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "25e84369"
+   "d78ff9f1"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "cfe6178c"
+   "30e69950"
   ]
  },
  "admin_marks": {},
- "heat": "47c514a3d638",
+ "heat": "6d11d1c9bed4",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "cef72e3c"
+   "7d91b5c7"
   ],
   "ranking": [
    "ランキング",
-   "7316fc5f"
+   "20cce127"
   ]
  },
- "index": "aa03ba11892d",
+ "index": "a4ece759401f",
  "index_marks": {
   "front": [
    "トップ",
-   "ebb46bf9"
+   "8e2e33c0"
   ],
   "picks": [
    "気になるかも？",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "cab71373"
+   "9dadb380"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -173,7 +173,7 @@
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "7d2a1c35"
+   "90dbf33e"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -196,6 +196,6 @@
    "bebf42e4"
   ]
  },
- "updated": "12.26 08:30",
+ "updated": "12.26 08:35",
  "wishlist": "568bbe6c35ca"
 }
