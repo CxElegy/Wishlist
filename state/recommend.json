@@ -18,6 +18,7 @@
   "https://3c.ltn.com.tw/news/68730": "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080",
   "https://automaton-media.com/articles/newsjp/20261224-486987/": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
   "https://beebom.com/can-my-pc-run-gta-6-tool/": "https://www.bing.com/th?id=ONUT.i_r5gZJ9GoXphEdRooCQ5Q&pid=News&w=1200",
+  "https://beebom.com/gta-6-review/": "https://www.bing.com/th?id=ONUT.T_r12GezzrcnP-EVJeDrww&pid=News&w=1200",
   "https://biz.chosun.com/distribution/food/2026/12/24/YLMYIQV5JJCR3DJVUQI4S25RDQ/": "https://biz.chosun.com/resizer/v2/5KPEXUN45JB4LDGVVPWVSFYGP4.jpg?auth=ff709c0e069bc7889a2fdd5bbf3fcc0dfa637176c0894db465fa4cdfd6c5985f&width=1169&height=613&smart=true",
   "https://biz.chosun.com/en/en-photo-ent/2026/12/25/JROM3YK2BRGMZE6EUF73T3BU7E/": "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616",
   "https://bunshun.jp/articles/-/95160": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg",
@@ -51,7 +52,6 @@
   "https://tw.stock.yahoo.com/news/%E9%AD%94%E6%88%92%E9%9B%99%E6%96%B0%E4%BD%9C%E5%90%8C%E6%AD%A5%E6%9B%9D%E5%85%89-%E5%8B%92%E8%8B%9F%E6%8B%89%E6%96%AF%E5%89%8D%E5%82%B3%E8%88%87%E4%B8%AD%E5%9C%9F%E9%96%8B%E6%94%BE%E4%B8%96%E7%95%8Crpg%E5%95%9F%E5%8B%95-174059378.html": "https://s.yimg.com/lo/mysterio/api/6093745b46346912362a53b4a61b6f7960b7a9dd299c210f0d4af6e1e9a8aa4b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsunmedia_664%2Fe7c1aab03f74a37fb3d411d4d2de377a.jpg_up.jpg",
   "https://umlconnector.com/itm/Play-Cube-Strong-Cardboard-Fun-Box-For-Cats-Rabbits-Pink/512098": null,
   "https://www.artsy.net/artwork/be-at-rbrick-star-wars-the-mandalorian-400-percent-plus-100-percent-1": "https://d7hftxdivxxvm.cloudfront.net?height=571&quality=85&resize_to=fit&src=https%3A%2F%2Fd32dm0rphc51dk.cloudfront.net%2FGlqg9mPlO-Fl0d9D277HLg%2Fmain.jpg&width=800",
-  "https://www.businessinsider.com/inspired-gta-6-missions-vibe-coded-app-boyfriend-errands-2026-12": "https://www.bing.com/th?id=ONUT.xW2GTcBBSJ3QOBag12Kyhg&pid=News&w=1200",
   "https://www.cnet.com/tech/mobile/motorola-signature-27-vs-samsung-galaxy-s26-ultra-cameras-i-compared-the-high-end-phones-in-7-ways/": "https://www.cnet.com/wp-content/uploads/sites/2/DSC01421.jpeg",
   "https://www.dailymail.com/snapchat/article-16393963/HBOs-Harry-Potter-series-triumphant-return-form-author-JK-Rowling.html": "https://i.dailymail.com/1s/2026/12/23/11/113248883-0-image-m-49_1798026685800.jpg",
   "https://www.elle.com/tw/life/hot-news/g74767365/zofriends-guiji/": "https://hips.hearstapps.com/hmg-prod/images/2eb7f1de-65e5-4c5e-b524-5a6cb50ec98b.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*",
@@ -980,6 +980,27 @@
   },
   {
    "batch": 1,
+   "because": "GTA 6",
+   "date": "2026-12-25",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.T_r12GezzrcnP-EVJeDrww&pid=News&w=1200",
+   "kind": "board",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
+   "score": 8,
+   "source": "Beebom",
+   "taste": [
+    [
+     "作品:GTA 6",
+     6
+    ]
+   ],
+   "title": "GTA 6: The Beebom Review — A Vice Worth Every Second of My Life",
+   "url": "https://beebom.com/gta-6-review/",
+   "words": [],
+   "work": "GTA 6"
+  },
+  {
+   "batch": 1,
    "because": "绝区零",
    "date": "2026-12-25",
    "hits": [],
@@ -1029,7 +1050,7 @@
    "work": "猫用品"
   },
   {
-   "batch": 1,
+   "batch": 2,
    "because": "gelato pique",
    "date": "2026-12-25",
    "hits": [],
@@ -1135,27 +1156,6 @@
     "starbucks"
    ],
    "work": "星巴克马克杯"
-  },
-  {
-   "batch": 2,
-   "because": "GTA 6",
-   "date": "2026-12-24",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.xW2GTcBBSJ3QOBag12Kyhg&pid=News&w=1200",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "Insider",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "Wish your boyfriend took errands as seriously as his GTA missions? A former banker vibe-coded an app for that.",
-   "url": "https://www.businessinsider.com/inspired-gta-6-missions-vibe-coded-app-boyfriend-errands-2026-12",
-   "words": [],
-   "work": "GTA 6"
   },
   {
    "batch": 2,
@@ -1912,11 +1912,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1924,7 +1924,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "galaxy",
    7
   ],
   [
@@ -1932,7 +1932,7 @@
    7
   ],
   [
-   "galaxy",
+   "作品:三星手机",
    7
   ]
  ]
