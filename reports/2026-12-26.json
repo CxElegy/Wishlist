@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "3470aa1ef7c7",
+ "edit_sig": "6d89382f8a1f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -109,31 +109,40 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "スキー場で深刻な雪不足が続き、全国119カ所がオープンできていない。",
      "date": "2026-12-25",
-     "n": 1,
-     "source": "上越妙高タウン情報",
-     "title": "＜スキー場情報2026-2027＞ 黒姫高原スノーパーク（長野県信濃町）",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0LWZ3OWtFLUp3SmF5cmYyMGI2eGlFU1dVQk41dWVzeUo3VlFNZlZQZ3BrYjhzeklxa3NXbW9SZjVGaloxRDgtb1Q0WUtxUkNVRUtETXhiZWpKUQ?oc=5"
+     "headline": "スキー場で深刻な雪不足 全国119カ所がオープンできず",
+     "highlight": "全国119カ所がオープンできず",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/fnn/m_fnn-1179238.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/fnn/nation/fnn-1179238",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 2,
+     "headline": "イタリアンアルプス生まれのフェッラーリと楽しむ、白馬岩岳でのイタリア流アフタースキー",
+     "highlight": "",
+     "image": null,
      "source": "ニコニコニュース",
-     "title": "イタリアンアルプス生まれのフェッラーリと楽しむ、白馬岩岳でのイタリア流アフタースキー 「Ferrari",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lNmpZNTRxNWttMXo4SUVlejRrVkZsTWxfYnYtMy1Ublh4RHgyNGZwZzBSQmxkUWZVdFhaQmR1NG1NXzYyUVhmdDE2QW5nVjV6eWhCeDRLNnpTcE1sNDJ3c0FQeWd4MFJpNEtZNVJlVlhaSmwxZGh1Rzd2bw?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=nicovideo.jp&sz=128",
+     "url": "https://news.nicovideo.jp/watch/nw20177396?news_ref=watch_20_nw20153276",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 3,
-     "source": "ｄメニューニュース",
-     "title": "スキー場で深刻な雪不足 全国119カ所がオープンできず（FNNプライムオンライン）",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52b1dRdUFhMHZRWHJsUS1BX004VWxoa242cFdXZmxuVHE0RWdDa3d0dURUMWpGU09SMWRMWGhvR0ZUZVFDX3BOMVgtTFR5aTdOREVCUkNTT0dDTTg0d1NBd1VIQ1hIZHBFUkRqQ1dFaw?oc=5"
+     "headline": "＜スキー場情報2026-2027＞ 黒姫高原スノーパーク（長野県信濃町）",
+     "highlight": "",
+     "image": "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/aa4d63b6b8eafcd94fe7edec78e86992.jpg",
+     "image_via": "og:image",
+     "url": "https://joetsu.yukiguni.town/recommend/345431/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
