@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-25T10:41:29+00:00",
-"text": "2026-12-25 第 1 バッチを出刊：BLEACH Mirrors High（1 版面・0 本・残り 1 版面） · token 新規入力 4.2万・キャッシュ読み 20.6万・出力 1,004",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.8,
-"mem_total": 16868499456,
-"mem_free": 16026075136,
-"disk_used": 10710540288,
-"disk_free": 63357313024,
-"disk_total": 74067853312,
-"peak": 513064960
-},
-"batch": 1,
-"boards": [
-"BLEACH Mirrors High"
-],
-"stories": 0,
-"left": 1,
-"edited": 22,
-"run": 1798195014.3793743,
-"tok": {
-"in": 8,
-"cw": 42490,
-"cr": 205892,
-"out": 1004,
-"calls": 4,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 249394
-},
-{
 "at": "2026-12-25T10:45:13+00:00",
 "text": "2026-12-25 第 2 バッチを出刊：ぐでたま（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 913・キャッシュ読み 6.6万・出力 491",
 "level": "ok",
@@ -2072,5 +2040,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 247059
+},
+{
+"at": "2026-12-26T17:03:26+00:00",
+"text": "2026-12-27 第 8 バッチを出刊：gelato pique（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 1,703・キャッシュ読み 24.9万・出力 794",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.67,
+"mem_total": 16868495360,
+"mem_free": 16028033024,
+"disk_used": 10749652992,
+"disk_free": 63318200320,
+"disk_total": 74067853312,
+"peak": 523292672
+},
+"batch": 8,
+"boards": [
+"gelato pique"
+],
+"stories": 1,
+"left": 0,
+"edited": 8,
+"run": 1798302795.2475066,
+"tok": {
+"in": 6,
+"cw": 1697,
+"cr": 249345,
+"out": 794,
+"calls": 3,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 251842,
+"secs": 1811,
+"run_tok": {
+"in": 53,
+"cw": 61165,
+"cr": 2029504,
+"out": 9450,
+"calls": 28,
+"model": "claude-sonnet-5-5"
+}
 }
 ]
