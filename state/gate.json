@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-26T03:21:35+00:00",
+ "checked": "2026-12-26T04:31:56+00:00",
  "fired": {
   "at": "2026-12-26T03:21:35+00:00",
   "results": {
@@ -172,35 +172,46 @@
     "sig": "6d01f131c496"
    },
    "items": [
-    "Astrae Oratio",
+    "A2O LITE",
+    "GTA 6",
+    "MMORPG 新作",
     "gelato pique",
-    "lib:BTS",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:サッカー日本代表",
-    "lib:ポケットモンスター",
-    "lib:大相撲",
-    "lib:大谷翔平",
+    "lib:ONE PIECE",
+    "lib:YOASOBI",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:ユニクロ",
+    "lib:世界最強の魔女、始めました",
+    "lib:無印良品",
+    "lib:転生したら剣でした 第2期",
     "チェーンソーマン",
     "三星手机",
+    "周杰伦",
     "哈利波特剧集",
     "日本顶级网球赛事",
+    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-26T00:47:54+00:00",
+   "last_batch": "2026-12-26T03:31:58+00:00",
    "last_error": {},
    "need": true,
-   "prog": 258,
+   "prog": 268,
    "prog_day": "2026-12-26",
    "ripe": [
-    "Astrae Oratio",
-    "猫用品"
+    "A2O LITE",
+    "GTA 6",
+    "gelato pique",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "日本顶级网球赛事",
+    "漫威电影"
    ],
-   "sig": "6d01f131c496",
+   "sig": "fe2653ed6cc7",
    "token_cap": 1000000,
-   "tokens_today": 281499,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 328247,
+   "why": "整理待ちの記事 144 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -636,12 +647,12 @@
    "runs": 6
   },
   "2026-12-26": {
-   "batches": 20,
-   "cr": 4445010,
-   "cw": 259098,
-   "in": 133,
-   "out": 22268,
-   "runs": 5
+   "batches": 22,
+   "cr": 5026501,
+   "cw": 303606,
+   "in": 152,
+   "out": 24489,
+   "runs": 6
   }
  }
 }
