@@ -56,7 +56,8 @@
   "dota2": 12,
   "哈利波特剧集": 10,
   "三星手机": 5,
-  "周杰伦": 3
+  "周杰伦": 3,
+  "FROM": 1
  },
  "GTA 6": [
   {
@@ -232,5 +233,17 @@
    ]
   }
  ],
- "周杰伦": []
+ "周杰伦": [],
+ "FROM": [
+  {
+   "headline": "FROM Season 5: Chaos and Carnage Ahead – New Details Revealed!",
+   "highlight": "New Details Revealed",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://media.unboxholics.com/media/source/Articles/141328/images/bigImage/from.webp"
+  }
+ ]
 }

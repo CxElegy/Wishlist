@@ -2638,11 +2638,56 @@
   "target": 720,
   "v": 3
  },
- "https://media.unboxholics.com/media/source/Articles/141328/images/socialMediaImage/from.jpg": {
-  "w": 1120,
-  "h": 630,
-  "target": 720,
-  "v": 3
+ "https://media.unboxholics.com/media/source/Articles/141328/images/bigImage/from.webp": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.573,
+  "local": "pics/8129667ede63e86c.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    5,
+    3,
+    6,
+    25,
+    30,
+    16,
+    2,
+    3,
+    2,
+    3,
+    1
+   ],
+   [
+    4,
+    7,
+    15,
+    16,
+    17,
+    15,
+    4,
+    5,
+    5,
+    5,
+    3,
+    3
+   ]
+  ],
+  "c": "#848283",
+  "k": null,
+  "p": [
+   0.249,
+   0.025,
+   0.597,
+   0.916
+  ]
  },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1797730907537-5e22e0b7c8d047d48ec32d4764af5614-850x446.webp": {
   "w": 850,

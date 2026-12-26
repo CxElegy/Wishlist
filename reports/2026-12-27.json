@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "104a29066912",
+ "edit_sig": "c75a3a6431b0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -533,17 +533,19 @@
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-26",
-     "n": 1,
-     "source": "Unboxholics",
-     "title": "FROM Season 5: Chaos and Carnage Ahead – New Details Revealed!",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOelVKRkVQU2RqWkk0bkpGQkJmU3NOWndWQmFtYjJvbnhQNksyYXNDbENHOWpHWnhTcm5mVkJEVjcyb0VGLWRHbVdJU25RLU1ROVpxNm8zWlhqNXRoNkFmSmdxSGJRQXhKeG0yQkdlZTRLOXVzTXNHZ2xWRHB3cUxwZThKUUw3SHBmQXJFSEJESDBDT1pCLWc?oc=5"
+     "headline": "FROM Season 5: Chaos and Carnage Ahead – New Details Revealed!",
+     "highlight": "New Details Revealed",
+     "image": "https://media.unboxholics.com/media/source/Articles/141328/images/bigImage/from.webp",
+     "image_via": "AI 挑选",
+     "url": "https://unboxholics.com/en/news/tv/141328-from-season-5-chaos-and-carnage-ahead-new-details",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
