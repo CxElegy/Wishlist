@@ -91,7 +91,9 @@
   "滑雪": 3,
   "ILLIT": 2,
   "MMORPG 新作": 2,
-  "あつ森": 1
+  "あつ森": 1,
+  "ぐでたま": 3,
+  "チェーンソーマン": 3
  },
  "GTA 6": [
   {
@@ -477,5 +479,54 @@
    ]
   }
  ],
- "あつ森": []
+ "あつ森": [],
+ "ぐでたま": [
+  {
+   "headline": "ぐでたまが博多弁!?天神にぐでたまカフェがオープン",
+   "highlight": "天神にぐでたまカフェがオープン",
+   "blurb": "福岡・天神にぐでたまカフェがオープン。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "「ポムポムプリン」と「ぐでたま」のとびっきりかわいい夏メニューで癒されよう！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Where is Tophat Gudetama this week in Hello Kitty Island Adventure?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "米津玄師「IRIS OUT」、2026年の年間チャートで19冠! 『チェンソーマン レゼ篇』主題歌がビルボード8部門で首位",
+   "highlight": "19冠",
+   "blurb": "『チェンソーマン レゼ篇』主題歌「IRIS OUT」が2026年の年間音楽チャートで19冠を獲得。",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "アニメ「チェンソーマン」はどこで見れる？全話無料・見放題の動画配信サービス一覧",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ]
 }

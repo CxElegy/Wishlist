@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "69f1c444c1af",
+ "edit_sig": "3dc8f5f2f729",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -449,33 +449,37 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-24",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像5 / 5＞「ポムポムプリン」と「ぐでたま」のとびっきりかわいい夏メニューで癒されよう！",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLdlFaM05sS05scXhRcHp5RjNhZTBfOV9FNVlMa1ZRNHFqQ3RMMHFWVHc5bmFIVU41WjM1R25zYnlYcFdNNHo4MGtTeFdxTm5nb2NZYVp4SVNKbFlvT3dkRkZ2RWVMdzJ1cHc?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 3,
-     "source": "Polygon",
-     "title": "Where is Tophat Gudetama this week in Hello Kitty Island Adventure?",
-     "url": "https://www.polygon.com/hello-kitty-island-adventure-guides/518836/tophat-gudetama-location-map-week-where-to-find/"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "福岡・天神にぐでたまカフェがオープン。",
      "date": "2026-12-22",
-     "headline": "＜画像5 / 8＞ぐでたまが博多弁!?天神にぐでたまカフェがオープン",
-     "highlight": "",
+     "headline": "ぐでたまが博多弁!?天神にぐでたまカフェがオープン",
+     "highlight": "天神にぐでたまカフェがオープン",
      "image": "https://news.walkerplus.com/article/81852/462362_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/81852/image462373.html",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "「ポムポムプリン」と「ぐでたま」のとびっきりかわいい夏メニューで癒されよう！",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/149426/850637_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/149426/image850647.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "Where is Tophat Gudetama this week in Hello Kitty Island Adventure?",
+     "highlight": "",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/02/jlee_250203_1001_HKIA_tophat.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://www.polygon.com/hello-kitty-island-adventure-guides/518836/tophat-gudetama-location-map-week-where-to-find/",
+     "weight": "normal"
     }
    ],
    "subtitle": "Gudetama",
@@ -500,31 +504,29 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "NewsBreak: Local News & Alerts",
-     "title": "yall be forgetting😭✌️ #chainsawman #powerchainsawman #chainsawmananime #chainsawmanedit #anime",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVTVPNGRhbEV2Tmh0WFBWeDd0c1V2b2NBR3AtcE9YeXAxUXF2azhDVnhJZjhlWkRTWFVmUkJxUFFZMEs4a1NMUmMwTTdMY3pDbk40VklQRnBEUVRsY3pMOGdMZmxlVUhGZFFXNk1TdlRJTHRjZ2wwdC1ZZFBpLTdCcjF5VGtfUi1zZEJVcU8yTVdMMW44ZFhRWDV6X3paSUJfREJ1Yi1HcURyOHZNQ3NzNHBGN0U3R2R0YzhjOXhnV2J3UWRjT2NfU1I1aE1nUFIwUkEtY093NVd6d00yZXZ4MQ?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 2,
-     "source": "アニメ！アニメ！",
-     "title": "アニメ「チェンソーマン」はどこで見れる？全話無料・見放題の動画配信サービス一覧",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSXlJVkd5djQteXo4UjR3NTNMZ1BxLVBKMndGaTJCN0l5a1ZSQ2ItaWhCSVlOTmhrNWZWS214ZVhnREJFT1VncWRNc0Q0ZzJTSkZ3bUJXTllpalVqMk9zSA?oc=5"
-    },
-    {
+     "blurb": "『チェンソーマン レゼ篇』主題歌「IRIS OUT」が2026年の年間音楽チャートで19冠を獲得。",
      "date": "2026-12-26",
-     "n": 3,
-     "source": "イチオシ on MSN",
-     "title": "米津玄師「IRIS OUT」、2026年の年間チャートで19冠! 『チェンソーマン レゼ篇』主題歌がビルボード8部門で首位",
-     "url": "https://www.msn.com/ja-jp/entertainment/music/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB-iris-out-2026%E5%B9%B4%E3%81%AE%E5%B9%B4%E9%96%93%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%81%A719%E5%86%A0-%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%9E%E3%83%B3-%E3%83%AC%E3%82%BC%E7%AF%87-%E4%B8%BB%E9%A1%8C%E6%AD%8C%E3%81%8C%E3%83%93%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%898%E9%83%A8%E9%96%80%E3%81%A7%E9%A6%96%E4%BD%8D/ar-AA2knEtm"
+     "headline": "米津玄師「IRIS OUT」、2026年の年間チャートで19冠! 『チェンソーマン レゼ篇』主題歌がビルボード8部門で首位",
+     "highlight": "19冠",
+     "image": "https://pub-6e6736ba37d64d4aa5ae63b074884090.r2.dev/2026/12/Ub5JPKRG-00_2.jpg",
+     "image_via": "转载 www.wws-channel.com",
+     "url": "https://www.msn.com/ja-jp/entertainment/music/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB-iris-out-2026%E5%B9%B4%E3%81%AE%E5%B9%B4%E9%96%93%E3%83%81%E3%83%A3%E3%83%BC%E3%83%88%E3%81%A719%E5%86%A0-%E3%83%81%E3%82%A7%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%9E%E3%83%B3-%E3%83%AC%E3%82%BC%E7%AF%87-%E4%B8%BB%E9%A1%8C%E6%AD%8C%E3%81%8C%E3%83%93%E3%83%AB%E3%83%9C%E3%83%BC%E3%83%898%E9%83%A8%E9%96%80%E3%81%A7%E9%A6%96%E4%BD%8D/ar-AA2knEtm",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "アニメ「チェンソーマン」はどこで見れる？全話無料・見放題の動画配信サービス一覧",
+     "highlight": "",
+     "image": "https://animeanime.jp/imgs/p/rQC-FVStleeQ4uCDm4cdn6GgF60oy6_oqaqr/822725.jpg",
+     "image_via": "JSON-LD",
+     "url": "https://animeanime.jp/article/2025/12/17/94521.html",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
