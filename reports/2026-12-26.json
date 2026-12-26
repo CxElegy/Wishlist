@@ -1,22 +1,24 @@
 {
  "date": "2026-12-26",
- "edit_sig": "a5df81bd56ef",
+ "edit_sig": "03257286edc2",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "엔씨가 서브컬처 장르에 승부수를 던지며, 신작 10종의 선봉에 '아스트라에 오라티오'를 내세웠다.",
      "date": "2026-12-25",
-     "n": 1,
-     "source": "뉴스프리존",
-     "title": "'리니지 명가' 엔씨, 서브컬처에 승부수... 신작 10종 선봉에 '아스오라'",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UYmZVM3gyUjI5Rnc4ZllrcllmeGlrWi1KVGVkUGxVVEZVXzJaYVJjRVE0ZzhZeEt4YkpTNmVwbjlXUGcweGFrQW1yT1dnNlRzMkRlV3VnV0p3X1UtQjUyeUdsV3A5UXQwM2pwUmk5OE5weDDSAXdBVV95cUxQU2lLT0xiMFVjUDN4QUVwNlRqbThQWEZrWHpUWnNUY1c4QmRwdDhJMW1iX0MzVWZZZlpZVDRHLWFyM3pxQ2Y1Vl9mMFVUdTA5MVVzcldFaHRscTgwTnNMVUpnRnhmeTBSQlpWYlFZbl9HUk4wazNvaw?oc=5"
+     "headline": "'리니지 명가' 엔씨, 서브컬처에 승부수... 신작 10종 선봉에 '아스오라'",
+     "highlight": "신작 10종 선봉에 '아스오라'",
+     "image": "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725752_776280_3320_v150.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725752",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
