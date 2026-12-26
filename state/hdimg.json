@@ -937,12 +937,6 @@
   "target": 1280,
   "v": 3
  },
- "https://dcusoqhsuupgy.cloudfront.net/cover/46ure000_cover_with_play_icon.jpg": {
-  "w": 1080,
-  "h": 1462,
-  "target": 720,
-  "v": 3
- },
  "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg?w=1024": {
   "w": 1024,
   "h": 576,
@@ -2692,6 +2686,12 @@
  "https://massivelyop.com/wp-content/uploads/2026/12/swtor.jpg": {
   "w": 880,
   "h": 290,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.eiga.com/images/movie/100938/photo/d0e81b416eba1265.jpg": {
+  "w": 800,
+  "h": 533,
   "target": 720,
   "v": 3
  },
@@ -6100,15 +6100,15 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.K-1z9fe-544abGzaM3y0KQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 350,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650": {
+  "w": 650,
+  "h": 379,
   "target": 720,
   "v": 3
  },
@@ -6487,12 +6487,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.bWt-eiDSh_na-znKItjZtg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616": {
   "w": 616,
   "h": 315,
@@ -6707,6 +6701,12 @@
  "https://www.bing.com/th?id=ONUT.n-eEFUzQf0_Q9wbmLDwd4g&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.oyLhFXYUj-_Jo3VW1N1igw&pid=News&w=768": {
+  "w": 700,
+  "h": 493,
   "target": 720,
   "v": 3
  },
