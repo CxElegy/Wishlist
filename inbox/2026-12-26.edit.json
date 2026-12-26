@@ -346,7 +346,8 @@
   "ILLIT": 1,
   "Vaundy": 1,
   "日本顶级网球赛事": 2,
-  "Astrae Oratio": 1
+  "Astrae Oratio": 1,
+  "绝区零": 2
  },
  "周杰伦": [
   {
@@ -759,6 +760,23 @@
     1
    ],
    "image": "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725752_776280_3320_v150.jpg"
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "「ゼンレスゾーンゼロ」、Ver.3.5「われらの時代に」の予告番組を12月30日に配信",
+   "highlight": "12月30日に配信",
+   "blurb": "HoYoverseは12月25日、Ver.3.5「われらの時代に」の予告番組を12月30日20時30分から配信すると発表。ロスカリファの建島記念日を舞台に、歌姫の復帰などが描かれる。",
+   "weight": "hero",
+   "refs": [
+    2
+   ],
+   "event": {
+    "date": "2026-12-30",
+    "label": "予告番組",
+    "time": "20:30"
+   },
+   "image": "https://news.mynavi.jp/article/20261226-5605350/images/001.jpg"
   }
  ]
 }

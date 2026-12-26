@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "aa1190161ae4",
+ "edit_sig": "cb7ff17d7263",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -862,24 +862,20 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "新浪网",
-     "title": "#绝区零# わすれわすられ @ wsr_wsrr ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBldDNBMXVoaE8xeWZBa2RJVHptRzBpLVpVVjFzTHJWbm1sazVTdldKcnowVHc3eW84OGFkQ0ctbXp3eVQ1OWJfZHJJM1JiS1g4WW9HODlrOVBjYmNyM2w1a0l4bw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "HoYoverseは12月25日、Ver.3.5「われらの時代に」の予告番組を12月30日20時30分から配信すると発表。ロスカリファの建島記念日を舞台に、歌姫の復帰などが描かれる。",
      "date": "2026-12-25",
+     "event": {
+      "date": "2026-12-30",
+      "label": "予告番組",
+      "time": "20:30"
+     },
      "headline": "「ゼンレスゾーンゼロ」、Ver.3.5「われらの時代に」の予告番組を12月30日に配信",
-     "highlight": "",
-     "image": "https://news.mynavi.jp/article/20261226-5605350/ogp_images/ogp.jpg",
-     "image_via": "og:image",
+     "highlight": "12月30日に配信",
+     "image": "https://news.mynavi.jp/article/20261226-5605350/images/001.jpg",
+     "image_via": "AI 挑选",
      "url": "https://news.mynavi.jp/article/20261226-5605350/",
      "weight": "hero"
     }
