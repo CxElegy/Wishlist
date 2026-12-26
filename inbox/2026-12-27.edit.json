@@ -53,7 +53,8 @@
  "_covered": {
   "漫威电影": 15,
   "GTA 6": 14,
-  "dota2": 12
+  "dota2": 12,
+  "哈利波特剧集": 10
  },
  "GTA 6": [
   {
@@ -137,6 +138,56 @@
    "weight": "normal",
    "refs": [
     12
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "How many episodes of 'Harry Potter' are there? When does 'Harry Potter' Episode 3 come out?",
+   "highlight": "Episode 3",
+   "blurb": "There are eight hour-long episodes in the first season of HBO’s Harry Potter TV series; the first two are out now.",
+   "weight": "lead",
+   "refs": [
+    5
+   ],
+   "image": "https://decider.com/wp-content/uploads/2026/12/hp-harry-train.jpg?quality=75&strip=all&w=680&h=356&crop=1"
+  },
+  {
+   "headline": "Harry Potter episodes 3-8 trailer: Weeks ahead story teases magic, monsters, mischief and Quidditch",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "作家J・K・ローリング氏、HBO版『ハリー・ポッター』を家族と鑑賞 家族は10点満点、批評家の評価は割れる",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    10
+   ]
+  },
+  {
+   "headline": "HBO’s ‘Harry Potter’ Debuts With A Surprising Rotten Tomatoes Score As The First Reviews Pour In",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9,
+    7
+   ]
+  },
+  {
+   "headline": "Is 2.7 million good for HBO's Harry Potter? How it compares with House of the Dragon",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

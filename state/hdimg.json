@@ -937,6 +937,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://decider.com/wp-content/uploads/2026/12/hp-harry-train.jpg?quality=75&strip=all&w=680&h=356&crop=1": {
+  "w": 680,
+  "h": 356,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.522,
+  "local": "pics/7e606a08a48e4d78.webp",
+  "out": [
+   1280,
+   670
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    2,
+    2,
+    13,
+    21,
+    23,
+    18,
+    8,
+    5,
+    4,
+    2
+   ],
+   [
+    2,
+    6,
+    12,
+    12,
+    14,
+    12,
+    11,
+    12,
+    10,
+    4,
+    3,
+    3
+   ]
+  ],
+  "c": "#423634",
+  "k": null,
+  "p": [
+   0.213,
+   0.0,
+   0.831,
+   1.0
+  ]
+ },
  "https://digg.com/entertainment/mbeuikfh/opengraph-image?d05e320490a96d63": {
   "w": 1200,
   "h": 630,
@@ -1590,6 +1641,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://images.martincid.com/2026/12/J._K._Rowling_at_the_White_House_2010-04-05_9.jpg?f=orig": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://images.production.immediate.co.uk/volatile/sites/3/2026/06/1005FROMS04-aa85443-e1791991230699.jpg?resize=1200%2C630": {
   "w": 1200,
   "h": 630,
@@ -1780,6 +1837,18 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmZh9.img": {
   "w": 1920,
   "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kn5HA.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2knkHi.img": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -6229,12 +6298,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.351
- },
- "https://www.bing.com/th?id=ONUT.ilQcvTxa8-5CR_koTckmUw&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600": {
   "w": 600,
