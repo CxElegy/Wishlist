@@ -29,6 +29,57 @@
   "target": 720,
   "v": 3
  },
+ "http://wx1.sinaimg.cn/middle/647c8fably1ikehg1txl9j21k00wctlu.jpg": {
+  "w": 2000,
+  "h": 1155,
+  "target": 720,
+  "v": 3,
+  "local": "pics/cd7ed3928eb76b42.webp",
+  "out": [
+   1280,
+   739
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    18,
+    18,
+    12,
+    13,
+    6,
+    5,
+    4,
+    5,
+    7,
+    4,
+    3,
+    3
+   ],
+   [
+    19,
+    13,
+    5,
+    7,
+    7,
+    6,
+    7,
+    9,
+    10,
+    9,
+    5,
+    3
+   ]
+  ],
+  "c": "#e0e3e7",
+  "k": [
+   0.022,
+   0.29,
+   0.589,
+   0.99
+  ],
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ik7ahuwn7sj31hj0u1e81.jpg": {
   "w": 1927,
   "h": 1081,
@@ -182,6 +233,12 @@
  "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg?width=1280&format=jpg&auto=webp&quality=80": {
   "w": 1280,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://assets.games.gg/dota_2_tournament_schedule_2027_og_b3daaf0a2a_8fc8061299.webp": {
+  "w": 1200,
+  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -1136,6 +1193,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A52026%E5%B9%B4%E5%90%84%E5%A4%A7%E8%B5%9B%E4%BA%8B%E5%86%A0%E5%86%9B%E4%B8%80%E8%A7%88&lang=zh-CN&u=tqntqg&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5yandex%E6%88%98%E9%98%9F%E9%98%B5%E5%AE%B9%E4%B8%8Esaksa%E4%BC%91%E6%88%98%E6%83%85%E5%86%B5&lang=zh-CN&u=tqnu9o&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-2027%E5%B9%B4%E8%B5%9B%E4%BA%8B%E8%B5%9B%E7%A8%8B%E6%97%A5%E6%9C%9F%E4%B8%8E%E5%A5%96%E9%87%91&lang=zh-CN&u=tqnu4l&v=3": {
   "w": 1200,
   "h": 630,
@@ -1161,6 +1230,12 @@
   "v": 3
  },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness-guide&u=tqbf68&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2-tournament-winners-2026&u=tqntk5&v=3": {
   "w": 1200,
   "h": 630,
   "target": 720,
