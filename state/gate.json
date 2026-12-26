@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-26T09:34:30+00:00",
+ "checked": "2026-12-26T10:31:05+00:00",
  "fired": {
   "at": "2026-12-26T09:34:30+00:00",
   "results": {
@@ -172,70 +172,58 @@
     "sig": "e492c6405263"
    },
    "items": [
-    "A2O LITE",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "lib:FINAL FANTASY VII REBIRTH",
     "lib:ブラッククローバー 第2期",
     "lib:ミャクミャク",
     "lib:モンスターハンターワイルズ",
     "lib:宮崎駿",
+    "lib:広島旅行",
     "lib:星野源",
     "lib:生徒会にも穴はある！",
-    "lib:薬屋のひとりごと 第3期",
+    "lib:観葉植物",
     "ぐでたま",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-26T08:27:18+00:00",
+   "last_batch": "2026-12-26T09:40:20+00:00",
    "last_error": {},
    "need": true,
-   "prog": 358,
+   "prog": 406,
    "prog_day": "2026-12-26",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "绝区零"
    ],
-   "sig": "e492c6405263",
+   "sig": "cd7618f6f1aa",
    "token_cap": 1000000,
-   "tokens_today": 484837,
-   "why": "整理待ちの記事 148 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 539152,
+   "why": "整理待ちの記事 108 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian",
-    "ぐでたま",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "3d1b6fd6704a",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
+    "ぐでたま",
     "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -648,12 +636,12 @@
    "runs": 6
   },
   "2026-12-26": {
-   "batches": 29,
-   "cr": 6947473,
-   "cw": 450995,
-   "in": 212,
-   "out": 33630,
-   "runs": 9
+   "batches": 30,
+   "cr": 7810313,
+   "cw": 501815,
+   "in": 239,
+   "out": 37098,
+   "runs": 10
   }
  }
 }
