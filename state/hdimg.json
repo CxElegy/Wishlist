@@ -664,12 +664,6 @@
   ],
   "p": null
  },
- "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_jay1226.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.sisafocus.co.kr/news/thumbnail/202612/369367_453706_3552_v150.jpg": {
   "w": 300,
   "h": 200,
@@ -2283,6 +2277,12 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/thetv/m_thetv-1463115.jpg": {
   "w": 615,
   "h": 461,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.topics.smt.news.goo.ne.jp/picture/toon/m_toon-20261226210702.jpg": {
+  "w": 536,
+  "h": 640,
   "target": 720,
   "v": 3
  },
@@ -4530,12 +4530,6 @@
   "v": 3,
   "blur": 0.364
  },
- "https://nihonkai.ismcdn.jp/mwimgs/5/0/-/img_50333c4b73b1a15234ff70d91ee51b201796865.png": {
-  "w": 1471,
-  "h": 1103,
-  "target": 720,
-  "v": 3
- },
  "https://nihonkai.ismcdn.jp/mwimgs/6/c/-/img_6cfb89969767cbd6fd91a5196e66889b4163326.jpg": {
   "w": 5007,
   "h": 3338,
@@ -5004,12 +4998,6 @@
   "target": 1280,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/2c88b4dd3039b9bd00c575c239e7da3a2675d6fa91a0f8b5bff94889ab438922/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2F32fd5ca8c7f9d43d0dba2961f2ffcabf.jpg_up.jpg": {
-  "w": 1200,
-  "h": 1058,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/2cdf919aea35f195d095af8ab7dcb7a2a740219c41e0bd3563b8a4f0bfdefd47/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fscreenrant_896%2F5a1768bbc8db8c097279fba4713c844f.jpg": {
   "w": 1200,
   "h": 675,
@@ -5098,6 +5086,12 @@
   "w": 1200,
   "h": 800,
   "target": 720,
+  "v": 3
+ },
+ "https://static-cdn.nextapple.tw/prod/2026-12/56FC8C073C00954518ECDFAD66D6E7EF/beade0629df7d3a5daa6a0c7a91a2574_1280.jpeg": {
+  "w": 1280,
+  "h": 713,
+  "target": 1280,
   "v": 3
  },
  "https://static.animecorner.me/2026/12/1798071691-3b0daa3564dc7764d23397137f2fecf1.png": {
@@ -5883,7 +5877,7 @@
   "target": 1280,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.-RTPr7u7jOse6_WpTHZ0aQ&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.3gPrubIbj_cgdxu0cvU0uA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6051,6 +6045,12 @@
  "https://www.bing.com/th?id=ONUT.67umSmB1LzLQD4_73AfhXw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.AUAtdCNK24wRLKp4pL6RsA&pid=News&w=1200": {
+  "w": 700,
+  "h": 366,
   "target": 720,
   "v": 3
  },
@@ -6232,18 +6232,6 @@
    0.085
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.LoadmxgoxnrMlnK0JT5uNQ&pid=News&w=640": {
-  "w": 640,
-  "h": 480,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.MqtjGsTZGbiQ_WpIREX9gQ&pid=News&w=768": {
   "w": 700,
@@ -6651,6 +6639,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.bWt-eiDSh_na-znKItjZtg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616": {
   "w": 616,
   "h": 315,
@@ -6901,12 +6895,6 @@
    0.922,
    0.958
   ]
- },
- "https://www.bing.com/th?id=ONUT.oSG8EH0WVeLFjVtpbWr2bg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.p0J98_ZGFBnzIiqPC5Tz_w&pid=News&w=800": {
   "w": 700,
@@ -7735,12 +7723,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.ski-japan.or.jp/wp-content/uploads/（山田琉聖選手（専門学校JWSC））.jpeg": {
-  "w": 640,
-  "h": 427,
-  "target": 720,
-  "v": 3
- },
  "https://www.slashfilm.com/img/gallery/the-mandalorian-grogu-exposed-a-fundamental-problem-with-star-wars-in-2026/l-intro-1797621949.jpg": {
   "w": 1600,
   "h": 899,
@@ -7750,6 +7732,18 @@
  "https://www.sportsworldi.com/content/image/2026/12/21/20261221508059.jpg": {
   "w": 800,
   "h": 2000,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.superdope.games/wp-content/uploads/2026/08/image-110.png": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.superdope.games/wp-content/uploads/2026/08/image-152.png": {
+  "w": 1600,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -7802,12 +7796,6 @@
   "v": 3
  },
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-GTA-6-Money-Glitch-Lets-Players-Make-Millions-in-Minutes.jpg?w=1280": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
- "https://www.vice.com/wp-content/uploads/sites/2/2026/12/New-Rockstar-Trademark-Hints-at-Major-GTA-6-Online-Features.png?w=1280": {
   "w": 1280,
   "h": 720,
   "target": 720,
