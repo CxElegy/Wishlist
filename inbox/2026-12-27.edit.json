@@ -51,6 +51,40 @@
   }
  ],
  "_covered": {
-  "漫威电影": 15
- }
+  "漫威电影": 15,
+  "GTA 6": 14
+ },
+ "GTA 6": [
+  {
+   "headline": "\"Alarmed and Dismayed\" ACEP Asks Rockstar to Remove Controversial GTA 6 Content",
+   "highlight": "ACEP Asks Rockstar to Remove",
+   "blurb": "ACEP drafts a letter to Rockstar Games calling on the company to remove controversial content from Grand Theft Auto 6, citing hospital violence.",
+   "weight": "lead",
+   "refs": [
+    7,
+    12
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.C5Bp6FugQukBEjUyGAa-SQ&pid=News&w=1200"
+  },
+  {
+   "headline": "Rockstar Quietly Adds GTA 6 Vignette Option But There’s a Catch",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    11,
+    9
+   ]
+  },
+  {
+   "headline": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
+   "highlight": "67%",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  }
+ ]
 }
