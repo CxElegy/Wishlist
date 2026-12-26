@@ -1,47 +1,5 @@
 [
 {
-"at": "2026-12-24T00:56:10+00:00",
-"text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、Vaundy、dota2 ほか 5（11 版面・24 本・残り 5 版面） · token 新規入力 4.8万・キャッシュ読み 61.2万・出力 2,395",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.56,
-"mem_total": 16868499456,
-"mem_free": 16062009344,
-"disk_used": 10530766848,
-"disk_free": 63334854656,
-"disk_total": 73865621504,
-"peak": 503697408
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"Vaundy",
-"dota2",
-"あつ森",
-"ぐでたま",
-"チェーンソーマン",
-"星巴克马克杯",
-"漫威电影"
-],
-"stories": 24,
-"left": 5,
-"edited": 17,
-"run": null,
-"tok": {
-"in": 19,
-"cw": 48202,
-"cr": 612123,
-"out": 2395,
-"calls": 10,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 662739
-},
-{
 "at": "2026-12-24T01:00:20+00:00",
 "text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、Vaundy、dota2 ほか 6（12 版面・28 本・残り 4 版面） · token 新規入力 5.0万・キャッシュ読み 75.5万・出力 3,028",
 "level": "ok",
@@ -2224,5 +2182,37 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 137880
+},
+{
+"at": "2026-12-26T12:51:22+00:00",
+"text": "2026-12-26 第 3 バッチを出刊：A2O LITE（1 版面・4 本・残り 7 版面） · token 新規入力 954・キャッシュ読み 6.9万・出力 316",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.89,
+"mem_total": 16868503552,
+"mem_free": 16041222144,
+"disk_used": 10727833600,
+"disk_free": 63340019712,
+"disk_total": 74067853312,
+"peak": 510775296
+},
+"batch": 3,
+"boards": [
+"A2O LITE"
+],
+"stories": 4,
+"left": 7,
+"edited": 21,
+"run": 1798288564.020474,
+"tok": {
+"in": 2,
+"cw": 952,
+"cr": 69267,
+"out": 316,
+"calls": 1,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 70537
 }
 ]
