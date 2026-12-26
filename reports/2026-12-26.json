@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "9d4967deba8e",
+ "edit_sig": "08344cc488bd",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -622,22 +622,6 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 3,
-     "source": "Ludens Media",
-     "title": "CyberConnect2 社長松山洋否認《鏈鋸人》《咒術迴戰》遊戲開發傳聞 現階段只接手 4 個 IP",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRHRwOURfOGF2N3VpTEhVdkhPX0RMcTgweTZHMk9RV3hzZl94YmJuOFh4RUNTbkpQTlA0OUUzQ18tYzRhRzFpakRtNk5vb2lNTktHcXRuaW8wUFV6c2tBbHg5OGYxSnJnYmpVNmtfQkRxVU5iRmlKRm1wdThINFhITkVkWDhVdWF2R3dBRDRUZWctLTBWUnc?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 4,
-     "source": "Dexerto",
-     "title": "How many Chainsaw Man episodes are there? Crunchyroll release schedule",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnVCWUdCejdUN0tiMmxCQ3JYMGtnODRrUHQ0TldyMERCQk9Xd3p3NDU5Tmd0anlmMTlYdkFsTUlHdDNvaU44YWZBN3FiYlI5UjVJZmRERjJ1Z1R2UTlBS0s4NTJ3ZEU5NENRRkh1VEhjejQwS3JKUkFlczN1bUVFcDZ3X25faHdNX3BWNUJaUThFRXFFWWRrd2JXRG12cklwdUxaT0x5enpJTUJM?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -658,6 +642,27 @@
      "image": "https://img.toy-people.com/member/179792506710_1200.png",
      "image_via": "og:image",
      "url": "https://www.toy-people.com/jp/?p=118003",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "CyberConnect2 社長松山洋否認《鏈鋸人》《咒術迴戰》遊戲開發傳聞 現階段只接手 4 個 IP",
+     "highlight": "",
+     "image": null,
+     "source": "Ludens Media",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.ludens.com.tw&sz=128",
+     "url": "https://www.ludens.com.tw/cyberconnect2-matsuyama-denies-chainsaw-man-jujutsu-kaisen-rumor/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-21",
+     "headline": "How many Chainsaw Man episodes are there? Crunchyroll release schedule",
+     "highlight": "",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/07/ChainsawMan.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/anime/how-many-chainsaw-man-episodes-are-there-crunchyroll-release-schedule-1992592/",
      "weight": "normal"
     }
    ],
@@ -941,15 +946,6 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭の勝負強さにATPが再注目、Big4も凌ぐ歴代3位の記録とは？＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/d584323767c3089825d226471526c84b7783e06f"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -961,6 +957,16 @@
      "image_via": "og:image",
      "url": "https://news.dellows.jp/627780/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "錦織圭の勝負強さにATPが再注目、Big4も凌ぐ歴代3位の記録とは？＜男子テニス＞",
+     "highlight": "歴代3位の記録",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00015001-tennisnet-000-1-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/d584323767c3089825d226471526c84b7783e06f",
+     "weight": "normal"
     }
    ],
    "subtitle": "ATP・WTA ツアー 日本開催",

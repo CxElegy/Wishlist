@@ -4355,6 +4355,61 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261226-00015001-tennisnet-000-1-view.jpg?exp=10800": {
+  "w": 2200,
+  "h": 1632,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/cf1c7bd50a804fcf.webp",
+  "out": [
+   1280,
+   950
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    4,
+    4,
+    4,
+    4,
+    3,
+    8,
+    29,
+    26,
+    5,
+    5,
+    5,
+    4
+   ],
+   [
+    7,
+    10,
+    25,
+    26,
+    15,
+    5,
+    4,
+    2,
+    2,
+    1,
+    2,
+    1
+   ]
+  ],
+  "c": "#495f98",
+  "k": [
+   0.3,
+   0.641,
+   0.761,
+   0.803
+  ],
+  "p": [
+   0.425,
+   0.095,
+   0.696,
+   0.607
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -7328,6 +7383,12 @@
   "v": 3
  },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/2021/12/11/Dexerto-Header.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/07/ChainsawMan.jpg": {
   "w": 1600,
   "h": 900,
   "target": 720,
