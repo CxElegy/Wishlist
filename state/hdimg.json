@@ -658,12 +658,6 @@
   ],
   "p": null
  },
- "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_jay1226.jpg": {
-  "w": 1200,
-  "h": 628,
-  "target": 1280,
-  "v": 3
- },
  "https://cdn.sisafocus.co.kr/news/thumbnail/202612/369367_453706_3552_v150.jpg": {
   "w": 300,
   "h": 200,
@@ -906,12 +900,6 @@
  "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg?w=1024": {
   "w": 1024,
   "h": 576,
-  "target": 720,
-  "v": 3
- },
- "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD042_f31521_26f7ba.jpg?w=1024": {
-  "w": 1024,
-  "h": 575,
   "target": 720,
   "v": 3
  },
@@ -2943,6 +2931,12 @@
   "w": 1024,
   "h": 576,
   "target": 720,
+  "v": 3
+ },
+ "https://news.mynavi.jp/article/20261226-5605350/ogp_images/ogp.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
   "v": 3
  },
  "https://news.toremaga.com/entertainment/art/4421945.html/opengraph-image/": {
@@ -7624,6 +7618,12 @@
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/adata-legend-900-pro-chainsaw-man-reze-ps5-ssd.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261226/1796649022226AFP__20261207__D9P46NW__v1__MidRes__SkoreaEntertainmentFilm.jpg/4863383d4a39b5e02db6ecdb3a7d7c82.jpg": {
+  "w": 899,
+  "h": 613,
   "target": 1280,
   "v": 3
  },
