@@ -85,7 +85,10 @@
   "gelato pique": 1,
   "绝区零": 2,
   "A2O LITE": 1,
-  "滑雪": 3
+  "滑雪": 3,
+  "ILLIT": 2,
+  "MMORPG 新作": 2,
+  "あつ森": 1
  },
  "GTA 6": [
   {
@@ -396,5 +399,27 @@
     3
    ]
   }
- ]
+ ],
+ "ILLIT": [],
+ "MMORPG 新作": [
+  {
+   "headline": "Pearl Abyss announces a new MMO and Switch 2 plans",
+   "highlight": "new MMO",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "買い切りMMO・ARPG『ArcheAge Chronicles』販売不振を認めるも諦めない。CEO「ゲームが円滑に運営されるよう全力を尽くす」",
+   "highlight": "販売不振を認める",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "あつ森": []
 }
