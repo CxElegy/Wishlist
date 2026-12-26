@@ -18,7 +18,9 @@
    "weight": "normal",
    "refs": [
     2,
-    8
+    8,
+    24,
+    31
    ]
   },
   {
@@ -48,10 +50,32 @@
     11,
     4
    ]
+  },
+  {
+   "headline": "‘Avengers: Doomsday’ Leads One Of Best Christmas Days At Box Office Ever",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19,
+    27,
+    28,
+    18,
+    29
+   ]
+  },
+  {
+   "headline": "Avengers: Doomsday Box Office Slumps With One Of MCU’s Biggest Week 2 Drops Yet",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
   }
  ],
  "_covered": {
-  "漫威电影": 15,
+  "漫威电影": 37,
   "GTA 6": 14,
   "dota2": 40,
   "哈利波特剧集": 10,
