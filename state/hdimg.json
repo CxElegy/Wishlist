@@ -369,12 +369,6 @@
   "target": 1280,
   "v": 3
  },
- "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://cassette.sphdigital.com.sg/image/zaobao/6bc4625c9ee358adbdef9b687a637a5e6d7644d844a554b081f12156933f888b": {
   "w": 1023,
   "h": 682,
@@ -610,63 +604,6 @@
  "https://cdn.livedoor.jp/kstyle/e52e972fd2eafd63ebe37941ec1991b6_WI.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725752_776280_3320_v150.jpg": {
-  "w": 300,
-  "h": 211,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.548,
-  "local": "pics/385a3159a19e2eba.webp",
-  "out": [
-   900,
-   633
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    6,
-    7,
-    8,
-    13,
-    13,
-    15,
-    14,
-    5,
-    3,
-    5,
-    6
-   ],
-   [
-    2,
-    4,
-    3,
-    4,
-    5,
-    9,
-    10,
-    12,
-    12,
-    20,
-    15,
-    4
-   ]
-  ],
-  "c": "#465678",
-  "k": [
-   0.299,
-   0.72,
-   0.698,
-   0.936
-  ],
-  "p": null
- },
- "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_jay1226.jpg": {
-  "w": 1200,
-  "h": 628,
   "target": 1280,
   "v": 3
  },
@@ -1343,12 +1280,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://i.dailymail.com/1s/2026/12/23/11/113248883-0-image-m-49_1798026685800.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://i.guim.co.uk/img/media/a74fea17deda08793d7a5edf111e01f1ae8c6841/237_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=744fe04f94d8360b112041883ddede98": {
@@ -4684,6 +4615,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509393889090290625_w700.webp": {
+  "w": 700,
+  "h": 297,
+  "target": 720,
+  "v": 3
+ },
  "https://ppc.land/content/images/2026/12/mgm-plus-from-netflix-bounce-1-8-billion-minutes-luminate-giant-ball-trampoline-butterfly-net.jpg": {
   "w": 2000,
   "h": 1125,
@@ -6381,15 +6318,15 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.UnFZ5nZifRldhaaYOU1BTg&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.Utv_dWlm3Lo_mg6YQxm6Hw&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Utv_dWlm3Lo_mg6YQxm6Hw&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.VCkNrahnbk76nQQ1eDQncA&pid=News&w=1199": {
   "w": 700,
-  "h": 393,
+  "h": 467,
   "target": 720,
   "v": 3
  },
@@ -6612,6 +6549,12 @@
  "https://www.bing.com/th?id=ONUT.dpRg26QMENLJO-w5YUNPLw&pid=News&w=768": {
   "w": 700,
   "h": 394,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.fOyvxStALYPVkWmzqui1rQ&pid=News&w=898": {
+  "w": 700,
+  "h": 367,
   "target": 720,
   "v": 3
  },
