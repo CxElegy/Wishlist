@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "4d0fbd764fdc",
+ "edit_sig": "c62b6e963215",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -401,40 +401,6 @@
    }
   },
   {
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
-   "facts": [],
-   "name": "绝区零",
-   "pending": [
-    {
-     "date": "2026-12-23",
-     "n": 1,
-     "source": "手机新浪网",
-     "title": "#绝区零# む @ haru_1un ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04ZHlFemFyTXg4ckN6dHdLVGYtRjZqeEx6QTd6LUNyR2pMdzlkVTB3ZUdFMHlSOUFyVldQejlLWnNJOFVlN2lQQTFJSnhZcXhObnozSzllZXFkclhxN2x1bnVhTQ?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 2,
-     "source": "新浪网",
-     "title": "无法再走下去了，所以她把自己烧成了纯蓝的火|德蕾琪娜|林德薇恩|艾尔妲|绝区零|亚契_新浪新闻",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40aTRlcnB4R1dfODgteWVrYlV2MzkzNUpUcTdpX3NiVzdYYUJabFpiWnN0ZHlqdEZSaXYwQ29QX0t4R1kxcUgwUXdWYnd2dEZFZUpfR3o1TExrNkY5YVRYRGEwNA?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "ゼンレスゾーンゼロ",
-   "theme": {
-    "accent": "#A9898A",
-    "alt_accent": "#856062",
-    "alt_bg": "#F2EDEE",
-    "alt_fg": "#1E1A18",
-    "bg": "#1E1516",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
@@ -807,6 +773,31 @@
     "bg": "#F6F2EA",
     "fg": "#1D2430",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
+   "facts": [],
+   "last": {
+    "date": "2026-12-26",
+    "headline": "「ゼンレスゾーンゼロ」、Ver.3.5「われらの時代に」の予告番組を12月30日に配信",
+    "url": "https://news.mynavi.jp/article/20261226-5605350/"
+   },
+   "name": "绝区零",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "ゼンレスゾーンゼロ",
+   "theme": {
+    "accent": "#A9898A",
+    "alt_accent": "#856062",
+    "alt_bg": "#F2EDEE",
+    "alt_fg": "#1E1A18",
+    "bg": "#1E1516",
+    "fg": "#F4EEE4",
+    "font": "serif",
     "split": true
    }
   }
