@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-26T16:32:33+00:00",
+ "checked": "2026-12-26T16:58:43+00:00",
  "fired": {
   "at": "2026-12-26T16:32:33+00:00",
   "results": {
@@ -182,9 +182,11 @@
     "MMORPG 新作",
     "dota2",
     "gelato pique",
+    "lib:BTS",
     "lib:F1",
-    "lib:Nintendo Switch 2",
     "lib:サッカー日本代表",
+    "lib:スプラトゥーン3",
+    "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
     "lib:大相撲",
     "lib:大谷翔平",
@@ -211,34 +213,33 @@
     "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "9beeadf0816c",
+   "sig": "01b3313904d3",
    "token_cap": 1000000,
    "tokens_today": 0,
-   "why": "整理待ちの記事 142 件（20 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 166 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
     "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
     "哈利波特剧集",
     "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "The Mandalorian",
-    "绝区零",
-    "Vaundy",
-    "ぐでたま",
-    "A2O LITE"
+    "绝区零"
    ],
-   "need": true,
-   "sig": "ef2a43aae1f3",
-   "waiting": [
-    "FROM"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
