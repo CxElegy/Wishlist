@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "089a8a9c1c54",
+ "edit_sig": "84f51fa18e63",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -289,45 +289,49 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "The Galaxy S27 series has appeared in more regulatory databases ahead of launch; no official launch date yet.",
      "date": "2026-12-26",
-     "n": 1,
-     "source": "SammyGuru",
-     "title": "Galaxy S27 Series Shows Up in More Regulatory Databases as Launch Nears",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bDZPYzRBalctRGZCT2lKQWYtNE8zcUVtOW9TMzRSQlMtcy1vOUhiN1NkMFV4TjlLcElveFFSQzI1cFhWLW5Kc3dLWXp2c1BEUWlPc0dCNkU3bm9NNHdSUmZRb0cweXFUU1IxYTlBZWExTElzbUN1cjJn?oc=5"
+     "headline": "Galaxy S27 Series Shows Up in More Regulatory Databases as Launch Nears",
+     "highlight": "Launch Nears",
+     "image": "https://sammyguru.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-cover-scaled.jpg",
+     "image_via": "og:image",
+     "url": "https://sammyguru.com/galaxy-s27-pro-s27-ultra-thailand-nbtc-oman-tra/",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-26",
-     "n": 2,
-     "source": "Geeky Gadgets",
-     "title": "Samsung Galaxy S27 Pro Clears the FCC—Reigniting the Camera Layout Debate",
-     "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-pro-camera-leaks/"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 3,
-     "source": "Dosya Haber",
-     "title": "Galaxy S27上位モデルのケース画像流出、カメラ配置が刷新か",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2SWpCcWNId25Ja0RuSHRBZ0swVU0wOVFLb29ENE15VTdEY3hXSDJZTFhVZDhmc0MzVDdSUFN2bzVLY3R2VnlFY3V3b2VQZ2F5TV85d3o5ZVBKeUtpUTlUXzVfQXBlbXVHZC0wWmhQNA?oc=5"
+     "headline": "Galaxy S27上位モデルのケース画像流出、カメラ配置が刷新か",
+     "highlight": "カメラ配置が刷新か",
+     "image": "https://media1.dosyahaber.com/images/2026/12/1200/ja-risc-v-aurix-rc1-e3a0c6.webp",
+     "image_via": "og:image",
+     "url": "https://dosyahaber.com/post/galaxy-s27-bf6e12ff-17537384625302",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-24",
-     "n": 4,
-     "source": "SammyFans",
-     "title": "Galaxy S27 Ultra could finally break Samsung’s 7-year battery tradition – Here’s one possible reason!",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWXZjZTNwU1h3V1o0aUhfVjFCNVhCaDlIX3p5UTQwcm9VMnRfUDI5b25kd19hdXFHUU14WnhvbUJaZ1BnZWkyTGE3aE03Q2NkU0dmWHpFWmdBa2liTlUwbU1Mc3RPTnBqNHJTYXBHQ2lyZWVaYm9SeXFVU1Y5eEVILXBHcmdwQ2VSUEMwMEJYTENiRjBVbGJuMm9iNkM1eThvMkpVLS02MHBXQ2pZYWcxTWRfemdQUdIBuwFBVV95cUxQTHl2R0NRQk45UFF4VkxyeEVicnk3LVJsVE5nMThJYnZnU0Q4aldpRjlTVDktcnIxaGJ1Rjh1eEpmTW45WG5naHYtWTA3T1JnOUJUVFpPRThweFJBM2FaUWpjSERXbWRpdjBuX3N3SjkzV1dBdy0xbFFWYmhaYmNaZW9TX3VpMVp5d0ZGVzA4YmJxN3U1S3R3c3F0dDloSUlIVm5YdEJkMzJZMG5Bc1ZBUERjdHo2U2ktdTVF?oc=5"
+     "headline": "Galaxy S27 Ultra could finally break Samsung’s 7-year battery tradition – Here’s one possible reason!",
+     "highlight": "",
+     "image": "https://www.sammyfans.com/wp-content/uploads/2026/03/galaxy-s24-s25-s26-ultra-sg24-s25-s26-img4.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sammyfans.com/2026/12/24/galaxy-s27-ultra-could-finally-break-samsungs-7-year-battery-tradition-reason/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-26",
-     "n": 5,
-     "source": "NewsBreak: Local News & Alerts",
-     "title": "Galaxy S27's next big camera upgrade is already hiding in One UI 9.5",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSnNqajZzM2wweGp5MXZ1REJGd1F0RGlFdmVUT3dOVklsYlNhTnlrQms1NzktQ1NVODFDb1dtZGRGaVMxSktqemJDUFRUME5jMHZmYkNCcHlQZEVBc1JYblFQUl90Rm16OFF2T2h5ZEZnVldYc0J5dEhyNjRwNURmdl9BaXpSeUZ6cGdsQ1hJMWhwUm93V1cyZ2V4aUxCMGotSnAteUNVcTVqTUpRN1BIcGJUNkxMeUlYRzF1YUNZN2pkcEhCU3gzVndR?oc=5"
+     "headline": "Galaxy S27's next big camera upgrade is already hiding in One UI 9.5",
+     "highlight": "",
+     "image": "https://img.particlenews.com/img/id/0utwdp_1HjdFblP00",
+     "image_via": "og:image",
+     "url": "https://www.newsbreak.com/android-police-524576/5047158087178-galaxy-s27-s-next-big-camera-upgrade-is-already-hiding-in-one-ui-9-5",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

@@ -54,7 +54,8 @@
   "漫威电影": 15,
   "GTA 6": 14,
   "dota2": 12,
-  "哈利波特剧集": 10
+  "哈利波特剧集": 10,
+  "三星手机": 5
  },
  "GTA 6": [
   {
@@ -188,6 +189,45 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Galaxy S27 Series Shows Up in More Regulatory Databases as Launch Nears",
+   "highlight": "Launch Nears",
+   "blurb": "The Galaxy S27 series has appeared in more regulatory databases ahead of launch; no official launch date yet.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "Galaxy S27上位モデルのケース画像流出、カメラ配置が刷新か",
+   "highlight": "カメラ配置が刷新か",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    2
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra could finally break Samsung’s 7-year battery tradition – Here’s one possible reason!",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Galaxy S27's next big camera upgrade is already hiding in One UI 9.5",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ]

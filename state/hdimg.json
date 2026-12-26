@@ -2083,6 +2083,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.particlenews.com/img/id/0utwdp_1HjdFblP00": {
+  "w": 960,
+  "h": 540,
+  "target": 1280,
+  "v": 3
+ },
  "https://img.particlenews.com/img/id/1y3p8q_1IL7GgRL00": {
   "w": 810,
   "h": 540,
@@ -2671,6 +2677,12 @@
  "https://media.wwdjapan.com/wp-content/uploads/2026/12/21175447/OGGG-6.jpg": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://media1.dosyahaber.com/images/2026/12/1200/ja-risc-v-aurix-rc1-e3a0c6.webp": {
+  "w": 1200,
+  "h": 960,
   "target": 720,
   "v": 3
  },
@@ -4814,6 +4826,12 @@
  "https://sammyguru.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-SammyGuru-24-colors.jpg": {
   "w": 2880,
   "h": 1620,
+  "target": 1280,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-cover-scaled.jpg": {
+  "w": 2880,
+  "h": 1621,
   "target": 1280,
   "v": 3
  },
@@ -7148,6 +7166,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.374
+ },
+ "https://www.sammyfans.com/wp-content/uploads/2026/03/galaxy-s24-s25-s26-ultra-sg24-s25-s26-img4.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
  },
  "https://www.sankei.com/resizer/v2/23S2GOR26RJSLBDIOA2DHE4T2M.jpg?auth=10d10f42ccc4da447961c73b90af8e43855c44673073e9fec7f09bea81de46e4&quality=50&smart=true&width=1200&height=675": {
   "w": 1200,
