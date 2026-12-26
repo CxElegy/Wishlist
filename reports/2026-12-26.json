@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "6b18a4697dfb",
+ "edit_sig": "741ee76bd7b4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -369,29 +369,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-24",
-     "n": 6,
-     "source": "時事ドットコム",
-     "title": "「ネコの宿命」腎臓病の治療法を開発 「猫が30歳まで生きる日」 東大大学院・宮崎徹教授インタビュー",
-     "url": "https://www.jiji.com/jc/v4?id=202108neco300015"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 7,
-     "source": "vocus.cc",
-     "title": "尿道阻塞出院處方多一個選擇 [獸醫前線] Lorazepam 可降低公貓尿道阻塞再發生率｜口口田Vet 獸醫文獻新知&暖爪筆記 - 方格子",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IV1hpdWNjSVcxV3pDdlN1MHhVMHY4WnJsUkNqd2dTVWE4MzY4NFd3TW45S0pDV3NFUTJVRGQ3MTBacnRremhkUElCbzVMc2FpUHhzME9pQXlyR3Z3NEHSAWNBVV95cUxOcVZKYi1rV3FFSktPeWs2djE5VHN3TjBZQUpoSzdFeHhXbnZORFRFMEkxc2puNHo5TFczaU83Qm5vZUxLX2ZYdEprVzkxUDVlUFNFd213NzgtNl9lSHNicU9VdVk?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 8,
-     "source": "PR TIMES",
-     "title": "【獣医師発ねこヘルスケアブランド uniam】みりちゃむさんとユニアム代表 獣医師・杉本亜衣が、ねこへの偏愛と毎日の健康を語る。「猫狂研究所」ローンチイベントを開催",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZVDlseGVoWWEzOUxZQjRTcDBmZkYxbXJfR0k4NEJROTFYUVAzX1hnWlRia092amJOdGIyd0k0YjVZLXBWZXdOcl9zSVlxY0M3d1VLVEEtWDhRcDM2d3F2YUR1SS1iQkxneUtlVEJ3?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -437,6 +414,16 @@
      "image": "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509393889090290625_w700.webp",
      "image_via": "og:image",
      "url": "https://article.auone.jp/3716ca16-03ad-40bf-93e9-f9b0b9784d36",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "「ネコの宿命」腎臓病の治療法を開発 「猫が30歳まで生きる日」 東大大学院・宮崎徹教授インタビュー",
+     "highlight": "腎臓病の治療法を開発",
+     "image": "https://www.jiji.com/news/handmade/special/feature/v4/photos/202108neco30/202108neco30_index3.jpg",
+     "image_via": "og:image",
+     "url": "https://www.jiji.com/jc/v4?id=202108neco300015",
      "weight": "normal"
     }
    ],
