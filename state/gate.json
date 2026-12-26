@@ -1,8 +1,8 @@
 {
- "changed": false,
- "checked": "2026-12-26T03:17:59+00:00",
+ "changed": true,
+ "checked": "2026-12-26T03:21:35+00:00",
  "fired": {
-  "at": "2026-12-26T00:38:49+00:00",
+  "at": "2026-12-26T03:21:35+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -157,19 +157,19 @@
    "edit": 8
   },
   "2026-12-26": {
-   "edit": 5
+   "edit": 6
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-26T00:38:49+00:00",
+    "at": "2026-12-26T03:21:35+00:00",
     "attempts": 1,
     "day": "2026-12-26",
-    "prog": 228,
-    "resp": "cse_01W4x6f5f5qu8is8uwJr5nAU",
-    "sig": "d831fcfd4a30"
+    "prog": 258,
+    "resp": "",
+    "sig": "6d01f131c496"
    },
    "items": [
     "Astrae Oratio",
@@ -193,11 +193,14 @@
    "need": true,
    "prog": 258,
    "prog_day": "2026-12-26",
-   "ripe": [],
-   "sig": "472699fda712",
+   "ripe": [
+    "Astrae Oratio",
+    "猫用品"
+   ],
+   "sig": "6d01f131c496",
    "token_cap": 1000000,
    "tokens_today": 281499,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
