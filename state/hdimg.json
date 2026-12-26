@@ -11,6 +11,12 @@
   "target": 1280,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd20261225ac/533/w480h853/20261225/8c5c-d8775e6d24a55d2288e404724c28ac7a.jpg": {
+  "w": 480,
+  "h": 853,
+  "target": 720,
+  "v": 3
+ },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b182519854a785ca1754df4/1797966013663/HARRY+POTTER+Series+Creators+Fire+Back+at+Chris+Columbus%E2%80%99+%E2%80%9CWhat%E2%80%99s+the+Point%3F%E2%80%9D+Question-+%E2%80%9CA+Really+Good+Story+is+Always+Worth+a+Retell%E2%80%9D.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -352,12 +358,6 @@
  "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
   "w": 618,
   "h": 348,
-  "target": 720,
-  "v": 3
- },
- "https://attach.setn.com/newsimages/2026/10/28/5766149-PH.jpg": {
-  "w": 800,
-  "h": 450,
   "target": 720,
   "v": 3
  },
@@ -3017,6 +3017,12 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
+  "v": 3
+ },
+ "https://news-images.tvbs.com.tw/api/v1/image/01a2b1ee-a4ec-752b-ab6b-56771eda53fd.png?t=4x3&c=0,825,3072,3129&w=1200&h=675": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3VbmSmBtklw3GvXFJcROJ4_AqeCF_jgfBjNnzGFYqXcFnsF76yulpTo-ghGyroJBFDs7gEPX0vgZ9zY5WsjOkuxkx_wvH1Pz-Ym5itw_PXb-7h6rOdskeQnqSlEOlhM8D": {
@@ -6575,12 +6581,6 @@
    0.896,
    0.597
   ]
- },
- "https://www.bing.com/th?id=ONUT.Rc6ctdaBBBJdr9Aah6CqYA&pid=News&w=800": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.RlwyJgPpYElKiVH70OH1nw&pid=News&w=910": {
   "w": 700,
