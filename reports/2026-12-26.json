@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "8e4192c175b3",
+ "edit_sig": "d9aceb25cfe5",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -620,15 +620,6 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 3,
-     "source": "LINE TODAY",
-     "title": "討論牆 | 全台美食｜COLD STONE酷聖石冰淇淋｜蛋黃哥超軟Q草莓、抹茶冰淇淋大福，懶",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85YVRYaUtIRlQtVkVETFgtRVY5Q0pBalJTNFppTmdMZDJhdUYzcFdLVllmQkhNaldlanY3eWRZcnlmLTBZNnBqYTdTWVRYSVV1Z0ZzYjlHQ3NtQjNNa3lxOTQ1RQ?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -649,6 +640,16 @@
      "image": "https://news.walkerplus.com/article/55811/307224_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/55811/image307229.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "討論牆 | 全台美食｜COLD STONE酷聖石冰淇淋｜蛋黃哥超軟Q草莓、抹茶冰淇淋大福",
+     "highlight": "",
+     "image": "https://today-obs.line-scdn.net/0hIZK74IpoFnV2TjxXPvtpIkwYFRpFIgV2EnhHdjUgSEEJe1UmTnxaG1UeSExfKlErGHtQFlZODURTd1EkGH1a/w1200",
+     "image_via": "og:image",
+     "url": "https://today.line.me/tw/v3/posts/list/article/Wg8aga",
      "weight": "normal"
     }
    ],
