@@ -76,7 +76,7 @@
   "https://www.setn.com/news/897693": "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg",
   "https://www.sina.cn/gc/article/nkeweca3082214.html": null,
   "https://www.sina.cn/gc/article/nkewzhs3021308.html": null,
-  "https://www.theverge.com/games/1061666/enjoying-gta-vi-or-still-holding-out-for-the-pc-version": "https://www.bing.com/th?id=ONUT.yeqJpKFNYExOOC6EbotKQg&pid=News&w=1200",
+  "https://www.sportskeeda.com/gta/druthers-state-bank-gta-6-robbery-guide-how-access-safe-code-rewards": "https://www.bing.com/th?id=ONUT.bWt-eiDSh_na-znKItjZtg&pid=News&w=1200",
   "https://www.walkerland.com.tw/subject/view/426055": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1797752012733-61eac4769642425fa14038b1c9b4d542-850x446.webp",
   "https://www.walkerland.com.tw/subject/view/426107": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798090428294-2bc328b1d5ef4e66963bc45afcc38eb2-850x446.webp",
   "https://www.walkerland.com.tw/subject/view/426108": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798088838672-9b1416a9e25b4d8bb5826b4983a441e8-850x446.webp",
@@ -996,27 +996,6 @@
    "because": "GTA 6",
    "date": "2026-12-26",
    "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.yeqJpKFNYExOOC6EbotKQg&pid=News&w=1200",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "The Verge",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "Enjoying GTA VI, or still holding out for the PC version?",
-   "url": "https://www.theverge.com/games/1061666/enjoying-gta-vi-or-still-holding-out-for-the-pc-version",
-   "words": [],
-   "work": "GTA 6"
-  },
-  {
-   "batch": 1,
-   "because": "GTA 6",
-   "date": "2026-12-26",
-   "hits": [],
    "image": "https://www.bing.com/th?id=ONUT.esVX3t0aQBw1jaBIuQdjNA&pid=News&w=1200",
    "kind": "board",
    "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
@@ -1034,7 +1013,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-26",
    "hits": [
@@ -1065,6 +1044,27 @@
     "galaxy"
    ],
    "work": "三星手机"
+  },
+  {
+   "batch": 2,
+   "because": "GTA 6",
+   "date": "2026-12-26",
+   "hits": [],
+   "image": "https://www.bing.com/th?id=ONUT.bWt-eiDSh_na-znKItjZtg&pid=News&w=1200",
+   "kind": "board",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
+   "score": 8,
+   "source": "Sportskeeda",
+   "taste": [
+    [
+     "作品:GTA 6",
+     6
+    ]
+   ],
+   "title": "Druthers State Bank in GTA 6 robbery guide: How to access, safe code, and rewards",
+   "url": "https://www.sportskeeda.com/gta/druthers-state-bank-gta-6-robbery-guide-how-access-safe-code-rewards",
+   "words": [],
+   "work": "GTA 6"
   },
   {
    "batch": 2,
@@ -1836,11 +1836,11 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ],
   [
