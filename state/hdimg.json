@@ -1132,6 +1132,12 @@
   "target": 720,
   "v": 3
  },
+ "https://fnn.ismcdn.jp/mwimgs/8/a/1200/img_8ae884c4a2c42fd0ba1ce30ca283646f10720.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://foodpoisoningbulletin.com/wp-content/uploads/RAWR-Chicken-Eats-Frozen-Cat-Food-Recalled-For-Salmonella.jpg": {
   "w": 730,
   "h": 730,
@@ -2289,8 +2295,48 @@
  "https://img.topics.smt.news.goo.ne.jp/picture/toon/m_toon-20261226210702.jpg": {
   "w": 536,
   "h": 640,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.437,
+  "local": "pics/0d6d3dade5001eda.webp",
+  "out": [
+   1072,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    4,
+    7,
+    8,
+    7,
+    11,
+    11,
+    8,
+    9,
+    10,
+    10,
+    8
+   ],
+   [
+    10,
+    6,
+    3,
+    3,
+    17,
+    12,
+    20,
+    4,
+    4,
+    4,
+    10,
+    7
+   ]
+  ],
+  "c": "#cecfd0",
+  "k": null,
+  "p": null
  },
  "https://img.toy-people.com/member/179762564376.jpg": {
   "w": 1200,
@@ -4536,6 +4582,12 @@
   "v": 3,
   "blur": 0.364
  },
+ "https://nihonkai.ismcdn.jp/mwimgs/4/7/-/img_474cc4a42eaaf7758907fd0867ba4514852764.jpg": {
+  "w": 1143,
+  "h": 880,
+  "target": 720,
+  "v": 3
+ },
  "https://nihonkai.ismcdn.jp/mwimgs/6/c/-/img_6cfb89969767cbd6fd91a5196e66889b4163326.jpg": {
   "w": 5007,
   "h": 3338,
@@ -5875,12 +5927,6 @@
   "w": 1672,
   "h": 941,
   "target": 1280,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.3gPrubIbj_cgdxu0cvU0uA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
@@ -7721,6 +7767,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.ski-japan.or.jp/wp-content/uploads/（山田琉聖選手（専門学校JWSC））.jpeg": {
+  "w": 640,
+  "h": 427,
+  "target": 720,
   "v": 3
  },
  "https://www.slashfilm.com/img/gallery/the-mandalorian-grogu-exposed-a-fundamental-problem-with-star-wars-in-2026/l-intro-1797621949.jpg": {

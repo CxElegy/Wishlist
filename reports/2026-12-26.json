@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "bc9effb8b085",
+ "edit_sig": "e48681d1e827",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -153,36 +153,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-22",
-     "n": 7,
-     "source": "domingo.ne.jp",
-     "title": "【2026-2027年版】富良野・トマム・美瑛近郊のおすすめスキー場9選！絶景ゲレンデから無料の穴場まで紹介",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1RC1nM2Z4Nm9ldzJkbGltVnNySnZPZWtmMXpacWJDVWRtS25QQW9wYjZYd0RQdVZhZF9FNnV0VmV2LU1ybmpNQllB?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 8,
-     "source": "ｄメニューニュース",
-     "title": "八甲田スキー場 1カ月遅れでオープン",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWl6cmRkazVwUmdqNGZ3WW5ITzg3dVZWMHJUczVBdXU0UUlSZm11OWdndGdVWUxlTUV6V2ZZQUgteXlsQmp1TE5qbVBRYm1qN2RVaGQ3cElmNENsSFhTQzl5VGw1b25LakpkTUY1YzM5a2JHV2hReTBfR0FQSDhpVFBnU3NHR2JfN0VIOVhn0gGAAUFVX3lxTE9uQmlsTVk1V2pRd01LS012enVnLUx5eGZuTW1EUnJVZEswb280Q2V3S01fSGdES19LM2E3NGZBLWpQdEVWeXRPYks5WlI2dHpWVXhCNkVFZlhUR1JjMGNZeUJGWE5UQTR3WjZobHVkQkZLdGd0b29QSlNJVENiQ3dY?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 9,
-     "source": "FNNプライムオンライン",
-     "title": "冬型の気圧配置で厳しい冷え込み 待望の積雪で新見市のスキー場が当初予定より8日遅れでオープン【岡山】",
-     "url": "https://www.fnn.jp/articles/-/1179497"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 10,
-     "source": "日本海新聞",
-     "title": "週末警報級大雪か 平地２０センチ、山地６０センチ予想 鳥取県内スキー場は降雪期待",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TeHJVaFV5T3pJRmpFTDdVeXl5bzNTY1pKVnFwR3k0MkxKbEVWUzdtMUF5UWkzSWQ0UkxVUzNrN2V1Z0ZfU0lrZlplNmNKTlZJ?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -233,6 +203,36 @@
      "image": "https://tokyochips.tokyo/contents/wp-content/uploads/2026/12/fujimikogen_cofuji_fv_7.jpg",
      "image_via": "正文图（6 枚から）",
      "url": "https://topics.smt.docomo.ne.jp/article/tokyochips/trend/tokyochips-66495",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "冬型の気圧配置で厳しい冷え込み 待望の積雪で新見市のスキー場が当初予定より8日遅れでオープン【岡山】",
+     "highlight": "8日遅れでオープン",
+     "image": "https://fnn.ismcdn.jp/mwimgs/8/a/1200/img_8ae884c4a2c42fd0ba1ce30ca283646f10720.jpg",
+     "image_via": "og:image",
+     "url": "https://www.fnn.jp/articles/-/1179497",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "八甲田スキー場 1カ月遅れでオープン",
+     "highlight": "1カ月遅れ",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/toon/m_toon-20261226210702.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/toon/region/toon-20261226210702?fm=latestnews",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "週末警報級大雪か 平地２０センチ、山地６０センチ予想 鳥取県内スキー場は降雪期待",
+     "highlight": "警報級大雪",
+     "image": "https://nihonkai.ismcdn.jp/mwimgs/4/7/-/img_474cc4a42eaaf7758907fd0867ba4514852764.jpg",
+     "image_via": "og:image",
+     "url": "https://www.nnn.co.jp/articles/-/851831",
      "weight": "normal"
     }
    ],
