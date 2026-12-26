@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "c62b6e963215",
+ "edit_sig": "d775fd571556",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -471,33 +471,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-26",
-     "n": 1,
-     "source": "티브이데일리",
-     "title": "[TD포토] A2O LITE 라다 \\'귀염 한가득~\\'",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUExuMjJlblg5U1VTaThYaWt2NVlmdFYwcW1QTmwzSjlVWm5HLUlNc3RhaE05d1RkRzRjZTJJTWxGVjZpUVZtWTg5VG92M00wNmJ3S1NwSFVwSGhXT1pvR0xEU0hpb0ZRS0lj?oc=5"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "",
-   "theme": {
-    "accent": "#B5285F",
-    "alt_accent": "#F07AA8",
-    "alt_bg": "#1E1218",
-    "alt_fg": "#F4EEE4",
-    "bg": "#FBEFF4",
-    "fg": "#1E1A18",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
    "facts": [],
    "name": "FROM",
@@ -798,6 +771,31 @@
     "bg": "#1E1516",
     "fg": "#F4EEE4",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-26",
+    "headline": "[Playlist] 2026年SHOW CHAMPION_ピオンを輝かせたアンコールライブコレクション.zip l A2O LITE_ _ ,RESCENE",
+    "url": "https://www.wowkorea.jp/Breaking/read/541198.html"
+   },
+   "name": "A2O LITE",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "",
+   "theme": {
+    "accent": "#B5285F",
+    "alt_accent": "#F07AA8",
+    "alt_bg": "#1E1218",
+    "alt_fg": "#F4EEE4",
+    "bg": "#FBEFF4",
+    "fg": "#1E1A18",
+    "font": "sans",
     "split": true
    }
   }
