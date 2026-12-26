@@ -360,7 +360,7 @@
   "滑雪": 10,
   "猫用品": 8,
   "MMORPG 新作": 13,
-  "The Mandalorian": 2,
+  "The Mandalorian": 5,
   "dota2": 6,
   "gelato pique": 6,
   "FROM": 3,
@@ -630,7 +630,36 @@
    ]
   }
  ],
- "The Mandalorian": [],
+ "The Mandalorian": [
+  {
+   "headline": "《星際大戰首部曲：威脅潛伏》2026大事回顧！《曼達洛人與古古》重返大銀幕，2027年迎50週年還有新片！",
+   "highlight": "2027年迎50週年",
+   "blurb": "《曼達洛人與古古》登上大銀幕，盧卡斯影業也迎來新領導層，2027年的50週年慶祝也進入倒數。",
+   "weight": "lead",
+   "refs": [
+    5
+   ],
+   "image": "https://assets.juksy.com/files/articles/148833/6aa289180d721@x2.jpg"
+  },
+  {
+   "headline": "The Mandalorian returns to Mandalore in new footage",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Dank Farrik: The Mandalorian Swear Word And Other Star Wars Curse Words Explained",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "dota2": [
   {
    "headline": "Insider: PARIVISION to Replace One of Its Dota 2 Roster Members",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "e48681d1e827",
+ "edit_sig": "11aa834118d4",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -780,31 +780,39 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-24",
-     "n": 3,
-     "source": "IMDb",
-     "title": "Dank Farrik: The Mandalorian Swear Word And Other Star Wars Curse Words Explained",
-     "url": "https://www.imdb.com/news/ni63925607/"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 4,
-     "source": "Red Five on MSN",
-     "title": "The Mandalorian returns to Mandalore in new footage",
-     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-returns-to-mandalore-in-new-footage/vi-AA2kcOBe"
-    },
-    {
+     "blurb": "《曼達洛人與古古》登上大銀幕，盧卡斯影業也迎來新領導層，2027年的50週年慶祝也進入倒數。",
      "date": "2026-12-25",
-     "n": 5,
-     "source": "JUKSY 街星",
-     "title": "《星際大戰首部曲：威脅潛伏》2026大事回顧！《曼達洛人與古古》重返大銀幕，2027年迎50週年還有新片！",
-     "url": "https://www.juksy.com/article/161118"
+     "headline": "《星際大戰首部曲：威脅潛伏》2026大事回顧！《曼達洛人與古古》重返大銀幕，2027年迎50週年還有新片！",
+     "highlight": "2027年迎50週年",
+     "image": "https://assets.juksy.com/files/articles/148833/6aa289180d721@x2.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.juksy.com/article/161118",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "The Mandalorian returns to Mandalore in new footage",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmZh9.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/the-mandalorian-returns-to-mandalore-in-new-footage/vi-AA2kcOBe",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "Dank Farrik: The Mandalorian Swear Word And Other Star Wars Curse Words Explained",
+     "highlight": "",
+     "image": "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.imdb.com/news/ni63925607/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
