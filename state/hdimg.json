@@ -1611,7 +1611,7 @@
  "https://image.nexttv.com.tw/material/news/img/2026/12/b488bdedfaff05b5b35f2735d41058cd.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://image.p-c2-x.abema-tv.com/image/programs/js_113977-L/thumb001.png?height=720&quality=75&version=1797231946&width=1280": {
@@ -7496,6 +7496,12 @@
  "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg": {
   "w": 1200,
   "h": 800,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.cts.com.tw/data/news/photo/cts/202612/202612253115987.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
