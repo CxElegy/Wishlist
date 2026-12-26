@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "84f51fa18e63",
+ "edit_sig": "104a29066912",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -399,47 +399,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-26",
-     "n": 1,
-     "source": "新浪网",
-     "title": "昆凌曾说每次产检周杰伦都会陪着去，预约晚上10点的时间，避免人多",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tbk16ZWJCX3kxelJKelVZZ1FiTmtiZ1JYVWlEN1hibU9sMXVPelMySHJneFFKdjhkdU14cEdDemRCYzhLX29NQ2o5LS1DSzd5Y1lHcTlGc2JtcVZXTjlDdF9ySFF2d0c1cURuM3JtUlg1dms?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 2,
-     "source": "Sin Chew Daily",
-     "title": "圣诞节与周杰伦两家人露营 吴尊瀑布前搂妻玩亲亲 - 娱乐 - 国外娱乐 - 中港台",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeDZYeDFPWG1wZ2hYWkVQVU5fVGFhRVZyV3RPVDZjRmxBck8wMXBfY0pkb0g3aDItMXZoQ3Z2UmFDNVktVVh1MHlXcHVXQlpiWlppMFhRbHZHcFVmRjhsWW9zaUZZeW8taDUtU0owaU5GbW8tZ1dnSFJxR3BZVGZpMGZFYi0?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 3,
-     "source": "娛樂星聞 on MSN",
-     "title": "周杰倫、昆凌「現蹤宜蘭約會」！吳尊夫妻也在場 甜蜜合照曝光",
-     "url": "https://www.msn.com/zh-tw/entertainment/%E5%90%8D%E4%BA%BA/%E5%91%A8%E6%9D%B0%E5%80%AB-%E6%98%86%E5%87%8C-%E7%8F%BE%E8%B9%A4%E5%AE%9C%E8%98%AD%E7%B4%84%E6%9C%83-%E5%90%B3%E5%B0%8A%E5%A4%AB%E5%A6%BB%E4%B9%9F%E5%9C%A8%E5%A0%B4-%E7%94%9C%E8%9C%9C%E5%90%88%E7%85%A7%E6%9B%9D%E5%85%89/ar-AA2knx19"
-    }
-   ],
-   "section": "演出",
-   "stories": [],
-   "subtitle": "周杰倫",
-   "theme": {
-    "accent": "#2F5F8F",
-    "alt_accent": "#8DB6DE",
-    "alt_bg": "#14202E",
-    "alt_fg": "#EEF1F4",
-    "bg": "#F6F2EA",
-    "fg": "#1D2430",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
@@ -819,6 +778,31 @@
     "bg": "#15131C",
     "fg": "#EEEAF4",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-26",
+    "headline": "周杰伦化身迷弟收机械狗 宇树科技创始人热情接待",
+    "url": "https://info.vanpeople.com/1931149.html"
+   },
+   "name": "周杰伦",
+   "quiet": true,
+   "section": "演出",
+   "status": "",
+   "stories": [],
+   "subtitle": "周杰倫",
+   "theme": {
+    "accent": "#2F5F8F",
+    "alt_accent": "#8DB6DE",
+    "alt_bg": "#14202E",
+    "alt_fg": "#EEF1F4",
+    "bg": "#F6F2EA",
+    "fg": "#1D2430",
+    "font": "sans",
     "split": true
    }
   }
