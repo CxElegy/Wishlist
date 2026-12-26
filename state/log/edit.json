@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-23T23:47:41+00:00",
-"text": "2026-12-24 第 2 バッチを出刊：gelato pique（1 版面・1 本・今日の整理待ちは全部終わり） · token 新規入力 889・キャッシュ読み 6.4万・出力 546",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.64,
-"mem_total": 16868503552,
-"mem_free": 16030576640,
-"disk_used": 10522910720,
-"disk_free": 63342710784,
-"disk_total": 73865621504,
-"peak": 506368000
-},
-"batch": 2,
-"boards": [
-"gelato pique"
-],
-"stories": 1,
-"left": 0,
-"edited": 17,
-"run": 1798069161.8163252,
-"tok": {
-"in": 2,
-"cw": 887,
-"cr": 64455,
-"out": 546,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 65890,
-"secs": 500,
-"run_tok": {
-"in": 10,
-"cw": 42228,
-"cr": 270592,
-"out": 1701,
-"calls": 5,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-24T00:47:43+00:00",
 "text": "2026-12-24 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、Vaundy、dota2、あつ森 ほか 4（10 版面・17 本・残り 6 版面） · token 新規入力 4.5万・キャッシュ読み 40.5万・出力 1,746",
 "level": "ok",
@@ -2242,5 +2201,37 @@
 "calls": 9,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-26T12:41:02+00:00",
+"text": "2026-12-26 第 1 バッチを出刊：漫威电影（1 版面・5 本・残り 9 版面） · token 新規入力 4.4万・キャッシュ読み 37.9万・出力 1,599",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.47,
+"mem_total": 16868503552,
+"mem_free": 15984439296,
+"disk_used": 10713137152,
+"disk_free": 63354716160,
+"disk_total": 74067853312,
+"peak": 542142464
+},
+"batch": 1,
+"boards": [
+"漫威电影"
+],
+"stories": 5,
+"left": 9,
+"edited": 21,
+"run": 1798288564.020474,
+"tok": {
+"in": 14,
+"cw": 43917,
+"cr": 378836,
+"out": 1599,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 424366
 }
 ]
