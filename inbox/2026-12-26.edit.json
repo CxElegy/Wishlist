@@ -350,7 +350,7 @@
   "猫用品": 5,
   "MMORPG 新作": 13,
   "The Mandalorian": 2,
-  "dota2": 2,
+  "dota2": 6,
   "gelato pique": 6,
   "FROM": 3,
   "ぐでたま": 2,
@@ -584,7 +584,26 @@
   }
  ],
  "The Mandalorian": [],
- "dota2": [],
+ "dota2": [
+  {
+   "headline": "Insider: PARIVISION to Replace One of Its Dota 2 Roster Members",
+   "highlight": "PARIVISION to Replace",
+   "blurb": "Hawk Live reports an insider claim that PARIVISION will replace one of its Dota 2 roster members.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Dota 2 player Fade retires after poaching drama between organizations",
+   "highlight": "Fade retires",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  }
+ ],
  "gelato pique": [
   {
    "headline": "ジェラピケ×セサミストリートのコラボアイテム新作が発売！本田翼の着こなしがかわいすぎるルームウェアなど全67アイテム",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "a2589b14ff86",
+ "edit_sig": "a16172fcce32",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -990,38 +990,29 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Hawk Live reports an insider claim that PARIVISION will replace one of its Dota 2 roster members.",
      "date": "2026-12-26",
-     "n": 3,
-     "source": "Hawk Live",
-     "title": "Insider: PARIVISION to Replace One of Its Dota 2 Roster Members",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12WmxaVU4wSVUwMVNxSFhleHI1WHZxaFhfNU1mczlDbS03dlhWSzFYSHVfVXhad182SExTMVR4X3E3Q0xrdjhKajNKSmZSODNVeXFYRDBxZlZhdGU3UUZlNkJLUE5LY1ZpZ1RfWUczUzQ1M3g4cjRv?oc=5"
+     "headline": "Insider: PARIVISION to Replace One of Its Dota 2 Roster Members",
+     "highlight": "PARIVISION to Replace",
+     "image": "https://hawk.live/storage/images/posts/9class-spoke-parivision-drafts-24442.jpg",
+     "image_via": "og:image",
+     "url": "https://hawk.live/posts/parivision-replace-one-dota-2-roster-members",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-26",
-     "n": 4,
-     "source": "Shane the Gamer",
-     "title": "Dota 2 Player Count: Steam’s Longest-Running Giant",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfVUJEcWRBaTVzTjRCZDU0QS0wZG5IemNFbkFicUNFV09TeXFhVTI5eTlvZUxyTnNYMmdLSDlQQk90czVPY1VOdXRlR3l0ZXhoMXRkMWZta1dUc2IxTUtyYm92ME1JRFk2TXpN?oc=5"
-    },
-    {
-     "date": "2026-12-22",
-     "n": 5,
-     "source": "Dexerto",
-     "title": "Dota 2 Diretide 2022: Candyworks, new Arcana & more",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjhEd3VLUHNsa21aWi1PLVNLUHE5TG1NU1c2UlZnaS1qRXE1cUtqd3IxLVJhY1RjMkdxQVNud3dEeC1xNExsNDNaaXlkek5NekR3V3ZETzQ0T1VEc2h4OHUyamxWTERFdWVfbTNCWUN0ZFRBeTB2RXBiZlpjSml1REo3ZjdNNW8?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-19",
-     "n": 6,
-     "source": "Dexerto",
-     "title": "Dota 2 player Fade retires after poaching drama between organizations",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmS1lkeEhTVHFPNEJNbjNISHY4Rno2RU1JQnptR1lieXdCT3d5YzZyVUZvQk45UlVfcHFhcG5HOUlFZVFsSGh0cVZick52Vzhvbmw2S0l5NXFkY0JJUTdpaWktQ2UxTjJ6bEd6aktJcw?oc=5"
+     "headline": "Dota 2 player Fade retires after poaching drama between organizations",
+     "highlight": "Fade retires",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/fade-retires-vici.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/dota2/fade-retires-dota2-drama-959030/",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
