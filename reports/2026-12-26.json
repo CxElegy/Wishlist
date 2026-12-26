@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "d9aceb25cfe5",
+ "edit_sig": "382134bc885d",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1204,17 +1204,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "スタバの黒いマグカップが「保温性良く飲みやすく、見た目良し」と好評。",
      "date": "2026-12-26",
-     "n": 1,
-     "source": "ニコニコニュース",
-     "title": "「一目ぼれして購入」 スタバの“黒いマグカップ”に「カッコいいの一言！！」「保温性良く飲みやすく、見た目良し」「久々の",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZcmRVLUJiUG9nTWtwNWxTTjVqRHpVRjM4cXFjVF9Lc19PMjQzS0wxRk9CU2V4T2NfRFJwYldQd3ppMnhiRmlJNmc2bWExTFMyOW5fY045ZF8tczF4MEt1dDlRX3Zwa0Z3b1pLTGZheW9ySFVqNlE?oc=5"
+     "headline": "「一目ぼれして購入」 スタバの“黒いマグカップ”に「カッコいいの一言！！」",
+     "highlight": "黒いマグカップ",
+     "image": "https://www.bing.com/th?id=ONUT.4f_W03pZCsP7HDGGU_nJrw&pid=News&w=768",
+     "image_via": "转载 www.msn.com（Bing 缩略图）",
+     "url": "https://news.nicovideo.jp/watch/nw20180967?news_ref=top_newComments",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
