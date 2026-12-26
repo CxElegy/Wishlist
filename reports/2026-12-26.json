@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "edit_sig": "45e27e4aaba2",
+ "edit_sig": "722b31cf1e4a",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -360,15 +360,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-26",
-     "n": 5,
-     "source": "au Webポータル",
-     "title": "猫から「いいニオイ」がするのはなぜ？うちのコの「いいニオイ」を調査＆獣医師解説",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VY25jTUV0TGFOWEFoRGRTSlVlWTBwREpFZ1AyS013anVET2JaZzU4S0tfWFRhdEJ1NE5Icy05MUVNaUYxbVFibnd6NWdzYjBRTlNxZGdpd3dGN3pISEl0UjdNdnN2Wlktd1kybzZn?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -404,6 +395,16 @@
      "image": "https://news.walkerplus.com/article/40701/210689_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/40701/image210701.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "猫から「いいニオイ」がするのはなぜ？うちのコの「いいニオイ」を調査＆獣医師解説",
+     "highlight": "",
+     "image": "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509393889090290625_w700.webp",
+     "image_via": "og:image",
+     "url": "https://article.auone.jp/3716ca16-03ad-40bf-93e9-f9b0b9784d36",
      "weight": "normal"
     }
    ],

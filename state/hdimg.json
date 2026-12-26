@@ -375,6 +375,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://cassette.sphdigital.com.sg/image/zaobao/6bc4625c9ee358adbdef9b687a637a5e6d7644d844a554b081f12156933f888b": {
   "w": 1023,
   "h": 682,
@@ -4150,56 +4156,6 @@
   "k": null,
   "p": null
  },
- "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00000415-oric-000-1-view.jpg?exp=10800": {
-  "w": 678,
-  "h": 960,
-  "target": 720,
-  "v": 3,
-  "local": "pics/0c70a52f090fd430.webp",
-  "out": [
-   678,
-   960
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    6,
-    7,
-    9,
-    9,
-    10,
-    9,
-    9,
-    9,
-    9,
-    8,
-    8,
-    8
-   ],
-   [
-    9,
-    11,
-    8,
-    9,
-    7,
-    8,
-    10,
-    9,
-    9,
-    11,
-    6,
-    4
-   ]
-  ],
-  "c": "#c1bbd0",
-  "k": [
-   0.151,
-   0.635,
-   0.812,
-   0.949
-  ],
-  "p": null
- },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261223-00015002-tennisnet-000-1-view.jpg?exp=10800": {
   "w": 2100,
   "h": 1500,
@@ -4760,8 +4716,9 @@
  "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509393889090290625_w700.webp": {
   "w": 700,
   "h": 297,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.305
  },
  "https://ppc.land/content/images/2026/12/mgm-plus-from-netflix-bounce-1-8-billion-minutes-luminate-giant-ball-trampoline-butterfly-net.jpg": {
   "w": 2000,
@@ -5303,13 +5260,6 @@
   "h": 640,
   "target": 720,
   "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/8/7/2/5/872530ef1373b99e54582a4c6a5180a3_1.jpg": {
-  "w": 640,
-  "h": 426,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.379
  },
  "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg": {
   "w": 640,
