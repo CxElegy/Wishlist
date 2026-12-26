@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-26T15:40:08+00:00",
+ "changed": true,
+ "checked": "2026-12-26T16:18:23+00:00",
  "fired": {
   "at": "2026-12-26T13:40:04+00:00",
   "results": {
@@ -172,22 +172,23 @@
     "sig": "277d24658c60"
    },
    "items": [
-    "A2O LITE",
-    "FROM",
-    "gelato pique",
-    "三星手机",
-    "绝区零"
+    "lib:F1",
+    "lib:Nintendo Switch 2",
+    "lib:サッカー日本代表",
+    "lib:ポケットモンスター",
+    "lib:大相撲",
+    "lib:大谷翔平"
    ],
    "last_batch": "2026-12-26T14:26:34+00:00",
    "last_error": {},
    "need": true,
-   "prog": 419,
-   "prog_day": "2026-12-26",
+   "prog": 7,
+   "prog_day": "2026-12-27",
    "ripe": [],
-   "sig": "10af8ed560e6",
+   "sig": "567694ccc6a8",
    "token_cap": 1000000,
-   "tokens_today": 711960,
-   "why": "整理待ちの記事 6 件（5 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 72 件（6 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
