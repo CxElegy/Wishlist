@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "",
+ "edit_sig": "9dc74684b57d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -185,115 +185,59 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-26",
-     "n": 1,
-     "source": "ComicBook.com",
-     "title": "4 Movie Franchises That Changed Because of the MCU, And Only 1 Survived",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2xUUW50NDhfMVJ4TTBBZlRpZHAxVEZ1SkViS2ZmdS0yaU40QkNlMk85X2ptRnA0MHBBakx0eWlLWE9DVDltMndqWi1pN2Z2a3BZSGJPZFFVUUtGX1gxWEhJTGRsVVlRWEFpUS15cTE1b1gyUE9ycU1SUmR2WGpEUUFkQ051V1ExT2l5UkhMQ1g3VGtra0wyMEhON2RPclFDMENVMU9FV3E?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 2,
-     "source": "Polygon",
-     "title": "Did Robert Downey Jr. just tease a bunch of Avengers: Secret Wars cameos?",
-     "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 3,
-     "source": "Bam Smack Pow on MSN",
-     "title": "Avengers: Doomsday’s biggest flaw is Doctor Doom himself",
-     "url": "https://www.msn.com/en-us/news/other/avengers-doomsday-s-biggest-flaw-is-doctor-doom-himself/ar-AA2knRGa"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 4,
-     "source": "Skoar! on MSN",
-     "title": "Avengers: Doomsday directors unfazed by critic reviews",
-     "url": "https://www.msn.com/en-in/news/other/avengers-doomsday-directors-unfazed-by-critic-reviews/ar-AA2knpOL"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 5,
-     "source": "GeekTyrant",
-     "title": "AVENGERS: DOOMSDAY’s James Marsden Shares Cool Set Photos and a Heartfelt Message About Cyclops’ Return",
-     "url": "https://geektyrant.com/news/avengers-doomsdays-james-marsden-shares-cool-set-photos-and-a-heartfelt-message-about-cyclops-return"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 6,
-     "source": "ComicBook.com",
-     "title": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHVVR3d0TVNPUFVpVkdqZEpUVGJjYXdaejZRNWg4WWNJMkF6ZmQ3MW5oU3AxQ1NYOFBESjF1cjcwSk55czhNT2lVX3BhX3JzelByZUpHUDNha0xaU2llT2xHYlEyT3F6ZlFBUTdaZGhlR05zTTgwQ1Y3OHFUdlBHWUx1aUJEWUVrTUZKOXRhLS1pRjVERDhiQjItRTFzY2NLMlpVNUR6dlVoTVM5SkVadDNJN3lmVFlHTzR4WkJhNk5uZw?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 7,
-     "source": "一点资讯 on MSN",
-     "title": "2026贺岁档总票房破16亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三",
-     "url": "https://www.msn.com/zh-cn/entertainment/movies/2026%E8%B4%BA%E5%B2%81%E6%A1%A3%E6%80%BB%E7%A5%A8%E6%88%BF%E7%A0%B416%E4%BA%BF-%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5-%E7%8E%8B%E4%BF%8A%E5%87%AF-%E5%BD%93-%E6%BD%AE%E6%B1%90%E6%BC%AB%E6%BA%A2-%E6%BC%94%E5%94%B1%E4%BC%9A-%E6%82%B2%E6%83%A8%E4%B8%96%E7%95%8C-%E6%9A%82%E5%88%97%E6%A1%A3%E6%9C%9F%E7%A5%A8%E6%88%BF%E5%89%8D%E4%B8%89/ar-AA2kmhJ5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 8,
-     "source": "ComicBook.com",
-     "title": "Marvel’s Secret Wars Tease Makes Live-Action Miles Morales & Spider-Gwen Much More Likely",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWtEUnZkeVR2Y1IxeW5hc2FtSENNc1pxSkRzVFhMa0Q3YTFHUndubTNKVEZMNjRxdmxIc2xvYjVWVnpQYWNaSjQxWFFCcFR1V2dDZS16Z2F2YllMd0FoekNFd0FzaU4xcjN0cVhmdzBvR2FzeFk4SUZ3M29UUWhfLVFyQnozMEQyVWcxd1dYendxODBjU1pyMWhIYlZkenJhZDJIMUJVWUlmU3dwZUpLTmtZb2ZiY09nT0VRaU9B?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 9,
-     "source": "Yahoo",
-     "title": "Avengers: Doomsday Director Clarifies Why Doctor Doom Blames Steve Rogers Despite Other Multiversal Offenses",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-director-clarifies-why-020017653.html"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 10,
-     "source": "Yahoo股市",
-     "title": "讓 AI 成為 MCU 開發助手！雅特力 AT32 VSCode IDE 全新發布",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWklqRzdUbkY0SFF1RWpiMWk1Yy0tWW9ZSm01VzlyNUIxNXVtQXRSa1d2VWVKR2RleHpDbVJVWDVLaXRmTG1KSGRDU3R2WS1hcEEwbzlLYXd5MFFTMC1yTjN0YUVWQXlVQ3Q3SjFiNnRYbmJTb2J2T3BxWXlzVzN3S2o2bzJweVdfZXF5UWRWNnFWamJqWnkxUlpLbVptQWtGSm1FbTNISlFKN0kwLVFUZ1BjRmZNZ0x4SlNz?oc=5"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 11,
-     "source": "HuffPost UK",
-     "title": "Avengers: Doomsday Director Shrugs Off Backlash Against Latest Marvel Movie",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczhQM3RPVGVKVHlnMjRTTFlta2pqb2htUjlDOVZoSmdBcUhfUFpkYS1tZXNJdVRvMkFtVnItZWNIbzNrdlpPMlRLenotOGYyTUFxT0p5S2oyU2ZicDZBQUFOQ3pERVpTLUNzMlBQS0RtZXBUTlpWRXItVS1PSXd1cFZyVC1Vcm9sSEQ4TVBvd0RXeUJIZEdUMWFMTjUzekNOVW5SalVYdEpmckZlSGlJMA?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 12,
-     "source": "The Independent",
-     "title": "Future of MCU confirmed after terrible Avengers: Doomsday reviews",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUhWNGttRzJsakloNkI5a05acGM2SDBWVDVSZktaOFVLNExBUEprUFhLS2NXTmQxRUZWaXE1Z2loMFRkWk9INXduN1htb29mUkV2X3M0b2dGY2xjdkJvMHBYWGFCVDhhdUdJbmpNSkNTcVBuRGtjN2NFZWFBb1ZVeTIzY0ZTZjFod01TZWkxcjluclJsdTJzNHJiNlRCMXMwU0F4RWRNMDM3cm90M2dwaUhCaDAzSUZDQmZtbW9ISWZGUQ?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 13,
-     "source": "GameApps.hk",
-     "title": "《鐵甲奇俠4》傳秘密籌備中 Marvel 或推翻 Tony Stark 死亡結局",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0tRaHNhb0xRVXhRUUhmSENHUTJTSXJFcm5nSzhaZEd0alBxMFlvcGFBZHhveHgwMUR6MkRaLTFaRk4xdFNJS3hJSFlHWVlESW40WE1HbUlGN1BtaW5mSUdTdC1sZUxWdDJPckdVSm45cGxoem90Y1l2Uy11MEdFTkwtUXMyUER3QTBz?oc=5"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 14,
-     "source": "World of Reel",
-     "title": "What's the Best Marvel Movie? 39 Films Later, Only 10 Are Worth a Damn, and It’s Down to ‘Avengers: Endgame’ or ‘The Winter Soldier’",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS3B6TXFkbko5a3Vxb3NObkxtOUVXdk8xSUpmR3JfcEQtUGFkQzlrZGVDbFVaVVEwMm5tMEZuS3hFaG05Wm92SEhtVTNjbEh6aXlpenc0b0Q5MFg5UEN4RFBHY2dmTUJYRVFNS1NBX05iVEhFbEdRVWFoY0dUeWhTMWNKT182VVRGMVhWamN4a2dlY05IQ0h2UGxLWU5fY2trTWRMSjdIUGlLZDlBUTI3Rk4ycHFTa1V4ZEEyRW50SjFRc0lkanl5VkVZMklyM3dFc3dXdlVOX3hJU3pmOGVJanJXek96bkwtR1hJTHJGS3pudnpTSzhKUjR3?oc=5"
-    },
-    {
+     "blurb": "Kevin Feige confirms an MCU reset beginning with Avengers: Doomsday, with plans stretching into 2042. Secret Wars release date not newly announced.",
      "date": "2026-12-20",
-     "n": 15,
-     "source": "Murphy's Multiverse",
-     "title": "Kevin Feige Confirms MCU Reset Starting With ‘Avengers: Doomsday’, Plans into 2042",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVFl4a2ROV3VQclRGOENkb1BCVWJKWmZBNm9ZWnA3bUpVMG1JRmRoSDNKRzI5anh2ODdHeHpSTlZQYl9PRUduSHg3MGZaWGdwdzlsbTdmTDhZTGZpUmZ0U2RVdVVpTG5LdGpwcjZuS1pkcS14REJvSGowRUN4RUNkVS1WYUJReGhUa3BmemJB?oc=5"
+     "headline": "Kevin Feige Confirms MCU Reset Starting With ‘Avengers: Doomsday’, Plans into 2042",
+     "highlight": "Plans into 2042",
+     "image": "https://assets.murphysmultiverse.com/uploads/2026/10/2299272391.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.murphysmultiverse.com/kevin-feige-mcu-reset-slate-2042-avengers-doomsday/",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "Did Robert Downey Jr. just tease a bunch of Avengers: Secret Wars cameos?",
+     "highlight": "",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "Marvel Just Changed One of Secret Wars' Most Important Characters With Steve Rogers' Son",
+     "highlight": "",
+     "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/steve-doomsday.jpg?resize=2000,1125",
+     "image_via": "og:image",
+     "url": "https://comicbook.com/movies/feature/marvel-just-changed-one-of-secret-wars-most-important-characters-with-steve-rogers-son/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "2026贺岁档总票房破16亿，《复仇者联盟5》暂列档期票房前三",
+     "highlight": "破16亿",
+     "image": "https://img-s.msn.cn/tenant/amp/entityid/AA2kmOMm.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/zh-cn/entertainment/movies/2026%E8%B4%BA%E5%B2%81%E6%A1%A3%E6%80%BB%E7%A5%A8%E6%88%BF%E7%A0%B416%E4%BA%BF-%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5-%E7%8E%8B%E4%BF%8A%E5%87%AF-%E5%BD%93-%E6%BD%AE%E6%B1%90%E6%BC%AB%E6%BA%A2-%E6%BC%94%E5%94%B1%E4%BC%9A-%E6%82%B2%E6%83%A8%E4%B8%96%E7%95%8C-%E6%9A%82%E5%88%97%E6%A1%A3%E6%9C%9F%E7%A5%A8%E6%88%BF%E5%89%8D%E4%B8%89/ar-AA2kmhJ5",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "Avengers: Doomsday Director Shrugs Off Backlash Against Latest Marvel Movie",
+     "highlight": "",
+     "image": "https://img.huffingtonpost.com/asset/6b2ccdc5180000ced3d9c2af.jpg?cache=S9z7HwyYBf&ops=1200_630",
+     "image_via": "og:image",
+     "url": "https://www.huffingtonpost.co.uk/entry/avengers-doomsday-director-responds-reaction_uk_6b2cccdae4b08783e276ca44",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "Marvel Studios · MCU",
    "theme": {
     "accent": "#EC1D24",
