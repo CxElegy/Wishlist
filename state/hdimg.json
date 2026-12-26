@@ -919,6 +919,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dcusoqhsuupgy.cloudfront.net/cover/46ure000_cover_with_play_icon.jpg": {
+  "w": 1080,
+  "h": 1462,
+  "target": 720,
+  "v": 3
+ },
  "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg?w=1024": {
   "w": 1024,
   "h": 576,
@@ -1244,19 +1250,7 @@
   "target": 1280,
   "v": 3
  },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A52026%E5%B9%B4%E5%90%84%E5%A4%A7%E8%B5%9B%E4%BA%8B%E5%86%A0%E5%86%9B%E4%B8%80%E8%A7%88&lang=zh-CN&u=tqntqg&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5yandex%E6%88%98%E9%98%9F%E9%98%B5%E5%AE%B9%E4%B8%8Esaksa%E4%BC%91%E6%88%98%E6%83%85%E5%86%B5&lang=zh-CN&u=tqnu9o&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=guide&key=dota-2-2027%E5%B9%B4%E8%B5%9B%E4%BA%8B%E8%B5%9B%E7%A8%8B%E6%97%A5%E6%9C%9F%E4%B8%8E%E5%A5%96%E9%87%91&lang=zh-CN&u=tqnu4l&v=3": {
   "w": 1200,
   "h": 630,
   "target": 720,
@@ -3247,6 +3241,12 @@
   "v": 3,
   "blur": 0.363
  },
+ "https://news.walkerplus.com/article/149426/850637_615.jpg": {
+  "w": 615,
+  "h": 364,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/150620/858239_615.jpg": {
   "w": 615,
   "h": 407,
@@ -3778,6 +3778,57 @@
    0.241,
    0.766,
    0.713
+  ],
+  "p": null
+ },
+ "https://news.walkerplus.com/article/81852/462362_615.jpg": {
+  "w": 615,
+  "h": 461,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.609,
+  "local": "pics/3bcab3850c1ea638.webp",
+  "out": [
+   1280,
+   959
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    8,
+    10,
+    11,
+    8,
+    11,
+    14,
+    11,
+    9,
+    8,
+    6,
+    2
+   ],
+   [
+    0,
+    0,
+    5,
+    17,
+    15,
+    15,
+    12,
+    11,
+    12,
+    7,
+    3,
+    1
+   ]
+  ],
+  "c": "#cdc7bd",
+  "k": [
+   0.541,
+   0.328,
+   0.742,
+   0.544
   ],
   "p": null
  },
@@ -5754,6 +5805,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.6O9IAdDqZzF_hHcIJbwrmA&pid=News&w=768": {
+  "w": 700,
+  "h": 357,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -5888,6 +5945,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.387
+ },
+ "https://www.bing.com/th?id=ONUT.K-1z9fe-544abGzaM3y0KQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 350,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
   "w": 700,
@@ -6270,12 +6333,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.bWt-eiDSh_na-znKItjZtg&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616": {
   "w": 616,
   "h": 315,
@@ -6424,12 +6481,6 @@
    0.342,
    0.668
   ]
- },
- "https://www.bing.com/th?id=ONUT.kJbsio800gSKQyAsE_W9PQ&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kOrwOqCbUfS-oKtjlQs65A&pid=News&w=1080": {
   "w": 700,
@@ -6750,6 +6801,12 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.yeqJpKFNYExOOC6EbotKQg&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.ym5x_bLXywu5wPFBlz1c6g&pid=News&w=768": {
   "w": 700,
   "h": 391,
@@ -6919,12 +6976,6 @@
  "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg": {
   "w": 1200,
   "h": 800,
-  "target": 720,
-  "v": 3
- },
- "https://www.cts.com.tw/data/news/photo/cts/202612/202612253115987.jpg": {
-  "w": 1920,
-  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -7228,12 +7279,6 @@
  "https://www.sankei.com/resizer/v2/23S2GOR26RJSLBDIOA2DHE4T2M.jpg?auth=10d10f42ccc4da447961c73b90af8e43855c44673073e9fec7f09bea81de46e4&quality=50&smart=true&width=1200&height=675": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://www.ski-japan.or.jp/wp-content/uploads/（山田琉聖選手（専門学校JWSC））.jpeg": {
-  "w": 640,
-  "h": 427,
   "target": 720,
   "v": 3
  },
