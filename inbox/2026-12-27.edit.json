@@ -79,7 +79,7 @@
   "GTA 6": 23,
   "dota2": 40,
   "哈利波特剧集": 16,
-  "三星手机": 5,
+  "三星手机": 9,
   "周杰伦": 3,
   "FROM": 1,
   "gelato pique": 1,
@@ -316,7 +316,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    8
    ]
   },
   {
@@ -326,6 +327,16 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27, S27+ Pro and Ultra specs leaked ahead of launch",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    7
    ]
   }
  ],
