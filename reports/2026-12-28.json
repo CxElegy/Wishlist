@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "0505d75b2dfc",
+ "edit_sig": "b60c8808d7c6",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -579,17 +579,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "2027年の干支「未（ひつじ）年」にちなんだ、バレエ風のベアリスタや日本初登場のカップなどのニューイヤーコレクション。",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "【スタバ新作】2027年の干支は「ひつじ」！バレエ風のベアリスタや日本初登場のカップなど、華やかなニューイヤーコレクション ...",
-     "url": "https://news.yahoo.co.jp/articles/0faff04575ad72600a03380ed0512de5d827544a"
+     "headline": "【スタバ新作】2027年の干支は「ひつじ」！バレエ風のベアリスタや日本初登場のカップなど、華やかなニューイヤーコレクション",
+     "highlight": "2027年の干支は「ひつじ」",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010003-cancam-000-1-view.jpg?exp=10800",
+     "image_via": "AI 挑选",
+     "url": "https://news.yahoo.co.jp/articles/0faff04575ad72600a03380ed0512de5d827544a",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
