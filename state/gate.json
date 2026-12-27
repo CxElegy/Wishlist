@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-27T17:40:07+00:00",
+ "changed": true,
+ "checked": "2026-12-27T18:18:53+00:00",
  "fired": {
   "at": "2026-12-27T17:40:07+00:00",
   "results": {
@@ -179,34 +179,29 @@
    },
    "items": [
     "A2O LITE",
-    "The Mandalorian",
     "dota2",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
-    "lib:ONE PIECE",
-    "lib:ポケモンGO",
-    "lib:世界最強の魔女、始めました",
-    "lib:羽生善治",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
+    "lib:Ado",
+    "lib:King Gnu",
+    "lib:SPY×FAMILY",
+    "lib:モンスターハンターワイルズ",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:葬送のフリーレン",
+    "lib:鬼滅の刃",
     "チェーンソーマン",
     "滑雪",
-    "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-27T16:50:24+00:00",
+   "last_batch": "2026-12-27T17:59:35+00:00",
    "last_error": {},
    "need": true,
-   "prog": 54,
+   "prog": 66,
    "prog_day": "2026-12-28",
-   "ripe": [
-    "The Mandalorian",
-    "猫用品"
-   ],
-   "sig": "018120787b7c",
+   "ripe": [],
+   "sig": "d28baf3680ef",
    "token_cap": 1000000,
-   "tokens_today": 66990,
-   "why": "整理待ちの記事 97 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 119842,
+   "why": "整理待ちの記事 105 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -658,12 +653,12 @@
    "runs": 12
   },
   "2026-12-28": {
-   "batches": 8,
-   "cr": 2336941,
-   "cw": 58552,
-   "in": 63,
-   "out": 8375,
-   "runs": 1
+   "batches": 11,
+   "cr": 3284784,
+   "cw": 108184,
+   "in": 92,
+   "out": 11566,
+   "runs": 2
   }
  }
 }
