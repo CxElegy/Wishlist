@@ -57,7 +57,8 @@
   "三星手机": 3,
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
-  "The Mandalorian": 2
+  "The Mandalorian": 2,
+  "猫用品": 2
  },
  "漫威电影": [
   {
@@ -228,5 +229,17 @@
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010003-cancam-000-1-view.jpg?exp=10800"
   }
  ],
- "The Mandalorian": []
+ "The Mandalorian": [],
+ "猫用品": [
+  {
+   "headline": "「ねこ休み展 冬 2027」東京・浅草橋で、“紙袋を着る猫”など新作写真展示＆猫グッズ",
+   "highlight": "ねこ休み展 冬 2027",
+   "blurb": "猫の写真やハンドメイドグッズを展示・販売する「ねこ休み展」が12年目。52組が出展予定。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": null
+  }
+ ]
 }

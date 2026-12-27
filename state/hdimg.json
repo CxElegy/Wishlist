@@ -1617,6 +1617,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://image.doctorbio.org/articles/01a2af50-e712-725f-b050-ec34ce23d6f8/01a2af50-e1f0-725e-9689-9014329ff53a.jpg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
  "https://image.entabe.jp/upload/20261226/images/thumb_sweetsfuku1226.jpg": {
   "w": 1280,
   "h": 720,
@@ -7402,12 +7408,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.ssP1XcGwe_j76JPCUAf3xQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.vVhHNjEMCs-EMIhZdOhcnQ&pid=News&w=1200": {
   "w": 700,
   "h": 466,
@@ -7733,6 +7733,12 @@
  "https://www.fashion-press.net/img/news/155011/top.jpg?1797913359": {
   "w": 1194,
   "h": 796,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.fashion-press.net/img/news/155171/top.jpg?1798163489": {
+  "w": 1500,
+  "h": 1000,
   "target": 1280,
   "v": 3
  },
