@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-27T15:18:16+00:00",
+ "checked": "2026-12-27T16:04:22+00:00",
  "fired": {
   "at": "2026-12-27T13:40:48+00:00",
   "results": {
@@ -175,9 +175,6 @@
     "sig": "56afb85c9a9e"
    },
    "items": [
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
     "lib:FINAL FANTASY VII REBIRTH",
     "lib:FINAL FANTASY VII REMAKE INTERGRADE",
     "lib:ONE PIECE",
@@ -185,23 +182,18 @@
     "lib:世界最強の魔女、始めました",
     "lib:羽生善治",
     "lib:薬屋のひとりごと 第3期",
-    "lib:転生したら剣でした 第2期",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "猫用品"
+    "lib:転生したら剣でした 第2期"
    ],
    "last_batch": "2026-12-27T14:09:15+00:00",
    "last_error": {},
    "need": true,
-   "prog": 452,
-   "prog_day": "2026-12-27",
+   "prog": 5,
+   "prog_day": "2026-12-28",
    "ripe": [],
-   "sig": "63db07eada87",
+   "sig": "3bdff2b502e9",
    "token_cap": 1000000,
-   "tokens_today": 709264,
-   "why": "整理待ちの記事 93 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 84 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
