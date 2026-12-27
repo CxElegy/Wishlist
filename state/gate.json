@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-27T02:18:05+00:00",
+ "changed": true,
+ "checked": "2026-12-27T03:18:14+00:00",
  "fired": {
   "at": "2026-12-26T23:56:19+00:00",
   "results": {
@@ -179,14 +179,14 @@
     "FROM",
     "MMORPG 新作",
     "gelato pique",
-    "lib:ブラッククローバー 第2期",
-    "lib:ミャクミャク",
+    "lib:Ado",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:SPY×FAMILY",
+    "lib:原神",
     "lib:呪術廻戦",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
     "lib:葬送のフリーレン",
-    "lib:観葉植物",
+    "lib:鬼滅の刃",
     "チェーンソーマン"
    ],
    "last_batch": "2026-12-27T00:14:25+00:00",
@@ -194,11 +194,13 @@
    "need": true,
    "prog": 261,
    "prog_day": "2026-12-27",
-   "ripe": [],
-   "sig": "6a9103c7fe6e",
+   "ripe": [
+    "FROM"
+   ],
+   "sig": "3847c5a9b56f",
    "token_cap": 1000000,
    "tokens_today": 356152,
-   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
