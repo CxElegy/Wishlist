@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "d44a98cec539",
+ "edit_sig": "d84d3c72fc85",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -544,8 +544,9 @@
      "date": "2026-12-26",
      "headline": "吴尊、周杰伦两家人宜兰露营过圣诞！重游《公主小妹》拍摄地 大赞空气好",
      "highlight": "重游《公主小妹》拍摄地",
-     "image": "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg",
-     "image_via": "AI 挑选（本站保存）",
+     "image": null,
+     "source": "VOCO News",
+     "source_icon": "https://www.google.com/s2/favicons?domain=news.vocofm.com&sz=128",
      "url": "https://news.vocofm.com/zh-cn/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/226031/",
      "weight": "lead"
     },
@@ -587,17 +588,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "エーテリアスとして生まれたサンブリンガーが、虚狩りの称号を背負って人々を守り、ロスカリファを創設するまでの物語を振り返る。",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "GAME Watch on MSN",
-     "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD-%E3%82%B5%E3%83%B3%E3%83%96%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E8%BE%BF%E3%82%8C%E3%81%B0%E4%B8%89%E5%A7%89%E5%A6%B9%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8B-%E4%BA%BA%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E5%BD%BC%E5%A5%B3%E3%81%8C%E4%BA%BA%E9%A1%9E%E3%82%92%E6%84%9B%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A7/ar-AA2kqbQX"
+     "headline": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
+     "highlight": "サンブリンガーの物語",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kpFs7.img",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/ja-jp/news/other/%E3%82%BC%E3%83%B3%E3%82%BC%E3%83%AD-%E3%82%B5%E3%83%B3%E3%83%96%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E3%81%AE%E7%89%A9%E8%AA%9E%E3%82%92%E8%BE%BF%E3%82%8C%E3%81%B0%E4%B8%89%E5%A7%89%E5%A6%B9%E3%81%8C%E3%82%82%E3%81%A3%E3%81%A8%E6%84%9B%E3%81%8A%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8B-%E4%BA%BA%E3%81%A7%E3%81%AF%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E5%BD%BC%E5%A5%B3%E3%81%8C%E4%BA%BA%E9%A1%9E%E3%82%92%E6%84%9B%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%BE%E3%81%A7/ar-AA2kqbQX",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
