@@ -986,6 +986,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://d.ibtimes.com.au/en/full/1892641/samsung-galaxy-s27.jpg": {
+  "w": 695,
+  "h": 670,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.431,
+  "local": "pics/1cf47e342509de4b.webp",
+  "out": [
+   1280,
+   1234
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    14,
+    14,
+    14,
+    26,
+    9,
+    8,
+    11,
+    2,
+    0,
+    0
+   ],
+   [
+    0,
+    11,
+    10,
+    10,
+    10,
+    9,
+    9,
+    9,
+    8,
+    8,
+    12,
+    4
+   ]
+  ],
+  "c": "#cfd1e1",
+  "k": [
+   0.228,
+   0.183,
+   0.367,
+   0.416
+  ],
+  "p": null
+ },
  "https://d.techtimes.com/en/full/478692/gta-6.jpg": {
   "w": 3840,
   "h": 2160,
@@ -5302,6 +5353,12 @@
  "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-linen.jpg": {
   "w": 2400,
   "h": 1350,
+  "target": 720,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-s-pen-concept-render.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "512d4c253ef7",
+ "edit_sig": "56dc921a5b1f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -319,31 +319,29 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Regulatory filings and leaks suggest Samsung may launch four Galaxy S27 models, including a new Pro version.",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "SammyGuru",
-     "title": "Galaxy S27 Ultra S Pen Listings Back Up the Five Leaked Colors",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IZGJOejVfOUUzd2xVUURIN0E2YWFKdFNBTm9yZnZQLUh1T1hUOWJJa2pwM0p1THFqdFBwZ3p1WXhxTEJjTmFESjJtV3gwY09yVEdNS2dOYi1ObUxJV0c2WkNsc3MxSjlz?oc=5"
+     "headline": "Samsung Galaxy S27 Lineup Leak Points to Four Phones, Including a New Pro Model, and Possible Price Hikes",
+     "highlight": "Four Phones",
+     "image": "https://d.ibtimes.com.au/en/full/1892641/samsung-galaxy-s27.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.ibtimes.com.au/samsung-galaxy-s27-pro-four-model-lineup-leaks-1882022",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-27",
-     "n": 2,
-     "source": "International Business Times AU",
-     "title": "Samsung Galaxy S27 Lineup Leak Points to Four Phones, Including a New Pro Model, and Possible Price Hikes",
-     "url": "https://www.ibtimes.com.au/samsung-galaxy-s27-pro-four-model-lineup-leaks-1882022"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 3,
-     "source": "自由電子報 3C科技",
-     "title": "三星S27 Ultra飄濃濃蘋果味！傳機背設計、配色都撞iPhone 18 Pro",
-     "url": "https://3c.ltn.com.tw/news/68820"
+     "headline": "Galaxy S27 Ultra S Pen Listings Back Up the Five Leaked Colors",
+     "highlight": "",
+     "image": "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-s-pen-concept-render.jpg",
+     "image_via": "og:image",
+     "url": "https://sammyguru.com/galaxy-s27-ultra-s-pen-colors-leak/",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

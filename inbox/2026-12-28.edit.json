@@ -53,7 +53,8 @@
   "漫威电影": 13,
   "周杰伦": 6,
   "ILLIT": 5,
-  "哈利波特剧集": 5
+  "哈利波特剧集": 5,
+  "三星手机": 3
  },
  "漫威电影": [
   {
@@ -176,6 +177,28 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 Lineup Leak Points to Four Phones, Including a New Pro Model, and Possible Price Hikes",
+   "highlight": "Four Phones",
+   "blurb": "Regulatory filings and leaks suggest Samsung may launch four Galaxy S27 models, including a new Pro version.",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://d.ibtimes.com.au/en/full/1892641/samsung-galaxy-s27.jpg"
+  },
+  {
+   "headline": "三星S27 Ultra飄濃濃蘋果味！傳機背設計、配色都撞iPhone 18 Pro",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    1
    ]
   }
  ]
