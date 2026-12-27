@@ -123,7 +123,7 @@
   "MMORPG 新作": 7,
   "あつ森": 1,
   "ぐでたま": 3,
-  "チェーンソーマン": 16,
+  "チェーンソーマン": 20,
   "Vaundy": 2,
   "Astrae Oratio": 3,
   "猫用品": 2
@@ -916,7 +916,8 @@
    "weight": "normal",
    "refs": [
     12,
-    11
+    11,
+    18
    ]
   },
   {
@@ -935,6 +936,15 @@
    "weight": "normal",
    "refs": [
     16
+   ]
+  },
+  {
+   "headline": "The Whole World Is Coming to Kill Denji for His Heart, and Chainsaw Man Fans Fear Nobody Around Him Is Safe Anymore",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],
