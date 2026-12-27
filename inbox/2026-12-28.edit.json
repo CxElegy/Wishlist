@@ -50,7 +50,8 @@
  ],
  "_covered": {
   "GTA 6": 15,
-  "漫威电影": 13
+  "漫威电影": 13,
+  "周杰伦": 6
  },
  "漫威电影": [
   {
@@ -99,6 +100,36 @@
    "weight": "normal",
    "refs": [
     13
+   ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "吴尊、周杰伦两家人宜兰露营过圣诞！重游《公主小妹》拍摄地 大赞空气好",
+   "highlight": "重游《公主小妹》拍摄地",
+   "blurb": "吴尊、周杰伦两家人在宜兰露营过圣诞，重游《公主小妹》拍摄地。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg"
+  },
+  {
+   "headline": "周杰伦杨迪清迈体验泰式生活全程尖叫",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "1997年周杰伦首次选秀，因吐字不清落败，吴宗宪开启天王路",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]
