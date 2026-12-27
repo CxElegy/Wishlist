@@ -1991,12 +1991,6 @@
   "target": 1280,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kn5HA.img": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2knkHi.img": {
   "w": 1280,
   "h": 720,
@@ -6171,6 +6165,12 @@
  "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798326115018_img_1ade5106.jpeg": {
   "w": 1200,
   "h": 800,
+  "target": 1280,
+  "v": 3
+ },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798356228482_edit-harry-potter-17983402416471149467323-24-0-1136-2124-crop-179834026996086726620.png": {
+  "w": 1200,
+  "h": 630,
   "target": 1280,
   "v": 3
  },
