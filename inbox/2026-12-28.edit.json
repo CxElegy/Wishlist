@@ -8,7 +8,8 @@
    "refs": [
     13,
     4
-   ]
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.omuJPaKWowZqgdbZe6MmdQ&pid=News&w=1024"
   },
   {
    "headline": "GTA 6 遊戲內容面臨修改要求，Rockstar 收到內容更動請求",
@@ -48,6 +49,57 @@
   }
  ],
  "_covered": {
-  "GTA 6": 15
- }
+  "GTA 6": 15,
+  "漫威电影": 13
+ },
+ "漫威电影": [
+  {
+   "headline": "Marvel Studios President Kevin Feige Reveals What MCU Release Schedule Will Look Like Moving Forward",
+   "highlight": "MCU Release Schedule",
+   "blurb": "Marvel Studios President Kevin Feige has revealed how the studio will approach its theatrical slate moving forward.",
+   "weight": "lead",
+   "refs": [
+    4,
+    6
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768"
+  },
+  {
+   "headline": "《復仇者聯盟 6》再添卡司，有望出現「夜魔俠、英國隊長」！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "headline": "What Happened To Every MCU Character In Avengers Doomsday",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Spider-Man Villain From Tobey Maguire Era Addresses Marvel Future Amid Avengers: Secret Wars Speculation",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "《復仇者聯盟5》首週賣破1.7億 X戰警睽違多年強勢回歸",
+   "highlight": "首週賣破1.7億",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  }
+ ]
 }
