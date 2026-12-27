@@ -54,7 +54,8 @@
   "周杰伦": 6,
   "ILLIT": 5,
   "哈利波特剧集": 5,
-  "三星手机": 3
+  "三星手机": 3,
+  "MMORPG 新作": 1
  },
  "漫威电影": [
   {
@@ -198,6 +199,17 @@
    "weight": "normal",
    "refs": [
     3,
+    1
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "After severe setbacks, 2026 finally gives MMORPG fans hope again",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
     1
    ]
   }

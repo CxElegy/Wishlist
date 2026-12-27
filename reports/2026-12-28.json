@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "56dc921a5b1f",
+ "edit_sig": "0505d75b2dfc",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -76,17 +76,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-26",
-     "n": 1,
-     "source": "Mein-MMO.de",
-     "title": "After severe setbacks, 2026 finally gives MMORPG fans hope again",
-     "url": "https://mein-mmo.de/en/after-severe-setbacks-2026-finally-gives-mmorpg-fans-hope-again,1601454/"
+     "headline": "After severe setbacks, 2026 finally gives MMORPG fans hope again",
+     "highlight": "",
+     "image": "https://images.mein-mmo.de/medien/2026/11/WoW-Rueckblick-MMORPG-Jahr-2026.jpg",
+     "image_via": "og:image",
+     "url": "https://mein-mmo.de/en/after-severe-setbacks-2026-finally-gives-mmorpg-fans-hope-again,1601454/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
