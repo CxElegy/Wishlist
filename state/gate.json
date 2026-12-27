@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-27T13:40:48+00:00",
+ "checked": "2026-12-27T13:58:43+00:00",
  "fired": {
   "at": "2026-12-27T13:40:48+00:00",
   "results": {
@@ -180,7 +180,7 @@
     "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "lib:ポケモンGO",
+    "lib:スプラトゥーン3",
     "lib:京都",
     "lib:台風・天気",
     "lib:将棋",
@@ -207,34 +207,33 @@
     "チェーンソーマン",
     "漫威电影"
    ],
-   "sig": "56afb85c9a9e",
+   "sig": "448708ecd442",
    "token_cap": 1000000,
    "tokens_today": 702231,
    "why": "整理待ちの記事 118 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian"
-   ],
-   "need": true,
-   "sig": "548fcca5b1a2",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
     "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
