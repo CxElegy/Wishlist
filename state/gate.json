@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-27T22:33:03+00:00",
+ "checked": "2026-12-27T23:33:07+00:00",
  "fired": {
   "at": "2026-12-27T22:33:03+00:00",
   "results": {
@@ -180,13 +180,12 @@
    "items": [
     "A2O LITE",
     "FROM",
-    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "gelato pique",
     "lib:BTS",
-    "lib:F1",
+    "lib:Mrs. GREEN APPLE",
     "lib:YOASOBI",
     "lib:【推しの子】",
     "lib:サッカー日本代表",
@@ -195,54 +194,47 @@
     "lib:大谷翔平",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
-    "滑雪",
-    "漫威电影"
+    "星巴克马克杯"
    ],
-   "last_batch": "2026-12-27T20:39:45+00:00",
+   "last_batch": "2026-12-27T22:38:34+00:00",
    "last_error": {},
    "need": true,
-   "prog": 131,
+   "prog": 181,
    "prog_day": "2026-12-28",
    "ripe": [
-    "GTA 6",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影"
+    "FROM",
+    "The Mandalorian",
+    "gelato pique",
+    "ぐでたま",
+    "星巴克马克杯"
    ],
-   "sig": "749cbbca032f",
+   "sig": "cbcd257a1530",
    "token_cap": 1000000,
-   "tokens_today": 222789,
-   "why": "整理待ちの記事 159 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 275236,
+   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "Vaundy",
-    "ぐでたま",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "d98337f471f6",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 9 版面（Actions で Python が埋める）・失敗 5 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -671,12 +663,12 @@
    "runs": 12
   },
   "2026-12-28": {
-   "batches": 16,
-   "cr": 4968851,
-   "cw": 204060,
-   "in": 145,
-   "out": 18584,
-   "runs": 4
+   "batches": 17,
+   "cr": 5383436,
+   "cw": 253886,
+   "in": 159,
+   "out": 21191,
+   "runs": 5
   }
  }
 }
