@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-27T13:29:33+00:00",
+ "checked": "2026-12-27T13:40:48+00:00",
  "fired": {
-  "at": "2026-12-27T12:39:59+00:00",
+  "at": "2026-12-27T13:40:48+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -160,23 +160,25 @@
    "edit": 13
   },
   "2026-12-27": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-27T12:39:59+00:00",
+    "at": "2026-12-27T13:40:48+00:00",
     "attempts": 1,
     "day": "2026-12-27",
-    "prog": 455,
-    "resp": "cse_01W4x6f8sXJG6NYg76UQrMDV",
-    "sig": "0246832a785c"
+    "prog": 512,
+    "resp": "",
+    "sig": "56afb85c9a9e"
    },
    "items": [
-    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "The Mandalorian",
     "dota2",
     "lib:ポケモンGO",
     "lib:京都",
@@ -187,49 +189,52 @@
     "lib:生成AI",
     "lib:藤井風",
     "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
-    "漫威电影"
+    "漫威电影",
+    "猫用品"
    ],
-   "last_batch": "2026-12-27T13:15:30+00:00",
+   "last_batch": "2026-12-27T13:33:26+00:00",
    "last_error": {},
    "need": true,
-   "prog": 500,
+   "prog": 512,
    "prog_day": "2026-12-27",
    "ripe": [
-    "A2O LITE",
+    "GTA 6",
     "dota2",
     "チェーンソーマン",
-    "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "9f4774826ef9",
+   "sig": "56afb85c9a9e",
    "token_cap": 1000000,
-   "tokens_today": 698335,
-   "why": "整理待ちの記事 116 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 702231,
+   "why": "整理待ちの記事 118 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
+   "items": [
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "GTA 6",
+    "The Mandalorian"
+   ],
+   "need": true,
+   "sig": "548fcca5b1a2",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "GTA 6",
-    "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
     "ぐでたま",
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "足りない 5 版面（Actions で Python が埋める）・失敗 9 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -650,11 +655,11 @@
    "runs": 13
   },
   "2026-12-27": {
-   "batches": 41,
-   "cr": 12824300,
-   "cw": 639332,
-   "in": 370,
-   "out": 58633,
+   "batches": 44,
+   "cr": 13065885,
+   "cw": 642547,
+   "in": 375,
+   "out": 59309,
    "runs": 12
   }
  }
