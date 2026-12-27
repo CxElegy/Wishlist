@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "695d732417f0",
+ "edit_sig": "c3ba5785d3b6",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -941,15 +941,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-23",
-     "n": 8,
-     "source": "Kagit",
-     "title": "イ・スマン氏の新ガールズグループ「A2O LITE」 注目集めるメンバー3人を紹介",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rSGt6d1IzQjRrOWppSzdZV2x2SHIxNHNkVkREMjRQZFhsaVVNX2xYa2lmQU9GVWp6NnlUUFVlVmpPSHJjd09TMGQwcXp2LUtTUkJ0OTdjQQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -970,6 +961,16 @@
      "image": "http://www.tvdaily.co.kr/upimages/gisaimg/202612/1798266601_1814952.jpg",
      "image_via": "og:image",
      "url": "http://m.tvdaily.co.kr/article.php?aid=17982666011814952017",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-23",
+     "headline": "イ・スマン氏の新ガールズグループ「A2O LITE」 注目集めるメンバー3人を紹介",
+     "highlight": "メンバー3人",
+     "image": "https://kagit-media.atreez.cc/uploads/2026-10-14/d96c4zbgmmuf988tp60hwbof.webp",
+     "image_via": "og:image",
+     "url": "https://kagit.kr/ja/posts/a2o-lite-members-2",
      "weight": "normal"
     }
    ],
