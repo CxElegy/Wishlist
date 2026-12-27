@@ -60,7 +60,8 @@
   "星巴克马克杯": 1,
   "The Mandalorian": 2,
   "猫用品": 2,
-  "dota2": 3
+  "dota2": 3,
+  "A2O LITE": 2
  },
  "漫威电影": [
   {
@@ -316,6 +317,26 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE成员13岁登上《NEON》 合约账本是否该透明",
+   "highlight": "",
+   "blurb": "A2O LITE成员13岁登上《NEON》，引发对合约账本是否应当透明的讨论。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "A2O LITE SPECIAL BEHIND Merry Christmas",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]

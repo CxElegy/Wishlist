@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "c32a6c760a4f",
+ "edit_sig": "1c156520a3ea",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -643,24 +643,29 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "A2O LITE成员13岁登上《NEON》，引发对合约账本是否应当透明的讨论。",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "新浪网",
-     "title": "【Twi】A2O LITE SPECIAL BEHIND Merry Christmas 🎄🤍#A2O_LITE[超话]# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfc012ZkFtMjdRRkVCeFVUcGxrNGUyaFFwMHNyN0xrVHRHa3psdS1HUVJNSUpfNFpyak9rYVVVZlg0enp1dVN6TXlFNzhiYi1lWE9nWkY0WWdkWXZxWFhXVjJJSQ?oc=5"
+     "headline": "A2O LITE成员13岁登上《NEON》 合约账本是否该透明",
+     "highlight": "",
+     "image": "https://wx2.sinaimg.cn/orj480/008zFhuJly1ikfor52sksj30k00zk3zi.jpg",
+     "image_via": "og:image（本站保存）",
+     "url": "https://weibo.com/2/detail/5380829435398432?utm_source=star",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-27",
-     "n": 2,
-     "source": "微博",
-     "title": "A2O LITE成员13岁登上《NEON》 合约账本是否该透明",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYSG0td0ZVc3BhXy1qT25fRzExWXc2am1xeElVdmNid01CWVVlZWRmS0dUSWNSOVM4Ti1xVXRBWEx3THdnZHlGeTFqS1RkWWp1Uk5ERTJ4YmxHSHlza2NsSWhTblV5ZElBSTBv?oc=5"
+     "headline": "A2O LITE SPECIAL BEHIND Merry Christmas",
+     "highlight": "",
+     "image": "http://wx2.sinaimg.cn/middle/002I0yDzly1ikfow82de8j62zq28snpd02.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5380829962308128.html",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
