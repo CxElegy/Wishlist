@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-27T16:21:23+00:00",
+ "checked": "2026-12-27T17:36:58+00:00",
  "fired": {
   "at": "2026-12-27T16:21:23+00:00",
   "results": {
@@ -179,9 +179,6 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "dota2",
     "lib:FINAL FANTASY VII REBIRTH",
@@ -193,55 +190,46 @@
     "lib:薬屋のひとりごと 第3期",
     "lib:転生したら剣でした 第2期",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2026-12-27T14:09:15+00:00",
+   "last_batch": "2026-12-27T16:50:24+00:00",
    "last_error": {},
    "need": true,
-   "prog": 5,
+   "prog": 54,
    "prog_day": "2026-12-28",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "The Mandalorian",
+    "猫用品"
    ],
-   "sig": "74d14958200c",
+   "sig": "018120787b7c",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 146 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 66990,
+   "why": "整理待ちの記事 97 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零",
     "The Mandalorian",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
-    "A2O LITE"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "e3599c6ba16c",
-   "waiting": [],
-   "why": "足りない 14 版面（Actions で Python が埋める）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -668,6 +656,14 @@
    "in": 388,
    "out": 60831,
    "runs": 12
+  },
+  "2026-12-28": {
+   "batches": 8,
+   "cr": 2336941,
+   "cw": 58552,
+   "in": 63,
+   "out": 8375,
+   "runs": 1
   }
  }
 }
