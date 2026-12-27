@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-27T03:22:02+00:00",
+ "changed": true,
+ "checked": "2026-12-27T04:32:54+00:00",
  "fired": {
   "at": "2026-12-27T03:22:02+00:00",
   "results": {
@@ -176,31 +176,52 @@
    },
    "items": [
     "A2O LITE",
+    "Astrae Oratio",
     "FROM",
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "dota2",
     "gelato pique",
-    "lib:Ado",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:SPY×FAMILY",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "チェーンソーマン"
+    "lib:iPhone",
+    "lib:ブラッククローバー 第2期",
+    "lib:ミャクミャク",
+    "lib:モンスターハンターワイルズ",
+    "lib:宮崎駿",
+    "lib:広島旅行",
+    "lib:星野源",
+    "lib:観葉植物",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
    ],
-   "last_batch": "2026-12-27T00:14:25+00:00",
+   "last_batch": "2026-12-27T03:28:20+00:00",
    "last_error": {},
    "need": true,
-   "prog": 261,
+   "prog": 270,
    "prog_day": "2026-12-27",
    "ripe": [
-    "FROM"
+    "A2O LITE",
+    "Astrae Oratio",
+    "GTA 6",
+    "MMORPG 新作",
+    "gelato pique",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "3847c5a9b56f",
+   "sig": "9320ea4ae88c",
    "token_cap": 1000000,
-   "tokens_today": 356152,
-   "why": "整理待ちの記事 101 件（13 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 398855,
+   "why": "整理待ちの記事 162 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -644,12 +665,12 @@
    "runs": 13
   },
   "2026-12-27": {
-   "batches": 21,
-   "cr": 7564178,
-   "cw": 323162,
-   "in": 212,
-   "out": 32778,
-   "runs": 6
+   "batches": 22,
+   "cr": 7770153,
+   "cw": 364834,
+   "in": 220,
+   "out": 33801,
+   "runs": 7
   }
  }
 }
