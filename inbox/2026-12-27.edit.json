@@ -117,7 +117,7 @@
   "FROM": 3,
   "gelato pique": 5,
   "绝区零": 5,
-  "A2O LITE": 8,
+  "A2O LITE": 11,
   "滑雪": 14,
   "ILLIT": 17,
   "MMORPG 新作": 7,
@@ -634,7 +634,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    9,
+    10
    ]
   },
   {
@@ -644,6 +646,15 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  },
+  {
+   "headline": "韩娱热议：李秀满新女团A2O LITE出道曲成绩亮眼，空降Melon榜单前20引爆热议",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
