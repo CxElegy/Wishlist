@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "b60c8808d7c6",
+ "edit_sig": "5f019fad1594",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -397,40 +397,6 @@
    }
   },
   {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-27",
-     "n": 1,
-     "source": "Red Five on MSN",
-     "title": "Moff Gideon, Dr. Pershing, and Coruscant in The Mandalorian",
-     "url": "https://www.msn.com/en-us/news/other/moff-gideon-dr-pershing-and-coruscant-in-the-mandalorian/vi-AA2khZTu"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 2,
-     "source": "Red Five on MSN",
-     "title": "Leaked Mandalorian Praetorian Guard images",
-     "url": "https://www.msn.com/en-us/entertainment/tv/leaked-mandalorian-praetorian-guard-images/vi-AA2khC2q"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "周杰伦",
@@ -751,6 +717,31 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-26",
+    "headline": "《星際大戰首部曲：威脅潛伏》2026大事回顧！《曼達洛人與古古》重返大銀幕，2027年迎50週年還有新片！",
+    "url": "https://www.juksy.com/article/161118"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
+    "font": "serif",
     "split": true
    }
   },
