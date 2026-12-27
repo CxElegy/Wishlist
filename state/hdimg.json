@@ -289,6 +289,57 @@
   "k": null,
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/9c77dbb5gy1ikffhnsm2yj210o27o4qq.jpg": {
+  "w": 1320,
+  "h": 2868,
+  "target": 720,
+  "v": 3,
+  "local": "pics/4a1c2e58f126aca0.webp",
+  "out": [
+   589,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    8,
+    9,
+    9,
+    10,
+    12,
+    10,
+    8,
+    8,
+    9,
+    8,
+    5
+   ],
+   [
+    7,
+    6,
+    8,
+    11,
+    13,
+    8,
+    6,
+    7,
+    9,
+    9,
+    6,
+    9
+   ]
+  ],
+  "c": "#544c36",
+  "k": [
+   0.089,
+   0.023,
+   0.898,
+   0.976
+  ],
+  "p": null
+ },
  "https://0.soompi.io/wp-content/uploads/2026/12/21000019/TXT-Stray-Kids-ATEEZ-aespa.jpg": {
   "w": 1200,
   "h": 800,
@@ -5517,6 +5568,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/ba6490bd569a53ae7c9bae39109b74194dbe2a0b935111bc4e74c2d360fbcef4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fb2a2590f4f1542b61b9faac866ae168f.jpg": {
+  "w": 1200,
+  "h": 1500,
+  "target": 720,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/baa84dda29738a3875fd822057ce8fc38e601f67eb3a53591f15b47868c240a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fscreenrant_896%2F547bcce76c86939324f75b9f18875ef1.jpg": {
   "w": 1200,
   "h": 675,
@@ -6011,6 +6068,12 @@
  "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-082947.jpg": {
   "w": 1724,
   "h": 843,
+  "target": 720,
+  "v": 3
+ },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-123559.jpg": {
+  "w": 1874,
+  "h": 1025,
   "target": 720,
   "v": 3
  },
@@ -6561,12 +6624,6 @@
  "https://www.bing.com/th?id=ONUT.LWa7HzBdeZlsQrwDr_3IYg&pid=News&w=640": {
   "w": 640,
   "h": 639,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650": {
-  "w": 650,
-  "h": 379,
   "target": 720,
   "v": 3
  },
@@ -7266,6 +7323,12 @@
    0.668
   ]
  },
+ "https://www.bing.com/th?id=ONUT.kB05AOJ5roByXfwHEdHwJw&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7840,6 +7903,12 @@
  "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/THND-FF-000193-H-2026.jpg?w=1296&h=730&crop=1": {
   "w": 1296,
   "h": 730,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.hotspawn.com/wp-content/uploads/2026/12/best-items-in-midway-of-madness.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },

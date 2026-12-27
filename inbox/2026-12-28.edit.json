@@ -6,8 +6,9 @@
    "blurb": "Take-Two在英美申请“SixM”商标，名称与GTA 5模组平台FiveM相似，外界猜测GTA 6将支持自定义服务器，官方尚未表态。",
    "weight": "lead",
    "refs": [
+    4,
     13,
-    4
+    19
    ],
    "image": "https://www.bing.com/th?id=ONUT.omuJPaKWowZqgdbZe6MmdQ&pid=News&w=1024"
   },
@@ -49,16 +50,17 @@
   }
  ],
  "_covered": {
-  "GTA 6": 15,
-  "漫威电影": 13,
+  "GTA 6": 28,
+  "漫威电影": 35,
   "周杰伦": 6,
-  "ILLIT": 5,
-  "哈利波特剧集": 5,
-  "三星手机": 3,
+  "ILLIT": 10,
+  "哈利波特剧集": 8,
+  "三星手机": 6,
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
   "The Mandalorian": 2,
-  "猫用品": 2
+  "猫用品": 2,
+  "dota2": 3
  },
  "漫威电影": [
   {
@@ -108,6 +110,33 @@
    "refs": [
     13
    ]
+  },
+  {
+   "headline": "‘Avengers: Doomsday’ Tops Box Office Over Christmas Holiday",
+   "highlight": "Tops Box Office",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    16,
+    22,
+    24,
+    17,
+    18,
+    19,
+    23,
+    14
+   ]
+  },
+  {
+   "headline": "An Avengers: Secret Wars Release Date Change Isn’t a Worry for Joe Russo (Even Though Filming Hasn’t Begun)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    28,
+    29,
+    25
+   ]
   }
  ],
  "周杰伦": [
@@ -151,6 +180,15 @@
     2
    ],
    "image": "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/04_GROUP_You_re-Under-Arrest.webp?fit=1200%2C801&ssl=1"
+  },
+  {
+   "headline": "2026 NHK 紅白歌合戰｜完整曲順、港台直播、Chiikawa、ILLIT及Pokémon",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -182,6 +220,24 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "Stars of the New Harry Potter Series Reveal Their Reactions to Landing Their Iconic Roles (Exclusive)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Biggest ‘Harry Potter’ Changes From HBO TV Show vs. J.K. Rowling’s Books and Movies",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "三星手机": [
@@ -203,6 +259,16 @@
    "refs": [
     3,
     1
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultraは5色展開か アクアブルーやラズベリーなど新色がリーク",
+   "highlight": "5色展開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    5
    ]
   }
  ],
@@ -240,6 +306,17 @@
     1
    ],
    "image": "https://www.fashion-press.net/img/news/155171/top.jpg?1798163489"
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "How To Craft All Antique Items In Midway Of Madness Dota 2 Event",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ]
 }
