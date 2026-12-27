@@ -90,11 +90,12 @@
   "绝区零": 2,
   "A2O LITE": 5,
   "滑雪": 3,
-  "ILLIT": 2,
+  "ILLIT": 5,
   "MMORPG 新作": 2,
   "あつ森": 1,
   "ぐでたま": 3,
-  "チェーンソーマン": 3
+  "チェーンソーマン": 3,
+  "Vaundy": 2
  },
  "GTA 6": [
   {
@@ -483,7 +484,26 @@
    ]
   }
  ],
- "ILLIT": [],
+ "ILLIT": [
+  {
+   "headline": "ILLIT「Magnetic」、Spotify累計9億回再生突破 K-POPグループのデビュー曲として最速記録",
+   "highlight": "最速記録",
+   "blurb": "デビュー曲「Magnetic」がSpotify累計9億回再生を突破。K-POPグループのデビュー曲として最速記録。",
+   "weight": "lead",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "아일릿, 겨울철 위험 요소 ‘체포하겠어’…행안부와 안전 캠페인",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
  "MMORPG 新作": [
   {
    "headline": "Pearl Abyss announces a new MMO and Switch 2 plans",
@@ -549,6 +569,17 @@
    "highlight": "",
    "blurb": "",
    "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "『ROCK IN JAPAN FESTIVAL 2026』ライブ映像の配信タイムテーブル公開 XG、Vaundy、バンプ、超特急、M!LK、ずとまよ、HANAら4日間のステージをYouTubeで配信",
+   "highlight": "",
+   "blurb": "ROCK IN JAPAN FESTIVAL 2026のライブ映像の配信タイムテーブルが公開。Vaundyらのステージ映像がYouTubeで配信される。",
+   "weight": "lead",
    "refs": [
     2
    ]
