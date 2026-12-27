@@ -58,14 +58,17 @@
   "哈利波特剧集": 11,
   "三星手机": 9,
   "MMORPG 新作": 1,
-  "星巴克马克杯": 1,
-  "The Mandalorian": 2,
+  "星巴克马克杯": 3,
+  "The Mandalorian": 3,
   "猫用品": 2,
   "dota2": 3,
   "A2O LITE": 2,
   "チェーンソーマン": 2,
   "滑雪": 7,
-  "绝区零": 1
+  "绝区零": 1,
+  "FROM": 2,
+  "ぐでたま": 2,
+  "gelato pique": 1
  },
  "漫威电影": [
   {
@@ -326,6 +329,15 @@
     1
    ],
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010003-cancam-000-1-view.jpg?exp=10800"
+  },
+  {
+   "headline": "日本星巴克達摩喝完咖啡才睜眼！東京烘焙工坊元旦開賣，羊年黑白馬克杯一靠近就能接起羊群",
+   "highlight": "元旦開賣",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ],
  "The Mandalorian": [],
@@ -442,6 +454,49 @@
     1
    ],
    "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kpFs7.img"
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "‘From’ wraps production on fifth, final season",
+   "highlight": "final season",
+   "blurb": "‘From’ has wrapped production on its fifth and final season.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "‘From’ Season 5 Cast Guide: Every Star Returning for the Final Chapter on MGM+",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「京急×ぐでたま」コラボグッズが登場する「第7回 京急鉄道フェア」開催！",
+   "highlight": "第7回 京急鉄道フェア",
+   "blurb": "京急鉄道フェアで「京急×ぐでたま」のコラボグッズが登場。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "スヌーピーの“とろける”ルームウェアで夏支度！ベビーから愛犬までそろうジェラート ピケ×PEANUTS新作を一挙紹介",
+   "highlight": "ジェラート ピケ×PEANUTS新作",
+   "blurb": "ジェラート ピケ×PEANUTSの新作ルームウェアがベビーから愛犬用までそろう。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }

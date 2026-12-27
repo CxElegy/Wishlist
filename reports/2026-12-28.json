@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "4f920caddb43",
+ "edit_sig": "2dcb4a6e7674",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -132,8 +132,8 @@
      "headline": "スキー場6施設 待望のオープン 妙高市内",
      "highlight": "待望のオープン",
      "image": "https://sanin-chuo.ismcdn.jp/mwimgs/5/0/1200m/img_501624b3dc7c78ebd9637ee9b7564b7c4061399.jpg",
-     "image_via": "og:image（其它来源）",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4%EF%BC%96%E6%96%BD%E8%A8%AD-%E5%BE%85%E6%9C%9B%E3%81%AE%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3-%E5%A6%99%E9%AB%98%E5%B8%82%E5%86%85/ar-AA2kqsIJ",
+     "image_via": "og:image",
+     "url": "https://www.sanin-chuo.co.jp/articles/-/1142975",
      "weight": "normal"
     },
     {
@@ -440,17 +440,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "ジェラート ピケ×PEANUTSの新作ルームウェアがベビーから愛犬用までそろう。",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "スヌーピーの“とろける”ルームウェアで夏支度！ベビーから愛犬までそろうジェラート ピケ×PEANUTS新作を一挙紹介",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjU2FrWTVsbndPZ3BINTBUOHhGN1ZMNUFGM3FSS2pVQmM1U3NFN0JmdWlNVUllMk5OMVdvQk1HaGhMUW9QeGU4NUlHTDdlU0tqNkVySHhB0gFbQVVfeXFMTnhGYk1Jam1NQ0oxTFMya2xqcHY4b21tZHhLNkViWVRCQkRNQ2RQVExtaDlfTGVSMHJPM01mLVBUclFnSDBSV0VzQm5Ubm4wU3k5Vm9zNGNrMmFVRQ?oc=5"
+     "headline": "スヌーピーの“とろける”ルームウェアで夏支度！ベビーから愛犬までそろうジェラート ピケ×PEANUTS新作を一挙紹介",
+     "highlight": "ジェラート ピケ×PEANUTS新作",
+     "image": "https://news.walkerplus.com/article/1407406/17647300_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1407406/",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
@@ -467,26 +469,17 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-26",
-     "n": 2,
-     "source": "三立新聞",
-     "title": "超可愛《無力蛋》三麗鷗新食物角色 蛋黃哥人氣急上升♥",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14RWlHbFMza2trY3FLeXcxNGJfVjhYNDBQdTM1aG9vS1J1VEZXV3hXbUx4d3dJR0JzNXo5UFdKS3RnUEtxbUE?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "京急鉄道フェアで「京急×ぐでたま」のコラボグッズが登場。",
      "date": "2026-12-26",
-     "headline": "＜画像1 / 4＞ 「京急×ぐでたま」コラボグッズが登場する「第7回 京急鉄道フェア」開催！",
-     "highlight": "",
+     "headline": "「京急×ぐでたま」コラボグッズが登場する「第7回 京急鉄道フェア」開催！",
+     "highlight": "第7回 京急鉄道フェア",
      "image": "https://news.walkerplus.com/article/69154/387994_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/69154/image387994.html",
-     "weight": "hero"
+     "weight": "lead"
     }
    ],
    "subtitle": "Gudetama",
@@ -548,35 +541,6 @@
     "alt_fg": "#1E1A18",
     "bg": "#211712",
     "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
-   "facts": [],
-   "name": "The Mandalorian",
-   "section": "影视",
-   "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-25",
-     "headline": "Here's how to watch 'The Mandalorian' Season 3 on Disney+",
-     "highlight": "",
-     "image": "https://helios-i.mashable.com/imagery/articles/06ZeTaqW8dY32w4dbTfi4Un/hero-image.fill.size_1200x675.v1623387453.png",
-     "image_via": "og:image",
-     "url": "https://mashable.com/deals/how-to-watch-the-mandalorian-for-free-disney-plus",
-     "weight": "hero"
-    }
-   ],
-   "subtitle": "ザ・マンダロリアン",
-   "theme": {
-    "accent": "#C9A66B",
-    "alt_accent": "#7A5A1F",
-    "alt_bg": "#ECEAE4",
-    "alt_fg": "#1B1D20",
-    "bg": "#14161A",
-    "fg": "#E8EAEC",
     "font": "serif",
     "split": true
    }
@@ -777,22 +741,6 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
-    {
-     "date": "2026-12-27",
-     "n": 2,
-     "source": "WalkerLand 窩客島",
-     "title": "日本星巴克達摩喝完咖啡才睜眼！東京烘焙工坊元旦開賣，羊年黑白馬克杯一靠近就能接起羊群",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbTVMbTBIMGducmlWYnpyazB0WVJBR3J3VUhsSzQ2YXl2Y3NLR05CTExUdU9kYU1ncEc2REtQRHhVaFpXYU1QaGx5QmRJak9Ub3Y3WDFKYXRacUh4TVE?oc=5"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 3,
-     "source": "ウォーカープラス",
-     "title": "渋かわいいマグカップ!? スタバから熊本限定で発売！",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5falU5NjV2YWRFQkt5dUFsUi1rUEJDU21YTFhoOVpnalhjM2k0d0p0N2t4X1NlemVPZkp1NGd1Y0pXYkoxSldWczZKa3FfMXlKXzhQZdIBWkFVX3lxTE8xTXV3eURYSlR6NUVXVmVNV0VRX3d1N3VUUjRvVlQ2S0ZaWjVBLVFKMllhNWxzRmU3VDBtWGxxMnNtTjlJWmJ5Q2VHeUdXSHN0YkJnbDd1V1ppdw?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -804,6 +752,16 @@
      "image_via": "AI 挑选",
      "url": "https://news.yahoo.co.jp/articles/0faff04575ad72600a03380ed0512de5d827544a",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-27",
+     "headline": "日本星巴克達摩喝完咖啡才睜眼！東京烘焙工坊元旦開賣，羊年黑白馬克杯一靠近就能接起羊群",
+     "highlight": "元旦開賣",
+     "image": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798340875600-a4bda4b5fbde4504ab1b5b2b67365746-850x446.webp",
+     "image_via": "og:image",
+     "url": "https://www.walkerland.com.tw/subject/view/426124",
+     "weight": "normal"
     }
    ],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
@@ -822,24 +780,29 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "‘From’ has wrapped production on its fifth and final season.",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "97.9 WRMF",
-     "title": "‘From’ wraps production on fifth, final season",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43THdjY2dhYjRFT1JmWDBWNjd1VkQtWGtraXBKbGVkSlI0OGZBLU9xSXZXV1RGV3Z4QW9Tb28xQ19RMGFGSTc1YXo1WERUX2NtRUdhWkdFeFpOWVlaZkx6MEJVdTVmYjVhX211alV3VElVVXM?oc=5"
+     "headline": "‘From’ wraps production on fifth, final season",
+     "highlight": "final season",
+     "image": "https://www.wrmf.com/wp-content/uploads/2026/12/E_From_121126.png",
+     "image_via": "og:image",
+     "url": "https://www.wrmf.com/from-wraps-production-on-fifth-final-season/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-27",
-     "n": 2,
-     "source": "Netflix Junkie",
-     "title": "‘From’ Season 5 Cast Guide: Every Star Returning for the Final Chapter on MGM+",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQandVSEVnX3R4ak51MU5oU2psaG1nWWFTTmVVb2RSRkNEaHZnaFJHNlo0RkdLY1c0T0FmSk10Vm1SeEl2ZWdHWmotZ0E0M2o3ZW16UTNMOWVQRGFMVHphTDNpb0Q5cjBqZkNIekxQdFM1UTN3b0JHZ2w2WDNOYi11WHFVSG44a1gxSVc4Z01BWmxTcUFBLUdrRmw2d19QdEFRc2MzMVRWUl83TXgzRGJyejJGUnptdlFHSFRHUl9fU3E?oc=5"
+     "headline": "‘From’ Season 5 Cast Guide: Every Star Returning for the Final Chapter on MGM+",
+     "highlight": "",
+     "image": "https://image-cdn.netflixjunkie.com/msn/image/image_1798400997310.jpeg?width=1600",
+     "image_via": "og:image",
+     "url": "https://www.netflixjunkie.com/hollywood-news-from-season-five-cast-guide-every-star-returning-for-the-final-chapter-on-mgm/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
@@ -925,6 +888,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+   "facts": [],
+   "last": {
+    "date": "2026-12-26",
+    "headline": "《星際大戰首部曲：威脅潛伏》2026大事回顧！《曼達洛人與古古》重返大銀幕，2027年迎50週年還有新片！",
+    "url": "https://www.juksy.com/article/161118"
+   },
+   "name": "The Mandalorian",
+   "quiet": true,
+   "section": "影视",
+   "status": "",
+   "stories": [],
+   "subtitle": "ザ・マンダロリアン",
+   "theme": {
+    "accent": "#C9A66B",
+    "alt_accent": "#7A5A1F",
+    "alt_bg": "#ECEAE4",
+    "alt_fg": "#1B1D20",
+    "bg": "#14161A",
+    "fg": "#E8EAEC",
+    "font": "serif",
+    "split": true
    }
   },
   {

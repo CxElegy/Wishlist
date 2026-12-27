@@ -1286,6 +1286,12 @@
   ],
   "p": null
  },
+ "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40582/sections/15ffdb2f89c041cab0965ebae5ca7b27.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://eeo.today/media/wp-content/uploads/2026/12/ZZ9_0292.jpg": {
   "w": 1530,
   "h": 1020,
@@ -1563,12 +1569,6 @@
   "target": 720,
   "v": 3
  },
- "https://helios-i.mashable.com/imagery/articles/06ZeTaqW8dY32w4dbTfi4Un/hero-image.fill.size_1200x675.v1623387453.png": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://hermes.media.static.aol.com/media/2026/12/19/85da5f0a-c137-32f8-bde4-66686449d4ce/212b6b89-97ea-4e9d-ac71-c1c8789ce39b.jpg": {
   "w": 3840,
   "h": 2560,
@@ -1644,6 +1644,12 @@
  "https://il.beauty321.com/gallery/articleIMG/AL_74042.jpg?t=20261223022432": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://image-cdn.netflixjunkie.com/msn/image/image_1798400997310.jpeg?width=1600": {
+  "w": 1600,
+  "h": 1067,
   "target": 1280,
   "v": 3
  },
@@ -2662,57 +2668,6 @@
    0.869
   ]
  },
- "https://internet.watch.impress.co.jp/img/iw/list/2166/783/yajiuma-watch_3.png": {
-  "w": 800,
-  "h": 600,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.48,
-  "local": "pics/43b744ea98c30186.webp",
-  "out": [
-   1280,
-   960
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    5,
-    4,
-    4,
-    4,
-    10,
-    12,
-    14,
-    12,
-    14,
-    12,
-    8
-   ],
-   [
-    0,
-    3,
-    20,
-    12,
-    15,
-    13,
-    7,
-    12,
-    13,
-    5,
-    0,
-    0
-   ]
-  ],
-  "c": "#ccd2ad",
-  "k": [
-   0.021,
-   0.21,
-   0.938,
-   0.807
-  ],
-  "p": null
- },
  "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg": {
   "w": 584,
   "h": 438,
@@ -2784,62 +2739,6 @@
   "h": 675,
   "target": 1280,
   "v": 3
- },
- "https://kyodonewsprwire.jp/prwfile/release/M108544/202612232929/_prw_PI7lg_8p2itf9X.jpg": {
-  "w": 800,
-  "h": 400,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.444,
-  "local": "pics/9eb3d8ffb65722a8.webp",
-  "out": [
-   1280,
-   640
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    6,
-    9,
-    10,
-    10,
-    12,
-    10,
-    6,
-    10,
-    8,
-    7,
-    7,
-    4
-   ],
-   [
-    6,
-    6,
-    6,
-    6,
-    5,
-    6,
-    7,
-    14,
-    12,
-    11,
-    11,
-    10
-   ]
-  ],
-  "c": "#926851",
-  "k": [
-   0.058,
-   0.04,
-   0.98,
-   1.0
-  ],
-  "p": [
-   0.275,
-   0.0,
-   0.732,
-   0.457
-  ]
  },
  "https://leho.com.tw/wp-content/uploads/2026/12/20261224_鏈鋸人快閃店-1.jpg": {
   "w": 1024,
@@ -3690,6 +3589,13 @@
    0.941
   ],
   "p": null
+ },
+ "https://news.walkerplus.com/article/1407406/17647300_615.jpg": {
+  "w": 615,
+  "h": 768,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.363
  },
  "https://news.walkerplus.com/article/143748/810695_615.jpg": {
   "w": 615,
@@ -7660,6 +7566,52 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.vVhHNjEMCs-EMIhZdOhcnQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.476,
+  "local": "pics/4638c6681f60782f.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    0,
+    17,
+    5,
+    21,
+    12,
+    13,
+    33,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    21,
+    8,
+    7,
+    6,
+    5,
+    5,
+    6,
+    6,
+    7,
+    18,
+    9
+   ]
+  ],
+  "c": "#c7cedf",
+  "k": null,
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.wBnG3O4FT7RsBOSPjBpwww&pid=News&w=400": {
   "w": 400,
   "h": 400,
@@ -7978,6 +7930,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.icloudnews.net/uploadfile/20261223/202612231810301674.webp": {
+  "w": 750,
+  "h": 563,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.546,
+  "local": "pics/38e70262b4ce82e6.webp",
+  "out": [
+   1280,
+   961
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    5,
+    5,
+    9,
+    11,
+    11,
+    9,
+    16,
+    11,
+    7,
+    7,
+    5
+   ],
+   [
+    7,
+    6,
+    8,
+    9,
+    12,
+    16,
+    18,
+    9,
+    9,
+    3,
+    2,
+    2
+   ]
+  ],
+  "c": "#624631",
+  "k": [
+   0.004,
+   0.141,
+   0.422,
+   0.384
+  ],
+  "p": null
+ },
  "https://www.jiji.com/news/handmade/special/feature/v4/photos/202108neco30/202108neco30_index3.jpg": {
   "w": 436,
   "h": 280,
@@ -8234,6 +8237,57 @@
   "h": 960,
   "target": 1280,
   "v": 3
+ },
+ "https://www.wrmf.com/wp-content/uploads/2026/12/E_From_121126.png": {
+  "w": 630,
+  "h": 354,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.472,
+  "local": "pics/713b4ecd068771bb.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    4,
+    3,
+    4,
+    4,
+    55,
+    4,
+    4,
+    4,
+    3,
+    6,
+    5
+   ],
+   [
+    3,
+    4,
+    35,
+    23,
+    5,
+    5,
+    4,
+    4,
+    5,
+    5,
+    3,
+    5
+   ]
+  ],
+  "c": "#928b81",
+  "k": null,
+  "p": [
+   0.408,
+   0.148,
+   0.52,
+   0.416
+  ]
  },
  "https://www.youthdaily.co.kr/data/photos/20261252/art_1797929557775_89b1e1.jpg": {
   "w": 750,
