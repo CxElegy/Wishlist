@@ -115,7 +115,7 @@
   "绝区零": 5,
   "A2O LITE": 8,
   "滑雪": 6,
-  "ILLIT": 8,
+  "ILLIT": 17,
   "MMORPG 新作": 7,
   "あつ森": 1,
   "ぐでたま": 3,
@@ -674,8 +674,8 @@
   {
    "headline": "ILLIT「Magnetic」、Spotify累計9億回再生突破 K-POPグループのデビュー曲として最速記録",
    "highlight": "最速記録",
-   "blurb": "デビュー曲「Magnetic」がSpotify累計9億回再生を突破。K-POPグループのデビュー曲として最速記録。",
-   "weight": "lead",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     5
    ]
@@ -686,7 +686,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    16
    ]
   },
   {
@@ -696,6 +697,46 @@
    "weight": "normal",
    "refs": [
     6
+   ]
+  },
+  {
+   "headline": "ILLIT・MOKAが日本公演で復帰、5人揃ったステージに涙",
+   "highlight": "MOKAが日本公演で復帰",
+   "blurb": "12月23〜27日の千葉・LaLa arena TOKYO-BAYでの日本公演でMOKAがサプライズ復帰。5人でのパフォーマンスにメンバーも涙した。",
+   "weight": "lead",
+   "refs": [
+    11,
+    10,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "headline": "ILLIT、HANA・JISOO＆MOMOKAとコラボ タイトル曲に参加",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "BOYNEXTDOOR, ILLIT, and TAEYEON Top Hanteo Country Charts, Capturing Fans' Hearts in the U.S., Japan, and China",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
+  },
+  {
+   "headline": "Yunah and Iroha for Givenchy Beauty. : illit",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
    ]
   }
  ],

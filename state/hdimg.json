@@ -1743,6 +1743,12 @@
   "target": 720,
   "v": 3
  },
+ "https://images.complex.com/complex/image/fetch/f_auto,q_auto,c_limit,w_1600/https%3A%2F%2Fd2iij5si2ohp81.cloudfront.net%2Fagent%7Cillit-lockin%2Ffandom_post_media%2F1798208701-1d841d78.jpg": {
+  "w": 900,
+  "h": 1200,
+  "target": 720,
+  "v": 3
+ },
  "https://images.complex.com/complex/image/fetch/f_auto,q_auto,c_limit,w_1600/https%3A%2F%2Fd2iij5si2ohp81.cloudfront.net%2Fagent%7Cillit-stats%2Ffandom_post_media%2F1798048502-0b6bba1b.jpg": {
   "w": 1200,
   "h": 675,
@@ -4686,6 +4692,56 @@
    0.607
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-01124175-encount-000-1-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/b524a68f7dc65e0c.webp",
+  "out": [
+   1200,
+   800
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    6,
+    6,
+    10,
+    6,
+    10,
+    8,
+    10,
+    7,
+    8,
+    10,
+    9,
+    10
+   ],
+   [
+    3,
+    4,
+    8,
+    12,
+    15,
+    14,
+    10,
+    6,
+    6,
+    8,
+    10,
+    5
+   ]
+  ],
+  "c": "#295178",
+  "k": null,
+  "p": [
+   0.0,
+   0.223,
+   1.0,
+   0.533
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-10183993-it_nlab-000-1-view.jpg?exp=10800": {
   "w": 2200,
   "h": 1238,
@@ -5345,6 +5401,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://resource.hanteonews.com/content/post/2026/12/24/a356dded-5494-4750-9fd7-e8c0b426bcff.png": {
+  "w": 1606,
+  "h": 904,
+  "target": 720,
+  "v": 3
+ },
  "https://rockstarintel.com/wp-content/uploads/2026/12/8f43ada6-4126-4d7e-b938-ecb0b6a36243_GTAVI_SideshowAnnouncement_16x9_Deliv-copy.webp": {
   "w": 1280,
   "h": 720,
@@ -5474,6 +5536,12 @@
  "https://static.sanyonews.jp/image/article/size1/0/d/d/e/0ddeb8507dc4512b73f1d74d7b12d868_1.jpg": {
   "w": 640,
   "h": 426,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/1/0/1/6/10163e8bc4b56c33bcc85493c8e2556d_1.jpg": {
+  "w": 640,
+  "h": 431,
   "target": 720,
   "v": 3
  },
