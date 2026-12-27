@@ -743,6 +743,13 @@
   ],
   "p": null
  },
+ "https://cdn.newsq.co.kr/news/photo/202612/501493_581299_4318.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.386
+ },
  "https://cdn.ppss.kr/news/photo/202612/328541_153799_1536.jpg": {
   "w": 600,
   "h": 832,
@@ -761,6 +768,13 @@
   "target": 720,
   "v": 3,
   "blur": 0.405
+ },
+ "https://cdn.startuptoday.co.kr/news/photo/202612/823051_621854_2616.jpg": {
+  "w": 600,
+  "h": 422,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.411
  },
  "https://cdn.thetab.com/uploads/2026/12/Ellissas-Featured-Images-2026-12-23T155123.840.jpg": {
   "w": 1200,
@@ -2461,6 +2475,12 @@
  "https://img3.autoimg.cn/chejiahaodfs/g35/M09/3A/A5/autohomecar__o4YBAGsuDliAW5CvAANco-t70EU315.jpg": {
   "w": 1000,
   "h": 750,
+  "target": 720,
+  "v": 3
+ },
+ "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222163300017_03_i_P4.jpg": {
+  "w": 500,
+  "h": 286,
   "target": 720,
   "v": 3
  },
