@@ -62,7 +62,8 @@
   "猫用品": 2,
   "dota2": 3,
   "A2O LITE": 2,
-  "チェーンソーマン": 2
+  "チェーンソーマン": 2,
+  "滑雪": 2
  },
  "漫威电影": [
   {
@@ -349,6 +350,27 @@
    "weight": "lead",
    "refs": [
     1
+   ],
+   "image": "https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2026/12/PXL_20261224_060300110.jpg?resize=900%2C506&ssl=1"
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "＜スキー場情報2026-2027＞キューピットバレイ（新潟県上越市）",
+   "highlight": "キューピットバレイ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "「パレス スケートボード」と「オークリー」がコラボ スノーボードカルチャーに着想したコレクションを用意",
+   "highlight": "コラボ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

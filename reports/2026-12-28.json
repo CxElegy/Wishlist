@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "84adc2cfa9b2",
+ "edit_sig": "d44a98cec539",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -105,24 +105,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "上越妙高タウン情報",
-     "title": "＜スキー場情報2026-2027＞キューピットバレイ（新潟県上越市）",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OVVYyMUlid0ZwZERveXJLZTdneDlNN01IeXl6MzhsZ3VodG9iU21GZURiVlh5QzJhTm52b2lnTzk0S1czamVTZXRTQ1pqbmNfaGpOWTg1SXZTZw?oc=5"
+     "headline": "＜スキー場情報2026-2027＞キューピットバレイ（新潟県上越市）",
+     "highlight": "キューピットバレイ",
+     "image": "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/3b4396a7261983cd3d4010eae0c7caef.jpg",
+     "image_via": "og:image",
+     "url": "https://joetsu.yukiguni.town/recommend/345552/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-21",
-     "n": 2,
-     "source": "WWDJAPAN",
-     "title": "「パレス スケートボード」と「オークリー」がコラボ スノーボードカルチャーに着想したコレクションを用意",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rd1F6R1RjbFVpRVlTalNSRlBxelVBSExwMWJyel9MVVRDWGhTYnNZVktKSm9qNzJRbTUzMHFTdms4LWVibFE3eW00OXdwMlE5am40?oc=5"
+     "headline": "「パレス スケートボード」と「オークリー」がコラボ スノーボードカルチャーに着想したコレクションを用意",
+     "highlight": "コラボ",
+     "image": "https://media.wwdjapan.com/wp-content/uploads/2026/12/23230434/261223_palace_oakley_collab_og.jpg",
+     "image_via": "og:image",
+     "url": "https://www.wwdjapan.com/articles/2582422",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -465,8 +470,8 @@
      "date": "2026-12-25",
      "headline": "「劇場版《鏈鋸人蕾潔篇》PLAZA」登陸台北西門地下市！豐富原創周邊＆望月けい聯名商品親自帶回家！",
      "highlight": "登陸台北西門地下市",
-     "image": "https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2026/12/rezeplazacover.jpg",
-     "image_via": "og:image",
+     "image": "https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2026/12/PXL_20261224_060300110.jpg?resize=900%2C506&ssl=1",
+     "image_via": "AI 挑选",
      "url": "https://news.qoo-app.com/post/453141/chainsaw-man-plaza-rezearc-in-taiwan",
      "weight": "lead"
     }
