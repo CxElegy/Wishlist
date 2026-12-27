@@ -97,7 +97,7 @@
   "GTA 6": 56,
   "dota2": 52,
   "哈利波特剧集": 38,
-  "三星手机": 33,
+  "三星手机": 47,
   "周杰伦": 22,
   "FROM": 3,
   "gelato pique": 2,
@@ -375,7 +375,8 @@
    "refs": [
     3,
     2,
-    16
+    16,
+    40
    ]
   },
   {
@@ -408,7 +409,9 @@
     14,
     25,
     27,
-    31
+    31,
+    45,
+    46
    ]
   },
   {
@@ -425,7 +428,12 @@
     24,
     32,
     30,
-    33
+    33,
+    34,
+    35,
+    36,
+    37,
+    43
    ]
   },
   {
@@ -438,6 +446,24 @@
     18,
     10,
     26
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Launch Date Leak: Evan Blass Points to February",
+   "highlight": "February",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    41
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra may bring back variable aperture, leak says — first time since Galaxy S10",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    42
    ]
   }
  ],

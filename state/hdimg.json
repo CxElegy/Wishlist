@@ -1528,7 +1528,7 @@
  "https://i0.wp.com/samlover.com/wp-content/uploads/2026/12/galaxy-s27-ultra-colors-leak-aqua-blue-raspberry.webp?resize=1000%2C600&ssl=1": {
   "w": 1000,
   "h": 600,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://i1.ytimg.com/vi/h9XklpLrpRs/hqdefault.jpg": {
@@ -5307,6 +5307,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.eximg.jp/exnews/feed/nekochan/b2/nekochan_cat51374/nekochan_cat51374_1.jpg": {
+  "w": 1000,
+  "h": 667,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.tgstc.com/ogp3/e78c94f9aad089b1c24355620f9d383a-1200x630.jpeg": {
   "w": 1200,
   "h": 630,
@@ -5337,12 +5343,6 @@
   "target": 1280,
   "v": 3
  },
- "https://sammyguru.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-cover-scaled.jpg": {
-  "w": 2880,
-  "h": 1621,
-  "target": 1280,
-  "v": 3
- },
  "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-pro-6-5-inch-screen-cover-e93efbfb87.jpg": {
   "w": 1200,
   "h": 675,
@@ -5352,6 +5352,12 @@
  "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-linen.jpg": {
   "w": 2400,
   "h": 1350,
+  "target": 720,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-five-colors-in-water-concept-render.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -6536,52 +6542,6 @@
   "h": 393,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.ME2uBeH7lwyvu0tRurWTgQ&pid=News&w=1000": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.573,
-  "local": "pics/2ede9c3368a5ee10.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    5,
-    10,
-    22,
-    26,
-    15,
-    11,
-    4,
-    1,
-    1,
-    1,
-    1
-   ],
-   [
-    5,
-    7,
-    11,
-    16,
-    11,
-    10,
-    8,
-    6,
-    5,
-    4,
-    8,
-    8
-   ]
-  ],
-  "c": "#a3a9b1",
-  "k": null,
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650": {
   "w": 650,

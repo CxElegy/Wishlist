@@ -38,7 +38,6 @@
   "https://news.yahoo.co.jp/articles/fac6a73b201746844102bfe127ae45f65037adb2": "https://www.bing.com/th?id=ONUT.cqVF-T2Al7DVqGT8Mq00bA&pid=News&w=640",
   "https://nypost.com/2026/12/26/us-news/masked-shoplifter-in-plastic-poncho-feasts-at-queens-starbucks-with-no-repercussions-life-in-a-democratic-city/": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153096276.jpg?quality=75&strip=all&w=1024",
   "https://prtimes.com/main/html/rd/p/000000258.000047837.html": "https://prcdn.freetls.fastly.net/release_image/47837/258/47837-258-a9f33e273bfefd115f1fb476183b66e5-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-  "https://sammyguru.com/galaxy-s27-pro-s27-ultra-thailand-nbtc-oman-tra/": "https://sammyguru.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-cover-scaled.jpg",
   "https://soranews24.com/2026/12/26/starbucks-japan-unveils-new-year-of-the-sheep-zodiac-range-for-new-years-2027/": "https://soranews24.com/wp-content/uploads/sites/3/2026/12/Starbucks-Japan-New-Years-zodiac-sheep-2027-collection-limited-edition-merchandise-drinkware-exclusive-goods-range-Bearista-shop-tumbler-mug-gift-souvenir-news-top.jpeg?w=1200&h=630&crop=1",
   "https://sunmedia.tw/news/technology/1797805865-%E9%AD%94%E6%88%92%E9%9B%99%E6%96%B0%E4%BD%9C%E5%90%8C%E6%AD%A5%E6%9B%9D%E5%85%89%E3%80%80%E5%8B%92%E8%8B%9F%E6%8B%89%E6%96%AF%E5%89%8D%E5%82%B3%E8%88%87%E4%B8%AD%E5%9C%9F%E9%96%8B%E6%94%BE%E4%B8%96%E7%95%8CRPG%E5%95%9F%E5%8B%95": "https://image.sunmedia.tw/banners/54d71a94-8383-43e1-a783-67ce807a5880.jpeg",
   "https://t.co/AOt22CMFir": null,
@@ -1010,39 +1009,6 @@
   },
   {
    "batch": 1,
-   "because": "三星手机",
-   "date": "2026-12-26",
-   "hits": [
-    "三星 Galaxy"
-   ],
-   "image": "https://sammyguru.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-cover-scaled.jpg",
-   "kind": "board",
-   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
-   "score": 8,
-   "source": "SammyGuru",
-   "taste": [
-    [
-     "galaxy",
-     7
-    ],
-    [
-     "三星 Galaxy",
-     7
-    ],
-    [
-     "作品:三星手机",
-     7
-    ]
-   ],
-   "title": "Galaxy S27 Series Shows Up in More Regulatory Databases as Launch Nears",
-   "url": "https://sammyguru.com/galaxy-s27-pro-s27-ultra-thailand-nbtc-oman-tra/",
-   "words": [
-    "galaxy"
-   ],
-   "work": "三星手机"
-  },
-  {
-   "batch": 2,
    "because": "チェーンソーマン",
    "date": "2026-12-26",
    "hits": [],
@@ -1163,7 +1129,7 @@
    "work": "ILLIT"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "ILLIT",
    "date": "2026-12-25",
    "hits": [],
@@ -1280,7 +1246,7 @@
    "work": "周杰伦"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "哈利波特剧集",
    "date": "2026-12-26",
    "hits": [],
@@ -1385,7 +1351,7 @@
    "work": "The Mandalorian"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "BLEACH Mirrors High",
    "date": "2026-12-25",
    "hits": [],
@@ -1490,7 +1456,7 @@
    "work": "dota2"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "滑雪",
    "date": "2026-12-27",
    "hits": [],
@@ -1795,11 +1761,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1807,15 +1773,15 @@
    8
   ],
   [
+   "作品:三星手机",
+   7
+  ],
+  [
    "三星 Galaxy",
    7
   ],
   [
    "galaxy",
-   7
-  ],
-  [
-   "作品:三星手机",
    7
   ]
  ]
