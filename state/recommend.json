@@ -17,6 +17,7 @@
   "https://automaton-media.com/articles/newsjp/20261224-486987/": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
   "https://biz.chosun.com/distribution/food/2026/12/24/YLMYIQV5JJCR3DJVUQI4S25RDQ/": "https://biz.chosun.com/resizer/v2/5KPEXUN45JB4LDGVVPWVSFYGP4.jpg?auth=ff709c0e069bc7889a2fdd5bbf3fcc0dfa637176c0894db465fa4cdfd6c5985f&width=1169&height=613&smart=true",
   "https://biz.chosun.com/en/en-photo-ent/2026/12/25/JROM3YK2BRGMZE6EUF73T3BU7E/": "https://www.bing.com/th?id=ONUT.beUnQwutOiyrDZF4PAKjow&pid=News&w=616",
+  "https://bunshun.jp/articles/-/95160": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg",
   "https://charalab.com/147278/": "https://charalab.com/images/2026/12/261223_sanrio_-2.jpg",
   "https://chejiahao.m.autohome.com.cn/info/26725879": "https://www2.autoimg.cn/chejiahaodfs/g33/M0A/29/4D/400x400_0_f42_autohomecar__ChxpVmrcZDiARQVOABWGCKvpnvk257.png",
   "https://cj.sina.cn/articles/view/7879777292/1d5abdc0c06801jhan?froms=ggmp&vt=4": "https://k.sinaimg.cn/n/default/f8781c75/20260807/shouji_016.jpeg/w700d1q75cms.jpg",
@@ -53,7 +54,6 @@
   "https://www.beauty321.com/post/74042": "https://il.beauty321.com/gallery/articleIMG/AL_74042.jpg?t=20261223022432",
   "https://www.cbr.com/chainsaw-man-ps5-1tb-ssd-release/": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/12/makima-chainsawman.jpg?w=1200&h=675&fit=crop",
   "https://www.chosun.com/kid/kid_economy/2026/12/23/DGF4OW3M4FAMRAPAYDUGA22VDA/": "https://www.chosun.com/resizer/v2/O2ZNGBCGDVGYLAHGDC3244IOHU.png?auth=0933cb1add3ab0b24c09da53413d421703e37f8d0325abf20f8e28f57e6066b4&width=454&height=238&smart=true",
-  "https://www.excite.co.jp/news/article/nekochan_cat51374/": "https://www.bing.com/th?id=ONUT.ME2uBeH7lwyvu0tRurWTgQ&pid=News&w=1000",
   "https://www.fashion-press.net/news/154961": "https://www.fashion-press.net//img/news/154961/3OA.jpg",
   "https://www.fnnews.com/news/202612271028049667": "https://www.bing.com/th?id=ONUT.0wUg3hBEKfYgaaVnU5M2uA&pid=News&w=800",
   "https://www.gamespark.jp/article/2026/12/26/176572.html": "https://www.gamespark.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1235009.jpg",
@@ -1058,35 +1058,6 @@
   },
   {
    "batch": 2,
-   "because": "猫用品",
-   "date": "2026-12-26",
-   "hits": [
-    "猫"
-   ],
-   "image": "https://www.bing.com/th?id=ONUT.ME2uBeH7lwyvu0tRurWTgQ&pid=News&w=1000",
-   "kind": "board",
-   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
-   "score": 8,
-   "source": "エキサイト",
-   "taste": [
-    [
-     "猫",
-     6
-    ],
-    [
-     "作品:猫用品",
-     5
-    ]
-   ],
-   "title": "猫がかかると『治らない病気』4選 予防する方法はある？飼い主にできることまで",
-   "url": "https://www.excite.co.jp/news/article/nekochan_cat51374/",
-   "words": [
-    "猫"
-   ],
-   "work": "猫用品"
-  },
-  {
-   "batch": 2,
    "because": "チェーンソーマン",
    "date": "2026-12-26",
    "hits": [],
@@ -1172,6 +1143,35 @@
    ],
    "title": "美FDA示警多款貓糧染菌或缺維生素 RAWR急召回生肉產品",
    "url": "https://life.tw/article/%E7%BE%8Efda%E7%A4%BA%E8%AD%A6%E5%A4%9A%E6%AC%BE%E8%B2%93%E7%B3%A7%E6%9F%93%E8%8F%8C%E6%88%96%E7%BC%BA%E7%B6%AD%E7%94%9F%E7%B4%A0-rawr%E6%80%A5%E5%8F%AC%E5%9B%9E%E7%94%9F%E8%82%89%E7%94%A2%E5%93%81-3284114",
+   "words": [
+    "猫"
+   ],
+   "work": "猫用品"
+  },
+  {
+   "batch": 2,
+   "because": "猫用品",
+   "date": "2026-12-25",
+   "hits": [
+    "猫"
+   ],
+   "image": "https://bunshun.jp/mwimgs/6/f/1200wm/img_6f2359ae92a9dcc25b4ed112dccc0844289575.jpg",
+   "kind": "board",
+   "liked": "10/8 人气「ねこ休み展」首次来到多摩",
+   "score": 8,
+   "source": "文春オンライン",
+   "taste": [
+    [
+     "猫",
+     6
+    ],
+    [
+     "作品:猫用品",
+     5
+    ]
+   ],
+   "title": "野良猫の過剰繁殖7500匹手術も増え続ける現状 『TNR活動』で糞尿や騒音被害の軽減目指す動物病院【福岡発】",
+   "url": "https://bunshun.jp/articles/-/95160",
    "words": [
     "猫"
    ],
@@ -1864,15 +1864,15 @@
    8
   ],
   [
-   "作品:三星手机",
-   7
-  ],
-  [
    "三星 Galaxy",
    7
   ],
   [
    "galaxy",
+   7
+  ],
+  [
+   "作品:三星手机",
    7
   ]
  ]

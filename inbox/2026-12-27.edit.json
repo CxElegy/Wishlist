@@ -110,7 +110,8 @@
   "ぐでたま": 3,
   "チェーンソーマン": 13,
   "Vaundy": 2,
-  "Astrae Oratio": 3
+  "Astrae Oratio": 3,
+  "猫用品": 2
  },
  "GTA 6": [
   {
@@ -769,6 +770,27 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
+   "highlight": "多摩に初上陸",
+   "blurb": "スター猫の写真と猫グッズが集まるイベント「ねこ休み展」が多摩に初上陸。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/1140018/11816984_615.jpg"
+  },
+  {
+   "headline": "猫がかかると『治らない病気』4選 予防する方法はある？飼い主にできることまで",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

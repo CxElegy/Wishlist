@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "edit_sig": "2bd6ad538b1b",
+ "edit_sig": "aa0ee205af8c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -983,24 +983,29 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "スター猫の写真と猫グッズが集まるイベント「ねこ休み展」が多摩に初上陸。",
      "date": "2026-12-24",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LNmxvc0tCV2RJQnVXRm9uT2dZTmxBSVlaMTN4eFNXYkZibjB6aDdPdEVYOWJJbkU5dVl1TjJ3b3daUnRtQXQ1X3F2alRNRlltQURSdFZB0gFbQVVfeXFMTks0U0p1WUZUTmhJRVBldHMta2F2Zm5jYm5SNXBwdThKc0pUbkdSUUlvendsN1JZVk5hcGR3VFp6TUhLMGZxWVhuYkJJSE4xejJ1b09XRkxId1Zrcw?oc=5"
+     "headline": "大人気イベント「ねこ休み展」多摩に初上陸！スター猫写真＆癒やしの猫グッズが大集合",
+     "highlight": "多摩に初上陸",
+     "image": "https://news.walkerplus.com/article/1140018/11816984_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/article/1140018/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-26",
-     "n": 2,
-     "source": "エキサイト",
-     "title": "猫がかかると『治らない病気』4選 予防する方法はある？飼い主にできることまで",
-     "url": "https://www.excite.co.jp/news/article/nekochan_cat51374/"
+     "headline": "猫がかかると『治らない病気』4選 予防する方法はある？飼い主にできることまで",
+     "highlight": "",
+     "image": "https://s.eximg.jp/exnews/feed/nekochan/b2/nekochan_cat51374/nekochan_cat51374_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.excite.co.jp/news/article/nekochan_cat51374/",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
