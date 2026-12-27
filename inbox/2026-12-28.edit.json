@@ -18,7 +18,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    31
    ]
   },
   {
@@ -50,12 +51,12 @@
   }
  ],
  "_covered": {
-  "GTA 6": 28,
-  "漫威电影": 35,
-  "周杰伦": 6,
+  "GTA 6": 40,
+  "漫威电影": 58,
+  "周杰伦": 10,
   "ILLIT": 10,
-  "哈利波特剧集": 8,
-  "三星手机": 6,
+  "哈利波特剧集": 11,
+  "三星手机": 9,
   "MMORPG 新作": 1,
   "星巴克马克杯": 1,
   "The Mandalorian": 2,
@@ -63,7 +64,7 @@
   "dota2": 3,
   "A2O LITE": 2,
   "チェーンソーマン": 2,
-  "滑雪": 2,
+  "滑雪": 7,
   "绝区零": 1
  },
  "漫威电影": [
@@ -74,7 +75,8 @@
    "weight": "lead",
    "refs": [
     4,
-    6
+    6,
+    47
    ],
    "image": "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768"
   },
@@ -128,7 +130,19 @@
     18,
     19,
     23,
-    14
+    14,
+    49,
+    41,
+    50,
+    36,
+    39,
+    42,
+    44,
+    45,
+    48,
+    52,
+    53,
+    38
    ]
   },
   {
@@ -150,7 +164,8 @@
    "blurb": "吴尊、周杰伦两家人在宜兰露营过圣诞，重游《公主小妹》拍摄地。",
    "weight": "lead",
    "refs": [
-    2
+    2,
+    10
    ],
    "image": "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg"
   },
@@ -160,7 +175,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    9
    ]
   },
   {
@@ -203,7 +219,9 @@
    "weight": "lead",
    "refs": [
     1,
-    2
+    2,
+    9,
+    11
    ],
    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw?v=w1280r16_9"
   },
@@ -240,7 +258,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    8
+    8,
+    10
    ]
   }
  ],
@@ -272,7 +291,17 @@
    "weight": "normal",
    "refs": [
     4,
-    5
+    5,
+    7
+   ]
+  },
+  {
+   "headline": "三星Galaxy S27 系列四款阵容前瞻：Ultra 加大电池升级影像，标准版升级偏温和",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ],
@@ -372,6 +401,34 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "スキー場6施設 待望のオープン 妙高市内",
+   "highlight": "待望のオープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    5
+   ]
+  },
+  {
+   "headline": "開業100年余の野沢温泉スキー場が「NOZAWA ONSEN MOUNTAIN RESORT」へ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "北上する「日本最南端」のスキー場 暖冬の影響で遅れてオープン",
+   "highlight": "暖冬の影響で遅れてオープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
    ]
   }
  ],
