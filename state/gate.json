@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-27T19:07:49+00:00",
+ "checked": "2026-12-27T19:26:07+00:00",
  "fired": {
   "at": "2026-12-27T19:07:49+00:00",
   "results": {
@@ -185,9 +185,9 @@
     "The Mandalorian",
     "dota2",
     "gelato pique",
-    "lib:Ado",
     "lib:King Gnu",
     "lib:SPY×FAMILY",
+    "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
     "lib:原神",
     "lib:呪術廻戦",
@@ -216,34 +216,33 @@
     "哈利波特剧集",
     "漫威电影"
    ],
-   "sig": "3251cf0c4fd6",
+   "sig": "13ffd2b516a8",
    "token_cap": 1000000,
    "tokens_today": 119842,
    "why": "整理待ちの記事 160 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "ぐでたま"
-   ],
-   "need": true,
-   "sig": "b6e73cfe1ddd",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
+    "ぐでたま",
     "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
