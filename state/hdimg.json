@@ -1966,6 +1966,13 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmCrH.img": {
+  "w": 650,
+  "h": 365,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.39
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kmZh9.img": {
   "w": 1920,
   "h": 1080,
@@ -3375,6 +3382,12 @@
   "target": 720,
   "v": 3
  },
+ "https://news.walkerplus.com/article/1216593/13500416_615.jpg": {
+  "w": 615,
+  "h": 410,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/1224658/13665354_615.jpg": {
   "w": 615,
   "h": 615,
@@ -4472,6 +4485,57 @@
    0.069,
    0.879,
    0.599
+  ],
+  "p": null
+ },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261225-00015008-ssnp-000-1-view.jpg?exp=10800": {
+  "w": 550,
+  "h": 404,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.471,
+  "local": "pics/a9b7f3800fdb8cec.webp",
+  "out": [
+   1280,
+   940
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    4,
+    9,
+    4,
+    11,
+    12,
+    8,
+    6,
+    16,
+    15,
+    12,
+    2
+   ],
+   [
+    4,
+    7,
+    13,
+    5,
+    12,
+    18,
+    15,
+    7,
+    3,
+    3,
+    11,
+    3
+   ]
+  ],
+  "c": "#f2f1ed",
+  "k": [
+   0.058,
+   0.152,
+   0.938,
+   0.942
   ],
   "p": null
  },
@@ -7706,6 +7770,12 @@
  "https://www.sankei.com/resizer/v2/23S2GOR26RJSLBDIOA2DHE4T2M.jpg?auth=10d10f42ccc4da447961c73b90af8e43855c44673073e9fec7f09bea81de46e4&quality=50&smart=true&width=1200&height=675": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.ski-japan.or.jp/wp-content/uploads/（山田琉聖選手（専門学校JWSC））.jpeg": {
+  "w": 640,
+  "h": 427,
   "target": 720,
   "v": 3
  },

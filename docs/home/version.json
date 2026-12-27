@@ -1,14 +1,14 @@
 {
- "admin": "2a8e79dfe41e",
- "admin-ai": "af69cb6887f8",
+ "admin": "ce52cccc95c4",
+ "admin-ai": "2ea0dd29bc2b",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "b5612692"
+   "e52ac163"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "e113cf9c"
+   "1fab3e8f"
   ]
  },
  "admin-boards": "7bfabeec9b09",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "15737ce9541b",
+ "admin-emblem": "49444c6790c4",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "714b6d75"
+   "a82d3e7b"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "aec00cd9cfb4",
+ "admin-now": "d7173db00a28",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "634c250d"
+   "84d98e66"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "c9ff5fa9"
+   "b98f3318"
   ]
  },
- "admin-system": "29f4b5cb7c1f",
+ "admin-system": "4a18173e0947",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "37bbcc16"
+   "ce48b549"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "4b26cfc2"
+   "7b358c92"
   ]
  },
  "admin_marks": {},
@@ -93,7 +93,7 @@
    "16202b6c"
   ]
  },
- "index": "831c9fd09484",
+ "index": "c44b2564d30e",
  "index_marks": {
   "front": [
    "トップ",
@@ -141,7 +141,7 @@
   ],
   "w-79b3c280": [
    "滑雪",
-   "501432b6"
+   "a039971c"
   ],
   "w-7a894105": [
    "周杰伦",
@@ -165,15 +165,15 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "2c483f5e"
+   "d77828c5"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "263c380e"
+   "ed807ae2"
   ],
   "w-d06e9f3e": [
    "gelato pique",
-   "68207667"
+   "d6eecd58"
   ],
   "w-d3621ce3": [
    "The Mandalorian",
@@ -196,6 +196,6 @@
    "b0f5d025"
   ]
  },
- "updated": "12.27 13:52",
+ "updated": "12.27 13:57",
  "wishlist": "d9d51aec3238"
 }
