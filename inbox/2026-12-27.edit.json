@@ -83,7 +83,7 @@
   "GTA 6": 40,
   "dota2": 49,
   "哈利波特剧集": 30,
-  "三星手机": 13,
+  "三星手机": 28,
   "周杰伦": 9,
   "FROM": 2,
   "gelato pique": 1,
@@ -313,13 +313,18 @@
  ],
  "三星手机": [
   {
-   "headline": "Galaxy S27 Series Shows Up in More Regulatory Databases as Launch Nears",
-   "highlight": "Launch Nears",
-   "blurb": "The Galaxy S27 series has appeared in more regulatory databases ahead of launch; no official launch date yet.",
+   "headline": "Galaxy S27シリーズ、タイとオマーンの認証データベースに4つのバリエーションで登録",
+   "highlight": "4つのバリエーション",
+   "blurb": "Galaxy S27シリーズがタイとオマーンの認証データベースに4モデルで登録。正式な発表日は未定。",
    "weight": "lead",
    "refs": [
-    1
-   ]
+    22,
+    1,
+    21,
+    23,
+    28
+   ],
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798326115018_img_1ade5106.jpeg"
   },
   {
    "headline": "Galaxy S27上位モデルのケース画像流出、カメラ配置が刷新か",
@@ -328,7 +333,8 @@
    "weight": "normal",
    "refs": [
     3,
-    2
+    2,
+    16
    ]
   },
   {
@@ -357,7 +363,10 @@
    "weight": "normal",
    "refs": [
     6,
-    7
+    7,
+    14,
+    25,
+    27
    ]
   },
   {
@@ -367,16 +376,23 @@
    "weight": "normal",
    "refs": [
     12,
-    13
+    13,
+    15,
+    19,
+    20,
+    24
    ]
   },
   {
-   "headline": "삼성 갤럭시S27에 수중 동영상 기능 탑재되나…앱 코드서 포착",
-   "highlight": "",
+   "headline": "Galaxy S27、水中動画の4K 60fps撮影に対応か…Expert RAWのコードから判明",
+   "highlight": "4K 60fps",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    17,
+    18,
+    10,
+    26
    ]
   }
  ],
