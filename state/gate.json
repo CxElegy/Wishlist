@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-27T17:36:58+00:00",
+ "changed": false,
+ "checked": "2026-12-27T17:40:07+00:00",
  "fired": {
-  "at": "2026-12-27T16:21:23+00:00",
+  "at": "2026-12-27T17:40:07+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -163,19 +163,19 @@
    "edit": 13
   },
   "2026-12-28": {
-   "edit": 1
+   "edit": 2
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-27T16:21:23+00:00",
+    "at": "2026-12-27T17:40:07+00:00",
     "attempts": 1,
     "day": "2026-12-28",
-    "prog": 5,
-    "resp": "cse_01W4x6f4pEFHZbKkRuVFWp2x",
-    "sig": "74d14958200c"
+    "prog": 54,
+    "resp": "",
+    "sig": "018120787b7c"
    },
    "items": [
     "A2O LITE",
