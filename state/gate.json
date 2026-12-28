@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-28T02:18:18+00:00",
+ "changed": true,
+ "checked": "2026-12-28T03:17:58+00:00",
  "fired": {
   "at": "2026-12-28T00:37:28+00:00",
   "results": {
@@ -199,11 +199,16 @@
    "need": true,
    "prog": 244,
    "prog_day": "2026-12-28",
-   "ripe": [],
-   "sig": "fcf376e20055",
+   "ripe": [
+    "A2O LITE",
+    "Vaundy",
+    "dota2",
+    "チェーンソーマン"
+   ],
+   "sig": "f872f7e6c0ec",
    "token_cap": 1000000,
    "tokens_today": 380226,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
