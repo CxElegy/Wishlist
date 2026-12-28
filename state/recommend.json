@@ -59,10 +59,10 @@
   "https://www.behindpress.com/news/articleView.html?idxno=62107": "https://cdn.behindpress.com/news/photo/202612/62107_84041_3750.jpg",
   "https://www.cbr.com/chainsaw-man-ps5-1tb-ssd-release/": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/12/makima-chainsawman.jpg?w=1200&h=675&fit=crop",
   "https://www.cbr.com/cinnamoroll-starbucks-holiday-collection/": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/cinnamorollvisual_merch08_3f8bd7b9-a9fc-471d-a7b4-696d1eeffeb1_1346x.jpg?q=49&fit=contain&w=1080&h=1080&dpr=2",
+  "https://www.gameapps.hk/news/72214/gta-6-pc-release-coming-soon-nexus-mods-modathon/": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/NexusModsGTA6Banner.jpg",
   "https://www.icloudnews.net/a/126520.html": "https://www.icloudnews.net/uploadfile/20261223/202612231810301674.webp",
   "https://www.indiatimes.com/trending/is-stranger-things-actress-nell-fisher-replacing-arabella-stanton-as-hermione-in-hbos-harry-potter-season-2-heres-the-truth/articleshow/137090568.html": "https://staticimg.publishstory.co/thumb/137090586.cms?imgsize=2530053&width=1280&height=720&resizemode=8",
   "https://www.k-trendtimes.com/articles/261228-hnld": "https://cdn.sanity.io/images/3pe6cvt2/production/12c8daf5e2b84091f963530b8deff59a86d00c8a-1200x800.png?rect=0,85,1200,630&w=1200&h=630&q=80&auto=format",
-  "https://www.msn.com/en-ca/news/other/gta-6-mission-read-the-label/ar-AA2ks9qJ": "https://www.bing.com/th?id=ONUT.gIltECHO_RvfQwHeJf4GVg&pid=News&w=768",
   "https://www.msn.com/en-us/entertainment/tv/if-you-loved-the-mandalorian-stream-these-10-space-adventure-series-next/vi-AA2kjXCC": "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200",
   "https://www.msn.com/en-us/entertainment/tv/leaked-mandalorian-praetorian-guard-images/vi-AA2khC2q": "https://www.bing.com/th?id=ONUT.Ucli_wVeq8b8os_1ovqr8g&pid=News&w=404",
   "https://www.msn.com/ja-jp/news/other/%E7%8C%AB%E3%81%AB%E7%B5%B6%E5%AF%BE%E3%81%AB%E4%B8%8E%E3%81%88%E3%81%A6%E3%81%AF%E3%81%84%E3%81%91%E3%81%AA%E3%81%84-%E3%82%AD%E3%83%A3%E3%83%83%E3%83%88%E3%83%95%E3%83%BC%E3%83%89-%E3%81%AE%E7%89%B9%E5%BE%B43%E3%81%A4-%E8%A6%8B%E8%90%BD%E3%81%A8%E3%81%97%E3%81%8C%E3%81%A1%E3%81%AA%E5%8D%B1%E9%99%BA%E6%80%A7%E3%81%A8%E3%81%AF-%E9%81%B8%E3%81%B3%E6%96%B9%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%82%E8%A7%A3%E8%AA%AC/ar-AA2kpJ8B": "https://www.bing.com/th?id=ONUT.wBnG3O4FT7RsBOSPjBpwww&pid=News&w=400",
@@ -1000,6 +1000,27 @@
   },
   {
    "batch": 1,
+   "because": "GTA 6",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/NexusModsGTA6Banner.jpg",
+   "kind": "board",
+   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
+   "score": 8,
+   "source": "GameApps.hk",
+   "taste": [
+    [
+     "作品:GTA 6",
+     6
+    ]
+   ],
+   "title": "《GTA 6》PC 版或即將公布 Nexus Mods 宣傳字眼引發玩家熱議",
+   "url": "https://www.gameapps.hk/news/72214/gta-6-pc-release-coming-soon-nexus-mods-modathon/",
+   "words": [],
+   "work": "GTA 6"
+  },
+  {
+   "batch": 1,
    "because": "绝区零",
    "date": "2026-12-28",
    "hits": [],
@@ -1020,7 +1041,7 @@
    "work": "绝区零"
   },
   {
-   "batch": 1,
+   "batch": 2,
    "because": "GTA 6",
    "date": "2026-12-28",
    "hits": [],
@@ -1068,27 +1089,6 @@
     "猫"
    ],
    "work": "猫用品"
-  },
-  {
-   "batch": 2,
-   "because": "GTA 6",
-   "date": "2026-12-27",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.gIltECHO_RvfQwHeJf4GVg&pid=News&w=768",
-   "kind": "board",
-   "liked": "GTA 6 could come to PC as early as Q1 2027, leak claims — January-March launch window a huge improvement over 18-month GTA V wait",
-   "score": 8,
-   "source": "DualShockers on MSN",
-   "taste": [
-    [
-     "作品:GTA 6",
-     6
-    ]
-   ],
-   "title": "GTA 6 mission: Read the label",
-   "url": "https://www.msn.com/en-ca/news/other/gta-6-mission-read-the-label/ar-AA2ks9qJ",
-   "words": [],
-   "work": "GTA 6"
   },
   {
    "batch": 2,
@@ -1894,11 +1894,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1906,15 +1906,15 @@
    8
   ],
   [
-   "作品:三星手机",
-   7
-  ],
-  [
    "三星 Galaxy",
    7
   ],
   [
    "galaxy",
+   7
+  ],
+  [
+   "作品:三星手机",
    7
   ]
  ]

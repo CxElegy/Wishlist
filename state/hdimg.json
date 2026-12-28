@@ -644,6 +644,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://biz.chosun.com/resizer/v2/MNQWGMDDHBSWKZRQGUYDEYRXME.jpg?auth=4391aee6fc59ee8053134a7c4d183101b215cc151b7124d55ace6bbfd58050e9&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 720,
+  "v": 3
+ },
  "https://bleachmh.com/embed.php?news=154&v=8c48c75c9a": {
   "w": 1200,
   "h": 630,
@@ -1204,6 +1210,12 @@
   "target": 720,
   "v": 3
  },
+ "https://deadline.com/wp-content/uploads/2026/12/ROC_TLR4_Still_UHD_1.1.34.jpeg?w=1024": {
+  "w": 1024,
+  "h": 426,
+  "target": 720,
+  "v": 3
+ },
  "https://deadline.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T120228.807.png?w=1000": {
   "w": 1000,
   "h": 563,
@@ -1649,6 +1661,12 @@
   "target": 720,
   "v": 3
  },
+ "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://hermes.media.static.aol.com/media/2026/12/19/85da5f0a-c137-32f8-bde4-66686449d4ce/212b6b89-97ea-4e9d-ac71-c1c8789ce39b.jpg": {
   "w": 3840,
   "h": 2560,
@@ -1722,6 +1740,12 @@
   "v": 3
  },
  "https://i0.wp.com/samlover.com/wp-content/uploads/2026/12/galaxy-s27-ultra-colors-leak-aqua-blue-raspberry.webp?resize=1000%2C600&ssl=1": {
+  "w": 1000,
+  "h": 600,
+  "target": 1280,
+  "v": 3
+ },
+ "https://i0.wp.com/samlover.com/wp-content/uploads/2026/12/galaxy-s27-ultra-release-date-february-2027.webp?resize=1000%2C600&ssl=1": {
   "w": 1000,
   "h": 600,
   "target": 1280,
@@ -2167,12 +2191,6 @@
   "w": 3840,
   "h": 2160,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2krcb4.img": {
-  "w": 1000,
-  "h": 1000,
-  "target": 720,
   "v": 3
  },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2k0rt4.img": {
@@ -2828,6 +2846,12 @@
    0.807
   ],
   "p": null
+ },
+ "https://itechify.com/wp-content/uploads/2026/12/galaxy-s27-specs-leak-likely-vs-disputed.jpg": {
+  "w": 1200,
+  "h": 627,
+  "target": 720,
+  "v": 3
  },
  "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg": {
   "w": 584,
@@ -5244,6 +5268,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://ogre.natalie.mu/media/news/music/2026/1228/ILLIT_1.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://p1-634a4370.imageflux.jp/w=768,f=jpg,q=78/https%3A%2F%2Fdomingo.ne.jp%2Fwp%2Fwp-content%2Fuploads%2F2022%2F11%2Fe16e379a920a916b33916ec5917d6f85.jpg": {
   "w": 768,
   "h": 432,
@@ -5585,12 +5615,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q4.itc.cn/images01/20261227/54814604eaae4ecd9dbe5267a859c439.jpeg": {
-  "w": 1239,
-  "h": 697,
-  "target": 720,
-  "v": 3
- },
  "https://q7.itc.cn/q_70/images03/20261221/d2f72c5ff33940ecb9c426fa70bbd274.jpeg": {
   "w": 761,
   "h": 630,
@@ -5802,6 +5826,13 @@
   "h": 1349,
   "target": 1280,
   "v": 3
+ },
+ "https://static.invenglobal.com/upload/thumb/2026/12/28/c/n1798426626567668.jpg": {
+  "w": 800,
+  "h": 457,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.389
  },
  "https://static.sanyonews.jp/image/article/size1/0/d/d/e/0ddeb8507dc4512b73f1d74d7b12d868_1.jpg": {
   "w": 640,
@@ -7346,12 +7377,6 @@
  "https://www.bing.com/th?id=ONUT.fWyk6i0g2jZccPx9hlKwqg&pid=News&w=600": {
   "w": 600,
   "h": 338,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.gIltECHO_RvfQwHeJf4GVg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
