@@ -1,32 +1,32 @@
 {
- "admin": "b7969f3f4f97",
- "admin-ai": "9ece696e6101",
+ "admin": "c6801a0b446d",
+ "admin-ai": "a573f751232d",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "11d07d82"
+   "a1d464b5"
   ],
   "tokens": [
    "AI 編集のトークン",
    "c8b5810e"
   ]
  },
- "admin-boards": "301e2d3c43fd",
+ "admin-boards": "abe292baf4fa",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "e9ca8216"
+   "59b19189"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "3573a1d91b73",
+ "admin-emblem": "14fd52c99d39",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "9f5a8e4c"
+   "da2bf1a2"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "77ad13f44c3c",
+ "admin-now": "23cb6844125c",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "a9b0f4e1"
+   "e998488f"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "f87d12c9"
+   "ad79e497"
   ],
   "term-panel": [
    "ライブログ",
-   "20d44602"
+   "e43c98f2"
   ]
  },
- "admin-system": "484009adc0e4",
+ "admin-system": "20a9476e4792",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "b568583b"
+   "52f28f6e"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "838d9381"
+   "ae20441b"
   ]
  },
  "admin_marks": {},
- "heat": "f5b051961dd2",
+ "heat": "7393851ebea9",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "639ce65c"
+   "df4b497a"
   ],
   "ranking": [
    "ランキング",
-   "2adff565"
+   "01e37ac7"
   ]
  },
- "index": "53a0288197d5",
+ "index": "a14746fcad2e",
  "index_marks": {
   "front": [
    "トップ",
-   "9f183f73"
+   "c42a8f2b"
   ],
   "picks": [
    "気になるかも？",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "12ef9557"
+   "fca456b7"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -181,7 +181,7 @@
   ],
   "w-da15ac21": [
    "Vaundy",
-   "285b649b"
+   "f247d71b"
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
@@ -196,6 +196,6 @@
    "82956796"
   ]
  },
- "updated": "12.28 18:18",
+ "updated": "12.28 18:34",
  "wishlist": "c364a304a094"
 }
