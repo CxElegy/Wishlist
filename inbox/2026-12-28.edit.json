@@ -89,7 +89,7 @@
   "哈利波特剧集": 33,
   "三星手机": 53,
   "MMORPG 新作": 15,
-  "星巴克马克杯": 3,
+  "星巴克马克杯": 6,
   "The Mandalorian": 3,
   "猫用品": 4,
   "dota2": 5,
@@ -581,7 +581,8 @@
    "blurb": "2027年の干支「未（ひつじ）年」にちなんだ、バレエ風のベアリスタや日本初登場のカップなどのニューイヤーコレクション。",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    5
    ],
    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00010003-cancam-000-1-view.jpg?exp=10800"
   },
@@ -591,8 +592,22 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    6
    ]
+  },
+  {
+   "headline": "韓国スタバ×ひつじのショーンのグッズが1月1日発売！マグ・タンブラー・キーリングなど14品と購入方法",
+   "highlight": "1月1日発売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ],
+   "event": {
+    "date": "2027-01-01",
+    "label": "発売日"
+   }
   }
  ],
  "The Mandalorian": [],
