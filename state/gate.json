@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-28T18:34:57+00:00",
+ "checked": "2026-12-28T19:36:03+00:00",
  "fired": {
   "at": "2026-12-28T18:34:57+00:00",
   "results": {
@@ -182,70 +182,71 @@
    },
    "items": [
     "A2O LITE",
-    "Astrae Oratio",
     "GTA 6",
-    "MMORPG 新作",
     "The Mandalorian",
     "dota2",
-    "lib:ガンプラ",
-    "lib:キャンプ",
-    "lib:コーヒー",
-    "lib:ユニクロ",
-    "lib:ラーメン",
-    "lib:無印良品",
-    "lib:筋トレ",
-    "lib:観葉植物",
+    "gelato pique",
+    "lib:iPhone",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:京都",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:東京ディズニーリゾート",
+    "lib:温泉",
+    "lib:生成AI",
+    "あつ森",
+    "ぐでたま",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
-    "星巴克马克杯",
     "滑雪",
+    "漫威电影",
+    "猫用品",
+    "绝区零"
+   ],
+   "last_batch": "2026-12-28T18:46:29+00:00",
+   "last_error": {},
+   "need": true,
+   "prog": 66,
+   "prog_day": "2026-12-29",
+   "ripe": [
+    "A2O LITE",
+    "GTA 6",
+    "The Mandalorian",
+    "dota2",
+    "チェーンソーマン",
+    "哈利波特剧集",
     "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-28T16:02:56+00:00",
-   "last_error": {},
-   "need": true,
-   "prog": 0,
-   "prog_day": "2026-12-29",
-   "ripe": [
-    "Astrae Oratio",
-    "GTA 6",
-    "MMORPG 新作",
-    "三星手机",
-    "周杰伦",
-    "星巴克马克杯",
-    "漫威电影"
-   ],
-   "sig": "f73ba6a68425",
+   "sig": "91743575c43f",
    "token_cap": 1000000,
-   "tokens_today": 4411,
-   "why": "整理待ちの記事 166 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 58862,
+   "why": "整理待ちの記事 145 件（23 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
     "The Mandalorian",
-    "绝区零",
-    "ぐでたま",
     "Vaundy",
-    "A2O LITE"
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "90b1eb03fa16",
-   "waiting": [
-    "BLEACH Mirrors High"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -682,12 +683,12 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 1,
-   "cr": 305702,
-   "cw": 3048,
-   "in": 7,
-   "out": 1356,
-   "runs": 1
+   "batches": 3,
+   "cr": 858154,
+   "cw": 53326,
+   "in": 24,
+   "out": 5512,
+   "runs": 2
   }
  }
 }
