@@ -352,6 +352,62 @@
   "k": null,
   "p": null
  },
+ "http://wx4.sinaimg.cn/middle/647c8fably1ikfq013hdfj21hc0u0dt4.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/541266565ba13f08.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    7,
+    13,
+    13,
+    5,
+    13,
+    11,
+    4,
+    13,
+    13,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    10,
+    7,
+    12,
+    12,
+    14,
+    14,
+    12,
+    13,
+    3,
+    2
+   ]
+  ],
+  "c": "#2d342c",
+  "k": [
+   0.282,
+   0.197,
+   0.603,
+   0.828
+  ],
+  "p": [
+   0.626,
+   0.664,
+   0.684,
+   0.799
+  ]
+ },
  "https://0.soompi.io/wp-content/uploads/2026/12/21000019/TXT-Stray-Kids-ATEEZ-aespa.jpg": {
   "w": 1200,
   "h": 800,
@@ -1856,7 +1912,7 @@
  "https://images.chinatimes.com/newsphoto/2026-12-28/1600/BD0200_P_03_02.jpg": {
   "w": 1600,
   "h": 1067,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://images.complex.com/complex/image/fetch/f_auto,q_auto,c_limit,w_1600/https%3A%2F%2Fd2iij5si2ohp81.cloudfront.net%2Fagent%7Cillit-lockin%2Ffandom_post_media%2F1798208701-1d841d78.jpg": {
@@ -2998,6 +3054,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798090428294-2bc328b1d5ef4e66963bc45afcc38eb2-850x446.webp": {
+  "w": 850,
+  "h": 446,
+  "target": 1280,
+  "v": 3
+ },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798340875600-a4bda4b5fbde4504ab1b5b2b67365746-850x446.webp": {
   "w": 850,
   "h": 446,
@@ -3185,6 +3247,12 @@
   "w": 1200,
   "h": 630,
   "target": 720,
+  "v": 3
+ },
+ "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg": {
+  "w": 1024,
+  "h": 682,
+  "target": 1280,
   "v": 3
  },
  "https://news.walkerplus.com/article/1001676/10006583_615.jpg": {
@@ -5095,13 +5163,6 @@
   "target": 1280,
   "v": 3
  },
- "https://orientaldaily.on.cc/asset/entertainment/20261228/photo/1228-00282-023s1.jpg": {
-  "w": 609,
-  "h": 435,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.419
- },
  "https://p1-634a4370.imageflux.jp/w=768,f=jpg,q=78/https%3A%2F%2Fdomingo.ne.jp%2Fwp%2Fwp-content%2Fuploads%2F2022%2F11%2Fe16e379a920a916b33916ec5917d6f85.jpg": {
   "w": 768,
   "h": 432,
@@ -6551,6 +6612,12 @@
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.DNa0ikhQ6diQ5FRHbMdLxQ&pid=News&w=550": {
+  "w": 494,
+  "h": 700,
   "target": 720,
   "v": 3
  },

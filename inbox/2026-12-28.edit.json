@@ -61,14 +61,15 @@
   "星巴克马克杯": 3,
   "The Mandalorian": 3,
   "猫用品": 2,
-  "dota2": 3,
-  "A2O LITE": 2,
-  "チェーンソーマン": 2,
+  "dota2": 5,
+  "A2O LITE": 3,
+  "チェーンソーマン": 4,
   "滑雪": 11,
   "绝区零": 1,
   "FROM": 2,
   "ぐでたま": 2,
-  "gelato pique": 1
+  "gelato pique": 1,
+  "Vaundy": 1
  },
  "漫威电影": [
   {
@@ -385,6 +386,16 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "XG 被扳回一局，这场49 分钟的BO5 第三局太关键|ESL Challenger CN S4 总决赛",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    4
+   ]
   }
  ],
  "A2O LITE": [
@@ -417,6 +428,15 @@
     1
    ],
    "image": "https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2026/12/PXL_20261224_060300110.jpg?resize=900%2C506&ssl=1"
+  },
+  {
+   "headline": "動漫迷荷包失守排球少年鏈鋸人開展",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "滑雪": [
@@ -545,6 +565,17 @@
    "highlight": "ジェラート ピケ×PEANUTS新作",
    "blurb": "ジェラート ピケ×PEANUTSの新作ルームウェアがベビーから愛犬用までそろう。",
    "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "Vaundy「しわあわせ」は紅白で歌う？ママせか主題歌はいつの曲かとCD",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
    "refs": [
     1
    ]
