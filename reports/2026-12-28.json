@@ -1,34 +1,7 @@
 {
  "date": "2026-12-28",
- "edit_sig": "199761d499c8",
+ "edit_sig": "a87012abcb1a",
  "items": [
-  {
-   "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
-   "facts": [],
-   "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-27",
-     "n": 1,
-     "source": "Kotaku",
-     "title": "Astrae Oratio",
-     "url": "https://kotaku.com/games/astrae-oratio"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "アストラエ・オラティオ",
-   "theme": {
-    "accent": "#C27270",
-    "alt_accent": "#A14744",
-    "alt_bg": "#F6EAE9",
-    "alt_fg": "#1E1A18",
-    "bg": "#211212",
-    "fg": "#F4EEE4",
-    "font": "serif",
-    "split": true
-   }
-  },
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
    "facts": [],
@@ -1120,6 +1093,31 @@
     "alt_fg": "#0F1512",
     "bg": "#0F1512",
     "fg": "#ECE7DC",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
+   "facts": [],
+   "last": {
+    "date": "2026-12-27",
+    "headline": "출시도 안 했는데 굿즈 완판? 엔씨 아스오라의 저력",
+    "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501493"
+   },
+   "name": "Astrae Oratio",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "アストラエ・オラティオ",
+   "theme": {
+    "accent": "#C27270",
+    "alt_accent": "#A14744",
+    "alt_bg": "#F6EAE9",
+    "alt_fg": "#1E1A18",
+    "bg": "#211212",
+    "fg": "#F4EEE4",
     "font": "serif",
     "split": true
    }
