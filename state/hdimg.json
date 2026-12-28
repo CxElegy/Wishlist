@@ -913,6 +913,12 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.sanity.io/images/3pe6cvt2/production/12c8daf5e2b84091f963530b8deff59a86d00c8a-1200x800.png?rect=0,85,1200,630&w=1200&h=630&q=80&auto=format": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_jay1226.jpg": {
   "w": 1200,
   "h": 628,
@@ -1022,6 +1028,12 @@
   "w": 2000,
   "h": 1125,
   "target": 1280,
+  "v": 3
+ },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Morlun.jpg": {
+  "w": 2400,
+  "h": 1350,
+  "target": 720,
   "v": 3
  },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/12/steve-doomsday.jpg?resize=2000,1125": {
@@ -1180,6 +1192,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://damonge.com/cld/t_ogp/MediaImage/zzz-astra-yao-ver15-key-visual": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg?w=1024": {
   "w": 1024,
   "h": 576,
@@ -1248,6 +1266,12 @@
    0.831,
    1.0
   ]
+ },
+ "https://digg.com/entertainment/7d11mdwo/opengraph-image?d05e320490a96d63": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
  },
  "https://digg.com/entertainment/mbeuikfh/opengraph-image?d05e320490a96d63": {
   "w": 1200,
@@ -1335,12 +1359,6 @@
    0.804
   ],
   "p": null
- },
- "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40582/sections/15ffdb2f89c041cab0965ebae5ca7b27.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
  },
  "https://eeo.today/media/wp-content/uploads/2026/12/ZZ9_0292.jpg": {
   "w": 1530,
@@ -1565,6 +1583,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://gourmet.watch.impress.co.jp/img/grw/list/2167/368/00.jpg": {
+  "w": 1920,
+  "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
  "https://happygamer.com/wp-content/uploads/2026/12/honkai-star-rail-x-zenless-zone-zero-trailer-brings-two-giveaways.jpg": {
   "w": 1200,
   "h": 675,
@@ -1621,12 +1645,6 @@
  },
  "https://helios-i.mashable.com/imagery/articles/048dWCQuWAqP1o7OIGqcbU8/hero-image.fill.size_1200x675.v1791566381.jpg": {
   "w": 1199,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
-  "w": 1200,
   "h": 675,
   "target": 720,
   "v": 3
@@ -2759,6 +2777,57 @@
    0.703,
    0.869
   ]
+ },
+ "https://internet.watch.impress.co.jp/img/iw/list/2166/783/yajiuma-watch_3.png": {
+  "w": 800,
+  "h": 600,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.48,
+  "local": "pics/43b744ea98c30186.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    5,
+    4,
+    4,
+    4,
+    10,
+    12,
+    14,
+    12,
+    14,
+    12,
+    8
+   ],
+   [
+    0,
+    3,
+    20,
+    12,
+    15,
+    13,
+    7,
+    12,
+    13,
+    5,
+    0,
+    0
+   ]
+  ],
+  "c": "#ccd2ad",
+  "k": [
+   0.021,
+   0.21,
+   0.938,
+   0.807
+  ],
+  "p": null
  },
  "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg": {
   "w": 584,
@@ -5650,12 +5719,6 @@
   "target": 1280,
   "v": 3
  },
- "https://s.yimg.com/lo/mysterio/api/ba6490bd569a53ae7c9bae39109b74194dbe2a0b935111bc4e74c2d360fbcef4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fb2a2590f4f1542b61b9faac866ae168f.jpg": {
-  "w": 1200,
-  "h": 1500,
-  "target": 720,
-  "v": 3
- },
  "https://s.yimg.com/lo/mysterio/api/baa84dda29738a3875fd822057ce8fc38e601f67eb3a53591f15b47868c240a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fscreenrant_896%2F547bcce76c86939324f75b9f18875ef1.jpg": {
   "w": 1200,
   "h": 675,
@@ -5695,12 +5758,6 @@
  "https://sanin-chuo.ismcdn.jp/mwimgs/5/0/1200m/img_501624b3dc7c78ebd9637ee9b7564b7c4061399.jpg": {
   "w": 1200,
   "h": 858,
-  "target": 720,
-  "v": 3
- },
- "https://sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/aa/27/070b7d9a418f9806c2c261f99e78/gfx-211226-gta-6-header.png": {
-  "w": 1920,
-  "h": 1080,
   "target": 720,
   "v": 3
  },
@@ -6183,6 +6240,12 @@
   "target": 720,
   "v": 3
  },
+ "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/04/09164723/ca78e36ce036796d535542a706faab0a.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://times-abema.ismcdn.jp/mwimgs/a/5/1200w/img_a5d78e433f7910b59635485ef7c3de7a1790307.jpg": {
   "w": 1200,
   "h": 1696,
@@ -6630,12 +6693,6 @@
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.DNa0ikhQ6diQ5FRHbMdLxQ&pid=News&w=550": {
-  "w": 494,
-  "h": 700,
   "target": 720,
   "v": 3
  },
@@ -7230,18 +7287,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.aoNW1_ZOVK1NZDQdXobc_Q&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.bYnBgdluhTuyCqjHqnkIoA&pid=News&w=708": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.bngJBoxsQV58dmLRMyNiug&pid=News&w=850": {
   "w": 700,
   "h": 364,
@@ -7304,15 +7349,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.hCignrS2H11jkJG4CBZrLQ&pid=News&w=600": {
-  "w": 600,
-  "h": 400,
+ "https://www.bing.com/th?id=ONUT.gIltECHO_RvfQwHeJf4GVg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.iQ-nd262uZ6eVZbvd8mDfA&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.hCignrS2H11jkJG4CBZrLQ&pid=News&w=600": {
+  "w": 600,
+  "h": 400,
   "target": 720,
   "v": 3
  },
@@ -7371,6 +7416,12 @@
    0.342,
    0.668
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.kBh5BLKgB1Ew8y_es3USRQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768": {
   "w": 700,
@@ -7643,52 +7694,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.vVhHNjEMCs-EMIhZdOhcnQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.476,
-  "local": "pics/4638c6681f60782f.webp",
-  "out": [
-   1280,
-   852
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    17,
-    5,
-    21,
-    12,
-    13,
-    33,
-    0,
-    0,
-    0
-   ],
-   [
-    2,
-    21,
-    8,
-    7,
-    6,
-    5,
-    5,
-    6,
-    6,
-    7,
-    18,
-    9
-   ]
-  ],
-  "c": "#c7cedf",
-  "k": null,
-  "p": null
- },
  "https://www.bing.com/th?id=ONUT.wBnG3O4FT7RsBOSPjBpwww&pid=News&w=400": {
   "w": 400,
   "h": 400,
@@ -7789,57 +7794,6 @@
    0.198,
    0.694,
    1.0
-  ]
- },
- "https://www.bing.com/th?id=ONUT.ym5x_bLXywu5wPFBlz1c6g&pid=News&w=768": {
-  "w": 700,
-  "h": 391,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.49,
-  "local": "pics/2b29675580c95bd2.webp",
-  "out": [
-   1280,
-   715
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    5,
-    3,
-    3,
-    4,
-    2,
-    10,
-    13,
-    13,
-    18,
-    18,
-    11
-   ],
-   [
-    6,
-    7,
-    9,
-    8,
-    12,
-    5,
-    5,
-    3,
-    11,
-    15,
-    14,
-    4
-   ]
-  ],
-  "c": "#d2a994",
-  "k": null,
-  "p": [
-   0.64,
-   0.45,
-   0.734,
-   0.656
   ]
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026122424225212.jpg": {
@@ -8161,6 +8115,12 @@
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA-6-runs-natively-on-Steam-Deck.jpg": {
   "w": 2500,
   "h": 1875,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/NexusModsGTA6Banner.jpg": {
+  "w": 2000,
+  "h": 1500,
   "target": 1280,
   "v": 3
  },
