@@ -249,6 +249,57 @@
   ],
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/647c8fably1ikfsb9q67oj228q1e6kjl.jpg": {
+  "w": 2000,
+  "h": 1243,
+  "target": 720,
+  "v": 3,
+  "local": "pics/b5c4319fee1352c2.webp",
+  "out": [
+   1280,
+   796
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    9,
+    14,
+    7,
+    14,
+    9,
+    7,
+    3,
+    1,
+    17,
+    6,
+    9,
+    4
+   ],
+   [
+    4,
+    8,
+    10,
+    8,
+    9,
+    13,
+    14,
+    9,
+    8,
+    6,
+    7,
+    4
+   ]
+  ],
+  "c": "#efeeed",
+  "k": [
+   0.436,
+   0.931,
+   0.592,
+   0.993
+  ],
+  "p": null
+ },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ik7ahuwn7sj31hj0u1e81.jpg": {
   "w": 1927,
   "h": 1081,
@@ -1535,6 +1586,12 @@
   "target": 720,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=guide&key=bex-bogg%E6%94%BB%E7%95%A5dota-2%E3%81%AE%E3%82%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E6%9C%80%E5%BC%B7%E3%83%93%E3%83%AB%E3%83%89%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC&lang=ja&u=tqr68j&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2%E6%94%BB%E7%95%A5yandex%E6%88%98%E9%98%9F%E9%98%B5%E5%AE%B9%E4%B8%8Esaksa%E4%BC%91%E6%88%98%E6%83%85%E5%86%B5&lang=zh-CN&u=tqnu9o&v=3": {
   "w": 1200,
   "h": 630,
@@ -1631,6 +1688,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/miposhka-announced-he-may-return-to-the-dota-2-pro-scene-24479.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/noone-named-best-mid-laners-24002.jpg": {
   "w": 1200,
   "h": 628,
@@ -1656,6 +1719,12 @@
   "v": 3
  },
  "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://helios-i.mashable.com/imagery/articles/07gzR51infAlHLrbHQnWR9e/hero-image.fill.size_1200x675.v1679496551.jpg": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -2009,6 +2078,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://images.thedirect.com/media/article_full/zeb-mandalorian-grogu.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iSM69.img": {
@@ -6401,6 +6476,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/28/1798441196993_ava-7-png.webp": {
+  "w": 900,
+  "h": 540,
+  "target": 1280,
+  "v": 3
+ },
  "https://wset.com/resources/media2/16x9/8192/1320/0x428/90/70c5ad39-73cc-4351-bd4d-fb23498f91f0-GettyImages2297848193.jpg": {
   "w": 1320,
   "h": 743,
@@ -7826,57 +7907,6 @@
    0.249,
    0.198,
    0.694,
-   1.0
-  ]
- },
- "https://www.bing.com/th?id=ONUT.zq8QjZP1HupAkjobqNLd2g&pid=News&w=368": {
-  "w": 368,
-  "h": 245,
-  "target": 720,
-  "v": 3,
-  "blur": 0.508,
-  "local": "pics/5ce75b2a112395c1.webp",
-  "out": [
-   720,
-   479
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    9,
-    8,
-    8,
-    11,
-    7,
-    11,
-    9,
-    11,
-    7,
-    9,
-    5
-   ],
-   [
-    1,
-    2,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    17,
-    26,
-    22,
-    6
-   ]
-  ],
-  "c": "#a1a1a2",
-  "k": null,
-  "p": [
-   0.018,
-   0.0,
-   1.0,
    1.0
   ]
  },

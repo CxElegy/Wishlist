@@ -42,6 +42,7 @@
   "https://news.livedoor.com/article/detail/33159235/?from_page=internal": "https://image.news.livedoor.com/newsimage/stf/e/b/eb5a9_1847_2ac1f57eb3ec5a6ead7862225fe7b3c8.jpg",
   "https://news.nicovideo.jp/watch/nw20161048?news_ref=top_newComments": "https://www.bing.com/th?id=ONUT.a1rTkxZW9zQGr2zdiOscdA&pid=News&w=640",
   "https://news.nicovideo.jp/watch/nw20168048?news_ref=watch_20_nw20136062": "https://www.bing.com/th?id=ONUT.Tobj9rd_UYZw_dnJ4Is1Rg&pid=News&w=536",
+  "https://news.tf.co.kr/read/entertain/2405920.htm": "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg",
   "https://nypost.com/2026/12/26/us-news/masked-shoplifter-in-plastic-poncho-feasts-at-queens-starbucks-with-no-repercussions-life-in-a-democratic-city/": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153096276.jpg?quality=75&strip=all&w=1024",
   "https://t.co/Dg9Os31GdL": null,
   "https://t.co/tqHYn6jmeX": null,
@@ -67,9 +68,9 @@
   "https://www.sina.cn/gc/article/nkewzhs3021308.html": null,
   "https://www.sina.cn/gc/article/nkfqcif5267131.html": null,
   "https://www.sina.cn/news/article/comos_nkfrrkp4740426.html": null,
+  "https://www.sina.cn/news/detail/5380859806877413.html": "http://wx2.sinaimg.cn/middle/647c8fably1ikfsb9q67oj228q1e6kjl.jpg",
   "https://www.sina.cn/news/detail/5381101741671609.html": "http://wx2.sinaimg.cn/middle/006gNTEUly1ikgk281ibuj32yu3r04qs.jpg",
   "https://www.sohu.com/a/1118887557_123008854": "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650",
-  "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards": "https://www.bing.com/th?id=ONUT.zq8QjZP1HupAkjobqNLd2g&pid=News&w=368",
   "https://www.walkerland.com.tw/subject/view/426107": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798090428294-2bc328b1d5ef4e66963bc45afcc38eb2-850x446.webp",
   "https://www.walkerland.com.tw/subject/view/426108": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798088838672-9b1416a9e25b4d8bb5826b4983a441e8-850x446.webp",
   "https://www.walkerplus.com/article/124558/image692340.html": "https://news.walkerplus.com/article/124558/689796_615.jpg",
@@ -1354,19 +1355,19 @@
    "because": "A2O LITE",
    "date": "2026-12-28",
    "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.zq8QjZP1HupAkjobqNLd2g&pid=News&w=368",
+   "image": "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg",
    "kind": "board",
    "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
    "score": 6,
-   "source": "Soompi",
+   "source": "더팩트",
    "taste": [
     [
      "作品:A2O LITE",
      2
     ]
    ],
-   "title": "DAY6’s Young K, A2O LITE, And BEBE To Perform At 2026 SBS Drama Awards",
-   "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards",
+   "title": "DAY6 영케이→A2O LITE, 'SBS 연기대상' 축하 무대 출격",
+   "url": "https://news.tf.co.kr/read/entertain/2405920.htm",
    "words": [],
    "work": "A2O LITE"
   },
@@ -1436,6 +1437,27 @@
   {
    "batch": 5,
    "because": "dota2",
+   "date": "2026-12-27",
+   "hits": [],
+   "image": "http://wx2.sinaimg.cn/middle/647c8fably1ikfsb9q67oj228q1e6kjl.jpg",
+   "kind": "board",
+   "liked": "警察突襲電競戰隊宿舍！不信他們是職業選手 直到親眼看到32殺才放人",
+   "score": 5,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:dota2",
+     1
+    ]
+   ],
+   "title": "本次冠军还真是zeal职业生涯截至目前夺得过的最有份量的冠军[捂嘴哭] #DOTA2[超话]##DOTA2# ​",
+   "url": "https://www.sina.cn/news/detail/5380859806877413.html",
+   "words": [],
+   "work": "dota2"
+  },
+  {
+   "batch": 5,
+   "because": "dota2",
    "date": "2026-12-23",
    "hits": [],
    "image": "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650",
@@ -1455,7 +1477,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "滑雪",
    "date": "2026-12-28",
    "hits": [],
@@ -1753,11 +1775,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1765,7 +1787,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
@@ -1773,7 +1795,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]

@@ -2051,5 +2051,49 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 461474
+},
+{
+"at": "2026-12-28T12:52:48+00:00",
+"text": "2026-12-28 第 2 バッチを出刊：A2O LITE、The Mandalorian、dota2、哈利波特剧集（4 版面・19 本・今日の整理待ちは全部終わり） · token 新規入力 4,110・キャッシュ読み 30.9万・出力 1,704",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.47,
+"mem_total": 16868569088,
+"mem_free": 15752527872,
+"disk_used": 10727018496,
+"disk_free": 63340834816,
+"disk_total": 74067853312,
+"peak": 801599488
+},
+"batch": 2,
+"boards": [
+"A2O LITE",
+"The Mandalorian",
+"dota2",
+"哈利波特剧集"
+],
+"stories": 19,
+"left": 0,
+"edited": 21,
+"run": 1798461388.1948967,
+"tok": {
+"in": 7,
+"cw": 4103,
+"cr": 308898,
+"out": 1704,
+"calls": 4,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 314712,
+"secs": 980,
+"run_tok": {
+"in": 21,
+"cw": 57046,
+"cr": 715002,
+"out": 4117,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

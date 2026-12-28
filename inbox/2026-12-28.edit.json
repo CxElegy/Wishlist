@@ -87,14 +87,14 @@
   "漫威电影": 139,
   "周杰伦": 38,
   "ILLIT": 56,
-  "哈利波特剧集": 33,
+  "哈利波特剧集": 36,
   "三星手机": 66,
   "MMORPG 新作": 15,
   "星巴克马克杯": 6,
-  "The Mandalorian": 3,
+  "The Mandalorian": 6,
   "猫用品": 4,
-  "dota2": 5,
-  "A2O LITE": 5,
+  "dota2": 9,
+  "A2O LITE": 8,
   "チェーンソーマン": 8,
   "滑雪": 19,
   "绝区零": 11,
@@ -443,7 +443,8 @@
    "weight": "normal",
    "refs": [
     8,
-    10
+    10,
+    35
    ]
   },
   {
@@ -467,6 +468,15 @@
     "date": "2027-02-07",
     "label": "最終話"
    }
+  },
+  {
+   "headline": "ドラマ「ハリー・ポッター」、世界約100カ国で配信も中国では始まらず―仏メディア",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    34
+   ]
   }
  ],
  "三星手机": [
@@ -639,7 +649,35 @@
    }
   }
  ],
- "The Mandalorian": [],
+ "The Mandalorian": [
+  {
+   "headline": "‘Mandalorian and Grogu’ blasts off with $102m debut",
+   "highlight": "",
+   "blurb": "‘Mandalorian and Grogu’ opened with a $102m debut.",
+   "weight": "lead",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "'The Mandalorian' introduces a new Jedi in an incredible cameo",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "New 'The Mandalorian & Grogu' Concept Art Proves Live-Action Zeb Orrelios Nearly Looked Way Closer To His Star Wars Rebels Appearance",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  }
+ ],
  "猫用品": [
   {
    "headline": "「ねこ休み展 冬 2027」東京・浅草橋で、“紙袋を着る猫”など新作写真展示＆猫グッズ",
@@ -681,6 +719,26 @@
     5,
     4
    ]
+  },
+  {
+   "headline": "Miposhka Discusses Whether He Will Return to Professional Dota 2",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Bex & Bogg攻略：Dota 2のアビリティ、最強ビルド、カウンター",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7,
+    8,
+    9
+   ]
   }
  ],
  "A2O LITE": [
@@ -709,7 +767,17 @@
    "weight": "normal",
    "refs": [
     4,
-    5
+    5,
+    8
+   ]
+  },
+  {
+   "headline": "GDA 2027は、A2O LITEがBoAの楽曲をカバーし、IVEが「コ・ヨンジョンのお気に入りの3人」とコラボレーションすることを示唆した。",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "353b22361e33",
+ "edit_sig": "40184de99540",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -335,29 +335,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 34,
-     "source": "Record China on MSN",
-     "title": "ドラマ「ハリー・ポッター」、世界約100カ国で配信も中国では始まらず―仏メディア",
-     "url": "https://www.msn.com/ja-jp/news/other/%E3%83%89%E3%83%A9%E3%83%9E-%E3%83%8F%E3%83%AA%E3%83%BC-%E3%83%9D%E3%83%83%E3%82%BF%E3%83%BC-%E4%B8%96%E7%95%8C%E7%B4%84100%E3%82%AB%E5%9B%BD%E3%81%A7%E9%85%8D%E4%BF%A1%E3%82%82%E4%B8%AD%E5%9B%BD%E3%81%A7%E3%81%AF%E5%A7%8B%E3%81%BE%E3%82%89%E3%81%9A-%E4%BB%8F%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2/ar-AA2ktrPB"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 35,
-     "source": "Tyla",
-     "title": "Harry Potter series sparks debate after making huge change to Hagrid and Harry’s most memorable scene",
-     "url": "https://www.tyla.com/entertainment/tv-and-film/harry-potter-hbo-series-sparks-debate-hagrid-scene-041649-20261228"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 36,
-     "source": "搜狐",
-     "title": "HBO新版《哈利·波特》导演揭秘3个隐藏彩蛋：小矮星彼得早已现身，哈利与金妮的感情线提前埋伏笔",
-     "url": "https://www.sohu.com/a/1120989578_122969565"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -744,31 +721,41 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-25",
-     "n": 4,
-     "source": "Mashable",
-     "title": "'The Mandalorian' introduces a new Jedi in an incredible cameo",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjl5Q2pYY29yc0VqUVZLTXpxUXJoa3B1elU4dVhnMXl1NkEwSEtyaXNaWWROS182bjNLNXo3a2dGc0NPb1hGS0pGUHNkU3FOOV9vMDh4QU5SYTdBTnVQVTJQa0oycEpJU3diUVgxUXh0VGEyWi1ZMld1cEQxNVhjdDN5TXFJVXo0aUk5UjBQWnk?oc=5"
-    },
-    {
+     "blurb": "‘Mandalorian and Grogu’ opened with a $102m debut.",
      "date": "2026-12-28",
-     "n": 5,
-     "source": "The Direct",
-     "title": "New 'The Mandalorian & Grogu' Concept Art Proves Live-Action Zeb Orrelios Nearly Looked Way Closer To His Star Wars Rebels Appearance",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOay00MGR5THlRemRQem4zSTFudFpIeEkwUzU4ZUlwQVAySkhWOHMwN3dxQWRHZGh5Sk5tYkJfSW9HN0VLbG9JZnNEX2pYeGdjOUNnemZBbjc1cm1QWHdmY2xjTE4wVkVxVW5DeVNfWW4wWmxiR0pwc2ZSb1pJcDNCdTJGS3d4bUNMTEdiRDRMZXVENmM3dFBKdE5n?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 6,
+     "headline": "‘Mandalorian and Grogu’ blasts off with $102m debut",
+     "highlight": "",
+     "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
+     "image_via": "作品封面",
      "source": "Manila Standard",
-     "title": "‘Mandalorian and Grogu’ blasts off with $102m debut",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNGlBWmJZM3E0RXQ2S2ZYX2d2S3hfc0hNeEhUMmczTExuenhWSVU1MzBJU0UwNjJmc1ozRVVhcVktbFM4elA0OXp6QjlybHBOcUltMTd0Z19TMXNYbVV5WlVjV0pzcHJTaElvUjd3Wl9qZl9HUHlDeUJDWlg3VEp0YncyT0lIT2xFRjdr?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=manilastandard.net&sz=128",
+     "url": "https://manilastandard.net/showbiz/mandalorian-and-grogu-blasts-off-with-102m-debut",
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "'The Mandalorian' introduces a new Jedi in an incredible cameo",
+     "highlight": "",
+     "image": "https://helios-i.mashable.com/imagery/articles/07gzR51infAlHLrbHQnWR9e/hero-image.fill.size_1200x675.v1679496551.jpg",
+     "image_via": "og:image",
+     "url": "https://mashable.com/article/mandalorian-ahmed-best-jedi-kelleran-beq-cameo-disney-plus",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "New 'The Mandalorian & Grogu' Concept Art Proves Live-Action Zeb Orrelios Nearly Looked Way Closer To His Star Wars Rebels Appearance",
+     "highlight": "",
+     "image": "https://images.thedirect.com/media/article_full/zeb-mandalorian-grogu.jpg",
+     "image_via": "og:image",
+     "url": "https://thedirect.com/article/the-mandalorian-and-grogu-zeb-orrelios-redesign-star-wars-rebels",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -991,36 +978,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 6,
-     "source": "Hawk Live",
-     "title": "Miposhka Discusses Whether He Will Return to Professional Dota 2",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTVjUGxMaW1JTDJ5eWpXd1BlMGdiT3pBQWxxYzRVazRycEpBTGtkX3h0YkZwQWFGLThFQnhKTzRtQld4eEZocWtuM2tiTEtqVnAybWRKU1cxdmtGRkJudDYycjI0Q01DdlBxZWVTMEcza1M1QkY0VzJXZE9ibnUwcU9XS2J5RTJIZmc?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 7,
-     "source": "games.gg",
-     "title": "Bex & Bogg攻略：Dota 2のアビリティ、最強ビルド、カウンター",
-     "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVmdSNTU1U1hVQkpVVlVaTWlMNUtJemRjQVBNLXhLdlBFRDk3OUFSTFhwUGVRMzVWZW9ZdEtDTExWRnBwdmxHNkxDbjQ5MWJXZ201NG1pdWlmaV96V0RPZzEzOENGY1lIYWJMVm45Q1h5UkVmZkw1RUF4WWRncVNlQUJmY25CVDM1VW9VUkRQVXM2aG1YYjVQb1JQX18teGpiYjdLOGdvUzNqdHE2T3Z1NFlxNldvekVwZWtoWXNzRjlsR1RlUGNJd0VORlV4V21HdURSWkNIeFNGXzJLZGFwcW1QZjh3ampfYTM0UFhURkNoOE95U0hHNlpFV3lUcTdKU2xyUTRIQU1zTnVVOTZsdXJFbVhIekRvWEJCblFEOVppWFJCZk9FLUUwa0dGdUtNcDEwZWln?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 8,
-     "source": "games.gg",
-     "title": "Bex & Bogg 攻略：Dota 2 技能介紹、最佳配裝與剋制方法",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYzlfaGp1LVZoM3lLTkF6VFhhRWNpeVlVUzdaUjl6Y1g1LWpfcFFDNjlOcVF4U1RrUldNYU1mVUVzRHNFak9CSHVocW9kTVI2QzZ3VTV3STR4XzdYUDVQSEdhaEg4YTl0TS0xNUxscXU5XzU0SGppa1U0eDNPdDE3Ym4xa3VCTV96Tm85Ti14SXRpX0tmNGRmc1p2MmktYWUyXzhaR3JDX1NOLUZXenQtbHR5ZHVYdFhLRmFZMW9Nbnk0SDNpaGlyNGdwNllVQm1FaXNSQXZUZDdkNXQ0NWNURm44YjdEckN1c1RFY29sLWtNSjMzWXl5Ynp2YVVEUzM0M3Jr?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 9,
-     "source": "games.gg",
-     "title": "Dota 2攻略：Bex & Bogg技能、出装与克制方法",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQU21uSS1NX01kNTdSVUlEVGlfZnFTd01tcG9qcld3aURwM3c1bzZKUEMxaHdZUkJLbXRlWTM0UEZpc0xFcEt5RTVrQk5lRWNpcDY1ZkxRa3FnRkpIRGt1VXNvTm8tS1BVY1VWVXZmS0lwaldnR1FqbDhFTXdCRHp2RkZjZ2hnZlFvMzMxNnBEV0RSOEN2TjYwaDgwbHZnU3dqS0k1bzJDUW5MUDNqeXJZQ1NLaGJuRHIzYW5paUNVcGdBVkpFMFpkZ3BzTnMwV2hxaVlsNGZtVVhjalI5cU1aOW5lVkE4SEhHREZmOC1NOVA3ZW5MdElsTGFtTVRXZw?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -1044,6 +1001,26 @@
      "image_via": "正文图（本站保存）",
      "url": "https://www.sina.cn/news/detail/5380839589282835.html",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "Miposhka Discusses Whether He Will Return to Professional Dota 2",
+     "highlight": "",
+     "image": "https://hawk.live/storage/images/posts/miposhka-announced-he-may-return-to-the-dota-2-pro-scene-24479.jpg",
+     "image_via": "og:image",
+     "url": "https://hawk.live/posts/miposhka-discusses-whether-will-return-professional-dota-2",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "Bex & Bogg攻略：Dota 2のアビリティ、最強ビルド、カウンター",
+     "highlight": "",
+     "image": "https://games.gg/api/og/content/?kind=guide&key=bex-bogg%E6%94%BB%E7%95%A5dota-2%E3%81%AE%E3%82%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E6%9C%80%E5%BC%B7%E3%83%93%E3%83%AB%E3%83%89%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC&lang=ja&u=tqr68j&v=3",
+     "image_via": "og:image",
+     "url": "https://games.gg/ja/dota-2/guides/bex-bogg%E6%94%BB%E7%95%A5dota-2%E3%81%AE%E3%82%A2%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E6%9C%80%E5%BC%B7%E3%83%93%E3%83%AB%E3%83%89%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC/",
+     "weight": "normal"
     }
    ],
    "subtitle": "Dota 2",
@@ -1062,29 +1039,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 6,
-     "source": "Vietnam.vn",
-     "title": "GDA 2027は、A2O LITEがBoAの楽曲をカバーし、IVEが「コ・ヨンジョンのお気に入りの3人」とコラボレーションすることを示唆した。",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ0dOcGN2ajFsUDBOalpiUC1zeFlwaU1EVjlBek5OWHZVYWJ3TjM1TGwtSjFSVXVXSzNxNE9ydXhjQmtNd3VQV2xsanJtRi1LY1JnQ2pKQXpqMGp0b2pTS3RxWlRtbGpUbTlwbFNfaWdrYVZkTHg0RUpMMV9JdVE0Ykh6NW9kMng2QjdJXzV5bjJuTUlTTTJWS1RLZ1Q2R2RmWVB5Yy1mckJpdw?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 7,
-     "source": "Howl.Link",
-     "title": "261225 SBS 가요대전 'NEON' A2OLITE 아이찡 직캠(에이투오 라이트 아이찡 FOCUS/FANCAM) - YouTube",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQWGhHSW52RTZGV3M2M19CaWs2b2hjeG1jOW0zWks1MlZnSWNHRnRMbmdxanhTY0VYVGNF?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 8,
-     "source": "Soompi",
-     "title": "DAY6’s Young K, A2O LITE, And BEBE To Perform At 2026 SBS Drama Awards",
-     "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -1110,11 +1064,21 @@
     {
      "blurb": "",
      "date": "2026-12-28",
-     "headline": "DAY6 영케이→A2O LITE, SBS 연기대상 축하 무대 출격",
+     "headline": "DAY6’s Young K, A2O LITE, And BEBE To Perform At 2026 SBS Drama Awards",
      "highlight": "",
      "image": "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg",
      "image_via": "og:image",
-     "url": "https://news.tf.co.kr/read/entertain/2405920.htm",
+     "url": "https://www.soompi.com/article/1900886wpp/day6s-young-k-a2o-lite-and-bebe-to-perform-at-2026-sbs-drama-awards",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "GDA 2027は、A2O LITEがBoAの楽曲をカバーし、IVEが「コ・ヨンジョンのお気に入りの3人」とコラボレーションすることを示唆した。",
+     "highlight": "",
+     "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/28/1798441196993_ava-7-png.webp",
+     "image_via": "og:image",
+     "url": "https://www.vietnam.vn/ja/gda-2027-tha-hint-a2o-lite-se-cover-nhac-boa-ive-ket-hop-ba-yeu-cua-go-youn-jung",
      "weight": "normal"
     }
    ],
