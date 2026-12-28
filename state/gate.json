@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-27T23:36:51+00:00",
+ "changed": true,
+ "checked": "2026-12-28T00:31:32+00:00",
  "fired": {
   "at": "2026-12-27T23:36:51+00:00",
   "results": {
@@ -179,39 +179,44 @@
    },
    "items": [
     "A2O LITE",
-    "FROM",
-    "The Mandalorian",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "gelato pique",
-    "lib:BTS",
-    "lib:Mrs. GREEN APPLE",
-    "lib:YOASOBI",
-    "lib:【推しの子】",
-    "lib:サッカー日本代表",
-    "lib:ゼルダの伝説",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "ぐでたま",
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:無印良品",
     "チェーンソーマン",
-    "星巴克马克杯"
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
+    "猫用品"
    ],
-   "last_batch": "2026-12-27T22:38:34+00:00",
+   "last_batch": "2026-12-27T23:42:40+00:00",
    "last_error": {},
    "need": true,
-   "prog": 181,
+   "prog": 197,
    "prog_day": "2026-12-28",
    "ripe": [
-    "FROM",
-    "The Mandalorian",
-    "gelato pique",
-    "ぐでたま",
-    "星巴克马克杯"
+    "GTA 6",
+    "ILLIT",
+    "三星手机",
+    "哈利波特剧集",
+    "滑雪",
+    "漫威电影"
    ],
-   "sig": "cbcd257a1530",
+   "sig": "6c2e8978eea9",
    "token_cap": 1000000,
-   "tokens_today": 275236,
-   "why": "整理待ちの記事 109 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 322663,
+   "why": "整理待ちの記事 149 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -663,12 +668,12 @@
    "runs": 12
   },
   "2026-12-28": {
-   "batches": 17,
-   "cr": 5383436,
-   "cw": 253886,
-   "in": 159,
-   "out": 21191,
-   "runs": 5
+   "batches": 18,
+   "cr": 5786838,
+   "cw": 298880,
+   "in": 173,
+   "out": 23610,
+   "runs": 6
   }
  }
 }
