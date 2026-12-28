@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-28T06:27:35+00:00",
+ "checked": "2026-12-28T07:11:03+00:00",
  "fired": {
   "at": "2026-12-28T06:27:35+00:00",
   "results": {
@@ -184,68 +184,60 @@
     "ILLIT",
     "MMORPG 新作",
     "Vaundy",
-    "lib:ブラッククローバー 第2期",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:台風・天気",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:藤井風",
+    "gelato pique",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:FINAL FANTASY VII REMAKE INTERGRADE",
+    "lib:ONE PIECE",
+    "lib:広島旅行",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:転生したら剣でした 第2期",
     "あつ森",
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
     "星巴克马克杯",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "漫威电影"
    ],
-   "last_batch": "2026-12-28T04:41:56+00:00",
+   "last_batch": "2026-12-28T06:43:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 337,
+   "prog": 404,
    "prog_day": "2026-12-28",
    "ripe": [
     "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
+    "あつ森",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "漫威电影"
    ],
-   "sig": "cccd5f826f23",
+   "sig": "23fe799f0653",
    "token_cap": 1000000,
-   "tokens_today": 485651,
-   "why": "整理待ちの記事 164 件（23 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 546618,
+   "why": "整理待ちの記事 105 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "绝区零"
-   ],
-   "need": true,
-   "sig": "790e549d1bff",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
-    "ぐでたま"
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -674,12 +666,12 @@
    "runs": 12
   },
   "2026-12-28": {
-   "batches": 22,
-   "cr": 7341992,
-   "cw": 452471,
-   "in": 221,
-   "out": 32959,
-   "runs": 9
+   "batches": 24,
+   "cr": 8523955,
+   "cw": 507992,
+   "in": 256,
+   "out": 38370,
+   "runs": 10
   }
  }
 }
