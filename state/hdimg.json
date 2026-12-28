@@ -1989,6 +1989,12 @@
    0.674
   ]
  },
+ "https://image.news.livedoor.com/newsimage/stf/9/4/947ff_1815_e5bd27da_e531f603.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://image.news.livedoor.com/newsimage/stf/e/b/eb5a9_1847_2ac1f57eb3ec5a6ead7862225fe7b3c8.jpg": {
   "w": 800,
   "h": 600,
@@ -3195,12 +3201,6 @@
  "https://media.nbcchicago.com/2026/12/ReFrame-Harry-Potter-And-The-Philosophers-Stone-W-2310219068-Getty-e1798424008716.jpg?quality=85&strip=all": {
   "w": 3813,
   "h": 2147,
-  "target": 720,
-  "v": 3
- },
- "https://media.nownews.com/nn_media/thumbnail/2026/12/1798383236647-47d3f583331d4fcd983f4c939485087f-1200x800.webp?unShow=false": {
-  "w": 1200,
-  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -6369,6 +6369,12 @@
  "https://static06.hket.com/res/v3/image/content/4245000/4246280/241226_169_iet_fish_AI_v1_1200.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://staticimg.publishstory.co/thumb/137090586.cms?imgsize=2530053&width=1280&height=720&resizemode=8": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
