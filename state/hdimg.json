@@ -1587,6 +1587,12 @@
   "target": 720,
   "v": 3
  },
+ "https://hokkoku.ismcdn.jp/mwimgs/0/3/1200wm/img_036240b2c465457141c1c36a90034b3333368.png": {
+  "w": 1200,
+  "h": 800,
+  "target": 720,
+  "v": 3
+ },
  "https://hokkoku.ismcdn.jp/mwimgs/1/e/1200wm/img_1e79a77f4423f52061fe89148eec7fa9222830.jpg": {
   "w": 1000,
   "h": 666,
@@ -2833,6 +2839,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://mashdigi.com/wp-content/uploads/261122-samsung-mobile-head-won-joon-choi.webp": {
+  "w": 1200,
+  "h": 719,
+  "target": 1280,
+  "v": 3
+ },
  "https://massivelyop.com/wp-content/uploads/2026/12/fractured-conquest.jpg": {
   "w": 880,
   "h": 290,
@@ -2897,6 +2909,12 @@
   "w": 1200,
   "h": 801,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/weathernews/weathernews_202612180261_0-enlarge.jpg": {
+  "w": 800,
+  "h": 600,
+  "target": 720,
   "v": 3
  },
  "https://media.nownews.com/nn_media/thumbnail/2026/12/1798383236647-47d3f583331d4fcd983f4c939485087f-1200x800.webp?unShow=false": {
@@ -2975,12 +2993,6 @@
   "v": 3
  },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798088838672-9b1416a9e25b4d8bb5826b4983a441e8-850x446.webp": {
-  "w": 850,
-  "h": 446,
-  "target": 1280,
-  "v": 3
- },
- "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798090428294-2bc328b1d5ef4e66963bc45afcc38eb2-850x446.webp": {
   "w": 850,
   "h": 446,
   "target": 1280,
@@ -3173,12 +3185,6 @@
   "w": 1200,
   "h": 630,
   "target": 720,
-  "v": 3
- },
- "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg": {
-  "w": 1024,
-  "h": 682,
-  "target": 1280,
   "v": 3
  },
  "https://news.walkerplus.com/article/1001676/10006583_615.jpg": {
@@ -5065,6 +5071,12 @@
   "target": 720,
   "v": 3
  },
+ "https://nihonkai.ismcdn.jp/mwimgs/d/6/-/img_d61d96488282477feb90120af26bcca61086781.jpg": {
+  "w": 1006,
+  "h": 1383,
+  "target": 720,
+  "v": 3
+ },
  "https://nypost.com/wp-content/uploads/sites/2/2026/12/153053726.jpg?quality=75&strip=all&w=1024": {
   "w": 1024,
   "h": 682,
@@ -5082,6 +5094,13 @@
   "h": 630,
   "target": 1280,
   "v": 3
+ },
+ "https://orientaldaily.on.cc/asset/entertainment/20261228/photo/1228-00282-023s1.jpg": {
+  "w": 609,
+  "h": 435,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.419
  },
  "https://p1-634a4370.imageflux.jp/w=768,f=jpg,q=78/https%3A%2F%2Fdomingo.ne.jp%2Fwp%2Fwp-content%2Fuploads%2F2022%2F11%2Fe16e379a920a916b33916ec5917d6f85.jpg": {
   "w": 768,
@@ -7193,57 +7212,6 @@
   "h": 338,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.h9zGuox-au6hs1LJ5kUrdA&pid=News&w=1200": {
-  "w": 700,
-  "h": 419,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.485,
-  "local": "pics/ec3f3bf43c9a5509.webp",
-  "out": [
-   1280,
-   766
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    0,
-    23,
-    42,
-    29,
-    2,
-    4,
-    0,
-    0,
-    0
-   ],
-   [
-    1,
-    3,
-    18,
-    21,
-    17,
-    14,
-    6,
-    5,
-    3,
-    3,
-    3,
-    3
-   ]
-  ],
-  "c": "#a1b7c0",
-  "k": null,
-  "p": [
-   0.308,
-   0.076,
-   0.643,
-   0.848
-  ]
  },
  "https://www.bing.com/th?id=ONUT.iQ-nd262uZ6eVZbvd8mDfA&pid=News&w=768": {
   "w": 700,

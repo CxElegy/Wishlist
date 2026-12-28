@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "0c1d96b565b4",
+ "edit_sig": "6ba171610f36",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -113,36 +113,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-27",
-     "n": 8,
-     "source": "Dellows News",
-     "title": "大山マウンテンリゾートが2026-27シーズン営業開始",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtTEVZOVNPS0pQQ2JlUmNzblBodzBPSkxQNk9uam9kUE93ZmJ0WUtJQW5kRHRJUURScy1IYUN1cWU4SUl4Qmkw?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 9,
-     "source": "PR TIMES",
-     "title": "社員1人から再出発したスキー場、前売りは昨年比約280%。鳥取「大山マウンテンリゾート」12月28日オープン、総額1,729万円を大還元",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SMU5uSGhCVlExU2dwOWVDTGttYzNmR0ltckgtd2pwTjNtTGZuTmFqYXc2cWlNQkFaMEI3cVlJOE5uN0RzbGd1LW5vUE1lNzhHLUt3bEo4YXNxOUl4UUFYUlVVTUhSTXNmNEVZ?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 10,
-     "source": "北國新聞",
-     "title": "一里野スキー場28日から 石川県内トップ切り、麓で60㌢",
-     "url": "https://www.hokkoku.co.jp/articles/-/2334743"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 11,
-     "source": "日本海新聞 NetNihonkai",
-     "title": "待望の雪 初滑り 郡内スキー場にぎわう",
-     "url": "https://www.nnn.co.jp/articles/-/852643"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -193,6 +163,36 @@
      "image": "https://imgopt.asahi.com/ogp/AS20261226002213_comm.jpg",
      "image_via": "og:image",
      "url": "https://www.asahi.com/articles/ASVDV2SDLVDVPQIP001M.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-27",
+     "headline": "大山マウンテンリゾートが2026-27シーズン営業開始",
+     "highlight": "営業開始",
+     "image": "https://news.dellows.jp/wp-content/uploads/2026/12/1875634_1.jpg",
+     "image_via": "og:image",
+     "url": "https://news.dellows.jp/1875634/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-27",
+     "headline": "一里野スキー場28日から 石川県内トップ切り、麓で60㌢",
+     "highlight": "28日から",
+     "image": "https://hokkoku.ismcdn.jp/mwimgs/0/3/1200wm/img_036240b2c465457141c1c36a90034b3333368.png",
+     "image_via": "og:image",
+     "url": "https://www.hokkoku.co.jp/articles/-/2334743",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-27",
+     "headline": "待望の雪 初滑り 郡内スキー場にぎわう",
+     "highlight": "初滑り",
+     "image": "https://nihonkai.ismcdn.jp/mwimgs/d/6/-/img_d61d96488282477feb90120af26bcca61086781.jpg",
+     "image_via": "og:image",
+     "url": "https://www.nnn.co.jp/articles/-/852643",
      "weight": "normal"
     }
    ],
@@ -650,8 +650,8 @@
      "date": "2026-12-26",
      "headline": "吴尊、周杰伦两家人宜兰露营过圣诞！重游《公主小妹》拍摄地 大赞空气好",
      "highlight": "重游《公主小妹》拍摄地",
-     "image": "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg",
-     "image_via": "AI 挑选（本站保存）",
+     "image": "https://orientaldaily.on.cc/asset/entertainment/20261228/photo/1228-00282-023s1.jpg",
+     "image_via": "og:image（其它来源）",
      "url": "https://news.vocofm.com/zh-cn/%E5%A8%9B%E6%A8%82%E6%96%B0%E8%81%9E/226031/",
      "weight": "lead"
     },
