@@ -302,7 +302,7 @@
  "http://wx3.sinaimg.cn/middle/0090cQ0ely1ikh656wti1j31281esn5p.jpg": {
   "w": 1376,
   "h": 1828,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/36e3a8bc8bde5ad8.webp",
   "out": [
@@ -394,6 +394,57 @@
   ],
   "c": "#9d8871",
   "k": null,
+  "p": null
+ },
+ "http://wx4.sinaimg.cn/middle/0094KuBXly1ikgnrc0brzj30dc0tnt9n.jpg": {
+  "w": 480,
+  "h": 1067,
+  "target": 720,
+  "v": 3,
+  "local": "pics/272b958126a8dbe5.webp",
+  "out": [
+   480,
+   1067
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    5,
+    9,
+    13,
+    14,
+    13,
+    12,
+    7,
+    4,
+    5,
+    9,
+    4
+   ],
+   [
+    8,
+    11,
+    10,
+    11,
+    9,
+    6,
+    6,
+    6,
+    6,
+    10,
+    11,
+    8
+   ]
+  ],
+  "c": "#633366",
+  "k": [
+   0.156,
+   0.725,
+   0.637,
+   0.926
+  ],
   "p": null
  },
  "http://wx4.sinaimg.cn/middle/647c8fably1ikfq013hdfj21hc0u0dt4.jpg": {
@@ -535,6 +586,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://assets.hldycdn.com/177bca48-582c-4358-a9eb-ad0170e0a607.jpeg": {
+  "w": 1950,
+  "h": 1300,
+  "target": 720,
   "v": 3
  },
  "https://assets.hldycdn.com/6a87bd32-6578-4755-a05d-8fefd9f9211c.jpeg": {
@@ -1311,6 +1368,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/maiko-snow-resort-2026-2027-season.jpg": {
+  "w": 1962,
+  "h": 1308,
+  "target": 720,
+  "v": 3
+ },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/yuzawa-four-ski-resorts-shuttle-bus-2026.jpg": {
   "w": 1152,
   "h": 850,
@@ -1831,12 +1894,6 @@
   ],
   "p": null
  },
- "https://image.news.livedoor.com/newsimage/stf/4/8/487dd_1867_04d82f77_53efaa6e.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
-  "v": 3
- },
  "https://image.news.livedoor.com/newsimage/stf/4/f/4f97e_760_2501816_20261223_140645_size640wh_17569032.jpg": {
   "w": 640,
   "h": 358,
@@ -1893,6 +1950,62 @@
   "h": 800,
   "target": 720,
   "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/d/3/d397d_1655_14f30b17_2027a320.jpg": {
+  "w": 720,
+  "h": 480,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.466,
+  "local": "pics/2c60d4dc363a74e2.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    1,
+    3,
+    16,
+    30,
+    24,
+    20,
+    5,
+    1,
+    0,
+    0
+   ],
+   [
+    5,
+    8,
+    9,
+    15,
+    11,
+    6,
+    7,
+    8,
+    8,
+    11,
+    10,
+    2
+   ]
+  ],
+  "c": "#b9c5dc",
+  "k": [
+   0.542,
+   0.295,
+   0.688,
+   0.939
+  ],
+  "p": [
+   0.279,
+   0.09,
+   0.505,
+   0.507
+  ]
  },
  "https://image.news.livedoor.com/newsimage/stf/e/b/eb5a9_1847_2ac1f57eb3ec5a6ead7862225fe7b3c8.jpg": {
   "w": 800,
@@ -2422,9 +2535,77 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/29/6.jpg": {
+  "w": 607,
+  "h": 800,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.477,
+  "local": "pics/08665b9e92a55874.webp",
+  "out": [
+   971,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    15,
+    18,
+    19,
+    13,
+    5,
+    5,
+    3,
+    3,
+    4,
+    5,
+    6,
+    5
+   ],
+   [
+    7,
+    6,
+    5,
+    9,
+    16,
+    12,
+    11,
+    7,
+    7,
+    8,
+    5,
+    6
+   ]
+  ],
+  "c": "#887a76",
+  "k": [
+   0.016,
+   0.077,
+   0.972,
+   0.938
+  ],
+  "p": [
+   0.053,
+   0.0,
+   0.884,
+   0.833
+  ]
+ },
+ "https://img.opencritic.com/article/o/F0CZICxebDMYCA4FBRA42Ybfts2Rep4Z.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://img.opencritic.com/article/o/g8eXvoVgBsPGS0eNLhAycA3AK780bmWs.jpg": {
   "w": 1600,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.particlenews.com/img/id/0jK6FY_1IRLVpUA00": {
+  "w": 640,
+  "h": 526,
   "target": 720,
   "v": 3
  },
@@ -2797,6 +2978,12 @@
  "https://japan.cnet.com/storage/2025/08/05/c94a04f2c83d61ae2497e256de4f568e/t/584/438/d/large_1.jpeg": {
   "w": 584,
   "h": 438,
+  "target": 720,
+  "v": 3
+ },
+ "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/2f543ca1601c8a6cf1f2186ce3911d9e.jpg": {
+  "w": 1921,
+  "h": 1081,
   "target": 720,
   "v": 3
  },
@@ -7178,12 +7365,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.qQghOsofQ4YlxYSxJRp_tw&pid=News&w=600": {
-  "w": 600,
-  "h": 400,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.sY4fRZ8a4mZbAgvJX0mYKg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7733,6 +7914,12 @@
    0.52,
    0.416
   ]
+ },
+ "https://www.yomiuri.co.jp/media/2026/12/20261228-GYTNI00056-1.jpg?type=ogp": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
  },
  "https://www.youthdaily.co.kr/data/photos/20261252/art_1797929557775_89b1e1.jpg": {
   "w": 750,

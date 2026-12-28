@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "edit_sig": "5183c8e772fe",
+ "edit_sig": "7c12725a569f",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -152,38 +152,49 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "大山マウンテンリゾートのスキー場が28日に営業を開始。暖冬で遅れていたが、先週末の大雪でゲレンデが雪に覆われた。",
      "date": "2026-12-28",
-     "n": 1,
-     "source": "ライブドアニュース",
-     "title": "【画像】スノボ女子スロープスタイルの採点 米レジェンドが怒り",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKbl9zZWcySHpodFdsU0FSVUMzb0Q5aEVOMlYyWlhrMk80cEJhT3dRakxtNURubXRVZzY4N09WdC1JR2NXTTZpdGRYZFpscTdzYTV6MzNrUXFHbWF5MXhHcDJvR3JURXFFTVpxXzk3SnB0bkNUaDB6SktpTG8?oc=5"
+     "headline": "雪不足だった大山のスキー場、やっとオープン…「雪がふかふかで最高」",
+     "highlight": "やっとオープン",
+     "image": "https://www.yomiuri.co.jp/media/2026/12/20261228-GYTNI00056-1.jpg?type=ogp",
+     "image_via": "og:image",
+     "url": "https://www.yomiuri.co.jp/local/tottori/news/20261228-GYTNT00053/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "【画像】スノボ女子スロープスタイルの採点 米レジェンドが怒り",
+     "highlight": "",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/3/d397d_1655_14f30b17_2027a320.jpg",
+     "image_via": "og:image",
+     "url": "https://news.livedoor.com/article/image_detail/33176134/?img_id=58583202",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
      "date": "2026-12-26",
-     "n": 2,
-     "source": "NewsBreak: Local News & Alerts",
-     "title": "SnowBrains Forecast: Japan’s Best Powder Shifts From Kiroro Monday to Hakuba Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcHNmVk5ybTlucHJiWXhUWU4tOGlVbWVUc1ZnNzAweERGLXRFd1BlQm4yZGJVN0kwN190Tnd0dUNrTnhGaU5rVkJNQzdDRkN0eGl4S1g2SWZkWmtGMFktamZKNVpIdkJhbzJWM3Q4Y1VLS0V0RHZJdVZkZFA4RkRmRmJjZ19RZFpWd3psTHpDV3FZRTdTdjd0TmEyVWtQTXdULXNDTWFzd2lQR29DTlRrUkdsU3NFekxNeTVwR1ZMVUFTLWRiYzE2OEJ3c0JxU19hYW1JQl8zMFQ4RWZM?oc=5"
+     "headline": "SnowBrains Forecast: Japan’s Best Powder Shifts From Kiroro Monday to Hakuba Tuesday",
+     "highlight": "",
+     "image": "https://img.particlenews.com/img/id/0jK6FY_1IRLVpUA00",
+     "image_via": "og:image",
+     "url": "https://www.newsbreak.com/snowbrains-332875679/5091538233547-snowbrains-forecast-japan-s-best-powder-shifts-from-kiroro-monday-to-hakuba-tuesday",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 3,
-     "source": "www.haveagood-holiday.com",
-     "title": "白馬乘鞍溫泉滑雪場2026-2027 雪季正式開放，首度舉辦ARC'TERYX ACADEMY 及國際滑雪總會（FIS）障礙追逐賽",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeS1aY09hOHM0WmdCWmM1Mm5yTjRPOERuTU9GSS1QdG8zQ3hwZmRyYjV4VjlzaklFRDB3S0VvZmNRN093Y05mYjJVUUJOUWpFVG9zU1BQMWFxdHJrdlBYTFhOZkdxcFBLM1pqeTBjU3M2Z3Y3NjR6NjRPcjdqQ1kwRlFraU1td1hERVM5WHpsYXBSdnpKaVNlTnhDanE5elYxSkVWbEhhZVl2dw?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 4,
-     "source": "読売新聞オンライン",
-     "title": "雪不足だった大山のスキー場、やっとオープン…「雪がふかふかで最高」",
-     "url": "https://www.yomiuri.co.jp/local/tottori/news/20261228-GYTNT00053/"
+     "headline": "白馬乘鞍溫泉滑雪場2026-2027 雪季正式開放，首度舉辦ARC'TERYX ACADEMY 及國際滑雪總會（FIS）障礙追逐賽",
+     "highlight": "",
+     "image": "https://assets.hldycdn.com/177bca48-582c-4358-a9eb-ad0170e0a607.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.haveagood-holiday.com/zh-TW/articles/hakuba-norikura-onsen-ski-resort-2026-2027-winter-opening",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -477,34 +488,8 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "Real Sound",
-     "title": "米津玄師、Fujii Kaze（藤井 風）、Mrs. GREEN APPLE、back number……2026年J-POPシーンを牽引した7組の歩み",
-     "url": "https://realsound.jp/2026/12/post-2631401.html"
-    },
-    {
-     "date": "2026-12-21",
-     "n": 5,
-     "source": "abvmucet25.co.in",
-     "title": "チェンソーマンが今もなお熱い3つの理由",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OMDUxU3paN1I2S0RGTjRaX196cnRoamxkT29VeGkzbDBuODNuN1JjbXZfaF9wSW5BdUtQa3FueXJtVHhONGlsMFpSa1dmTHRnb1Riak5vMFM4bG15TGhsem5FV3RjUmFvaTJBVXJpWQ?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-28",
-     "headline": "劇場版『チェンソーマン レゼ篇』TVアニメ続編を描く映画 - 謎の少女「レゼ」登場",
-     "highlight": "",
-     "image": "https://www.fashion-press.net/img/news/112981/top.jpg?1702865170",
-     "image_via": "og:image",
-     "url": "https://www.fashion-press.net/news/112981",
-     "weight": "hero"
-    },
     {
      "blurb": "CyberAgent has taken a stake in Chainsaw Man's studio, with a phone game said to follow.",
      "date": "2026-12-28",
@@ -523,6 +508,16 @@
      "image": "https://static.sanyonews.jp/image/article/size1/6/e/d/6/6ed6b81b9b006ab6b39002277fb414d6_1.jpg",
      "image_via": "og:image",
      "url": "https://www.sanyonews.jp/article/1992117?kw=%E7%A6%8F%E7%A5%88",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "劇場版『チェンソーマン レゼ篇』TVアニメ続編を描く映画 - 謎の少女「レゼ」登場",
+     "highlight": "",
+     "image": "https://www.fashion-press.net/img/news/112981/top.jpg?1702865170",
+     "image_via": "og:image",
+     "url": "https://www.fashion-press.net/news/112981",
      "weight": "normal"
     }
    ],
@@ -608,35 +603,8 @@
    "cover": null,
    "facts": [],
    "name": "周杰伦",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 5,
-     "source": "LINE TODAY",
-     "title": "討論牆 | 泰國天團Cocktail在台專場超火熱 主唱Ohm：我們都是聽周杰倫長大的",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlTUVieHIweVlNcWxPbDZCOUtUQU5LRl9WYmZYeHo2b01COEpINHphNWVvOXBCTEY0ZDRRcE5VOE8xbzRsTzcweHFHbGFlYVlZaHNRbi1NOFBjYTAwSkpaYXhCMkU?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 6,
-     "source": "自由娛樂",
-     "title": "周董新輯音樂年終榜摘冠-自豪挑選藝術品有眼光 好友林書豪誇PO照年輕",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wQUMxM1FRc3Z1eFhaZlBvZkkzZDk0YVphYy1FYnJTTW5YU0I0c1VyVWlRc1l2QVB5LVNLaXdFUkVSY0wwSG9vdGpPeEQ1RlZmVEhF0gFYQVVfeXFMT2lkWkNDRTlndDNld3Utby11MFhtcE1nalJxdHMyaFdRM25hcHFURnJiaGdwZzRaQjAwc3FXSXMyQWVVMzgxSzBpV000bFJwQUtrN1lrSU9qRQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-28",
-     "headline": "和女朋友打车去看周杰伦的演唱会",
-     "highlight": "",
-     "image": null,
-     "source": "网易新闻客户端",
-     "source_icon": "https://static.ws.126.net/163/frontend/images/logo-netease-144.png",
-     "url": "https://c.m.163.com/news/v/VEEAKK7FB.html",
-     "weight": "hero"
-    },
     {
      "blurb": "周杰伦发布视频预告，“周同学”成都旗舰店开业。",
      "date": "2026-12-28",
@@ -646,6 +614,16 @@
      "image_via": "og:image",
      "url": "https://news.ifeng.com/c/8zEGvx4o8Xm",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "周董新輯音樂年終榜摘冠-自豪挑選藝術品有眼光 好友林書豪誇PO照年輕",
+     "highlight": "",
+     "image": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/29/6.jpg",
+     "image_via": "og:image",
+     "url": "https://ent.ltn.com.tw/news/paper/1783994",
+     "weight": "normal"
     }
    ],
    "subtitle": "周杰倫",
@@ -664,38 +642,29 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Honkai: Star Rail has officially kicked off its first in-house collaboration with sister game Zenless Zone Zero.",
      "date": "2026-12-27",
-     "n": 1,
-     "source": "opencritic",
-     "title": "HoYoverse’s First Sister Games Collaboration Is Officially In Full Swing",
-     "url": "https://opencritic.com/news/42282/hoyoverse-s-first-sister-games-collaboration-is-officially-in-full-swing"
+     "headline": "HoYoverse’s First Sister Games Collaboration Is Officially In Full Swing",
+     "highlight": "",
+     "image": "https://img.opencritic.com/article/o/F0CZICxebDMYCA4FBRA42Ybfts2Rep4Z.jpg",
+     "image_via": "og:image",
+     "url": "https://opencritic.com/news/42282/hoyoverse-s-first-sister-games-collaboration-is-officially-in-full-swing",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 2,
-     "source": "新浪网",
-     "title": "绝区零卡芙卡角色展示PV释出，卡芙卡的身影在画面里逐帧铺开，一身装扮配上镜头语言，被夸一句美如画。 ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iamhueFFuUENOak1VNHBmYTBDYkZoR05CbHpranloTmhSbzYyZUJ4bTJnZ1JWZXJGSnJtYTNPU0tWWnBQejF5Rm91bFpYMmVlSEs4UGJjTHd4R0pNQThPZDJFcw?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 3,
-     "source": "新浪网",
-     "title": "卡芙卡在新艾利都的日常，这帧三转二像极了星铁PV|绝区零|卡芙卡|崩铁|新艾利都",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05UjZvN3BQamx3U01QeDdBU2piQzlXeGY3TTN5TU10Q2hLZXUzS3pfTG9RMkVsY2RMS29qOG04aEtjaDRLbmx1cEF5QzJSX0tKS0k1TzNGV1htRUVnMlRiSkZubw?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 4,
-     "source": "新浪网",
-     "title": "#绝区零# Oro9999 @ Oro_ui ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TZHZsRG9pV29YbDNaU2V0LXBIc3QtMlBUNldtWl9LenZ2M2lYdjJLNjVmQUZUSk1IczZ5UXpRbjFuRDVDSk1uWlZpTGl0aTI4Q0JpM1hVTmpTWVRCRjlzS0E0Zw?oc=5"
+     "headline": "绝区零卡芙卡角色展示PV释出，卡芙卡的身影在画面里逐帧铺开，一身装扮配上镜头语言，被夸一句美如画。",
+     "highlight": "",
+     "image": "http://wx3.sinaimg.cn/middle/0090cQ0ely1ikh656wti1j31281esn5p.jpg",
+     "image_via": "正文图（本站保存）",
+     "url": "https://www.sina.cn/news/detail/5381293586252706.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",
