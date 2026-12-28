@@ -9,7 +9,8 @@
     9,
     18,
     12,
-    10
+    10,
+    30
    ]
   },
   {
@@ -19,7 +20,8 @@
    "weight": "normal",
    "refs": [
     19,
-    20
+    20,
+    31
    ]
   },
   {
@@ -159,13 +161,19 @@
   }
  ],
  "_covered": {
-  "漫威电影": 24,
+  "漫威电影": 35,
   "GTA 6": 29,
   "三星手机": 9,
   "MMORPG 新作": 3,
   "周杰伦": 3,
   "星巴克马克杯": 2,
-  "Astrae Oratio": 1
+  "Astrae Oratio": 1,
+  "哈利波特剧集": 6,
+  "A2O LITE": 2,
+  "The Mandalorian": 2,
+  "dota2": 2,
+  "チェーンソーマン": 2,
+  "猫用品": 1
  },
  "星巴克马克杯": [
   {
@@ -197,5 +205,116 @@
     1
    ]
   }
- ]
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "Who’s in the cast of the new Harry Potter series on HBO, how many episodes are there and when are they released?",
+   "highlight": "",
+   "blurb": "HBO Max's Harry Potter series premiered with its first two episodes on Christmas Day; the piece covers cast, episode count and release schedule.",
+   "weight": "lead",
+   "refs": [
+    2,
+    5
+   ]
+  },
+  {
+   "headline": "J.K.羅琳開嗆網友「哈利波特」新版黑人石內卜遭嫌太嫩",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Draco Malfoy gets a stylish makeover in HBO's Harry Potter series",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter Puts An End To A Long-Running Ron Weasley Theory",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "哈利波特剧集加入黛安娜王妃彩蛋引发热议",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "GDA 2027에서는 A2O LITE가 보아의 노래를 커버하고, IVE가 \"고윤정이 가장 좋아하는 세 명\"과 협업할 것이라고 예고했습니다.",
+   "highlight": "",
+   "blurb": "GDA 2027에서 A2O LITE가 보아의 노래를 커버할 예정이라고 예고되었습니다.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "被控“老赖女儿”后又惹争议！A2O LITE成员AIJING拍照疑推挤队友抢C位",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Mandalorian Creator Jon Favreau's First TV Role Was On This Beloved '90s Sitcom",
+   "highlight": "",
+   "blurb": "Jon Favreau's first TV role was on a beloved '90s sitcom, TVLine reports.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "赤小兔分享DOTA2返图：我打心底里佩服的雕老和鸡老英雄🦅🐔",
+   "highlight": "",
+   "blurb": "赤小兔分享了 DOTA2 返图，并表示佩服雕老和鸡老两位英雄。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "CyberAgent bought into Chainsaw Man's studio. Next comes the phone game",
+   "highlight": "",
+   "blurb": "CyberAgent has taken a stake in Chainsaw Man's studio, with a phone game said to follow.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "『チェンソーマン レゼ篇』サメ映画に着目した広告展開へ 「応援視聴 指南動画」解禁",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "猫用品": []
 }

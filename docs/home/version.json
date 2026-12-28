@@ -1,14 +1,14 @@
 {
- "admin": "359b7b66231b",
- "admin-ai": "c52e67f4056a",
+ "admin": "53c3d5685fdd",
+ "admin-ai": "a88248ce1076",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "df34fc2d"
+   "ee953971"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "58732848"
+   "71033e9a"
   ]
  },
  "admin-boards": "1d2b9b5445e6",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "0c7b957a14a1",
+ "admin-emblem": "f414d1f798e1",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "010b7a49"
+   "507d50b1"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "8d400225a904",
+ "admin-now": "5329d2f91ca1",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "dd8e7a9e"
+   "8d97a94f"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "b23c8f29"
+   "16204032"
   ]
  },
- "admin-system": "83875921469c",
+ "admin-system": "4b4c68df4038",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "a7a929f7"
+   "f29e6827"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "67e798d0"
+   "565acf8e"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "84a63eb5"
   ]
  },
- "index": "c7a468e15850",
+ "index": "c80bb7275b33",
  "index_marks": {
   "front": [
    "トップ",
-   "d94ba6c8"
+   "b1477bf8"
   ],
   "picks": [
    "気になるかも？",
@@ -105,7 +105,7 @@
   ],
   "w-0242c181": [
    "dota2",
-   "368cbfa5"
+   "53773673"
   ],
   "w-130724c0": [
    "猫用品",
@@ -129,7 +129,7 @@
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "22dfb722"
+   "c3ef73ee"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "a7c5f911"
+   "71fd9eb9"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "41c86196"
+   "525038c6"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -177,7 +177,7 @@
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "c22bcb01"
+   "d0961c4c"
   ],
   "w-da15ac21": [
    "Vaundy",
@@ -185,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "18f7734a"
+   "901c1aba"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "af885073"
   ]
  },
- "updated": "12.29 04:44",
+ "updated": "12.29 04:51",
  "wishlist": "44fe1c826bef"
 }

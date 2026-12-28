@@ -82,8 +82,53 @@
  "http://tu.duoduocdn.com/uploads/day_220926/m_63314fc54ec6e.jpg": {
   "w": 480,
   "h": 480,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.653,
+  "local": "pics/0058017d1691d527.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    9,
+    10,
+    9,
+    7,
+    9,
+    10,
+    11,
+    10,
+    6,
+    9,
+    5
+   ],
+   [
+    5,
+    7,
+    7,
+    6,
+    6,
+    8,
+    7,
+    7,
+    9,
+    13,
+    15,
+    8
+   ]
+  ],
+  "c": "#e3c6c0",
+  "k": [
+   0.153,
+   0.085,
+   0.739,
+   0.753
+  ],
+  "p": null
  },
  "http://www.the-leaky-cauldron.org/wp-content/uploads/assets/Screenshot-2026-12-18-at-8.49.58-pm.png": {
   "w": 764,
@@ -202,6 +247,62 @@
    0.097,
    0.763,
    1.0
+  ]
+ },
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ikgoc7jzmej325n1dfnpg.jpg": {
+  "w": 2000,
+  "h": 1273,
+  "target": 720,
+  "v": 3,
+  "local": "pics/93916dbf5d28fe65.webp",
+  "out": [
+   1280,
+   815
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    5,
+    9,
+    12,
+    10,
+    12,
+    11,
+    10,
+    9,
+    10,
+    5,
+    3
+   ],
+   [
+    8,
+    9,
+    7,
+    10,
+    10,
+    8,
+    8,
+    7,
+    8,
+    8,
+    7,
+    8
+   ]
+  ],
+  "c": "#6b4593",
+  "k": [
+   0.194,
+   0.281,
+   0.723,
+   0.524
+  ],
+  "p": [
+   0.716,
+   0.0,
+   0.786,
+   0.112
   ]
  },
  "http://wx2.sinaimg.cn/middle/006gNTEUly1ikgk281ibuj32yu3r04qs.jpg": {
@@ -2034,6 +2135,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kuUJq.img": {
+  "w": 4207,
+  "h": 2804,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2kfDdP.img": {
   "w": 584,
   "h": 793,
@@ -2716,6 +2823,12 @@
   "target": 720,
   "v": 3
  },
+ "https://kagit-media.atreez.cc/uploads/2026-10-22/zrdkuvxctzo8hdvcl57qng4l.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://kagit-media.atreez.cc/uploads/2026-11-03/ljq7ctjeii5y3g618urvqfj4.jpg": {
   "w": 1600,
   "h": 900,
@@ -2861,6 +2974,12 @@
   "w": 1200,
   "h": 801,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.nbcchicago.com/2026/12/ReFrame-Harry-Potter-And-The-Philosophers-Stone-W-2310219068-Getty-e1798424008716.jpg?quality=85&strip=all": {
+  "w": 3813,
+  "h": 2147,
+  "target": 720,
   "v": 3
  },
  "https://media.timeout.com/images/106477346/image.jpg": {
@@ -4965,6 +5084,61 @@
    0.505
   ]
  },
+ "https://pgw.worldjournal.com/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35653353.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600": {
+  "w": 1198,
+  "h": 798,
+  "target": 720,
+  "v": 3,
+  "local": "pics/0056d2013cce6bf7.webp",
+  "out": [
+   1198,
+   798
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    4,
+    4,
+    4,
+    5,
+    13,
+    47,
+    5,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   [
+    3,
+    8,
+    9,
+    37,
+    16,
+    4,
+    4,
+    4,
+    5,
+    5,
+    3,
+    2
+   ]
+  ],
+  "c": "#a69575",
+  "k": [
+   0.0,
+   0.076,
+   1.0,
+   0.888
+  ],
+  "p": [
+   0.376,
+   0.202,
+   0.526,
+   0.523
+  ]
+ },
  "https://pic.bkcimg.com/uploads/image/202612/23/1797959511540969.webp": {
   "w": 554,
   "h": 834,
@@ -4989,6 +5163,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.305
+ },
+ "https://ppc.land/content/images/2026/12/chainsaw-man-devil-crush-eight-red-parcels-crate-steps-empty-berth.jpg": {
+  "w": 1376,
+  "h": 768,
+  "target": 1280,
+  "v": 3
  },
  "https://ppc.land/content/images/2026/12/mgm-plus-from-netflix-bounce-1-8-billion-minutes-luminate-giant-ball-trampoline-butterfly-net.jpg": {
   "w": 2000,
@@ -5416,6 +5596,12 @@
    1.0
   ]
  },
+ "https://static.sanyonews.jp/image/article/size1/6/e/d/6/6ed6b81b9b006ab6b39002277fb414d6_1.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "https://static.sanyonews.jp/image/article/size1/8/5/c/c/85cc0b9e2b66935e4bed18f5df7f574b_1.jpg": {
   "w": 640,
   "h": 640,
@@ -5657,6 +5843,12 @@
   "v": 3
  },
  "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/harry-potter-in-diagon-alley-smiling-and-looking-in-season-1.jpg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/harry-potter_qb0gjj.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
   "target": 720,
@@ -6083,12 +6275,6 @@
    0.919
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.5jBJ78kBlzPsdbpB0tkJ5w&pid=News&w=1198": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.62KOfqwUqLFbClgvEf8vvQ&pid=News&w=517": {
   "w": 394,
@@ -7452,6 +7638,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.the-sun.com/wp-content/uploads/sites/6/2026/12/harry-potter-philosophers-stone-hbo-1130886921_5b98b5.jpg?quality=90&strip=all&w=1920&h=1080&crop=1": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.thenews.com.pk/assets/uploads/2026-12-23/1428799_103815_updates.jpg": {
   "w": 1200,
   "h": 686,
@@ -7462,6 +7654,12 @@
   "w": 1200,
   "h": 686,
   "target": 720,
+  "v": 3
+ },
+ "https://www.tvline.com/img/gallery/mandalorian-creator-jon-favreaus-first-tv-role-was-on-this-beloved-90s-sitcom/l-intro-1798155237.jpg": {
+  "w": 1600,
+  "h": 897,
+  "target": 1280,
   "v": 3
  },
  "https://www.vice.com/wp-content/uploads/sites/2/2026/12/6-GTA-6-Christmas-Easter-Eggs-and-Where-to-Find-Them.png?w=1280": {
