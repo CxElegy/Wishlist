@@ -2151,6 +2151,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2krcb4.img": {
+  "w": 1000,
+  "h": 1000,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2k0rt4.img": {
   "w": 854,
   "h": 484,
@@ -2223,62 +2229,6 @@
   "h": 576,
   "target": 720,
   "v": 3
- },
- "https://img.caixin.com/2026-12-28/179842374960239_560_373.jpg": {
-  "w": 560,
-  "h": 373,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.493,
-  "local": "pics/94659a9d787298bf.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    9,
-    5,
-    8,
-    8,
-    10,
-    11,
-    10,
-    11,
-    11,
-    6,
-    6,
-    5
-   ],
-   [
-    3,
-    4,
-    11,
-    11,
-    5,
-    6,
-    5,
-    7,
-    14,
-    12,
-    10,
-    11
-   ]
-  ],
-  "c": "#66605e",
-  "k": [
-   0.415,
-   0.196,
-   0.783,
-   0.345
-  ],
-  "p": [
-   0.0,
-   0.634,
-   0.928,
-   0.878
-  ]
  },
  "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.0e858d2d9136459ba08c48179c5c9aca_P1.jpg": {
   "w": 700,
@@ -2460,6 +2410,12 @@
   "w": 810,
   "h": 540,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.particlenews.com/img/id/3LgVsI_1IQoaUhy00": {
+  "w": 960,
+  "h": 540,
+  "target": 720,
   "v": 3
  },
  "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg": {
@@ -5764,6 +5720,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://static-cdn.nextapple.tw/prod/2026-12/75C10D7980060D50F9FE309FCF673215/159f1ac8918d0320ba5006a121a7ad6d_1280.jpeg": {
+  "w": 1280,
+  "h": 654,
+  "target": 720,
   "v": 3
  },
  "https://static.animecorner.me/2026/12/1798071691-3b0daa3564dc7764d23397137f2fecf1.png": {
