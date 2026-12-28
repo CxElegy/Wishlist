@@ -1,32 +1,32 @@
 {
- "admin": "d123c07e60d1",
- "admin-ai": "1f6509cd8fce",
+ "admin": "706acb825883",
+ "admin-ai": "94b446467ac7",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "1df1b114"
+   "d04e39e9"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "c6c57129"
+   "2fcbab36"
   ]
  },
- "admin-boards": "87814b125362",
+ "admin-boards": "1d2b9b5445e6",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "125d67a6"
+   "7126c446"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "07475849a007",
+ "admin-emblem": "8bf6ade92353",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "fb01250d"
+   "7356b9c7"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "5a98da042b42",
+ "admin-now": "b4bc26a4aaa6",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "6a70bf35"
+   "2c394d4e"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "c298661b"
+   "986073f0"
   ],
   "term-panel": [
    "ライブログ",
-   "ff7f3da9"
+   "db80cbf5"
   ]
  },
- "admin-system": "25720cbb9295",
+ "admin-system": "dfd4be15e335",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "78d7caf0"
+   "c326c364"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "ad4e8dcb"
+   "3e42bd55"
   ]
  },
  "admin_marks": {},
- "heat": "df4cfe2e5b97",
+ "heat": "49378944a0bf",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "48e7ec8c"
+   "1144d33e"
   ],
   "ranking": [
    "ランキング",
-   "6bb15c45"
+   "84a63eb5"
   ]
  },
- "index": "ed91edddd957",
+ "index": "c4971f2eedf1",
  "index_marks": {
   "front": [
    "トップ",
-   "2dca4c2e"
+   "f32a712f"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "d8b35742"
+   "a463cb64"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -145,11 +145,11 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "645371a6"
+   "a7c5f911"
   ],
   "w-9cb26dba": [
    "FROM",
-   "a5458cfc"
+   "20d78916"
   ],
   "w-b867582f": [
    "あつ森",
@@ -165,7 +165,7 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "e74abe23"
+   "6925ae38"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
@@ -196,6 +196,6 @@
    "af885073"
   ]
  },
- "updated": "12.29 03:45",
+ "updated": "12.29 04:11",
  "wishlist": "44fe1c826bef"
 }
