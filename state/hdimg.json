@@ -198,106 +198,106 @@
    1.0
   ]
  },
- "http://wx2.sinaimg.cn/middle/006gNTEUly1ikgk281ibuj32yu3r04qs.jpg": {
+ "http://wx2.sinaimg.cn/middle/006ZneWLly1ikgoc7jzmej325n1dfnpg.jpg": {
   "w": 2000,
-  "h": 2527,
+  "h": 1273,
   "target": 720,
   "v": 3,
-  "local": "pics/d9047a527e920c14.webp",
+  "local": "pics/93916dbf5d28fe65.webp",
   "out": [
-   1013,
+   1280,
+   815
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    2,
+    5,
+    9,
+    12,
+    10,
+    12,
+    11,
+    10,
+    9,
+    10,
+    5,
+    3
+   ],
+   [
+    8,
+    9,
+    7,
+    10,
+    10,
+    8,
+    8,
+    7,
+    8,
+    8,
+    7,
+    8
+   ]
+  ],
+  "c": "#6b4593",
+  "k": [
+   0.194,
+   0.281,
+   0.723,
+   0.524
+  ],
+  "p": [
+   0.716,
+   0.0,
+   0.786,
+   0.112
+  ]
+ },
+ "http://wx4.sinaimg.cn/middle/006gNTEUly1ikgwrw7xvsj38aob287wv.jpg": {
+  "w": 2000,
+  "h": 2667,
+  "target": 720,
+  "v": 3,
+  "local": "pics/8b517a198a05c7b6.webp",
+  "out": [
+   960,
    1280
   ],
   "why": "防盗链",
   "ref": true,
   "m": [
    [
-    0,
-    3,
-    4,
-    15,
-    17,
-    18,
-    16,
-    12,
-    5,
-    5,
-    3,
-    2
-   ],
-   [
-    0,
-    0,
-    1,
-    2,
-    4,
     6,
-    5,
-    19,
-    21,
-    21,
-    15,
-    7
-   ]
-  ],
-  "c": "#a891d5",
-  "k": [
-   0.207,
-   0.367,
-   0.551,
-   0.541
-  ],
-  "p": null
- },
- "http://wx2.sinaimg.cn/middle/647c8fably1ikfsb9q67oj228q1e6kjl.jpg": {
-  "w": 2000,
-  "h": 1243,
-  "target": 720,
-  "v": 3,
-  "local": "pics/b5c4319fee1352c2.webp",
-  "out": [
-   1280,
-   796
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    9,
-    14,
-    7,
-    14,
-    9,
-    7,
-    3,
-    1,
-    17,
     6,
-    9,
-    4
-   ],
-   [
-    4,
+    8,
+    10,
+    11,
+    10,
+    6,
+    8,
     8,
     10,
     8,
-    9,
-    13,
-    14,
+    8
+   ],
+   [
+    7,
+    7,
+    11,
     9,
     8,
+    10,
+    11,
+    9,
+    10,
     6,
     7,
-    4
+    5
    ]
   ],
-  "c": "#efeeed",
-  "k": [
-   0.436,
-   0.931,
-   0.592,
-   0.993
-  ],
+  "c": "#9d8871",
+  "k": null,
   "p": null
  },
  "http://wx4.sinaimg.cn/middle/006kvRjAly1ik7ahuwn7sj31hj0u1e81.jpg": {
@@ -772,6 +772,12 @@
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/ADATA-x-Chainsaw-Man-Collab-1.webp": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://cdn.ftvnews.com.tw/manasystem/FileData/News/835b633f-115c-46a9-b60f-0f1b5b80be56.jpg": {
+  "w": 1280,
+  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -1297,6 +1303,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/maiko-snow-resort-2026-2027-season.jpg": {
+  "w": 1962,
+  "h": 1308,
+  "target": 720,
+  "v": 3
+ },
  "https://dmksnowboard.com/wpdmk/wp-content/uploads/2026/12/yuzawa-four-ski-resorts-shuttle-bus-2026.jpg": {
   "w": 1152,
   "h": 850,
@@ -1307,12 +1319,6 @@
   "w": 1080,
   "h": 1350,
   "target": 1280,
-  "v": 3
- },
- "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-b7c2915d5cef1de5c2f7e1dfafca58c4-20261228-1ab18c.jpg": {
-  "w": 1600,
-  "h": 1067,
-  "target": 720,
   "v": 3
  },
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-f8fb3c1ce399a0eadc41e9f465bdd3c4-20261223-e5cb7b.jpg": {
@@ -2991,6 +2997,12 @@
   "target": 720,
   "v": 3
  },
+ "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/2f543ca1601c8a6cf1f2186ce3911d9e.jpg": {
+  "w": 1921,
+  "h": 1081,
+  "target": 720,
+  "v": 3
+ },
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/3b4396a7261983cd3d4010eae0c7caef.jpg": {
   "w": 1921,
   "h": 1081,
@@ -3459,12 +3471,6 @@
  "https://news.dellows.jp/wp-content/uploads/2026/12/1875634_1.jpg": {
   "w": 960,
   "h": 1200,
-  "target": 720,
-  "v": 3
- },
- "https://news.dellows.jp/wp-content/uploads/2026/12/1887054_1.jpg": {
-  "w": 1200,
-  "h": 800,
   "target": 720,
   "v": 3
  },
@@ -6410,6 +6416,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://today-obs.line-scdn.net/0hU_EYMU2oCnB4IB3NEaF1J0B2BgFLRhB5WkdFQQhwXElXDBgkTEFZE14kBFwFEUgnWBZBEVlwUBVXEhhxFg/w1200": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
+  "v": 3
+ },
  "https://today-obs.line-scdn.net/0hYraAIv4aBl1cOBrdjJd5CmRuCixvXhxUfldJOyttWDpwFEVeYAtVPnk6WHF5DEgPfFobO3A9WWR5CUFcNw/w1200": {
   "w": 1067,
   "h": 600,
@@ -6606,6 +6618,12 @@
   "v": 3,
   "blur": 0.38
  },
+ "https://www.billboard-japan.com/common/sys/img/special/00000005/5583/image.jpg": {
+  "w": 1500,
+  "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.1rqiM4GpKBr9E00erhjBeA&pid=News&w=400": {
   "w": 400,
   "h": 400,
@@ -6658,6 +6676,12 @@
   "p": null
  },
  "https://www.bing.com/th?id=ONUT.23lXOLgfHABplZo5HUSXhA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.35hZRnQOtOSBbpt8mGcBnA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6822,6 +6846,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.62KOfqwUqLFbClgvEf8vvQ&pid=News&w=517": {
+  "w": 394,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6905,24 +6935,12 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.GLfxrchj53YV4wdxop56bQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.HEwoMEIvy7ZUWjxD6irQdA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
   "target": 1280,
   "v": 3,
   "blur": 0.387
- },
- "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650": {
   "w": 650,
@@ -7360,12 +7378,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT._0jhjWNHSQtms4yWq5998g&pid=News&w=768": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT._IyJv9JBQQtao6iWIhBoyw&pid=News&w=1140": {
   "w": 700,
   "h": 525,
@@ -7531,6 +7543,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.ht1kv1cq4H_fmk-IOKOJJQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600": {
   "w": 600,
   "h": 314,
@@ -7642,6 +7660,12 @@
    0.734,
    0.886
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.kuY1UjjpL05Vp7XdLS9O_Q&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.mwtI-Jcg0SqttcA7XH5elQ&pid=News&w=768": {
   "w": 699,
@@ -7858,56 +7882,11 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.wBnG3O4FT7RsBOSPjBpwww&pid=News&w=400": {
-  "w": 400,
-  "h": 400,
+ "https://www.bing.com/th?id=ONUT.sY4fRZ8a4mZbAgvJX0mYKg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
-  "v": 3,
-  "blur": 0.48,
-  "local": "pics/b3aa68b11d72f9bb.webp",
-  "out": [
-   720,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    4,
-    5,
-    9,
-    13,
-    23,
-    11,
-    7,
-    8,
-    8,
-    6,
-    2
-   ],
-   [
-    1,
-    2,
-    4,
-    21,
-    20,
-    11,
-    8,
-    8,
-    7,
-    7,
-    7,
-    3
-   ]
-  ],
-  "c": "#aa7848",
-  "k": [
-   0.485,
-   0.152,
-   0.574,
-   0.24
-  ],
-  "p": null
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.xvPOrXAa5MBzVhJxNAfhpA&pid=News&w=1200": {
   "w": 700,
@@ -7959,6 +7938,12 @@
    0.694,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.zCu4LqUbe4qjpDn3uytEuw&pid=News&w=1200": {
+  "w": 700,
+  "h": 367,
+  "target": 720,
+  "v": 3
  },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026122424225212.jpg": {
   "w": 500,
@@ -8104,12 +8089,6 @@
  "https://www.fashion-press.net/img/news/155171/top.jpg?1798163489": {
   "w": 1500,
   "h": 1000,
-  "target": 1280,
-  "v": 3
- },
- "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245": {
-  "w": 1600,
-  "h": 1067,
   "target": 1280,
   "v": 3
  },
