@@ -91,12 +91,6 @@
   "target": 1280,
   "v": 3
  },
- "http://www.tvdaily.co.kr/upimages/gisaimg/202612/1798266704_1814953.jpg": {
-  "w": 1200,
-  "h": 2082,
-  "target": 720,
-  "v": 3
- },
  "http://wx1.sinaimg.cn/middle/647c8fably1ikehg1txl9j21k00wctlu.jpg": {
   "w": 2000,
   "h": 1155,
@@ -2230,6 +2224,62 @@
   "target": 720,
   "v": 3
  },
+ "https://img.caixin.com/2026-12-28/179842374960239_560_373.jpg": {
+  "w": 560,
+  "h": 373,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.493,
+  "local": "pics/94659a9d787298bf.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    5,
+    8,
+    8,
+    10,
+    11,
+    10,
+    11,
+    11,
+    6,
+    6,
+    5
+   ],
+   [
+    3,
+    4,
+    11,
+    11,
+    5,
+    6,
+    5,
+    7,
+    14,
+    12,
+    10,
+    11
+   ]
+  ],
+  "c": "#66605e",
+  "k": [
+   0.415,
+   0.196,
+   0.783,
+   0.345
+  ],
+  "p": [
+   0.0,
+   0.634,
+   0.928,
+   0.878
+  ]
+ },
  "https://img.etnews.com/news/article/2026/10/13/news-p.v1.20261013.0e858d2d9136459ba08c48179c5c9aca_P1.jpg": {
   "w": 700,
   "h": 394,
@@ -2410,6 +2460,12 @@
   "w": 810,
   "h": 540,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg": {
+  "w": 580,
+  "h": 1431,
+  "target": 720,
   "v": 3
  },
  "https://img.topics.smt.news.goo.ne.jp/picture/bgmania/m_bgmania-704571.jpg": {
@@ -5335,12 +5391,6 @@
   "v": 3,
   "blur": 0.305
  },
- "https://powerupgaming.co.uk/wp-content/uploads/gta-6-druthers-state-bank-robbery.png": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://ppc.land/content/images/2026/12/mgm-plus-from-netflix-bounce-1-8-billion-minutes-luminate-giant-ball-trampoline-butterfly-net.jpg": {
   "w": 2000,
   "h": 1125,
@@ -5596,6 +5646,12 @@
   "target": 720,
   "v": 3
  },
+ "https://rockinon.com/images/entry/width:1200/216492/1": {
+  "w": 1200,
+  "h": 828,
+  "target": 720,
+  "v": 3
+ },
  "https://root-nation.com/wp-content/uploads/2026/12/tablet-20261012173436-frame-10-59-samsung-galaxy-s27-leaks-20261221-101632-6b28e068d49d6.jpg": {
   "w": 1200,
   "h": 675,
@@ -5708,12 +5764,6 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
-  "v": 3
- },
- "https://static-cdn.nextapple.tw/prod/2026-12/75C10D7980060D50F9FE309FCF673215/159f1ac8918d0320ba5006a121a7ad6d_1280.jpeg": {
-  "w": 1280,
-  "h": 654,
-  "target": 720,
   "v": 3
  },
  "https://static.animecorner.me/2026/12/1798071691-3b0daa3564dc7764d23397137f2fecf1.png": {
@@ -6080,6 +6130,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/springbreakers.jpg?&fit=crop": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25052951/fallguy3.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 801,
@@ -6367,12 +6423,6 @@
   "v": 3,
   "blur": 0.38
  },
- "https://www.bing.com/th?id=ONUT.--0-Ccu1w2mLQAH-M0BKbA&pid=News&w=1080": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.1rqiM4GpKBr9E00erhjBeA&pid=News&w=400": {
   "w": 400,
   "h": 400,
@@ -6589,6 +6639,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.9XFVnMyez558TaSVHn9xmA&pid=News&w=768": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6682,12 +6738,6 @@
  "https://www.bing.com/th?id=ONUT.KeejAHZ28ZoqullfK8CVDA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.M8ST7PFU-d-9PFP-eLBlKA&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },
@@ -7218,6 +7268,18 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.aoNW1_ZOVK1NZDQdXobc_Q&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.bYnBgdluhTuyCqjHqnkIoA&pid=News&w=708": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.bngJBoxsQV58dmLRMyNiug&pid=News&w=850": {
   "w": 700,
   "h": 364,
@@ -7277,6 +7339,12 @@
  "https://www.bing.com/th?id=ONUT.fWyk6i0g2jZccPx9hlKwqg&pid=News&w=600": {
   "w": 600,
   "h": 338,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.hCignrS2H11jkJG4CBZrLQ&pid=News&w=600": {
+  "w": 600,
+  "h": 400,
   "target": 720,
   "v": 3
  },
@@ -7945,12 +8013,6 @@
   "w": 1500,
   "h": 1000,
   "target": 1280,
-  "v": 3
- },
- "https://www.gamespark.jp/imgs/p/PseAHU_gq3GEwRLM5htwMwoLvAaDYAQDAgEA/1235009.jpg": {
-  "w": 691,
-  "h": 389,
-  "target": 720,
   "v": 3
  },
  "https://www.gaming.net/wp-content/uploads/2026/12/gamingnet-december20-finals-wec-dota-results-d5dae6a2e162.jpg": {
