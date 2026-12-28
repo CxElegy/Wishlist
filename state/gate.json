@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-28T10:39:35+00:00",
+ "checked": "2026-12-28T11:18:13+00:00",
  "fired": {
   "at": "2026-12-28T10:39:35+00:00",
   "results": {
@@ -179,34 +179,20 @@
    },
    "items": [
     "A2O LITE",
-    "Astrae Oratio",
     "The Mandalorian",
     "dota2",
-    "gelato pique",
-    "lib:Ado",
-    "lib:King Gnu",
-    "lib:SPY×FAMILY",
-    "lib:スプラトゥーン3",
-    "lib:ポケットモンスター",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:鬼滅の刃",
-    "星巴克马克杯",
     "猫用品"
    ],
-   "last_batch": "2026-12-28T10:34:18+00:00",
+   "last_batch": "2026-12-28T10:46:30+00:00",
    "last_error": {},
    "need": true,
-   "prog": 525,
+   "prog": 538,
    "prog_day": "2026-12-28",
-   "ripe": [
-    "Astrae Oratio",
-    "星巴克马克杯"
-   ],
-   "sig": "9717b7e30981",
+   "ripe": [],
+   "sig": "139b52af9a25",
    "token_cap": 1000000,
-   "tokens_today": 672477,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 717772,
+   "why": "整理待ちの記事 5 件（4 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -658,12 +644,12 @@
    "runs": 12
   },
   "2026-12-28": {
-   "batches": 36,
-   "cr": 11545010,
-   "cw": 621970,
-   "in": 342,
-   "out": 50165,
-   "runs": 12
+   "batches": 37,
+   "cr": 12003242,
+   "cw": 665428,
+   "in": 358,
+   "out": 51986,
+   "runs": 13
   }
  }
 }
