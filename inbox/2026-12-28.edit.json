@@ -69,15 +69,24 @@
    "refs": [
     61
    ]
+  },
+  {
+   "headline": "成年人玩遊戲浪費時間？《GTA6》反派演員言論掀議",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    66
+   ]
   }
  ],
  "_covered": {
-  "GTA 6": 65,
-  "漫威电影": 102,
-  "周杰伦": 22,
-  "ILLIT": 39,
+  "GTA 6": 74,
+  "漫威电影": 111,
+  "周杰伦": 26,
+  "ILLIT": 42,
   "哈利波特剧集": 26,
-  "三星手机": 38,
+  "三星手机": 41,
   "MMORPG 新作": 6,
   "星巴克马克杯": 3,
   "The Mandalorian": 3,
@@ -90,7 +99,8 @@
   "FROM": 2,
   "ぐでたま": 2,
   "gelato pique": 1,
-  "Vaundy": 1
+  "Vaundy": 1,
+  "あつ森": 3
  },
  "漫威电影": [
   {
@@ -101,7 +111,8 @@
    "refs": [
     4,
     6,
-    47
+    47,
+    103
    ],
    "image": "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768"
   },
@@ -183,7 +194,8 @@
     98,
     100,
     102,
-    101
+    101,
+    106
    ]
   },
   {
@@ -205,6 +217,15 @@
    "weight": "normal",
    "refs": [
     75
+   ]
+  },
+  {
+   "headline": "How Avengers: Doomsday's Ending Twist Could Restore An Iconic Part Of Scarlet Witch's Story",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    108
    ]
   }
  ],
@@ -228,7 +249,8 @@
    "refs": [
     1,
     9,
-    21
+    21,
+    25
    ]
   },
   {
@@ -238,6 +260,15 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "杜哥被周杰伦坑到反向砍价",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    26
    ]
   }
  ],
@@ -287,7 +318,8 @@
    "refs": [
     36,
     35,
-    37
+    37,
+    41
    ],
    "event": {
     "date": "2026-12-30",
@@ -308,6 +340,15 @@
     "label": "ライブ",
     "place": "ベルーナドーム"
    }
+  },
+  {
+   "headline": "ILLIT 誹謗中傷巡り事務所が声明 メンバーへの危害予告などの法的対応実施",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    42
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -427,7 +468,9 @@
     18,
     29,
     33,
-    37
+    37,
+    39,
+    41
    ]
   },
   {
@@ -748,6 +791,26 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "【あつ森】釣り大会2027｜開催日・景品一覧と効率的なポイントの稼ぎ方",
+   "highlight": "釣り大会2027",
+   "blurb": "釣り大会2027の開催日・景品一覧とポイントの稼ぎ方をまとめた攻略記事。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "「あつ森」風の心地よいヨット航海アドベンチャー「A Short Sail」が公開",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ]

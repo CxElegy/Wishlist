@@ -814,7 +814,13 @@
  "https://cdn.gamemeca.com/gmdata/0001/786/472/gm901739_thumb___.webp": {
   "w": 1200,
   "h": 670,
-  "target": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cdn.gamemeca.com/gmdata/0001/786/475/gm426831_thumb_____.webp": {
+  "w": 1200,
+  "h": 670,
+  "target": 1280,
   "v": 3
  },
  "https://cdn.gameple.co.kr/news/photo/202612/217329_252454_543.png": {
@@ -859,6 +865,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://cdn.mainichi.jp/vol1/2026/12/28/20261228s10041000235000p/0c10.jpg?1": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725752_776280_3320_v150.jpg": {
@@ -6295,6 +6307,12 @@
   "target": 720,
   "v": 3
  },
+ "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/04/09164723/ca78e36ce036796d535542a706faab0a.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://times-abema.ismcdn.jp/mwimgs/a/5/1200w/img_a5d78e433f7910b59635485ef7c3de7a1790307.jpg": {
   "w": 1200,
   "h": 1696,
@@ -7992,12 +8010,6 @@
   "target": 1280,
   "v": 3
  },
- "https://www.hotspawn.com/wp-content/uploads/2026/12/best-items-in-midway-of-madness.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
  "https://www.icloudnews.net/uploadfile/20261223/202612231810301674.webp": {
   "w": 750,
   "h": 563,
@@ -8158,12 +8170,6 @@
  "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA-6-runs-natively-on-Steam-Deck.jpg": {
   "w": 2500,
   "h": 1875,
-  "target": 1280,
-  "v": 3
- },
- "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/NexusModsGTA6Banner.jpg": {
-  "w": 2000,
-  "h": 1500,
   "target": 1280,
   "v": 3
  },
