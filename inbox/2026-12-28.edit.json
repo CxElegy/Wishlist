@@ -74,18 +74,18 @@
  "_covered": {
   "GTA 6": 65,
   "漫威电影": 102,
-  "周杰伦": 19,
+  "周杰伦": 22,
   "ILLIT": 39,
-  "哈利波特剧集": 22,
+  "哈利波特剧集": 26,
   "三星手机": 38,
-  "MMORPG 新作": 3,
+  "MMORPG 新作": 6,
   "星巴克马克杯": 3,
   "The Mandalorian": 3,
   "猫用品": 4,
   "dota2": 5,
   "A2O LITE": 3,
   "チェーンソーマン": 4,
-  "滑雪": 11,
+  "滑雪": 14,
   "绝区零": 7,
   "FROM": 2,
   "ぐでたま": 2,
@@ -227,7 +227,8 @@
    "weight": "normal",
    "refs": [
     1,
-    9
+    9,
+    21
    ]
   },
   {
@@ -320,7 +321,8 @@
     2,
     9,
     11,
-    16
+    16,
+    23
    ],
    "image": "https://cdn.hk01.com/di/media/images/dw/20261227/1213904860596932608908426.png/3fBD54J-_SRJcJGALPkWGQSD2wXtMc3a_qCo3P6gqNw?v=w1280r16_9"
   },
@@ -370,6 +372,19 @@
    "refs": [
     21
    ]
+  },
+  {
+   "headline": "How many episodes are in the first season of HBO's Harry Potter? Eight, with the finale February 7",
+   "highlight": "finale February 7",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    25
+   ],
+   "event": {
+    "date": "2027-02-07",
+    "label": "最終話"
+   }
   }
  ],
  "三星手机": [
@@ -457,6 +472,24 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "オープンワールドMMO新作『ラグナロク：ニューワールド』テスター募集",
+   "highlight": "テスター募集",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Crimson Desert developer Pearl Abyss' next game is reportedly a \"Desert MMO\"",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ],
@@ -620,7 +653,8 @@
    "weight": "normal",
    "refs": [
     8,
-    9
+    9,
+    13
    ]
   },
   {
