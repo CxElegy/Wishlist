@@ -1575,6 +1575,12 @@
   "target": 720,
   "v": 3
  },
+ "https://helios-i.mashable.com/imagery/articles/05OKBpnHbODYCm0570JtisX/hero-image.fill.size_1200x675.v1795281828.png": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://hermes.media.static.aol.com/media/2026/12/19/85da5f0a-c137-32f8-bde4-66686449d4ce/212b6b89-97ea-4e9d-ac71-c1c8789ce39b.jpg": {
   "w": 3840,
   "h": 2560,
@@ -1603,6 +1609,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://i.iheart.com/v3/re/assets.getty/6b2ff3cdc39d9bdc37890320?ops=gravity(%22north%22),fit(1200,675),quality(65)": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://i.kobe-np.co.jp/news/society/202612/img/a_21179012.jpg": {
@@ -1901,12 +1913,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2hYSyo.img": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iSM69.img": {
   "w": 3840,
   "h": 2160,
@@ -2153,6 +2159,12 @@
  "https://img.biggo.com/opOEVXXGp4O5-fC8BKpu1TxljN0_J2v8RSVInAEcQrE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2RhNzMyY2M1LWRiOGUtNDNmOS05ZDU4LWE1YThhMGU2NzhmY18xNzk4MTQyMzkyX2RlZmF1bHQud2VicA.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.biggo.com/tFrIqF9bh5Ek5CiJkfsheS13ic58Geg5OmNcUU35Ixc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTA0L2p5LWl1NTBCTlpZQ1RURHZYc3NTXzE3NzY5NzA3NDFfZGVmYXVsdC5qcGc.jpg": {
+  "w": 1024,
+  "h": 576,
   "target": 720,
   "v": 3
  },
@@ -5099,12 +5111,6 @@
   "w": 1920,
   "h": 1080,
   "target": 1280,
-  "v": 3
- },
- "https://people.com/thmb/V8_FA4M5G-UrZn_R_LE88R6KCcw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/harry-potter-series-cast-dae595eeaf9d456fbccc2442af0adbe8.jpg": {
-  "w": 1500,
-  "h": 1000,
-  "target": 720,
   "v": 3
  },
  "https://people.com/thmb/bX-aiAptvR9yzyWqJwM1DJSy4k0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Harry-Potter-set-visit-2-112426-e13ab358fb0347f8aa2691d88e7f1b4a.jpg": {
