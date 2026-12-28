@@ -660,6 +660,57 @@
    0.52
   ]
  },
+ "https://cdn.duckhub.co.kr/news/photo/202612/3206_14684_2019.jpg": {
+  "w": 600,
+  "h": 590,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.433,
+  "local": "pics/f4b6b942f9852581.webp",
+  "out": [
+   1280,
+   1259
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    9,
+    13,
+    17,
+    11,
+    9,
+    8,
+    11,
+    6,
+    3,
+    2,
+    4
+   ],
+   [
+    0,
+    6,
+    9,
+    7,
+    11,
+    12,
+    16,
+    19,
+    7,
+    3,
+    6,
+    5
+   ]
+  ],
+  "c": "#6e645e",
+  "k": [
+   0.14,
+   0.517,
+   0.358,
+   0.688
+  ],
+  "p": null
+ },
  "https://cdn.ebn.co.kr/news/photo/202612/1735172_772409_2756.jpg": {
   "w": 600,
   "h": 422,
@@ -1968,6 +2019,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2krYlJ.img": {
   "w": 1000,
   "h": 669,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kt71p.img": {
+  "w": 1456,
+  "h": 819,
   "target": 1280,
   "v": 3
  },
@@ -7168,6 +7225,12 @@
  "https://www.fashion-press.net/img/news/155171/top.jpg?1798163489": {
   "w": 1500,
   "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245": {
+  "w": 1600,
+  "h": 1067,
   "target": 1280,
   "v": 3
  },

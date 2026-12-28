@@ -1,10 +1,10 @@
 {
- "admin": "ddf5cb6a9a73",
- "admin-ai": "bdd2869bbfde",
+ "admin": "d123c07e60d1",
+ "admin-ai": "1f6509cd8fce",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "30f69cdc"
+   "1df1b114"
   ],
   "tokens": [
    "AI 編集のトークン",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "b962ab3a9e8f",
+ "admin-emblem": "07475849a007",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "3cba8199"
+   "fb01250d"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "8d825df4e971",
+ "admin-now": "5a98da042b42",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "35516c5e"
+   "6a70bf35"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "ff7f3da9"
   ]
  },
- "admin-system": "08bdd951a92a",
+ "admin-system": "25720cbb9295",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "e681b51c"
+   "78d7caf0"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,7 +74,7 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "ad9c10ce"
+   "ad4e8dcb"
   ]
  },
  "admin_marks": {},
@@ -93,11 +93,11 @@
    "6bb15c45"
   ]
  },
- "index": "dad244055c49",
+ "index": "ed91edddd957",
  "index_marks": {
   "front": [
    "トップ",
-   "8705f2b8"
+   "2dca4c2e"
   ],
   "picks": [
    "気になるかも？",
@@ -133,7 +133,7 @@
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
-   "f74eafbb"
+   "2cf011b2"
   ],
   "w-6676e624": [
    "三星手机",
@@ -157,7 +157,7 @@
   ],
   "w-bf928230": [
    "Astrae Oratio",
-   "6a3db5ef"
+   "721a9a3d"
   ],
   "w-c1c3e0ed": [
    "BLEACH Mirrors High",
@@ -196,6 +196,6 @@
    "af885073"
   ]
  },
- "updated": "12.29 03:39",
- "wishlist": "71d6e7a81c5c"
+ "updated": "12.29 03:45",
+ "wishlist": "44fe1c826bef"
 }

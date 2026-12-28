@@ -1,22 +1,24 @@
 {
  "date": "2026-12-29",
- "edit_sig": "c94a37362e62",
+ "edit_sig": "2881d46412ad",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 1,
-     "source": "www.duckhub.co.kr",
-     "title": "히얼스 바이킹! 엔씨 '아스오라' 도끼를 든 유학생 '시그리드 울브헤른' 공개",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52NGlmcFB0emFUYUJzWnlxMXNJVllaNmVadXhXczBRUGpYNGN1cHI4cGczMzVaa2g2clVrdUxSd0NqS2lUSjUwemVRaFVFQ2xhdE14V3F6QmVsT0N6bnhDWkJBZHR3OEZzZkE?oc=5"
+     "headline": "히얼스 바이킹! 엔씨 '아스오라' 도끼를 든 유학생 '시그리드 울브헤른' 공개",
+     "highlight": "",
+     "image": "https://cdn.duckhub.co.kr/news/photo/202612/3206_14684_2019.jpg",
+     "image_via": "og:image",
+     "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3206",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",
@@ -508,24 +510,29 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Starbucks Japan's zodiac lineup: a ballerina bear in a sheep suit, a tiny espresso mug and the first zodiac reusable cup.",
      "date": "2026-12-28",
-     "n": 1,
-     "source": "Pirates & Princesses on MSN",
-     "title": "Starbucks Japan's year of the sheep mugs are adorable",
-     "url": "https://www.msn.com/en-us/news/other/starbucks-japans-year-of-the-sheep-mugs-are-adorable/ar-AA2ksyaD"
+     "headline": "Starbucks Japan's year of the sheep mugs are adorable",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kt71p.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/starbucks-japans-year-of-the-sheep-mugs-are-adorable/ar-AA2ksyaD",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-27",
-     "n": 2,
-     "source": "LINE TODAY",
-     "title": "討論牆 | 可愛爆擊！超萌虎寶寶、帥氣虎爺躍上 Starbucks 馬克杯身",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1aEJCeGp6VkNMSUxJSWE3blR5NVJFMDY3aFZvY21fMGtKdTEwaTRxRmRLVTRCMUU1ajdYWVFVSVFxamFENHBoelB6ZW5CUkJ4ZUJBbGZycnZ0dURISXpRUkdfcVE?oc=5"
+     "headline": "討論牆 | 可愛爆擊！超萌虎寶寶、帥氣虎爺躍上 Starbucks 馬克杯身",
+     "highlight": "",
+     "image": "https://today-obs.line-scdn.net/0hU_EYMU2oCnB4IB3NEaF1J0B2BgFLRhB5WkdFQQhwXElXDBgkTEFZE14kBFwFEUgnWBZBEVlwUBVXEhhxFg/w1200",
+     "image_via": "og:image",
+     "url": "https://today.line.me/tw/v3/posts/list/article/nX6YZoM",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
