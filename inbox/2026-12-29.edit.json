@@ -10,7 +10,9 @@
     18,
     12,
     10,
-    30
+    30,
+    44,
+    39
    ]
   },
   {
@@ -21,7 +23,10 @@
    "refs": [
     19,
     20,
-    31
+    31,
+    36,
+    37,
+    45
    ]
   },
   {
@@ -62,7 +67,8 @@
    "refs": [
     11,
     20,
-    21
+    21,
+    31
    ]
   },
   {
@@ -89,7 +95,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    34
    ]
   },
   {
@@ -115,7 +122,10 @@
     2,
     3,
     9,
-    1
+    1,
+    10,
+    13,
+    18
    ]
   },
   {
@@ -125,7 +135,36 @@
    "weight": "normal",
    "refs": [
     7,
-    5
+    5,
+    14,
+    20
+   ]
+  },
+  {
+   "headline": "Galaxy S27, S27+, S27 Pro, and S27 Ultra surface in new regulatory filings",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    17
+   ]
+  },
+  {
+   "headline": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
+   ]
+  },
+  {
+   "headline": "S27 Ultra tipped to miss out on yet another Ultra-worthy upgrade",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12
    ]
   }
  ],
@@ -161,17 +200,17 @@
   }
  ],
  "_covered": {
-  "漫威电影": 35,
-  "GTA 6": 29,
-  "三星手机": 9,
+  "漫威电影": 49,
+  "GTA 6": 44,
+  "三星手机": 21,
   "MMORPG 新作": 3,
   "周杰伦": 3,
   "星巴克马克杯": 2,
   "Astrae Oratio": 1,
-  "哈利波特剧集": 6,
+  "哈利波特剧集": 12,
   "A2O LITE": 2,
   "The Mandalorian": 2,
-  "dota2": 2,
+  "dota2": 9,
   "チェーンソーマン": 2,
   "猫用品": 1
  },
@@ -208,22 +247,25 @@
  ],
  "哈利波特剧集": [
   {
-   "headline": "Who’s in the cast of the new Harry Potter series on HBO, how many episodes are there and when are they released?",
-   "highlight": "",
-   "blurb": "HBO Max's Harry Potter series premiered with its first two episodes on Christmas Day; the piece covers cast, episode count and release schedule.",
+   "headline": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+   "highlight": "46.8 Million Viewers",
+   "blurb": "HBO's Harry Potter series drew 46.8 million viewers in its first three days, a new HBO premiere record that tops House of the Dragon.",
    "weight": "lead",
    "refs": [
-    2,
-    5
+    7,
+    9,
+    11,
+    8
    ]
   },
   {
-   "headline": "J.K.羅琳開嗆網友「哈利波特」新版黑人石內卜遭嫌太嫩",
+   "headline": "Who’s in the cast of the new Harry Potter series on HBO, how many episodes are there and when are they released?",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    2,
+    5
    ]
   },
   {
@@ -236,12 +278,12 @@
    ]
   },
   {
-   "headline": "HBO's Harry Potter Puts An End To A Long-Running Ron Weasley Theory",
+   "headline": "J.K.羅琳開嗆網友「哈利波特」新版黑人石內卜遭嫌太嫩",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    4
    ]
   },
   {
@@ -293,6 +335,28 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Dota 2 IESF WEC 2026結果：インドネシアが金メダル獲得",
+   "highlight": "インドネシアが金メダル",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "headline": "Dota 2 Midway of Madnessの最強ヒーローまとめ：ティア表",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8,
+    7
    ]
   }
  ],
