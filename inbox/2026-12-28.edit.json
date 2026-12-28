@@ -98,7 +98,7 @@
  "_covered": {
   "GTA 6": 112,
   "漫威电影": 160,
-  "周杰伦": 38,
+  "周杰伦": 41,
   "ILLIT": 64,
   "哈利波特剧集": 41,
   "三星手机": 71,
@@ -109,8 +109,8 @@
   "dota2": 9,
   "A2O LITE": 8,
   "チェーンソーマン": 8,
-  "滑雪": 19,
-  "绝区零": 11,
+  "滑雪": 23,
+  "绝区零": 15,
   "FROM": 2,
   "ぐでたま": 2,
   "gelato pique": 2,
@@ -289,7 +289,9 @@
    "weight": "lead",
    "refs": [
     2,
-    10
+    10,
+    39,
+    40
    ],
    "image": "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg"
   },
@@ -895,7 +897,8 @@
    "weight": "normal",
    "refs": [
     1,
-    18
+    18,
+    20
    ]
   },
   {
@@ -967,6 +970,15 @@
     16,
     17
    ]
+  },
+  {
+   "headline": "舞子スノーリゾート、12月28日シーズン営業開始！新スクールや新グルメ、客室リニューアルも",
+   "highlight": "12月28日シーズン営業開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    21
+   ]
   }
  ],
  "绝区零": [
@@ -996,7 +1008,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    10,
+    12
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero - Official Kafka Character Demo Trailer",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    15
    ]
   }
  ],

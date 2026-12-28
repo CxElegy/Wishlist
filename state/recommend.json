@@ -57,7 +57,6 @@
   "https://www.dualshockers.com/gta-6-mission-mami-knows-best/": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/de72fa465638ca91-gta-6-mami-knows-best.jpg?&fit=crop",
   "https://www.ftvnews.com.tw/news/detail/2026C28N10M1": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/835b633f-115c-46a9-b60f-0f1b5b80be56.jpg",
   "https://www.icloudnews.net/a/126520.html": "https://www.icloudnews.net/uploadfile/20261223/202612231810301674.webp",
-  "https://www.ign.com/videos/zenless-zone-zero-official-kafka-character-demo-trailer": "https://www.bing.com/th?id=ONUT.ht1kv1cq4H_fmk-IOKOJJQ&pid=News&w=1200",
   "https://www.koimoi.com/hollywood-news/lokis-tva-holds-the-key-to-fixing-the-mcu-heros-memories-in-avengers-secret-wars/": "https://www.bing.com/th?id=ONUT.kuY1UjjpL05Vp7XdLS9O_Q&pid=News&w=1200",
   "https://www.msn.com/en-us/entertainment/tv/leaked-mandalorian-praetorian-guard-images/vi-AA2khC2q": "https://www.bing.com/th?id=ONUT.Ucli_wVeq8b8os_1ovqr8g&pid=News&w=404",
   "https://www.msn.com/en-us/news/other/fans-weigh-in-on-the-new-harry-potter-tv-series-and-the-early-verdict-is-overwhelmingly-positive/ar-AA2ktzhA": "https://www.bing.com/th?id=ONUT.zCu4LqUbe4qjpDn3uytEuw&pid=News&w=1200",
@@ -70,6 +69,7 @@
   "https://www.sina.cn/gc/article/nkewzhs3021308.html": null,
   "https://www.sina.cn/gc/article/nkfqcif5267131.html": null,
   "https://www.sina.cn/news/article/comos_nkfrrkp4740426.html": null,
+  "https://www.sina.cn/news/detail/5381101741671609.html": "http://wx2.sinaimg.cn/middle/006gNTEUly1ikgk281ibuj32yu3r04qs.jpg",
   "https://www.sina.cn/news/detail/5381138558225322.html": "http://wx2.sinaimg.cn/middle/006ZneWLly1ikgoc7jzmej325n1dfnpg.jpg",
   "https://www.sina.cn/news/detail/5381212285703004.html": "http://wx4.sinaimg.cn/middle/006gNTEUly1ikgwrw7xvsj38aob287wv.jpg",
   "https://www.sohu.com/a/1118887557_123008854": "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650",
@@ -1022,27 +1022,6 @@
   },
   {
    "batch": 1,
-   "because": "绝区零",
-   "date": "2026-12-28",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.ht1kv1cq4H_fmk-IOKOJJQ&pid=News&w=1200",
-   "kind": "board",
-   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
-   "score": 8,
-   "source": "IGN",
-   "taste": [
-    [
-     "作品:绝区零",
-     8
-    ]
-   ],
-   "title": "Zenless Zone Zero - Official Kafka Character Demo Trailer",
-   "url": "https://www.ign.com/videos/zenless-zone-zero-official-kafka-character-demo-trailer",
-   "words": [],
-   "work": "绝区零"
-  },
-  {
-   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-28",
    "hits": [],
@@ -1063,7 +1042,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "GTA 6",
    "date": "2026-12-28",
    "hits": [],
@@ -1082,6 +1061,27 @@
    "url": "https://www.dualshockers.com/gta-6-mission-car-service/",
    "words": [],
    "work": "GTA 6"
+  },
+  {
+   "batch": 2,
+   "because": "绝区零",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "http://wx2.sinaimg.cn/middle/006gNTEUly1ikgk281ibuj32yu3r04qs.jpg",
+   "kind": "board",
+   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
+   "score": 8,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:绝区零",
+     8
+    ]
+   ],
+   "title": "把卡芙卡藏进屏幕里，让这束光陪你度过每一个夜晚|绝区零|卡芙卡|壁纸_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5381101741671609.html",
+   "words": [],
+   "work": "绝区零"
   },
   {
    "batch": 2,
@@ -1876,11 +1876,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1888,7 +1888,7 @@
    8
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ],
   [
@@ -1896,7 +1896,7 @@
    7
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ]
  ]
