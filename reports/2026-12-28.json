@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "edit_sig": "e6ec0935aba9",
+ "edit_sig": "8536a72f980b",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -769,26 +769,17 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 2,
-     "source": "rockinon.com",
-     "title": "【JAPAN最新号】ドームツアー、アジアツアー、怒涛のリリース──その渦中で、Vaundyに何が起きていたのか？ 2026年のすべてと、その先を語る年末ロングインタビュー！",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UXVIdS1JaEo4cmh4Zi02aGY3c0FkWHhKSkc0SF9hRHB4VE5Hc3NrT2ZDQUpfZ1Y3VExydzVJZEY4ZkZsM3h4bHpaWGY1WGNB?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-22",
-     "headline": "Vaundyのセトリ定番曲は？ライブ&フェス予習ガイド",
+     "blurb": "2026年のすべてとその先を語る年末ロングインタビュー。",
+     "date": "2026-12-28",
+     "headline": "【JAPAN最新号】ドームツアー、アジアツアー、怒涛のリリース──その渦中で、Vaundyに何が起きていたのか？",
      "highlight": "",
-     "image": "https://motoryokoblog.com/wp-content/uploads/2026/09/vaundy_8298_fv.png",
-     "image_via": "og:image",
-     "url": "https://motoryokoblog.com/?p=8298",
-     "weight": "hero"
+     "image": "https://rockinon.com/images/entry/width:1200/216492/1",
+     "image_via": "AI 挑选",
+     "url": "https://rockinon.com/news/detail/216492",
+     "weight": "lead"
     },
     {
      "blurb": "",
@@ -798,6 +789,16 @@
      "image": "https://shira-treat.com/wp-content/uploads/2026/12/vaundy-shiwaawase-kouhaku-1200.webp",
      "image_via": "og:image",
      "url": "https://shira-treat.com/vaundy-shiwaawase-kouhaku/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-22",
+     "headline": "Vaundyのセトリ定番曲は？ライブ&フェス予習ガイド",
+     "highlight": "",
+     "image": "https://motoryokoblog.com/wp-content/uploads/2026/09/vaundy_8298_fv.png",
+     "image_via": "og:image",
+     "url": "https://motoryokoblog.com/?p=8298",
      "weight": "normal"
     }
    ],
@@ -947,22 +948,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 4,
-     "source": "더팩트",
-     "title": "DAY6 영케이→A2O LITE, 'SBS 연기대상' 축하 무대 출격",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqRnNMU0RZZWtCWXBLaEtITXpqWVV3V0JUdEFpZXpUSkpyOXcwbUROUHZHMXlXRklieGo0cExCYm5MdmJEOVdJVkZ4OGR0NjRKSXprelBNZndZOEkz0gFXQVVfeXFMUEh4TlBKQW1FcGlOUHFpdGNuRlBsN3NXSm1Fc0d4bzlnSVY4aGdJQkE3X3JyOGo1Y0ZfeExqUHJtM0pxd2gwdTNHc3RyRGcxUGhrSldtNWFn?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 5,
-     "source": "bnt뉴스",
-     "title": "2026 SBS 연기대상, 영케이·베베·A2O LITE 출격",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Wdmo0QU1WTDBCUVlEYml6NGZuU2h6OTFXOTNHN1ZrWUVYR1dHUUdydk1vM28zdnUwVDJNSVBTSUZaU2hqdHJFZ0NtbmlBb0trdlRycnEtbUg5bFZ2dmktZXg2b0Q?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -983,6 +968,16 @@
      "image": "http://wx2.sinaimg.cn/middle/002I0yDzly1ikfow82de8j62zq28snpd02.jpg",
      "image_via": "正文图（本站保存）",
      "url": "https://www.sina.cn/news/detail/5380829962308128.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "DAY6 영케이→A2O LITE, SBS 연기대상 축하 무대 출격",
+     "highlight": "",
+     "image": "https://img.tf.co.kr/article/home/2026/12/28/202620591798418251.jpg",
+     "image_via": "og:image",
+     "url": "https://news.tf.co.kr/read/entertain/2405920.htm",
      "weight": "normal"
     }
    ],

@@ -92,14 +92,14 @@
   "The Mandalorian": 3,
   "猫用品": 4,
   "dota2": 5,
-  "A2O LITE": 3,
+  "A2O LITE": 5,
   "チェーンソーマン": 4,
   "滑雪": 14,
   "绝区零": 7,
   "FROM": 2,
   "ぐでたま": 2,
   "gelato pique": 1,
-  "Vaundy": 1,
+  "Vaundy": 3,
   "あつ森": 3
  },
  "漫威电影": [
@@ -619,6 +619,16 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "DAY6 영케이→A2O LITE, SBS 연기대상 축하 무대 출격",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4,
+    5
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -785,12 +795,31 @@
  ],
  "Vaundy": [
   {
+   "headline": "【JAPAN最新号】ドームツアー、アジアツアー、怒涛のリリース──その渦中で、Vaundyに何が起きていたのか？",
+   "highlight": "",
+   "blurb": "2026年のすべてとその先を語る年末ロングインタビュー。",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://rockinon.com/images/entry/width:1200/216492/1"
+  },
+  {
    "headline": "Vaundy「しわあわせ」は紅白で歌う？ママせか主題歌はいつの曲かとCD",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "Vaundyのセトリ定番曲は？ライブ&フェス予習ガイド",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
    ]
   }
  ],
@@ -802,7 +831,8 @@
    "weight": "lead",
    "refs": [
     2
-   ]
+   ],
+   "image": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/gamepedia/wp-content/uploads/sites/25/2020/04/09164723/ca78e36ce036796d535542a706faab0a.jpg"
   },
   {
    "headline": "「あつ森」風の心地よいヨット航海アドベンチャー「A Short Sail」が公開",
