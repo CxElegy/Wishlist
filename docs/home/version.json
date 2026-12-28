@@ -1,32 +1,32 @@
 {
- "admin": "53c3d5685fdd",
- "admin-ai": "08268f1a3366",
+ "admin": "32e12f300a73",
+ "admin-ai": "53de0ca1570d",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "ee953971"
+   "00f12066"
   ],
   "tokens": [
    "AI 編集のトークン",
    "735faa21"
   ]
  },
- "admin-boards": "1d2b9b5445e6",
+ "admin-boards": "6954594ade3b",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "7126c446"
+   "cad05c69"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "cfc3c7626858",
+ "admin-emblem": "4e46c3cf1a60",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "6fa15821"
+   "625a1b2a"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "e74a9771479e",
+ "admin-now": "859e8255574b",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "8d97a94f"
+   "d95b0e7a"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "986073f0"
+   "d44f4da3"
   ],
   "term-panel": [
    "ライブログ",
-   "08deba28"
+   "766292d9"
   ]
  },
- "admin-system": "74b6c752ebdf",
+ "admin-system": "ac69d0b24952",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "9b7481c4"
+   "b7c2e029"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "28f27b02"
+   "76fa238a"
   ]
  },
  "admin_marks": {},
- "heat": "49378944a0bf",
+ "heat": "b50aa7295ff9",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "1144d33e"
+   "6a85b11d"
   ],
   "ranking": [
    "ランキング",
-   "84a63eb5"
+   "85f8d6a5"
   ]
  },
- "index": "07c0548e02d4",
+ "index": "0308eb2dea85",
  "index_marks": {
   "front": [
    "トップ",
-   "c6df15f1"
+   "6c8b5db8"
   ],
   "picks": [
    "気になるかも？",
@@ -149,7 +149,7 @@
   ],
   "w-9cb26dba": [
    "FROM",
-   "a5458cfc"
+   "20d78916"
   ],
   "w-b867582f": [
    "あつ森",
@@ -165,11 +165,11 @@
   ],
   "w-c2dcfb63": [
    "MMORPG 新作",
-   "42e160ee"
+   "92ab8b42"
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "525038c6"
+   "e3ca4fb3"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -196,6 +196,6 @@
    "af885073"
   ]
  },
- "updated": "12.29 07:18",
+ "updated": "12.29 07:33",
  "wishlist": "44fe1c826bef"
 }
