@@ -70,9 +70,9 @@
   "https://www.sina.cn/news/article/comos_nkfksqx6848254.html": null,
   "https://www.sina.cn/news/article/comos_nkfsnqc4568233.html": null,
   "https://www.sina.cn/news/detail/5380799140729616.html": "http://wx3.sinaimg.cn/middle/007YB2EXly1ikflcvux5oj30oj0wpagn.jpg",
+  "https://www.sina.cn/news/detail/5381212285703004.html": "http://wx4.sinaimg.cn/middle/006gNTEUly1ikgwrw7xvsj38aob287wv.jpg",
   "https://www.sina.cn/news/detail/5381322088382947.html": "http://wx3.sinaimg.cn/middle/d585dc19gy1ikh9ezxyqnj21281eswwj.jpg",
   "https://www.sohu.com/a/1118887557_123008854": "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650",
-  "https://www.sohu.com/a/1120897258_120601925": "https://www.bing.com/th?id=ONUT.DOgCphuWfV3MNaBaBSAnzg&pid=News&w=1052",
   "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary": "https://www.bing.com/th?id=ONUT.35hZRnQOtOSBbpt8mGcBnA&pid=News&w=1200",
   "https://www.walkerland.com.tw/subject/view/426108": "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798088838672-9b1416a9e25b4d8bb5826b4983a441e8-850x446.webp",
   "https://www.walkerplus.com/article/124558/image692340.html": "https://news.walkerplus.com/article/124558/689796_615.jpg",
@@ -991,6 +991,27 @@
   },
   {
    "batch": 1,
+   "because": "绝区零",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "http://wx4.sinaimg.cn/middle/006gNTEUly1ikgwrw7xvsj38aob287wv.jpg",
+   "kind": "board",
+   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
+   "score": 8,
+   "source": "新浪网",
+   "taste": [
+    [
+     "作品:绝区零",
+     8
+    ]
+   ],
+   "title": "绝区零越南美食篇：灯笼下举杯的瞬间，连空气都变甜了|vioarry|绝区零|贺图|越南_新浪新闻",
+   "url": "https://www.sina.cn/news/detail/5381212285703004.html",
+   "words": [],
+   "work": "绝区零"
+  },
+  {
+   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-28",
    "hits": [
@@ -1019,7 +1040,7 @@
    "work": "猫用品"
   },
   {
-   "batch": 1,
+   "batch": 2,
    "because": "gelato pique",
    "date": "2026-12-28",
    "hits": [],
@@ -1142,27 +1163,6 @@
     "猫"
    ],
    "work": "猫用品"
-  },
-  {
-   "batch": 2,
-   "because": "绝区零",
-   "date": "2026-12-27",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.DOgCphuWfV3MNaBaBSAnzg&pid=News&w=1052",
-   "kind": "board",
-   "liked": "【ゼンゼロ】ヴェリナの評価とおすすめパーティ編成・凸効果【ゼンレスゾーンゼロ】",
-   "score": 8,
-   "source": "搜狐",
-   "taste": [
-    [
-     "作品:绝区零",
-     8
-    ]
-   ],
-   "title": "双坑玩家爽翻！崩铁X绝区零联动上线，哲铃兄妹、薇薇安全来了",
-   "url": "https://www.sohu.com/a/1120897258_120601925",
-   "words": [],
-   "work": "绝区零"
   },
   {
    "batch": 3,
@@ -1807,11 +1807,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1819,15 +1819,15 @@
    8
   ],
   [
-   "三星 Galaxy",
-   7
-  ],
-  [
    "galaxy",
    7
   ],
   [
    "作品:三星手机",
+   7
+  ],
+  [
+   "三星 Galaxy",
    7
   ]
  ]
