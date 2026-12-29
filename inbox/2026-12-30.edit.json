@@ -51,19 +51,20 @@
  ],
  "_covered": {
   "漫威电影": 49,
-  "GTA 6": 18,
+  "GTA 6": 31,
   "周杰伦": 13,
-  "三星手机": 10,
+  "三星手机": 15,
   "绝区零": 5,
   "チェーンソーマン": 4,
-  "哈利波特剧集": 4,
+  "哈利波特剧集": 9,
   "A2O LITE": 3,
   "ILLIT": 3,
   "dota2": 3,
   "Astrae Oratio": 2,
   "The Mandalorian": 2,
   "ぐでたま": 1,
-  "MMORPG 新作": 1
+  "MMORPG 新作": 5,
+  "滑雪": 4
  },
  "GTA 6": [
   {
@@ -96,7 +97,12 @@
    "refs": [
     15,
     12,
-    17
+    17,
+    20,
+    21,
+    23,
+    27,
+    28
    ]
   },
   {
@@ -109,12 +115,12 @@
    ]
   },
   {
-   "headline": "Someone Just Rebuilt GTA VI in C for PC, With One Huge Catch",
-   "highlight": "",
+   "headline": "Over 22 million a day: GTA 6 dominates Christmas week on PlayStation and Xbox, Alinea estimates",
+   "highlight": "Over 22 million a day",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    18
+    26
    ]
   }
  ],
@@ -152,7 +158,8 @@
    "blurb": "The release timeline for the Samsung Galaxy S27 series leaked today, hinting at a February 2027 launch date.",
    "weight": "lead",
    "refs": [
-    6
+    6,
+    11
    ],
    "image": "https://telecomtalk.info/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-release-timeline-leaked-1200x675.jpg"
   },
@@ -165,7 +172,8 @@
     3,
     4,
     2,
-    8
+    8,
+    12
    ]
   },
   {
@@ -175,7 +183,8 @@
    "weight": "normal",
    "refs": [
     1,
-    5
+    5,
+    13
    ]
   },
   {
@@ -194,6 +203,15 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  },
+  {
+   "headline": "Galaxy S27, S27 Plus, S27 Pro, and S27 Ultra could debut with two incredible new features",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    14
    ]
   }
  ],
@@ -253,7 +271,8 @@
    "weight": "lead",
    "refs": [
     1,
-    3
+    3,
+    9
    ]
   },
   {
@@ -271,7 +290,26 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    4,
+    5
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter series moved from a 2023 announcement to season two",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
+  },
+  {
+   "headline": "Harry Potter Fans Love How HBO Show Revives a Book Detail the Movies Completely Overlooked",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
    ]
   }
  ],
@@ -364,12 +402,69 @@
  ],
  "MMORPG 新作": [
   {
-   "headline": "[드로이얀M] 추억의 SF MMORPG 100만 기대 모았다",
+   "headline": "事前登録100万人達成、「Droiyan M」1月7日リリース",
+   "highlight": "1月7日リリース",
+   "blurb": "V5 GamesのモバイルMMORPG「Droiyan M」が2027年1月7日に正式リリースされる。",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ]
+  },
+  {
+   "headline": "카카오게임즈, 대형 MMO ‘오딘Q’ 한국·대만·일본 사전예약 시작",
+   "highlight": "사전예약 시작",
+   "blurb": "카카오게임즈의 대형 MMO ‘오딘Q’가 한국·대만·일본에서 사전예약을 시작했다.",
+   "weight": "hero",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Pixel MMORPG Drakantos launches in April 2027",
    "highlight": "",
    "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "待望の雪！上越妙高地域でスキー場がオープン",
+   "highlight": "スキー場がオープン",
+   "blurb": "上越妙高地域でスキー場が待望のオープンを迎えた。",
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "＜スキー場情報2026-2027＞ 妙高杉ノ原スキー場（新潟県妙高市）",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "＜スキー場情報 2026-2027＞ニュー･グリーンピア津南（新潟県津南町）",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "【画像】ノルンみなかみスキー場｜1日券は価格据え置き、平日・ナイターは駐車無料",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
