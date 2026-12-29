@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-29T06:22:31+00:00",
+ "changed": true,
+ "checked": "2026-12-29T07:12:42+00:00",
  "fired": {
   "at": "2026-12-29T06:22:31+00:00",
   "results": {
@@ -181,7 +181,11 @@
     "sig": "e87e7df2c933"
    },
    "items": [
+    "A2O LITE",
     "FROM",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "Vaundy",
     "dota2",
     "gelato pique",
@@ -192,22 +196,34 @@
     "lib:薬屋のひとりごと 第3期",
     "lib:貸した魔力は【リボ払い】で強制徴収",
     "lib:転生したら剣でした 第2期",
-    "周杰伦"
+    "チェーンソーマン",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "滑雪",
+    "猫用品"
    ],
-   "last_batch": "2026-12-29T04:42:43+00:00",
+   "last_batch": "2026-12-29T06:57:21+00:00",
    "last_error": {},
    "need": true,
-   "prog": 328,
+   "prog": 363,
    "prog_day": "2026-12-29",
    "ripe": [
-    "FROM",
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "Vaundy",
-    "dota2"
+    "gelato pique",
+    "周杰伦",
+    "哈利波特剧集",
+    "滑雪",
+    "猫用品"
    ],
-   "sig": "e87e7df2c933",
+   "sig": "22709cc93adc",
    "token_cap": 1000000,
-   "tokens_today": 398694,
-   "why": "整理待ちの記事 88 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 456837,
+   "why": "整理待ちの記事 150 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -667,12 +683,12 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 22,
-   "cr": 6176352,
-   "cw": 366038,
-   "in": 182,
-   "out": 32474,
-   "runs": 8
+   "batches": 26,
+   "cr": 7396302,
+   "cw": 419497,
+   "in": 218,
+   "out": 37122,
+   "runs": 9
   }
  }
 }
