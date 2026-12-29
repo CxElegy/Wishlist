@@ -47,6 +47,7 @@
   "https://news.tvbs.com.tw/entertainment/music/4072224": "https://www.bing.com/th?id=ONUT.mCwIzJymKIhYj-Ib8sW4aA&pid=News&w=800",
   "https://nypost.com/2026/12/26/us-news/masked-shoplifter-in-plastic-poncho-feasts-at-queens-starbucks-with-no-repercussions-life-in-a-democratic-city/": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153096276.jpg?quality=75&strip=all&w=1024",
   "https://rocketnews24.com/2026/12/29/2893942/": "https://www.bing.com/th?id=ONUT.ji8xHjybN2OybMTuNCILcQ&pid=News&w=640",
+  "https://sports.khan.co.kr/en/article/202612290748007/?utm_source=khan_rss&utm_medium=rss&utm_campaign=k-culture": "https://images.khan.co.kr/article/2026/12/29/news-p.v1.20261229.1ef8d4a2e81f46dfad6ab53197c32bf1_P1.jpg",
   "https://t.co/tqHYn6jmeX": null,
   "https://today.line.me/tw/v3/article/qo3Jkok": "https://today-obs.line-scdn.net/0h2KZSOvjBbWRnKnAxIpoSM198YRVUTHdtRRkkBkIsNwBCBi41CRg-Bxd6Z0gaTSo0RxsqVxItZFZPGCIyWw/w1200",
   "https://www.at-s.com/media/articles/anime/chainsaw-man-haishin/": null,
@@ -81,6 +82,7 @@
   "https://www.walkerplus.com/trend/matome/article/126356/image700371.html": "https://news.walkerplus.com/article/126356/700368_615.jpg",
   "https://www.walkerplus.com/trend/matome/article/64449/image359944.html": "https://news.walkerplus.com/article/64449/359930_615.jpg",
   "https://www.worldjournal.com/wj/story/121232/9967770": "https://www.bing.com/th?id=ONUT.LC_duhTWrdwo5X1TGUIAoA&pid=News&w=1200",
+  "https://www.youtube.com/watch?v=I4zOc05UpOM": "https://i2.ytimg.com/vi/I4zOc05UpOM/hqdefault.jpg",
   "https://xtrend.nikkei.com/atcl/contents/watch/00013/00603/?P=2&i_cid=nbpnxr_nextpage_child_nxr": "https://xtrend.nikkei.com/atcl/contents/watch/00013/00603/01_m.jpg"
  },
  "picks": [
@@ -1041,6 +1043,27 @@
   },
   {
    "batch": 2,
+   "because": "ILLIT",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "https://images.khan.co.kr/article/2026/12/29/news-p.v1.20261229.1ef8d4a2e81f46dfad6ab53197c32bf1_P1.jpg",
+   "kind": "board",
+   "liked": "李沅禧出席香奈儿活动",
+   "score": 8,
+   "source": "스포츠경향",
+   "taste": [
+    [
+     "作品:ILLIT",
+     6
+    ]
+   ],
+   "title": "After two breaks due to anxiety symptoms, Moka of ILLIT returns with a song",
+   "url": "https://sports.khan.co.kr/en/article/202612290748007/?utm_source=khan_rss&utm_medium=rss&utm_campaign=k-culture",
+   "words": [],
+   "work": "ILLIT"
+  },
+  {
+   "batch": 2,
    "because": "绝区零",
    "date": "2026-12-28",
    "hits": [],
@@ -1144,7 +1167,28 @@
    "work": "猫用品"
   },
   {
-   "batch": 2,
+   "batch": 3,
+   "because": "ILLIT",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "https://i2.ytimg.com/vi/I4zOc05UpOM/hqdefault.jpg",
+   "kind": "board",
+   "liked": "李沅禧出席香奈儿活动",
+   "score": 8,
+   "source": "YouTube · ILLIT",
+   "taste": [
+    [
+     "作品:ILLIT",
+     6
+    ]
+   ],
+   "title": "‘silent’ Covered by MOKA (full ver ➡️ ILLIT Youtube)",
+   "url": "https://www.youtube.com/watch?v=I4zOc05UpOM",
+   "words": [],
+   "work": "ILLIT"
+  },
+  {
+   "batch": 3,
    "because": "チェーンソーマン",
    "date": "2026-12-28",
    "hits": [],
@@ -1228,7 +1272,7 @@
    "work": "gelato pique"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "チェーンソーマン",
    "date": "2026-12-26",
    "hits": [],
@@ -1249,7 +1293,7 @@
    "work": "チェーンソーマン"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "周杰伦",
    "date": "2026-12-29",
    "hits": [],
@@ -1333,7 +1377,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "哈利波特剧集",
    "date": "2026-12-28",
    "hits": [],
@@ -1354,7 +1398,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "The Mandalorian",
    "date": "2026-12-28",
    "hits": [],
@@ -1438,7 +1482,7 @@
    "work": "A2O LITE"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "dota2",
    "date": "2026-12-29",
    "hits": [],
@@ -1459,7 +1503,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "dota2",
    "date": "2026-12-23",
    "hits": [],
@@ -1813,11 +1857,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
