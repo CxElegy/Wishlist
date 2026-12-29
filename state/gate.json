@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-29T03:37:08+00:00",
+ "changed": true,
+ "checked": "2026-12-29T03:48:23+00:00",
  "fired": {
   "at": "2026-12-29T03:37:08+00:00",
   "results": {
@@ -181,7 +181,6 @@
     "sig": "ac8ccf3d34a8"
    },
    "items": [
-    "A2O LITE",
     "FROM",
     "GTA 6",
     "ILLIT",
@@ -203,13 +202,12 @@
     "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-29T02:53:44+00:00",
+   "last_batch": "2026-12-29T03:43:19+00:00",
    "last_error": {},
    "need": true,
-   "prog": 273,
+   "prog": 283,
    "prog_day": "2026-12-29",
    "ripe": [
-    "A2O LITE",
     "GTA 6",
     "ILLIT",
     "MMORPG 新作",
@@ -218,10 +216,10 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "ac8ccf3d34a8",
+   "sig": "9b1caff5ca6d",
    "token_cap": 1000000,
-   "tokens_today": 328204,
-   "why": "整理待ちの記事 155 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 376580,
+   "why": "整理待ちの記事 145 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -681,12 +679,12 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 13,
-   "cr": 4452766,
-   "cw": 302982,
-   "in": 136,
-   "out": 25086,
-   "runs": 7
+   "batches": 14,
+   "cr": 4771810,
+   "cw": 349674,
+   "in": 148,
+   "out": 26758,
+   "runs": 8
   }
  }
 }
