@@ -306,11 +306,12 @@
   "猫用品": 1,
   "滑雪": 7,
   "绝区零": 8,
-  "gelato pique": 2,
+  "gelato pique": 4,
   "あつ森": 1,
   "ぐでたま": 1,
   "ILLIT": 21,
-  "FROM": 1
+  "FROM": 1,
+  "Vaundy": 2
  },
  "星巴克马克杯": [
   {
@@ -693,7 +694,26 @@
    ]
   }
  ],
- "gelato pique": [],
+ "gelato pique": [
+  {
+   "headline": "ジェラピケ×ドラゴンクエストで癒しレベルMAX【ジェラート ピケ】のふわもこルームウェア",
+   "highlight": "ドラゴンクエスト",
+   "blurb": "ジェラート ピケ×ドラゴンクエストのふわもこルームウェアがAmazonで購入可能に。",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "年内に買える福袋がずらり！『ミズノ』や『ジェラピケ』など、人気ブランドの福袋6選",
+   "highlight": "福袋",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
  "あつ森": [
   {
    "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトを買いそろえるチャンス！最大26％OFFで話題のタイトルがめちゃくちゃ安い！",
@@ -779,6 +799,26 @@
     1
    ],
    "image": "https://www.horrorgeeklife.com/wp-content/uploads/2026/06/Boyd-in-torn-clothing-looks-scared-in-the-From-Season-4-finale-1068x618.jpg"
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "『熱闘甲子園』の音楽フェス、“アーティスト×高校生”貴重コラボ続々 Da-iCE、ファンモン、Vaundy、スキマスイッチ",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "紅白歌合戦出演歌手の2026年フェス出演数ベスト10は？マカロニえんぴつ、Vaundy、FRUITS ZIPPERほか",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ]
 }
