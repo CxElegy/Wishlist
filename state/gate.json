@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-29T21:56:39+00:00",
+ "checked": "2026-12-29T22:18:02+00:00",
  "fired": {
   "at": "2026-12-29T21:25:34+00:00",
   "results": {
@@ -187,33 +187,27 @@
     "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "gelato pique",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
+    "lib:FINAL FANTASY VII REBIRTH",
     "lib:キャンプ",
     "lib:コーヒー",
-    "lib:ユニクロ",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
     "lib:ラーメン",
-    "lib:無印良品",
+    "lib:星野源",
+    "lib:筋トレ",
     "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
     "绝区零"
    ],
-   "last_batch": "2026-12-29T21:51:06+00:00",
+   "last_batch": "2026-12-29T22:12:25+00:00",
    "last_error": {},
    "need": true,
-   "prog": 222,
+   "prog": 233,
    "prog_day": "2026-12-30",
-   "ripe": [
-    "gelato pique",
-    "三星手机"
-   ],
-   "sig": "3bde1c1ac431",
+   "ripe": [],
+   "sig": "f0bb5bb460c1",
    "token_cap": 1000000,
-   "tokens_today": 196625,
-   "why": "整理待ちの記事 109 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 204580,
+   "why": "整理待ちの記事 90 件（13 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -681,11 +675,11 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 15,
-   "cr": 3870209,
-   "cw": 177172,
-   "in": 109,
-   "out": 19344,
+   "batches": 17,
+   "cr": 4486603,
+   "cw": 182781,
+   "in": 124,
+   "out": 21675,
    "runs": 3
   }
  }
