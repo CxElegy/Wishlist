@@ -1,32 +1,32 @@
 {
- "admin": "879cbb5b6fa5",
- "admin-ai": "7b0cc8310067",
+ "admin": "cbc79f5643dc",
+ "admin-ai": "e4e4e51024d7",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "7712e29a"
+   "368ff12b"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "bf208fa3"
+   "bb7c7f2b"
   ]
  },
- "admin-boards": "8f3c37e6fc1d",
+ "admin-boards": "7b86f684875a",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "895bd0fe"
+   "ed9cc8ea"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "5b23172c5b01",
+ "admin-emblem": "b88d88807714",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "b91c6f10"
+   "9d94ed0c"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "bdd0b8cff31a",
+ "admin-now": "6d1a9eab1cbc",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "82fbbb77"
+   "761a662a"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "661bc329"
+   "09f814ea"
   ]
  },
- "admin-system": "c6b102d2a64d",
+ "admin-system": "b402b9c32a3d",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "61e2c00b"
+   "a4dc3f06"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "90f61f41"
+   "d6829c00"
   ]
  },
  "admin_marks": {},
- "heat": "43d7f46f9085",
+ "heat": "f6204d21b716",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "801c0eb3"
+   "231ac861"
   ],
   "ranking": [
    "ランキング",
-   "d2503651"
+   "e0c9861e"
   ]
  },
- "index": "6791a329fd58",
+ "index": "f71fb6c1d1bb",
  "index_marks": {
   "front": [
    "トップ",
-   "2df8d448"
+   "0749ad2f"
   ],
   "picks": [
    "気になるかも？",
@@ -113,7 +113,7 @@
   ],
   "w-2309d720": [
    "ぐでたま",
-   "a463cb64"
+   "3b66f246"
   ],
   "w-34f2ed9f": [
    "GTA 6",
@@ -153,7 +153,7 @@
   ],
   "w-b867582f": [
    "あつ森",
-   "28dc7e38"
+   "7a1adf85"
   ],
   "w-bf928230": [
    "Astrae Oratio",
@@ -196,6 +196,6 @@
    "8db5a62e"
   ]
  },
- "updated": "12.29 09:24",
+ "updated": "12.29 09:28",
  "wishlist": "44fe1c826bef"
 }

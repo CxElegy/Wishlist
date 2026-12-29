@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "edit_sig": "7c12725a569f",
+ "edit_sig": "b26c7aa7485d",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -416,54 +416,20 @@
    }
   },
   {
-   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
-   "facts": [],
-   "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "山陰初出店『ジェラート ピケ』が10月30日シャミネ松江にオープン",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UjV4NDNESkRIUHdzTjloeDhDeWV3a2duYTBBNWdWMUpDMUUwSnpyMGdvM3lXSzZWOV8zQVBkc3pVSEJZVkp5SG5UZ3RxUUZHMEE?oc=5"
-    },
-    {
-     "date": "2026-12-23",
-     "n": 2,
-     "source": "Howl.Link",
-     "title": "【ウィンターセール30%OFF】【FURFUR×gelato pique】【即納】ファーファー FURFUR トップス 26秋冬 パウダーベアジャガードプルオーバー 長袖 ミドル丈 ルームウェア セットアップ ギフト ジェラピケ ジェラートピケ rwnt265007",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aNkFtQXhmdlg3dW1yaFlYWFV1MndQTnU2dWhFeXhZSnNyRWI4bk1OLVAzZ1l3d3NUMjd3?oc=5"
-    }
-   ],
-   "section": "好物",
-   "stories": [],
-   "subtitle": "ジェラート ピケ · ルームウェア",
-   "theme": {
-    "accent": "#EE8FA7",
-    "alt_accent": "#F4B6C6",
-    "alt_bg": "#BFE3DA",
-    "alt_fg": "#3F4F4B",
-    "bg": "#FFF6F3",
-    "fg": "#5A4049",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "「ぐでたまカフェ」が西武池袋本店に期間限定でオープン。",
      "date": "2026-12-25",
-     "headline": "＜画像4 / 8＞「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
-     "highlight": "",
+     "headline": "「ぐでたまカフェ」が西武池袋本店に期間限定オープン！",
+     "highlight": "西武池袋本店に期間限定オープン",
      "image": "https://news.walkerplus.com/article/90965/509951_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/90965/image509956.html",
-     "weight": "hero"
+     "weight": "lead"
     }
    ],
    "subtitle": "Gudetama",
@@ -576,17 +542,19 @@
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "Amazonセールで、あつ森を含むNintendo Switchソフトが最大26％OFFに。",
      "date": "2026-12-28",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトを買いそろえるチャンス！最大26％OFFで話題のタイトルがめちゃくちゃ安い！【Amazonセール】",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YdVBCQ0dqZDBvVjd1bGNfeklwY0NfWkVKdnFoTy1lcDExWkpkLVJlR2NSdjlSVVNRZHBMUzBldUdERlV5UERuN19PVTdSQmltRDJDak5R0gFbQVVfeXFMT2Iwei1PZmI3Z21Qb2pNTThveHZGM1NsWnNfVThzeG1KOXBlSC1UR0tOQUFqakpMSVBhbG9SYTNZZ2NCWFR0SU9MX0dKaHhDSkhWdDRsVjBqQWRWaw?oc=5"
+     "headline": "あつ森に、桃鉄、マリオパーティも！Nintendo Switchソフトを買いそろえるチャンス！最大26％OFFで話題のタイトルがめちゃくちゃ安い！",
+     "highlight": "最大26％OFF",
+     "image": "https://news.walkerplus.com/article/1068055/10648734_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1068055/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -938,6 +906,31 @@
     "fg": "#F5F7F2",
     "font": "sans",
     "split": false
+   }
+  },
+  {
+   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
+   "facts": [],
+   "last": {
+    "date": "2026-12-28",
+    "headline": "スヌーピーの“とろける”ルームウェアで夏支度！ベビーから愛犬までそろうジェラート ピケ×PEANUTS新作を一挙紹介",
+    "url": "https://www.walkerplus.com/article/1407406/"
+   },
+   "name": "gelato pique",
+   "quiet": true,
+   "section": "好物",
+   "status": "10/20 Mrs. GREEN APPLE 联名发售 · 10/21 三丽鸥联名第 2 弾 · 福袋 2027 待公布（往年 10 月底抽选）",
+   "stories": [],
+   "subtitle": "ジェラート ピケ · ルームウェア",
+   "theme": {
+    "accent": "#EE8FA7",
+    "alt_accent": "#F4B6C6",
+    "alt_bg": "#BFE3DA",
+    "alt_fg": "#3F4F4B",
+    "bg": "#FFF6F3",
+    "fg": "#5A4049",
+    "font": "serif",
+    "split": true
    }
   },
   {
