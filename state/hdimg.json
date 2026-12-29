@@ -1152,6 +1152,12 @@
   "v": 3,
   "blur": 0.411
  },
+ "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/28/img_20261228060714_0d58bc0c.jpeg": {
+  "w": 1200,
+  "h": 676,
+  "target": 1280,
+  "v": 3
+ },
  "https://charalab.com/images/2026/12/261223_sanrio_-2.jpg": {
   "w": 700,
   "h": 583,
@@ -1434,12 +1440,6 @@
  "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-f8fb3c1ce399a0eadc41e9f465bdd3c4-20261223-e5cb7b.jpg": {
   "w": 1600,
   "h": 896,
-  "target": 1280,
-  "v": 3
- },
- "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40395/sections/114fdc456cf54d0e878d1bc40ddb16c7.png": {
-  "w": 1280,
-  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -1776,6 +1776,12 @@
  "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/UYdHzDbukqjixFA.webp": {
   "w": 1280,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://i.guim.co.uk/img/media/182384096282f9a81802039ea81e2be1ac4b81b4/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvZmlsdGVyLXVzLnBuZw&enable=upscale&s=b6a2d4a6eb7cf95360dc691d857eaa0d": {
+  "w": 1200,
+  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -2560,57 +2566,6 @@
   "target": 720,
   "v": 3
  },
- "https://img.hankyung.com/photo/202612/AA.46845326.1.jpg": {
-  "w": 300,
-  "h": 253,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.59,
-  "local": "pics/01f893e9e146b60e.webp",
-  "out": [
-   900,
-   759
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    12,
-    12,
-    14,
-    12,
-    8,
-    6,
-    8,
-    7,
-    7,
-    5,
-    3
-   ],
-   [
-    25,
-    8,
-    3,
-    9,
-    6,
-    1,
-    1,
-    1,
-    5,
-    7,
-    16,
-    17
-   ]
-  ],
-  "c": "#d9c9cf",
-  "k": [
-   0.007,
-   0.015,
-   0.989,
-   0.965
-  ],
-  "p": null
- },
  "https://img.huffingtonpost.com/asset/6b2a1b10180000ab9ed9be4a.jpeg?cache=yez1YzLDoB&ops=1200_630": {
   "w": 1200,
   "h": 630,
@@ -3126,6 +3081,12 @@
   "target": 720,
   "v": 3
  },
+ "https://jazznews.com.tw/wp-content/uploads/2026/12/20261229112725_0_387182.jpg?v=1798514845": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/2f543ca1601c8a6cf1f2186ce3911d9e.jpg": {
   "w": 1921,
   "h": 1081,
@@ -3463,6 +3424,12 @@
   "w": 850,
   "h": 446,
   "target": 1280,
+  "v": 3
+ },
+ "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798481679807-f501d5c3f7dd4b1e9d10b3a647158bed-850x446.webp": {
+  "w": 850,
+  "h": 446,
+  "target": 720,
   "v": 3
  },
  "https://media.wwdjapan.com/wp-content/uploads/2026/12/21175447/OGGG-6.jpg": {
@@ -4290,6 +4257,62 @@
   "h": 410,
   "target": 720,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/211869/1303155_615.jpg": {
+  "w": 615,
+  "h": 411,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.465,
+  "local": "pics/9a5e4e00d94a6afa.webp",
+  "out": [
+   1280,
+   855
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    10,
+    14,
+    7,
+    9,
+    7,
+    9,
+    11,
+    8,
+    10,
+    9,
+    2
+   ],
+   [
+    10,
+    8,
+    8,
+    8,
+    15,
+    8,
+    12,
+    8,
+    6,
+    5,
+    5,
+    7
+   ]
+  ],
+  "c": "#837a6c",
+  "k": [
+   0.096,
+   0.364,
+   0.424,
+   0.428
+  ],
+  "p": [
+   0.406,
+   0.093,
+   0.881,
+   0.551
+  ]
  },
  "https://news.walkerplus.com/article/40701/210689_615.jpg": {
   "w": 615,
@@ -5458,12 +5481,6 @@
   "target": 1280,
   "v": 3
  },
- "https://ogre.natalie.mu/media/news/eiga/2026/1224/Ghibli_202612_02.jpg?impolicy=ogp_face_crop": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://ogre.natalie.mu/media/news/music/2026/1223/nhkkouhaku2026_DreamEntertainmentShow.jpg?impolicy=ogp_face_crop": {
   "w": 1200,
   "h": 630,
@@ -6096,6 +6113,13 @@
   "h": 431,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/1/4/5/d/145dac25fbb2eb63cf86ab64523f78f2_1.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.392
  },
  "https://static.sanyonews.jp/image/article/size1/1/d/a/d/1dad97aa188623c742c82d61b14668dd_1.jpg": {
   "w": 640,
@@ -7212,57 +7236,6 @@
    0.438
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.Ucli_wVeq8b8os_1ovqr8g&pid=News&w=404": {
-  "w": 404,
-  "h": 227,
-  "target": 720,
-  "v": 3,
-  "blur": 0.445,
-  "local": "pics/6b17d4aa2d40dc7a.webp",
-  "out": [
-   720,
-   405
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    7,
-    6,
-    8,
-    9,
-    15,
-    20,
-    8,
-    8,
-    9,
-    7,
-    1,
-    2
-   ],
-   [
-    6,
-    12,
-    12,
-    11,
-    10,
-    15,
-    13,
-    5,
-    3,
-    4,
-    4,
-    4
-   ]
-  ],
-  "c": "#171b15",
-  "k": null,
-  "p": [
-   0.209,
-   0.0,
-   0.681,
-   0.7
-  ]
  },
  "https://www.bing.com/th?id=ONUT.Z_wgwFKFMyHnwAuQkGdtDw&pid=News&w=1200": {
   "w": 700,
@@ -8579,12 +8552,6 @@
   "v": 3
  },
  "https://xtrend.nikkei.com/atcl/contents/18/00379/00006/top_m.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://xtrend.nikkei.com/atcl/contents/watch/00013/00603/01_m.jpg": {
   "w": 1280,
   "h": 720,
   "target": 1280,
