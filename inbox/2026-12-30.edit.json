@@ -52,7 +52,8 @@
  "_covered": {
   "漫威电影": 21,
   "GTA 6": 18,
-  "周杰伦": 13
+  "周杰伦": 13,
+  "三星手机": 10
  },
  "GTA 6": [
   {
@@ -131,6 +132,58 @@
     11,
     10,
     3
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Galaxy S27 Ultra Release Timeline Leaked Today",
+   "highlight": "Release Timeline Leaked",
+   "blurb": "The release timeline for the Samsung Galaxy S27 series leaked today, hinting at a February 2027 launch date.",
+   "weight": "lead",
+   "refs": [
+    6
+   ],
+   "image": "https://telecomtalk.info/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-release-timeline-leaked-1200x675.jpg"
+  },
+  {
+   "headline": "Galaxy S27 Ultraの3倍ズームはS26 Ultraより画質が悪化か",
+   "highlight": "3倍ズーム",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3,
+    4,
+    2,
+    8
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra vs S26 Ultra: what changes? Leaks point to a bigger battery, a new chip and fewer cameras",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    5
+   ]
+  },
+  {
+   "headline": "Galaxy S27 Ultra's 50MP 5x Zoom Camera Appears in Trade Records, Could be a Sony Sensor",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Samsung Galaxy S27 Ultra will have a bright red color unlike iPhone 18 Pro’s burgundy",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
    ]
   }
  ]
