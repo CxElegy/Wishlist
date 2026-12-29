@@ -797,12 +797,6 @@
   "target": 720,
   "v": 3
  },
- "https://biz.chosun.com/resizer/v2/GBQTGYJSGI3WIZJVGAZTKZTGME.jpg?auth=9579e6afdf90a5466d2f7ab23d11b5dc0f9efca6baed4702ccb3b118fe7c17e7&width=572&height=300&smart=true": {
-  "w": 572,
-  "h": 300,
-  "target": 720,
-  "v": 3
- },
  "https://biz.chosun.com/resizer/v2/HA4WIMLGMM4TKZLFGI2DMNJSMQ.jpg?auth=44e4fd6a0d8bf0208a648d57690ba472f60182e75f6364b4db48713004c50099&width=1200&height=630&smart=true": {
   "w": 1200,
   "h": 630,
@@ -2725,12 +2719,6 @@
    0.833
   ]
  },
- "https://img.mydaily.co.kr/photos/2026/12/29/2026122914550031433_x.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://img.opencritic.com/article/o/F0CZICxebDMYCA4FBRA42Ybfts2Rep4Z.jpg": {
   "w": 1600,
   "h": 900,
@@ -3979,12 +3967,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.358
- },
- "https://news.walkerplus.com/article/126356/700368_615.jpg": {
-  "w": 615,
-  "h": 923,
-  "target": 1280,
-  "v": 3
  },
  "https://news.walkerplus.com/article/1293808/15310204_615.jpg": {
   "w": 615,
@@ -7762,6 +7744,62 @@
   "h": 640,
   "target": 720,
   "v": 3
+ },
+ "https://www.chosun.com/resizer/v2/GA4WKOJXGM4GMNRSGJRWMODFGM.jpg?auth=fbeab7b012551a00970132ed91b9e8529e1a22424743f6d4aba85d004aa1433c&width=530&height=278&smart=true": {
+  "w": 530,
+  "h": 278,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.536,
+  "local": "pics/5aee298b6499fbf8.webp",
+  "out": [
+   1280,
+   671
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    0,
+    4,
+    9,
+    22,
+    21,
+    26,
+    12,
+    4,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    4,
+    4,
+    11,
+    12,
+    13,
+    12,
+    13,
+    12,
+    6,
+    5,
+    8
+   ]
+  ],
+  "c": "#bdbdc1",
+  "k": [
+   0.183,
+   0.115,
+   0.909,
+   0.726
+  ],
+  "p": [
+   0.263,
+   0.055,
+   0.706,
+   1.0
+  ]
  },
  "https://www.chosun.com/resizer/v2/MJTDMMZWG4ZWKMBYMFRDOYZQMU.jpg?auth=5ce0469032ee2bfcd94f77779e74d1526e0cb378d24ab35fc22c3f28b45b17fe&width=650&height=341&smart=true": {
   "w": 650,
