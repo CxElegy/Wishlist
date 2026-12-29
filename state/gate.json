@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-29T02:35:09+00:00",
+ "changed": true,
+ "checked": "2026-12-29T03:33:23+00:00",
  "fired": {
   "at": "2026-12-29T02:35:09+00:00",
   "results": {
@@ -181,34 +181,47 @@
     "sig": "9662163983fd"
    },
    "items": [
+    "A2O LITE",
     "FROM",
-    "The Mandalorian",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "星巴克马克杯",
+    "gelato pique",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ブラッククローバー 第2期",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:薬屋のひとりごと 第3期",
+    "lib:貸した魔力は【リボ払い】で強制徴収",
+    "lib:転生したら剣でした 第2期",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-29T01:52:39+00:00",
+   "last_batch": "2026-12-29T02:53:44+00:00",
    "last_error": {},
    "need": true,
-   "prog": 262,
+   "prog": 273,
    "prog_day": "2026-12-29",
    "ripe": [
-    "The Mandalorian",
-    "星巴克马克杯"
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "三星手机",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "sig": "9662163983fd",
+   "sig": "ac8ccf3d34a8",
    "token_cap": 1000000,
-   "tokens_today": 279201,
-   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 328204,
+   "why": "整理待ちの記事 155 件（21 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -668,12 +681,12 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 11,
-   "cr": 3530981,
-   "cw": 257094,
-   "in": 107,
-   "out": 22000,
-   "runs": 6
+   "batches": 13,
+   "cr": 4452766,
+   "cw": 302982,
+   "in": 136,
+   "out": 25086,
+   "runs": 7
   }
  }
 }
