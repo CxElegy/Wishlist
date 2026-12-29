@@ -299,57 +299,6 @@
    1.0
   ]
  },
- "http://wx2.sinaimg.cn/middle/006ZneWLly1ikhitb0c71j31wn0pu4qp.jpg": {
-  "w": 2000,
-  "h": 753,
-  "target": 720,
-  "v": 3,
-  "local": "pics/fab64b1d855b8038.webp",
-  "out": [
-   1280,
-   482
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    19,
-    4,
-    3,
-    1,
-    9,
-    7,
-    20,
-    2,
-    2,
-    2,
-    18,
-    13
-   ],
-   [
-    11,
-    13,
-    4,
-    11,
-    9,
-    5,
-    8,
-    10,
-    5,
-    10,
-    4,
-    11
-   ]
-  ],
-  "c": "#252831",
-  "k": [
-   0.362,
-   0.048,
-   0.994,
-   0.976
-  ],
-  "p": null
- },
  "http://wx3.sinaimg.cn/middle/007YB2EXly1ikflcvux5oj30oj0wpagn.jpg": {
   "w": 883,
   "h": 1177,
@@ -779,12 +728,6 @@
   "target": 720,
   "v": 3
  },
- "https://attach.setn.com/newsimages/2021/02/16/3028114-PH.jpg": {
-  "w": 618,
-  "h": 348,
-  "target": 720,
-  "v": 3
- },
  "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg": {
   "w": 1600,
   "h": 900,
@@ -970,12 +913,6 @@
  "https://cdn.essential-japan.com/wp-content/uploads/2026/12/ADATA-x-Chainsaw-Man-Collab-1.webp": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://cdn.ftvnews.com.tw/manasystem/FileData/News/835b633f-115c-46a9-b60f-0f1b5b80be56.jpg": {
-  "w": 1280,
-  "h": 720,
   "target": 720,
   "v": 3
  },
@@ -1782,6 +1719,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/whitemon-speaks-1wins-plans-25106.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://helios-i.mashable.com/imagery/articles/048dWCQuWAqP1o7OIGqcbU8/hero-image.fill.size_1200x675.v1791566381.jpg": {
   "w": 1199,
   "h": 675,
@@ -1884,16 +1827,16 @@
   "target": 720,
   "v": 3
  },
+ "https://ia.marieclaire.com.tw/assets/mc/202612/6B336EE1E52A91798532833.jpeg": {
+  "w": 1984,
+  "h": 1116,
+  "target": 1280,
+  "v": 3
+ },
  "https://image-cdn.netflixjunkie.com/msn/image/image_1798400997310.jpeg?width=1600": {
   "w": 1600,
   "h": 1067,
   "target": 1280,
-  "v": 3
- },
- "https://image.doctorbio.org/articles/01a2b9a2-d8a7-72a1-b3b1-6be9e1b58192/01a2b9a2-d496-72a0-a300-5aaed4e4e8c2.jpg": {
-  "w": 1200,
-  "h": 685,
-  "target": 720,
   "v": 3
  },
  "https://image.entabe.jp/upload/20261226/images/thumb_sweetsfuku1226.jpg": {
@@ -2988,6 +2931,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.www.corocoro.jp/chapter/53587.webp?h=zD6RuRgUESsNPc49bVSGSQ&e=1799193600": {
+  "w": 372,
+  "h": 248,
+  "target": 720,
+  "v": 3,
+  "blur": 0.466,
+  "local": "pics/f00f676d75a44886.webp",
+  "out": [
+   720,
+   480
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    8,
+    10,
+    11,
+    7,
+    7,
+    8,
+    5,
+    10,
+    10,
+    9,
+    8
+   ],
+   [
+    10,
+    9,
+    10,
+    9,
+    9,
+    8,
+    8,
+    6,
+    5,
+    8,
+    8,
+    8
+   ]
+  ],
+  "c": "#afafaf",
+  "k": [
+   0.016,
+   0.618,
+   0.102,
+   0.8
+  ],
+  "p": null
+ },
  "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222163300017_03_i_P4.jpg": {
   "w": 500,
   "h": 286,
@@ -3658,6 +3652,12 @@
   "w": 1200,
   "h": 630,
   "target": 720,
+  "v": 3
+ },
+ "https://news.videoland.com.tw/newsphoto/enews_202612291898_1DDAC5.webp": {
+  "w": 3000,
+  "h": 2001,
+  "target": 1280,
   "v": 3
  },
  "https://news.vocofm.com/wp-content/uploads/2026/12/wu-chun-jay-chou-yilan-camping-1024x682.jpg": {
@@ -5641,6 +5641,12 @@
   "v": 3,
   "blur": 0.305
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/29/59167_w1200.webp": {
+  "w": 1200,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510499190051144225_w500.webp": {
   "w": 500,
   "h": 675,
@@ -6073,9 +6079,9 @@
   "v": 3,
   "blur": 0.389
  },
- "https://static.life.tw/photo/origin/11HFQC4E6B0XCSSO4GC4S.jpeg": {
-  "w": 1200,
-  "h": 630,
+ "https://static.life.tw/photo/origin/11HFQC14D64L4WWC8SOKS.jpeg": {
+  "w": 4000,
+  "h": 4000,
   "target": 1280,
   "v": 3
  },
@@ -6929,6 +6935,12 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.7T1MC6Hy5Ue3ugyyyoP4Gw&pid=News&w=768": {
+  "w": 478,
+  "h": 700,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7031,15 +7043,15 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.Oak8LdyDFIhcNwUy-kgCTA&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.Mki-rhEcHT-hMIJhNccHeg&pid=News&w=650": {
+  "w": 650,
+  "h": 379,
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.QT62kaaR_-NBMG-iF51HOg&pid=News&w=550": {
-  "w": 550,
-  "h": 635,
+ "https://www.bing.com/th?id=ONUT.Oak8LdyDFIhcNwUy-kgCTA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7149,12 +7161,6 @@
    0.896,
    0.597
   ]
- },
- "https://www.bing.com/th?id=ONUT.Splb-sIk2N2ml0XcKqTDwQ&pid=News&w=800": {
-  "w": 700,
-  "h": 525,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.Tobj9rd_UYZw_dnJ4Is1Rg&pid=News&w=536": {
   "w": 536,
@@ -7530,6 +7536,12 @@
    0.668
   ]
  },
+ "https://www.bing.com/th?id=ONUT.ji8xHjybN2OybMTuNCILcQ&pid=News&w=640": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7585,12 +7597,6 @@
    0.734,
    0.886
   ]
- },
- "https://www.bing.com/th?id=ONUT.mFm3a_YgDJs2lImZGySIEQ&pid=News&w=550": {
-  "w": 550,
-  "h": 430,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.mwtI-Jcg0SqttcA7XH5elQ&pid=News&w=768": {
   "w": 699,
@@ -7804,6 +7810,12 @@
  "https://www.bing.com/th?id=ONUT.qDrkhW5_HWGqnzTcsNJ87Q&pid=News&w=677": {
   "w": 677,
   "h": 507,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.u7RrvMHbtl-pg_IGEJgVNQ&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -8552,12 +8564,6 @@
   "w": 600,
   "h": 464,
   "target": 720,
-  "v": 3
- },
- "https://x0.ifengimg.com/res/2026/F3D8A09E1A2763C1869D8E16BFCE16278AE47AA8_size158_w1080_h810.jpg": {
-  "w": 1080,
-  "h": 810,
-  "target": 1280,
   "v": 3
  },
  "https://xtrend.nikkei.com/atcl/contents/18/00379/00006/top_m.jpg": {
