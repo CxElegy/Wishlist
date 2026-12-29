@@ -782,6 +782,13 @@
   ],
   "p": null
  },
+ "https://cdn.duckhub.co.kr/news/photo/202612/3266_14906_1957.jpg": {
+  "w": 600,
+  "h": 338,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.389
+ },
  "https://cdn.ebn.co.kr/news/photo/202612/1735172_772409_2756.jpg": {
   "w": 600,
   "h": 422,
@@ -835,6 +842,12 @@
   "w": 800,
   "h": 562,
   "target": 720,
+  "v": 3
+ },
+ "https://cdn.gametoc.co.kr/news/photo/202612/114383_331170_303.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
   "v": 3
  },
  "https://cdn.hk01.com/di/media/images/dw/20261224/1212856716702519296190684.png/nxqV_8wrpoYS2m2upOmCoP7rwTr0fa5V670Qtuu9ELY?v=w1280r16_9": {
@@ -987,6 +1000,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cdn.thetab.com/uploads/2026/12/Ellissas-Featured-Images-2026-12-29T112441.347.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://cdn.thetab.com/uploads/2026/12/claudias-canva-chaos-viii-2026-12-23T165606.036.png": {
   "w": 1200,
   "h": 630,
@@ -1049,6 +1068,12 @@
   "v": 3
  },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Doctor-Doom.jpg?resize=2000,1125": {
+  "w": 2000,
+  "h": 1125,
+  "target": 1280,
+  "v": 3
+ },
+ "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Mans-Controversial-Ending-Has-Earned-It-a-Major-2026-Manga-Award.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
   "target": 1280,
@@ -1145,6 +1170,12 @@
   "w": 1024,
   "h": 683,
   "target": 1280,
+  "v": 3
+ },
+ "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg": {
+  "w": 500,
+  "h": 280,
+  "target": 720,
   "v": 3
  },
  "https://daebak.tokyo/wp-content/uploads/2026/12/thumb_2_thumb_2__20261223_222934.153_20261223_20261223.webp": {
@@ -2097,9 +2128,21 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kv0Z2.img": {
+  "w": 1920,
+  "h": 1153,
+  "target": 1280,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kvp5P.img": {
   "w": 1500,
   "h": 844,
+  "target": 720,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwCNU.img": {
+  "w": 640,
+  "h": 480,
   "target": 720,
   "v": 3
  },
@@ -2144,6 +2187,12 @@
   "w": 1024,
   "h": 576,
   "target": 720,
+  "v": 3
+ },
+ "https://img.cf.47news.jp/public/photo/496d8238510a6304414f8493e58b2d29/photo.jpg": {
+  "w": 1200,
+  "h": 800,
+  "target": 1280,
   "v": 3
  },
  "https://img.etnews.com/news/article/2026/10/21/cms_temp_stats_17925590561027839741.jpg": {
@@ -2492,12 +2541,6 @@
  "https://img.toy-people.com/member/179855171435_1200.jpg": {
   "w": 960,
   "h": 1200,
-  "target": 1280,
-  "v": 3
- },
- "https://img.toy-people.com/member/179855171575_1200.png": {
-  "w": 1200,
-  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -5153,6 +5196,12 @@
   "target": 720,
   "v": 3
  },
+ "https://shattered.io/wp-content/uploads/2026/12/fortnite-ranks-vs-dota-2-ranks-eight-tiers-each-one-real-gap-dec-29-img13.webp": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://shira-treat.com/wp-content/uploads/2026/12/vaundy-shiwaawase-kouhaku-1200.webp": {
   "w": 1200,
   "h": 675,
@@ -5232,6 +5281,52 @@
   "h": 267,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/5/b/9/f/5b9fdb04960f4adb5fad34cd6ba312b1_1.jpg": {
+  "w": 640,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.461,
+  "local": "pics/ab639b719980428f.webp",
+  "out": [
+   1280,
+   1280
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    9,
+    6,
+    6,
+    6,
+    5
+   ],
+   [
+    10,
+    11,
+    10,
+    9,
+    8,
+    10,
+    11,
+    9,
+    5,
+    6,
+    6,
+    6
+   ]
+  ],
+  "c": "#9a8564",
+  "k": null,
+  "p": null
  },
  "https://static.sanyonews.jp/image/article/size1/6/0/3/2/6032cfeacda3c113bcd011bb633901b5_1.jpg": {
   "w": 640,
@@ -5984,12 +6079,6 @@
   ],
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.5WJGP6EqpZ66ej3GRVVfPQ&pid=News&w=1024": {
-  "w": 700,
-  "h": 508,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.6NJqdAW5V2ynJ5yt_lySfA&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6443,12 +6532,6 @@
    0.827,
    0.827
   ]
- },
- "https://www.bing.com/th?id=ONUT.e-F_DfsvaLKY9UeIvPfF5A&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.fWyk6i0g2jZccPx9hlKwqg&pid=News&w=600": {
   "w": 600,
@@ -6965,6 +7048,62 @@
    1.0
   ]
  },
+ "https://www.chosun.com/resizer/v2/GY2DKMLEG4ZGMY3DMFRTCNLBMU.jpg?auth=67d5366441fb95fa23e9f3077f3a5a5cfd54ee96c5e96995eb98c00404a27c04&width=600&height=315&smart=true": {
+  "w": 600,
+  "h": 315,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.662,
+  "local": "pics/f6cdc0e9f1b8d1f1.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    5,
+    9,
+    8,
+    3,
+    6,
+    6,
+    8,
+    15,
+    15,
+    12,
+    5
+   ],
+   [
+    5,
+    10,
+    11,
+    11,
+    14,
+    13,
+    12,
+    7,
+    6,
+    4,
+    3,
+    3
+   ]
+  ],
+  "c": "#816f7c",
+  "k": [
+   0.508,
+   0.01,
+   0.718,
+   0.208
+  ],
+  "p": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ]
+ },
  "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg": {
   "w": 1200,
   "h": 800,
@@ -7104,6 +7243,12 @@
   "w": 2890,
   "h": 1599,
   "target": 720,
+  "v": 3
+ },
+ "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.jiji.com/news/handmade/special/feature/v4/photos/202108neco30/202108neco30_index3.jpg": {

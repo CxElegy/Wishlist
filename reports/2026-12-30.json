@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "9352ea65fa1d",
+ "edit_sig": "4f419a6c2b8b",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,17 +75,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "게임톡",
-     "title": "[드로이얀M] 추억의 SF MMORPG 100만 기대 모았다",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NVWpiZXhYZVBBdVdYY3hlTVJKaVdSRjY4RVc1dFpEdUViZDNReWZkdktQNWxEeW9pY2dFWXZTUlRLaktGa1FnRE9VRUpocURqdDJiN1ZtWE1GdS1fWWFKS3V6cnRCZjk4TGQzag?oc=5"
+     "headline": "[드로이얀M] 추억의 SF MMORPG 100만 기대 모았다",
+     "highlight": "",
+     "image": "https://cdn.gametoc.co.kr/news/photo/202612/114383_331170_303.jpg",
+     "image_via": "og:image",
+     "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114383",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",
@@ -198,38 +200,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "LINE TODAY",
-     "title": "哈利波特影集首播創紀錄 3天吸引逾4600萬人觀看 | 民視新聞網",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DMnJCTjBlZ1JmMS1OdmtlcUQwOGhEeUdPOGdJajl2eXhTTVZITkc4TWJnVm12LTd3UlRzYVdwR1RrT05fcFZSOGZyZEpkVDhoNEJBZk5R?oc=5"
+     "headline": "Harry Potter series shatters records at HBO within its first 3 days",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kv0Z2.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/harry-potter-series-shatters-records-at-hbo-within-its-first-3-days/ar-AA2kuhkd",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "Daily Times on MSN",
-     "title": "HBO's Harry Potter reveals deeper emotions behind Aunt PetuniaPublished on: December 29, 2026 2:36 PM",
-     "url": "https://www.msn.com/en-xl/asia/pakistan/hbos-harry-potter-reveals-deeper-emotions-behind-aunt-petuniapublished-on-december-29-2026-236-pm/ar-AA2kwWud"
+     "headline": "HBO's Harry Potter reveals deeper emotions behind Aunt Petunia",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwCNU.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-xl/asia/pakistan/hbos-harry-potter-reveals-deeper-emotions-behind-aunt-petuniapublished-on-december-29-2026-236-pm/ar-AA2kwWud",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 3,
-     "source": "USA TODAY on MSN",
-     "title": "Harry Potter series shatters records at HBO within its first 3 days",
-     "url": "https://www.msn.com/en-us/news/other/harry-potter-series-shatters-records-at-hbo-within-its-first-3-days/ar-AA2kuhkd"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 4,
-     "source": "The Tab",
-     "title": "The ages of the Harry Potter HBO cast vs their characters, as people spot glaring gaps",
-     "url": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps"
+     "headline": "The ages of the Harry Potter HBO cast vs their characters, as people spot glaring gaps",
+     "highlight": "",
+     "image": "https://cdn.thetab.com/uploads/2026/12/Ellissas-Featured-Images-2026-12-29T112441.347.jpg",
+     "image_via": "og:image",
+     "url": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
@@ -246,31 +249,29 @@
    "cover": "https://www.hybejapan.events/illit/press_start/images/ogp_smt_1200x630.png",
    "facts": [],
    "name": "ILLIT",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "日本レコード大賞で優秀作品賞を受賞したILLITのIROHAが、大賞を取れたら真っ先に伝えたい人について語った。",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "エンタメOVO",
-     "title": "MOKA（ILLIT）がSEKAI NO OWARI「silent」をカバー、映像にはファンとの再会のときめき",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6VkNKQkRadzhGQklMREZtSnM4V0lXVkV2elF1WUo1Q2RlNGJJZVpvZHBXRVNMV29hN1F5SGNWcE1HYkVpbFVXdnpPT1QwVTBob3RHekc2bjc1dlFMQ2g4?oc=5"
+     "headline": "レコ大優秀作品賞のILLIT、IROHAが大賞をとれたら真っ先に伝えたい人は 「いつもは離れていますが…」",
+     "highlight": "優秀作品賞",
+     "image": "https://img.cf.47news.jp/public/photo/496d8238510a6304414f8493e58b2d29/photo.jpg",
+     "image_via": "og:image",
+     "url": "https://www.47news.jp/15450704.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "47NEWS",
-     "title": "レコ大優秀作品賞のILLIT、IROHAが大賞をとれたら真っ先に伝えたい人は 「いつもは離れていますが…」",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1cTVEZVFXcWg5TnptclBjUERESmpTYlRKQ1JYZ253aTJuak51a3AtYXVRSW40SjF1QWpWeHNHM3lxWWpJMEx6ZFNFdw?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "https://www.ppss.kr/",
-     "title": "아일릿 모카, 세카이노 오와리 ‘silent’ 커버 공개",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BcGxtd1A4QXRpb01MVkdGQnA0WTNqdy1MdDRmMVM1dFl1SjlhQ0NqbkVERnRTMWxRMU92NTlCaXRwd1Jva3hWc3dNZ2p6ZEx6ZjhlQ1N3QU1STXBuVFYyNHFEZ3M?oc=5"
+     "headline": "MOKA（ILLIT）がSEKAI NO OWARI「silent」をカバー、映像にはファンとの再会のときめき",
+     "highlight": "",
+     "image": "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg",
+     "image_via": "og:image",
+     "url": "https://tvfan.kyodo.co.jp/music/news-music/1535774",
+     "weight": "normal"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "アイリット · 日本公演特别关注",
    "theme": {
     "accent": "#E8394F",
@@ -390,17 +391,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "あすから、サンリオキャラクターズ ガーデンカフェで夏季限定メニュー6品が登場。",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "【あすから】「サンリオキャラクターズ ガーデンカフェ」夏季限定メニューの6品が登場 定番人気の“ぐでたまかき氷”も",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FdGFLNFBuXzROcnFZRERPN3VVUDlLQWhGQ3FFQ2doR0h3ZXUySGY3VldfeGJFVjFiampBSnlTMi1lX0xkVUpZNFg3SmI5SVFyd2J4RkR6YUx0Tm5EQllyMUo2aU5iM3BtWG1hNlpxNGkzM1dn?oc=5"
+     "headline": "「サンリオキャラクターズ ガーデンカフェ」夏季限定メニューの6品が登場 定番人気の“ぐでたまかき氷”も",
+     "highlight": "あすから",
+     "image": "https://static.sanyonews.jp/image/article/size1/5/b/9/f/5b9fdb04960f4adb5fad34cd6ba312b1_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1946662?rct=oricon_geino&kw=.obig",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
@@ -423,43 +426,27 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "玩具人 TOY PEOPLE",
-     "title": "FuRyu Unveils New Chainsaw Man – The Movie: Reze Arc Figures, Including Apron Reze and Date Outfit Makima",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUYVFZd2RrNWlvVDNGSVlNSE43TXJUbXJJSlh0MGROZV9vNWdvVFhPcU10YUtnN0gwdTl2aE9Sc2RmSVFsV3d1cmE1ZWl1Q2lS?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 4,
-     "source": "ComicBook.com",
-     "title": "Chainsaw Man’s Controversial Ending Has Earned It a Major 2026 Manga Award",
-     "url": "https://comicbook.com/anime/feature/chainsaw-mans-controversial-ending-has-earned-it-a-major-2026-manga-award/"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "フリューが劇場版レゼ篇の新作フィギュア6種を発表。レゼ、マキマ デート服ver.などが登場。",
      "date": "2026-12-29",
-     "headline": "FuRyu 《劇場版鏈鋸人蕾潔篇》 多款新作模型預定咖啡廳蕾潔以及電影約會版便服真紀真即將登場！",
-     "highlight": "",
-     "image": "https://img.toy-people.com/member/179855171575_1200.png",
-     "image_via": "og:image",
-     "url": "https://www.toy-people.com/?p=118258",
-     "weight": "hero"
+     "headline": "フリュー『劇場版 チェンソーマン レゼ篇』新作フィギュア6種を発表！F:NEX レゼやマキマ デート服ver.などが登場",
+     "highlight": "新作フィギュア6種",
+     "image": "https://img.toy-people.com/member/179855171435_1200.jpg",
+     "image_via": "正文图（5 枚から）",
+     "url": "https://www.toy-people.com/jp/?p=118258",
+     "weight": "lead"
     },
     {
      "blurb": "",
      "date": "2026-12-29",
-     "headline": "フリュー『劇場版 チェンソーマン レゼ篇』新作フィギュア6種を発表！F:NEX レゼやマキマ デート服ver.などが登場",
+     "headline": "Chainsaw Man’s Controversial Ending Has Earned It a Major 2026 Manga Award",
      "highlight": "",
-     "image": "https://img.toy-people.com/member/179855171435_1200.jpg",
-     "image_via": "正文图（5 枚から）",
-     "url": "https://www.toy-people.com/jp/?p=118258",
-     "weight": "hero"
+     "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Chainsaw-Mans-Controversial-Ending-Has-Earned-It-a-Major-2026-Manga-Award.jpg?resize=2000,1125",
+     "image_via": "og:image",
+     "url": "https://comicbook.com/anime/feature/chainsaw-mans-controversial-ending-has-earned-it-a-major-2026-manga-award/",
+     "weight": "normal"
     }
    ],
    "subtitle": "チェンソーマン",
@@ -478,24 +465,19 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-29",
-     "n": 1,
-     "source": "WDW News Today",
-     "title": "Tower of Terror, Mickey Hockey & Cowboy, Mandalorian, and More Walt Disney World T-Shirts Now Available",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRkJqT2lyc3BDOF9MWGoyUHNTanB0X180bldBaTE2STBWN1c1OUwwTlZ0bWdXR2VqZ3ZZZXVkVzlUS3AzRGp4ME5XWkVNRVJhNHdCMm80OUZwLUJGSEJPblhHRkxPT1hrclBXWFNldXNCcjJZREZTY3NhTFJyWFd2eDBkOUVMUzlkdThRTDd6Ymc1RHNndlJTMUdROF8zaHI1a3RIOWdfR2ZDZnJBRlU3V1ZEdUFCbHkwQWxHd1R5RUVEalU?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 2,
-     "source": "Jedi News",
-     "title": "Mando and Grogu Escape Giant Ice Spiders | The Mandalorian | Official Clip",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWVQZEUtUVdtaDB5WHBXTnByeTNBcUVXZldIMTZVMlVtSDFXVUxjNEhLaFoyaG9UdTdsU0pYbXRjc2NBbW5qZDFmS2xzaTViR1JnMGFyUThyWU9JUUpNSUNSb0pzQjV3OUR4X0pITUp3WjBfcW9sYnlQY2d0R1FoWFE5Y1lDN09fd1dHZG9idFo0cGpvN01PTHZ5SVBLZm1vWUtGUEhuMUtuTmsyV2pRQnh6cUxhTTBKLUV3?oc=5"
+     "headline": "Mando and Grogu Escape Giant Ice Spiders | The Mandalorian | Official Clip",
+     "highlight": "",
+     "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg",
+     "image_via": "og:image",
+     "url": "https://www.jedinews.com/film-music-tv/articles/mando-and-grogu-escape-giant-ice-spiders-the-mandalorian-official-clip/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -595,31 +577,19 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-24",
-     "n": 1,
-     "source": "shattered.io",
-     "title": "Fortnite Ranks vs Dota 2: 8 Tiers Each, 1 Real Gap",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY1laLWpUQl8yNzgzaUh0MVlNd09pOFFYbUpRejFLRkgxOGk5b195Zmt6ZVZYNHplRlAtX2t2Wno4OFRrVTlvVGlfU3FsTWJHWHlFVlVEUjZWbUEtRTFOSjY5ZHFnYXpwWWlPWjhCcURSdnAwalVhMFc3c0UxaWNHWTgzOFRvLVBMZjlRMjBWRnpjOWxfbGxuOXF1SXg0dw?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 2,
-     "source": "新浪网",
-     "title": "今天去Dota1的活动明天在Dota2的比赛两个早起日٩(๑´0`๑)۶ ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tazJvb0dTZkhiMVlVcFhjNThmYjdlSW9Od2YyTXpPdUVMUzJSTU9kMnRKVXN4M1A3S2tBaER5TDdLZm1nTDNiM2N5QnhTYXBHaXU4aUdPTjdqN1BNTkRFQ1ZGYw?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "新浪网",
-     "title": "白天的霸气有点猛啊，刚带枫哥连赢两把！ 这把枫哥进了0-4的tk队伍 #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFbU4ya1N6b09tZDlpczNxNDU1UzlCMzljcWZoQWdUVTFwdXF5akdmNnpFcThZNUhYZVRabmZoRkR6TnZhUVhPOXFjMHFQTi02SklLR2t0QU9YeVVIUGRLZF90Yw?oc=5"
+     "headline": "Fortnite Ranks vs Dota 2: 8 Tiers Each, 1 Real Gap",
+     "highlight": "",
+     "image": "https://shattered.io/wp-content/uploads/2026/12/fortnite-ranks-vs-dota-2-ranks-eight-tiers-each-one-real-gap-dec-29-img13.webp",
+     "image_via": "og:image",
+     "url": "https://shattered.io/esports/fortnite-ranks-vs-dota-2-ranks-eight-tiers-each-one-real-gap-dec-29/",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "Dota 2",
    "theme": {
     "accent": "#E0503C",
@@ -636,31 +606,19 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
+   "section": "演出",
+   "stories": [
     {
+     "blurb": "MBC 芸能大賞でのA2O LITEのステージが話題に。",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "조선일보",
-     "title": "강승윤, 턱 빠진다..이수만 新걸그룹 'A2O LITE' 무대에 입이 떡 [순간포착]",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPakR2SHFpYXZuNk8wbDJLaGF6aWpERUU3ZUtPNlh0U3FsWUpNTFQ4RWxvTC0wQ0pGMVQwVmQ5Q1FfeWZxWkpJbXNBTjUwLWhpMHNYc3otMkZIcHlDLWpEbFo4LW9aNHhuYnNmSHNXUEU1WjZnRnpEWFpQMmZMVTUtVHZOZl9NR2MzX0tmeFItUQ?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 2,
-     "source": "조선일보",
-     "title": "イ・スマン新ガールズグループA2O LITEのステージにカン・スンユンも口あんぐり",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2FsdzVweUpLblZFSkw4QXNhZWY0aGtyeW1WQnNoMFhybWNNVXcxS0hUUWhNMjF3cnI0YnRLM2t4ZF8xa0NuVEVqWk1xWWhhOWthUVlXd3JQa0s1cnlESFZ6OC02YzBkY0R2b0FGMG5LMHhGYlBrUWZHSTVVdmxnd3ljbEZwV3lMMi1QZnVR?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 3,
-     "source": "Chosunbiz",
-     "title": "A2O LITE impresses stars with powerful awards show performance",
-     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/29/AWXRIMGG6ZF3TK3POVOY6DJRGY/"
+     "headline": "イ・スマン新ガールズグループA2O LITEのステージにカン・スンユンも口あんぐり",
+     "highlight": "",
+     "image": "https://www.chosun.com/resizer/v2/GY2DKMLEG4ZGMY3DMFRTCNLBMU.jpg?auth=67d5366441fb95fa23e9f3077f3a5a5cfd54ee96c5e96995eb98c00404a27c04&width=600&height=315&smart=true",
+     "image_via": "og:image",
+     "url": "https://www.chosun.com/jp-entame/entame-topics/2026/12/29/PFJMXLCJ3FAODPFN2DAATT6HKU/",
+     "weight": "lead"
     }
    ],
-   "section": "演出",
-   "stories": [],
    "subtitle": "",
    "theme": {
     "accent": "#B5285F",
@@ -677,24 +635,29 @@
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "www.duckhub.co.kr",
-     "title": "마법 지팡이 끝에 달린 참나뭇잎의 의미는? 엔씨 '아스오라' 드루이드 마법사 '아일라 피츠레이스' 공개",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYWNHM1ZpdEF4MldNWmlZMngzVnRQUnM4TlQtMWtkeTdSYXlYVEFpM3VGNnVZeVVtQTNVcl9DdTlBUVJKclpVcE01THNka2tUcU9fSDNTN1BDVFRqbHJURGlUQkJ4QktBN2c?oc=5"
+     "headline": "마법 지팡이 끝에 달린 참나뭇잎의 의미는? 엔씨 '아스오라' 드루이드 마법사 '아일라 피츠레이스' 공개",
+     "highlight": "드루이드 마법사",
+     "image": "https://cdn.duckhub.co.kr/news/photo/202612/3266_14906_1957.jpg",
+     "image_via": "og:image",
+     "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3266",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 2,
-     "source": "인벤",
-     "title": "[포토] 끝이 보이지 않는 거대함, '아스트라에 오라티오' AGF 2026 | 웹진 인벤",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXdNT2VhQ3plbmQxTjJHbzV6R0l5TUNDZ0FWbk1KblZzaTNVRDRiQ0JmVGo0YzBGSmwtTlliUlR4SFFjOUpySy1qTlp0Q05IMHBIdmxWNkdZSmFVc0g2VDhWU0ROQnRCUkxadkljcW9GTzBhMV9qSEY3UmpIbm1CSVo1M25BaUdESnpzbGVyZXdrMm8?oc=5"
+     "headline": "[포토] 끝이 보이지 않는 거대함, '아스트라에 오라티오' AGF 2026",
+     "highlight": "",
+     "image": "https://static.inven.co.kr/column/2026/12/04/news/i1557473777.jpg",
+     "image_via": "og:image",
+     "url": "https://m.inven.co.kr/webzine/wznews.php?iskin=vr&hashtag=%EC%97%94%EC%94%A8&p=2&c=324239",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "アストラエ・オラティオ",
    "theme": {
     "accent": "#C27270",

@@ -54,7 +54,16 @@
   "GTA 6": 18,
   "周杰伦": 13,
   "三星手机": 10,
-  "绝区零": 5
+  "绝区零": 5,
+  "チェーンソーマン": 4,
+  "哈利波特剧集": 4,
+  "A2O LITE": 3,
+  "ILLIT": 3,
+  "dota2": 3,
+  "Astrae Oratio": 2,
+  "The Mandalorian": 2,
+  "ぐでたま": 1,
+  "MMORPG 新作": 1
  },
  "GTA 6": [
   {
@@ -211,6 +220,156 @@
    "weight": "normal",
    "refs": [
     5
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "フリュー『劇場版 チェンソーマン レゼ篇』新作フィギュア6種を発表！F:NEX レゼやマキマ デート服ver.などが登場",
+   "highlight": "新作フィギュア6種",
+   "blurb": "フリューが劇場版レゼ篇の新作フィギュア6種を発表。レゼ、マキマ デート服ver.などが登場。",
+   "weight": "lead",
+   "refs": [
+    2,
+    1,
+    3
+   ]
+  },
+  {
+   "headline": "Chainsaw Man’s Controversial Ending Has Earned It a Major 2026 Manga Award",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "哈利波特影集首播創紀錄 3天吸引逾4600萬人觀看",
+   "highlight": "逾4600萬人觀看",
+   "blurb": "HBO 版『ハリー・ポッター』は初回3日間で約4680万人が視聴し、HBO の記録を更新。",
+   "weight": "lead",
+   "refs": [
+    1,
+    3
+   ]
+  },
+  {
+   "headline": "HBO's Harry Potter reveals deeper emotions behind Aunt Petunia",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "The ages of the Harry Potter HBO cast vs their characters, as people spot glaring gaps",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "イ・スマン新ガールズグループA2O LITEのステージにカン・スンユンも口あんぐり",
+   "highlight": "",
+   "blurb": "MBC 芸能大賞でのA2O LITEのステージが話題に。",
+   "weight": "lead",
+   "refs": [
+    2,
+    1,
+    3
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "レコ大優秀作品賞のILLIT、IROHAが大賞をとれたら真っ先に伝えたい人は 「いつもは離れていますが…」",
+   "highlight": "優秀作品賞",
+   "blurb": "日本レコード大賞で優秀作品賞を受賞したILLITのIROHAが、大賞を取れたら真っ先に伝えたい人について語った。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "MOKA（ILLIT）がSEKAI NO OWARI「silent」をカバー、映像にはファンとの再会のときめき",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    3
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Fortnite Ranks vs Dota 2: 8 Tiers Each, 1 Real Gap",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "마법 지팡이 끝에 달린 참나뭇잎의 의미는? 엔씨 '아스오라' 드루이드 마법사 '아일라 피츠레이스' 공개",
+   "highlight": "드루이드 마법사",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "[포토] 끝이 보이지 않는 거대함, '아스트라에 오라티오' AGF 2026",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "Mando and Grogu Escape Giant Ice Spiders | The Mandalorian | Official Clip",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "「サンリオキャラクターズ ガーデンカフェ」夏季限定メニューの6品が登場 定番人気の“ぐでたまかき氷”も",
+   "highlight": "あすから",
+   "blurb": "あすから、サンリオキャラクターズ ガーデンカフェで夏季限定メニュー6品が登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "[드로이얀M] 추억의 SF MMORPG 100만 기대 모았다",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]
