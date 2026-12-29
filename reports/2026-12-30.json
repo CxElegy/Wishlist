@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "18c917be3160",
+ "edit_sig": "9352ea65fa1d",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -551,45 +551,34 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/7fbfc23ba3a4d9600cc9ad13a62e1e1c4d46e879/header_alt_assets_4.jpg?t=1797493626",
    "facts": [],
    "name": "绝区零",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2026-12-29",
-     "n": 1,
-     "source": "小黑盒游戏 on MSN",
-     "title": "究极难绷，绝区零误发全新世界观PV，17秒黑屏视频",
-     "url": "https://www.msn.com/zh-cn/entertainment/%E5%90%8D%E4%BA%BA/%E7%A9%B6%E6%9E%81%E9%9A%BE%E7%BB%B7-%E7%BB%9D%E5%8C%BA%E9%9B%B6%E8%AF%AF%E5%8F%91%E5%85%A8%E6%96%B0%E4%B8%96%E7%95%8C%E8%A7%82pv-17%E7%A7%92%E9%BB%91%E5%B1%8F%E8%A7%86%E9%A2%91/ar-AA2ky1L9"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 2,
-     "source": "新浪网",
-     "title": "#绝区零# 시우: SiU: @ esiu3891 ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hdlpvYXVEcGlpSlg1ZmZ0US1xanpBb19JSXppOEV0LTR1MHl5a2NJQUZOMDdIekdQRnlPTnNkeDlfeXJzOGFYdkpCOEtjdDBtU0E1Rm5YWDU0akhWc1FaQ1RlRQ?oc=5"
-    },
-    {
+     "blurb": "Zenless Zone Zero premieres the Old Capital Reconstruction Plan lore teaser during its Version 3.5 Special Program.",
      "date": "2026-12-28",
-     "n": 3,
-     "source": "HappyGamer",
-     "title": "Zenless Zone Zero Premieres Its Old Capital Lore Teaser Dec. 30",
-     "url": "https://happygamer.com/zenless-zone-zero-old-capital-reconstruction-plan-teaser-202190/"
+     "event": {
+      "date": "2026-12-30",
+      "label": "PV公開"
+     },
+     "headline": "Zenless Zone Zero Premieres Its Old Capital Lore Teaser Dec. 30",
+     "highlight": "Dec. 30",
+     "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-premieres-its-old-capital-lore-teaser-dec-30.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://happygamer.com/zenless-zone-zero-old-capital-reconstruction-plan-teaser-202190/",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-24",
-     "n": 4,
-     "source": "Bluesky",
-     "title": "也是成功转移阵地了 #维琳娜 #cos #绝区零",
-     "url": "https://bsky.app/profile/qwqxxhtt.bsky.social/post/3n5g547req52x"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 5,
+     "headline": "《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！",
+     "highlight": "",
+     "image": null,
      "source": "新浪网",
-     "title": "《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！ 亲爱的绳匠，2027年的第一场线下相遇，期待有你的到来~",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhUE1JZVNFUkV1Yk9xZEctRzIweTZyWmlFYUlvRHNlSEtDajFGdG9Rc2ZCd3N3alVTa2tacUtUbVRGb2FYcktILUhuRFQ2THQ1Z3lHQjQ5aXRBaVdmNU9SSl9OTQ?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.sina.cn&sz=128",
+     "url": "https://www.sina.cn/news/detail/5379989857635320.html",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "ゼンレスゾーンゼロ",
    "theme": {
     "accent": "#A9898A",

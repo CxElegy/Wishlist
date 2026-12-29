@@ -53,7 +53,8 @@
   "漫威电影": 21,
   "GTA 6": 18,
   "周杰伦": 13,
-  "三星手机": 10
+  "三星手机": 10,
+  "绝区零": 5
  },
  "GTA 6": [
   {
@@ -184,6 +185,32 @@
    "weight": "normal",
    "refs": [
     9
+   ]
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "Zenless Zone Zero Premieres Its Old Capital Lore Teaser Dec. 30",
+   "highlight": "Dec. 30",
+   "blurb": "Zenless Zone Zero premieres the Old Capital Reconstruction Plan lore teaser during its Version 3.5 Special Program.",
+   "weight": "lead",
+   "refs": [
+    3,
+    1
+   ],
+   "event": {
+    "date": "2026-12-30",
+    "label": "PV公開"
+   },
+   "image": "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-premieres-its-old-capital-lore-teaser-dec-30.jpg"
+  },
+  {
+   "headline": "《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
    ]
   }
  ]
