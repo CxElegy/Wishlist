@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-29T00:18:44+00:00",
+ "changed": true,
+ "checked": "2026-12-29T01:18:23+00:00",
  "fired": {
   "at": "2026-12-29T00:18:44+00:00",
   "results": {
@@ -184,33 +184,26 @@
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "gelato pique",
-    "lib:King Gnu",
     "lib:SPY×FAMILY",
+    "lib:YOASOBI",
     "lib:スプラトゥーン3",
+    "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
     "lib:原神",
-    "lib:呪術廻戦",
     "lib:鬼滅の刃",
-    "あつ森",
-    "ぐでたま",
     "星巴克马克杯"
    ],
-   "last_batch": "2026-12-28T22:51:06+00:00",
+   "last_batch": "2026-12-29T00:24:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 189,
+   "prog": 194,
    "prog_day": "2026-12-29",
-   "ripe": [
-    "gelato pique",
-    "あつ森",
-    "ぐでたま"
-   ],
-   "sig": "2460ba2cc601",
+   "ripe": [],
+   "sig": "c86959b51767",
    "token_cap": 1000000,
-   "tokens_today": 173848,
-   "why": "整理待ちの記事 104 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 219699,
+   "why": "整理待ちの記事 100 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -670,12 +663,12 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 7,
-   "cr": 2350636,
-   "cw": 158610,
-   "in": 70,
-   "out": 15168,
-   "runs": 4
+   "batches": 8,
+   "cr": 2743831,
+   "cw": 202436,
+   "in": 84,
+   "out": 17179,
+   "runs": 5
   }
  }
 }
