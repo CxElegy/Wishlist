@@ -54,6 +54,7 @@
   "https://www.dualshockers.com/gta-6-mission-crosstown-traffic/": "https://static0.dualshockersimages.com/wordpress/wp-content/uploads/2026/12/7866c4718375b609-gta-6-crosstown-traffic.jpg?&fit=crop",
   "https://www.fashion-press.net/news/155248": "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245",
   "https://www.ftvnews.com.tw/news/detail/2026C28N10M1": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/835b633f-115c-46a9-b60f-0f1b5b80be56.jpg",
+  "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/": "https://www.bing.com/th?id=ONUT.ekFUXu0OvAfF9oOmZFH8tg&pid=News&w=1200",
   "https://www.hankyung.com/article/2026122414281": "https://img.hankyung.com/photo/202612/AA.46845326.1.jpg",
   "https://www.icloudnews.net/a/126520.html": "https://www.icloudnews.net/uploadfile/20261223/202612231810301674.webp",
   "https://www.msn.com/en-us/entertainment/tv/leaked-mandalorian-praetorian-guard-images/vi-AA2khC2q": "https://www.bing.com/th?id=ONUT.Ucli_wVeq8b8os_1ovqr8g&pid=News&w=404",
@@ -1042,6 +1043,39 @@
   },
   {
    "batch": 2,
+   "because": "三星手机",
+   "date": "2026-12-28",
+   "hits": [
+    "三星 Galaxy"
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.ekFUXu0OvAfF9oOmZFH8tg&pid=News&w=1200",
+   "kind": "board",
+   "liked": "갤럭시S27 프로·울트라, 최신 M16 OLED에 삼성 최초 DC 디밍까지 적용 전망",
+   "score": 8,
+   "source": "Gizmochina",
+   "taste": [
+    [
+     "galaxy",
+     7
+    ],
+    [
+     "三星 Galaxy",
+     7
+    ],
+    [
+     "作品:三星手机",
+     7
+    ]
+   ],
+   "title": "Galaxy S27, S27+, S27 Pro, and S27 Ultra surface in new regulatory filings",
+   "url": "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/",
+   "words": [
+    "galaxy"
+   ],
+   "work": "三星手机"
+  },
+  {
+   "batch": 2,
    "because": "猫用品",
    "date": "2026-12-28",
    "hits": [
@@ -1133,7 +1167,7 @@
    "work": "あつ森"
   },
   {
-   "batch": 2,
+   "batch": 3,
    "because": "Astrae Oratio",
    "date": "2026-12-27",
    "hits": [],
@@ -1238,7 +1272,7 @@
    "work": "周杰伦"
   },
   {
-   "batch": 3,
+   "batch": 4,
    "because": "A2O LITE",
    "date": "2026-12-29",
    "hits": [],
@@ -1343,7 +1377,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 4,
+   "batch": 5,
    "because": "The Mandalorian",
    "date": "2026-12-28",
    "hits": [],
@@ -1448,7 +1482,7 @@
    "work": "dota2"
   },
   {
-   "batch": 5,
+   "batch": 6,
    "because": "Vaundy",
    "date": "2026-12-22",
    "hits": [],
@@ -1781,11 +1815,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1793,15 +1827,15 @@
    8
   ],
   [
+   "galaxy",
+   7
+  ],
+  [
    "三星 Galaxy",
    7
   ],
   [
    "作品:三星手机",
-   7
-  ],
-  [
-   "galaxy",
    7
   ]
  ]
