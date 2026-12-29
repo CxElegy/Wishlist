@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-29T07:12:42+00:00",
+ "checked": "2026-12-29T07:21:02+00:00",
  "fired": {
   "at": "2026-12-29T06:22:31+00:00",
   "results": {
@@ -181,21 +181,19 @@
     "sig": "e87e7df2c933"
    },
    "items": [
-    "A2O LITE",
     "FROM",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ONE PIECE",
-    "lib:ブラッククローバー 第2期",
-    "lib:生徒会にも穴はある！",
-    "lib:薬屋のひとりごと 第3期",
-    "lib:貸した魔力は【リボ払い】で強制徴収",
-    "lib:転生したら剣でした 第2期",
+    "lib:ガンプラ",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ユニクロ",
+    "lib:ラーメン",
+    "lib:無印良品",
+    "lib:筋トレ",
+    "lib:観葉植物",
     "チェーンソーマン",
     "周杰伦",
     "哈利波特剧集",
@@ -203,16 +201,13 @@
     "滑雪",
     "猫用品"
    ],
-   "last_batch": "2026-12-29T06:57:21+00:00",
+   "last_batch": "2026-12-29T07:14:37+00:00",
    "last_error": {},
    "need": true,
-   "prog": 363,
+   "prog": 394,
    "prog_day": "2026-12-29",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
     "gelato pique",
     "周杰伦",
@@ -220,10 +215,10 @@
     "滑雪",
     "猫用品"
    ],
-   "sig": "22709cc93adc",
+   "sig": "2255effc9737",
    "token_cap": 1000000,
-   "tokens_today": 456837,
-   "why": "整理待ちの記事 150 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 465484,
+   "why": "整理待ちの記事 134 件（19 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -683,11 +678,11 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 26,
-   "cr": 7396302,
-   "cw": 419497,
-   "in": 218,
-   "out": 37122,
+   "batches": 29,
+   "cr": 7871179,
+   "cw": 426092,
+   "in": 230,
+   "out": 39162,
    "runs": 9
   }
  }
