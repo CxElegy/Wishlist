@@ -1,32 +1,32 @@
 {
- "admin": "a876d660ca36",
- "admin-ai": "1b5a63466f5a",
+ "admin": "4847fd62bdd6",
+ "admin-ai": "214009de2d39",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "358e656f"
+   "7e8ec458"
   ],
   "tokens": [
    "AI 編集のトークン",
    "c7944aa4"
   ]
  },
- "admin-boards": "8c46aec3f583",
+ "admin-boards": "21f3abfbd0f1",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "b3596755"
+   "046087f2"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "6077a0053e5b",
+ "admin-emblem": "16708ad99a40",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "ac0ed040"
+   "e5fe10ed"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "b63b3ca746b0",
+ "admin-now": "20e5f635bd37",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "18d19753"
+   "bf8b02b9"
   ],
   "queue": [
    "いまの状況",
@@ -62,11 +62,11 @@
    "00de3527"
   ]
  },
- "admin-system": "8f81152979c8",
+ "admin-system": "7ba1d0b357a2",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "ce48b549"
+   "5d58d36a"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "1a092367"
+   "fcef5d70"
   ]
  },
  "admin_marks": {},
- "heat": "00886736e23f",
+ "heat": "f446786522d9",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "fca7e3e4"
+   "a55968c7"
   ],
   "ranking": [
    "ランキング",
-   "88c1d674"
+   "24ac2ebd"
   ]
  },
- "index": "d0dac8d2f12f",
+ "index": "81f9ce3da52e",
  "index_marks": {
   "front": [
    "トップ",
-   "5923217c"
+   "4e081947"
   ],
   "picks": [
    "気になるかも？",
@@ -169,7 +169,7 @@
   ],
   "w-cdea10ae": [
    "チェーンソーマン",
-   "188dfecc"
+   "61d379a1"
   ],
   "w-d06e9f3e": [
    "gelato pique",
@@ -177,7 +177,7 @@
   ],
   "w-d3621ce3": [
    "The Mandalorian",
-   "d0961c4c"
+   "b108063a"
   ],
   "w-da15ac21": [
    "Vaundy",
@@ -196,6 +196,6 @@
    "8db5a62e"
   ]
  },
- "updated": "12.29 11:45",
+ "updated": "12.29 11:52",
  "wishlist": "44fe1c826bef"
 }
