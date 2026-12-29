@@ -67,6 +67,12 @@
   "target": 1280,
   "v": 3
  },
+ "http://n.sinaimg.cn/sinakd20261229ac/200/w640h360/20261229/fa44-b5e01e8fc2044d74572e84935bb7fac5.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b182519854a785ca1754df4/1797966013663/HARRY+POTTER+Series+Creators+Fire+Back+at+Chris+Columbus%E2%80%99+%E2%80%9CWhat%E2%80%99s+the+Point%3F%E2%80%9D+Question-+%E2%80%9CA+Really+Good+Story+is+Always+Worth+a+Retell%E2%80%9D.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -1691,6 +1697,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://image.doctorbio.org/articles/01a2b9a2-d8a7-72a1-b3b1-6be9e1b58192/01a2b9a2-d496-72a0-a300-5aaed4e4e8c2.jpg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
  "https://image.entabe.jp/upload/20261224/images/003.jpg": {
   "w": 1280,
   "h": 853,
@@ -1722,6 +1734,12 @@
   "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/1/b/1b52a_1830_16f9a09f_5b985500.jpg": {
+  "w": 1200,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/2/3/235b3_1682_dce80d77_204701f0.jpg": {
   "w": 1200,
   "h": 900,
   "target": 720,
@@ -2174,12 +2192,6 @@
   "w": 640,
   "h": 480,
   "target": 720,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kypJb.img": {
-  "w": 1200,
-  "h": 1200,
-  "target": 1280,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kzeCL.img": {
@@ -4266,6 +4278,52 @@
   ],
   "p": null
  },
+ "https://news.walkerplus.com/article/8540/22863_615.jpg": {
+  "w": 615,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.446,
+  "local": "pics/fc9e1573cc741af3.webp",
+  "out": [
+   1280,
+   833
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    0,
+    4,
+    20,
+    28,
+    26,
+    17,
+    5,
+    0,
+    0,
+    0
+   ],
+   [
+    3,
+    3,
+    5,
+    7,
+    23,
+    11,
+    4,
+    4,
+    8,
+    12,
+    10,
+    9
+   ]
+  ],
+  "c": "#ecece2",
+  "k": null,
+  "p": null
+ },
  "https://news.walkerplus.com/article/90965/509951_615.jpg": {
   "w": 615,
   "h": 492,
@@ -5029,6 +5087,12 @@
   "w": 1200,
   "h": 800,
   "target": 1280,
+  "v": 3
+ },
+ "https://portal.auone.jp/media/thumbnails/2026/12/25/115599_w1280.webp": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
   "v": 3
  },
  "https://portal.auone.jp/media/thumbnails/2026/12/26/https___news_jp_i_1509393889090290625_w700.webp": {
@@ -6426,12 +6490,6 @@
  "https://www.bing.com/th?id=ONUT.YmUmzl7OnEPaeVdRCw8uCw&pid=News&w=500": {
   "w": 500,
   "h": 281,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.ZPc-krBn_IJYg0vKdK6Hfw&pid=News&w=768": {
-  "w": 700,
-  "h": 466,
   "target": 720,
   "v": 3
  },
