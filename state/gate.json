@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-29T15:18:18+00:00",
+ "checked": "2026-12-29T16:18:19+00:00",
  "fired": {
   "at": "2026-12-29T13:36:47+00:00",
   "results": {
@@ -181,10 +181,6 @@
     "sig": "5a3061ffb550"
    },
    "items": [
-    "Astrae Oratio",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
     "lib:SPY×FAMILY",
     "lib:YOASOBI",
     "lib:スプラトゥーン3",
@@ -192,24 +188,18 @@
     "lib:ポケットモンスター",
     "lib:モンスターハンターワイルズ",
     "lib:原神",
-    "lib:鬼滅の刃",
-    "ぐでたま",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
+    "lib:鬼滅の刃"
    ],
    "last_batch": "2026-12-29T13:50:54+00:00",
    "last_error": {},
    "need": true,
-   "prog": 577,
-   "prog_day": "2026-12-29",
+   "prog": 0,
+   "prog_day": "2026-12-30",
    "ripe": [],
-   "sig": "ebda6f585ad7",
+   "sig": "7f45a2f221de",
    "token_cap": 1000000,
-   "tokens_today": 831534,
-   "why": "整理待ちの記事 110 件（18 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
