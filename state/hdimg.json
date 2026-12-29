@@ -1767,6 +1767,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://image.doctorbio.org/articles/01a2b9a2-d8a7-72a1-b3b1-6be9e1b58192/01a2b9a2-d496-72a0-a300-5aaed4e4e8c2.jpg": {
+  "w": 1200,
+  "h": 685,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.entabe.jp/upload/20261224/images/003.jpg": {
+  "w": 1280,
+  "h": 853,
+  "target": 720,
+  "v": 3
+ },
  "https://image.entabe.jp/upload/20261226/images/thumb_sweetsfuku1226.jpg": {
   "w": 1280,
   "h": 720,
@@ -2767,13 +2779,13 @@
  "https://img.www.corocoro.jp/chapter/53587.webp?h=zD6RuRgUESsNPc49bVSGSQ&e=1799193600": {
   "w": 372,
   "h": 248,
-  "target": 720,
+  "target": 1280,
   "v": 3,
-  "blur": 0.466,
+  "blur": 0.683,
   "local": "pics/f00f676d75a44886.webp",
   "out": [
-   720,
-   480
+   1116,
+   744
   ],
   "why": "看不清",
   "m": [
@@ -2788,16 +2800,16 @@
     5,
     10,
     10,
-    9,
+    8,
     8
    ],
    [
+    9,
+    9,
     10,
     9,
-    10,
     9,
     9,
-    8,
     8,
     6,
     5,
@@ -2808,10 +2820,10 @@
   ],
   "c": "#afafaf",
   "k": [
-   0.016,
-   0.618,
-   0.102,
-   0.8
+   0.017,
+   0.617,
+   0.106,
+   0.801
   ],
   "p": null
  },
@@ -5210,6 +5222,57 @@
   ],
   "p": null
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00015002-tennisnet-000-1-view.jpg?exp=10800": {
+  "w": 546,
+  "h": 418,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.608,
+  "local": "pics/7f2f968ce97daa34.webp",
+  "out": [
+   1280,
+   980
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    3,
+    4,
+    5,
+    3,
+    1,
+    17,
+    28,
+    27,
+    5,
+    3,
+    3,
+    2
+   ],
+   [
+    6,
+    19,
+    20,
+    19,
+    9,
+    6,
+    6,
+    5,
+    4,
+    3,
+    3,
+    1
+   ]
+  ],
+  "c": "#465e77",
+  "k": null,
+  "p": [
+   0.375,
+   0.0,
+   0.749,
+   0.713
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -5534,7 +5597,7 @@
  "https://portal.auone.jp/media/thumbnails/2026/12/29/59167_w1200.webp": {
   "w": 1200,
   "h": 900,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510499190051144225_w500.webp": {
@@ -6388,6 +6451,12 @@
   "w": 1200,
   "h": 630,
   "target": 1280,
+  "v": 3
+ },
+ "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/wp-content/uploads/sites/25/2022/01/31151802/075cb1da84e8e2b43716a1861f7b4852-4.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
   "v": 3
  },
  "https://times-abema.ismcdn.jp/mwimgs/a/5/1200w/img_a5d78e433f7910b59635485ef7c3de7a1790307.jpg": {
