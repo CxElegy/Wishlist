@@ -979,13 +979,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.gameabout.com/news/photo/202612/101840_201460_1254.jpg": {
-  "w": 600,
-  "h": 348,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.39
- },
  "https://cdn.gameinsight.co.kr/news/photo/202110/23564_60199_31.jpg": {
   "w": 1200,
   "h": 675,
@@ -1058,6 +1051,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.385
+ },
+ "https://cdn.khgames.co.kr/news/photo/202612/311770_321207_3725.jpg": {
+  "w": 600,
+  "h": 347,
+  "target": 720,
+  "v": 3
  },
  "https://cdn.livedoor.jp/kstyle/e52e972fd2eafd63ebe37941ec1991b6_WI.jpg": {
   "w": 1200,
@@ -2400,13 +2399,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kwiUj.img": {
-  "w": 600,
-  "h": 348,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.396
- },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2kfDdP.img": {
   "w": 584,
   "h": 793,
@@ -3229,6 +3221,12 @@
  "https://kahoku.news/images/2026/12/24/JY77S412RXKHN/001_size7.jpg?timestamp=20261225015949": {
   "w": 1200,
   "h": 901,
+  "target": 1280,
+  "v": 3
+ },
+ "https://karlobag.eu/images/upload/239ab.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
