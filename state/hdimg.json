@@ -2944,8 +2944,9 @@
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2025/04/default.png": {
   "w": 790,
   "h": 460,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.399
  },
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2026/12/3b4396a7261983cd3d4010eae0c7caef.jpg": {
   "w": 1921,
@@ -6856,6 +6857,12 @@
    0.919
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.86U8tHLhhthmkdMC5TE5gQ&pid=News&w=451": {
+  "w": 451,
+  "h": 272,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.AzTXJntQLqK78IrY7K2bug&pid=News&w=1200": {
   "w": 700,
