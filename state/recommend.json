@@ -40,7 +40,6 @@
   "https://my-best.com/982": null,
   "https://natalie.mu/eiga/gallery/news/704633/3058693": "https://ogre.natalie.mu/media/news/eiga/2026/1224/Ghibli_202612_02.jpg?impolicy=ogp_face_crop",
   "https://news.dellows.jp/1512567/": "https://news.dellows.jp/wp-content/uploads/2026/12/1512567_1.jpg",
-  "https://news.infoseek.co.jp/article/itmedia_favlog_4169632/": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_favlog/itmedia_favlog_4169632_0.jpg",
   "https://news.livedoor.com/article/detail/33145969/": "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40395/sections/114fdc456cf54d0e878d1bc40ddb16c7.png",
   "https://news.livedoor.com/article/detail/33156917/?from_page=internal": "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40582/sections/15ffdb2f89c041cab0965ebae5ca7b27.jpg",
   "https://news.livedoor.com/article/detail/33159235/?from_page=internal": "https://image.news.livedoor.com/newsimage/stf/e/b/eb5a9_1847_2ac1f57eb3ec5a6ead7862225fe7b3c8.jpg",
@@ -53,6 +52,7 @@
   "https://www.behindpress.com/news/articleView.html?idxno=62107": "https://cdn.behindpress.com/news/photo/202612/62107_84041_3750.jpg",
   "https://www.crank-in.net/theater/search/195318": "https://www.bing.com/th?id=ONUT.DNa0ikhQ6diQ5FRHbMdLxQ&pid=News&w=550",
   "https://www.crank-in.net/trend/sweets/196681": "https://www.crank-in.net/img/db/265124222194237_1200.jpg",
+  "https://www.fashion-press.net/news/155248": "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245",
   "https://www.ftvnews.com.tw/news/detail/2026C28N10M1": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/835b633f-115c-46a9-b60f-0f1b5b80be56.jpg",
   "https://www.hankyung.com/article/2026122414281": "https://img.hankyung.com/photo/202612/AA.46845326.1.jpg",
   "https://www.horrorgeeklife.com/2026/12/28/from-season-5-harold-perrineau-final-season-warning/": "https://www.bing.com/th?id=ONUT.KQl98wD9OrMolpTPg1gGMw&pid=News&w=1200",
@@ -129,15 +129,15 @@
   {
    "batch": 0,
    "because": "小熊維尼蜂蜜罐馬克杯（Winnie the Pooh 聯名系列）",
-   "date": "2026-12-28",
+   "date": "2026-12-25",
    "hits": [
     "星巴克",
     "马克杯"
    ],
-   "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_favlog/itmedia_favlog_4169632_0.jpg",
+   "image": "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245",
    "kind": "wish",
    "score": 9,
-   "source": "Infoseek",
+   "source": "ファッションプレス",
    "taste": [
     [
      "作品:星巴克马克杯",
@@ -152,8 +152,8 @@
      8
     ]
    ],
-   "title": "「マグカップ柄がかわいい！」スタバの1500円“ミニポーチ”がギフトにもぴったり。「小銭入れにも」「バッグに付けられて便利」",
-   "url": "https://news.infoseek.co.jp/article/itmedia_favlog_4169632/",
+   "title": "スターバックス27年干支「ひつじ」マグやベア柄ふわふわタオル、茶葉を抽出できる耐熱ボトルも",
+   "url": "https://www.fashion-press.net/news/155248",
    "words": [
     "starbucks"
    ],
@@ -1785,11 +1785,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
