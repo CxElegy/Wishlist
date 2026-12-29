@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "edit_sig": "e5275ecc3a21",
+ "edit_sig": "4008179397ae",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -157,29 +157,6 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 5,
-     "source": "荘内日報社",
-     "title": "湯殿山スキー場に積雪 営業スタート 初滑り楽しむ 年末年始に間に合った!? 羽黒山、たらのきだい もう一降り",
-     "url": "https://www.shonai-nippo.co.jp/cgi/ad/day.cgi?p=2026:12:30:16955"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 6,
-     "source": "ABEMA",
-     "title": "小6以下は1800円で全国16のスキー場滑り放題 運営会社「将来への投資」最新の経済ニュース【随時更新】",
-     "url": "https://abema.tv/video/episode/89-44_s0_p558703"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 7,
-     "source": "DMKsnowboard",
-     "title": "湯沢中里スノーリゾート、12月27日シーズン営業開始！雪上アクティビティや新グルメも登場",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTMHhtb2hpX0tUTjV6eG1PYUx6bnhFblZhR1E4eFFVSnQ1NWxDV2RSTGV0RE5kVko2TDAtZGFOY0x3MTBBMnQ1RFBfN1pZZlhOY3hzc0pIWlo2a08zTDNhYnZJNzBiaFpnTnc?oc=5"
-    }
-   ],
    "section": "运动",
    "stories": [
     {
@@ -220,6 +197,26 @@
      "image": "https://assets.hldycdn.com/177bca48-582c-4358-a9eb-ad0170e0a607.jpeg",
      "image_via": "og:image",
      "url": "https://www.haveagood-holiday.com/zh-TW/articles/hakuba-norikura-onsen-ski-resort-2026-2027-winter-opening",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "湯殿山スキー場に積雪 営業スタート 初滑り楽しむ 年末年始に間に合った!?",
+     "highlight": "営業スタート",
+     "image": "https://www.shonai-nippo.co.jp/cgi/filevw.cgi/10/0/16955/image1_file012611291421352457049s.jpeg",
+     "image_via": "正文图",
+     "url": "https://www.shonai-nippo.co.jp/cgi/ad/day.cgi?p=2026:12:30:16955",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "小6以下は1800円で全国16のスキー場滑り放題 運営会社「将来への投資」",
+     "highlight": "1800円",
+     "image": "https://image.p-c2-x.abema-tv.com/image/programs/89-44_s0_p558703/thumb001.png?height=720&quality=75&version=1798509719&width=1280",
+     "image_via": "og:image",
+     "url": "https://abema.tv/video/episode/89-44_s0_p558703",
      "weight": "normal"
     }
    ],
@@ -311,7 +308,7 @@
    "section": "影视",
    "stories": [
     {
-     "blurb": "HBOのドラマ版『ハリー・ポッター』が配信開始3日間で全世界4680万人に視聴され、HBO過去最多を記録した。",
+     "blurb": "HBOドラマ版『ハリー・ポッター』が配信3日間で全世界4680万人視聴の過去最多記録。",
      "date": "2026-12-29",
      "headline": "HBOのドラマ「ハリー・ポッター」、4680万人が第1話視聴-過去最多",
      "highlight": "4680万人",
@@ -689,16 +686,16 @@
    "section": "演出",
    "stories": [
     {
-     "blurb": "周杰倫最新單曲〈搖滾聖徒〉將於12月30日全面上線，MV 同日中午正式首播。",
+     "blurb": "最新單曲〈搖滾聖徒〉は12月30日に配信開始、MVも同日正午に初公開。",
      "date": "2026-12-29",
      "event": {
       "date": "2026-12-30",
-      "label": "新曲配信"
+      "label": "配信開始"
      },
-     "headline": "周杰倫推出最新單曲〈搖滾聖徒〉！12月30日全面上線 MV同日中午正式首播",
+     "headline": "周杰倫推出最新單曲〈搖滾聖徒〉！12月30日全面上線",
      "highlight": "12月30日全面上線",
-     "image": "https://static.life.tw/photo/origin/11HFQC13X6JE8SKGG48SO.jpeg",
-     "image_via": "AI 挑选",
+     "image": "https://static.life.tw/photo/origin/11HFQC4E6B0XCSSO4GC4S.jpeg",
+     "image_via": "og:image",
      "url": "https://life.tw/article/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%8E%A8%E5%87%BA%E6%9C%80%E6%96%B0%E5%96%AE%E6%9B%B2-%E6%90%96%E6%BB%BE%E8%81%96%E5%BE%92-12%E6%9C%8830%E6%97%A5%E5%85%A8%E9%9D%A2%E4%B8%8A%E7%B7%9A-mv%E5%90%8C%E6%97%A5-3288300",
      "weight": "hero"
     },
@@ -942,31 +939,33 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "ニコニコニュース",
-     "title": "【Neakasa 2027新春初売り】全自動猫トイレが最大30,000円OFF！本体価格＋3,000円からの新春限定福袋3種が登場",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56cFRJVG9PeVhIWU9TNFhaamE5Qm5xN1hiUmpsa1ZDb1RyUFB3ZmIxa3hQV09vc0RMcDJfM1ZqUnpVR0ZsbXE4azJWaXNOdnRPQ25faHJXbV9ScW44YVRDUVlwMlBGT1hacEpMeG1IU0sta2xIV0NQVmc3UQ?oc=5"
+     "headline": "【Neakasa 2027新春初売り】全自動猫トイレが最大30,000円OFF！本体価格＋3,000円からの新春限定福袋3種が登場",
+     "highlight": "最大30,000円OFF",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/d/ddccf_1863_2444352d_7adeffe5.jpg",
+     "image_via": "转载 news.livedoor.com",
+     "price": {
+      "now": "最大30,000円OFF"
+     },
+     "url": "https://news.nicovideo.jp/watch/nw20188374?news_ref=watch_20_nw19993949",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 3,
-     "source": "vocus.cc",
-     "title": "[獸醫前線]貓傳染性腹膜炎FIP引起的貓免疫介導性溶血性貧血IMHA",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TYjNITllKM2tGUHhlcFVOLVpvbTVtT3Q0N1ZNbWd0V0JxaXlNbVNPTFBUOTV3R0ExRm4zd2MzVkZ3akVzSHBSejFZZ0lUNndmNVp0TGFxR3RMOWsxOXfSAWNBVV95cUxNTnlvelpUT1FKdUt4MHkwTjhkemIwU0J5UjROVFRhTC0wV09xMXdOekN1ci1Yd0p4TThnUDF0bGVEdEhvOXFzUlpKZzRHZmJnaTRfem44dXRDTEtZRHBYd2o1VU0?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 4,
+     "headline": "犬貓有毛也會凍傷 美國獸醫學會列10項冬季寵物安全提醒",
+     "highlight": "",
+     "image": null,
      "source": "PChome Online 新聞",
-     "title": "犬貓有毛也會凍傷 美國獸醫學會列10項冬季寵物安全提醒",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdmxucFRyU1hZSU56QUhtclBPbWMxN0F5M1lFR0dyVXpvcUlsVXNmM3laMjhNT1Iwejd4VktBdXBTMGNZX3FIRVJVeG41aGZ1MDlTV2ZCV1NFUThlX1JISlVNa0RvS0VfdkQxRTFqbmZSd2xxdUhMRUZhQjdfdUFXUnljNFR4cFFWeks4?oc=5"
+     "source_icon": "https://www.google.com/s2/favicons?domain=news.pchome.com.tw&sz=128",
+     "url": "https://news.pchome.com.tw/living/meganews/20261229/index-79850532267733335009.html",
+     "weight": "normal"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
@@ -1087,7 +1086,7 @@
     {
      "blurb": "",
      "date": "2026-12-29",
-     "headline": "ILLIT・ウォンヒ、日本での買い物マナーに厳しい指摘 “理不尽な批判”に疑問の声も",
+     "headline": "カートに商品を投げ入れた？ILLIT・ウォンヒ、日本での買い物マナーに厳しい指摘 “理不尽な批判”に疑問の声も",
      "highlight": "",
      "image": "https://portal.auone.jp/media/thumbnails/2026/12/29/https___news_jp_i_1510499190051144225_w500.webp",
      "image_via": "og:image",
