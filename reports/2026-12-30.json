@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "2b6d0300e14f",
+ "edit_sig": "4e87225685a1",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -531,33 +531,27 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "『シャミネ松江』に山陰初出店『ジェラート ピケ』、改札前に『one MARUI』が2026年秋オープン決定！",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQcUxjRkRuQUpQQWhvN0t6YnF2OGVncmRJblFmUnFFVXJxZExtNjVhRE1HWV84cExyNUtrUHdSVkpiM0dORms2c0hsbm90UE40emc?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 2,
-     "source": "ウォーカープラス",
-     "title": "「ジェラート ピケ」初のクリスマスケーキが登場！“かわいすぎるピケベア”をセブン-イレブンで予約しよう",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aRUVUbmhsSXNBYzJYWWJ2Z3hwWTVTNko3VU4xVDdjcU0wRm1VR0I0dC1PZlJ3M2RieFNRelhoZFZmRVp2ZVc1eURjTWZYSHBZMklFbnl30gFbQVVfeXFMTnhlYllxeHdzZExXZHF5RWoyWEcxMURRcS1jMkxZa0g2dzVkNXk4bF8zUXptaDJQeFZOVE5TMUNiMEoxcEdDQ2w4SGxMd0NQTy1uclJlX2FLa0U0SQ?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "人気だった2017年AWのスヌーピーコラボがアップデートして登場。",
      "date": "2026-12-29",
      "headline": "スヌーピー×ジェラピケの新作コレクションを一挙紹介！大人気だった17年AWコラボがアップデートして登場",
-     "highlight": "",
+     "highlight": "新作コレクション",
      "image": "https://news.walkerplus.com/article/1149488/12021924_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/1149488/",
-     "weight": "hero"
+     "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-27",
+     "headline": "「ジェラート ピケ」初のクリスマスケーキが登場！“かわいすぎるピケベア”をセブン-イレブンで予約しよう",
+     "highlight": "初のクリスマスケーキ",
+     "image": "https://news.walkerplus.com/article/1006798/10051123_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/1006798/",
+     "weight": "normal"
     }
    ],
    "subtitle": "ジェラート ピケ · ルームウェア",
