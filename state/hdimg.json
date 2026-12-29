@@ -3532,12 +3532,11 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/1149488/12021924_615.jpg": {
+ "https://news.walkerplus.com/article/1149488/12021925_615.jpg": {
   "w": 615,
-  "h": 287,
+  "h": 861,
   "target": 1280,
-  "v": 3,
-  "blur": 0.386
+  "v": 3
  },
  "https://news.walkerplus.com/article/1216593/13500416_615.jpg": {
   "w": 615,
@@ -5272,6 +5271,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://q5.itc.cn/q_70/images03/20261229/e9a27e771dfd4146bc1458115af5aead.png": {
+  "w": 1080,
+  "h": 405,
+  "target": 720,
+  "v": 3
+ },
  "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/kit-harrington-1200x630.jpg": {
   "w": 1200,
   "h": 630,
@@ -6555,12 +6560,6 @@
  "https://www.bing.com/th?id=ONUT.Xi9InCqig6s7uFzhngdn4A&pid=News&w=612": {
   "w": 612,
   "h": 344,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.YmUmzl7OnEPaeVdRCw8uCw&pid=News&w=500": {
-  "w": 500,
-  "h": 281,
   "target": 720,
   "v": 3
  },
