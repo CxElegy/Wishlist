@@ -6849,12 +6849,6 @@
   "v": 3,
   "blur": 0.387
  },
- "https://www.bing.com/th?id=ONUT.KQl98wD9OrMolpTPg1gGMw&pid=News&w=1200": {
-  "w": 700,
-  "h": 405,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.LC_duhTWrdwo5X1TGUIAoA&pid=News&w=1200": {
   "w": 700,
   "h": 466,
@@ -7850,6 +7844,12 @@
  "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/THND-FF-000193-H-2026.jpg?w=1296&h=730&crop=1": {
   "w": 1296,
   "h": 730,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.horrorgeeklife.com/wp-content/uploads/2026/06/Boyd-in-torn-clothing-looks-scared-in-the-From-Season-4-finale-1068x618.jpg": {
+  "w": 1068,
+  "h": 618,
   "target": 1280,
   "v": 3
  },
