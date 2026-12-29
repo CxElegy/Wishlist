@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "edit_sig": "a08c59c93469",
+ "edit_sig": "52008f7e3e53",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -104,50 +104,17 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 8,
-     "source": "매경 게임진",
-     "title": "1월26일 출시 ‘오딘Q’ 한국·대만·일본 동시 사전예약 진행",
-     "url": "https://game.mk.co.kr/news/it/12244939"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 9,
-     "source": "뉴스퀘스트",
-     "title": "카카오게임즈 ‘오딘Q’, 한·대만·일본 사전예약…내년 1월 26일 동시 출시",
-     "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307903"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 10,
-     "source": "financialpost",
-     "title": "2002년작 SF MMORPG의 귀환…'드로이얀M' 내년 1월 7일 출시",
-     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309255"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 11,
-     "source": "스포츠경향",
-     "title": "카카오게임즈, ‘오딘Q: 발키리스콜’ 한국·대만·일본 사전예약 시작",
-     "url": "https://sports.khan.co.kr/article/202612291121003/"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 12,
-     "source": "포모스",
-     "title": "모바일 MMORPG '드로이얀M' 내달 7일 출시",
-     "url": "https://www.fomos.kr/game/news_view?entry_id=158556"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
+     "blurb": "2027年1月26日にリリース予定。日本・韓国・台湾で同時に事前登録が始まった。",
      "date": "2026-12-29",
+     "event": {
+      "date": "2027-01-26",
+      "label": "発売日"
+     },
      "headline": "カカオゲームズの大作MMORPG『ODIN Q: VALKYRIE’S CALL』、日本・韓国・台湾で事前登録開始",
-     "highlight": "",
+     "highlight": "事前登録開始",
      "image": "https://prcdn.freetls.fastly.net/release_image/73021/275/73021-275-9ccbad0592ed1bad0fa4465970c340d1-1600x928.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
      "image_via": "og:image",
      "url": "https://prtimes.com/main/html/rd/p/000000275.000073021.html",
@@ -166,11 +133,11 @@
     {
      "blurb": "",
      "date": "2026-12-28",
-     "headline": "7 Biggest MMO Reveals of 2026, ranked by how soon you can play them",
+     "headline": "봄날소프트, 액션 MMORPG ‘블레이드갓’ 사전예약 개시",
      "highlight": "",
-     "image": "https://staticg.sportskeeda.com/editor/2026/12/ffcc4-17984579810855-1920.jpg",
+     "image": "https://cdn.khgames.co.kr/news/photo/202612/311770_321207_3725.jpg",
      "image_via": "og:image",
-     "url": "https://www.sportskeeda.com/mmo/biggest-mmo-reveals-2026-ranked-soon-can-play",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311770",
      "weight": "normal"
     }
    ],
