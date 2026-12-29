@@ -2362,6 +2362,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.etoday.co.kr/pto_db/2026/12/20261229162049_2440671_1130_1600.jpg": {
+  "w": 1130,
+  "h": 1600,
+  "target": 1280,
+  "v": 3
+ },
  "https://img.famtimes.co.kr/famtimes/2026/12/a0c40bf7-6502-4544-9063-9b0d6f0ef1f7-6cea04c5-og16x9.webp": {
   "w": 1200,
   "h": 675,
@@ -2492,6 +2498,12 @@
   "w": 960,
   "h": 540,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/29/6.jpg": {
+  "w": 607,
+  "h": 800,
+  "target": 720,
   "v": 3
  },
  "https://img.opencritic.com/article/o/F0CZICxebDMYCA4FBRA42Ybfts2Rep4Z.jpg": {
@@ -5433,56 +5445,6 @@
    0.505
   ]
  },
- "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35656276.jpg&M=1&s=Y&x=0&y=205&sw=1280&sh=853&sl=W&fw=1200&exp=3600": {
-  "w": 1198,
-  "h": 798,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/7c06c6107afa37ba.webp",
-  "out": [
-   1198,
-   798
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    5,
-    11,
-    14,
-    6,
-    10,
-    5,
-    7,
-    5,
-    13,
-    9,
-    8,
-    6
-   ],
-   [
-    2,
-    9,
-    6,
-    12,
-    11,
-    12,
-    5,
-    11,
-    11,
-    7,
-    8,
-    7
-   ]
-  ],
-  "c": "#67327c",
-  "k": null,
-  "p": [
-   0.167,
-   0.32,
-   0.776,
-   0.536
-  ]
- },
  "https://pgw.worldjournal.com/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35653353.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600": {
   "w": 1198,
   "h": 798,
@@ -6753,57 +6715,6 @@
    0.941,
    0.985,
    0.985
-  ],
-  "p": null
- },
- "https://www.bing.com/th?id=ONUT.4A7K8zgmWqur-bTKpYuZVQ&pid=News&w=650": {
-  "w": 494,
-  "h": 700,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.502,
-  "local": "pics/3a7962faf82f6bf5.webp",
-  "out": [
-   903,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    3,
-    8,
-    6,
-    8,
-    12,
-    14,
-    12,
-    9,
-    7,
-    5,
-    8,
-    6
-   ],
-   [
-    5,
-    8,
-    9,
-    3,
-    7,
-    10,
-    7,
-    4,
-    4,
-    31,
-    6,
-    5
-   ]
-  ],
-  "c": "#d6abd9",
-  "k": [
-   0.344,
-   0.355,
-   0.695,
-   0.509
   ],
   "p": null
  },
