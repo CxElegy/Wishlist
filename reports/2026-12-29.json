@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "edit_sig": "3010eaeb4052",
+ "edit_sig": "e973ede654e8",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1012,16 +1012,6 @@
    "section": "好物",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-29",
-     "headline": "韓国スタバの2027年新年グッズ9品が1月1日発売！羊のマグ・タンブラーの価格と新作メニュー",
-     "highlight": "",
-     "image": "https://cdn.sanity.io/images/3pe6cvt2/production/ea474cd45c62c68b5df3c9b3f13ea7a28ac9379c-1000x1200.jpg?rect=0,338,1000,525&w=1200&h=630&q=80&auto=format",
-     "image_via": "og:image",
-     "url": "https://www.k-trendtimes.com/articles/261229-zqag",
-     "weight": "hero"
-    },
-    {
      "blurb": "Starbucks Japan's zodiac lineup: a ballerina bear in a sheep suit, a tiny espresso mug and the first zodiac reusable cup.",
      "date": "2026-12-28",
      "headline": "Starbucks Japan's year of the sheep mugs are adorable",
@@ -1059,6 +1049,20 @@
      "image": "https://media.image.infoseek.co.jp/isnews/photos/itmedia_favlog/itmedia_favlog_4169632_0.jpg",
      "image_via": "og:image",
      "url": "https://news.infoseek.co.jp/article/itmedia_favlog_4169632/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "event": {
+      "date": "2027-01-01",
+      "label": "発売日"
+     },
+     "headline": "韓国スタバの2027年新年グッズ9品が1月1日発売！羊のマグ・タンブラーの価格と新作メニュー",
+     "highlight": "1月1日発売",
+     "image": "https://cdn.sanity.io/images/3pe6cvt2/production/ea474cd45c62c68b5df3c9b3f13ea7a28ac9379c-1000x1200.jpg?rect=0,338,1000,525&w=1200&h=630&q=80&auto=format",
+     "image_via": "og:image",
+     "url": "https://www.k-trendtimes.com/articles/261229-zqag",
      "weight": "normal"
     }
    ],
