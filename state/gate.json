@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-29T04:18:03+00:00",
+ "checked": "2026-12-29T04:58:26+00:00",
  "fired": {
   "at": "2026-12-29T03:37:08+00:00",
   "results": {
@@ -182,38 +182,28 @@
    },
    "items": [
     "FROM",
-    "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
     "dota2",
     "gelato pique",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
     "lib:ブラッククローバー 第2期",
-    "lib:星野源",
     "lib:生徒会にも穴はある！",
     "lib:薬屋のひとりごと 第3期",
     "lib:貸した魔力は【リボ払い】で強制徴収",
     "lib:転生したら剣でした 第2期",
-    "三星手机",
-    "周杰伦",
-    "绝区零"
+    "周杰伦"
    ],
-   "last_batch": "2026-12-29T04:16:19+00:00",
+   "last_batch": "2026-12-29T04:42:43+00:00",
    "last_error": {},
    "need": true,
-   "prog": 307,
+   "prog": 328,
    "prog_day": "2026-12-29",
-   "ripe": [
-    "ILLIT",
-    "MMORPG 新作",
-    "三星手机",
-    "绝区零"
-   ],
-   "sig": "23f7793257de",
+   "ripe": [],
+   "sig": "0bc6472a9626",
    "token_cap": 1000000,
-   "tokens_today": 388071,
-   "why": "整理待ちの記事 121 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 398694,
+   "why": "整理待ちの記事 88 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -673,11 +663,11 @@
    "runs": 16
   },
   "2026-12-29": {
-   "batches": 18,
-   "cr": 5518916,
-   "cw": 358620,
-   "in": 167,
-   "out": 29284,
+   "batches": 22,
+   "cr": 6176352,
+   "cw": 366038,
+   "in": 182,
+   "out": 32474,
    "runs": 8
   }
  }
