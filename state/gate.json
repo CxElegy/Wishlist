@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-29T16:32:16+00:00",
+ "checked": "2026-12-29T17:26:24+00:00",
  "fired": {
   "at": "2026-12-29T16:32:16+00:00",
   "results": {
@@ -184,79 +184,50 @@
     "sig": "702c869a0ff1"
    },
    "items": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "dota2",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:スプラトゥーン3",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:モンスターハンターワイルズ",
-    "lib:原神",
-    "lib:鬼滅の刃",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:F1",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "滑雪",
-    "漫威电影",
-    "猫用品",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2026-12-29T13:50:54+00:00",
+   "last_batch": "2026-12-29T16:56:33+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 98,
    "prog_day": "2026-12-30",
-   "ripe": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "GTA 6",
-    "ILLIT",
-    "The Mandalorian",
-    "dota2",
-    "ぐでたま",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影",
-    "绝区零"
-   ],
-   "sig": "702c869a0ff1",
+   "ripe": [],
+   "sig": "03faeb04d8ca",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 189 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 78705,
+   "why": "整理待ちの記事 99 件（10 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
     "The Mandalorian",
-    "绝区零",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
-    "A2O LITE"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "67c2e203113a",
-   "waiting": [
-    "BLEACH Mirrors High"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -699,6 +670,14 @@
    "in": 414,
    "out": 67950,
    "runs": 15
+  },
+  "2026-12-30": {
+   "batches": 6,
+   "cr": 2015620,
+   "cw": 69478,
+   "in": 54,
+   "out": 9173,
+   "runs": 1
   }
  }
 }
