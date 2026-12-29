@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-29T01:18:23+00:00",
+ "checked": "2026-12-29T01:33:18+00:00",
  "fired": {
-  "at": "2026-12-29T00:18:44+00:00",
+  "at": "2026-12-29T01:33:18+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -166,24 +166,29 @@
    "edit": 16
   },
   "2026-12-29": {
-   "edit": 4
+   "edit": 5
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-29T00:18:44+00:00",
+    "at": "2026-12-29T01:33:18+00:00",
     "attempts": 1,
     "day": "2026-12-29",
-    "prog": 189,
-    "resp": "cse_01W4x6f5fH1X5woA5EztMSLe",
-    "sig": "2460ba2cc601"
+    "prog": 194,
+    "resp": "",
+    "sig": "16756e62c694"
    },
    "items": [
+    "A2O LITE",
+    "FROM",
+    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "lib:SPY×FAMILY",
     "lib:YOASOBI",
     "lib:スプラトゥーン3",
@@ -192,41 +197,56 @@
     "lib:モンスターハンターワイルズ",
     "lib:原神",
     "lib:鬼滅の刃",
-    "星巴克马克杯"
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "星巴克马克杯",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-29T00:24:32+00:00",
    "last_error": {},
    "need": true,
    "prog": 194,
    "prog_day": "2026-12-29",
-   "ripe": [],
-   "sig": "c86959b51767",
+   "ripe": [
+    "A2O LITE",
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影"
+   ],
+   "sig": "16756e62c694",
    "token_cap": 1000000,
    "tokens_today": 219699,
-   "why": "整理待ちの記事 100 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 165 件（22 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [],
-   "need": false,
-   "sig": "b1312ab4623e",
-   "waiting": [
-    "A2O LITE",
-    "Astrae Oratio",
-    "BLEACH Mirrors High",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "Vaundy",
+   "items": [
     "dota2",
-    "あつ森",
-    "ぐでたま",
-    "チェーンソーマン",
     "哈利波特剧集",
     "漫威电影",
-    "绝区零"
+    "FROM",
+    "GTA 6",
+    "绝区零",
+    "Vaundy",
+    "A2O LITE"
    ],
-   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "need": true,
+   "sig": "2b820ed18e5f",
+   "waiting": [
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
+    "The Mandalorian",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン"
+   ],
+   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
