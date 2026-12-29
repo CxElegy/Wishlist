@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-29T07:21:02+00:00",
+ "changed": false,
+ "checked": "2026-12-29T07:27:24+00:00",
  "fired": {
-  "at": "2026-12-29T06:22:31+00:00",
+  "at": "2026-12-29T07:27:24+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -166,19 +166,19 @@
    "edit": 16
   },
   "2026-12-29": {
-   "edit": 8
+   "edit": 9
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-29T06:22:31+00:00",
+    "at": "2026-12-29T07:27:24+00:00",
     "attempts": 1,
     "day": "2026-12-29",
-    "prog": 328,
-    "resp": "cse_01W4x6f6ARwzuHoYH8E2EHMM",
-    "sig": "e87e7df2c933"
+    "prog": 394,
+    "resp": "",
+    "sig": "2255effc9737"
    },
    "items": [
     "FROM",
