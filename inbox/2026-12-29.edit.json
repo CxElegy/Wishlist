@@ -26,7 +26,8 @@
     31,
     36,
     37,
-    45
+    45,
+    50
    ]
   },
   {
@@ -54,7 +55,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    24
+    24,
+    62
    ]
   }
  ],
@@ -100,12 +102,13 @@
    ]
   },
   {
-   "headline": "Cardi B Tops Rhythmic Radio With GTA VI Single “Don’t Chart”",
+   "headline": "Rockstar Games Sued By Actor Who Claims His Likeness Was Used in 'GTA 6'",
    "highlight": "",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    12
+    47,
+    49
    ]
   }
  ],
@@ -125,7 +128,9 @@
     1,
     10,
     13,
-    18
+    18,
+    23,
+    24
    ]
   },
   {
@@ -137,7 +142,9 @@
     7,
     5,
     14,
-    20
+    20,
+    22,
+    25
    ]
   },
   {
@@ -209,14 +216,14 @@
   }
  ],
  "_covered": {
-  "漫威电影": 49,
-  "GTA 6": 44,
-  "三星手机": 21,
+  "漫威电影": 68,
+  "GTA 6": 56,
+  "三星手机": 25,
   "MMORPG 新作": 3,
   "周杰伦": 6,
   "星巴克马克杯": 2,
   "Astrae Oratio": 1,
-  "哈利波特剧集": 12,
+  "哈利波特剧集": 20,
   "A2O LITE": 2,
   "The Mandalorian": 2,
   "dota2": 9,
@@ -226,7 +233,8 @@
   "绝区零": 4,
   "gelato pique": 2,
   "あつ森": 1,
-  "ぐでたま": 1
+  "ぐでたま": 1,
+  "ILLIT": 7
  },
  "星巴克马克杯": [
   {
@@ -269,7 +277,11 @@
     7,
     9,
     11,
-    8
+    8,
+    14,
+    15,
+    17,
+    20
    ]
   },
   {
@@ -279,7 +291,8 @@
    "weight": "normal",
    "refs": [
     2,
-    5
+    5,
+    13
    ]
   },
   {
@@ -482,6 +495,39 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "ILLIT、「I Got Your Back (Feat. JISOO, MOMOKA of HANA)」を日本のテレビ初披露！ MOKA復帰で“ILLIT5人”とHANAのJISOO・MOMOKAの7人が初集結、豪華コラボステージ実現",
+   "highlight": "MOKA復帰",
+   "blurb": "MOKAが復帰し5人体制のILLITがHANAのJISOO・MOMOKAと7人でコラボステージを披露。",
+   "weight": "lead",
+   "refs": [
+    3,
+    7
+   ]
+  },
+  {
+   "headline": "아일릿 모카, 'silent' 커버 공개…팬들과 재회 담아",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    2,
+    5,
+    4
+   ]
+  },
+  {
+   "headline": "BELIFT LAB Reports Threats Ahead of ILLIT Concerts and a Separate Case Referred to Prosecutors",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ]

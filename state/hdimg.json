@@ -616,12 +616,6 @@
   "target": 720,
   "v": 3
  },
- "https://allhiphop.com/wp-content/uploads/2026/02/Cardi-B-1.jpg": {
-  "w": 1200,
-  "h": 800,
-  "target": 720,
-  "v": 3
- },
  "https://andro-news.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ocean-mode.jpg": {
   "w": 1200,
   "h": 675,
@@ -1138,6 +1132,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.386
+ },
+ "https://cdn.polsia.com/company_402328/images/7a594f47-a20f-4573-8447-2c1cd5b56d29.jpg": {
+  "w": 1600,
+  "h": 900,
+  "target": 720,
+  "v": 3
  },
  "https://cdn.ppss.kr/news/photo/202612/328541_153799_1536.jpg": {
   "w": 600,
@@ -2169,6 +2169,12 @@
   "target": 720,
   "v": 3
  },
+ "https://images.khan.co.kr/article/2026/12/29/news-p.v1.20261229.1ef8d4a2e81f46dfad6ab53197c32bf1_P1.jpg": {
+  "w": 1200,
+  "h": 672,
+  "target": 720,
+  "v": 3
+ },
  "https://images.martincid.com/2026/12/J._K._Rowling_at_the_White_House_2010-04-05_9.jpg?f=orig": {
   "w": 1280,
   "h": 720,
@@ -2203,6 +2209,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://imagez.tmz.com/image/dc/16by9/2026/12/28/dcd608cbf30148c79a45f5b405a40d57_xl.jpg": {
+  "w": 2048,
+  "h": 1152,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iSM69.img": {
@@ -3123,6 +3135,57 @@
   "h": 1081,
   "target": 1280,
   "v": 3
+ },
+ "https://k-plaza.com/wp-content/uploads/2026/12/289969a5810928798c838300f4932ac0.jpg": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.503,
+  "local": "pics/0e9fb84866b72e3c.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    12,
+    8,
+    5,
+    9,
+    13,
+    10,
+    12,
+    8,
+    13,
+    6,
+    3
+   ],
+   [
+    1,
+    1,
+    3,
+    12,
+    28,
+    22,
+    8,
+    6,
+    5,
+    4,
+    3,
+    5
+   ]
+  ],
+  "c": "#8e7f76",
+  "k": null,
+  "p": [
+   0.031,
+   0.175,
+   1.0,
+   0.87
+  ]
  },
  "https://k-plaza.com/wp-content/uploads/2026/12/c53b2a6e90ebd0a304d81d105ed48c72.jpg": {
   "w": 700,
@@ -6190,6 +6253,12 @@
   "target": 720,
   "v": 3
  },
+ "https://staticg.sportskeeda.com/editor/2026/12/ffcc4-17984579810855-1920.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/417/41743/main/20261224102753/large.jpg": {
   "w": 692,
   "h": 519,
@@ -7200,12 +7269,6 @@
    0.342,
    0.668
   ]
- },
- "https://www.bing.com/th?id=ONUT.k-Ncwbudh7JC8SlNKVjJSQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.kRyp816GhB_I1hh-DqWKGw&pid=News&w=768": {
   "w": 700,
