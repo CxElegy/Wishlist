@@ -66,7 +66,8 @@
   "FROM": 2,
   "gelato pique": 2,
   "Astrae Oratio": 1,
-  "星巴克马克杯": 1
+  "星巴克马克杯": 1,
+  "猫用品": 1
  },
  "GTA 6": [
   {
@@ -560,6 +561,17 @@
    "headline": "お家でスターバックス気分に！マグカップやタンブラーなどお洒落アイテム5選",
    "highlight": "マグカップやタンブラー",
    "blurb": "スターバックスのマグカップやタンブラーなど、おうち用のお洒落アイテム5選。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "China's pet food boom gets a feline stamp of approval",
+   "highlight": "pet food boom",
+   "blurb": "Xinhua reports on China's growing pet food market and its appeal to cat owners.",
    "weight": "lead",
    "refs": [
     1

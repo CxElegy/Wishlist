@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "927a660db872",
+ "edit_sig": "87f1e3b72eab",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1223,17 +1223,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "Xinhua reports on China's growing pet food market and its appeal to cat owners.",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "Xinhua",
-     "title": "China's pet food boom gets a feline stamp of approval",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWWmxENWhTZktOMThobzRYcy1mT0FNNVFMQ0tzTTFNbzNleEw5M2xCMnVKT1lQZUtwU0REWGNxdTJyOXhIaWx0djhUMERJbld3aDgzaHp3NmlfMVNCS1BIWk9QX1ZWMzNLZ245bjlUSW5nSnBEZ1dxcjdQUzU?oc=5"
+     "headline": "China's pet food boom gets a feline stamp of approval",
+     "highlight": "pet food boom",
+     "image": "https://english.news.cn/20261230/280b508e84ff471b873517e6f3353580/20261230280b508e84ff471b873517e6f3353580_XxjwshE000032_20261230_CBMFN0A001.JPG",
+     "image_via": "正文图（6 枚から）",
+     "url": "https://english.news.cn/20261230/280b508e84ff471b873517e6f3353580/c.html",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
