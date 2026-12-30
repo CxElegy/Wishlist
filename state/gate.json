@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-30T11:18:39+00:00",
+ "changed": true,
+ "checked": "2026-12-30T12:28:49+00:00",
  "fired": {
   "at": "2026-12-30T11:18:39+00:00",
   "results": {
@@ -184,34 +184,39 @@
     "sig": "0270466fc086"
    },
    "items": [
-    "Astrae Oratio",
+    "A2O LITE",
+    "GTA 6",
+    "MMORPG 新作",
+    "The Mandalorian",
     "Vaundy",
     "dota2",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:ユニクロ",
-    "lib:呪術廻戦",
-    "lib:無印良品",
-    "lib:牧野植物園",
-    "lib:観葉植物",
     "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
     "哈利波特剧集",
+    "滑雪",
+    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-30T09:59:32+00:00",
+   "last_batch": "2026-12-30T11:26:37+00:00",
    "last_error": {},
    "need": true,
-   "prog": 526,
+   "prog": 537,
    "prog_day": "2026-12-30",
    "ripe": [
-    "Astrae Oratio",
+    "A2O LITE",
+    "GTA 6",
+    "MMORPG 新作",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "sig": "0270466fc086",
+   "sig": "8df91d88f1da",
    "token_cap": 1000000,
-   "tokens_today": 585433,
-   "why": "整理待ちの記事 101 件（14 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 638007,
+   "why": "整理待ちの記事 73 件（13 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -679,12 +684,12 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 29,
-   "cr": 8781111,
-   "cw": 541625,
-   "in": 257,
-   "out": 43551,
-   "runs": 10
+   "batches": 30,
+   "cr": 9737782,
+   "cw": 590670,
+   "in": 286,
+   "out": 47051,
+   "runs": 11
   }
  }
 }
