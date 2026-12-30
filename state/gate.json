@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-30T15:18:58+00:00",
+ "changed": true,
+ "checked": "2026-12-30T16:35:41+00:00",
  "fired": {
   "at": "2026-12-30T12:31:53+00:00",
   "results": {
@@ -184,30 +184,34 @@
     "sig": "8df91d88f1da"
    },
    "items": [
-    "The Mandalorian",
-    "Vaundy",
-    "dota2",
+    "lib:iPhone",
+    "lib:【推しの子】",
     "lib:キャンプ",
     "lib:コーヒー",
     "lib:ラーメン",
-    "lib:葬送のフリーレン",
-    "チェーンソーマン",
-    "滑雪"
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
+    "lib:葬送のフリーレン"
    ],
    "last_batch": "2026-12-30T13:13:47+00:00",
    "last_error": {},
    "need": true,
-   "prog": 530,
-   "prog_day": "2026-12-30",
+   "prog": 0,
+   "prog_day": "2026-12-31",
    "ripe": [
-    "Vaundy",
-    "dota2",
-    "チェーンソーマン"
+    "lib:iPhone",
+    "lib:【推しの子】",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ラーメン",
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
+    "lib:葬送のフリーレン"
    ],
-   "sig": "337e764447b4",
+   "sig": "786682b549fe",
    "token_cap": 1000000,
-   "tokens_today": 1075747,
-   "why": "整理待ちの記事 55 件（9 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
