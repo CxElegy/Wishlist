@@ -59,7 +59,9 @@
   "ILLIT": 8,
   "dota2": 8,
   "The Mandalorian": 4,
-  "Vaundy": 4
+  "Vaundy": 4,
+  "滑雪": 3,
+  "チェーンソーマン": 2
  },
  "GTA 6": [
   {
@@ -450,6 +452,46 @@
    "weight": "normal",
    "refs": [
     1
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "待望の雪、福井和泉スキー場オープン 予定から10日遅れ、ゲレンデにぎわう 福井県大野市",
+   "highlight": "予定から10日遅れ",
+   "blurb": "福井県大野市の福井和泉スキー場が、雪不足で予定から10日遅れてオープンした。",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "【スキー＆スノーボードデビューは滝野で！】「ファミリーゲレンデ」12/29（火）全面オープン‼（国営滝野すずらん丘陵公園）",
+   "highlight": "12/29（火）全面オープン",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "【2026-2027年版】道東・十勝・オホーツクおすすめスキー場10選！晴天リゾートから流氷＆温泉まで",
+   "highlight": "おすすめスキー場10選",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "チェーンソーマン": [
+  {
+   "headline": "Latest Chainsaw Man Devil's Heart codes",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]

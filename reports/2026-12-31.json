@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "6a66a7247442",
+ "edit_sig": "1e0c32d97a9c",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -92,31 +92,39 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
-     "date": "2026-12-25",
-     "n": 1,
-     "source": "domingo.ne.jp",
-     "title": "【2026-2027年版】道東・十勝・オホーツクおすすめスキー場10選！晴天リゾートから流氷＆温泉まで",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50NzVKSXNoLWxrcFBqQ2pfN3hKX2xVWExXUUdaNXFBSTRlTWJkcGxwQmlZOGJ5a3A5YmVPRnl2RFRZT3N3cE1Zc0Vn?oc=5"
-    },
-    {
+     "blurb": "福井県大野市の福井和泉スキー場が、雪不足で予定から10日遅れてオープンした。",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "福井新聞ONLINE",
-     "title": "待望の雪、福井和泉スキー場オープン 予定から10日遅れ、ゲレンデにぎわう 福井県大野市",
-     "url": "https://www.fukuishimbun.co.jp/articles/-/2784751"
+     "headline": "待望の雪、福井和泉スキー場オープン 予定から10日遅れ、ゲレンデにぎわう 福井県大野市",
+     "highlight": "予定から10日遅れ",
+     "image": "https://fki.ismcdn.jp/mwimgs/b/0/-/img_b058a917611d315a3d61bb15aad1030e524258.jpg",
+     "image_via": "og:image",
+     "url": "https://www.fukuishimbun.co.jp/articles/-/2784751",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 3,
-     "source": "PR TIMES",
-     "title": "【スキー＆スノーボードデビューは滝野で！】「ファミリーゲレンデ」12/29（火）全面オープン‼（国営滝野すずらん丘陵公園）",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YNTFtYWxzSi10Y3JwcWtEak9uZHZNU0Q5dFoyallZZUZxTlNQN19kTVFnYWU3U1Vza1otY0prS2JDaThWRXhsbE9tQUkyRG9iYmVRRHlPSmF5OTBTbkk1THlsTVBmcjFQMWt3?oc=5"
+     "headline": "【スキー＆スノーボードデビューは滝野で！】「ファミリーゲレンデ」12/29（火）全面オープン‼（国営滝野すずらん丘陵公園）",
+     "highlight": "12/29（火）全面オープン",
+     "image": "https://prcdn.freetls.fastly.net/release_image/32901/962/32901-962-8be8ddf16b569beea7e39bacf65d65fe-1280x854.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+     "image_via": "og:image",
+     "url": "https://prtimes.com/main/html/rd/p/000000962.000032901.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-25",
+     "headline": "【2026-2027年版】道東・十勝・オホーツクおすすめスキー場10選！晴天リゾートから流氷＆温泉まで",
+     "highlight": "おすすめスキー場10選",
+     "image": "https://p1-634a4370.imageflux.jp/w=768,f=jpg,q=78/https%3A%2F%2Fs3.ap-northeast-1.amazonaws.com%2Fdomingo-wp.production%2Fwp%2Fwp-content%2Fuploads%2F2025%2F12%2F25091749%2F3d00885adbeb911cbf24fb4d997d5001.jpg",
+     "image_via": "og:image",
+     "url": "https://domingo.ne.jp/article/8958",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",
@@ -475,24 +483,19 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
-     "date": "2026-12-30",
-     "n": 1,
-     "source": "Real Sound",
-     "title": "SiM、2013年以来となる47都道府県ツアー『HOOMAN AFTER ALL 47 TOUR 2027』来年6月より開催",
-     "url": "https://realsound.jp/2026/12/post-2632904.html"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-28",
-     "n": 2,
-     "source": "Eurogamer.net",
-     "title": "Latest Chainsaw Man Devil's Heart codes",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUWhLaldQeE5tZ1oycVBBRGM5VzhWTF9xTDFXemlNbUI5bHo1OGJvZkItMzFZZ1lzTWJhUWNndE1RbE9BSWg4d1dWeVRXbEFQejJqUHlqMjBGbzg0akRHVUwxRDRCOVpu?oc=5"
+     "headline": "Latest Chainsaw Man Devil's Heart codes",
+     "highlight": "",
+     "image": "https://assetsio.gnwcdn.com/chainsaw-man-devils-heart-0.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+     "image_via": "og:image",
+     "url": "https://www.eurogamer.net/chainsaw-man-devils-heart-codes",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
