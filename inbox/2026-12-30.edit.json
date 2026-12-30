@@ -61,13 +61,13 @@
   "GTA 6": 86,
   "周杰伦": 70,
   "三星手机": 41,
-  "绝区零": 6,
+  "绝区零": 7,
   "チェーンソーマン": 7,
   "哈利波特剧集": 27,
   "A2O LITE": 23,
   "ILLIT": 28,
   "dota2": 7,
-  "Astrae Oratio": 2,
+  "Astrae Oratio": 4,
   "The Mandalorian": 3,
   "ぐでたま": 3,
   "MMORPG 新作": 13,
@@ -344,6 +344,15 @@
    "refs": [
     6
    ]
+  },
+  {
+   "headline": "『ゼンゼロ』×『スタレ』コラボ「銀狼って誰？」「虚数って何？」ちょっとだけ解説",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -599,10 +608,19 @@
  ],
  "Astrae Oratio": [
   {
+   "headline": "엔씨, 내년 글로벌 시장에 신작 10종 출격... 매출 최대 3조 4000억 원 목표",
+   "highlight": "1분기 '아스트라에 오라티오' 출시",
+   "blurb": "서브컬처·슈팅·MMORPG 등 장르 다변화, 1분기 '아스트라에 오라티오' 출시 예정.",
+   "weight": "lead",
+   "refs": [
+    3
+   ]
+  },
+  {
    "headline": "마법 지팡이 끝에 달린 참나뭇잎의 의미는? 엔씨 '아스오라' 드루이드 마법사 '아일라 피츠레이스' 공개",
    "highlight": "드루이드 마법사",
    "blurb": "",
-   "weight": "lead",
+   "weight": "normal",
    "refs": [
     1
    ]
@@ -614,6 +632,15 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "대형 캐스팅 가득, '아스트라에 오라티오' 2026년 성우진 결산",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "fd276e8abd20",
+ "edit_sig": "29dba4221feb",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -902,16 +902,6 @@
    "section": "游戏",
    "stories": [
     {
-     "blurb": "",
-     "date": "2026-12-30",
-     "headline": "『ゼンゼロ』×『スタレ』コラボ「銀狼って誰？」「虚数って何？」ちょっとだけ解説",
-     "highlight": "",
-     "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_193519_0-enlarge.jpg",
-     "image_via": "og:image",
-     "url": "https://news.infoseek.co.jp/article/inside_193519/",
-     "weight": "hero"
-    },
-    {
      "blurb": "Zenless Zone Zero premieres the Old Capital Reconstruction Plan lore teaser during its Version 3.5 Special Program.",
      "date": "2026-12-28",
      "event": {
@@ -944,6 +934,16 @@
      "image": "https://image.news.livedoor.com/newsimage/stf/f/3/f3d6f_1604_910596974f5cf3ce023b1709f9d3b60a.jpg",
      "image_via": "og:image",
      "url": "https://news.livedoor.com/article/image_detail/33173675/?img_id=58576510",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-30",
+     "headline": "『ゼンゼロ』×『スタレ』コラボ「銀狼って誰？」「虚数って何？」ちょっとだけ解説",
+     "highlight": "",
+     "image": "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_193519_0-enlarge.jpg",
+     "image_via": "og:image",
+     "url": "https://news.infoseek.co.jp/article/inside_193519/",
      "weight": "normal"
     }
    ],
@@ -1087,24 +1087,18 @@
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "뉴스1 on MSN",
-     "title": "엔씨, 내년 글로벌 시장에 신작 10종 출격... 매출 최대 3조 4000억 원 목표",
-     "url": "https://www.msn.com/ko-kr/news/other/%EC%97%94%EC%94%A8-%EB%82%B4%EB%85%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%8B%9C%EC%9E%A5%EC%97%90-%EC%8B%A0%EC%9E%91-10%EC%A2%85-%EC%B6%9C%EA%B2%A9-%EB%A7%A4%EC%B6%9C-%EC%B5%9C%EB%8C%80-3%EC%A1%B0-4000%EC%96%B5-%EC%9B%90-%EB%AA%A9%ED%91%9C/ar-AA2kA1Bu"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 4,
-     "source": "게임플",
-     "title": "대형 캐스팅 가득, '아스트라에 오라티오' 2026년 성우진 결산",
-     "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217394"
-    }
-   ],
    "section": "游戏",
    "stories": [
+    {
+     "blurb": "서브컬처·슈팅·MMORPG 등 장르 다변화, 1분기 '아스트라에 오라티오' 출시 예정.",
+     "date": "2026-12-29",
+     "headline": "엔씨, 내년 글로벌 시장에 신작 10종 출격... 매출 최대 3조 4000억 원 목표",
+     "highlight": "1분기 '아스트라에 오라티오' 출시",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kAdWD.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%97%94%EC%94%A8-%EB%82%B4%EB%85%84-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%8B%9C%EC%9E%A5%EC%97%90-%EC%8B%A0%EC%9E%91-10%EC%A2%85-%EC%B6%9C%EA%B2%A9-%EB%A7%A4%EC%B6%9C-%EC%B5%9C%EB%8C%80-3%EC%A1%B0-4000%EC%96%B5-%EC%9B%90-%EB%AA%A9%ED%91%9C/ar-AA2kA1Bu",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-12-29",
@@ -1113,7 +1107,7 @@
      "image": "https://cdn.duckhub.co.kr/news/photo/202612/3266_14906_1957.jpg",
      "image_via": "og:image",
      "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3266",
-     "weight": "lead"
+     "weight": "normal"
     },
     {
      "blurb": "",
@@ -1123,6 +1117,16 @@
      "image": "https://static.inven.co.kr/column/2026/12/04/news/i1557473777.jpg",
      "image_via": "og:image",
      "url": "https://m.inven.co.kr/webzine/wznews.php?iskin=vr&hashtag=%EC%97%94%EC%94%A8&p=2&c=324239",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "headline": "대형 캐스팅 가득, '아스트라에 오라티오' 2026년 성우진 결산",
+     "highlight": "",
+     "image": "https://cdn.gameple.co.kr/news/photo/202612/217394_252726_1623.jpg",
+     "image_via": "og:image",
+     "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217394",
      "weight": "normal"
     }
    ],
