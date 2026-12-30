@@ -1,14 +1,14 @@
 {
- "admin": "be5b4c09ba85",
- "admin-ai": "ec3e653f10fc",
+ "admin": "c37ca4c6c86d",
+ "admin-ai": "ae2c3757c5f7",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "003d4c8a"
+   "3479bd9a"
   ],
   "tokens": [
    "AI 編集のトークン",
-   "0c205673"
+   "541656db"
   ]
  },
  "admin-boards": "14ebc72faa1a",
@@ -22,11 +22,11 @@
    "8068ac57"
   ]
  },
- "admin-emblem": "70616256f5ea",
+ "admin-emblem": "a311e12908b1",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "56d81627"
+   "74e69ad2"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "d59c651bfb28",
+ "admin-now": "bda93786ef57",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "448919a6"
+   "9cb23cd1"
   ],
   "queue": [
    "いまの状況",
@@ -59,14 +59,14 @@
   ],
   "term-panel": [
    "ライブログ",
-   "9a033a83"
+   "c9ab47d1"
   ]
  },
- "admin-system": "6b4889623f8d",
+ "admin-system": "162531829d72",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "37bbcc16"
+   "4dee1bd4"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "be235bc4"
+   "a8022edb"
   ]
  },
  "admin_marks": {},
- "heat": "42c06ea48a3f",
+ "heat": "8e4c7ead13bf",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "672591b3"
+   "7ed9f826"
   ],
   "ranking": [
    "ランキング",
-   "ce7de019"
+   "4194ef52"
   ]
  },
- "index": "3b9adaabbb8c",
+ "index": "18f6a2f0ad80",
  "index_marks": {
   "front": [
    "トップ",
-   "a8d48f07"
+   "7e192b6c"
   ],
   "picks": [
    "気になるかも？",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "1f5d9a85"
+   "04dd3ebc"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -185,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "c8dec6d6"
+   "7627e630"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "2113473b"
   ]
  },
- "updated": "12.31 05:10",
+ "updated": "12.31 05:14",
  "wishlist": "3df4d8ffd3bf"
 }
