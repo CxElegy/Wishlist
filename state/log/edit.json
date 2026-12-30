@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-29T04:36:50+00:00",
-"text": "2026-12-29 第 8 バッチを出刊：绝区零（1 版面・4 本・残り 1 版面） · token 新規入力 866・キャッシュ読み 8.4万・出力 559",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.83,
-"mem_total": 16868573184,
-"mem_free": 15795580928,
-"disk_used": 10868789248,
-"disk_free": 63269003264,
-"disk_total": 74137792512,
-"peak": 785342464
-},
-"batch": 8,
-"boards": [
-"绝区零"
-],
-"stories": 4,
-"left": 1,
-"edited": 19,
-"run": 1798515469.7130187,
-"tok": {
-"in": 2,
-"cw": 864,
-"cr": 84119,
-"out": 559,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 85544
-},
-{
 "at": "2026-12-29T04:42:43+00:00",
 "text": "2026-12-29 第 9 バッチを出刊：三星手机（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 1,189・キャッシュ読み 8.5万・出力 279",
 "level": "ok",
@@ -2126,5 +2094,48 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 584186
+},
+{
+"at": "2026-12-30T12:48:39+00:00",
+"text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、ILLIT、gelato pique、あつ森 ほか 6（12 版面・39 本・残り 5 版面） · token 新規入力 4.9万・キャッシュ読み 67.6万・出力 3,189",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.6,
+"mem_total": 16868573184,
+"mem_free": 15983529984,
+"disk_used": 10831544320,
+"disk_free": 63306248192,
+"disk_total": 74137792512,
+"peak": 582017024
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"ILLIT",
+"gelato pique",
+"あつ森",
+"ぐでたま",
+"三星手机",
+"周杰伦",
+"日本顶级网球赛事",
+"漫威电影",
+"猫用品"
+],
+"stories": 39,
+"left": 5,
+"edited": 20,
+"run": null,
+"tok": {
+"in": 21,
+"cw": 49219,
+"cr": 675932,
+"out": 3189,
+"calls": 11,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 728361
 }
 ]
