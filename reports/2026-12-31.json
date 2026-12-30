@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "45e794fb084e",
+ "edit_sig": "0aa6120308ba",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -753,29 +753,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-30",
-     "n": 9,
-     "source": "Esports Charts",
-     "title": "DreamLeague Season 30 - Dota 2 - Viewership, Overview, Prize Pool",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aaTg4TlRheVFtTkFCS091N0pqQVlBUUx3NkhPVEYtbHdLcjFRcDQxY09BWUczazUxX2lyMGgtV2w3NGE3SENkR3FXYllpeWQxUUNINko2RUVXNGxvaUYyWXl1MlpjV05JV2RwUg?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 10,
-     "source": "新浪网",
-     "title": "宝可梦碰碰车第一天就剩一场了，目前榜单前三是小黑、tzy和留恋。 #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiUHVjX2NkVFlKVTlFdGM2WHg4dGNJa3dRSEVadUJtMF9IejE5NFdiejZ2R0p5aFlZMFFfM2hweUxIREVOOTNHNVpTTnF0T3F2WEpJczAycWpuNVNjdi1JTzBNNA?oc=5"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 11,
-     "source": "Dexerto",
-     "title": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzhkQ05zSVZVUDUwRGg3TENBMU01NFAzRnYyTEVJc3hiQm9MNTBTOTVCV05wQzdFaGhWNFdJQVdQZS1xTVJUa3FWMm84YUt1Q0VTWkVVSHFQS05nUXFQU1BqXzdOaTZrQVhZTGg2Nk9xV080SmhPcWtha0RlY2tjRVZTdFYydWxnQzY2bi0xajNkeGUwYU8yOV9uRlhQV1psQkUtRDVHSQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -816,6 +793,16 @@
      "image": "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness-upgrades&u=tqva20&v=3",
      "image_via": "og:image",
      "url": "https://games.gg/dota-2/guides/dota-2-midway-of-madness-upgrades/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-24",
+     "headline": "Dota 2 bug causes players to be hit with 20 year matchmaking bans",
+     "highlight": "20 year matchmaking bans",
+     "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-ban-2.jpg",
+     "image_via": "og:image",
+     "url": "https://www.dexerto.com/dota2/dota-2-bug-causes-players-to-be-hit-with-20-year-matchmaking-bans-1095686/",
      "weight": "normal"
     }
    ],
