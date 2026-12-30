@@ -2462,6 +2462,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.insight.co.kr/static/2026/12/30/1200/img_20261230140843_qnw0pdk0.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/25/6b2e7639bd9f148b948e1999/thumbnail/6b2e7639bd9f148b948e1999_upload_1798207408697.jpg": {
   "w": 960,
   "h": 540,
@@ -4978,6 +4984,56 @@
    0.713
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00000352-oric-000-1-view.jpg?exp=10800": {
+  "w": 960,
+  "h": 540,
+  "target": 720,
+  "v": 3,
+  "local": "pics/d28f7500faef7313.webp",
+  "out": [
+   960,
+   540
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    8,
+    6,
+    11,
+    7,
+    8,
+    10,
+    10,
+    7,
+    9,
+    13,
+    7,
+    5
+   ],
+   [
+    10,
+    9,
+    7,
+    4,
+    6,
+    22,
+    17,
+    6,
+    5,
+    3,
+    7,
+    5
+   ]
+  ],
+  "c": "#74715b",
+  "k": [
+   0.024,
+   0.034,
+   0.865,
+   0.6
+  ],
+  "p": null
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -6623,12 +6679,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.WSXDUQHTK3BsWjD3voQOmg&pid=News&w=1200": {
-  "w": 700,
-  "h": 466,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.Z_wgwFKFMyHnwAuQkGdtDw&pid=News&w=1200": {
   "w": 700,
   "h": 392,
@@ -7638,6 +7688,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.356
+ },
+ "https://www.nikkansports.com/entertainment/news/img/202612300000653-w500_1.jpg": {
+  "w": 500,
+  "h": 1663,
+  "target": 720,
+  "v": 3
  },
  "https://www.nikkansports.com/mono/news/img/202612250000032-w500_0.jpg": {
   "w": 500,

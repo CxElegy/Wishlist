@@ -39,7 +39,6 @@
   "https://musclegate.jp/news/%E8%A6%B3%E6%88%A6%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E7%99%BA%E5%A3%B2%E6%97%A5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%80%902027%E5%B9%B42%E6%9C%8811%E6%97%A5%E6%9C%A8%E3%83%BB%E7%A5%9D/": null,
   "https://my-best.com/982": null,
   "https://natalie.mu/eiga/gallery/news/704633/3058693": "https://ogre.natalie.mu/media/news/eiga/2026/1224/Ghibli_202612_02.jpg?impolicy=ogp_face_crop",
-  "https://natalie.mu/music/news/705498": "https://www.bing.com/th?id=ONUT.WSXDUQHTK3BsWjD3voQOmg&pid=News&w=1200",
   "https://news.dellows.jp/1512567/": "https://news.dellows.jp/wp-content/uploads/2026/12/1512567_1.jpg",
   "https://news.livedoor.com/article/detail/33145969/": "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40395/sections/114fdc456cf54d0e878d1bc40ddb16c7.png",
   "https://news.livedoor.com/article/detail/33159235/?from_page=internal": "https://image.news.livedoor.com/newsimage/stf/e/b/eb5a9_1847_2ac1f57eb3ec5a6ead7862225fe7b3c8.jpg",
@@ -1023,27 +1022,6 @@
   },
   {
    "batch": 1,
-   "because": "ILLIT",
-   "date": "2026-12-29",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.WSXDUQHTK3BsWjD3voQOmg&pid=News&w=1200",
-   "kind": "board",
-   "liked": "李沅禧出席香奈儿活动",
-   "score": 8,
-   "source": "ナタリー",
-   "taste": [
-    [
-     "作品:ILLIT",
-     6
-    ]
-   ],
-   "title": "ILLITが5人そろって3年連続の紅白へ、注目ポイントはYUNAHの“紅組”アレンジ",
-   "url": "https://natalie.mu/music/news/705498",
-   "words": [],
-   "work": "ILLIT"
-  },
-  {
-   "batch": 2,
    "because": "チェーンソーマン",
    "date": "2026-12-29",
    "hits": [],
@@ -1160,7 +1138,7 @@
    "work": "绝区零"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "gelato pique",
    "date": "2026-12-29",
    "hits": [],
@@ -1281,7 +1259,7 @@
    "work": "Astrae Oratio"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "周杰伦",
    "date": "2026-12-30",
    "hits": [],
@@ -1386,7 +1364,7 @@
    "work": "哈利波特剧集"
   },
   {
-   "batch": 5,
+   "batch": 4,
    "because": "漫威电影",
    "date": "2026-12-29",
    "hits": [],
@@ -1491,7 +1469,7 @@
    "work": "dota2"
   },
   {
-   "batch": 6,
+   "batch": 5,
    "because": "dota2",
    "date": "2026-12-29",
    "hits": [],
@@ -1888,11 +1866,11 @@
    9
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
@@ -1900,7 +1878,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "作品:三星手机",
    7
   ],
   [
@@ -1908,7 +1886,7 @@
    7
   ],
   [
-   "作品:三星手机",
+   "三星 Galaxy",
    7
   ]
  ]
