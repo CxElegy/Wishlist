@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-30T09:36:12+00:00",
+ "checked": "2026-12-30T10:09:19+00:00",
  "fired": {
   "at": "2026-12-30T09:36:12+00:00",
   "results": {
@@ -184,9 +184,7 @@
     "sig": "ef5fabba15af"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
     "Vaundy",
@@ -200,56 +198,47 @@
     "lib:大相撲",
     "lib:大谷翔平",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-30T07:44:51+00:00",
+   "last_batch": "2026-12-30T09:48:52+00:00",
    "last_error": {},
    "need": true,
-   "prog": 458,
+   "prog": 505,
    "prog_day": "2026-12-30",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
     "ILLIT",
     "MMORPG 新作",
-    "三星手机",
-    "周杰伦",
-    "滑雪",
-    "漫威电影"
+    "滑雪"
    ],
-   "sig": "ef5fabba15af",
+   "sig": "74a9323b15a7",
    "token_cap": 1000000,
-   "tokens_today": 525463,
-   "why": "整理待ちの記事 164 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 579870,
+   "why": "整理待ちの記事 117 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "9b877c2504ad",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -694,12 +683,12 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 27,
-   "cr": 8151953,
-   "cw": 485298,
-   "in": 238,
-   "out": 39927,
-   "runs": 9
+   "batches": 28,
+   "cr": 8553647,
+   "cw": 537266,
+   "in": 252,
+   "out": 42352,
+   "runs": 10
   }
  }
 }
