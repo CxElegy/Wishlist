@@ -1,37 +1,5 @@
 [
 {
-"at": "2026-12-29T04:21:45+00:00",
-"text": "2026-12-29 第 6 バッチを出刊：MMORPG 新作（1 版面・3 本・残り 3 版面） · token 新規入力 3,089・キャッシュ読み 24.0万・出力 1,269",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.66,
-"mem_total": 16868573184,
-"mem_free": 16024801280,
-"disk_used": 10854248448,
-"disk_free": 63283544064,
-"disk_total": 74137792512,
-"peak": 539901952
-},
-"batch": 6,
-"boards": [
-"MMORPG 新作"
-],
-"stories": 3,
-"left": 3,
-"edited": 19,
-"run": 1798515469.7130187,
-"tok": {
-"in": 5,
-"cw": 3084,
-"cr": 239658,
-"out": 1269,
-"calls": 3,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 244016
-},
-{
 "at": "2026-12-29T04:30:20+00:00",
 "text": "2026-12-29 第 7 バッチを出刊：ILLIT（1 版面・3 本・残り 2 版面） · token 新規入力 2,289・キャッシュ読み 24.9万・出力 1,083",
 "level": "ok",
@@ -2107,5 +2075,46 @@
 "calls": 15,
 "model": "claude-sonnet-5-5"
 }
+},
+{
+"at": "2026-12-30T12:38:48+00:00",
+"text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、ILLIT、gelato pique、あつ森 ほか 4（10 版面・28 本・残り 7 版面） · token 新規入力 4.5万・キャッシュ読み 39.7万・出力 1,969",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.54,
+"mem_total": 16868573184,
+"mem_free": 15573544960,
+"disk_used": 10823430144,
+"disk_free": 63314362368,
+"disk_total": 74137792512,
+"peak": 986935296
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"ILLIT",
+"gelato pique",
+"あつ森",
+"ぐでたま",
+"日本顶级网球赛事",
+"漫威电影",
+"猫用品"
+],
+"stories": 28,
+"left": 7,
+"edited": 20,
+"run": null,
+"tok": {
+"in": 14,
+"cw": 45176,
+"cr": 396897,
+"out": 1969,
+"calls": 7,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 444056
 }
 ]
