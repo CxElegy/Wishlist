@@ -67,12 +67,6 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd20261229ac/200/w640h360/20261229/fa44-b5e01e8fc2044d74572e84935bb7fac5.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b182519854a785ca1754df4/1797966013663/HARRY+POTTER+Series+Creators+Fire+Back+at+Chris+Columbus%E2%80%99+%E2%80%9CWhat%E2%80%99s+the+Point%3F%E2%80%9D+Question-+%E2%80%9CA+Really+Good+Story+is+Always+Worth+a+Retell%E2%80%9D.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -295,6 +289,62 @@
   "k": null,
   "p": null
  },
+ "http://wx2.sinaimg.cn/middle/008loB8kly1ikivh1qz6lj30gu0a5t9t.jpg": {
+  "w": 606,
+  "h": 365,
+  "target": 720,
+  "v": 3,
+  "local": "pics/da097129627beeea.webp",
+  "out": [
+   606,
+   365
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    7,
+    13,
+    8,
+    9,
+    10,
+    10,
+    10,
+    8,
+    4,
+    7,
+    8
+   ],
+   [
+    7,
+    14,
+    12,
+    12,
+    10,
+    7,
+    7,
+    6,
+    4,
+    4,
+    5,
+    13
+   ]
+  ],
+  "c": "#6a6567",
+  "k": [
+   0.059,
+   0.093,
+   0.991,
+   0.985
+  ],
+  "p": [
+   0.308,
+   0.441,
+   0.512,
+   0.848
+  ]
+ },
  "http://wx3.sinaimg.cn/middle/007YB2EXly1ikflcvux5oj30oj0wpagn.jpg": {
   "w": 883,
   "h": 1177,
@@ -400,6 +450,57 @@
    0.32,
    0.542,
    0.53
+  ]
+ },
+ "http://wx3.sinaimg.cn/middle/80c76d05gy1ikiwn4agpsj20sg16o7ao.jpg": {
+  "w": 1024,
+  "h": 1536,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/a8ed2123f8f4f8b7.webp",
+  "out": [
+   853,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    1,
+    1,
+    4,
+    3,
+    6,
+    10,
+    4,
+    4,
+    36,
+    24,
+    3,
+    3
+   ],
+   [
+    7,
+    56,
+    10,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    3,
+    3,
+    11
+   ]
+  ],
+  "c": "#625130",
+  "k": null,
+  "p": [
+   0.327,
+   0.381,
+   0.601,
+   0.619
   ]
  },
  "http://wx4.sinaimg.cn/middle/647c8fably1ikfq013hdfj21hc0u0dt4.jpg": {
@@ -969,12 +1070,6 @@
   "v": 3,
   "blur": 0.386
  },
- "https://cdn.open-pr.com/L/c/Lc29744551_g.jpg": {
-  "w": 800,
-  "h": 600,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.polsia.com/company_402328/images/7a594f47-a20f-4573-8447-2c1cd5b56d29.jpg": {
   "w": 1600,
   "h": 900,
@@ -1061,12 +1156,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.411
- },
- "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/30/img_20261230033743_0dcdc11a.jpeg": {
-  "w": 1200,
-  "h": 676,
-  "target": 720,
-  "v": 3
  },
  "https://collabo-cafe.com/wp-content/uploads/zenless-shop-tieup-miraiya-shoten-fair-2026-featured.jpg": {
   "w": 1280,
@@ -1182,12 +1271,6 @@
  "https://d.techtimes.com/en/full/480245/harry-potter-hbo-series.png": {
   "w": 1681,
   "h": 945,
-  "target": 1280,
-  "v": 3
- },
- "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/29211142/73340a-20261229164814315-1-1024x683.jpg": {
-  "w": 1024,
-  "h": 683,
   "target": 1280,
   "v": 3
  },
@@ -1677,12 +1760,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i.ssimg.cn/ssimages/2026/12/28/f07921323baa4e2e8e6e8b032a611050.jpg": {
-  "w": 517,
-  "h": 925,
-  "target": 720,
-  "v": 3
- },
  "https://i0.wp.com/cula.jp/wp-content/uploads/2026/12/snape_thumb.jpg?fit=1200%2C800&ssl=1": {
   "w": 1200,
   "h": 800,
@@ -1719,7 +1796,19 @@
   "target": 1280,
   "v": 3
  },
+ "https://i1.hoopchina.com.cn/user/F36EACE6E59AA5FAE43A8A7208E58DF7_w_0_h_0_.jpg": {
+  "w": 1081,
+  "h": 1081,
+  "target": 1280,
+  "v": 3
+ },
  "https://i1.ytimg.com/vi/h9XklpLrpRs/hqdefault.jpg": {
+  "w": 480,
+  "h": 360,
+  "target": 720,
+  "v": 3
+ },
+ "https://i3.ytimg.com/vi/joSPvKmT694/hqdefault.jpg": {
   "w": 480,
   "h": 360,
   "target": 720,
@@ -1782,12 +1871,6 @@
  "https://image.news.livedoor.com/newsimage/stf/2/3/235b3_1682_dce80d77_204701f0.jpg": {
   "w": 1200,
   "h": 900,
-  "target": 720,
-  "v": 3
- },
- "https://image.news.livedoor.com/newsimage/stf/4/8/487dd_1867_04d82f77_53efaa6e.jpg": {
-  "w": 1200,
-  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -3220,6 +3303,12 @@
    0.597,
    0.916
   ]
+ },
+ "https://media.vogue.com.tw/photos/6b338b0d5144891995af21a9/16:9/w_1280,c_limit/m250122mv3299n2.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
  },
  "https://media.walkerland.com.tw/wlk_media/thumbnail/2026/12/1798340875600-a4bda4b5fbde4504ab1b5b2b67365746-850x446.webp": {
   "w": 850,
@@ -5551,9 +5640,21 @@
   "target": 1280,
   "v": 3
  },
+ "https://realsound.jp/wp-content/uploads/2026/12/20261230-sim-99.jpeg": {
+  "w": 1200,
+  "h": 900,
+  "target": 720,
+  "v": 3
+ },
  "https://resource.hanteonews.com/content/post/2026/12/24/a356dded-5494-4750-9fd7-e8c0b426bcff.png": {
   "w": 1606,
   "h": 904,
+  "target": 720,
+  "v": 3
+ },
+ "https://response.jp/imgs/ogp_f/2274353.jpg": {
+  "w": 600,
+  "h": 398,
   "target": 720,
   "v": 3
  },
@@ -7701,6 +7802,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-leak-hints-at-a-dedicated-ocean-mode-for-underwater-video.jpg": {
   "w": 1200,
   "h": 675,
@@ -7853,12 +7960,6 @@
  "https://www.sammyfans.com/wp-content/uploads/2026/03/galaxy-s24-s25-s26-ultra-sg24-s25-s26-img4.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 720,
-  "v": 3
- },
- "https://www.sammyfans.com/wp-content/uploads/2026/12/samsung-galaxy-s26-ultra-raspberry-1000x600.jpg": {
-  "w": 1000,
-  "h": 600,
   "target": 720,
   "v": 3
  },
