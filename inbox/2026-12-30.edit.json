@@ -62,19 +62,21 @@
   "周杰伦": 54,
   "三星手机": 35,
   "绝区零": 6,
-  "チェーンソーマン": 5,
+  "チェーンソーマン": 7,
   "哈利波特剧集": 27,
   "A2O LITE": 14,
   "ILLIT": 24,
   "dota2": 7,
   "Astrae Oratio": 2,
-  "The Mandalorian": 2,
+  "The Mandalorian": 3,
   "ぐでたま": 3,
   "MMORPG 新作": 8,
   "滑雪": 4,
   "猫用品": 3,
-  "gelato pique": 3,
-  "Vaundy": 1
+  "gelato pique": 5,
+  "Vaundy": 1,
+  "日本顶级网球赛事": 2,
+  "FROM": 1
  },
  "GTA 6": [
   {
@@ -342,6 +344,15 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "『チェンソーマン』藤本タツキ×『地獄楽』賀来ゆうじ×林士平の鼎談を配信。新漫画メディア『6B』のポッドキャストが12月23日開始",
+   "highlight": "12月23日開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "哈利波特剧集": [
@@ -583,6 +594,15 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "SPOILERS: How Did IMDb Users Rate \"The Mandalorian\" Finale?",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "ぐでたま": [
@@ -731,6 +751,24 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "ジェラピケ、ミッフィーコラボetc…もこもこかわいい2027年「未（ひつじ）年」限定グルメ＆スイーツ8選",
+   "highlight": "未（ひつじ）年",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "【ピケカフェ】福袋「NEW YEAR BAG 2027」は1月1日から！ひつじ姿のピケベアがかわいすぎ",
+   "highlight": "1月1日から",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
   }
  ],
  "Vaundy": [
@@ -743,5 +781,27 @@
     1
    ]
   }
- ]
+ ],
+ "日本顶级网球赛事": [
+  {
+   "headline": "錦織圭がシナーとアルカラスを分析「完成度が一番高い」「面白いのは･･･」＜男子テニス＞",
+   "highlight": "完成度が一番高い",
+   "blurb": "男子テニスで元世界ランク４位の錦織圭は２９日、YouTubeチャンネル「Courtside Cafe」でシナーとアルカラスの特徴や強みを語った。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00015003-tennisnet-000-1-view.jpg?pri=l&w=640&h=480&exp=10800"
+  },
+  {
+   "headline": "錦織圭 期待の選手を実名告白「日本人っぽくないメンタル」「かなりいけると思う」＜男子テニス＞",
+   "highlight": "かなりいけると思う",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "FROM": []
 }

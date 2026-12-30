@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "73eb2fabfcf9",
+ "edit_sig": "ddcf809d96b0",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -532,9 +532,8 @@
      "date": "2026-12-27",
      "headline": "Samsung Galaxy S27 Ultra will have a bright red color unlike iPhone 18 Pro’s burgundy",
      "highlight": "",
-     "image": null,
-     "source": "SammyFans",
-     "source_icon": "https://www.google.com/s2/favicons?domain=www.sammyfans.com&sz=128",
+     "image": "https://www.sammyfans.com/wp-content/uploads/2026/12/samsung-galaxy-s26-ultra-raspberry-1000x600.jpg",
+     "image_via": "og:image",
      "url": "https://www.sammyfans.com/2026/12/27/samsung-galaxy-s27-ultra-will-have-a-red-color/",
      "weight": "normal"
     },
@@ -575,22 +574,6 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
-    {
-     "date": "2026-12-30",
-     "n": 4,
-     "source": "CanCam.jp",
-     "title": "ジェラピケ、ミッフィーコラボetc…もこもこかわいい2027年「未（ひつじ）年」限定グルメ＆スイーツ8選",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Qbnp0NFR2N0Fpd3pLTUdKLXhwS0h6MGVBSjBvQ2FhMVhaX2V6NTNOYXFUTDVXRkZhczV6a1lLUmdCcTJzbFJQelN3?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 5,
-     "source": "ライブドアニュース",
-     "title": "【ピケカフェ】福袋「NEW YEAR BAG 2027」は1月1日から！ひつじ姿のピケベアがかわいすぎ",
-     "url": "https://news.livedoor.com/article/detail/33186958/"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -611,6 +594,26 @@
      "image": "https://news.walkerplus.com/article/1006798/10051123_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/1006798/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-30",
+     "headline": "ジェラピケ、ミッフィーコラボetc…もこもこかわいい2027年「未（ひつじ）年」限定グルメ＆スイーツ8選",
+     "highlight": "未（ひつじ）年",
+     "image": "https://cancam.jp/wp-content/uploads/2026/12/28/ec.jpg",
+     "image_via": "og:image",
+     "url": "https://cancam.jp/archives/1782483",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "headline": "【ピケカフェ】福袋「NEW YEAR BAG 2027」は1月1日から！ひつじ姿のピケベアがかわいすぎ",
+     "highlight": "1月1日から",
+     "image": "https://image.news.livedoor.com/newsimage/stf/d/a/da57d_1315_63daf078_6bff9a8f.jpg",
+     "image_via": "og:image",
+     "url": "https://news.livedoor.com/article/detail/33186958/",
      "weight": "normal"
     }
    ],
@@ -685,22 +688,6 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 6,
-     "source": "AppBank",
-     "title": "『チェンソーマン』藤本タツキ×『地獄楽』賀来ゆうじ×林士平の鼎談を配信。新漫画メディア『6B』のポッドキャストが12月23日開始",
-     "url": "https://www.appbank.net/2026/12/30/entertainment/3218801.php"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 7,
-     "source": "山陽新聞",
-     "title": "『チェンソーマン』マキマ大人気！ 人気漫画家のファンアートに注目「マキマキぃ〜！」「幻覚で愉快」",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13MUJIcmtkeGo3UGlkR0pKd2phVG9nWG9iakp1Zk9GOWg2M0UxTEFzT01USU56T2sxcDBLT3FWTHlrMkh1SFFuSDU0OVZkRlpiVXg1ZnlkV3Q0UWMyTlNiUEItNUFKbFE?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -722,6 +709,16 @@
      "image_via": "og:image",
      "url": "https://comicbook.com/anime/feature/chainsaw-mans-controversial-ending-has-earned-it-a-major-2026-manga-award/",
      "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "headline": "『チェンソーマン』藤本タツキ×『地獄楽』賀来ゆうじ×林士平の鼎談を配信。新漫画メディア『6B』のポッドキャストが12月23日開始",
+     "highlight": "12月23日開始",
+     "image": "https://www.appbank.net/wp-content/uploads/2026/12/20261229_201417_777_01.webp",
+     "image_via": "og:image",
+     "url": "https://www.appbank.net/2026/12/30/entertainment/3218801.php",
+     "weight": "normal"
     }
    ],
    "subtitle": "チェンソーマン",
@@ -740,15 +737,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "IMDb",
-     "title": "SPOILERS: How Did IMDb Users Rate \"The Mandalorian\" Finale?",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBM19DcVFLODVDaG1Bd0JESko3VUc4dUs0Sl91ZEFnRUhCeDgzWmhuSmtJb0hqX08xZXMzX0dnaG1oOC1wOWVaTThwQXVUdG1iMm9sSzlTZ3l6ZUdKelZrWnd4YWw5eGR4ZVpfZTByXzZpQXM?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -760,6 +748,17 @@
      "image_via": "og:image",
      "url": "https://www.jedinews.com/film-music-tv/articles/mando-and-grogu-escape-giant-ice-spiders-the-mandalorian-official-clip/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "headline": "SPOILERS: How Did IMDb Users Rate \"The Mandalorian\" Finale?",
+     "highlight": "",
+     "image": null,
+     "source": "IMDb",
+     "source_icon": "https://www.google.com/s2/favicons?domain=www.imdb.com&sz=128",
+     "url": "https://www.imdb.com/hi/list/ls082680514/mediaviewer/rm726782465/",
+     "weight": "normal"
     }
    ],
    "subtitle": "ザ・マンダロリアン",
@@ -1080,54 +1079,32 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "FROM",
-   "pending": [
-    {
-     "date": "2026-12-30",
-     "n": 1,
-     "source": "theradar.ng",
-     "title": "From season 4 and 5: is there more on Netflix Nigeria?",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2NSSEU3U3padUdMVDNZeHdvaW9pbER3cHJDOEppWS1jcmF2blJhZXZqQWlYQVpCdW5xcml1bkoxUU5ic2cyMWxRWkV4Yjk0bWNrdVJHbjd1U0ZVT1pxWnRfbFZqcWg0MWhyZDlsWmt0bTZhNjZaMTRGRFg3Rk5IUVlYSHJzVjVxcENFVVNmdGhlQ2xXUWV4WFJHcHdMc1BYOE1qVms4SHN0cFFORDJKeGFKTmlQdw?oc=5"
-    }
-   ],
-   "section": "影视",
-   "stories": [],
-   "subtitle": "美剧 · MGM+ 恐怖悬疑",
-   "theme": {
-    "accent": "#E3B04B",
-    "alt_accent": "#8C2F1E",
-    "alt_bg": "#ECE7DC",
-    "alt_fg": "#0F1512",
-    "bg": "#0F1512",
-    "fg": "#ECE7DC",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "男子テニスで元世界ランク４位の錦織圭は２９日、YouTubeチャンネル「Courtside Cafe」でシナーとアルカラスの特徴や強みを語った。",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭がシナーとアルカラスを分析「完成度が一番高い」「面白いのは･･･」＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/d89f4b645a83bc9aaab60223b6943928b7c6e0d6"
+     "headline": "錦織圭がシナーとアルカラスを分析「完成度が一番高い」「面白いのは･･･」＜男子テニス＞",
+     "highlight": "完成度が一番高い",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00015003-tennisnet-000-1-view.jpg?pri=l&w=640&h=480&exp=10800",
+     "image_via": "AI 挑选",
+     "url": "https://news.yahoo.co.jp/articles/d89f4b645a83bc9aaab60223b6943928b7c6e0d6",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭 期待の選手を実名告白「日本人っぽくないメンタル」「かなりいけると思う」＜男子テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/cc8b0fce8f61e0318e5747a885c1a37051c48ac9"
+     "headline": "錦織圭 期待の選手を実名告白「日本人っぽくないメンタル」「かなりいけると思う」＜男子テニス＞",
+     "highlight": "かなりいけると思う",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-00015000-tennisnet-000-2-view.jpg?exp=10800",
+     "image_via": "og:image",
+     "url": "https://news.yahoo.co.jp/articles/cc8b0fce8f61e0318e5747a885c1a37051c48ac9",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
@@ -1161,6 +1138,31 @@
     "alt_fg": "#F4EEE4",
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
+    "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://assets.epix.com/d1576f79cc0ef36585ef67cdb2da1c97.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-12-29",
+    "headline": "From Season 5 Won’t Be Pulling Any Punches, According to Harold Perrineau",
+    "url": "https://www.horrorgeeklife.com/2026/12/28/from-season-5-harold-perrineau-final-season-warning/"
+   },
+   "name": "FROM",
+   "quiet": true,
+   "section": "影视",
+   "status": "第 4 季已于 2026 年 6 月播完 · 第 5 季（最终季）已续订，预计 2027 年，日期未定",
+   "stories": [],
+   "subtitle": "美剧 · MGM+ 恐怖悬疑",
+   "theme": {
+    "accent": "#E3B04B",
+    "alt_accent": "#8C2F1E",
+    "alt_bg": "#ECE7DC",
+    "alt_fg": "#0F1512",
+    "bg": "#0F1512",
+    "fg": "#ECE7DC",
     "font": "serif",
     "split": true
    }
