@@ -54,7 +54,12 @@
   "GTA 6": 25,
   "三星手机": 25,
   "周杰伦": 15,
-  "绝区零": 13
+  "绝区零": 13,
+  "哈利波特剧集": 12,
+  "ILLIT": 8,
+  "dota2": 8,
+  "The Mandalorian": 4,
+  "Vaundy": 4
  },
  "GTA 6": [
   {
@@ -259,6 +264,193 @@
     "date": "2027-01-01",
     "label": "イベント開始"
    }
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO's Harry Potter premiere records highest viewership for JioHotstar",
+   "highlight": "highest viewership",
+   "blurb": "HBO's Harry Potter opened with a two-part Christmas premiere and set a viewership record on JioHotstar in India.",
+   "weight": "lead",
+   "refs": [
+    5,
+    9
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.qpKWqg3feEBbgCg405Wmpw&pid=News&w=768"
+  },
+  {
+   "headline": "Harry Potter series boycott effort falls flat",
+   "highlight": "boycott effort falls flat",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "中國未如期播出哈利波特影集 疑因JK羅琳轉發維吾爾婦女貼文",
+   "highlight": "中國未如期播出",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  },
+  {
+   "headline": "Who Composed HBO’s ‘Harry Potter’ Soundtrack? Meet the Composers & Listen to the First Song",
+   "highlight": "Soundtrack",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "HBO版《哈利波特》新劇演員 Janet McTeer 坦言難以超越 Maggie Smith 經典演繹",
+   "highlight": "Janet McTeer",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "「紅白歌合戦2026」タイムテーブル発表！EBiDAN、モナキ、イコラブ、ちいかわ、ILLITらの登場時間帯が明らかに",
+   "highlight": "タイムテーブル発表",
+   "blurb": "明日12月31日19:20から放送の紅白歌合戦のタイムテーブルが発表され、ILLITらの登場時間帯が明らかに。",
+   "weight": "hero",
+   "refs": [
+    5,
+    6,
+    4
+   ],
+   "event": {
+    "date": "2026-12-31",
+    "label": "紅白歌合戦",
+    "time": "19:20",
+    "place": "NHK"
+   }
+  },
+  {
+   "headline": "ILLIT、復帰のMOKAも含めて優秀作品賞ステージ ヒールでキレのあるダンス＆台詞のアレンジも見せる【第68回輝く！日本レコード大賞】",
+   "highlight": "優秀作品賞ステージ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "休養中のILLIT・MOKA、韓国公演を客席から応援「ILLITはいつでも5人」 新曲をステージ初披露",
+   "highlight": "ILLITはいつでも5人",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
+  },
+  {
+   "headline": "ILLIT’s Moka Treats Fans To A New Cover",
+   "highlight": "New Cover",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "아일릿 브랜드평판 5위… 46.75% 상승·일본 연말 무대까지",
+   "highlight": "브랜드평판 5위",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "Two Dota 2 pro players received bans for the 322 incident",
+   "highlight": "received bans",
+   "blurb": "Two Dota 2 pro players were banned over the 322 incident.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "外战299 场仅32% 胜率，2026 年 CN Dota 的寒潮还要持续多久",
+   "highlight": "仅32% 胜率",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "老外心里跨年比圣诞重要？DOTA2 职业赛1 月 2 日才真正休赛",
+   "highlight": "1 月 2 日才真正休赛",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Dota 2 Midway of Madness: Best Upgrades and Points Build",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Mandalorian clip and Star Wars movie update",
+   "highlight": "first official clip",
+   "blurb": "Red Five covers the first official clip from The Mandalorian and new interviews with Jon Favreau and Dave Filoni.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ],
+   "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kBIoC.img"
+  },
+  {
+   "headline": "Official Belkin Mandalorian and Grogu MagSafe Power Bank now down at $40",
+   "highlight": "$40",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ],
+   "price": {
+    "now": "$40"
+   }
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "Vaundyライブ2027・2028のチケット倍率は？東京追加公演の当落発表日・一般発売・取り方",
+   "highlight": "東京追加公演の当落発表日",
+   "blurb": "Vaundyのライブ2027・2028のチケット倍率、東京追加公演の当落発表日・一般発売・取り方のまとめ。",
+   "weight": "hero",
+   "refs": [
+    3
+   ]
+  },
+  {
+   "headline": "Vaundy VIDEO PLAY BACK 2026",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
   }
  ]
 }

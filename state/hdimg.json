@@ -251,6 +251,62 @@
    1.0
   ]
  },
+ "http://wx2.sinaimg.cn/middle/008loB8kly1ikivh1qz6lj30gu0a5t9t.jpg": {
+  "w": 606,
+  "h": 365,
+  "target": 720,
+  "v": 3,
+  "local": "pics/da097129627beeea.webp",
+  "out": [
+   606,
+   365
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    7,
+    7,
+    13,
+    8,
+    9,
+    10,
+    10,
+    10,
+    8,
+    4,
+    7,
+    8
+   ],
+   [
+    7,
+    14,
+    12,
+    12,
+    10,
+    7,
+    7,
+    6,
+    4,
+    4,
+    5,
+    13
+   ]
+  ],
+  "c": "#6a6567",
+  "k": [
+   0.059,
+   0.093,
+   0.991,
+   0.985
+  ],
+  "p": [
+   0.308,
+   0.441,
+   0.512,
+   0.848
+  ]
+ },
  "http://wx3.sinaimg.cn/middle/007YB2EXly1ikflcvux5oj30oj0wpagn.jpg": {
   "w": 883,
   "h": 1177,
@@ -361,7 +417,7 @@
  "http://wx4.sinaimg.cn/middle/647c8fabgy1ikj5u296a0j21401hcqkr.jpg": {
   "w": 1440,
   "h": 1920,
-  "target": 720,
+  "target": 1280,
   "v": 3,
   "local": "pics/ab9afee2548d7cdd.webp",
   "out": [
@@ -510,6 +566,12 @@
   "c": "#f3eded",
   "k": null,
   "p": null
+ },
+ "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/Belkin-Mandalorian-Magnetic-Power-Bank-289156.webp?resize=1200,628": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
  },
  "https://andro-news.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ocean-mode.jpg": {
   "w": 1200,
@@ -951,6 +1013,57 @@
   "target": 720,
   "v": 3
  },
+ "https://cdn.newsclaim.co.kr/news/thumbnail/202612/3089334_132230_1328_v150.jpg": {
+  "w": 300,
+  "h": 200,
+  "target": 720,
+  "v": 3,
+  "blur": 0.495,
+  "local": "pics/d86b20e676c13046.webp",
+  "out": [
+   720,
+   480
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    6,
+    10,
+    6,
+    11,
+    8,
+    10,
+    7,
+    8,
+    10,
+    9,
+    10
+   ],
+   [
+    3,
+    4,
+    8,
+    12,
+    14,
+    14,
+    10,
+    6,
+    6,
+    8,
+    9,
+    4
+   ]
+  ],
+  "c": "#2a5077",
+  "k": null,
+  "p": [
+   0.005,
+   0.224,
+   1.0,
+   0.52
+  ]
+ },
  "https://cdn.newsfreezone.co.kr/news/thumbnail/202612/725752_776280_3320_v150.jpg": {
   "w": 300,
   "h": 211,
@@ -1216,6 +1329,12 @@
   "w": 1681,
   "h": 945,
   "target": 1280,
+  "v": 3
+ },
+ "https://d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a7fee3b4-b41a-4baf-b959-f240fb246871.jpg": {
+  "w": 1024,
+  "h": 682,
+  "target": 720,
   "v": 3
  },
  "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg": {
@@ -1515,6 +1634,12 @@
   "target": 720,
   "v": 3
  },
+ "https://games.gg/api/og/content/?kind=guide&key=dota-2-midway-of-madness-upgrades&u=tqva20&v=3": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://games.gg/api/og/content/?kind=guide&key=dota-2-streamers-league-4%E3%81%AE%E7%B5%90%E6%9E%9C%E5%87%BA%E5%A0%B4%E3%83%81%E3%83%BC%E3%83%A0%E3%81%A8%E8%B3%9E%E9%87%91%E7%B7%8F%E9%A1%8D&lang=ja&u=tqny4n&v=3": {
   "w": 1200,
   "h": 630,
@@ -1546,6 +1671,12 @@
   "v": 3
  },
  "https://hawk.live/storage/images/posts/9class-spoke-parivision-drafts-24442.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 1280,
+  "v": 3
+ },
+ "https://hawk.live/storage/images/posts/ban-322-incident-25663.jpg": {
   "w": 1200,
   "h": 628,
   "target": 1280,
@@ -1591,6 +1722,12 @@
   "w": 1296,
   "h": 1920,
   "target": 1280,
+  "v": 3
+ },
+ "https://hype.my/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-11.26.22-AM.webp": {
+  "w": 1201,
+  "h": 730,
+  "target": 720,
   "v": 3
  },
  "https://i.17173cdn.com/2fhnvk/YWxqaGBf/cms3/UYdHzDbukqjixFA.webp": {
@@ -1913,6 +2050,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kAdWD.img": {
   "w": 1400,
   "h": 984,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kBIoC.img": {
+  "w": 1920,
+  "h": 1080,
   "target": 1280,
   "v": 3
  },
@@ -4719,6 +4862,61 @@
    0.667
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-04902562-mdpr-000-4-view.jpg?exp=10800": {
+  "w": 1600,
+  "h": 1067,
+  "target": 720,
+  "v": 3,
+  "local": "pics/2e73dba2131f3403.webp",
+  "out": [
+   1280,
+   854
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    4,
+    3,
+    5,
+    10,
+    12,
+    10,
+    11,
+    8,
+    5,
+    11,
+    11,
+    10
+   ],
+   [
+    6,
+    10,
+    8,
+    6,
+    8,
+    10,
+    7,
+    4,
+    5,
+    6,
+    6,
+    24
+   ]
+  ],
+  "c": "#625153",
+  "k": [
+   0.754,
+   0.927,
+   0.99,
+   0.984
+  ],
+  "p": [
+   0.279,
+   0.102,
+   0.587,
+   0.62
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -4801,6 +4999,12 @@
   "v": 3
  },
  "https://ogre.natalie.mu/media/news/music/2026/1228/ILLIT_1.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
+ "https://ogre.natalie.mu/media/news/music/2026/1231/kohaku77_01.jpg?impolicy=ogp_fill&cropPlace=North": {
   "w": 1200,
   "h": 630,
   "target": 1280,
@@ -5594,6 +5798,12 @@
    0.445
   ]
  },
+ "https://static.sanyonews.jp/image/article/size1/e/c/a/0/eca06632b083f3de1ab03c597fe95639_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
+  "v": 3
+ },
  "https://static.the-independent.com/2026/10/27/14/20/Dominic-McLaughlin-in-Harry-Potter-and-the-Philosophers-Stone.jpeg?trim=0,0,94,141&width=1200&height=800&crop=1200:800": {
   "w": 1200,
   "h": 800,
@@ -5703,6 +5913,12 @@
   "v": 3
  },
  "https://static06.hket.com/res/v3/image/content/4245000/4246280/241226_169_iet_fish_AI_v1_1200.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://storage.ghost.io/c/3a/55/3a558e15-07f0-4658-8806-c5a29d8cc457/content/images/size/w1200/2026/12/ghost-6b350c1ef226e50001dfeee4.webp": {
   "w": 1200,
   "h": 675,
   "target": 720,
@@ -5998,6 +6214,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.77UZDIwjyBNuQ0qo2jRrBA&pid=News&w=534": {
+  "w": 534,
+  "h": 279,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.7YTapRpzOwzjNoCtIGOnGw&pid=News&w=709": {
   "w": 700,
   "h": 393,
@@ -6049,12 +6271,6 @@
   "c": "#cebb9a",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.BZ5QyjScy1IW4EgQxu_I7A&pid=News&w=640": {
-  "w": 640,
-  "h": 365,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.BkW-MaNS5AEcoEvqzbkSHg&pid=News&w=768": {
   "w": 700,
@@ -6150,57 +6366,6 @@
   "h": 466,
   "target": 720,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.LUcDydPjxoZkhpJhi5RN8g&pid=News&w=768": {
-  "w": 700,
-  "h": 525,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.527,
-  "local": "pics/f0ed7b9c7d6a9ad5.webp",
-  "out": [
-   1280,
-   960
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    1,
-    5,
-    6,
-    13,
-    20,
-    17,
-    17,
-    14,
-    4,
-    1,
-    1
-   ],
-   [
-    1,
-    4,
-    7,
-    10,
-    3,
-    9,
-    17,
-    18,
-    16,
-    8,
-    6,
-    2
-   ]
-  ],
-  "c": "#a79a93",
-  "k": [
-   0.501,
-   0.391,
-   0.749,
-   0.725
-  ],
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.QhPCIRhShOtXGfeXoyIo3w&pid=News&w=1200": {
   "w": 700,
@@ -6566,57 +6731,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.ios4YxExaaB13q7okD6pLQ&pid=News&w=404": {
-  "w": 404,
-  "h": 227,
-  "target": 720,
-  "v": 3,
-  "blur": 0.54,
-  "local": "pics/a3d9b8db71412488.webp",
-  "out": [
-   720,
-   405
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    0,
-    1,
-    15,
-    24,
-    30,
-    19,
-    4,
-    4,
-    2,
-    0
-   ],
-   [
-    3,
-    4,
-    4,
-    12,
-    14,
-    14,
-    12,
-    12,
-    8,
-    7,
-    6,
-    6
-   ]
-  ],
-  "c": "#897c63",
-  "k": null,
-  "p": [
-   0.294,
-   0.102,
-   0.747,
-   1.0
-  ]
- },
  "https://www.bing.com/th?id=ONUT.j5-i8nO5CA7uSIlU0W-aNg&pid=News&w=600": {
   "w": 600,
   "h": 314,
@@ -6736,6 +6850,12 @@
   ]
  },
  "https://www.bing.com/th?id=ONUT.l749_eFH0tfCxFYeuQ484Q&pid=News&w=960": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.mlgVGZH4L3GXq7aMl5CXuA&pid=News&w=768": {
   "w": 700,
   "h": 466,
   "target": 720,
@@ -6950,6 +7070,57 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.qpKWqg3feEBbgCg405Wmpw&pid=News&w=768": {
+  "w": 700,
+  "h": 465,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.524,
+  "local": "pics/49d4a6337ca13fff.webp",
+  "out": [
+   1280,
+   850
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    3,
+    1,
+    4,
+    19,
+    28,
+    22,
+    13,
+    5,
+    2,
+    1,
+    0
+   ],
+   [
+    1,
+    9,
+    13,
+    15,
+    15,
+    16,
+    9,
+    1,
+    4,
+    7,
+    5,
+    4
+   ]
+  ],
+  "c": "#48433a",
+  "k": null,
+  "p": [
+   0.234,
+   0.0,
+   0.769,
+   1.0
+  ]
+ },
  "https://www.bing.com/th?id=ONUT.u7RrvMHbtl-pg_IGEJgVNQ&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7131,6 +7302,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.crank-in.net/img/db/265124222194237_1200.jpg": {
+  "w": 1200,
+  "h": 901,
+  "target": 1280,
+  "v": 3
+ },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/07/ChainsawMan.jpg": {
   "w": 1600,
   "h": 900,
@@ -7216,6 +7393,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.hotspawn.com/wp-content/uploads/2026/12/best-items-in-midway-of-madness.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg": {
   "w": 1280,
   "h": 720,
@@ -7272,6 +7455,12 @@
    0.781,
    1.0
   ]
+ },
+ "https://www.justjared.com/wp-content/uploads/2026/12/harry-potter-score-music.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
  },
  "https://www.kenoh.com/wp-content/uploads/2026/12/20261227-ski-opening-banner-1.png": {
   "w": 1200,
@@ -7405,6 +7594,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.tvguide.com/a/img/resize/d05276e2217cb5d915666982830d20ee9fba362b/catalog/provider/2/13/2-24ac92e6b54c240fd3e4a661c83c4d04.jpg?auto=webp&fit=crop&height=675&width=1200": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://www.tvline.com/img/gallery/mandalorian-creator-jon-favreaus-first-tv-role-was-on-this-beloved-90s-sitcom/l-intro-1798155237.jpg": {
