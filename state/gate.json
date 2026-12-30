@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-30T07:36:41+00:00",
+ "changed": true,
+ "checked": "2026-12-30T08:18:28+00:00",
  "fired": {
   "at": "2026-12-30T07:36:41+00:00",
   "results": {
@@ -185,39 +185,28 @@
    },
    "items": [
     "Astrae Oratio",
-    "FROM",
     "MMORPG 新作",
-    "The Mandalorian",
-    "gelato pique",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ONE PIECE",
-    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
-    "lib:ブラッククローバー 第2期",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:薬屋のひとりごと 第3期",
-    "チェーンソーマン",
-    "日本顶级网球赛事",
+    "lib:Ado",
+    "lib:BTS",
+    "lib:F1",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-30T06:40:20+00:00",
+   "last_batch": "2026-12-30T07:44:51+00:00",
    "last_error": {},
    "need": true,
-   "prog": 442,
+   "prog": 458,
    "prog_day": "2026-12-30",
-   "ripe": [
-    "FROM",
-    "The Mandalorian",
-    "gelato pique",
-    "チェーンソーマン",
-    "日本顶级网球赛事"
-   ],
-   "sig": "1541be34fe85",
+   "ripe": [],
+   "sig": "1afc2579aeea",
    "token_cap": 1000000,
-   "tokens_today": 471323,
-   "why": "整理待ちの記事 110 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 525463,
+   "why": "整理待ちの記事 102 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -685,12 +674,12 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 26,
-   "cr": 7601124,
-   "cw": 434795,
-   "in": 221,
-   "out": 36307,
-   "runs": 8
+   "batches": 27,
+   "cr": 8151953,
+   "cw": 485298,
+   "in": 238,
+   "out": 39927,
+   "runs": 9
   }
  }
 }
