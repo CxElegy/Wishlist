@@ -644,16 +644,16 @@
   "target": 1280,
   "v": 3
  },
+ "https://bunshun.jp/mwimgs/e/c/1200w/img_ecc223d477ff9318ab868ca395a39653138492.jpg": {
+  "w": 1200,
+  "h": 750,
+  "target": 1280,
+  "v": 3
+ },
  "https://cancam.jp/wp-content/uploads/2026/12/28/ec.jpg": {
   "w": 1280,
   "h": 900,
   "target": 720,
-  "v": 3
- },
- "https://cdn-origin.cool-style.com.tw/cool/2026/12/mdlfndh.webp": {
-  "w": 1375,
-  "h": 722,
-  "target": 1280,
   "v": 3
  },
  "https://cdn.abcotvs.com/dip/images/20029607_111026-wpvi-starbucks-bearista-img.png?w=1600": {
@@ -1055,6 +1055,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.411
+ },
+ "https://cdnweb01.wikitree.co.kr/webdata/editor/202612/30/img_20261230033743_0dcdc11a.jpeg": {
+  "w": 1200,
+  "h": 676,
+  "target": 720,
+  "v": 3
  },
  "https://collabo-cafe.com/wp-content/uploads/zenless-shop-tieup-miraiya-shoten-fair-2026-featured.jpg": {
   "w": 1280,
@@ -1611,12 +1617,6 @@
   "target": 720,
   "v": 3
  },
- "https://hk.on.cc/hk/bkn/cnt/entertainment/20261230/photo/bkn-20261230094316850-1230_00862_001_03b.jpg?20261230103632": {
-  "w": 780,
-  "h": 1169,
-  "target": 1280,
-  "v": 3
- },
  "https://hokkoku.ismcdn.jp/mwimgs/0/3/1200wm/img_036240b2c465457141c1c36a90034b3333368.png": {
   "w": 1200,
   "h": 800,
@@ -1641,12 +1641,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i.abcnewsfe.com/a/2f318564-9917-47c9-a9c5-cdc550b776d4/starbucks-3-ht-er-260623_1782233446807_hpMain_16x9.jpg?w=1600": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://i.iheart.com/v3/re/assets.getty/6b2ff3cdc39d9bdc37890320?ops=gravity(%22north%22),fit(1200,675),quality(65)": {
   "w": 1200,
   "h": 675,
@@ -1657,6 +1651,12 @@
   "w": 980,
   "h": 702,
   "target": 1280,
+  "v": 3
+ },
+ "https://i.ssimg.cn/ssimages/2026/12/28/f07921323baa4e2e8e6e8b032a611050.jpg": {
+  "w": 517,
+  "h": 925,
+  "target": 720,
   "v": 3
  },
  "https://i0.wp.com/cula.jp/wp-content/uploads/2026/12/snape_thumb.jpg?fit=1200%2C800&ssl=1": {
@@ -2746,12 +2746,6 @@
   "target": 720,
   "v": 3
  },
- "https://imgc.eximg.jp/i=https%253A%252F%252Fs.eximg.jp%252Fexnews%252Ffeed%252Fnekochan%252Fdf%252Fnekochan_cat51608%252Fnekochan_cat51608_1.jpg,zoom=1200,quality=70,type=jpg": {
-  "w": 1200,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://imgopt.asahi.com/ogp/AS20261226002213_comm.jpg": {
   "w": 640,
   "h": 335,
@@ -2931,6 +2925,12 @@
   "w": 700,
   "h": 1399,
   "target": 1280,
+  "v": 3
+ },
+ "https://kagit-media.atreez.cc/uploads/2026-10-13/nb30q131g9joz5ymsm3zusme.jpg": {
+  "w": 1438,
+  "h": 2399,
+  "target": 720,
   "v": 3
  },
  "https://kagit-media.atreez.cc/uploads/2026-10-14/d96c4zbgmmuf988tp60hwbof.webp": {
@@ -4966,12 +4966,6 @@
   "target": 1280,
   "v": 3
  },
- "https://ogre.natalie.mu/media/news/eiga/2026/1224/Ghibli_202612_02.jpg?impolicy=ogp_face_crop": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://ogre.natalie.mu/media/news/music/2026/1223/nhkkouhaku2026_DreamEntertainmentShow.jpg?impolicy=ogp_face_crop": {
   "w": 1200,
   "h": 630,
@@ -6127,6 +6121,57 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.1rqiM4GpKBr9E00erhjBeA&pid=News&w=400": {
+  "w": 400,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.683,
+  "local": "pics/04b3dcb2a6d329f8.webp",
+  "out": [
+   1200,
+   1200
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    8,
+    11,
+    21,
+    16,
+    5,
+    10,
+    14,
+    5,
+    6,
+    2,
+    1,
+    0
+   ],
+   [
+    10,
+    12,
+    15,
+    15,
+    12,
+    5,
+    5,
+    3,
+    4,
+    6,
+    6,
+    7
+   ]
+  ],
+  "c": "#b8a38e",
+  "k": [
+   0.202,
+   0.045,
+   0.667,
+   0.63
+  ],
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.35hZRnQOtOSBbpt8mGcBnA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -6402,6 +6447,12 @@
  "https://www.bing.com/th?id=ONUT.Oak8LdyDFIhcNwUy-kgCTA&pid=News&w=1200": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.Q8SQUCimPAYbWUIRlH04bg&pid=News&w=608": {
+  "w": 608,
+  "h": 342,
   "target": 720,
   "v": 3
  },
@@ -7317,6 +7368,57 @@
    1.0
   ]
  },
+ "https://www.chosun.com/resizer/v2/MRSDKZJTGBQWCZJSGQ2TCN3CGI.jpg?auth=857e0349c34d740726c53911900c3697565ce995a30501036a9c1309f3ed468a&width=650&height=341&smart=true": {
+  "w": 650,
+  "h": 341,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.462,
+  "local": "pics/e6b55dbf8b8d05ec.webp",
+  "out": [
+   1280,
+   672
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    11,
+    12,
+    12,
+    11,
+    12,
+    10,
+    10,
+    5,
+    7,
+    6
+   ],
+   [
+    7,
+    13,
+    13,
+    10,
+    8,
+    8,
+    9,
+    7,
+    8,
+    10,
+    6,
+    1
+   ]
+  ],
+  "c": "#5e728e",
+  "k": null,
+  "p": [
+   0.235,
+   0.213,
+   0.751,
+   0.439
+  ]
+ },
  "https://www.cityam.com/wp-content/uploads/2026/12/ski-season-2026-val-thorens-alps.jpg": {
   "w": 1200,
   "h": 800,
@@ -7381,12 +7483,6 @@
   "w": 1600,
   "h": 1067,
   "target": 1280,
-  "v": 3
- },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
   "v": 3
  },
  "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-leak-hints-at-a-dedicated-ocean-mode-for-underwater-video.jpg": {
