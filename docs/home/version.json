@@ -1,32 +1,32 @@
 {
- "admin": "2d39a3371e19",
- "admin-ai": "006bdcdbbff3",
+ "admin": "633da09bd849",
+ "admin-ai": "a8082610275a",
  "admin-ai_marks": {
   "editdiff": [
    "AI 編集の前後",
-   "3dade3a2"
+   "9b715a65"
   ],
   "tokens": [
    "AI 編集のトークン",
    "768a8054"
   ]
  },
- "admin-boards": "c9af95279ef0",
+ "admin-boards": "14ebc72faa1a",
  "admin-boards_marks": {
   "items": [
    "ウォッチ項目",
-   "85de1f29"
+   "4695d221"
   ],
   "votes": [
    "投票",
    "8068ac57"
   ]
  },
- "admin-emblem": "45872486f818",
+ "admin-emblem": "169364895c43",
  "admin-emblem_marks": {
   "backend": [
    "版面ごとの状態",
-   "0d9d7d28"
+   "f4075ccc"
   ],
   "emblem-ex": [
    "小元素の判断の例",
@@ -43,11 +43,11 @@
  },
  "admin-members": "5976552bbd3d",
  "admin-members_marks": {},
- "admin-now": "2deb7187d71c",
+ "admin-now": "7d0c75286c18",
  "admin-now_marks": {
   "nextrun": [
    "次の実行",
-   "7de7b05a"
+   "09809aa7"
   ],
   "queue": [
    "いまの状況",
@@ -55,18 +55,18 @@
   ],
   "status": [
    "運行状況",
-   "90de0cdc"
+   "ac48302a"
   ],
   "term-panel": [
    "ライブログ",
-   "7ab88568"
+   "c550f12a"
   ]
  },
- "admin-system": "2a61e25298d8",
+ "admin-system": "9277c698ba0f",
  "admin-system_marks": {
   "ov": [
    "しくみの全体図",
-   "2052d6d8"
+   "b14f1a70"
   ],
   "procs": [
    "全体の構成（詳しい図）",
@@ -74,11 +74,11 @@
   ],
   "res": [
    "リソース・並列と制限",
-   "a806cdf1"
+   "0eb520c0"
   ]
  },
  "admin_marks": {},
- "heat": "34c99d5fac24",
+ "heat": "42c06ea48a3f",
  "heat_marks": {
   "method": [
    "計算方法",
@@ -86,18 +86,18 @@
   ],
   "movers": [
    "前週比",
-   "a0088980"
+   "672591b3"
   ],
   "ranking": [
    "ランキング",
-   "41af295c"
+   "ce7de019"
   ]
  },
- "index": "01c1f0c51cd6",
+ "index": "d6a649e2b41b",
  "index_marks": {
   "front": [
    "トップ",
-   "c1d98bee"
+   "bf503853"
   ],
   "picks": [
    "気になるかも？",
@@ -129,7 +129,7 @@
   ],
   "w-577b9e00": [
    "A2O LITE",
-   "5fe08f6c"
+   "210da8ae"
   ],
   "w-65d60fb4": [
    "星巴克马克杯",
@@ -145,7 +145,7 @@
   ],
   "w-7a894105": [
    "周杰伦",
-   "1e9b9bbb"
+   "12a12c3f"
   ],
   "w-9cb26dba": [
    "FROM",
@@ -185,7 +185,7 @@
   ],
   "w-e62bf5cd": [
    "哈利波特剧集",
-   "7627e630"
+   "11899e61"
   ],
   "w-edd2b6ae": [
    "ILLIT",
@@ -196,6 +196,6 @@
    "2113473b"
   ]
  },
- "updated": "12.31 04:43",
+ "updated": "12.31 04:47",
  "wishlist": "3df4d8ffd3bf"
 }
