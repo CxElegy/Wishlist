@@ -1,8 +1,8 @@
 {
- "changed": true,
- "checked": "2026-12-30T00:18:19+00:00",
+ "changed": false,
+ "checked": "2026-12-30T00:22:27+00:00",
  "fired": {
-  "at": "2026-12-29T21:25:34+00:00",
+  "at": "2026-12-30T00:22:27+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -169,19 +169,19 @@
    "edit": 13
   },
   "2026-12-30": {
-   "edit": 3
+   "edit": 4
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-29T21:25:34+00:00",
+    "at": "2026-12-30T00:22:27+00:00",
     "attempts": 1,
     "day": "2026-12-30",
-    "prog": 178,
-    "resp": "cse_01W4x6f6wwtwqm3i4ZhK6jXF",
-    "sig": "af2dbebef388"
+    "prog": 233,
+    "resp": "",
+    "sig": "829d2ff720a2"
    },
    "items": [
     "MMORPG 新作",
