@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "",
+ "edit_sig": "b648911b6342",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -269,262 +269,59 @@
    "cover": "https://cdn.marvel.com/content/2x/spidermanbrandnewday_lob_mas_min_mob_01.webp",
    "facts": [],
    "name": "漫威电影",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Marvel's 2027 slate of films and shows, as confirmed so far, rounded up.",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "TheWrap",
-     "title": "Every Marvel Movie and Show Confirmed for 2027",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeU9SLUNXckxoVTBWT0RYZUxWUW9yX1JRYTlPTTM1UWo1eHlEeFBoRUtYaEZDOFAwN0FyR2NRZ212bVlQdU5mdmphVkpEd2tjMkNucFRfNGh4ZGNqNlJDTE11RlNxNkNUcFA1WnNxUElHQlppT1U5UGNtM05XN3YybmJ4RkhpNlFDV2hHUUhGbi1jbVU?oc=5"
+     "headline": "Every Marvel Movie and Show Confirmed for 2027",
+     "highlight": "2027",
+     "image": "https://www.thewrap.com/wp-content/uploads/2026/12/spiderman-venom-animated.jpg",
+     "image_via": "og:image",
+     "url": "https://www.thewrap.com/creative-content/what-to-watch/2027-marvel-movies-shows-calendar/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-30",
-     "n": 2,
-     "source": "Collider",
-     "title": "Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1Y4Q1RiR0J0U2tZeXZvM3oydDN0TTBCV1FaOFU2ZnpUbmxCakdRUHI3NnlVRUROeXptbE8teXpQUWhVTFFFT1JnOU50Y1lWUE1xd21PQjJsQ1dzdk4tNUdNQXNqd2JhTGNyMEtfZmhaN0lXRTVOWnBWVHFxaHRCOXN0QQ?oc=5"
+     "headline": "Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot",
+     "highlight": "Gambit Will Be Recast",
+     "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/doomsday-2.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://collider.com/mcu-x-men-reboot-gambit-confirmed-channing-tatum-recast/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-30",
-     "n": 3,
-     "source": "Yahoo",
-     "title": "Avengers: Doomsday is a lot like seeing old friends on a new team",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdTM5bmJNS2xYNFQ0ektvbl85NFc3SUhKR0NEalFCM1lpV3BwY3ZVWkN2MW5tTXJscXhoREhLTWpDcUxfcmFvb29mbVM3eFlTWDFvOEphM2NzQlp2WV9OZWhpMnJyVEh5Ujg2Vy0xbEU5a1ViSmM3bUVLYVpTaU9Md2d6UktTM1dNU3BDTjNmQjdsSk83bkhxckF0Uk5NVHBB?oc=5"
+     "headline": "Marvel Studios Officially Casts Its New Venom, 2 Years After Tom Hardy's Exit",
+     "highlight": "New Venom",
+     "image": "https://images.thedirect.com/media/article_full/venom-marvel-new-0.jpg",
+     "image_via": "og:image",
+     "url": "https://thedirect.com/article/marvel-studios-tom-hardy-venom-exit",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-30",
-     "n": 4,
-     "source": "Cosmic Book News",
-     "title": "Kevin Feige Reveals Marvel Is Building An MCU ‘Canon Map’",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3alhHSUdma3pBc3Z2bGF0czhtUGRZVGtIaFdyQkx4Szh0VlgtcVhoR19SQ1pCb0Nia2UzUU9NZEpLSmZtd05iOFdERS1pTnJrM3c?oc=5"
+     "headline": "Avengers: Secret Wars Gets Concerning Insider Update as MCU Movie Readies For Filming",
+     "highlight": "Secret Wars",
+     "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/secret-wars-5.jpg?resize=1200,630",
+     "image_via": "og:image",
+     "url": "https://www.superherohype.com/movies/721407-avengers-secret-wars-concerning-insider-update-mcu-movie-filming",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2026-12-30",
-     "n": 5,
-     "source": "Deadline",
-     "title": "Box Office: 'Doomsday' Crossing $1.6B+ WW U.S.; 'Dune 3' Hits $400M+",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVgxNHRiSmFvc3huM09LS2NsaDF1LVc5S1oxS1lIQ0xiUjhYNFZKRktKOGNVREZZTUtXeVo2aGpUVVBtNDlMVURIU1Q2X2p4RXVHaXAyUGlodThiNUlPSWVJcXc5dXZqV1lzMFVVSC1HWEVKdzZ1ZmZLSDZuRkN4c0hnVWhLWjN4c1FiVA?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 6,
-     "source": "Comic Book Resources",
-     "title": "Marvel Confirms the Age of the MCU's First New X-Men Member",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORmhNRVlyVk9kZUE1MzNEdjYtd1FjVXZMcWlzRWdwN1BNSHZSVWZMbGpEQVZoMmUtUjZtTkR4UnZoajlwcTFjT3B3NmYxdHpZTHBSY0QzcWNsUkVWaTRLeC1UU0JRM1MxNXVHVU9waE5TdHJOMThBYklVVHVLZHpHUG1JY3RfZw?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 7,
-     "source": "Comic Book Resources",
-     "title": "Kevin Feige Reveals the MCU's 'Canon Map' Ahead of Its 2028 Reset",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hV2p3cHVKZ1FYZWxjOXBCV3JvcTJEUWtSQi15OHdDVC1NY0VfamVYYXFkSG5kUUI4cXZaLUZlQjNtNkxjaUs2a1NRVXp6WVAwNTVFaW1CRUxfMV9nNFc1UXliUy1TN3o3dUlHS0htRW1kaVlIOHF4d3pFWVhpQms?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 8,
-     "source": "Polygon.com",
-     "title": "Marvel Officially Gives Fans a Reason to Revisit Avengers: Doomsday in Theaters",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjB0WXZjNGR6V3Q2bG9OOFlQYVJsNTl3ZXdQMEF5SElUUnd5alNvWTJ6a3ByNlFIVlYxcDJpVmUxenRUeEdKQURYWnotZFNzcFpTS3QyWHFHaFJGc0lmYU92Rkc2Y0VKWTRRcWpfbjVLZlNTWGpQNElkTG56VmdKblJRX1BOR0g0?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 9,
-     "source": "SYFY",
-     "title": "Russo Brothers Explain Why [SPOILER] Was Chosen To Die in Avengers: Doomsday",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR00wcHUtVTBIYjV4TlRCN2VoYkdBN2I0RzBDZmk5bW5vQnZ5a0pZQ21XTlJIbGtuUXhyX2ViX0h4bDhuUTlfeEtCbVU1cjJoSS1XOW1pTDU2ejBwRG5NZ1NmWXNKZU5XSFVWWnFyaGlwenk3bkNWTnc0MUxKb0VWQkJFYVNUZUQ1R2s0SFJCb1pzMHQxRjFLZ0cwanc?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 10,
-     "source": "JoBlo",
-     "title": "Marvel Studios is developing a Canon Map database to keep track of MCU continuity",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sR0tQUUpXdEhDeVlOYXA5SjkweHV4X05oQ2V3UlBzek5LblpsN0VNUFg4cngzOW94ZHVhamFNNml2UWpOenk5aU9hWkbSAVJBVV95cUxQekczOERNTEZZdVJDOG91RzBpbXFVTDhRZkszOFkzdU9ReGprcWZFUEdtRVE1N3VweHNpTmwxUjBuai1vTE55dzVPblFZUGJ2SnBn?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 11,
-     "source": "Sin Chew Daily",
-     "title": "《复仇者5》被拉下马 《野蛮游戏：虚实世界》登大马圣诞周末票房冠军 - 娱乐 - 影视 - 大马票房榜",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWh0cWRuN0E3NXA3THNRVXJsVHVvLWdmMV96RmZhZmtZc2pyZ3dWVVFLWGpUQWpyR3E0anpwNHdFS0JCeXRaY2ZDQXBsN3FnT0o1UlJ1UUJ6NEh1UEFJRFhEdmRPQkk2ZUJFTkgwa0J0bU9JZ1ZpMG9sdW5GeXR2Z3QwXzk?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 12,
-     "source": "The Direct",
-     "title": "Marvel Studios Officially Casts Its New Venom, 2 Years After Tom Hardy's Exit",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGeUFUcFg2ZmdyeXVsNUNqMVZJdnlQc3hTVTV0M0QwbmQzM3ZUM2lFZm0xM1NPUHRQWVpzaGd2aEo4YmJhWFZUQ3p4OVM1TEozdUpSV05YWGJBMjk1RFFTTFpNaUtob0liZEVVX1FIUk9MaUE?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 13,
-     "source": "Billboard on MSN",
-     "title": "'Doomsday' Sparks Madvillian's 'All Caps' Debut on Billboard Charts",
-     "url": "https://www.msn.com/en-us/news/other/doomsday-sparks-madvillians-all-caps-debut-on-billboard-charts/ar-AA2kCWBi"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 14,
-     "source": "SuperHeroHype",
-     "title": "Avengers: Secret Wars Gets Concerning Insider Update as MCU Movie Readies For Filming",
-     "url": "https://www.superherohype.com/movies/721407-avengers-secret-wars-concerning-insider-update-mcu-movie-filming"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 15,
-     "source": "AOL",
-     "title": "Thor & Doctor Doom’s Avengers: Doomsday Fight Cut a Major Detail MCU Fans Wanted to See",
-     "url": "https://www.aol.com/articles/thor-doctor-doom-avengers-doomsday-161243000.html"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 16,
-     "source": "GeekTyrant",
-     "title": "Miles Morales’ Live-Action MCU Debut Can Wait, Marvel Needs to Get This Spider-Man Right",
-     "url": "https://geektyrant.com/news/miles-morales-live-action-mcu-debut-can-wait-marvel-needs-to-get-this-spider-man-right"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 17,
-     "source": "BGR on MSN",
-     "title": "5 reasons why Avengers: Secret Wars has us worried after Doomsday",
-     "url": "https://www.msn.com/en-us/entertainment/movies/5-reasons-why-avengers-secret-wars-has-us-worried-after-doomsday/ar-AA2kDj0O"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 18,
-     "source": "씨네플레이",
-     "title": "《復仇者聯盟：末日崛起》要出新版？沒有導演剪輯版，一次看懂語音講評與「4DX 末日模式」",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfb0ZlNjFuSk1FdjdQT0VBMUFKSEwtZTNkOWkxQzRqV1lkWS1fYlFGdnBjaXVENV9KSXBDOGFxdklFeWgxSjBZVi0yYTl4R3JjS09vbF9tVHpyVFE?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 19,
-     "source": "Comic Book Movie",
-     "title": "Reacher Star Alan Ritchson Has MCU Fans Convinced He's Playing The New [Spoiler] In Avengers: Secret Wars",
-     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/reacher-star-alan-ritchson-has-mcu-fans-convinced-hes-playing-the-new-spoiler-in-avengers-secret-wars-a231764"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 20,
-     "source": "Yahoo",
-     "title": "Doctor Doom's Experiments In Avengers: Doomsday Flashbacks Explained By The Directors",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/doctor-dooms-experiments-avengers-doomsday-140000472.html"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 21,
-     "source": "씨네플레이",
-     "title": "想把索爾帶回家ㅋㅋㅋ #復仇者聯盟 #末日 #史蒂夫羅傑斯 #克里斯漢斯沃",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01WTNJVnRRTnVhNGd0Unk0SlgtSWxwNTkxRDRNVmVERVMxdVBwM1dQbmlGLTRGZXhhWFRpaDRBWWU5VU5VVUZzVFpaNGRzVTBYM1VZUnd3X3N1LTQ?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 22,
-     "source": "씨네플레이",
-     "title": "雷神尷尬到不行，美隊笑翻了ㅋㅋㅋ #復仇者聯盟 #末日崛起 #史蒂夫羅傑斯 #克里斯漢斯沃",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6eWxacDF6OEpaenotV1hEQmo3aTFoRlZkYnZ6cEtoenBVRm5HMVpYLVVlYjFQM0syRW1xUmVERDJ2Q3kycVFPZGlnNk53cGxaNW9naG5leTRpQ0E?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 23,
-     "source": "Deadline",
-     "title": "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
-     "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-global-milestone-1237260145/"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 24,
-     "source": "PRIMETIMER",
-     "title": "Tom Holland’s reported 2027 acting break raises questions about Spider-Man’s role in ‘Avengers: Secret Wars’",
-     "url": "https://www.primetimer.com/news/tom-holland-s-reported-2027-acting-break-raises-questions-about-spider-man-s-role-in-avengers-secret-wars"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 25,
-     "source": "Looper",
-     "title": "5 Marvel Characters Who Could Make Their MCU Debut In Avengers: Secret Wars",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0pNNzJQVU1ZR2FCWGxmUzhNOUFUWG0zaUcyX21JM0xPQjVsLUlGNU1ybmVIeFJPcHB2M2NjRktjUTdFUFNjWERGeEhXS2VmaWI3TGI3SmI5QnpUTkpkNjJnTlhCVWw4OC1zcjhOQ09tLXZramkxUTBoS3VQV1hkQnpTX3dXdEU?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 26,
-     "source": "Howl.Link",
-     "title": "穿越者？我这哪有什么穿越者？#漫画 #电影 #复仇者联盟 #中国 #股票 #台湾 #香港#熱門 #澳门 #搞笑 #电影 #科幻 #好莱坞 #动漫 #游",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUQkNwclVQY0pERHZXTUgwcFYwN0ZzS1RLTW00Qjh4SEpzYUFtS19DSzZ2cTBhaU1RS1Z3?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 27,
-     "source": "International Business Times UK on MSN",
-     "title": "Doctor Doom star renews call to release Marvel's lost Fantastic Four film after 30 years",
-     "url": "https://www.msn.com/en-gb/entertainment/movies/doctor-doom-star-renews-call-to-release-marvel-s-lost-fantastic-four-film-after-30-years/ar-AA2kCqmk"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 28,
-     "source": "Yahoo",
-     "title": "The X-Men's Dumbest Movie Death Still Makes No Sense - But The MCU Can Fix It",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/x-mens-dumbest-movie-death-094500045.html"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 29,
-     "source": "ComicBook.com",
-     "title": "Avengers: Doomsday Is Helping Marvel’s Secret Wars Books Sell For Big Numbers",
-     "url": "https://comicbook.com/movies/news/avengers-doomsday-is-helping-marvels-secret-wars-books-sell-for-big-numbers/"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 30,
-     "source": "3DM游戏网 on MSN",
-     "title": "漫威将为《复仇者联盟5：毁灭之日》推出影院导演评论音轨",
-     "url": "https://www.msn.com/zh-cn/entertainment/movies/%E6%BC%AB%E5%A8%81%E5%B0%86%E4%B8%BA-%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5-%E6%AF%81%E7%81%AD%E4%B9%8B%E6%97%A5-%E6%8E%A8%E5%87%BA%E5%BD%B1%E9%99%A2%E5%AF%BC%E6%BC%94%E8%AF%84%E8%AE%BA%E9%9F%B3%E8%BD%A8/ar-AA2kAbL3"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 31,
-     "source": "Black America Web",
-     "title": "20 Black Marvel Superheroes Who Should Appear In ‘Avengers: Secret Wars’",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1poanZCYlAwUFZjQU9XWFY2ME1SREhNN1lEQVgzM1pFd3ZfSUxQNTBJR1RzbnRZMVhNSTUySVBVdklmMnVVNG1tMm1tSlUyS2VfNkJpcVp4bDBVODZXQTZwS0tnUzhtTkswUVRINVE3VVgyZXhwMkRrOUVoLW5qOU9PQWVZX2dYTGlCcHlfWVlESktRWW93TDFVNWJXdFRpZXZOZTRR?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 32,
-     "source": "The Direct",
-     "title": "Marvel Studios Pulls the Plug on Disney+'s Best MCU Reboot",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ac0s1Sm81UzB4X3hEc2NPUVJwVFhjZF9oUm1vZWQ5bW1sNWs5RUdEbGplLXJLcFhoTHBUYjc2dUtfRWpVUjZ1Wm5OTTRGVFJhRS1vb1ZHZnN5ZDN2cjM1VDl6bTc4SG9sb3lvWmtnXzNrQ1BpVEFramVFRU0?oc=5"
-    },
-    {
-     "date": "2026-12-27",
-     "n": 33,
-     "source": "Bam Smack Pow",
-     "title": "The 4 best new MCU characters introduced in 2026",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrck1icm1wbm1WQmkxVTBrUm9ZRE1tbGpLdnBPcGt5bU5yMS1tWHJuRTQtbTlGa2pXQW1nYXRSWTgzRUV0cVgyOXJhN01UbFViQnlkOU9nMVNibzZsV0FhaU05aG14eFEyTEhVVFhUa3k?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 34,
-     "source": "MovieWeb",
-     "title": "Biggest Rumor About 'Avengers: Doomsday's Runtime Officially Shot Down by The Russo Bros",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JNTJBUjFLY1huaFMxN2lNREhfWGlFS3RIQ3VCZjF3SU5SbXhXd2VzXzItRHk2NmV2SjFwU2d0Z2t6MWgwU0pHWjJvdEFNcDBPaG1lWENhNVZmb3FETFFrbERtZTNDbHd2RVlnaFhXaFVOdw?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 35,
-     "source": "新假期",
-     "title": "睇《復仇者聯盟5》飄濃烈腳臭味 戲院職員停播電影開燈緝兇 涉事戲院首回應",
-     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPbFktYjJWVHd4dHhRdkt0VDNSY1RYc3ZpZ3dWZlBWaUxjQ1VTT0VVTnZmWldTRGV3OGI5MzB1Q1RFWmJ4NUFfdHU3SVpZaFV4dmpKX05ZZll2Qk5taWdUbGh4TUJ2ak5zb1hkR2F2RUlLREgxV25kbnI2VXBNLVJUNk51SEZlNk9rZnNSamhTZlo4N3lrS0NTMlZIdU9vRHBMNGZvQUlOSnA4WC1FcFpsa2VPM0pQZml0STZDMFBLMkJVNVFjRnFmWEowTS0wdXpGdGtMTXJyWmMzSllONTRMMFBLaG42eEdYMTFyXzBVMFdRNFB6NUF3SHVnVGQ5S3JFc0xtU1ZKaDVIaEF5Y1NpY3dpRzB3N1ByVXB4d1g0VW5BelVWckYxV2NudHhxUW16cmgzWHhGZ1RVLWVWR0VFckFNNWhpN3hraVE?oc=5"
-    },
-    {
-     "date": "2026-12-25",
-     "n": 36,
-     "source": "MovieWeb",
-     "title": "Jonathan Majors Addresses 'Avengers: Doomsday' Release After Kang Firing",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RSmlGdUItZi1mNVFaOWQ5YkZQNmMzdlpfM1E5UFY2bEt4SzZ3NmlOdFNZekIwU2xVb09teFlvWmN5NHFXVnQzU3IzeGQ3bWZOTk9fOWRRNjM5NC1wRFN0aDFhX3ZVQQ?oc=5"
+     "headline": "Kevin Feige Reveals Marvel Is Building An MCU ‘Canon Map’",
+     "highlight": "Canon Map",
+     "image": "https://cosmicbook.news/wp-content/uploads/2026/12/kevin-feige-mcu-marvel-canon-map.webp",
+     "image_via": "og:image",
+     "url": "https://cosmicbook.news/marvel-canon-map",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "Marvel Studios · MCU",
    "theme": {
     "accent": "#EC1D24",
