@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-30T10:09:19+00:00",
+ "checked": "2026-12-30T10:18:32+00:00",
  "fired": {
   "at": "2026-12-30T09:36:12+00:00",
   "results": {
@@ -185,37 +185,33 @@
    },
    "items": [
     "Astrae Oratio",
-    "ILLIT",
-    "MMORPG 新作",
     "Vaundy",
     "dota2",
-    "lib:Ado",
-    "lib:BTS",
-    "lib:F1",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:ユニクロ",
+    "lib:呪術廻戦",
+    "lib:無印良品",
+    "lib:牧野植物園",
+    "lib:観葉植物",
     "チェーンソーマン",
     "哈利波特剧集",
-    "滑雪",
     "绝区零"
    ],
-   "last_batch": "2026-12-30T09:48:52+00:00",
+   "last_batch": "2026-12-30T09:59:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 505,
+   "prog": 526,
    "prog_day": "2026-12-30",
    "ripe": [
-    "ILLIT",
-    "MMORPG 新作",
-    "滑雪"
+    "Astrae Oratio",
+    "绝区零"
    ],
-   "sig": "74a9323b15a7",
+   "sig": "0270466fc086",
    "token_cap": 1000000,
-   "tokens_today": 579870,
-   "why": "整理待ちの記事 117 件（17 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 585433,
+   "why": "整理待ちの記事 101 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -683,11 +679,11 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 28,
-   "cr": 8553647,
-   "cw": 537266,
-   "in": 252,
-   "out": 42352,
+   "batches": 29,
+   "cr": 8781111,
+   "cw": 541625,
+   "in": 257,
+   "out": 43551,
    "runs": 10
   }
  }
