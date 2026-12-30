@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "befb5455f025",
+ "edit_sig": "4052e2e384e3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -567,15 +567,6 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 3,
-     "source": "ウォーカープラス",
-     "title": "＜画像2 / 3＞サンリオキャラ「ぐでたま」のクレープに新メニュー",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXeWZOS1BvaVdGUkhQUF80SkhQbm1JMTZCX0h4NW1meGEyNEhvSzNETFlheEFOWVlaR09jRktOaGFqajFKYmsyU1Ezbnp5NnlvajAxT2dBa216UDRYZmZwaEIzazVIMzJw?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -596,6 +587,16 @@
      "image": "https://news.walkerplus.com/article/1005677/10040979_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/1005677/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-29",
+     "headline": "サンリオキャラ「ぐでたま」のクレープに新メニュー",
+     "highlight": "",
+     "image": "https://news.walkerplus.com/article/49501/266317_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/49501/image266318.html",
      "weight": "normal"
     }
    ],
