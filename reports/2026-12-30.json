@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "edit_sig": "a2f44bb2564a",
+ "edit_sig": "befb5455f025",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -487,9 +487,8 @@
      "date": "2026-12-27",
      "headline": "Samsung Galaxy S27 Ultra will have a bright red color unlike iPhone 18 Pro’s burgundy",
      "highlight": "",
-     "image": null,
-     "source": "SammyFans",
-     "source_icon": "https://www.google.com/s2/favicons?domain=www.sammyfans.com&sz=128",
+     "image": "https://www.sammyfans.com/wp-content/uploads/2026/12/samsung-galaxy-s26-ultra-raspberry-1000x600.jpg",
+     "image_via": "og:image",
      "url": "https://www.sammyfans.com/2026/12/27/samsung-galaxy-s27-ultra-will-have-a-red-color/",
      "weight": "normal"
     },
@@ -840,22 +839,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-27",
-     "n": 6,
-     "source": "新浪网",
-     "title": "2026年参加的最后一个线下赛啦，恭喜XG，梦幻联赛加油哦！#dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMbmhMa0xDNUxJNlVsLWR5MXZaSF9YZHJDekxheWhVVXJaN25PaDZBYXlvem1UaHlxYnpobGJzaUxrblRQSzBZUmowMFBoMVcxNTQ4bWRxaFgxQjZXaEhYUFp1RQ?oc=5"
-    },
-    {
-     "date": "2026-12-28",
-     "n": 7,
-     "source": "GosuGamers",
-     "title": "EG and Alliance advance to Weplay Dota 2 Finals",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWFByaDhVNjN1eFlnZmhEbmN0R0gzcVpvR09INGtWeHlMZkMwUWNQYURYX1lGTkRpcmhCOGNmQkhKNTAwalA3U0RzSEJibjlnbU1TTVJXd1NQazctblAxdlc5SEdDUlRlMUZhY29FdTI0OVhSclZUM2N2MW1IS0Iwdm9WUGJOUlZIZjJLWGlqckQ?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -867,6 +850,16 @@
      "image_via": "og:image",
      "url": "https://shattered.io/esports/fortnite-ranks-vs-dota-2-ranks-eight-tiers-each-one-real-gap-dec-29/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "EG and Alliance advance to Weplay Dota 2 Finals",
+     "highlight": "",
+     "image": "https://static.gosugamers.net/e6/36/31/8e62646f590b613bf020c9b226f08c3ef55cdcac6b8e250aed162b6084.webp?w=1600",
+     "image_via": "正文图（3 枚から）",
+     "url": "https://www.gosugamers.net/news/24071-eg-and-alliance-advance-to-weplay-dota-2-finals-0",
+     "weight": "normal"
     }
    ],
    "subtitle": "Dota 2",
