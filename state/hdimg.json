@@ -3116,12 +3116,6 @@
   "target": 720,
   "v": 3
  },
- "https://media.assettype.com/gulfnews%2F2026-02-03%2Ft9q575h0%2Fgalaxys25seriessamung1763960749426.avif?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100": {
-  "w": 1200,
-  "h": 674,
-  "target": 1280,
-  "v": 3
- },
  "https://media.gamsgo.com/blog/0af74082-3c34-44d5-bb2e-b33196912ef2.webp": {
   "w": 1200,
   "h": 630,
@@ -5745,6 +5739,12 @@
  "https://sammyguru.com/wp-content/uploads/2026/02/Galaxy-S26-Ultra-SammyGuru-62.jpg": {
   "w": 2880,
   "h": 1620,
+  "target": 1280,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-pro-burgundy-sandstone-at-dawn-concept-render.jpg": {
+  "w": 1920,
+  "h": 1080,
   "target": 1280,
   "v": 3
  },
