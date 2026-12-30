@@ -8,7 +8,7 @@
    "refs": [
     1
    ],
-   "image": null
+   "image": "https://www.thewrap.com/wp-content/uploads/2026/12/spiderman-venom-animated.jpg"
   },
   {
    "headline": "Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot",
@@ -50,6 +50,57 @@
   }
  ],
  "_covered": {
-  "漫威电影": 36
- }
+  "漫威电影": 36,
+  "GTA 6": 25
+ },
+ "GTA 6": [
+  {
+   "headline": "GTA 6 Is “Bigger Than Any Movie in History.” Is Take-Two’s Guide Too Cautious?",
+   "highlight": "Bigger Than Any Movie in History",
+   "blurb": "A gaming investor called GTA VI bigger than any movie in history while questioning whether Take-Two's guidance is too cautious.",
+   "weight": "lead",
+   "refs": [
+    19,
+    1,
+    14,
+    22,
+    3
+   ],
+   "image": "https://games.gg/cdn-cgi/image/width=1200,height=900,fit=cover,format=auto/https://assets.games.gg/gta_6_christmas_sales_estimate_hero_7d0bc3e143_c8dc864eef.webp"
+  },
+  {
+   "headline": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
+   "highlight": "Quietly Makes It Easier To Ruin Your Relationship",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    18,
+    9,
+    16,
+    17,
+    7,
+    6,
+    23,
+    4
+   ]
+  },
+  {
+   "headline": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+   "highlight": "Single-Player DLC",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
+   ]
+  },
+  {
+   "headline": "GTA VI Actor Suing Rockstar Over Main Character Appearance",
+   "highlight": "Suing Rockstar",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    24
+   ]
+  }
+ ]
 }
