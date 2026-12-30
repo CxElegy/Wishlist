@@ -1641,6 +1641,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://i.abcnewsfe.com/a/2f318564-9917-47c9-a9c5-cdc550b776d4/starbucks-3-ht-er-260623_1782233446807_hpMain_16x9.jpg?w=1600": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://i.iheart.com/v3/re/assets.getty/6b2ff3cdc39d9bdc37890320?ops=gravity(%22north%22),fit(1200,675),quality(65)": {
   "w": 1200,
   "h": 675,
@@ -2744,6 +2750,12 @@
   "w": 500,
   "h": 286,
   "target": 720,
+  "v": 3
+ },
+ "https://imgc.eximg.jp/i=https%253A%252F%252Fs.eximg.jp%252Fexnews%252Ffeed%252Fnekochan%252Fdf%252Fnekochan_cat51608%252Fnekochan_cat51608_1.jpg,zoom=1200,quality=70,type=jpg": {
+  "w": 1200,
+  "h": 900,
+  "target": 1280,
   "v": 3
  },
  "https://imgopt.asahi.com/ogp/AS20261226002213_comm.jpg": {
@@ -4966,6 +4978,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://ogre.natalie.mu/media/news/eiga/2026/1224/Ghibli_202612_02.jpg?impolicy=ogp_face_crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://ogre.natalie.mu/media/news/music/2026/1223/nhkkouhaku2026_DreamEntertainmentShow.jpg?impolicy=ogp_face_crop": {
   "w": 1200,
   "h": 630,
@@ -5272,12 +5290,6 @@
   "target": 1280,
   "v": 3
  },
- "https://q5.itc.cn/q_70/images03/20261229/e9a27e771dfd4146bc1458115af5aead.png": {
-  "w": 1080,
-  "h": 405,
-  "target": 720,
-  "v": 3
- },
  "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/kit-harrington-1200x630.jpg": {
   "w": 1200,
   "h": 630,
@@ -5348,6 +5360,12 @@
   "w": 2880,
   "h": 1620,
   "target": 1280,
+  "v": 3
+ },
+ "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-samsung-email-inbox-b646a973.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
   "v": 3
  },
  "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-ultra-burgundy-linen.jpg": {
@@ -6120,57 +6138,6 @@
   "h": 1000,
   "target": 1280,
   "v": 3
- },
- "https://www.bing.com/th?id=ONUT.1rqiM4GpKBr9E00erhjBeA&pid=News&w=400": {
-  "w": 400,
-  "h": 400,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.683,
-  "local": "pics/04b3dcb2a6d329f8.webp",
-  "out": [
-   1200,
-   1200
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    11,
-    21,
-    16,
-    5,
-    10,
-    14,
-    5,
-    6,
-    2,
-    1,
-    0
-   ],
-   [
-    10,
-    12,
-    15,
-    15,
-    12,
-    5,
-    5,
-    3,
-    4,
-    6,
-    6,
-    7
-   ]
-  ],
-  "c": "#b8a38e",
-  "k": [
-   0.202,
-   0.045,
-   0.667,
-   0.63
-  ],
-  "p": null
  },
  "https://www.bing.com/th?id=ONUT.35hZRnQOtOSBbpt8mGcBnA&pid=News&w=1200": {
   "w": 700,
