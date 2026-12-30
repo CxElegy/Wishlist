@@ -54,7 +54,7 @@
  ],
  "_covered": {
   "漫威电影": 62,
-  "GTA 6": 25,
+  "GTA 6": 35,
   "三星手机": 25,
   "周杰伦": 15,
   "绝区零": 13,
@@ -100,7 +100,8 @@
     7,
     6,
     23,
-    4
+    4,
+    33
    ]
   },
   {
@@ -119,6 +120,15 @@
    "weight": "normal",
    "refs": [
     24
+   ]
+  },
+  {
+   "headline": "GTA 6 ends 2026 with an estimated 65.4 million copies and almost $6 billion in revenue",
+   "highlight": "65.4 million copies",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    28
    ]
   }
  ],
