@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-30T06:24:29+00:00",
+ "checked": "2026-12-30T07:33:27+00:00",
  "fired": {
   "at": "2026-12-30T06:24:29+00:00",
   "results": {
@@ -184,73 +184,63 @@
     "sig": "26ab0cdf0870"
    },
    "items": [
-    "A2O LITE",
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
     "gelato pique",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:台風・天気",
-    "lib:将棋",
-    "lib:恐竜",
-    "lib:生成AI",
-    "lib:羽生善治",
-    "lib:藤井風",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:ブラッククローバー 第2期",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:薬屋のひとりごと 第3期",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "日本顶级网球赛事",
     "滑雪",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2026-12-30T05:35:25+00:00",
+   "last_batch": "2026-12-30T06:40:20+00:00",
    "last_error": {},
    "need": true,
-   "prog": 365,
+   "prog": 442,
    "prog_day": "2026-12-30",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "FROM",
+    "The Mandalorian",
+    "gelato pique",
+    "チェーンソーマン",
+    "日本顶级网球赛事"
    ],
-   "sig": "26ab0cdf0870",
+   "sig": "1541be34fe85",
    "token_cap": 1000000,
-   "tokens_today": 413708,
-   "why": "整理待ちの記事 179 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 471323,
+   "why": "整理待ちの記事 110 件（17 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "绝区零",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "5a21043217cf",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
     "Vaundy",
     "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -695,12 +685,12 @@
    "runs": 15
   },
   "2026-12-30": {
-   "batches": 24,
-   "cr": 6960250,
-   "cw": 380717,
-   "in": 202,
-   "out": 32789,
-   "runs": 7
+   "batches": 26,
+   "cr": 7601124,
+   "cw": 434795,
+   "in": 221,
+   "out": 36307,
+   "runs": 8
   }
  }
 }
