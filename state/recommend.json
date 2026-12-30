@@ -17,7 +17,6 @@
   "https://apps-island.com/newgameapp": "https://apps-island.com/wp-content/uploads/2020/10/newgameapp.png",
   "https://automaton-media.com/articles/newsjp/20261224-486987/": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
   "https://beebom.com/gta-6-skunk-ape-statue-money-trick-debunked/": "https://www.bing.com/th?id=ONUT.kaga5yfM2zmGPP0kSLLpTg&pid=News&w=1167",
-  "https://collider.com/harry-potter-franchise-streaming-success-hbo-max-december-2026/": "https://www.bing.com/th?id=ONUT.h8oirQvhL0pXo1N4ZtOq8A&pid=News&w=1200",
   "https://digg.com/gaming/p96nxss2": "https://digg.com/gaming/p96nxss2/opengraph-image?d05e320490a96d63",
   "https://enuchi.jp/15127/furusato-nozei-lint-remover-dec-2026": "https://image.enuchi.jp/upload/20261225/images/thumb_kedama_furusato.jpg",
   "https://gamerant.com/gta-6-ferris-wheel-secret-romance-encounter/": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/ferris-wheel-gta-6-secret-encounter.jpg?&fit=crop",
@@ -51,6 +50,7 @@
   "https://www.36kr.com/p/2848089092590216": "https://www.bing.com/th?id=ONUT.VaUfn8UR-3w4_qK2gw7GRw&pid=News&w=1080",
   "https://www.crank-in.net/trend/sweets/196681": "https://www.crank-in.net/img/db/265124222194237_1200.jpg",
   "https://www.dexerto.com/pokemon/best-moveset-for-darkrai-in-pokemon-go-is-it-any-good-2342890/": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/02/14/pokemon-go-darkrai-moveset.jpg",
+  "https://www.el-balad.com/17080970": "https://www.el-balad.com/uploads/2026/12/30/harry-potter-series-actor-recast-46921f40_1200w.webp",
   "https://www.fashion-press.net/news/155248": "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245",
   "https://www.ftvnews.com.tw/news/detail/2026C28N10M1": "https://www.bing.com/th?id=ONUT.u7RrvMHbtl-pg_IGEJgVNQ&pid=News&w=1200",
   "https://www.ftvnews.com.tw/shortvideo/detail/jcnGl6Qg4dQ": "https://i.ytimg.com/vi/jcnGl6Qg4dQ/sddefault.jpg",
@@ -1282,27 +1282,6 @@
   },
   {
    "batch": 4,
-   "because": "哈利波特剧集",
-   "date": "2026-12-30",
-   "hits": [],
-   "image": "https://www.bing.com/th?id=ONUT.h8oirQvhL0pXo1N4ZtOq8A&pid=News&w=1200",
-   "kind": "board",
-   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
-   "score": 6,
-   "source": "Collider",
-   "taste": [
-    [
-     "作品:哈利波特剧集",
-     2
-    ]
-   ],
-   "title": "HBO Max Officially Has Every Harry Potter Movie in the Top 10 Except 3",
-   "url": "https://collider.com/harry-potter-franchise-streaming-success-hbo-max-december-2026/",
-   "words": [],
-   "work": "哈利波特剧集"
-  },
-  {
-   "batch": 4,
    "because": "The Mandalorian",
    "date": "2026-12-30",
    "hits": [],
@@ -1340,6 +1319,27 @@
    ],
    "title": "One Star of the Harry Potter Show Isnt Weighing in on the Left Attacks on JK Rowling",
    "url": "https://wcbm.com/national-headline/one-star-of-the-harry-potter-show-isnt-weighing-in-on-the-lefts-attacks-on-jk-rowling/",
+   "words": [],
+   "work": "哈利波特剧集"
+  },
+  {
+   "batch": 4,
+   "because": "哈利波特剧集",
+   "date": "2026-12-29",
+   "hits": [],
+   "image": "https://www.el-balad.com/uploads/2026/12/30/harry-potter-series-actor-recast-46921f40_1200w.webp",
+   "kind": "board",
+   "liked": "New 2-part Harry Potter series confirmed after HBO reboot",
+   "score": 6,
+   "source": "el-balad.com",
+   "taste": [
+    [
+     "作品:哈利波特剧集",
+     2
+    ]
+   ],
+   "title": "Harry Potter Series Actor Recast brings Bonnie Hill in for Ginny Weasley",
+   "url": "https://www.el-balad.com/17080970",
    "words": [],
    "work": "哈利波特剧集"
   },
@@ -1802,11 +1802,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1814,7 +1814,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1822,7 +1822,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]
