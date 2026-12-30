@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-30T18:18:04+00:00",
+ "checked": "2026-12-30T19:33:16+00:00",
  "fired": {
   "at": "2026-12-30T18:18:22+00:00",
   "results": {
@@ -187,6 +187,10 @@
     "sig": "8f744338eab7"
    },
    "items": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "gelato pique",
     "lib:SPY×FAMILY",
     "lib:【推しの子】",
     "lib:スプラトゥーン3",
@@ -194,18 +198,27 @@
     "lib:ポケットモンスター",
     "lib:原神",
     "lib:葬送のフリーレン",
-    "lib:鬼滅の刃"
+    "lib:鬼滅の刃",
+    "星巴克马克杯",
+    "猫用品"
    ],
-   "last_batch": "2026-12-30T13:13:47+00:00",
+   "last_batch": "2026-12-30T18:52:33+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 155,
    "prog_day": "2026-12-31",
-   "ripe": [],
-   "sig": "f0f67321d7eb",
+   "ripe": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "FROM",
+    "gelato pique",
+    "星巴克马克杯",
+    "猫用品"
+   ],
+   "sig": "52cf0910cf44",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "tokens_today": 94822,
+   "why": "整理待ちの記事 105 件（14 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -218,46 +231,17 @@
     "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
-    "ILLIT",
     "The Mandalorian",
     "Vaundy",
     "dota2",
+    "あつ森",
+    "ぐでたま",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
-    "滑雪",
     "漫威电影",
     "绝区零"
    ],
-   "sig": "8f744338eab7",
-   "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 260 件（26 版面・AI 編集まで版面に載らない）"
-  },
-  "emblem": {
-   "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
-    "The Mandalorian",
-    "绝区零",
-    "ぐでたま",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "90b1eb03fa16",
-   "waiting": [
-    "BLEACH Mirrors High"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -708,6 +692,14 @@
    "in": 473,
    "out": 76866,
    "runs": 19
+  },
+  "2026-12-31": {
+   "batches": 6,
+   "cr": 4231518,
+   "cw": 79361,
+   "in": 96,
+   "out": 15365,
+   "runs": 1
   }
  }
 }
