@@ -1009,7 +1009,7 @@
  "https://cdn.mainichi.jp/vol1/2026/12/28/20261228k0000m040126000p/0c10.jpg?1": {
   "w": 1200,
   "h": 630,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://cdn.mainichi.jp/vol1/2026/12/28/20261228s10041000235000p/0c10.jpg?1": {
@@ -1883,6 +1883,12 @@
  "https://image.news.livedoor.com/newsimage/stf/2/3/235b3_1682_dce80d77_204701f0.jpg": {
   "w": 1200,
   "h": 900,
+  "target": 720,
+  "v": 3
+ },
+ "https://image.news.livedoor.com/newsimage/stf/4/8/487dd_1867_04d82f77_53efaa6e.jpg": {
+  "w": 1200,
+  "h": 675,
   "target": 720,
   "v": 3
  },
@@ -3982,6 +3988,12 @@
   "v": 3,
   "blur": 0.363
  },
+ "https://news.walkerplus.com/article/1453235/19086007_615.jpg": {
+  "w": 615,
+  "h": 462,
+  "target": 720,
+  "v": 3
+ },
  "https://news.walkerplus.com/article/149426/850637_615.jpg": {
   "w": 615,
   "h": 364,
@@ -5661,8 +5673,53 @@
  "https://response.jp/imgs/ogp_f/2274353.jpg": {
   "w": 600,
   "h": 398,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.421,
+  "local": "pics/08a27e331c58465d.webp",
+  "out": [
+   1280,
+   849
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    4,
+    7,
+    15,
+    15,
+    14,
+    12,
+    8,
+    7,
+    7,
+    5,
+    4
+   ],
+   [
+    1,
+    1,
+    2,
+    3,
+    5,
+    5,
+    9,
+    15,
+    11,
+    14,
+    16,
+    18
+   ]
+  ],
+  "c": "#a3aec0",
+  "k": [
+   0.285,
+   0.208,
+   0.655,
+   0.702
+  ],
+  "p": null
  },
  "https://rockinon.com/images/entry/width:1200/216492/1": {
   "w": 1200,
@@ -6630,6 +6687,12 @@
  "https://www.bing.com/th?id=ONUT.6NJqdAW5V2ynJ5yt_lySfA&pid=News&w=768": {
   "w": 700,
   "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.86U8tHLhhthmkdMC5TE5gQ&pid=News&w=451": {
+  "w": 451,
+  "h": 272,
   "target": 720,
   "v": 3
  },
