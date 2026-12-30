@@ -1,46 +1,5 @@
 [
 {
-"at": "2026-12-29T04:42:43+00:00",
-"text": "2026-12-29 第 9 バッチを出刊：三星手机（1 版面・5 本・今日の整理待ちは全部終わり） · token 新規入力 1,189・キャッシュ読み 8.5万・出力 279",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.7,
-"mem_total": 16868573184,
-"mem_free": 16014696448,
-"disk_used": 10872827904,
-"disk_free": 63264964608,
-"disk_total": 74137792512,
-"peak": 528683008
-},
-"batch": 9,
-"boards": [
-"三星手机"
-],
-"stories": 5,
-"left": 0,
-"edited": 19,
-"run": 1798515469.7130187,
-"tok": {
-"in": 2,
-"cw": 1187,
-"cr": 84983,
-"out": 279,
-"calls": 1,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 86451,
-"secs": 3894,
-"run_tok": {
-"in": 46,
-"cw": 63056,
-"cr": 1723586,
-"out": 7388,
-"calls": 24,
-"model": "claude-sonnet-5-5"
-}
-},
-{
 "at": "2026-12-29T06:28:38+00:00",
 "text": "2026-12-29 第 1 バッチを出刊：dota2（1 版面・4 本・残り 2 版面） · token 新規入力 4.2万・キャッシュ読み 31.8万・出力 1,157",
 "level": "ok",
@@ -2137,5 +2096,49 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 728361
+},
+{
+"at": "2026-12-30T12:53:40+00:00",
+"text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、gelato pique ほか 7（13 版面・44 本・残り 4 版面） · token 新規入力 5.1万・キャッシュ読み 74.8万・出力 3,523",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.65,
+"mem_total": 16868573184,
+"mem_free": 16039706624,
+"disk_used": 10835275776,
+"disk_free": 63302516736,
+"disk_total": 74137792512,
+"peak": 535732224
+},
+"batch": 1,
+"boards": [
+"Astrae Oratio",
+"BLEACH Mirrors High",
+"FROM",
+"GTA 6",
+"ILLIT",
+"gelato pique",
+"あつ森",
+"ぐでたま",
+"三星手机",
+"周杰伦",
+"日本顶级网球赛事",
+"漫威电影",
+"猫用品"
+],
+"stories": 44,
+"left": 4,
+"edited": 20,
+"run": null,
+"tok": {
+"in": 23,
+"cw": 50747,
+"cr": 748265,
+"out": 3523,
+"calls": 12,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 802558
 }
 ]
