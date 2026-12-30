@@ -24,6 +24,7 @@
   "https://gamewith.jp/shironeko/article/show/32615": "https://img.gamewith.jp/article/thumbnail/rectangle_l/32615.png?date=1625218892",
   "https://ipowerrichmond.com/4582894/mike-forbs-responds-gta-6-boobie-ike-lawsuit-george-anthony-richardson-reactions/": "https://hiphopwired.com/wp-content/uploads/sites/43/2026/12/image-collage-22.jpg",
   "https://jazznews.com.tw/oppo-reno17-watch-5/": "https://jazznews.com.tw/wp-content/uploads/2026/12/20261229112725_0_387182.jpg?v=1798514845",
+  "https://kagit.kr/zh/posts/a2o-aijing-controversy": "https://kagit-media.atreez.cc/uploads/2026-10-22/zrdkuvxctzo8hdvcl57qng4l.jpg",
   "https://kanstarpress.com/?p=211825": "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/cb7d772ed99edc71a73ad8d721f99b08.webp?fit=1200%2C801&ssl=1",
   "https://m.sohu.com/a/1119517684_121723580?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334": "https://q0.itc.cn/images01/20261225/498b0d5dae98401fac4182de671dd587.jpeg",
   "https://mashdigi.com/intl/ja/won-joon-choi-samsung-mx-galaxy-s27/": "https://mashdigi.com/wp-content/uploads/261122-samsung-mobile-head-won-joon-choi.webp",
@@ -47,7 +48,6 @@
   "https://www.androidpolice.com/galaxy-s27-personal-data-intelligence-email/": "https://www.bing.com/th?id=ONUT.aHB8lJL0vIBUZu2x82MN6w&pid=News&w=1200",
   "https://www.crank-in.net/trend/sweets/196681": "https://www.crank-in.net/img/db/265124222194237_1200.jpg",
   "https://www.dexerto.com/pokemon/best-moveset-for-darkrai-in-pokemon-go-is-it-any-good-2342890/": "https://www.dexerto.com/cdn-image/wp-content/uploads/2024/02/14/pokemon-go-darkrai-moveset.jpg",
-  "https://www.duckhub.co.kr/news/articleView.html?idxno=3306": "https://cdn.duckhub.co.kr/news/photo/202612/3306_15098_2551.jpg",
   "https://www.eurogamer.net/gta-6-headliners-walkthrough": "https://www.bing.com/th?id=ONUT.0cXpk1wg1rcYXAEHQWWitA&pid=News&w=1200",
   "https://www.fashion-press.net/news/155248": "https://www.fashion-press.net/img/news/155248/top.jpg?1798430245",
   "https://www.ftvnews.com.tw/news/detail/2026C28N10M1": "https://www.bing.com/th?id=ONUT.u7RrvMHbtl-pg_IGEJgVNQ&pid=News&w=1200",
@@ -943,27 +943,6 @@
   },
   {
    "batch": 1,
-   "because": "Astrae Oratio",
-   "date": "2026-12-30",
-   "hits": [],
-   "image": "https://cdn.duckhub.co.kr/news/photo/202612/3306_15098_2551.jpg",
-   "kind": "board",
-   "liked": "AGF 2026 主赞助，设 150 台试玩",
-   "score": 8,
-   "source": "www.duckhub.co.kr",
-   "taste": [
-    [
-     "作品:Astrae Oratio",
-     7
-    ]
-   ],
-   "title": "[C109] 후유코미로 데뷔! 엔씨 '아스트라에 오라티오' 코믹마켓 회지 눈길",
-   "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3306",
-   "words": [],
-   "work": "Astrae Oratio"
-  },
-  {
-   "batch": 1,
    "because": "猫用品",
    "date": "2026-12-30",
    "hits": [],
@@ -1026,7 +1005,7 @@
    "work": "GTA 6"
   },
   {
-   "batch": 2,
+   "batch": 1,
    "because": "三星手机",
    "date": "2026-12-30",
    "hits": [
@@ -1143,7 +1122,7 @@
    "work": "gelato pique"
   },
   {
-   "batch": 3,
+   "batch": 2,
    "because": "猫用品",
    "date": "2026-12-28",
    "hits": [
@@ -1256,7 +1235,7 @@
    "work": "漫威电影"
   },
   {
-   "batch": 4,
+   "batch": 3,
    "because": "哈利波特剧集",
    "date": "2026-12-30",
    "hits": [],
@@ -1296,6 +1275,27 @@
    "url": "https://www.imdb.com/title/tt12162902/mediaviewer/rm934193665/?ref_=ttch_ph_1_1",
    "words": [],
    "work": "The Mandalorian"
+  },
+  {
+   "batch": 4,
+   "because": "A2O LITE",
+   "date": "2026-12-23",
+   "hits": [],
+   "image": "https://kagit-media.atreez.cc/uploads/2026-10-22/zrdkuvxctzo8hdvcl57qng4l.jpg",
+   "kind": "board",
+   "liked": "J Black: \"Lee Soo-man asked for A2O LITE's intro choreography to be more difficult... I was worried\"",
+   "score": 6,
+   "source": "Kagit",
+   "taste": [
+    [
+     "作品:A2O LITE",
+     2
+    ]
+   ],
+   "title": "被控“老赖女儿”后又惹争议！A2O LITE成员AIJING拍照疑推挤队友抢C位，网友怒批：太自私",
+   "url": "https://kagit.kr/zh/posts/a2o-aijing-controversy",
+   "words": [],
+   "work": "A2O LITE"
   },
   {
    "batch": 4,
@@ -1693,11 +1693,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1705,7 +1705,7 @@
    8
   ],
   [
-   "三星 Galaxy",
+   "galaxy",
    7
   ],
   [
@@ -1713,7 +1713,7 @@
    7
   ],
   [
-   "galaxy",
+   "三星 Galaxy",
    7
   ]
  ]

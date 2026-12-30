@@ -61,7 +61,12 @@
   "The Mandalorian": 4,
   "Vaundy": 4,
   "滑雪": 3,
-  "チェーンソーマン": 2
+  "チェーンソーマン": 2,
+  "A2O LITE": 2,
+  "FROM": 2,
+  "gelato pique": 2,
+  "Astrae Oratio": 1,
+  "星巴克马克杯": 1
  },
  "GTA 6": [
   {
@@ -492,6 +497,72 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "A2O LITE earns standing ovation at MBC Entertainment Awards",
+   "highlight": "standing ovation",
+   "blurb": "A2O LITE performed its debut song \"NEON\" at the 2026 MBC Entertainment Awards, broadcast live on the 29th.",
+   "weight": "lead",
+   "refs": [
+    2,
+    1
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "From season 5: Release window, cast and everything to know about the fifth and final season",
+   "highlight": "fifth and final season",
+   "blurb": "From season 5: release window, cast and what to know about the fifth and final season.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "From’s Harold Perrineau teases a grim series finale with lots of character deaths",
+   "highlight": "grim series finale",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "gelato pique": [
+  {
+   "headline": "【福袋2027】「ジェラート ピケ カフェの福袋」が今年も可愛すぎ～！異なる中身の全3タイプ、価格は5000円から",
+   "highlight": "全3タイプ、価格は5000円から",
+   "blurb": "ジェラート ピケ カフェの2027年福袋は全3タイプ。価格は5,000円・7,000円・8,000円。",
+   "weight": "lead",
+   "refs": [
+    1,
+    2
+   ]
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "[C109] 후유코미로 데뷔! 엔씨 '아스트라에 오라티오' 코믹마켓 회지 눈길",
+   "highlight": "코믹마켓 회지",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "お家でスターバックス気分に！マグカップやタンブラーなどお洒落アイテム5選",
+   "highlight": "マグカップやタンブラー",
+   "blurb": "スターバックスのマグカップやタンブラーなど、おうち用のお洒落アイテム5選。",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]
