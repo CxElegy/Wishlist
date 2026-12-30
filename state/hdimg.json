@@ -1,60 +1,4 @@
 {
- "http://n.sinaimg.cn/sinakd20114/200/w640h360/20261230/d597-acc5f17dcca9171f1a092383ec574b41.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.512,
-  "local": "pics/91da05b5d4d1a055.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    8,
-    7,
-    8,
-    17,
-    26,
-    24,
-    1,
-    2,
-    1,
-    0,
-    0
-   ],
-   [
-    24,
-    14,
-    14,
-    13,
-    13,
-    10,
-    2,
-    2,
-    2,
-    1,
-    2,
-    2
-   ]
-  ],
-  "c": "#96857d",
-  "k": [
-   0.012,
-   0.024,
-   0.352,
-   0.091
-  ],
-  "p": [
-   0.324,
-   0.016,
-   0.64,
-   0.836
-  ]
- },
  "http://n.sinaimg.cn/sinakd20261223ac/676/w480h996/20261223/4117-c8f70ad58571409d7613ca610e31034b.jpg": {
   "w": 480,
   "h": 996,
@@ -129,57 +73,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.406
- },
- "http://n.sinaimg.cn/sinakd20261230ac/200/w640h360/20261230/8b76-4dab816287696187b8ffddcfb2fe9625.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.43,
-  "local": "pics/7ceded49fd43faf7.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    11,
-    28,
-    20,
-    19,
-    8,
-    3,
-    1,
-    5,
-    3,
-    0,
-    1
-   ],
-   [
-    6,
-    8,
-    9,
-    8,
-    14,
-    16,
-    10,
-    18,
-    8,
-    1,
-    1,
-    1
-   ]
-  ],
-  "c": "#272517",
-  "k": [
-   0.131,
-   0.324,
-   0.407,
-   0.673
-  ],
-  "p": null
  },
  "http://n.sinaimg.cn/sinakd20261230ac/200/w640h360/20261230/f10d-2e4d713f70d147979179a49c95010416.jpg": {
   "w": 640,
@@ -463,57 +356,6 @@
    0.32,
    0.542,
    0.53
-  ]
- },
- "http://wx3.sinaimg.cn/middle/80c76d05gy1ikiwn4agpsj20sg16o7ao.jpg": {
-  "w": 1024,
-  "h": 1536,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/a8ed2123f8f4f8b7.webp",
-  "out": [
-   853,
-   1280
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    1,
-    1,
-    4,
-    3,
-    6,
-    10,
-    4,
-    4,
-    36,
-    24,
-    3,
-    3
-   ],
-   [
-    7,
-    56,
-    10,
-    1,
-    2,
-    3,
-    1,
-    1,
-    2,
-    3,
-    3,
-    11
-   ]
-  ],
-  "c": "#625130",
-  "k": null,
-  "p": [
-   0.327,
-   0.381,
-   0.601,
-   0.619
   ]
  },
  "http://wx4.sinaimg.cn/middle/647c8fabgy1ikj5u296a0j21401hcqkr.jpg": {
@@ -1697,6 +1539,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-starts-two-new-events-on-january-1.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/9class-spoke-parivision-drafts-24442.jpg": {
   "w": 1200,
   "h": 628,
@@ -2017,6 +1865,12 @@
  "https://images.purexbox.com/35dd500bdd212/1280x720.jpg": {
   "w": 1280,
   "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/22012/original/zzz-3-5-update-release-date-new-characters-thumb.png": {
+  "w": 1240,
+  "h": 800,
   "target": 1280,
   "v": 3
  },
@@ -2599,6 +2453,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.toy-people.com/member/179864318979_1200.png": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://img.www.corocoro.jp/chapter/53587.webp?h=zD6RuRgUESsNPc49bVSGSQ&e=1799193600": {
   "w": 372,
   "h": 248,
@@ -2924,6 +2784,12 @@
  "https://massivelyop.com/wp-content/uploads/2026/12/swtor.jpg": {
   "w": 880,
   "h": 290,
+  "target": 720,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/inside/inside_193519_0-enlarge.jpg": {
+  "w": 640,
+  "h": 360,
   "target": 720,
   "v": 3
  },
@@ -5447,6 +5313,57 @@
   "target": 720,
   "v": 3
  },
+ "https://static.hkcna.hk/dams-res/editing/image/202612/30/6b349c49e4b005b15c82f70b.jpeg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.471,
+  "local": "pics/96a1cf8945f94c5b.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    0,
+    4,
+    22,
+    3,
+    11,
+    10,
+    6,
+    2,
+    16,
+    13,
+    7
+   ],
+   [
+    11,
+    10,
+    12,
+    14,
+    14,
+    15,
+    6,
+    2,
+    2,
+    5,
+    7,
+    2
+   ]
+  ],
+  "c": "#533733",
+  "k": null,
+  "p": [
+   0.384,
+   0.151,
+   0.512,
+   0.452
+  ]
+ },
  "https://static.inven.co.kr/column/2026/12/04/news/i1557473777.jpg": {
   "w": 1000,
   "h": 563,
@@ -6075,6 +5992,18 @@
   ],
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.5v6rs96lrUJOWf-unUQNCw&pid=News&w=1167": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.7YTapRpzOwzjNoCtIGOnGw&pid=News&w=709": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AkGdtP07bGqXo3id55KVUg&pid=News&w=404": {
   "w": 404,
   "h": 227,
@@ -6216,17 +6145,62 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.JUA8sq7gefAnbeWEbg5v2g&pid=News&w=1200": {
-  "w": 700,
-  "h": 367,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
   "h": 466,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.LUcDydPjxoZkhpJhi5RN8g&pid=News&w=768": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.527,
+  "local": "pics/f0ed7b9c7d6a9ad5.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    1,
+    5,
+    6,
+    13,
+    20,
+    17,
+    17,
+    14,
+    4,
+    1,
+    1
+   ],
+   [
+    1,
+    4,
+    7,
+    10,
+    3,
+    9,
+    17,
+    18,
+    16,
+    8,
+    6,
+    2
+   ]
+  ],
+  "c": "#a79a93",
+  "k": [
+   0.501,
+   0.391,
+   0.749,
+   0.725
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.QhPCIRhShOtXGfeXoyIo3w&pid=News&w=1200": {
   "w": 700,
@@ -7155,12 +7129,6 @@
   "w": 1200,
   "h": 800,
   "target": 720,
-  "v": 3
- },
- "https://www.crank-in.net/img/db/265124222194237_1200.jpg": {
-  "w": 1200,
-  "h": 901,
-  "target": 1280,
   "v": 3
  },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/07/ChainsawMan.jpg": {

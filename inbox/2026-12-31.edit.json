@@ -52,7 +52,9 @@
  "_covered": {
   "漫威电影": 36,
   "GTA 6": 25,
-  "三星手机": 25
+  "三星手机": 25,
+  "周杰伦": 15,
+  "绝区零": 13
  },
  "GTA 6": [
   {
@@ -186,6 +188,77 @@
    "refs": [
     15
    ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "周杰伦最新单曲“摇滚圣徒”全面上线",
+   "highlight": "摇滚圣徒",
+   "blurb": "周杰伦新单曲「摇滚圣徒」12月30日零点首播、MV同步上线，各平台全面上线。",
+   "weight": "hero",
+   "refs": [
+    6,
+    1,
+    3,
+    10,
+    11
+   ],
+   "image": "https://static.hkcna.hk/dams-res/editing/image/202612/30/6b349c49e4b005b15c82f70b.jpeg"
+  }
+ ],
+ "绝区零": [
+  {
+   "headline": "Zenless Zone Zero Version 3.5 Launches January 13, 2027, With Cecilia, Hugie Hermond, Anniversary Events, and Free Rewards",
+   "highlight": "January 13, 2027",
+   "blurb": "HoYoverse announced Version 3.5 \"In Our Times\" for January 13, 2027, with new characters, anniversary events and free rewards.",
+   "weight": "hero",
+   "refs": [
+    3,
+    8,
+    9,
+    12,
+    5,
+    13,
+    10,
+    7
+   ],
+   "event": {
+    "date": "2027-01-13",
+    "label": "3.5アップデート"
+   },
+   "image": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/22012/original/zzz-3-5-update-release-date-new-characters-thumb.png"
+  },
+  {
+   "headline": "3.5 Zenless Zone Zero Trailer Teases Free Outfit Vote and New Characters",
+   "highlight": "Free Outfit Vote",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "『ゼンレスゾーンゼロ』S.H.Figuarts「トリガー」、APEX-TOYS「ビビアン・バンシー」など新作フィギュア3点公開！",
+   "highlight": "新作フィギュア3点公開",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero Starts Two New Events on January 1",
+   "highlight": "January 1",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
+   ],
+   "event": {
+    "date": "2027-01-01",
+    "label": "イベント開始"
+   }
   }
  ]
 }
