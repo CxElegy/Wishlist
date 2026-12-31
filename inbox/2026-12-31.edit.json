@@ -68,9 +68,9 @@
   "GTA 6": 57,
   "三星手机": 46,
   "周杰伦": 27,
-  "绝区零": 17,
+  "绝区零": 20,
   "哈利波特剧集": 22,
-  "ILLIT": 10,
+  "ILLIT": 13,
   "dota2": 14,
   "The Mandalorian": 6,
   "Vaundy": 5,
@@ -306,7 +306,9 @@
     7,
     14,
     15,
-    16
+    16,
+    19,
+    18
    ],
    "event": {
     "date": "2027-01-13",
@@ -432,7 +434,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    8
+    8,
+    13
    ]
   },
   {
@@ -460,6 +463,15 @@
    "weight": "normal",
    "refs": [
     10
+   ]
+  },
+  {
+   "headline": "ILLIT become Spotify's most-streamed K-pop girl group of 2026, ranking No. 5 overall",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],
