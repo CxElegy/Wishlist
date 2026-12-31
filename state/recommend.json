@@ -17,6 +17,7 @@
   "https://animeanime.jp/article/2026/06/05/99802.html": "https://animeanime.jp/imgs/p/rQC-FVStleeQ4uCDm4cdn6GgF60oy6_oqaqr/871771.jpg",
   "https://apps-island.com/newgameapp": "https://apps-island.com/wp-content/uploads/2020/10/newgameapp.png",
   "https://automaton-media.com/articles/newsjp/20261224-486987/": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
+  "https://collabo-cafe.com/events/collabo/nikke-sayama-ski-resort-collabo-2027/": "https://collabo-cafe.com/wp-content/uploads/nikke-sayama-ski-resort-collabo-2027.jpg",
   "https://digg.com/gaming/p96nxss2": "https://digg.com/gaming/p96nxss2/opengraph-image?d05e320490a96d63",
   "https://egamersworld.com/blog/esports-players-of-the-year-2026-top-earners-in-cs-lhzrwuaBO": null,
   "https://enuchi.jp/15127/furusato-nozei-lint-remover-dec-2026": "https://image.enuchi.jp/upload/20261225/images/thumb_kedama_furusato.jpg",
@@ -61,7 +62,6 @@
   "https://www.msn.com/en-us/news/other/the-mandalorian-returns-to-mandalore-in-red-fives-trailer-update/vi-AA2kCKwp": "https://www.bing.com/th?id=ONUT.AkGdtP07bGqXo3id55KVUg&pid=News&w=404",
   "https://www.msn.com/en-us/science/earth-science/avengers-doomsday-passes-titanic-domestically-year-of-warning-would-cut-cannon-energy-365-fold/ar-AA2kEE9D": "https://www.bing.com/th?id=ONUT.LYxMqK14LdGS0yA8OX3ZBg&pid=News&w=768",
   "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%EB%B9%84%EC%9E%90-%EC%A0%84%EC%9E%90-%EA%B8%B0%EA%B8%B0/%EA%B0%A4%EB%9F%AD%EC%8B%9C-s27-%EB%82%B4%EB%85%84-2%EC%9B%94-%EB%B2%A0%EC%9D%BC-%EB%B2%97%EB%82%98-%ED%94%84%EB%A1%9C-%EC%8B%A0%EC%84%A4%EB%A1%9C-4%EC%A2%85-%EC%B2%B4%EC%A0%9C-%EC%A0%84%ED%99%98/ar-AA2kEjyL": "https://www.bing.com/th?id=ONUT.k0kwY5Wgey6lGVhmx_OjYw&pid=News&w=768",
-  "https://www.niikei.jp/2088944/": "https://www.niikei.jp/wp-content/uploads/2026/12/unnamed-51-1-e1798706935438.jpg",
   "https://www.oricon.co.jp/news/2502498/photo/2/": "https://contents.oricon.co.jp/upimg/news/2503000/2502498/20261225_163537_p_o_99567519.jpg",
   "https://www.purexbox.com/news/2026/04/open-world-rpg-the-blood-of-dawnwalker-gets-september-2026-release-date-for-xbox-series-xs": "https://images.purexbox.com/d57e4aaafc1fd/1280x720.jpg",
   "https://www.sanyonews.jp/article/1998024?kw=%E7%A6%8F%E7%A5%81": "https://static.sanyonews.jp/image/article/size1/c/2/1/a/c21a835c4583b1e77eac1f78e65ddc45_1.jpg",
@@ -1486,21 +1486,6 @@
   {
    "batch": 5,
    "because": "滑雪",
-   "date": "2026-12-31",
-   "hits": [],
-   "image": "https://www.niikei.jp/wp-content/uploads/2026/12/unnamed-51-1-e1798706935438.jpg",
-   "kind": "board",
-   "score": 4,
-   "source": "にいがた経済新聞",
-   "taste": [],
-   "title": "【県内2つのスキー場が営業開始】雪上バナナボートや新グルメも、湯沢中里スノーリゾートとキューピットバレイ",
-   "url": "https://www.niikei.jp/2088944/",
-   "words": [],
-   "work": "滑雪"
-  },
-  {
-   "batch": 6,
-   "because": "滑雪",
    "date": "2026-12-30",
    "hits": [],
    "image": "https://tokamachi.yukiguni.town/wp/wp-content/uploads/2026/12/5eef077c389ac03c259b3126e504cf84.png",
@@ -1527,6 +1512,21 @@
    "url": "https://theradar.ng/entertainment/from-on-netflix-nigeria-two-more-seasons-follow-season-3-and-season-5-is-the-last",
    "words": [],
    "work": "FROM"
+  },
+  {
+   "batch": 6,
+   "because": "滑雪",
+   "date": "2026-12-28",
+   "hits": [],
+   "image": "https://collabo-cafe.com/wp-content/uploads/nikke-sayama-ski-resort-collabo-2027.jpg",
+   "kind": "board",
+   "score": 4,
+   "source": "コラボカフェ",
+   "taste": [],
+   "title": "勝利の女神:NIKKE × 狭山スキー場 3月5日よりコラボ開催!",
+   "url": "https://collabo-cafe.com/events/collabo/nikke-sayama-ski-resort-collabo-2027/",
+   "words": [],
+   "work": "滑雪"
   },
   {
    "batch": 0,
@@ -1853,11 +1853,11 @@
    9
   ],
   [
-   "starbucks",
+   "星巴克",
    8
   ],
   [
-   "星巴克",
+   "starbucks",
    8
   ],
   [
@@ -1865,15 +1865,15 @@
    8
   ],
   [
+   "三星 Galaxy",
+   7
+  ],
+  [
    "作品:三星手机",
    7
   ],
   [
    "galaxy",
-   7
-  ],
-  [
-   "三星 Galaxy",
    7
   ]
  ]
