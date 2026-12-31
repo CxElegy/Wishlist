@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "18dea1c3c401",
+ "edit_sig": "46e41779aa83",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -606,24 +606,18 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
-    {
-     "date": "2026-12-28",
-     "n": 4,
-     "source": "攻略大百科",
-     "title": "【チェンソーマン】死の悪魔とは？判明した正体・能力、飢餓の悪魔との関係や目的を考察【ネタバレ注意】",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55R1RGUXFEWnhsNU9wUUlOSHozQ2NESlc1dEJJbFZpZl9TcUJfczhGd1F5dDNURWo0aW5rRlNPOWd1RmRadmdEUV9sbnE3ZWlXMVhF?oc=5"
-    },
-    {
-     "date": "2026-12-24",
-     "n": 5,
-     "source": "攻略大百科",
-     "title": "【チェンソーマン】TVアニメ『刺客篇』は2027年夏放送！原作のどこからどこまで？新キャストも紹介【ネタバレ注意】",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16b3QtalM0NzZsVDJrRzdiemRsRTczQXRLZ1NtektDV1Nja1ZVWTZjck5VWFVHWmZNNjRZWDBDWVJ5ZDVTMjhvOVRVQWdrYmRieE9N?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
+    {
+     "blurb": "TVアニメ『刺客篇』が2027年夏に放送。原作のどこまでを描くか、新キャストも紹介。",
+     "date": "2026-12-24",
+     "headline": "【チェンソーマン】TVアニメ『刺客篇』は2027年夏放送！原作のどこからどこまで？新キャストも紹介",
+     "highlight": "2027年夏放送",
+     "image": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/puppeteer.gamepedia.jp/gamepedia.jp/story/thumbnail/14947/7f5957c6c2de7170815127ec08dd57dd",
+     "image_via": "og:image",
+     "url": "https://gamepedia.jp/story/archives/14947",
+     "weight": "lead"
+    },
     {
      "blurb": "",
      "date": "2026-12-28",
@@ -632,6 +626,16 @@
      "image": "https://assetsio.gnwcdn.com/chainsaw-man-devils-heart-0.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
      "image_via": "og:image",
      "url": "https://www.eurogamer.net/chainsaw-man-devils-heart-codes",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-28",
+     "headline": "【チェンソーマン】死の悪魔とは？判明した正体・能力、飢餓の悪魔との関係や目的を考察",
+     "highlight": "",
+     "image": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/puppeteer.gamepedia.jp/gamepedia.jp/story/thumbnail/15935/0561e543ed0bc6a24372c2659a4a2df5",
+     "image_via": "og:image",
+     "url": "https://gamepedia.jp/story/archives/15935",
      "weight": "normal"
     }
    ],
