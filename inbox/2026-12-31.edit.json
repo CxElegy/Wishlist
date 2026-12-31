@@ -80,20 +80,20 @@
   "周杰伦": 44,
   "绝区零": 50,
   "哈利波特剧集": 26,
-  "ILLIT": 13,
-  "dota2": 14,
+  "ILLIT": 17,
+  "dota2": 19,
   "The Mandalorian": 9,
   "Vaundy": 7,
   "滑雪": 3,
   "チェーンソーマン": 5,
-  "A2O LITE": 4,
+  "A2O LITE": 8,
   "FROM": 2,
   "gelato pique": 2,
   "Astrae Oratio": 1,
   "星巴克马克杯": 1,
   "猫用品": 1,
   "日本顶级网球赛事": 3,
-  "MMORPG 新作": 6
+  "MMORPG 新作": 12
  },
  "GTA 6": [
   {
@@ -497,7 +497,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    7
+    7,
+    14,
+    15
    ]
   },
   {
@@ -723,7 +725,10 @@
    "weight": "lead",
    "refs": [
     2,
-    1
+    1,
+    7,
+    6,
+    5
    ]
   }
  ],
@@ -820,6 +825,30 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  },
+  {
+   "headline": "매출 1조원 오딘의 후속작…카카오게임즈 오딘Q, 1월 26일 출시",
+   "highlight": "1월 26일 출시",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    9
+   ],
+   "event": {
+    "date": "2027-01-26",
+    "label": "発売日",
+    "place": "韓国・台湾・日本"
+   }
+  },
+  {
+   "headline": "스팀 무료 MMO '비포 투오넬라(Before Tuonela)', 캐릭터 죽으면 영구 삭제",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
    ]
   }
  ]
