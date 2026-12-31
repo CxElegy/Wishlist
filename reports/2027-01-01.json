@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "e79117c6ff81",
+ "edit_sig": "d05b00fc7225",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -75,24 +75,19 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "The team behind Monsters & Memories continues to work through the growing pains that come with launching an MMORPG.",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "MMORPG.com",
-     "title": "Monsters & Memories Continues To Iron Out Post-Launch Wrinkles With Latest Update",
-     "url": "https://www.mmorpg.com/news/monsters-and-memories-continues-to-iron-out-post-launch-wrinkles-with-latest-update-2000139572"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 2,
-     "source": "Dexerto",
-     "title": "25 best MMOs & MMORPGs in 2026",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43YkJyREM4UUJNUGE1TGtIU2ttblJRbHh1LTB0UUhfcnhDUF9SSDNlUHBfc0wxemg3bjVzX24zSGFjMVBwVnRKR290d1BiWWpZWXF6ODhWNjNPeFZObEVHdkYtN2wyRTdiN0J2dWhSNGRRVWlPOGZuX3RzVQ?oc=5"
+     "headline": "Monsters & Memories Continues To Iron Out Post-Launch Wrinkles With Latest Update",
+     "highlight": "Post-Launch",
+     "image": "https://www.bing.com/th?id=ONUT.HGrZ0AuXzaLjnFQJ50BX5A&pid=News&w=700",
+     "image_via": "AI 挑选",
+     "url": "https://www.mmorpg.com/news/monsters-and-memories-continues-to-iron-out-post-launch-wrinkles-with-latest-update-2000139572",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

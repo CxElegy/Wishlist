@@ -3183,12 +3183,6 @@
   "target": 1280,
   "v": 3
  },
- "https://mobile-com.ne.jp/wp-content/uploads/2024/05/Galaxy-Buy.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
-  "v": 3
- },
  "https://n.sinaimg.cn/front20261225ac/291/w765h326/20261225/c4b2-60a2814f2bb51cff323f53bd4f7ecebb.jpg": {
   "w": 765,
   "h": 326,
@@ -6341,6 +6335,52 @@
   "h": 393,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.HGrZ0AuXzaLjnFQJ50BX5A&pid=News&w=700": {
+  "w": 700,
+  "h": 400,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.528,
+  "local": "pics/1cabf29df66d8813.webp",
+  "out": [
+   1280,
+   731
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    5,
+    3,
+    10,
+    14,
+    12,
+    11,
+    16,
+    6,
+    7,
+    6,
+    5
+   ],
+   [
+    7,
+    6,
+    8,
+    10,
+    8,
+    6,
+    10,
+    11,
+    10,
+    9,
+    7,
+    7
+   ]
+  ],
+  "c": "#3a3d28",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
