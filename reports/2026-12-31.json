@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "46e41779aa83",
+ "edit_sig": "76b966eb5882",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -52,8 +52,8 @@
      "date": "2026-12-30",
      "headline": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
      "highlight": "Quietly Makes It Easier To Ruin Your Relationship",
-     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kCv9H.img",
-     "image_via": "MSN 接口（其它来源）",
+     "image": "https://images.purexbox.com/35dd500bdd212/1280x720.jpg",
+     "image_via": "og:image",
      "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-easier-to-ruin-your-relationship",
      "weight": "normal"
     },
@@ -1074,24 +1074,19 @@
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "木下ジャパンオープンテニスに越前リョーマ＆リョーガが登場し、錦織圭選手と撮影も行った。",
      "date": "2026-12-30",
-     "n": 2,
-     "source": "Yahoo!ニュース",
-     "title": "錦織圭 37歳の誕生日を恩師チャンの娘が祝福「あなたは最高」「出会えたことに感謝」＜テニス＞",
-     "url": "https://news.yahoo.co.jp/articles/be217b98607bc68a06e0d4b45cad3ebdaf808116"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 3,
-     "source": "クランクイン！",
-     "title": "（写真）木下ジャパンオープンテニスに越前リョーマ＆リョーガが！ 錦織圭選手と撮影も - 演劇 - 2.5次元舞台",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uNGQ5VDJ0ZERaOERUcmxTZURrWGllNjY3a0tJak5OVW1sc3JUWTZWNmZiTmlKMEVYUDgxZ1pSMnQ5cDhlcGx2YklLSHRQYVpQN2lrSDdWQlYyNk9uMmZR?oc=5"
+     "headline": "木下ジャパンオープンテニスに越前リョーマ＆リョーガが！ 錦織圭選手と撮影も",
+     "highlight": "越前リョーマ＆リョーガ",
+     "image": "https://www.crank-in.net/img/db/267108025175442_1200.jpg",
+     "image_via": "og:image",
+     "url": "https://www.crank-in.net/stage/gallery/2_5d/192132",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
