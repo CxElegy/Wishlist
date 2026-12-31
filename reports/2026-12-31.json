@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "cf9cd46f533a",
+ "edit_sig": "18dea1c3c401",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -52,8 +52,8 @@
      "date": "2026-12-30",
      "headline": "GTA 6 Update Quietly Makes It Easier To Ruin Your Relationship",
      "highlight": "Quietly Makes It Easier To Ruin Your Relationship",
-     "image": "https://images.purexbox.com/35dd500bdd212/1280x720.jpg",
-     "image_via": "og:image",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kCv9H.img",
+     "image_via": "MSN 接口（其它来源）",
      "url": "https://www.purexbox.com/news/2026/12/gta-6-update-quietly-makes-it-easier-to-ruin-your-relationship",
      "weight": "normal"
     },
@@ -693,33 +693,15 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-30",
-     "n": 6,
-     "source": "福井新聞社",
-     "title": "Vaundy、お忍びで『ママせか』鑑賞を明かす 5年前の楽曲「しわあわせ」が再び注目集める「新たな居場所」",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qdEJqTjZGZnR3QUdXejZuLTZuUVQ4ZU1nbE14MXUtRkhtaEstNUdMdDh5MDZaR2NDdWZQTU1tQ2VuWWh0MW5ncW1pMm11MjI3d1VtUmhxYmduUHFOdGlJTnctdUllWjNrdUI3SQ?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-30",
-     "headline": "Vaundy、11月の上海公演中止「予期せぬ事情により」【報告全文】",
-     "highlight": "",
-     "image": "https://static.sanyonews.jp/image/article/size1/1/0/2/7/10277f53ca257918cfc178239badb31c_1.jpg",
-     "image_via": "og:image",
-     "url": "https://www.sanyonews.jp/article/1978391?kw=.hntr",
-     "weight": "hero"
-    },
     {
      "blurb": "Vaundyのライブ2027・2028のチケット倍率、東京追加公演の当落発表日・一般発売・取り方のまとめ。",
      "date": "2026-12-25",
      "headline": "Vaundyライブ2027・2028のチケット倍率は？東京追加公演の当落発表日・一般発売・取り方",
      "highlight": "東京追加公演の当落発表日",
-     "image": null,
+     "image": "https://vaundy.jp/og_image.png",
+     "image_via": "作品封面",
      "source": "LIGNEA",
      "source_icon": "https://www.google.com/s2/favicons?domain=lignea.co.jp&sz=128",
      "url": "https://lignea.co.jp/vaundy-ticket/",
@@ -734,6 +716,16 @@
      "image_via": "og:image",
      "url": "https://t.co/42DZIYovRx",
      "weight": "normal"
+    },
+    {
+     "blurb": "Vaundyの11月の上海公演が「予期せぬ事情により」中止に。公式の報告全文が公開された。",
+     "date": "2026-12-30",
+     "headline": "Vaundy、11月の上海公演中止「予期せぬ事情により」【報告全文】",
+     "highlight": "上海公演中止",
+     "image": "https://static.sanyonews.jp/image/article/size1/1/0/2/7/10277f53ca257918cfc178239badb31c_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1978391?kw=.hntr",
+     "weight": "lead"
     }
    ],
    "subtitle": "演唱会",
