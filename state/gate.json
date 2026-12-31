@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-31T13:37:17+00:00",
+ "checked": "2026-12-31T14:18:12+00:00",
  "fired": {
   "at": "2026-12-31T13:37:17+00:00",
   "results": {
@@ -187,29 +187,29 @@
     "sig": "2576a1a990ac"
    },
    "items": [
-    "A2O LITE",
-    "MMORPG 新作",
-    "The Mandalorian",
-    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:BTS",
+    "lib:F1",
+    "lib:King Gnu",
+    "lib:Mrs. GREEN APPLE",
+    "lib:NBA",
+    "lib:サッカー日本代表",
+    "lib:大相撲",
+    "lib:大谷翔平",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
     "绝区零"
    ],
-   "last_batch": "2026-12-31T12:54:24+00:00",
+   "last_batch": "2026-12-31T14:03:28+00:00",
    "last_error": {},
    "need": true,
-   "prog": 667,
+   "prog": 674,
    "prog_day": "2026-12-31",
-   "ripe": [
-    "A2O LITE",
-    "MMORPG 新作",
-    "The Mandalorian"
-   ],
-   "sig": "2576a1a990ac",
+   "ripe": [],
+   "sig": "beeac7159450",
    "token_cap": 1000000,
-   "tokens_today": 632986,
-   "why": "整理待ちの記事 23 件（8 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 681484,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -685,12 +685,12 @@
    "runs": 19
   },
   "2026-12-31": {
-   "batches": 33,
-   "cr": 13867148,
-   "cw": 576292,
-   "in": 371,
-   "out": 56323,
-   "runs": 10
+   "batches": 36,
+   "cr": 14464298,
+   "cw": 622312,
+   "in": 390,
+   "out": 58782,
+   "runs": 11
   }
  }
 }
