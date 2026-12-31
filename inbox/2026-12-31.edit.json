@@ -39,7 +39,8 @@
     108,
     117,
     136,
-    137
+    137,
+    152
    ]
   },
   {
@@ -49,6 +50,7 @@
    "weight": "normal",
    "refs": [
     14,
+    153,
     39,
     41,
     101,
@@ -74,13 +76,13 @@
   }
  ],
  "_covered": {
-  "漫威电影": 149,
-  "GTA 6": 82,
-  "三星手机": 61,
-  "周杰伦": 44,
+  "漫威电影": 157,
+  "GTA 6": 91,
+  "三星手机": 66,
+  "周杰伦": 48,
   "绝区零": 50,
   "哈利波特剧集": 26,
-  "ILLIT": 17,
+  "ILLIT": 21,
   "dota2": 19,
   "The Mandalorian": 9,
   "Vaundy": 7,
@@ -146,6 +148,7 @@
    "weight": "normal",
    "refs": [
     24,
+    84,
     37,
     45,
     74
@@ -195,7 +198,9 @@
     52,
     54,
     56,
-    61
+    61,
+    63,
+    64
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-112528.jpg"
   },
@@ -227,7 +232,8 @@
     37,
     53,
     57,
-    60
+    60,
+    62
    ]
   },
   {
@@ -271,7 +277,8 @@
    "weight": "normal",
    "refs": [
     15,
-    51
+    51,
+    65
    ]
   },
   {
@@ -314,7 +321,11 @@
     39,
     40,
     41,
-    44
+    44,
+    45,
+    46,
+    47,
+    48
    ],
    "image": "https://static.hkcna.hk/dams-res/editing/image/202612/30/6b349c49e4b005b15c82f70b.jpeg"
   },
@@ -546,6 +557,24 @@
    "weight": "normal",
    "refs": [
     11
+   ]
+  },
+  {
+   "headline": "ILLIT遭威脅、深偽攻擊！ 公司提告不和解",
+   "highlight": "公司提告不和解",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    19
+   ]
+  },
+  {
+   "headline": "M!LK、サカナクション、ILLIT、Ayumu Imazuらに見る2026年のバイラルシーン総括",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    20
    ]
   }
  ],
