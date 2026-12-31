@@ -1,49 +1,5 @@
 [
 {
-"at": "2026-12-30T12:53:40+00:00",
-"text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT、gelato pique ほか 7（13 版面・44 本・残り 4 版面） · token 新規入力 5.1万・キャッシュ読み 74.8万・出力 3,523",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.65,
-"mem_total": 16868573184,
-"mem_free": 16039706624,
-"disk_used": 10835275776,
-"disk_free": 63302516736,
-"disk_total": 74137792512,
-"peak": 535732224
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"GTA 6",
-"ILLIT",
-"gelato pique",
-"あつ森",
-"ぐでたま",
-"三星手机",
-"周杰伦",
-"日本顶级网球赛事",
-"漫威电影",
-"猫用品"
-],
-"stories": 44,
-"left": 4,
-"edited": 20,
-"run": null,
-"tok": {
-"in": 23,
-"cw": 50747,
-"cr": 748265,
-"out": 3523,
-"calls": 12,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 802558
-},
-{
 "at": "2026-12-30T12:58:19+00:00",
 "text": "2026-12-30 第 1 バッチを出刊：A2O LITE、Astrae Oratio、BLEACH Mirrors High、FROM、GTA 6、ILLIT ほか 8（14 版面・49 本・残り 3 版面） · token 新規入力 5.2万・キャッシュ読み 82.2万・出力 3,864",
 "level": "ok",
@@ -2143,5 +2099,46 @@
 "model": "claude-sonnet-5-5"
 },
 "tokens": 581542
+},
+{
+"at": "2026-12-31T23:25:27+00:00",
+"text": "2027-01-01 第 2 バッチを出刊：チェーンソーマン（1 版面・2 本・今日の整理待ちは全部終わり） · token 新規入力 1,542・キャッシュ読み 27.1万・出力 863",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.75,
+"mem_total": 16868573184,
+"mem_free": 15838781440,
+"disk_used": 10825699328,
+"disk_free": 63312093184,
+"disk_total": 74137792512,
+"peak": 718884864
+},
+"batch": 2,
+"boards": [
+"チェーンソーマン"
+],
+"stories": 2,
+"left": 0,
+"edited": 13,
+"run": 1798759158.4327745,
+"tok": {
+"in": 8,
+"cw": 1534,
+"cr": 270866,
+"out": 863,
+"calls": 4,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 273271,
+"secs": 369,
+"run_tok": {
+"in": 25,
+"cw": 45567,
+"cr": 806341,
+"out": 2880,
+"calls": 13,
+"model": "claude-sonnet-5-5"
+}
 }
 ]

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "d05b00fc7225",
+ "edit_sig": "c874f79c61e3",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -377,24 +377,29 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "劇場版『チェンソーマン レゼ篇』の新場面カット7点が解禁された。",
      "date": "2026-12-31",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "『チェンソーマン』彼女感ヤバい！レゼの舌ペロ、プールのシーン…新場面カット7点解禁",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40ZHJ6MURNVmdzNHVKTlp4M1N1MUsyNXJ3c2ZoeWxPdzhnU3hJZmtXN0Q2T1A2QXNtaElDd2I4OU9aclpRbXFrbXhydkNWMlVUb1E?oc=5"
+     "headline": "『チェンソーマン』彼女感ヤバい！レゼの舌ペロ、プールのシーン…新場面カット7点解禁",
+     "highlight": "新場面カット7点解禁",
+     "image": "https://static.sanyonews.jp/image/article/size1/9/c/0/c/9c0cbdbf744f95667ecaa55c9d0a8df5_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1821486",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 2,
-     "source": "山陽新聞",
-     "title": "劇場版『チェンソーマン レゼ篇』-CINEMA LIVE 2027-告知映像公開",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWxpTkxObDVnRG5qbVZDLXliWjR4c1A5TnlmOEYyUG9menNWQ3pkRDRtQy1zQVIwRzdtMnhjdWdsWFFfUlBwQ2VJRHJncnVvUFZ1TngxVFpQV0p2QVZ6TDRMX1JHNUVoZXRfZkt4b3hweWxUWW9tdFRfY0hrTVhWaXpjZDVVLTN5Y0lxTGtnV3d4LWxHMkVEbHRDZjlHNGFObWNOU0tKMkR2TTZTRzFqc1FpRlRfenF0ZVZSMk1TRGl1b2ctWkd1R0RJQVM2Zw?oc=5"
+     "headline": "劇場版『チェンソーマン レゼ篇』-CINEMA LIVE 2027-告知映像公開",
+     "highlight": "CINEMA LIVE 2027",
+     "image": "https://static.sanyonews.jp/image/article/size1/b/b/e/9/bbe91807df1c9e42d713eb57532883a0_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/2021698?kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3Ehttps://www.sanyonews.jp/ar",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",

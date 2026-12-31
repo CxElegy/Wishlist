@@ -3183,6 +3183,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://mobile-com.ne.jp/wp-content/uploads/2024/05/Galaxy-Buy.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
  "https://n.sinaimg.cn/front20261225ac/291/w765h326/20261225/c4b2-60a2814f2bb51cff323f53bd4f7ecebb.jpg": {
   "w": 765,
   "h": 326,
@@ -5578,6 +5584,52 @@
   ],
   "p": null
  },
+ "https://static.sanyonews.jp/image/article/size1/9/c/0/c/9c0cbdbf744f95667ecaa55c9d0a8df5_1.jpg": {
+  "w": 640,
+  "h": 268,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.501,
+  "local": "pics/0bd283ad058901b4.webp",
+  "out": [
+   1280,
+   536
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    5,
+    5,
+    4,
+    10,
+    4,
+    9,
+    12,
+    5,
+    2,
+    14,
+    15,
+    15
+   ],
+   [
+    6,
+    8,
+    9,
+    14,
+    11,
+    9,
+    7,
+    6,
+    5,
+    9,
+    9,
+    7
+   ]
+  ],
+  "c": "#6d5a52",
+  "k": null,
+  "p": null
+ },
  "https://static.sanyonews.jp/image/article/size1/a/d/a/d/adadf5719e09d5f1edb695115c6e2419_1.jpg": {
   "w": 640,
   "h": 427,
@@ -5628,6 +5680,12 @@
    0.925,
    0.663
   ]
+ },
+ "https://static.sanyonews.jp/image/article/size1/b/b/e/9/bbe91807df1c9e42d713eb57532883a0_1.jpg": {
+  "w": 452,
+  "h": 640,
+  "target": 720,
+  "v": 3
  },
  "https://static.sanyonews.jp/image/article/size1/c/2/1/a/c21a835c4583b1e77eac1f78e65ddc45_1.jpg": {
   "w": 640,
