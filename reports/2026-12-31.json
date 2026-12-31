@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "d02785d817c5",
+ "edit_sig": "17ef1b8188d9",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -838,38 +838,24 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 10,
-     "source": "ライブドアニュース",
-     "title": "【紅白】Vaundy熱唱に芦田愛菜大喜び「絶対的な存在感」「音源そのまま」SNSも絶賛の嵐 (2026年12月31日掲載)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXajdtV2h3VXh5WGkySDhPRGNibldCVUVDbzM0dlZwa0x1QzJGcXYwcmhWVXlZbVhsM2xKWndrN1lJRHJOMTkwbzVQU0xEM014SmxGaDZmWk4xV0ZTREE?oc=5"
-    },
-    {
-     "date": "2026-12-31",
-     "n": 11,
-     "source": "スポニチ Sponichi Annex",
-     "title": "Vaundy（提供）",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0lFU1VwM3BuRGJ4S05CaW1nMnpVdEZJTUMwVXVuM01aa0V5QndobDdwUGNLbzdVNFA2dXJkLVhmYnRpSWhCZ2NUV0hKM2dvRVNwMDh6bE5wNTBLZEM0dXFCa0R6Q2R5R1hCbEpfT0l6M0pEMDlOVVRXVFlYbmNYdW1sdXltbnZ5YUZMWVoxV1UzakZSN2c?oc=5"
-    },
-    {
-     "date": "2026-12-31",
-     "n": 12,
-     "source": "Yahoo!ニュース",
-     "title": "【紅白】Vaundy 3年連続紅白で「しわあわせ」披露 愛する人の尊さをVaundy節で熱唱（スポニチアネックス）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aUTBfSmhLcXU0cmtmeHJGME8tYk1MVHhrbUQ4Z0k5T29oLWRMRDVoZlpuOGplSzBRaFVvNDhuT015YmtlV1liQmoyRWwyS09TMTg5NG53NjF4N2d3ZDc0aTN0WnlWakdReFB5QTJlR0h3MmczNVk5aHJWX0JXcWM?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
+    {
+     "blurb": "Vaundyが3年連続の紅白で「しわあわせ」を披露。司会の芦田愛菜も大喜びで、SNSでも音源そのままの歌唱が絶賛された。",
+     "date": "2026-12-31",
+     "headline": "【紅白】Vaundy熱唱に芦田愛菜大喜び「絶対的な存在感」「音源そのまま」SNSも絶賛の嵐",
+     "highlight": "SNSも絶賛の嵐",
+     "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000379-spnannex-000-3-view.jpg?exp=10800",
+     "image_via": "og:image（其它来源）",
+     "url": "https://news.livedoor.com/topics/detail/33196440/",
+     "weight": "lead"
+    },
     {
      "blurb": "Vaundyのライブ2027・2028のチケット倍率、東京追加公演の当落発表日・一般発売・取り方のまとめ。",
      "date": "2026-12-25",
      "headline": "Vaundyライブ2027・2028のチケット倍率は？東京追加公演の当落発表日・一般発売・取り方",
      "highlight": "東京追加公演の当落発表日",
-     "image": "https://vaundy.jp/og_image.png",
-     "image_via": "作品封面",
+     "image": null,
      "source": "LIGNEA",
      "source_icon": "https://www.google.com/s2/favicons?domain=lignea.co.jp&sz=128",
      "url": "https://lignea.co.jp/vaundy-ticket/",
@@ -884,16 +870,6 @@
      "image_via": "og:image",
      "url": "https://t.co/42DZIYovRx",
      "weight": "normal"
-    },
-    {
-     "blurb": "Vaundyの11月の上海公演が「予期せぬ事情により」中止に。公式の報告全文が公開された。",
-     "date": "2026-12-30",
-     "headline": "Vaundy、11月の上海公演中止「予期せぬ事情により」【報告全文】",
-     "highlight": "上海公演中止",
-     "image": "https://static.sanyonews.jp/image/article/size1/1/0/2/7/10277f53ca257918cfc178239badb31c_1.jpg",
-     "image_via": "og:image",
-     "url": "https://www.sanyonews.jp/article/1978391?kw=.hntr",
-     "weight": "lead"
     }
    ],
    "subtitle": "演唱会",

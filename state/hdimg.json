@@ -5126,6 +5126,56 @@
    0.62
   ]
  },
+ "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000379-spnannex-000-3-view.jpg?exp=10800": {
+  "w": 1200,
+  "h": 1200,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/0584aa5734bebbcf.webp",
+  "out": [
+   1200,
+   1200
+  ],
+  "why": "期限付きの網址",
+  "m": [
+   [
+    1,
+    1,
+    1,
+    7,
+    21,
+    25,
+    23,
+    17,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    3,
+    15,
+    14,
+    11,
+    13,
+    11,
+    11,
+    10,
+    7,
+    4,
+    1
+   ]
+  ],
+  "c": "#698e5c",
+  "k": null,
+  "p": [
+   0.492,
+   0.161,
+   0.592,
+   0.314
+  ]
+ },
  "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800": {
   "w": 550,
   "h": 550,
@@ -5855,13 +5905,6 @@
   "h": 431,
   "target": 720,
   "v": 3
- },
- "https://static.sanyonews.jp/image/article/size1/1/0/2/7/10277f53ca257918cfc178239badb31c_1.jpg": {
-  "w": 640,
-  "h": 426,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.4
  },
  "https://static.sanyonews.jp/image/article/size1/1/d/a/d/1dad97aa188623c742c82d61b14668dd_1.jpg": {
   "w": 640,
@@ -7804,12 +7847,6 @@
    0.865,
    0.841
   ]
- },
- "https://www.nikkansports.com/entertainment/news/img/202612310002408-w1300_0.jpg": {
-  "w": 1000,
-  "h": 3326,
-  "target": 720,
-  "v": 3
  },
  "https://www.nikkansports.com/mono/news/img/202612250000032-w500_0.jpg": {
   "w": 500,
