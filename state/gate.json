@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-31T20:22:04+00:00",
+ "changed": true,
+ "checked": "2026-12-31T21:18:10+00:00",
  "fired": {
   "at": "2026-12-31T20:22:04+00:00",
   "results": {
@@ -191,30 +191,27 @@
    },
    "items": [
     "MMORPG 新作",
-    "The Mandalorian",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:ユニクロ",
-    "lib:京都",
-    "lib:無印良品",
-    "lib:観葉植物",
+    "lib:ポケモンGO",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:広島旅行",
+    "lib:恐竜",
+    "lib:温泉",
+    "lib:生成AI",
+    "lib:藤井風",
     "あつ森",
     "チェーンソーマン"
    ],
-   "last_batch": "2026-12-31T18:23:54+00:00",
+   "last_batch": "2026-12-31T20:25:50+00:00",
    "last_error": {},
    "need": true,
-   "prog": 75,
+   "prog": 85,
    "prog_day": "2027-01-01",
-   "ripe": [
-    "The Mandalorian"
-   ],
-   "sig": "8d2c4471ae58",
+   "ripe": [],
+   "sig": "e3dc3a970869",
    "token_cap": 1000000,
-   "tokens_today": 78851,
-   "why": "整理待ちの記事 102 件（12 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 121738,
+   "why": "整理待ちの記事 100 件（11 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -698,12 +695,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 11,
-   "cr": 1991100,
-   "cw": 68447,
-   "in": 52,
-   "out": 10352,
-   "runs": 2
+   "batches": 12,
+   "cr": 2260284,
+   "cw": 110085,
+   "in": 62,
+   "out": 11591,
+   "runs": 3
   }
  }
 }
