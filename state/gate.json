@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-31T01:18:32+00:00",
+ "checked": "2026-12-31T01:42:38+00:00",
  "fired": {
   "at": "2026-12-31T01:19:11+00:00",
   "results": {
@@ -187,7 +187,11 @@
     "sig": "dbfa12620d08"
    },
    "items": [
+    "GTA 6",
+    "ILLIT",
     "MMORPG 新作",
+    "The Mandalorian",
+    "Vaundy",
     "lib:NBA",
     "lib:Nintendo Switch 2",
     "lib:ガンプラ",
@@ -195,42 +199,56 @@
     "lib:京都",
     "lib:宇宙・ロケット",
     "lib:温泉",
-    "lib:無印良品"
+    "lib:無印良品",
+    "チェーンソーマン",
+    "三星手机",
+    "周杰伦",
+    "哈利波特剧集",
+    "日本顶级网球赛事",
+    "漫威电影",
+    "绝区零"
    ],
    "last_batch": "2026-12-31T00:18:35+00:00",
    "last_error": {},
    "need": true,
    "prog": 304,
    "prog_day": "2026-12-31",
-   "ripe": [],
-   "sig": "966960579f31",
+   "ripe": [
+    "GTA 6",
+    "ILLIT",
+    "MMORPG 新作",
+    "三星手机",
+    "周杰伦",
+    "漫威电影",
+    "绝区零"
+   ],
+   "sig": "5591007530dd",
    "token_cap": 1000000,
    "tokens_today": 266646,
-   "why": "整理待ちの記事 98 件（9 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 156 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "The Mandalorian",
-    "绝区零",
-    "Vaundy"
-   ],
-   "need": true,
-   "sig": "3d95e10568d9",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
     "dota2",
     "あつ森",
-    "ぐでたま"
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 7 版面（Actions で Python が埋める）・失敗 7 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
