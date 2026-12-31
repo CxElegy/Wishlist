@@ -21,7 +21,8 @@
     71,
     79,
     63,
-    82
+    82,
+    104
    ]
   },
   {
@@ -42,7 +43,9 @@
    "refs": [
     14,
     39,
-    41
+    41,
+    101,
+    102
    ]
   },
   {
@@ -61,10 +64,10 @@
   }
  ],
  "_covered": {
-  "漫威电影": 91,
-  "GTA 6": 45,
-  "三星手机": 38,
-  "周杰伦": 22,
+  "漫威电影": 107,
+  "GTA 6": 57,
+  "三星手机": 46,
+  "周杰伦": 27,
   "绝区零": 17,
   "哈利波特剧集": 22,
   "ILLIT": 10,
@@ -79,7 +82,8 @@
   "Astrae Oratio": 1,
   "星巴克马克杯": 1,
   "猫用品": 1,
-  "日本顶级网球赛事": 1
+  "日本顶级网球赛事": 1,
+  "MMORPG 新作": 6
  },
  "GTA 6": [
   {
@@ -92,7 +96,8 @@
     1,
     14,
     22,
-    3
+    3,
+    57
    ],
    "image": "https://games.gg/cdn-cgi/image/width=1200,height=900,fit=cover,format=auto/https://assets.games.gg/gta_6_christmas_sales_estimate_hero_7d0bc3e143_c8dc864eef.webp"
   },
@@ -140,7 +145,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    28
+    28,
+    55
    ]
   }
  ],
@@ -165,7 +171,11 @@
     6,
     14,
     28,
-    34
+    34,
+    41,
+    43,
+    45,
+    44
    ],
    "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-112528.jpg"
   },
@@ -178,7 +188,9 @@
     7,
     9,
     19,
-    27
+    27,
+    40,
+    39
    ]
   },
   {
@@ -261,7 +273,9 @@
     19,
     20,
     21,
-    22
+    22,
+    23,
+    25
    ],
    "image": "https://static.hkcna.hk/dams-res/editing/image/202612/30/6b349c49e4b005b15c82f70b.jpeg"
   },
@@ -658,5 +672,25 @@
    ]
   }
  ],
- "日本顶级网球赛事": []
+ "日本顶级网球赛事": [],
+ "MMORPG 新作": [
+  {
+   "headline": "Amazon Games Continues Its MMO Exit, Shutting Down Community Efforts To Preserve New World",
+   "highlight": "",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "MMO Year in Review: Aion 2, RuneScape 4 (October 2026)",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
+  }
+ ]
 }

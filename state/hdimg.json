@@ -80,57 +80,6 @@
   "v": 3,
   "blur": 0.406
  },
- "http://n.sinaimg.cn/sinakd20261230ac/200/w640h360/20261230/8b76-4dab816287696187b8ffddcfb2fe9625.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.43,
-  "local": "pics/7ceded49fd43faf7.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    11,
-    28,
-    20,
-    19,
-    8,
-    3,
-    1,
-    5,
-    3,
-    0,
-    1
-   ],
-   [
-    6,
-    8,
-    9,
-    8,
-    14,
-    16,
-    10,
-    18,
-    8,
-    1,
-    1,
-    1
-   ]
-  ],
-  "c": "#272517",
-  "k": [
-   0.131,
-   0.324,
-   0.407,
-   0.673
-  ],
-  "p": null
- },
  "http://n.sinaimg.cn/sinakd20261230ac/200/w640h360/20261230/f10d-2e4d713f70d147979179a49c95010416.jpg": {
   "w": 640,
   "h": 360,
@@ -2422,12 +2371,6 @@
   "target": 720,
   "v": 3
  },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyIBo.img": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kyXtr.img": {
   "w": 1716,
   "h": 1984,
@@ -2495,13 +2438,13 @@
   "target": 1280,
   "v": 3
  },
- "https://img.gamewith.jp/article/thumbnail/gamearticle/7776/rectangle/68172.jpg?t=1798672957": {
+ "https://img.gamewith.jp/article/thumbnail/gamearticle/7776/rectangle/68172.jpg?t=1798680008": {
   "w": 600,
   "h": 315,
   "target": 1280,
   "v": 3,
   "blur": 0.503,
-  "local": "pics/87ba126752bc7c79.webp",
+  "local": "pics/d5380a2be01750f6.webp",
   "out": [
    1280,
    672
@@ -3190,6 +3133,12 @@
  "https://mashdigi.com/wp-content/uploads/261122-samsung-mobile-head-won-joon-choi.webp": {
   "w": 1200,
   "h": 719,
+  "target": 1280,
+  "v": 3
+ },
+ "https://massivelyop.com/wp-content/uploads/2026/07/aion2-not1-01.jpg": {
+  "w": 880,
+  "h": 290,
   "target": 1280,
   "v": 3
  },
@@ -5536,6 +5485,12 @@
    0.679
   ]
  },
+ "https://powerupgaming.co.uk/wp-content/uploads/gta-6-sex-and-intimacy.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://ppc.land/content/images/2026/12/chainsaw-man-devil-crush-eight-red-parcels-crate-steps-empty-berth.jpg": {
   "w": 1376,
   "h": 768,
@@ -6291,12 +6246,6 @@
   "target": 720,
   "v": 3
  },
- "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b16daf79f8218.08522715-e1798649899441.jpeg?w=1280": {
-  "w": 1280,
-  "h": 719,
-  "target": 720,
-  "v": 3
- },
  "https://theradar.ng/api/images/1022-hero-1798591422525-639542602.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -6576,6 +6525,12 @@
    0.919
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.77UZDIwjyBNuQ0qo2jRrBA&pid=News&w=534": {
+  "w": 534,
+  "h": 279,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.7YTapRpzOwzjNoCtIGOnGw&pid=News&w=709": {
   "w": 700,
