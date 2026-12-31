@@ -86,7 +86,7 @@
   "绝区零": 54,
   "哈利波特剧集": 42,
   "ILLIT": 21,
-  "dota2": 19,
+  "dota2": 22,
   "The Mandalorian": 9,
   "Vaundy": 9,
   "滑雪": 7,
@@ -618,7 +618,8 @@
    "blurb": "Two Dota 2 pro players were banned over the 322 incident.",
    "weight": "lead",
    "refs": [
-    2
+    2,
+    20
    ]
   },
   {
@@ -655,6 +656,15 @@
    "weight": "normal",
    "refs": [
     11
+   ]
+  },
+  {
+   "headline": "PGL unveils updated 2027 Dota 2 season with $3.4 million at stake",
+   "highlight": "$3.4 million",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    22
    ]
   }
  ],

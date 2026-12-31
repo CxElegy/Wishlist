@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "edit_sig": "a6bb4c710d60",
+ "edit_sig": "ac434d6327b3",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
@@ -1031,29 +1031,6 @@
    "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
    "facts": [],
    "name": "dota2",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 20,
-     "source": "open.kg",
-     "title": "Kyrgyzstani Dota 2 players disqualified for match-fixing » News of Kyrgyzstan, Bishkek and Osh - latest events today",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXFPN0YzcWhVc0JNYVdKUnlNUGVRZFl0aFk0LXlidzFvLWR6Y0VOR0NCazZSNkhueGtVUW4zYzZIMlo1VEplRUUyWm5ZVmtqUENxNG9WUUFYMjZMdEZNZ3NybG92Vzc3UnhtejNCVFNzN0lvdmZaSy1BUmFXVDhpZjJhTFVmTkx0SklGeTNyTUppUnZPTGV0V25oME1yWDdqM25TUUlaeDNCcWhpWWVPNER2QTVxbkpVVGc?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 21,
-     "source": "新浪网",
-     "title": "狗哥9连胜，今天8-0，排名来到了第一！ #dota2# ​",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnc3M2Q2NBenVZdFBYM2gycktmT3k2c0tfRVd4SUIwTkhMUGRMakt0clFWOUJHRnUtUlcwT05sbV9Za2RBaE5ZYWJTVGJ4aS1YdHN2VmY4RzBDdllqUUR2YmZ1NA?oc=5"
-    },
-    {
-     "date": "2026-12-31",
-     "n": 22,
-     "source": "Dot Esports",
-     "title": "PGL unveils updated 2027 Dota 2 season with $3.4 million at stake",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTVaMktvVk52YjJYb0JUX3laWVd5eWZvRXVzSURnVkw1NTB4Z1FBTFhOX3ZjSHJ0bWkzaXlYY2sydVlXaWdGMGdtTDZwTU11dHpFQmp3OXkzbGFFME80a3l3a0JoVUhhZktmS0FNS2RyS05SVVVxcVN4WXpjUDdlMFRpU0pROFFmV3VEeg?oc=5"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -1104,6 +1081,17 @@
      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/thumbnails/_thumbnailLarge/dota-ban-2.jpg",
      "image_via": "og:image",
      "url": "https://www.dexerto.com/dota2/dota-2-bug-causes-players-to-be-hit-with-20-year-matchmaking-bans-1095686/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "PGL unveils updated 2027 Dota 2 season with $3.4 million at stake",
+     "highlight": "$3.4 million",
+     "image": null,
+     "source": "Dot Esports",
+     "source_icon": "https://www.google.com/s2/favicons?domain=dotesports.com&sz=128",
+     "url": "https://dotesports.com/dota-2/news/pgl-2027-dota-2-season-wallachia-dates-prize-pool",
      "weight": "normal"
     }
    ],
