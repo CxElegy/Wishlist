@@ -1,20 +1,11 @@
 {
  "date": "2026-12-31",
- "edit_sig": "2e8316296997",
+ "edit_sig": "fd0f1b4788f1",
  "items": [
   {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "name": "Astrae Oratio",
-   "pending": [
-    {
-     "date": "2026-12-30",
-     "n": 2,
-     "source": "노컷뉴스 on MSN",
-     "title": "엔씨, 2027년 신작 러시…신작 10종으로 글로벌 정조준",
-     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%97%94%EC%94%A8-2027%EB%85%84-%EC%8B%A0%EC%9E%91-%EB%9F%AC%EC%8B%9C-%EC%8B%A0%EC%9E%91-10%EC%A2%85%EC%9C%BC%EB%A1%9C-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%A0%95%EC%A1%B0%EC%A4%80/ar-AA2kEojn"
-    }
-   ],
    "section": "游戏",
    "stories": [
     {
@@ -26,6 +17,16 @@
      "image_via": "og:image",
      "url": "https://www.duckhub.co.kr/news/articleView.html?idxno=3306",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-30",
+     "headline": "엔씨, 2027년 신작 러시…신작 10종으로 글로벌 정조준",
+     "highlight": "신작 10종",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kEvSQ.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%97%94%EC%94%A8-2027%EB%85%84-%EC%8B%A0%EC%9E%91-%EB%9F%AC%EC%8B%9C-%EC%8B%A0%EC%9E%91-10%EC%A2%85%EC%9C%BC%EB%A1%9C-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%A0%95%EC%A1%B0%EC%A4%80/ar-AA2kEojn",
+     "weight": "normal"
     }
    ],
    "subtitle": "アストラエ・オラティオ",
@@ -639,17 +640,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-31",
-     "n": 1,
-     "source": "oneone宇宙",
-     "title": "《TOMICA× Sanrio 三麗鷗》聯名「壽司小車車」日本開賣！Hello Kitty 鮪魚、蛋黃哥玉子燒等6 款盲盒一次看",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnb183dFZMMjdsWGJQUE0tV0plcFFQM0RDMDdaQ0V2dUswN2xnd2U5VlVaVTlYdUlTU3plMFl0U290a0dmczZfQ0FVUmhSRTM0Qm1F?oc=5"
+     "headline": "《TOMICA× Sanrio 三麗鷗》聯名「壽司小車車」日本開賣！Hello Kitty 鮪魚、蛋黃哥玉子燒等6 款盲盒一次看",
+     "highlight": "6 款盲盒",
+     "image": "https://d89889xojlqhy.cloudfront.net/upload/featured/1b0fb3232ad08d1e0c976bcb3ebc89d9.jpg",
+     "image_via": "og:image",
+     "url": "https://universe.oneone.com.tw/posts/7816",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
@@ -674,16 +677,6 @@
    "name": "チェーンソーマン",
    "section": "影视",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2026-12-25",
-     "headline": "Everything We Know About Chainsaw Man Season 2, From Its Summer 2027 TV Return to the Assassins After Denji",
-     "highlight": "",
-     "image": "https://animenextseason.com/wp-content/uploads/Chainsaw-Man-Season-2.webp",
-     "image_via": "og:image",
-     "url": "https://animenextseason.com/chainsaw-man-season-2/",
-     "weight": "hero"
-    },
     {
      "blurb": "TVアニメ『刺客篇』が2027年夏に放送。原作のどこまでを描くか、新キャストも紹介。",
      "date": "2026-12-24",
@@ -782,17 +775,19 @@
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-25",
-     "n": 1,
-     "source": "pixeltwelve.com",
-     "title": "How to Unlock Slumber Islands in Animal Crossing: New Horizons",
-     "url": "https://pixeltwelve.com/articles/animal-crossing-new-horizons-slumber-island-unlock"
+     "headline": "How to Unlock Slumber Islands in Animal Crossing: New Horizons",
+     "highlight": "Slumber Islands",
+     "image": "https://pixeltwelve.com/media/sanity/606088698f282e17a6f74aa128e9dea54fb0040a-1200x630.jpg?w=1200&h=630&fm=jpg&q=85&fit=crop",
+     "image_via": "og:image",
+     "url": "https://pixeltwelve.com/articles/animal-crossing-new-horizons-slumber-island-unlock",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
@@ -1126,8 +1121,8 @@
      "date": "2026-12-26",
      "headline": "【体験談】猫が家族によって「触らせる範囲」を変えるのはなぜ？獣医師解説",
      "highlight": "",
-     "image": "https://www.bing.com/th?id=ONUT.0V2Dy53ZSOJAa59kUtgubQ&pid=News&w=698",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "https://img.benesse-cms.jp/pet-cat/item/image/normal/resized/resized_66fff266-d58b-45dc-8bf3-96d594630fba(3).jpg",
+     "image_via": "og:image",
      "url": "https://cat.benesse.ne.jp/withcat/content/?id=222031",
      "weight": "normal"
     },

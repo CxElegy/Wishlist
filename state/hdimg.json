@@ -604,12 +604,6 @@
   "target": 720,
   "v": 3
  },
- "https://animenextseason.com/wp-content/uploads/Chainsaw-Man-Season-2.webp": {
-  "w": 1920,
-  "h": 1080,
-  "target": 1280,
-  "v": 3
- },
  "https://appget.com/news/298b9493ed9c6ac10e94/images/fa75e7a9ee066640fea56b01ab1c6141120bd02b5bf1a0815c4357a4f530c661/w800.webp": {
   "w": 800,
   "h": 450,
@@ -1475,6 +1469,12 @@
   "target": 720,
   "v": 3
  },
+ "https://d89889xojlqhy.cloudfront.net/upload/featured/1b0fb3232ad08d1e0c976bcb3ebc89d9.jpg": {
+  "w": 1824,
+  "h": 1026,
+  "target": 1280,
+  "v": 3
+ },
  "https://daiouikao.com/wp-content/uploads/2026/12/thumb_4811.png": {
   "w": 1200,
   "h": 630,
@@ -2306,6 +2306,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kEvSQ.img": {
+  "w": 710,
+  "h": 399,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.338
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kFghx.img": {
   "w": 640,
   "h": 853,
@@ -2485,6 +2492,12 @@
  "https://img.18183.com/image/2026/12/29/ebe0484445890320a4f2ddbbb3e7f33c.jpg@q_80": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.benesse-cms.jp/pet-cat/item/image/normal/resized/resized_66fff266-d58b-45dc-8bf3-96d594630fba(3).jpg": {
+  "w": 560,
+  "h": 560,
   "target": 720,
   "v": 3
  },
@@ -5445,6 +5458,12 @@
    0.523
   ]
  },
+ "https://pixeltwelve.com/media/sanity/606088698f282e17a6f74aa128e9dea54fb0040a-1200x630.jpg?w=1200&h=630&fm=jpg&q=85&fit=crop": {
+  "w": 1200,
+  "h": 630,
+  "target": 1280,
+  "v": 3
+ },
  "https://players.com.ua/wp-content/uploads/players-webp/67176/q95-0-064c80348d001a52.webp": {
   "w": 1200,
   "h": 670,
@@ -6508,12 +6527,6 @@
   "v": 3,
   "blur": 0.414
  },
- "https://www.bing.com/th?id=ONUT.0V2Dy53ZSOJAa59kUtgubQ&pid=News&w=698": {
-  "w": 698,
-  "h": 356,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
   "w": 525,
   "h": 700,
@@ -6750,12 +6763,6 @@
    0.577
   ],
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.DzqgvA6-SSfmB47--VV21A&pid=News&w=1200": {
-  "w": 700,
-  "h": 367,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,

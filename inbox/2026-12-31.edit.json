@@ -87,15 +87,17 @@
   "The Mandalorian": 9,
   "Vaundy": 9,
   "滑雪": 7,
-  "チェーンソーマン": 5,
+  "チェーンソーマン": 6,
   "A2O LITE": 8,
   "FROM": 2,
   "gelato pique": 4,
-  "Astrae Oratio": 1,
+  "Astrae Oratio": 2,
   "星巴克马克杯": 3,
   "猫用品": 4,
   "日本顶级网球赛事": 3,
-  "MMORPG 新作": 12
+  "MMORPG 新作": 12,
+  "あつ森": 1,
+  "ぐでたま": 1
  },
  "GTA 6": [
   {
@@ -761,7 +763,8 @@
    "blurb": "TVアニメ『刺客篇』が2027年夏に放送。原作のどこまでを描くか、新キャストも紹介。",
    "weight": "lead",
    "refs": [
-    5
+    5,
+    6
    ]
   },
   {
@@ -847,6 +850,15 @@
    "weight": "lead",
    "refs": [
     1
+   ]
+  },
+  {
+   "headline": "엔씨, 2027년 신작 러시…신작 10종으로 글로벌 정조준",
+   "highlight": "신작 10종",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ],
@@ -961,6 +973,28 @@
    "weight": "normal",
    "refs": [
     8
+   ]
+  }
+ ],
+ "あつ森": [
+  {
+   "headline": "How to Unlock Slumber Islands in Animal Crossing: New Horizons",
+   "highlight": "Slumber Islands",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "ぐでたま": [
+  {
+   "headline": "《TOMICA× Sanrio 三麗鷗》聯名「壽司小車車」日本開賣！Hello Kitty 鮪魚、蛋黃哥玉子燒等6 款盲盒一次看",
+   "highlight": "6 款盲盒",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]
