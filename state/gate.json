@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2026-12-31T06:07:16+00:00",
+ "changed": true,
+ "checked": "2026-12-31T06:18:28+00:00",
  "fired": {
   "at": "2026-12-31T06:07:16+00:00",
   "results": {
@@ -188,7 +188,6 @@
    },
    "items": [
     "MMORPG 新作",
-    "Vaundy",
     "dota2",
     "gelato pique",
     "lib:ONE PIECE",
@@ -204,20 +203,19 @@
     "日本顶级网球赛事",
     "星巴克马克杯"
    ],
-   "last_batch": "2026-12-31T04:53:43+00:00",
+   "last_batch": "2026-12-31T06:15:39+00:00",
    "last_error": {},
    "need": true,
-   "prog": 436,
+   "prog": 438,
    "prog_day": "2026-12-31",
    "ripe": [
-    "Vaundy",
     "チェーンソーマン",
     "日本顶级网球赛事"
    ],
-   "sig": "ca9ead5ffd4e",
+   "sig": "ab948bb38a06",
    "token_cap": 1000000,
-   "tokens_today": 378580,
-   "why": "整理待ちの記事 108 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 424267,
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -693,12 +691,12 @@
    "runs": 19
   },
   "2026-12-31": {
-   "batches": 22,
-   "cr": 8543163,
-   "cw": 343790,
-   "in": 223,
-   "out": 34567,
-   "runs": 6
+   "batches": 23,
+   "cr": 8946534,
+   "cw": 387593,
+   "in": 237,
+   "out": 36437,
+   "runs": 7
   }
  }
 }
