@@ -2157,7 +2157,7 @@
  "https://image.news.livedoor.com/newsimage/stf/d/c/dcdcd_1847_c709e8e61dcc9304d46d59bb5837ef3a.jpg": {
   "w": 1000,
   "h": 667,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://image.news.livedoor.com/newsimage/stf/d/d/ddccf_1863_2444352d_7adeffe5.jpg": {
@@ -2303,6 +2303,12 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kC0sf.img": {
   "w": 1996,
   "h": 1000,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kFghx.img": {
+  "w": 640,
+  "h": 853,
   "target": 1280,
   "v": 3
  },
@@ -5526,6 +5532,12 @@
    0.679
   ]
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/31/https___nonno_hpplus_jp_lifestyle_food_434230__w1280.webp": {
+  "w": 1280,
+  "h": 1280,
+  "target": 1280,
+  "v": 3
+ },
  "https://powerupgaming.co.uk/wp-content/uploads/gta-6-sex-and-intimacy.jpg": {
   "w": 1920,
   "h": 1080,
@@ -6496,6 +6508,12 @@
   "v": 3,
   "blur": 0.414
  },
+ "https://www.bing.com/th?id=ONUT.0V2Dy53ZSOJAa59kUtgubQ&pid=News&w=698": {
+  "w": 698,
+  "h": 356,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
   "w": 525,
   "h": 700,
@@ -7102,6 +7120,12 @@
    0.342,
    0.668
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.ji8xHjybN2OybMTuNCILcQ&pid=News&w=640": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.k0kwY5Wgey6lGVhmx_OjYw&pid=News&w=768": {
   "w": 700,
