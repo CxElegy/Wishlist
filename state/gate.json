@@ -1,8 +1,8 @@
 {
  "changed": true,
- "checked": "2026-12-31T13:33:32+00:00",
+ "checked": "2026-12-31T13:37:17+00:00",
  "fired": {
-  "at": "2026-12-31T12:36:54+00:00",
+  "at": "2026-12-31T13:37:17+00:00",
   "results": {
    "edit": "Claude を起こした",
    "photos": "仕事なし（起こさない）"
@@ -172,19 +172,19 @@
    "edit": 12
   },
   "2026-12-31": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2026-12-31T12:36:54+00:00",
+    "at": "2026-12-31T13:37:17+00:00",
     "attempts": 1,
     "day": "2026-12-31",
-    "prog": 609,
-    "resp": "cse_01W4x6f56HtQCo8HXq3n2Ri2",
-    "sig": "0fe73d4ebdf5"
+    "prog": 667,
+    "resp": "",
+    "sig": "2576a1a990ac"
    },
    "items": [
     "A2O LITE",
@@ -201,11 +201,15 @@
    "need": true,
    "prog": 667,
    "prog_day": "2026-12-31",
-   "ripe": [],
-   "sig": "27b0227a98ee",
+   "ripe": [
+    "A2O LITE",
+    "MMORPG 新作",
+    "The Mandalorian"
+   ],
+   "sig": "2576a1a990ac",
    "token_cap": 1000000,
    "tokens_today": 632986,
-   "why": "整理待ちの記事 23 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
+   "why": "整理待ちの記事 23 件（8 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
