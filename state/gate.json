@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-31T16:01:17+00:00",
+ "checked": "2026-12-31T17:08:29+00:00",
  "fired": {
   "at": "2026-12-31T15:36:22+00:00",
   "results": {
@@ -187,24 +187,24 @@
     "sig": "5ab757858c0a"
    },
    "items": [
-    "lib:Ado",
-    "lib:BTS",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:サッカー日本代表",
-    "lib:モンスターハンターワイルズ",
-    "lib:大相撲",
-    "lib:大谷翔平"
+    "lib:F1",
+    "lib:NBA",
+    "lib:Nintendo Switch 2",
+    "lib:ガンプラ",
+    "lib:ユニクロ",
+    "lib:京都",
+    "lib:温泉",
+    "lib:無印良品"
    ],
-   "last_batch": "2026-12-31T14:03:28+00:00",
+   "last_batch": "2026-12-31T16:41:34+00:00",
    "last_error": {},
    "need": true,
-   "prog": 0,
+   "prog": 8,
    "prog_day": "2027-01-01",
    "ripe": [],
-   "sig": "17951efc7428",
+   "sig": "bbae89ba03e1",
    "token_cap": 1000000,
-   "tokens_today": 0,
+   "tokens_today": 12727,
    "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
@@ -681,12 +681,20 @@
    "runs": 19
   },
   "2026-12-31": {
-   "batches": 36,
-   "cr": 14464298,
-   "cw": 622312,
-   "in": 390,
-   "out": 58782,
-   "runs": 11
+   "batches": 39,
+   "cr": 14929601,
+   "cw": 669618,
+   "in": 406,
+   "out": 60921,
+   "runs": 12
+  },
+  "2027-01-01": {
+   "batches": 8,
+   "cr": 829851,
+   "cw": 9371,
+   "in": 20,
+   "out": 3336,
+   "runs": 1
   }
  }
 }
