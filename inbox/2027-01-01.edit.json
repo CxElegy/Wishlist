@@ -231,7 +231,8 @@
   "dota2": 8,
   "The Mandalorian": 2,
   "Vaundy": 6,
-  "あつ森": 3
+  "あつ森": 3,
+  "MMORPG 新作": 2
  },
  "哈利波特剧集": [
   {
@@ -368,5 +369,24 @@
    "image": "https://media.trilltrill.jp/articles/5303724/featured-image.6d9ba5124770121ac8bee9fe505f1088?w=1200"
   }
  ],
- "あつ森": []
+ "あつ森": [],
+ "MMORPG 新作": [
+  {
+   "headline": "Monsters & Memories Continues To Iron Out Post-Launch Wrinkles With Latest Update",
+   "highlight": "Post-Launch",
+   "blurb": "The team behind Monsters & Memories continues to work through the growing pains that come with launching an MMORPG.",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": {
+    "headline": "Monsters & Memories Continues To Iron Out Post-Launch Wrinkles With Latest Update",
+    "current": null,
+    "candidates": [
+     "https://www.bing.com/th?id=ONUT.HGrZ0AuXzaLjnFQJ50BX5A&pid=News&w=700"
+    ],
+    "sheet": "/tmp/wishlist-pick/01.jpg"
+   }
+  }
+ ]
 }
