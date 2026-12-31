@@ -67,18 +67,19 @@
   "周杰伦": 22,
   "绝区零": 17,
   "哈利波特剧集": 22,
-  "ILLIT": 8,
+  "ILLIT": 10,
   "dota2": 14,
-  "The Mandalorian": 4,
-  "Vaundy": 4,
+  "The Mandalorian": 6,
+  "Vaundy": 5,
   "滑雪": 3,
-  "チェーンソーマン": 2,
-  "A2O LITE": 2,
+  "チェーンソーマン": 3,
+  "A2O LITE": 4,
   "FROM": 2,
   "gelato pique": 2,
   "Astrae Oratio": 1,
   "星巴克马克杯": 1,
-  "猫用品": 1
+  "猫用品": 1,
+  "日本顶级网球赛事": 1
  },
  "GTA 6": [
   {
@@ -437,6 +438,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "【紅白リハ】ILLIT、５人の完全体で登場「It's Meで１年締めくくりたい」MOKA",
+   "highlight": "５人の完全体",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
   }
  ],
  "dota2": [
@@ -647,5 +657,6 @@
     1
    ]
   }
- ]
+ ],
+ "日本顶级网球赛事": []
 }
