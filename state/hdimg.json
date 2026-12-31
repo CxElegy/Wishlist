@@ -143,13 +143,6 @@
    0.699
   ]
  },
- "http://n.sinaimg.cn/sinakd20261230ac/320/w480h640/20261230/41a7-770ce10cd3e600008186c71165a11d44.jpg": {
-  "w": 480,
-  "h": 640,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.386
- },
  "http://n.sinaimg.cn/sinakd20261230ac/533/w480h853/20261230/60f0-7a674a6d0d20d0fe657a86e680572746.jpg": {
   "w": 480,
   "h": 853,
@@ -432,57 +425,6 @@
    0.542,
    0.53
   ]
- },
- "http://wx4.sinaimg.cn/middle/573b4bedgy1ikj8ari11xj21hc0u07t8.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 1280,
-  "v": 3,
-  "local": "pics/8fd6565eee57435d.webp",
-  "out": [
-   1280,
-   720
-  ],
-  "why": "防盗链",
-  "ref": true,
-  "m": [
-   [
-    7,
-    7,
-    7,
-    6,
-    5,
-    7,
-    7,
-    9,
-    9,
-    12,
-    13,
-    10
-   ],
-   [
-    6,
-    8,
-    7,
-    6,
-    7,
-    6,
-    9,
-    10,
-    11,
-    9,
-    12,
-    8
-   ]
-  ],
-  "c": "#9b757a",
-  "k": [
-   0.023,
-   0.134,
-   0.98,
-   0.981
-  ],
-  "p": null
  },
  "http://wx4.sinaimg.cn/middle/647c8fabgy1ikj5u296a0j21401hcqkr.jpg": {
   "w": 1440,
@@ -786,6 +728,12 @@
   "c": "#394147",
   "k": null,
   "p": null
+ },
+ "https://assets.juksy.com/files/articles/161739/6b33983ee51af.png": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
  },
  "https://assets.juksy.com/files/articles/161944/6b3471be6879e.png": {
   "w": 1200,
@@ -1521,6 +1469,18 @@
   "target": 1280,
   "v": 3
  },
+ "https://d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a7fee3b4-b41a-4baf-b959-f240fb246871.jpg": {
+  "w": 1024,
+  "h": 682,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MB3ZH14KTGDJHX7HRT5NGVDV/6e657a0a-3dea-4f3d-a71b-42f9d542af99_1798651282.webp": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
  "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg": {
   "w": 500,
   "h": 280,
@@ -1927,6 +1887,12 @@
    0.942,
    0.626
   ]
+ },
+ "https://happygamer.com/wp-content/uploads/2026/12/zenless-zone-zero-starts-two-new-events-on-january-1.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
  },
  "https://hawk.live/storage/images/posts/9class-spoke-parivision-drafts-24442.jpg": {
   "w": 1200,
@@ -3452,12 +3418,6 @@
   "v": 3
  },
  "https://news.mynavi.jp/article/20261226-5605350/images/001.jpg": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://news.mynavi.jp/article/20261231-5632721/ogp_images/ogp.jpg": {
   "w": 1200,
   "h": 675,
   "target": 1280,
@@ -5467,56 +5427,6 @@
    0.523
   ]
  },
- "https://pgw.worldjournal.com/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/31/35660464.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1200&exp=3600": {
-  "w": 1198,
-  "h": 798,
-  "target": 720,
-  "v": 3,
-  "local": "pics/4ab368fa98be47a8.webp",
-  "out": [
-   1198,
-   798
-  ],
-  "why": "期限付きの網址",
-  "m": [
-   [
-    8,
-    9,
-    11,
-    13,
-    8,
-    8,
-    12,
-    11,
-    12,
-    3,
-    2,
-    3
-   ],
-   [
-    5,
-    17,
-    16,
-    6,
-    8,
-    7,
-    7,
-    7,
-    7,
-    8,
-    6,
-    7
-   ]
-  ],
-  "c": "#3c2e24",
-  "k": [
-   0.475,
-   0.043,
-   0.78,
-   0.282
-  ],
-  "p": null
- },
  "https://players.com.ua/wp-content/uploads/players-webp/67176/q95-0-064c80348d001a52.webp": {
   "w": 1200,
   "h": 670,
@@ -6384,12 +6294,6 @@
   "target": 720,
   "v": 3
  },
- "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b16daf79f8218.08522715-e1798649899441.jpeg?w=1280": {
-  "w": 1280,
-  "h": 719,
-  "target": 720,
-  "v": 3
- },
  "https://theradar.ng/api/images/1022-hero-1798591422525-639542602.jpg?w=1200": {
   "w": 1200,
   "h": 675,
@@ -6676,9 +6580,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.9H5tSryCX1GordDPn0ys-w&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
+ "https://www.bing.com/th?id=ONUT.77UZDIwjyBNuQ0qo2jRrBA&pid=News&w=534": {
+  "w": 534,
+  "h": 279,
   "target": 720,
   "v": 3
  },
