@@ -207,7 +207,8 @@
   "ILLIT": 5,
   "哈利波特剧集": 4,
   "绝区零": 4,
-  "dota2": 3
+  "dota2": 3,
+  "The Mandalorian": 2
  },
  "哈利波特剧集": [
   {
@@ -277,6 +278,26 @@
     1
    ],
    "image": "https://cms-cdn-rg-prod-bemymedia-com.s3.us-east-2.amazonaws.com/cover_esic_36e6d21452.jpg"
+  }
+ ],
+ "The Mandalorian": [
+  {
+   "headline": "The Armorer Forges Grogu’s Beskar Chest Piece | The Mandalorian | Official Clip",
+   "highlight": "Grogu’s Beskar Chest Piece",
+   "blurb": "Official clip: the Armorer forges a beskar chest piece for Grogu.",
+   "weight": "lead",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Will Rotta the Hutt appear in Ahsoka Season 2? Decoding new Mandalorian and Grogu crossover possibility",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
   }
  ]
 }

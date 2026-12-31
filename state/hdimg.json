@@ -5824,6 +5824,12 @@
   "target": 720,
   "v": 3
  },
+ "https://statico.soapcentral.com/editor/2026/12/1cf53-17987220024934.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3
+ },
  "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-27-123559.jpg": {
   "w": 1874,
   "h": 1025,
@@ -6226,6 +6232,52 @@
   "h": 279,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.AkGdtP07bGqXo3id55KVUg&pid=News&w=404": {
+  "w": 404,
+  "h": 227,
+  "target": 720,
+  "v": 3,
+  "blur": 0.461,
+  "local": "pics/b38c8e80f505ab10.webp",
+  "out": [
+   720,
+   405
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    6,
+    8,
+    7,
+    8,
+    9,
+    9,
+    10,
+    9,
+    11,
+    12,
+    9
+   ],
+   [
+    11,
+    6,
+    4,
+    7,
+    6,
+    6,
+    6,
+    11,
+    11,
+    9,
+    14,
+    10
+   ]
+  ],
+  "c": "#cebb9a",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.BkW-MaNS5AEcoEvqzbkSHg&pid=News&w=768": {
   "w": 700,
@@ -7119,7 +7171,7 @@
  "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-48.jpg": {
   "w": 1280,
   "h": 720,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.jiji.com/news/handmade/special/feature/v4/photos/202108neco30/202108neco30_index3.jpg": {

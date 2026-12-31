@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "3083ed027959",
+ "edit_sig": "14916e99353f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -352,24 +352,29 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Official clip: the Armorer forges a beskar chest piece for Grogu.",
      "date": "2026-12-31",
-     "n": 1,
-     "source": "Soap Central",
-     "title": "Will Rotta the Hutt appear in Ahsoka Season 2? Decoding new Mandalorian and Grogu crossover possibility",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2x0UDhFOXpLUVExNnQxU2UyRmc5VEI2dldzMUxtLWJOakpMRjAza0hPanBVWTh5TGhjcGtjeTFucmFrRHhFY3RlNzhGTndOdXAwQTFhT29IQkVCRGVKdDlPZkcwVUxGbG03cllSUWZLZ2Vkd282Y3o0Wjl0QnMwU3hiSGp0RnJrUEpZcnBLMzV3UWdCSzNNZ3ZrMldhbHBob2c3eVVZXzlPdXJuV2FOVkRCUnRlQW10cjFVOTNGSS01eDA?oc=5"
+     "headline": "The Armorer Forges Grogu’s Beskar Chest Piece | The Mandalorian | Official Clip",
+     "highlight": "Grogu’s Beskar Chest Piece",
+     "image": "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-48.jpg",
+     "image_via": "og:image",
+     "url": "https://www.jedinews.com/film-music-tv/articles/the-armorer-forges-grogus-beskar-chest-piece-the-mandalorian-official-clip/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-31",
-     "n": 2,
-     "source": "Jedi News",
-     "title": "The Armorer Forges Grogu’s Beskar Chest Piece | The Mandalorian | Official Clip",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWF5S1ZLMnc5TTlrRWN3T0ROT1BIQVRUckJSU2VDUnhOQnltUThtaE0xVDlNOEdyTWdLQ0w2Q3MzZkhWbENmb1pTX0lBdW9FWi1wMlBpZjZ0VW8wRTc2TFh3dVFjODJoS0tXYXZlWm8yRmNsMGZqS1NIdHBxMENwQWJGS3dZSzZ5WjJxTGQ3d3A2dkxlSW01SE8zUmhtRzRvVUFxN0ViWHNqZTVMM1FfdWlzSi13R3FZY0wtTklJT2Y?oc=5"
+     "headline": "Will Rotta the Hutt appear in Ahsoka Season 2? Decoding new Mandalorian and Grogu crossover possibility",
+     "highlight": "",
+     "image": "https://statico.soapcentral.com/editor/2026/12/1cf53-17987220024934.jpg",
+     "image_via": "og:image",
+     "url": "https://www.soapcentral.com/shows/will-rotta-hutt-appear-ahsoka-season-2-decoding-new-mandalorian-grogu-crossover-possibility",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
@@ -707,7 +712,7 @@
    }
   },
   {
-   "cover": null,
+   "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "last": {
     "date": "2026-12-31",
