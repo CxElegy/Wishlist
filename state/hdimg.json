@@ -1285,6 +1285,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://cms-cdn-rg-prod-bemymedia-com.s3.us-east-2.amazonaws.com/cover_esic_36e6d21452.jpg": {
+  "w": 1800,
+  "h": 1020,
+  "target": 1280,
+  "v": 3
+ },
  "https://collabo-cafe.com/wp-content/uploads/ghibli-park-nausicaa-area-x.jpg": {
   "w": 1920,
   "h": 1342,
@@ -1733,12 +1739,6 @@
   "w": 1200,
   "h": 630,
   "target": 720,
-  "v": 3
- },
- "https://games.gg/api/og/content/?kind=news&key=%E3%82%BC%E3%83%B3%E3%83%AC%E3%82%B9%E3%82%BE%E3%83%BC%E3%83%B3%E3%82%BC%E3%83%AD-ver35%E3%81%AF1%E6%9C%8813%E6%97%A5%E9%85%8D%E4%BF%A1%E9%96%8B%E5%A7%8B&lang=ja&u=tqx00c&v=3": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
   "v": 3
  },
  "https://games.gg/api/og/content/?kind=news&key=gta-6-%E5%85%A7%E5%AE%B9%E4%BF%AE%E6%94%B9%E8%A6%81%E6%B1%82rockstar-%E5%8F%97%E8%A6%81%E6%B1%82%E6%9B%B4%E5%8B%95%E5%85%A7%E5%AE%B9&lang=zh-Hant&u=tqpf9c&v=3": {
@@ -2224,6 +2224,18 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kFghx.img": {
   "w": 640,
   "h": 853,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kGY7n.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kGtzB.img": {
+  "w": 1280,
+  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -2731,6 +2743,12 @@
  "https://img.toy-people.com/member/179864318979_1200.png": {
   "w": 1200,
   "h": 630,
+  "target": 720,
+  "v": 3
+ },
+ "https://img.vocus.cc/gEtZmH_CfxSz_ME9eiL24URSU0xPJiLUD3JA-IfD4Oo/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/a6275e19-3867-48f0-9742-637d32796ffe.jpg": {
+  "w": 1200,
+  "h": 684,
   "target": 720,
   "v": 3
  },
@@ -5224,6 +5242,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://s.yimg.com/lo/mysterio/api/1a6edcde229ca0cf5f624fe388b5a8a87538503e8e4ca10ea5abc4f953f04163/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbr_331%2F518351f99f1308d3d4f3a50d8975a53f.jpg": {
+  "w": 1200,
+  "h": 675,
+  "target": 1280,
+  "v": 3
+ },
  "https://s.yimg.com/lo/mysterio/api/2cdf919aea35f195d095af8ab7dcb7a2a740219c41e0bd3563b8a4f0bfdefd47/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fscreenrant_896%2F5a1768bbc8db8c097279fba4713c844f.jpg": {
   "w": 1200,
   "h": 675,
@@ -6143,16 +6167,55 @@
  "https://www.bing.com/th?id=ONUT.4hB5vxlnMn5vQMjS05J0vg&pid=News&w=768": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.435,
+  "local": "pics/4cd34ed1e1bf9fbb.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    10,
+    19,
+    13,
+    5,
+    6,
+    11,
+    10,
+    9,
+    3,
+    5,
+    6,
+    2
+   ],
+   [
+    5,
+    5,
+    14,
+    7,
+    13,
+    12,
+    8,
+    13,
+    11,
+    4,
+    5,
+    4
+   ]
+  ],
+  "c": "#9ab9b2",
+  "k": [
+   0.049,
+   0.153,
+   0.319,
+   0.763
+  ],
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.62KH4MG0g2Bmr8s_aNKIuQ&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.67pZHZxQcaAMnX2m_D2IPQ&pid=News&w=768": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6187,6 +6250,12 @@
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.DOUgKoQa4exQKotVbn1x2w&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
   "target": 720,
   "v": 3
  },
