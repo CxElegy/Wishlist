@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2026-12-31T18:09:34+00:00",
+ "checked": "2026-12-31T18:34:14+00:00",
  "fired": {
   "at": "2026-12-31T18:09:34+00:00",
   "results": {
@@ -202,8 +202,8 @@
     "lib:ガンプラ",
     "lib:ユニクロ",
     "lib:京都",
-    "lib:温泉",
     "lib:無印良品",
+    "lib:観葉植物",
     "あつ森",
     "チェーンソーマン",
     "三星手机",
@@ -226,34 +226,33 @@
     "漫威电影",
     "绝区零"
    ],
-   "sig": "ddb3f03ded8f",
+   "sig": "65072c84bda7",
    "token_cap": 1000000,
    "tokens_today": 12727,
    "why": "整理待ちの記事 169 件（20 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
+   "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
+    "BLEACH Mirrors High",
     "FROM",
     "GTA 6",
-    "あつ森",
-    "Astrae Oratio",
     "The Mandalorian",
-    "绝区零",
     "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
-    "A2O LITE"
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "need": true,
-   "sig": "67c2e203113a",
-   "waiting": [
-    "BLEACH Mirrors High"
-   ],
-   "why": "足りない 13 版面（Actions で Python が埋める）・失敗 1 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
