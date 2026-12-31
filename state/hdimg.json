@@ -1321,12 +1321,6 @@
   "target": 1280,
   "v": 3
  },
- "https://comicbook.com/wp-content/uploads/sites/4/2026/12/MiniHollywood-Avengers-Secret-Wars.jpg?resize=2000,1125": {
-  "w": 2000,
-  "h": 1125,
-  "target": 720,
-  "v": 3
- },
  "https://comicbook.com/wp-content/uploads/sites/4/2026/12/steve-doomsday.jpg?resize=2000,1125": {
   "w": 2000,
   "h": 1125,
@@ -1417,6 +1411,12 @@
  "https://d1rldr9jdodfaa.cloudfront.net/images/01MB3ZH14KTGDJHX7HRT5NGVDV/6e657a0a-3dea-4f3d-a71b-42f9d542af99_1798651282.webp": {
   "w": 1920,
   "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://d1rldr9jdodfaa.cloudfront.net/images/01MB6B5X5VFA1FM1R1Z78M8RRJ/20261231_152329_2309944900.webp": {
+  "w": 5000,
+  "h": 3333,
   "target": 720,
   "v": 3
  },
@@ -1974,6 +1974,12 @@
  "https://ia.marieclaire.com.tw/assets/mc/202612/6B336EE1E52A91798532833.jpeg": {
   "w": 1984,
   "h": 1116,
+  "target": 1280,
+  "v": 3
+ },
+ "https://ichef.bbci.co.uk/news/1024/branded_news/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png": {
+  "w": 1024,
+  "h": 576,
   "target": 1280,
   "v": 3
  },
@@ -3058,6 +3064,13 @@
   "h": 1081,
   "target": 720,
   "v": 3
+ },
+ "https://media.trilltrill.jp/articles/5303724/featured-image.6d9ba5124770121ac8bee9fe505f1088?w=1200": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.419
  },
  "https://media.unboxholics.com/media/source/Articles/141328/images/bigImage/from.webp": {
   "w": 800,
@@ -5710,6 +5723,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doom-mode-poster-7aba70f68a47d4f6fe6f1aa37cdb7f48.jpeg?w=1600&h=900&fit=crop": {
+  "w": 1600,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/thor-looking-confused-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -5788,12 +5807,6 @@
   "target": 1280,
   "v": 3
  },
- "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg?w=1600&h=900&fit=crop": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24069362/iron_man_2.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -5816,12 +5829,6 @@
   "w": 1600,
   "h": 900,
   "target": 720,
-  "v": 3
- },
- "https://static0.srcdn.com/wordpress/wp-content/uploads/sharedimages/2026/11/avengers_-doomsday-poster.jpg?w=1200&h=675&fit=crop": {
-  "w": 1200,
-  "h": 675,
-  "target": 1280,
   "v": 3
  },
  "https://static06.hket.com/res/v3/image/content/4245000/4246280/241226_169_iet_fish_AI_v1_1200.jpg": {
@@ -5852,6 +5859,12 @@
   "w": 1486,
   "h": 812,
   "target": 1280,
+  "v": 3
+ },
+ "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-164133.jpg": {
+  "w": 1528,
+  "h": 931,
+  "target": 720,
   "v": 3
  },
  "https://sumahodigest.com/wp-content/uploads/2027/01/Screenshot-2026-12-31-103523.jpg": {
@@ -6320,12 +6333,6 @@
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.DOUgKoQa4exQKotVbn1x2w&pid=News&w=1200": {
-  "w": 700,
-  "h": 394,
   "target": 720,
   "v": 3
  },

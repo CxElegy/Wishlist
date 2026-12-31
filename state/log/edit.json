@@ -1,87 +1,5 @@
 [
 {
-"at": "2026-12-30T11:26:37+00:00",
-"text": "2026-12-30 第 1 バッチを出刊：绝区零（1 版面・4 本・今日の整理待ちは全部終わり） · token 新規入力 4.9万・キャッシュ読み 95.7万・出力 3,500",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.9,
-"mem_total": 16868573184,
-"mem_free": 15983689728,
-"disk_used": 10824531968,
-"disk_free": 63313260544,
-"disk_total": 74137792512,
-"peak": 590651392
-},
-"batch": 1,
-"boards": [
-"绝区零"
-],
-"stories": 4,
-"left": 0,
-"edited": 20,
-"run": 1798629563.3619208,
-"tok": {
-"in": 29,
-"cw": 49045,
-"cr": 956671,
-"out": 3500,
-"calls": 15,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 1009245,
-"secs": 434,
-"run_tok": {
-"in": 29,
-"cw": 49045,
-"cr": 956671,
-"out": 3500,
-"calls": 15,
-"model": "claude-sonnet-5-5"
-}
-},
-{
-"at": "2026-12-30T12:38:48+00:00",
-"text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、ILLIT、gelato pique、あつ森 ほか 4（10 版面・28 本・残り 7 版面） · token 新規入力 4.5万・キャッシュ読み 39.7万・出力 1,969",
-"level": "ok",
-"res": {
-"cpu": 4,
-"load": 0.54,
-"mem_total": 16868573184,
-"mem_free": 15573544960,
-"disk_used": 10823430144,
-"disk_free": 63314362368,
-"disk_total": 74137792512,
-"peak": 986935296
-},
-"batch": 1,
-"boards": [
-"Astrae Oratio",
-"BLEACH Mirrors High",
-"FROM",
-"ILLIT",
-"gelato pique",
-"あつ森",
-"ぐでたま",
-"日本顶级网球赛事",
-"漫威电影",
-"猫用品"
-],
-"stories": 28,
-"left": 7,
-"edited": 20,
-"run": null,
-"tok": {
-"in": 14,
-"cw": 45176,
-"cr": 396897,
-"out": 1969,
-"calls": 7,
-"model": "claude-sonnet-5-5"
-},
-"tokens": 444056
-},
-{
 "at": "2026-12-30T12:44:00+00:00",
 "text": "2026-12-30 第 1 バッチを出刊：Astrae Oratio、BLEACH Mirrors High、FROM、ILLIT、gelato pique、あつ森 ほか 5（11 版面・36 本・残り 6 版面） · token 新規入力 4.8万・キャッシュ読み 53.4万・出力 2,601",
 "level": "ok",
@@ -2185,6 +2103,92 @@
 "cr": 269184,
 "out": 1239,
 "calls": 5,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-31T21:37:44+00:00",
+"text": "2027-01-01 第 1 バッチを出刊：GTA 6、Vaundy、dota2、あつ森、三星手机、漫威电影 ほか 1（7 版面・20 本・今日の整理待ちは全部終わり） · token 新規入力 5.6万・キャッシュ読み 122.0万・出力 5,458",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.51,
+"mem_total": 16868569088,
+"mem_free": 15931867136,
+"disk_used": 10822246400,
+"disk_free": 63315546112,
+"disk_total": 74137792512,
+"peak": 714731520
+},
+"batch": 1,
+"boards": [
+"GTA 6",
+"Vaundy",
+"dota2",
+"あつ森",
+"三星手机",
+"漫威电影",
+"绝区零"
+],
+"stories": 20,
+"left": 0,
+"edited": 11,
+"run": 1798752800.477605,
+"tok": {
+"in": 35,
+"cw": 56212,
+"cr": 1220404,
+"out": 5458,
+"calls": 18,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 1282109,
+"secs": 264,
+"run_tok": {
+"in": 35,
+"cw": 56212,
+"cr": 1220404,
+"out": 5458,
+"calls": 18,
+"model": "claude-sonnet-5-5"
+}
+},
+{
+"at": "2026-12-31T21:40:17+00:00",
+"text": "2027-01-01 第 2 バッチを出刊：（新しく終わった版面なし）（0 版面・0 本・今日の整理待ちは全部終わり） · token 新規入力 1,313・キャッシュ読み 16.0万・出力 608",
+"level": "ok",
+"res": {
+"cpu": 4,
+"load": 0.63,
+"mem_total": 16868569088,
+"mem_free": 16021561344,
+"disk_used": 10822270976,
+"disk_free": 63315521536,
+"disk_total": 74137792512,
+"peak": 541908992
+},
+"batch": 2,
+"boards": [],
+"stories": 0,
+"left": 0,
+"edited": 11,
+"run": 1798752800.477605,
+"tok": {
+"in": 4,
+"cw": 1309,
+"cr": 159634,
+"out": 608,
+"calls": 2,
+"model": "claude-sonnet-5-5"
+},
+"tokens": 161555,
+"secs": 417,
+"run_tok": {
+"in": 39,
+"cw": 57521,
+"cr": 1380038,
+"out": 6066,
+"calls": 20,
 "model": "claude-sonnet-5-5"
 }
 }
