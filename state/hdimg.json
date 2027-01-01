@@ -3820,6 +3820,13 @@
    0.823
   ]
  },
+ "https://news.walkerplus.com/article/70253/393787_615.jpg": {
+  "w": 615,
+  "h": 409,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.409
+ },
  "https://news.walkerplus.com/article/81852/462362_615.jpg": {
   "w": 615,
   "h": 461,
@@ -5379,6 +5386,64 @@
   "h": 426,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/7/a/9/8/7a9874075471c27e646838f53ce747be_1.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.385
+ },
+ "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.54,
+  "local": "pics/a23e7eaf86bebd44.webp",
+  "out": [
+   1280,
+   852
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    2,
+    4,
+    4,
+    27,
+    15,
+    10,
+    10,
+    13,
+    7,
+    5,
+    3
+   ],
+   [
+    3,
+    12,
+    8,
+    12,
+    10,
+    15,
+    13,
+    6,
+    5,
+    3,
+    6,
+    5
+   ]
+  ],
+  "c": "#865c3a",
+  "k": null,
+  "p": [
+   0.359,
+   0.114,
+   0.51,
+   0.439
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/9/1/7/9/9179248e10de5d450d706548e5be2a76_1.jpg": {
   "w": 640,

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "50af6d9e308b",
+ "edit_sig": "6224318d90fb",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -430,17 +430,19 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "志尊淳さんがジェラピケをまとった最新ビジュアルが公開された。",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "志尊淳、リラックス空間で優しい微笑み ジェラピケまとう最新ビジュアル公開",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OU0k0bkhNcklVTmZSeVhOZUx2T05hNC1QN1pVSUE3TFJtOEkwWEdrN25oMW5sb2FHWEJoa19oMWI1TGFZc1pPOW1NM1llbktwSUN1UXFJeEdPbTQxYlE?oc=5"
+     "headline": "志尊淳、リラックス空間で優しい微笑み ジェラピケまとう最新ビジュアル公開",
+     "highlight": "最新ビジュアル公開",
+     "image": "https://static.sanyonews.jp/image/article/size1/9/1/0/f/910f5ab480a79df11a25396bc03fdf2e_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/2022290?kw=.cupr",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
@@ -457,17 +459,19 @@
    "cover": null,
    "facts": [],
    "name": "ぐでたま",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "人気の「ぐでたまかふぇ」の常設店が梅田にオープンした。",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "＜画像5 / 10＞大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWm5GSE85b0tJdXVobFBBeXZWa2Z6YlM1djFuZklYT3JWZVFCX2hWMEQ2YnlzYnZrRTVQc1N3Q3VhNUY4SDYtbVA0QjVlT04xVHN1c2xjU1luT2NwT0VxMS1nR1VTY05i?oc=5"
+     "headline": "大人気“ぐでたまかふぇ”の常設店が梅田にオープン！",
+     "highlight": "梅田にオープン",
+     "image": "https://news.walkerplus.com/article/70253/393787_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/70253/image393796.html",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Gudetama",
    "theme": {
     "accent": "#885D0C",
@@ -490,17 +494,19 @@
     }
    ],
    "name": "チェーンソーマン",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "藤本タツキ氏が『ダンダダン』のイラストを描き、SNSで大きな反響を呼んでいる。",
      "date": "2026-12-28",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zQnRwNTVJUFRTQUY3dTV0OU13QmdGLUhrYUtLcVQ2blVYTmFFSVJZTmJpdWtHTWVIMC1renAzSE5qeVFyZXVsVktQaXdsVDB4Vy1sT3RDUk1aaFdVSzR5bHhJclVIZl8zZjhmbG9BWQ?oc=5"
+     "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
+     "highlight": "大反響",
+     "image": "https://static.sanyonews.jp/image/article/size1/7/a/9/8/7a9874075471c27e646838f53ce747be_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/1942385?kw=%E7%A6%8F%E7%A5%81",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "チェンソーマン",
    "theme": {
     "accent": "#DD8355",
