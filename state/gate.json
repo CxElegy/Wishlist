@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2027-01-01T02:18:24+00:00",
+ "changed": true,
+ "checked": "2027-01-01T03:32:20+00:00",
  "fired": {
   "at": "2027-01-01T02:17:00+00:00",
   "results": {
@@ -190,42 +190,34 @@
     "sig": "1aa8b9545a32"
    },
    "items": [
-    "A2O LITE",
-    "FROM",
-    "The Mandalorian",
-    "gelato pique",
-    "lib:SPY×FAMILY",
-    "lib:YOASOBI",
-    "lib:ゼルダの伝説",
-    "lib:ポケットモンスター",
-    "lib:原神",
-    "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "チェーンソーマン",
-    "三星手机",
+    "MMORPG 新作",
+    "dota2",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:スプラトゥーン3",
+    "lib:ユニバーサル・スタジオ・ジャパン",
+    "lib:ラーメン",
+    "lib:東京ディズニーリゾート",
+    "lib:筋トレ",
+    "lib:薬屋のひとりごと 第3期",
     "哈利波特剧集",
-    "猫用品"
+    "星巴克马克杯",
+    "猫用品",
+    "绝区零"
    ],
-   "last_batch": "2027-01-01T00:25:48+00:00",
+   "last_batch": "2027-01-01T03:13:33+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 196,
+   "prog": 249,
    "prog_day": "2027-01-01",
-   "ripe": [
-    "A2O LITE",
-    "FROM",
-    "The Mandalorian",
-    "gelato pique",
-    "猫用品"
-   ],
-   "sig": "1aa8b9545a32",
+   "ripe": [],
+   "sig": "6fb580e43cba",
    "token_cap": 1000000,
-   "tokens_today": 293012,
-   "why": "整理待ちの記事 108 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 363602,
+   "why": "整理待ちの記事 104 件（14 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -709,12 +701,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 17,
-   "cr": 4938830,
-   "cw": 269249,
-   "in": 141,
-   "out": 23622,
-   "runs": 6
+   "batches": 28,
+   "cr": 6880492,
+   "cw": 331107,
+   "in": 194,
+   "out": 32301,
+   "runs": 7
   }
  }
 }
