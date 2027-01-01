@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T00:21:34+00:00",
+ "checked": "2027-01-01T01:18:06+00:00",
  "fired": {
   "at": "2027-01-01T00:20:18+00:00",
   "results": {
@@ -192,45 +192,34 @@
    "items": [
     "A2O LITE",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "The Mandalorian",
-    "dota2",
     "gelato pique",
     "lib:SPY×FAMILY",
+    "lib:YOASOBI",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
     "lib:原神",
     "lib:呪術廻戦",
     "lib:葬送のフリーレン",
-    "lib:薬屋のひとりごと 第3期",
     "lib:鬼滅の刃",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
-    "漫威电影",
     "猫用品"
    ],
-   "last_batch": "2026-12-31T23:25:27+00:00",
+   "last_batch": "2027-01-01T00:25:48+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 164,
+   "prog": 196,
    "prog_day": "2027-01-01",
-   "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "dota2",
-    "周杰伦",
-    "漫威电影"
-   ],
-   "sig": "d5f4677a0ed4",
+   "ripe": [],
+   "sig": "b9e478509d80",
    "token_cap": 1000000,
-   "tokens_today": 233836,
-   "why": "整理待ちの記事 140 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 293012,
+   "why": "整理待ちの記事 108 件（16 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -714,12 +703,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 16,
-   "cr": 4446663,
-   "cw": 213173,
-   "in": 126,
-   "out": 20537,
-   "runs": 5
+   "batches": 17,
+   "cr": 4938830,
+   "cw": 269249,
+   "in": 141,
+   "out": 23622,
+   "runs": 6
   }
  }
 }
