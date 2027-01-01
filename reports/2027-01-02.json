@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "92bf08bef2f8",
+ "edit_sig": "4fc8dc87eaf1",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -291,52 +291,59 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "Samsung could raise Galaxy S27 prices by 10%, with all four models reportedly facing higher launch prices.",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "My Mobile India",
-     "title": "Samsung Galaxy S27 Pro, Galaxy S27 Receive UAE TDRA Approval Ahead of Rumoured February Launch",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkpCOTlPeVhkak9sVWJlZWRRLWRJempWekdJSGlBRUQ5cVp1ZV9GU21LTWlOejBGOWdjMHlEeHRzYkJTZjlJalFsNy1pS0xodFV6OW9zUGRKcnR2UTBhbld0b2JRekVGOG9raU5xZTZYdWtRRE0yOU92LWVCQ29oUThjWDFCZlBKTE81ZllsOVpTQ2lVUUw5RTZ1UU5TQkJjdGdZS2ZXc3VVeW9sVkhkNzZiS2RNOWJlSC1CU2Qwam5DZw?oc=5"
+     "headline": "Samsung Reportedly Plans 10% Price Hike for Entire Galaxy S27 Series",
+     "highlight": "10% Price Hike",
+     "image": "https://www.bing.com/th?id=ONUT._UxMLI-lPDGx8WbfhaQUrA&pid=News&w=630",
+     "image_via": "AI 挑选",
+     "url": "https://www.techjuice.pk/samsung-reportedly-plans-10-price-hike-for-entire-galaxy-s27-series/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 2,
-     "source": "Vietnam.vn",
-     "title": "Galaxy S27とExynos 2700：サムスンはNote AIと提携し、デバイス上でAI性能を直接向上させる。",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUZ5REtrLTljNkJqcGlsdHNBRDdiZThoMTZZSEpvMlFkN2NuSTA0MFlhczNVaFhLMExOSHVrRWJFbkxkS1FjUFBINlhMTk1Ecks3TkdUVDJ6THlfbEVuY1lsalhsRl9hU0FKdkU2QXkwR29wbDNidWVBNWtYMjNPeVRheW5Sa2xJenNpbmdWaEFFSHltVmFRR0pQd2NWRXhPaElHaUtRQzF5RDRwc1hhTzA0RXd2SHZZUWc0TQ?oc=5"
+     "headline": "Samsung Galaxy S27 Pro, Galaxy S27 Receive UAE TDRA Approval Ahead of Rumoured February Launch",
+     "highlight": "February Launch",
+     "image": "https://www.mymobileindia.com/wp-content/uploads/2027/01/samsung-5.webp",
+     "image_via": "og:image",
+     "url": "https://www.mymobileindia.com/samsung-galaxy-s27-pro-galaxy-s27-receive-uae-tdra-approval-ahead-of-rumoured-february-launch/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 3,
-     "source": "PaidFreeDroid",
-     "title": "Galaxy S27 Ultra Leaked Price: $1,400 US, India & Europe Cost",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWQ2Z3dBemhyTVlYYkZiVEhleXJodGlDZjZTYWxyR2RDbUl4RFhvX00wMHRIdllJZGpNX1p0cEQ1Y2FmWUQtM1daMjUyM285QzBhZFQtZUtabnJFYndwc1A5MTVmU3Y3US1lUGVTWnJxTXc1YmV6QWtlYWtNSTRiZzZVbmFXNlB2b3c1T2J1Vkk2dm5zMU1BWDkzMjdyR094WUFaYlhoNFJGTTRJ?oc=5"
+     "headline": "5,700mAh for Ultra, 5,200mAh for Pro: Galaxy S27 Battery Filings Just Leaked",
+     "highlight": "5,700mAh",
+     "image": "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200",
+     "image_via": "条目自带（Bing 缩略图）",
+     "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-battery-specs/",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 4,
-     "source": "PhoneArena on MSN",
-     "title": "Samsung has reasons to neglect the Galaxy S27, as 99.6% of the profits came from semiconductors",
-     "url": "https://www.msn.com/en-us/news/other/samsung-has-reasons-to-neglect-the-galaxy-s27-as-996-of-the-profits-came-from-semiconductors/ar-AA2kKhIR"
+     "headline": "Galaxy S27とExynos 2700：サムスンはNote AIと提携し、デバイス上でAI性能を直接向上させる。",
+     "highlight": "Exynos 2700",
+     "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/01/1798804073585_img_d2a9eb18.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.vietnam.vn/ja/galaxy-s27-va-exynos-2700-samsung-bat-tay-nota-ai-de-nang-hieu-nang-ai-chay-truc-tiep-tren-may",
+     "weight": "normal"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 5,
-     "source": "Geeky Gadgets",
-     "title": "5,700mAh for Ultra, 5,200mAh for Pro: Galaxy S27 Battery Filings Just Leaked",
-     "url": "https://www.geeky-gadgets.com/samsung-galaxy-s27-battery-specs/"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 6,
-     "source": "TechJuice",
-     "title": "Samsung Reportedly Plans 10% Price Hike for Entire Galaxy S27 Series",
-     "url": "https://www.techjuice.pk/samsung-reportedly-plans-10-price-hike-for-entire-galaxy-s27-series/"
+     "headline": "Samsung has reasons to neglect the Galaxy S27, as 99.6% of the profits came from semiconductors",
+     "highlight": "99.6%",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kJvMJ.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-us/news/other/samsung-has-reasons-to-neglect-the-galaxy-s27-as-996-of-the-profits-came-from-semiconductors/ar-AA2kKhIR",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "Galaxy S27 Ultra · S27 Pro · 系列情报",
    "theme": {
     "accent": "#4C8DFF",

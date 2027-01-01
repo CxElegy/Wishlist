@@ -2066,6 +2066,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kJvMJ.img": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kk9Dm.img": {
   "w": 1600,
   "h": 899,
@@ -5739,6 +5745,12 @@
   "target": 720,
   "v": 3
  },
+ "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/01/1798804073585_img_d2a9eb18.jpeg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798326115018_img_1ade5106.jpeg": {
   "w": 1200,
   "h": 800,
@@ -6060,6 +6072,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
   "h": 466,
@@ -6069,12 +6087,6 @@
  "https://www.bing.com/th?id=ONUT.LLR6bYUIF803ej84zszhFw&pid=News&w=650": {
   "w": 451,
   "h": 700,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.OziStUowpXi1dfwlJ7ceqw&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6236,6 +6248,57 @@
   ],
   "c": "#9e7b5d",
   "k": null,
+  "p": null
+ },
+ "https://www.bing.com/th?id=ONUT._UxMLI-lPDGx8WbfhaQUrA&pid=News&w=630": {
+  "w": 630,
+  "h": 353,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.581,
+  "local": "pics/a2f56addc861e377.webp",
+  "out": [
+   1280,
+   717
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    1,
+    18,
+    15,
+    3,
+    7,
+    3,
+    12,
+    20,
+    9,
+    6,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    9,
+    21,
+    30,
+    4,
+    4,
+    18,
+    10,
+    3,
+    0
+   ]
+  ],
+  "c": "#bab6b6",
+  "k": [
+   0.572,
+   0.323,
+   0.681,
+   0.39
+  ],
   "p": null
  },
  "https://www.bing.com/th?id=ONUT.bzYtyvms4ZRbP9uF2haEVQ&pid=News&w=768": {
@@ -6462,6 +6525,12 @@
  "https://www.bing.com/th?id=ONUT.tQHNZkJKfj-Wo44VZi52IQ&pid=News&w=620": {
   "w": 650,
   "h": 433,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.tcK9NYJ9ggKAD3BO5DuWaA&pid=News&w=500": {
+  "w": 500,
+  "h": 362,
   "target": 720,
   "v": 3
  },
@@ -6978,6 +7047,12 @@
   "w": 1200,
   "h": 675,
   "target": 1280,
+  "v": 3
+ },
+ "https://www.mymobileindia.com/wp-content/uploads/2027/01/samsung-5.webp": {
+  "w": 1200,
+  "h": 675,
+  "target": 720,
   "v": 3
  },
  "https://www.niikei.jp/wp-content/uploads/2026/12/unnamed-51-1-e1798706935438.jpg": {

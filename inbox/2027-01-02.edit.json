@@ -42,7 +42,8 @@
  ],
  "_covered": {
   "GTA 6": 19,
-  "漫威电影": 16
+  "漫威电影": 16,
+  "三星手机": 6
  },
  "漫威电影": [
   {
@@ -92,6 +93,55 @@
    "weight": "normal",
    "refs": [
     10
+   ]
+  }
+ ],
+ "三星手机": [
+  {
+   "headline": "Samsung Reportedly Plans 10% Price Hike for Entire Galaxy S27 Series",
+   "highlight": "10% Price Hike",
+   "blurb": "Samsung could raise Galaxy S27 prices by 10%, with all four models reportedly facing higher launch prices.",
+   "weight": "lead",
+   "refs": [
+    6,
+    3
+   ],
+   "image": "https://www.bing.com/th?id=ONUT._UxMLI-lPDGx8WbfhaQUrA&pid=News&w=630"
+  },
+  {
+   "headline": "Samsung Galaxy S27 Pro, Galaxy S27 Receive UAE TDRA Approval Ahead of Rumoured February Launch",
+   "highlight": "February Launch",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "5,700mAh for Ultra, 5,200mAh for Pro: Galaxy S27 Battery Filings Just Leaked",
+   "highlight": "5,700mAh",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Galaxy S27とExynos 2700：サムスンはNote AIと提携し、デバイス上でAI性能を直接向上させる。",
+   "highlight": "Exynos 2700",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "Samsung has reasons to neglect the Galaxy S27, as 99.6% of the profits came from semiconductors",
+   "highlight": "99.6%",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
