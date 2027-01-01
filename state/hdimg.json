@@ -753,6 +753,12 @@
   "target": 720,
   "v": 3
  },
+ "https://backside.jp/wp-content/uploads/2027/01/BACKSIDE_2027_Aligned.jpg": {
+  "w": 1280,
+  "h": 660,
+  "target": 720,
+  "v": 3
+ },
  "https://bgn2018media.s3.amazonaws.com/wp-content/uploads/2026/12/25154423/image-1d068f56.png": {
   "w": 750,
   "h": 500,
@@ -2693,7 +2699,7 @@
  "https://joetsu.yukiguni.town/wp/wp-content/uploads/2027/01/dbed35ebaf916d334fdef3c4d486bc52.jpg": {
   "w": 1921,
   "h": 1081,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://k-plaza.com/wp-content/uploads/2026/12/289969a5810928798c838300f4932ac0.jpg": {
@@ -5775,12 +5781,6 @@
   "target": 720,
   "v": 3
  },
- "https://tokamachi.yukiguni.town/wp/wp-content/uploads/2026/12/18_original.-800x533-1.jpg": {
-  "w": 800,
-  "h": 533,
-  "target": 720,
-  "v": 3
- },
  "https://tokyochips.tokyo/contents/wp-content/uploads/2026/12/fujimikogen_cofuji_fv_7.jpg": {
   "w": 800,
   "h": 533,
@@ -7600,6 +7600,57 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://www.yukiguni-journey.jp/wp-content/uploads/2026/01/d9a68610e5d6bfb97f0c8e56898db6b9-800x533.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.433,
+  "local": "pics/4ec9a62279bca483.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    9,
+    7
+   ],
+   [
+    0,
+    0,
+    0,
+    4,
+    15,
+    15,
+    10,
+    12,
+    11,
+    12,
+    11,
+    9
+   ]
+  ],
+  "c": "#858ba7",
+  "k": null,
+  "p": [
+   0.304,
+   0.375,
+   0.576,
+   0.555
+  ]
  },
  "https://wx2.sinaimg.cn/orj480/008zFhuJly1ikfor52sksj30k00zk3zi.jpg": {
   "w": 720,

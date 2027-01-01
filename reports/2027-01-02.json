@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "b9f3c85b7b48",
+ "edit_sig": "444afe13cdee",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -108,31 +108,29 @@
    "cover": null,
    "facts": [],
    "name": "滑雪",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "2026-2027 シーズンのスキー場情報。新潟県十日町市の松之山温泉スキー場。",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "十日町タウン情報",
-     "title": "＜スキー場情報 2026-2027＞松之山温泉スキー場（新潟県十日町市）",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SVks3SGRQTm44Q3hxbHlmQmx5WDE5dHZ6b0ZJZTFYQzlJX3p6NUhEYWlUZTM2T21aWnhEc1V6OWJFU3ZlS1ZweTc4alpoNV9fcmZQQ0UwS0o5V0VYd3dtUmU0Zw?oc=5"
+     "headline": "＜スキー場情報 2026-2027＞松之山温泉スキー場（新潟県十日町市）",
+     "highlight": "松之山温泉スキー場",
+     "image": "https://www.yukiguni-journey.jp/wp-content/uploads/2026/01/d9a68610e5d6bfb97f0c8e56898db6b9-800x533.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://tokamachi.yukiguni.town/recommend/240123.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 2,
-     "source": "上越妙高タウン情報",
-     "title": "＜スキー場情報2026-2027＞ 赤倉観光リゾートスキー場（新潟県妙高市）",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44VTZudU9UenpPajBFMDNQUEprSW5XeTdfX190Y2RkV20tYWdGdWwzTU1SaUZYazU4UFpuUlJMX1NRSDBQT3hyRnUwbVIxTWRmYVcxRlN1N09qUQ?oc=5"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 3,
-     "source": "ELLE HK",
-     "title": "Salomon鞋為何成為時尚新寵？2027必買「所羅門」運動行山鞋與防水鞋推薦：BEAMS再度聯乘、Gore-Tex波鞋加入滑雪靴設計",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnUVRRT3VPVFhpeUx5ckxrOTZEaVdNMlFBc0JQZC00TWJvdS1UNFFacDhodl9DUHVUZlc1QzFkR1ZZR0VJWFd4WE9jNE44c1lqWU5qa3FPQjZIUExrc25YeUxJY19tY1RpbktxbUxyUFE3cVJzLThKMTc5cGlEdw?oc=5"
+     "headline": "＜スキー場情報2026-2027＞ 赤倉観光リゾートスキー場（新潟県妙高市）",
+     "highlight": "赤倉観光リゾートスキー場",
+     "image": "https://joetsu.yukiguni.town/wp/wp-content/uploads/2027/01/dbed35ebaf916d334fdef3c4d486bc52.jpg",
+     "image_via": "og:image",
+     "url": "https://joetsu.yukiguni.town/recommend/345630/",
+     "weight": "normal"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "日本雪场 · 雪板装备 · 2026-27",
    "theme": {
     "accent": "#D9412B",

@@ -53,7 +53,8 @@
   "dota2": 6,
   "哈利波特剧集": 5,
   "绝区零": 4,
-  "The Mandalorian": 3
+  "The Mandalorian": 3,
+  "滑雪": 3
  },
  "漫威电影": [
   {
@@ -292,6 +293,27 @@
   {
    "headline": "Mystery Figure Duos Featuring Mickey & Minnie, Mandalorian & Grogu and More Arrive at Disneyland Resort",
    "highlight": "Mandalorian & Grogu",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "滑雪": [
+  {
+   "headline": "＜スキー場情報 2026-2027＞松之山温泉スキー場（新潟県十日町市）",
+   "highlight": "松之山温泉スキー場",
+   "blurb": "2026-2027 シーズンのスキー場情報。新潟県十日町市の松之山温泉スキー場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.yukiguni-journey.jp/wp-content/uploads/2026/01/d9a68610e5d6bfb97f0c8e56898db6b9-800x533.jpg"
+  },
+  {
+   "headline": "＜スキー場情報2026-2027＞ 赤倉観光リゾートスキー場（新潟県妙高市）",
+   "highlight": "赤倉観光リゾートスキー場",
    "blurb": "",
    "weight": "normal",
    "refs": [
