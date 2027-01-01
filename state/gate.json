@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T17:20:50+00:00",
+ "checked": "2027-01-01T17:26:25+00:00",
  "fired": {
   "at": "2027-01-01T16:33:48+00:00",
   "results": {
@@ -194,11 +194,8 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
     "ILLIT",
-    "The Mandalorian",
     "Vaundy",
-    "dota2",
     "gelato pique",
     "lib:BTS",
     "lib:SPY×FAMILY",
@@ -213,32 +210,23 @@
     "チェーンソーマン",
     "三星手机",
     "周杰伦",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "滑雪"
    ],
-   "last_batch": "2027-01-01T16:57:47+00:00",
+   "last_batch": "2027-01-01T17:21:40+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 52,
+   "prog": 87,
    "prog_day": "2027-01-02",
    "ripe": [
-    "GTA 6",
-    "The Mandalorian",
-    "dota2",
-    "哈利波特剧集",
-    "滑雪",
-    "漫威电影",
-    "绝区零"
+    "滑雪"
    ],
-   "sig": "b004482d93f3",
+   "sig": "c553cde70736",
    "token_cap": 1000000,
-   "tokens_today": 65019,
-   "why": "整理待ちの記事 146 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 79451,
+   "why": "整理待ちの記事 111 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
@@ -730,11 +718,11 @@
    "runs": 14
   },
   "2027-01-02": {
-   "batches": 6,
-   "cr": 1614545,
-   "cw": 58163,
-   "in": 44,
-   "out": 6812,
+   "batches": 12,
+   "cr": 2917404,
+   "cw": 68299,
+   "in": 73,
+   "out": 11079,
    "runs": 1
   }
  }
