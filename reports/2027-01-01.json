@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "872a7f87321d",
+ "edit_sig": "7454dacf69aa",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -458,22 +458,6 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 3,
-     "source": "WDW News Today",
-     "title": "Star Wars Recaps 2026: The Mandalorian and Grogu, Galaxy’s Edge Additions, & 2027 Previews",
-     "url": "https://wdwnt.com/2026/12/star-wars-recaps-2026-the-mandalorian-and-grogu-galaxys-edge-additions-2027-previews/"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 4,
-     "source": "FandomWire",
-     "title": "The Mandalorian and Grogu Review: This Is Not the Way",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNMVVnSXFxV05RSXJQT3lPYnJZMWw3UEl4U0JNbzhQT0d5QkVTTFQ1NzVJOU9rVnlwaThlcHlfeHpMdEdyMmJjVndseVlvR2RPNHdUdzE3MHlEejRnVnFoUzJfRF9QTms?oc=5"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -494,6 +478,27 @@
      "image": "https://statico.soapcentral.com/editor/2026/12/1cf53-17987220024934.jpg",
      "image_via": "og:image",
      "url": "https://www.soapcentral.com/shows/will-rotta-hutt-appear-ahsoka-season-2-decoding-new-mandalorian-grogu-crossover-possibility",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "Star Wars Recaps 2026: The Mandalorian and Grogu, Galaxy’s Edge Additions, & 2027 Previews",
+     "highlight": "",
+     "image": "https://r2-media.wdwnt.com/2025/09/wdw-dhs-star-wars-launch-bay-2898.jpg",
+     "image_via": "og:image",
+     "url": "https://wdwnt.com/2026/12/star-wars-recaps-2026-the-mandalorian-and-grogu-galaxys-edge-additions-2027-previews/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-26",
+     "headline": "The Mandalorian and Grogu Review: This Is Not the Way",
+     "highlight": "",
+     "image": null,
+     "source": "FandomWire",
+     "source_icon": "https://www.google.com/s2/favicons?domain=fandomwire.com&sz=128",
+     "url": "https://fandomwire.com/the-mandalorian-and-grogu-review/",
      "weight": "normal"
     }
    ],
