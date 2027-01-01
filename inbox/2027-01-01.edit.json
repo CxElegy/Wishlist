@@ -99,7 +99,8 @@
    "refs": [
     32,
     35,
-    57
+    57,
+    85
    ],
    "event": {
     "date": "2027-01-01",
@@ -251,7 +252,9 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    6
+    6,
+    13,
+    14
    ]
   }
  ],
@@ -330,18 +333,18 @@
  ],
  "_covered": {
   "GTA 6": 91,
-  "漫威电影": 84,
+  "漫威电影": 89,
   "三星手机": 51,
-  "A2O LITE": 12,
+  "A2O LITE": 15,
   "ILLIT": 30,
   "哈利波特剧集": 21,
   "绝区零": 11,
-  "dota2": 20,
+  "dota2": 24,
   "The Mandalorian": 4,
   "Vaundy": 7,
   "あつ森": 4,
-  "MMORPG 新作": 3,
-  "チェーンソーマン": 10,
+  "MMORPG 新作": 6,
+  "チェーンソーマン": 13,
   "周杰伦": 31,
   "gelato pique": 2,
   "FROM": 1,
@@ -562,6 +565,15 @@
    "refs": [
     3
    ]
+  },
+  {
+   "headline": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -591,6 +603,24 @@
    "weight": "normal",
    "refs": [
     7
+   ]
+  },
+  {
+   "headline": "『チェンソーマン レゼ篇』最新興収発表！歴代興収ランキングは47位",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  },
+  {
+   "headline": "MAPPA、レゼ描く15周年キービジュアル解禁 19日に『呪術廻戦』『チェンソーマン』など新情報の発表会実施",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    11
    ]
   }
  ],

@@ -5575,6 +5575,13 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/3/8/7/5/38754397047bc4d9eb63535b31de53ab_1.jpg": {
+  "w": 452,
+  "h": 640,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.41
+ },
  "https://static.sanyonews.jp/image/article/size1/5/b/9/f/5b9fdb04960f4adb5fad34cd6ba312b1_1.jpg": {
   "w": 640,
   "h": 640,
@@ -5847,6 +5854,12 @@
  "https://static.sanyonews.jp/image/article/size1/c/2/1/a/c21a835c4583b1e77eac1f78e65ddc45_1.jpg": {
   "w": 640,
   "h": 359,
+  "target": 720,
+  "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/d/2/7/9/d279786f71916414f12a466a0f0d91a0_1.jpg": {
+  "w": 452,
+  "h": 640,
   "target": 720,
   "v": 3
  },
@@ -6470,6 +6483,12 @@
  "https://www.bing.com/th?id=ONUT.77UZDIwjyBNuQ0qo2jRrBA&pid=News&w=534": {
   "w": 534,
   "h": 279,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.AM6xgAbe4BOFo-HYanKhHw&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
