@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T16:33:48+00:00",
+ "checked": "2027-01-01T17:20:50+00:00",
  "fired": {
   "at": "2027-01-01T16:33:48+00:00",
   "results": {
@@ -196,10 +196,10 @@
     "A2O LITE",
     "GTA 6",
     "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
     "dota2",
+    "gelato pique",
     "lib:BTS",
     "lib:SPY×FAMILY",
     "lib:YOASOBI",
@@ -209,6 +209,8 @@
     "lib:呪術廻戦",
     "lib:鬼滅の刃",
     "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
     "三星手机",
     "周杰伦",
     "哈利波特剧集",
@@ -216,53 +218,50 @@
     "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2027-01-01T15:28:32+00:00",
+   "last_batch": "2027-01-01T16:57:47+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 1,
+   "prog": 52,
    "prog_day": "2027-01-02",
    "ripe": [
     "GTA 6",
-    "MMORPG 新作",
     "The Mandalorian",
-    "三星手机",
-    "周杰伦",
+    "dota2",
     "哈利波特剧集",
     "滑雪",
     "漫威电影",
     "绝区零"
    ],
-   "sig": "dc08079338c5",
+   "sig": "b004482d93f3",
    "token_cap": 1000000,
-   "tokens_today": 0,
-   "why": "整理待ちの記事 164 件（22 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 65019,
+   "why": "整理待ちの記事 146 件（24 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "Astrae Oratio",
-    "The Mandalorian",
-    "绝区零",
-    "ぐでたま",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "2656b096a24d",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
+    "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "あつ森"
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 11 版面（Actions で Python が埋める）・失敗 3 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -729,6 +728,14 @@
    "in": 366,
    "out": 57893,
    "runs": 14
+  },
+  "2027-01-02": {
+   "batches": 6,
+   "cr": 1614545,
+   "cw": 58163,
+   "in": 44,
+   "out": 6812,
+   "runs": 1
   }
  }
 }
