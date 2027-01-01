@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "c7f3722f1da9",
+ "edit_sig": "bddcbcb50d76",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -567,33 +567,6 @@
    }
   },
   {
-   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
-   "facts": [],
-   "name": "あつ森",
-   "pending": [
-    {
-     "date": "2026-12-29",
-     "n": 4,
-     "source": "攻略大百科",
-     "title": "【あつ森】川の渡り方｜高跳び棒の入手方法【あつまれどうぶつの森】",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mcHUxTzRPa195a2lfVWlGVmJHWmM2VkFJTHBMUjE4ZTlocGp6VllVYm1BbEp6dDZ1SFM2ZFFsMjVFZm9tNFBhWDVDTWJpVnNGMXRSVFlJYw?oc=5"
-    }
-   ],
-   "section": "游戏",
-   "stories": [],
-   "subtitle": "あつまれ どうぶつの森",
-   "theme": {
-    "accent": "#9B5A22",
-    "alt_accent": "#DA9558",
-    "alt_bg": "#211912",
-    "alt_fg": "#F4EEE4",
-    "bg": "#F7EFE9",
-    "fg": "#1E1A18",
-    "font": "serif",
-    "split": true
-   }
-  },
-  {
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
@@ -1107,6 +1080,31 @@
     "bg": "#F7F2E9",
     "fg": "#1E1A18",
     "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
+   "facts": [],
+   "last": {
+    "date": "2026-12-31",
+    "headline": "How to Unlock Slumber Islands in Animal Crossing: New Horizons",
+    "url": "https://pixeltwelve.com/articles/animal-crossing-new-horizons-slumber-island-unlock"
+   },
+   "name": "あつ森",
+   "quiet": true,
+   "section": "游戏",
+   "status": "",
+   "stories": [],
+   "subtitle": "あつまれ どうぶつの森",
+   "theme": {
+    "accent": "#9B5A22",
+    "alt_accent": "#DA9558",
+    "alt_bg": "#211912",
+    "alt_fg": "#F4EEE4",
+    "bg": "#F7EFE9",
+    "fg": "#1E1A18",
+    "font": "serif",
     "split": true
    }
   }
