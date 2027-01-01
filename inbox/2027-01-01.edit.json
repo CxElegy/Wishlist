@@ -294,17 +294,18 @@
   "A2O LITE": 6,
   "ILLIT": 22,
   "哈利波特剧集": 6,
-  "绝区零": 7,
+  "绝区零": 8,
   "dota2": 17,
   "The Mandalorian": 4,
   "Vaundy": 6,
   "あつ森": 3,
-  "MMORPG 新作": 2,
+  "MMORPG 新作": 3,
   "チェーンソーマン": 7,
   "周杰伦": 14,
   "gelato pique": 2,
   "FROM": 1,
-  "猫用品": 1
+  "猫用品": 3,
+  "星巴克马克杯": 2
  },
  "哈利波特剧集": [
   {
@@ -394,6 +395,15 @@
     "date": "2027-01-01",
     "label": "ログインイベント"
    }
+  },
+  {
+   "headline": "ヤマハ発動機、“体験型ショールーム”リニューアルオープン 「ゼンレスゾーンゼロ×ヤマハ発動機スペシャルコラボ展」も開催",
+   "highlight": "スペシャルコラボ展",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "dota2": [
@@ -490,6 +500,15 @@
     1
    ],
    "image": "https://www.bing.com/th?id=ONUT.HGrZ0AuXzaLjnFQJ50BX5A&pid=News&w=700"
+  },
+  {
+   "headline": "Goodbye to all the reasons we can’t have nice things in MMOs, 2026 edition",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ],
  "チェーンソーマン": [
@@ -606,6 +625,27 @@
     1
    ],
    "image": "https://news.walkerplus.com/article/137001/766905_615.jpg"
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "スタバ ロースタリーの「2.2万円ダルマ」が可愛い！ 新年にそろえたい“未（ひつじ）・縁起物グッズ”7選",
+   "highlight": "2.2万円ダルマ",
+   "blurb": "スターバックス リザーブ® ロースタリー 東京から、2027年の干支「未」マグや2027マグ、初の白河だるまが1月1日に発売。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.bing.com/th?id=ONUT.zNk7j5RO4vZuYlBIdb6lcA&pid=News&w=1200"
+  },
+  {
+   "headline": "スタバ福袋2027開封続々報告 限定金マグのフリマ転売に「高い価格にご注意を」",
+   "highlight": "フリマ転売",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ]
 }

@@ -99,12 +99,6 @@
   "target": 1280,
   "v": 3
  },
- "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b32cff117e9d101ee325aab/1798747225144/HBO%E2%80%99s+HARRY+POTTER+Obliterates+Viewership+Records+With+46.8+Million+Global+Viewers+in+Three+Days.jpg?format=1500w": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "http://tu.duoduocdn.com/uploads/day_220926/m_63314fc54ec6e.jpg": {
   "w": 480,
   "h": 480,
@@ -3008,6 +3002,12 @@
   "w": 1200,
   "h": 675,
   "target": 720,
+  "v": 3
+ },
+ "https://massivelyop.com/wp-content/uploads/2025/01/destiny-nothingiswrong.jpg": {
+  "w": 880,
+  "h": 290,
+  "target": 1280,
   "v": 3
  },
  "https://massivelyop.com/wp-content/uploads/2026/07/aion2-not1-01.jpg": {
@@ -6646,6 +6646,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.N7_Zf2CnMmKanxuR1Mi09w&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.QhPCIRhShOtXGfeXoyIo3w&pid=News&w=1200": {
   "w": 700,
   "h": 393,
@@ -7286,6 +7292,52 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.zNk7j5RO4vZuYlBIdb6lcA&pid=News&w=1200": {
+  "w": 700,
+  "h": 525,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.494,
+  "local": "pics/12986caac9560b49.webp",
+  "out": [
+   1280,
+   960
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    15,
+    13,
+    9,
+    11,
+    5,
+    3,
+    6,
+    14,
+    11,
+    8,
+    3
+   ],
+   [
+    14,
+    1,
+    8,
+    18,
+    15,
+    2,
+    2,
+    1,
+    10,
+    18,
+    5,
+    8
+   ]
+  ],
+  "c": "#a1917b",
+  "k": null,
+  "p": null
+ },
  "https://www.breaknews.com/data/breaknews_com/bigimg/2026122424225212.jpg": {
   "w": 500,
   "h": 375,
@@ -7570,6 +7622,13 @@
   "h": 675,
   "target": 720,
   "v": 3
+ },
+ "https://www.japaholic.com/storage/files/article_images/NzgD7S5UdvoS2lqmF1iXxkFVP3qRfwD0dpDnEFsB.jpg": {
+  "w": 800,
+  "h": 450,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.364
  },
  "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg": {
   "w": 1280,
