@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2027-01-01T10:19:11+00:00",
+ "changed": true,
+ "checked": "2027-01-01T11:30:41+00:00",
  "fired": {
   "at": "2027-01-01T10:19:11+00:00",
   "results": {
@@ -190,41 +190,32 @@
     "sig": "00693ce89c68"
    },
    "items": [
-    "ILLIT",
     "Vaundy",
-    "dota2",
-    "lib:F1",
-    "lib:NBA",
-    "lib:Nintendo Switch 2",
-    "lib:ガンプラ",
-    "lib:ユニクロ",
-    "lib:京都",
-    "lib:無印良品",
-    "lib:観葉植物",
-    "あつ森",
-    "周杰伦",
-    "哈利波特剧集",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:宇宙・ロケット",
+    "lib:将棋",
+    "lib:恐竜",
+    "lib:温泉",
+    "lib:生成AI",
+    "lib:転生したら剣でした 第2期",
+    "日本顶级网球赛事",
     "滑雪",
-    "绝区零"
+    "猫用品"
    ],
-   "last_batch": "2027-01-01T08:37:16+00:00",
+   "last_batch": "2027-01-01T11:10:48+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 339,
+   "prog": 409,
    "prog_day": "2027-01-01",
-   "ripe": [
-    "Vaundy",
-    "あつ森",
-    "哈利波特剧集",
-    "滑雪"
-   ],
-   "sig": "00693ce89c68",
+   "ripe": [],
+   "sig": "e2650a6a90f9",
    "token_cap": 1000000,
-   "tokens_today": 573958,
-   "why": "整理待ちの記事 106 件（16 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 640207,
+   "why": "整理待ちの記事 101 件（12 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -708,12 +699,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 41,
-   "cr": 9746076,
-   "cw": 529206,
-   "in": 283,
-   "out": 44469,
-   "runs": 11
+   "batches": 54,
+   "cr": 11262904,
+   "cw": 588888,
+   "in": 325,
+   "out": 50994,
+   "runs": 12
   }
  }
 }
