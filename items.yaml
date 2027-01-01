@@ -1443,7 +1443,7 @@ items:
     subs: {scene: J-POP, form: ソロ}   # 小分類（分け方ごと。sections.yaml、目次の札。必ず全部の分け方を書く）
     icon: {image: "icons/vaundy.webp", kind: person, why: "音楽家：本人の顔写真", source: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Vaundy_2025.jpg"}   # 目次のアイコン（1 作品 1 枚、CLAUDE.md「目次のアイコン」）
     emblem_kind: person   # 小元素の種類（scripts/emblem_fill.py）
-    emblem_reject: ["https://i.ytimg.com/vi/NuPVr1BxqU8/hq1.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq2.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq3.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq1.jpg", "https://vaundy.jp/og_image.png", "https://i.ytimg.com/vi/Cc_VGUHrNlY/hq2.jpg", "https://realsound.jp/wp-content/uploads/2026/10/20261024-mori-99.jpeg", "https://i.ytimg.com/vi/NuPVr1BxqU8/hq3.jpg", "https://i.ytimg.com/vi/_qlqPDPe1ZY/hq1.jpg", "https://i.ytimg.com/vi/_qlqPDPe1ZY/hq3.jpg"]   # 目で見て・検査で外した画像。自動補完は選ばない
+    emblem_reject: ["https://i.ytimg.com/vi/NuPVr1BxqU8/hq1.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq2.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq3.jpg", "https://i.ytimg.com/vi/7HgJIAUtICU/hq1.jpg", "https://vaundy.jp/og_image.png", "https://i.ytimg.com/vi/Cc_VGUHrNlY/hq2.jpg", "https://realsound.jp/wp-content/uploads/2026/10/20261024-mori-99.jpeg", "https://i.ytimg.com/vi/NuPVr1BxqU8/hq3.jpg", "https://i.ytimg.com/vi/_qlqPDPe1ZY/hq1.jpg", "https://i.ytimg.com/vi/_qlqPDPe1ZY/hq3.jpg", "https://i.ytimg.com/vi/8oaU3R0zkFM/hq3.jpg"]   # 目で見て・検査で外した画像。自動補完は選ばない
     emblem_subject: Vaundy
     motif: concert          # 版面テーマ（templates/index.yaml・TEMPLATES.md）
     emblem:  # 作品の小元素（scripts/emblem.py）：網页を開くたびに 1 枚をランダムに出す。先頭が配色の基準

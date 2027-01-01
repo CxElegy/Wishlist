@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T13:39:45+00:00",
+ "checked": "2027-01-01T14:29:41+00:00",
  "fired": {
   "at": "2027-01-01T13:39:45+00:00",
   "results": {
@@ -190,80 +190,63 @@
     "sig": "ace9476b39c6"
    },
    "items": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
     "The Mandalorian",
     "Vaundy",
-    "dota2",
-    "lib:ポケモンGO",
-    "lib:ミャクミャク",
-    "lib:宇宙・ロケット",
-    "lib:将棋",
-    "lib:恐竜",
-    "lib:温泉",
-    "lib:生成AI",
-    "lib:藤井風",
+    "lib:BTS",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:世界最強の魔女、始めました",
+    "lib:宮崎駿",
+    "lib:星野源",
+    "lib:生徒会にも穴はある！",
+    "lib:転生したら剣でした 第2期",
     "あつ森",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
     "日本顶级网球赛事",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2027-01-01T11:10:48+00:00",
+   "last_batch": "2027-01-01T13:52:57+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 409,
+   "prog": 477,
    "prog_day": "2027-01-01",
    "ripe": [
-    "A2O LITE",
-    "GTA 6",
-    "ILLIT",
-    "MMORPG 新作",
-    "dota2",
-    "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
-    "哈利波特剧集",
-    "漫威电影"
+    "Vaundy",
+    "日本顶级网球赛事",
+    "滑雪",
+    "猫用品"
    ],
-   "sig": "ace9476b39c6",
+   "sig": "e62e5c5bd3c2",
    "token_cap": 1000000,
-   "tokens_today": 640207,
-   "why": "整理待ちの記事 166 件（25 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 698263,
+   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "The Mandalorian",
-    "绝区零",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "afed0bb94fae",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
-    "ぐでたま"
+    "GTA 6",
+    "The Mandalorian",
+    "Vaundy",
+    "dota2",
+    "あつ森",
+    "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 10 版面（Actions で Python が埋める）・失敗 4 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -724,12 +707,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 54,
-   "cr": 11262904,
-   "cw": 588888,
-   "in": 325,
-   "out": 50994,
-   "runs": 12
+   "batches": 56,
+   "cr": 12067488,
+   "cw": 642679,
+   "in": 351,
+   "out": 55233,
+   "runs": 13
   }
  }
 }
