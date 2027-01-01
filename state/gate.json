@@ -1,10 +1,10 @@
 {
- "changed": true,
- "checked": "2027-01-01T15:18:03+00:00",
+ "changed": false,
+ "checked": "2027-01-01T15:23:20+00:00",
  "fired": {
-  "at": "2027-01-01T13:39:45+00:00",
+  "at": "2027-01-01T15:23:20+00:00",
   "results": {
-   "edit": "Claude を起こした",
+   "edit": "Claude を起こした（2 回目：前は動かなかった）",
    "photos": "仕事なし（起こさない）"
   }
  },
@@ -175,19 +175,19 @@
    "edit": 14
   },
   "2027-01-01": {
-   "edit": 12
+   "edit": 13
   }
  },
  "jobs": {
   "edit": {
    "claude": true,
    "fired": {
-    "at": "2027-01-01T13:39:45+00:00",
-    "attempts": 1,
+    "at": "2027-01-01T15:23:20+00:00",
+    "attempts": 2,
     "day": "2027-01-01",
-    "prog": 409,
-    "resp": "cse_01W4x6f9ZJxFLQsMA2XsBne4",
-    "sig": "ace9476b39c6"
+    "prog": 406,
+    "resp": "",
+    "sig": "debd0de8eafc"
    },
    "items": [
     "The Mandalorian",
