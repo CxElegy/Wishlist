@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T14:29:41+00:00",
+ "checked": "2027-01-01T15:18:03+00:00",
  "fired": {
   "at": "2027-01-01T13:39:45+00:00",
   "results": {
@@ -192,14 +192,14 @@
    "items": [
     "The Mandalorian",
     "Vaundy",
-    "lib:BTS",
-    "lib:FINAL FANTASY VII REBIRTH",
-    "lib:ONE PIECE",
-    "lib:世界最強の魔女、始めました",
-    "lib:宮崎駿",
-    "lib:星野源",
-    "lib:生徒会にも穴はある！",
-    "lib:転生したら剣でした 第2期",
+    "lib:SPY×FAMILY",
+    "lib:YOASOBI",
+    "lib:ゼルダの伝説",
+    "lib:ポケットモンスター",
+    "lib:原神",
+    "lib:呪術廻戦",
+    "lib:葬送のフリーレン",
+    "lib:鬼滅の刃",
     "あつ森",
     "日本顶级网球赛事",
     "滑雪",
@@ -212,7 +212,7 @@
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 477,
+   "prog": 406,
    "prog_day": "2027-01-01",
    "ripe": [
     "Vaundy",
@@ -220,10 +220,10 @@
     "滑雪",
     "猫用品"
    ],
-   "sig": "e62e5c5bd3c2",
+   "sig": "debd0de8eafc",
    "token_cap": 1000000,
    "tokens_today": 698263,
-   "why": "整理待ちの記事 105 件（15 版面・AI 編集まで版面に載らない）"
+   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
