@@ -1964,57 +1964,6 @@
   "target": 720,
   "v": 3
  },
- "https://image.news.livedoor.com/newsimage/4/9/490ef_230_f49d7c4f_c183230d.jpg": {
-  "w": 400,
-  "h": 381,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.501,
-  "local": "pics/320d82212678de25.webp",
-  "out": [
-   1200,
-   1143
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    18,
-    7,
-    4,
-    8,
-    13,
-    14,
-    12,
-    6,
-    7,
-    11,
-    0
-   ],
-   [
-    3,
-    8,
-    12,
-    10,
-    9,
-    12,
-    15,
-    7,
-    6,
-    13,
-    5,
-    0
-   ]
-  ],
-  "c": "#a1866d",
-  "k": [
-   0.325,
-   0.455,
-   0.71,
-   0.588
-  ],
-  "p": null
- },
  "https://image.news.livedoor.com/newsimage/stf/1/b/1b52a_1830_16f9a09f_5b985500.jpg": {
   "w": 1200,
   "h": 900,
@@ -2268,12 +2217,6 @@
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kGtzB.img": {
   "w": 1280,
   "h": 720,
-  "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kHd8a.img": {
-  "w": 1310,
-  "h": 736,
   "target": 1280,
   "v": 3
  },
@@ -3332,6 +3275,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://news.vocofm.com/wp-content/uploads/2026/10/HU6L8GgaIAA57Vg-1024x768.jpeg": {
+  "w": 1024,
+  "h": 768,
+  "target": 1280,
+  "v": 3
+ },
  "https://news.vocofm.com/wp-content/uploads/2026/11/HX-l735a8AArkl1-1024x768.jpeg": {
   "w": 1024,
   "h": 768,
@@ -3968,6 +3917,13 @@
   "h": 854,
   "target": 1280,
   "v": 3
+ },
+ "https://news.walkerplus.com/article/65685/367190_615.jpg": {
+  "w": 615,
+  "h": 586,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.34
  },
  "https://news.walkerplus.com/article/66167/369796_615.jpg": {
   "w": 615,
@@ -7536,62 +7492,6 @@
    1.0
   ]
  },
- "https://www.chosun.com/resizer/v2/MMZWKY3FGA3DQZRZGRSTGZTFHE.jpg?auth=b2a8a2b09eed9eddba89b54a5fa6a4677a5736132d0822abf4f290826a7db3e6&width=600&height=315&smart=true": {
-  "w": 600,
-  "h": 315,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.663,
-  "local": "pics/fbe38c358824f405.webp",
-  "out": [
-   1280,
-   672
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    5,
-    7,
-    10,
-    9,
-    11,
-    8,
-    6,
-    14,
-    9,
-    9,
-    9,
-    3
-   ],
-   [
-    4,
-    8,
-    10,
-    12,
-    11,
-    10,
-    10,
-    10,
-    8,
-    5,
-    5,
-    5
-   ]
-  ],
-  "c": "#9c806d",
-  "k": [
-   0.691,
-   0.348,
-   0.787,
-   0.57
-  ],
-  "p": [
-   0.0,
-   0.0,
-   1.0,
-   1.0
-  ]
- },
  "https://www.chosun.com/resizer/v2/MRSDKZJTGBQWCZJSGQ2TCN3CGI.jpg?auth=857e0349c34d740726c53911900c3697565ce995a30501036a9c1309f3ed468a&width=650&height=341&smart=true": {
   "w": 650,
   "h": 341,
@@ -7767,6 +7667,12 @@
   "blur": 0.364
  },
  "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
+  "v": 3
+ },
+ "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-48.jpg": {
   "w": 1280,
   "h": 720,
   "target": 1280,
