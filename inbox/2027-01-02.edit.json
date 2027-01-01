@@ -50,7 +50,8 @@
   "三星手机": 6,
   "周杰伦": 6,
   "MMORPG 新作": 4,
-  "dota2": 6
+  "dota2": 6,
+  "哈利波特剧集": 5
  },
  "漫威电影": [
   {
@@ -217,6 +218,36 @@
   {
    "headline": "Vulkan in Dota 2: Should You Use It in 2027?",
    "highlight": "Vulkan",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  }
+ ],
+ "哈利波特剧集": [
+  {
+   "headline": "HBO版「ハリー・ポッター」、魔法ワールドへの魅力的な回帰に",
+   "highlight": "魔法ワールドへの魅力的な回帰",
+   "blurb": "HBOによる意欲的な新作ドラマシリーズ「ハリー・ポッター」が、魔法ワールドへの魅力的な回帰として紹介されている。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://assets.maestronewsroom.com/media/c4aa1a27-6688-419d-801f-352634a88afc/proxies/88e5d225-d291-4e25-bc57-b535b3bc2f55.webp"
+  },
+  {
+   "headline": "The Harry Potter TV Series Is a Massive Disappointment",
+   "highlight": "Massive Disappointment",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ]
+  },
+  {
+   "headline": "Why HBO’s Harry Potter Series Has Already Won Me Over",
+   "highlight": "Already Won Me Over",
    "blurb": "",
    "weight": "normal",
    "refs": [

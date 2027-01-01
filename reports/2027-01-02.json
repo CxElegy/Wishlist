@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "7ca87b1dac80",
+ "edit_sig": "ae5fb4416477",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -218,45 +218,39 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "HBOによる意欲的な新作ドラマシリーズ「ハリー・ポッター」が、魔法ワールドへの魅力的な回帰として紹介されている。",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "アラブニュース",
-     "title": "HBO版「ハリー・ポッター」、魔法ワールドへの魅力的な回帰に",
-     "url": "https://www.arabnews.jp/features/hbo版ハリーポッター魔法ワールドへの魅力的な回帰に-3002176"
+     "headline": "HBO版「ハリー・ポッター」、魔法ワールドへの魅力的な回帰に",
+     "highlight": "魔法ワールドへの魅力的な回帰",
+     "image": "https://assets.maestronewsroom.com/media/c4aa1a27-6688-419d-801f-352634a88afc/proxies/88e5d225-d291-4e25-bc57-b535b3bc2f55.webp",
+     "image_via": "AI 挑选",
+     "url": "https://www.arabnews.jp/features/hbo版ハリーポッター魔法ワールドへの魅力的な回帰に-3002176",
+     "weight": "lead"
     },
     {
-     "date": "2026-12-30",
-     "n": 2,
-     "source": "GamsGo",
-     "title": "Harry Potter Series for Free: 6 Legal Ways to Watch",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KU1NCYmdub3J0RDN2Y3ZyZml1TEVXMHl3UzhhdnVqdFEzczdrVWRPQXR1QnJzSHdQVGtMQ19XWWtpMjdtR2dLalRGZXhZaU9SaHdlSWxLUmFEdjRON3dDc1lPSGxmWVk?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "n": 3,
-     "source": "懂球帝",
-     "title": "HBO Harry Potter series includes Diego Armando Maradona Italia 1990 sticker in Dursley cupboard scene",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WZER0Wlh3dEFWbWVPN1BPbjQ3bWV3VXBOMjdGQ1AtUEhXZS1vZzk4ZU1WRWpaX2tzeDB4RlhTVkhQWWowMk5EeW5zVmF6SG8?oc=5"
-    },
-    {
-     "date": "2026-12-31",
-     "n": 4,
-     "source": "Only Comic Universe",
-     "title": "Why HBO’s Harry Potter Series Has Already Won Me Over",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOblBKU25aMWdmcG9qX3J2T0hLZjQwRGlZSGc1VFp2TGRyVWF2dmlIWm00ZmFMdXlJYl9zZmViZ0ExcU9xZ3JUVkM1OHUwQ3FLcDZrWUl5T09ET0tXNExmd3pTQW1HTmpyaTV3WTNHMmNoRG1XOWwwV1NRdUdlVzB2NXVwOGQyY3ZKN1dHQy1UdlI?oc=5"
-    },
-    {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 5,
-     "source": "Obsessed by Kevin Fallon",
-     "title": "The Harry Potter TV Series Is a Massive Disappointment",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3R5ZUtBaEJFM2VvM1laS3I3MWtxZl9adXZhTTNaUkVjcWhiTGExekZQYjVsc3hCeFhBQ0xEWXNZbXQtb0VUeU15V1hQMUVXaWpVOFdfNFZZWFZGNkR4QVlVc0VDYVdyWElqMTAyWkpKUjNxQzdmMC0yWHRaMUxZZFN4cUpLTGdoY0NzNnNidw?oc=5"
+     "headline": "The Harry Potter TV Series Is a Massive Disappointment",
+     "highlight": "Massive Disappointment",
+     "image": "https://substackcdn.com/image/fetch/$s_!iROm!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff606d7cd-1339-4116-a44c-f9c33f206780_1920x1005.jpeg",
+     "image_via": "og:image",
+     "url": "https://obsessed.substack.com/p/the-harry-potter-tv-series-is-a-massive-disappointment",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "Why HBO’s Harry Potter Series Has Already Won Me Over",
+     "highlight": "Already Won Me Over",
+     "image": "https://www.onlycomicuniverse.com/wp-content/uploads/2026/12/Harry-Potter-HBO-Series-Promo-Image.jpeg",
+     "image_via": "og:image",
+     "url": "https://www.onlycomicuniverse.com/why-hbos-harry-potter-series-has-already-won-me-over/",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "HBO「Harry Potter」· ドラマ版ハリー・ポッター",
    "theme": {
     "accent": "#D4A646",
