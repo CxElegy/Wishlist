@@ -1,6 +1,6 @@
 {
- "changed": false,
- "checked": "2027-01-01T15:23:20+00:00",
+ "changed": true,
+ "checked": "2027-01-01T16:18:08+00:00",
  "fired": {
   "at": "2027-01-01T15:23:20+00:00",
   "results": {
@@ -190,40 +190,28 @@
     "sig": "debd0de8eafc"
    },
    "items": [
-    "The Mandalorian",
-    "Vaundy",
+    "lib:BTS",
     "lib:SPY×FAMILY",
     "lib:YOASOBI",
     "lib:ゼルダの伝説",
     "lib:ポケットモンスター",
     "lib:原神",
     "lib:呪術廻戦",
-    "lib:葬送のフリーレン",
-    "lib:鬼滅の刃",
-    "あつ森",
-    "日本顶级网球赛事",
-    "滑雪",
-    "猫用品",
-    "绝区零"
+    "lib:鬼滅の刃"
    ],
-   "last_batch": "2027-01-01T13:52:57+00:00",
+   "last_batch": "2027-01-01T15:28:32+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 406,
-   "prog_day": "2027-01-01",
-   "ripe": [
-    "Vaundy",
-    "日本顶级网球赛事",
-    "滑雪",
-    "猫用品"
-   ],
-   "sig": "debd0de8eafc",
+   "prog": 1,
+   "prog_day": "2027-01-02",
+   "ripe": [],
+   "sig": "0a7c5c55de8d",
    "token_cap": 1000000,
-   "tokens_today": 698263,
-   "why": "整理待ちの記事 106 件（15 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 0,
+   "why": "整理待ちの記事 96 件（8 版面・AI 編集まで版面に載らない）・まだ溜まっていない（3 件か 4 時間で編集）"
   },
   "emblem": {
    "claude": false,
@@ -707,12 +695,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 56,
-   "cr": 12067488,
-   "cw": 642679,
-   "in": 351,
-   "out": 55233,
-   "runs": 13
+   "batches": 57,
+   "cr": 12528139,
+   "cw": 688087,
+   "in": 366,
+   "out": 57893,
+   "runs": 14
   }
  }
 }
