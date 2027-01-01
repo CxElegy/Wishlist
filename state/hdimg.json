@@ -708,6 +708,12 @@
   "target": 720,
   "v": 3
  },
+ "https://backside.jp/wp-content/uploads/2027/01/BACKSIDE_2027_Aligned.jpg": {
+  "w": 1280,
+  "h": 660,
+  "target": 720,
+  "v": 3
+ },
  "https://bgn2018media.s3.amazonaws.com/wp-content/uploads/2026/12/25154423/image-1d068f56.png": {
   "w": 750,
   "h": 500,
@@ -1357,12 +1363,6 @@
   "target": 720,
   "v": 3
  },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01MB6B5X5VFA1FM1R1Z78M8RRJ/20261231_152329_2309944900.webp": {
-  "w": 5000,
-  "h": 3333,
-  "target": 720,
-  "v": 3
- },
  "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg": {
   "w": 500,
   "h": 280,
@@ -1915,6 +1915,62 @@
   "target": 1280,
   "v": 3
  },
+ "https://i01.ftnn.com.tw/a/26/362/26362143758731156926f4.png": {
+  "w": 300,
+  "h": 371,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.548,
+  "local": "pics/175de6492778917a.webp",
+  "out": [
+   900,
+   1113
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    7,
+    11,
+    8,
+    12,
+    10,
+    10,
+    13,
+    9,
+    11,
+    6,
+    2
+   ],
+   [
+    1,
+    12,
+    23,
+    20,
+    8,
+    5,
+    7,
+    7,
+    7,
+    2,
+    5,
+    5
+   ]
+  ],
+  "c": "#a39fa2",
+  "k": [
+   0.012,
+   0.567,
+   0.99,
+   0.905
+  ],
+  "p": [
+   0.07,
+   0.079,
+   0.939,
+   0.532
+  ]
+ },
  "https://i01.ftnn.com.tw/a/26/363/26363161616859689a417c.png": {
   "w": 660,
   "h": 371,
@@ -1944,6 +2000,12 @@
   "w": 1024,
   "h": 576,
   "target": 1280,
+  "v": 3
+ },
+ "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Favengers-doomsday-announces-4dx-doom-mode-release-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop": {
+  "w": 1000,
+  "h": 500,
+  "target": 720,
   "v": 3
  },
  "https://image-cdn.netflixjunkie.com/msn/image/image_1798400997310.jpeg?width=1600": {
@@ -2721,6 +2783,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img.vocus.cc/6J1h9eNqTwHRDyx4EFMHQLCqz7mTXAtHWrG6bsf64PE/w:1200/el:1/f:png/plain/https://images.vocus.cc/94d21b7c-1ea3-4a88-a3c4-763c6b707776.png": {
+  "w": 1200,
+  "h": 629,
+  "target": 720,
+  "v": 3
+ },
  "https://img.vocus.cc/gEtZmH_CfxSz_ME9eiL24URSU0xPJiLUD3JA-IfD4Oo/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/a6275e19-3867-48f0-9742-637d32796ffe.jpg": {
   "w": 1200,
   "h": 684,
@@ -2861,12 +2929,6 @@
   "w": 1921,
   "h": 1081,
   "target": 1280,
-  "v": 3
- },
- "https://joetsu.yukiguni.town/wp/wp-content/uploads/2027/01/2d4af47ef4b9eb0ffdf7e1baf05483f7.jpg": {
-  "w": 1921,
-  "h": 1081,
-  "target": 720,
   "v": 3
  },
  "https://k-plaza.com/wp-content/uploads/2026/12/289969a5810928798c838300f4932ac0.jpg": {
@@ -3019,6 +3081,12 @@
  "https://media.image.infoseek.co.jp/isnews/photos/itmedia_nlab/itmedia_nlab_4164707_0-enlarge.jpg": {
   "w": 1200,
   "h": 700,
+  "target": 1280,
+  "v": 3
+ },
+ "https://media.image.infoseek.co.jp/isnews/photos/iza/iza_FWDVQ436XZF3HFFAH544YNUPTQ_0-enlarge.jpg": {
+  "w": 1200,
+  "h": 1178,
   "target": 1280,
   "v": 3
  },
@@ -6508,71 +6576,9 @@
   "v": 3,
   "blur": 0.402
  },
- "https://www.bing.com/th?id=ONUT.ClMVWRK6V9mfsiSxcSzB7w&pid=News&w=330": {
-  "w": 330,
-  "h": 330,
-  "target": 720,
-  "v": 3,
-  "blur": 0.538,
-  "local": "pics/8425d2367e7d66e2.webp",
-  "out": [
-   720,
-   720
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    4,
-    2,
-    1,
-    3,
-    17,
-    19,
-    24,
-    20,
-    5,
-    4,
-    1,
-    0
-   ],
-   [
-    2,
-    8,
-    19,
-    19,
-    16,
-    3,
-    6,
-    5,
-    4,
-    6,
-    5,
-    6
-   ]
-  ],
-  "c": "#a0a1b3",
-  "k": [
-   0.465,
-   0.307,
-   0.532,
-   0.376
-  ],
-  "p": [
-   0.247,
-   0.072,
-   0.749,
-   0.698
-  ]
- },
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.F2jHEeVnDkmeS8Azik2vIQ&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7565,13 +7571,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.japaholic.com/storage/files/article_images/NzgD7S5UdvoS2lqmF1iXxkFVP3qRfwD0dpDnEFsB.jpg": {
-  "w": 800,
-  "h": 450,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.364
- },
  "https://www.jedinews.com/wp-content/uploads/2026/12/maxresdefault-44.jpg": {
   "w": 1280,
   "h": 720,
@@ -8002,6 +8001,57 @@
    0.767,
    0.536
   ]
+ },
+ "https://wx2.sinaimg.cn/orj480/75126ad3ly1ikirv5x53fj21hc0u040i.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/3848ae6ddb5fa8e7.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    5,
+    4,
+    6,
+    8,
+    10,
+    16,
+    17,
+    15,
+    12,
+    3,
+    2,
+    2
+   ],
+   [
+    8,
+    7,
+    2,
+    4,
+    12,
+    14,
+    17,
+    8,
+    5,
+    5,
+    9,
+    9
+   ]
+  ],
+  "c": "#435372",
+  "k": [
+   0.385,
+   0.027,
+   0.65,
+   0.962
+  ],
+  "p": null
  },
  "https://wx4.sinaimg.cn/orj480/005EHRy1ly1ik9k9sjbwbj60u01404nm02.jpg": {
   "target": 1280,
