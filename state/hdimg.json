@@ -93,12 +93,6 @@
   "target": 1280,
   "v": 3
  },
- "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b2ebdc5d4029010d23cf338/1798819164577/AVENGERS-+DOOMSDAY+Never+Considered+Andrew+Garfield%E2%80%99s+Spider-Man%2C+and+Joe+Russo+Explains+Why.jpg?format=1500w": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b32cff117e9d101ee325aab/1798747225144/HBO%E2%80%99s+HARRY+POTTER+Obliterates+Viewership+Records+With+46.8+Million+Global+Viewers+in+Three+Days.jpg?format=1500w": {
   "w": 1920,
   "h": 1080,
@@ -1185,12 +1179,6 @@
   "target": 720,
   "v": 3
  },
- "https://cdn.thetab.com/uploads/2026/12/Ellissas-Featured-Images-2026-12-31T105428.230.jpg": {
-  "w": 1200,
-  "h": 630,
-  "target": 720,
-  "v": 3
- },
  "https://cdn.wccftech.com/wp-content/uploads/2026/12/GTA-VI-Faster-Startup.jpg": {
   "w": 1500,
   "h": 844,
@@ -1520,6 +1508,18 @@
   "v": 3
  },
  "https://foro3d.com/2026/diciembre/imagenes/el-galaxy-s27-pro-compartiria-panel-oled-m16-y-marcos-finos-con-el-s27.webp": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://gamerheadlines.com/wp-content/uploads/2026/12/gta-6-bulletproof-cars-police-shootout-cover.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
+ },
+ "https://gamerheadlines.com/wp-content/uploads/2027/01/gta-6-jason-lucia-nightclub-dance-cover.jpg": {
   "w": 1920,
   "h": 1080,
   "target": 720,
@@ -2885,6 +2885,12 @@
  "https://m-cdn.phonearena.com/images/hub/696-wide-two_1200/Samsung-Galaxy-S27-release-date-expectations-price-estimates-and-upgrades.jpg": {
   "w": 1200,
   "h": 675,
+  "target": 720,
+  "v": 3
+ },
+ "https://m.media-amazon.com/images/M/MV5BYWI1NGFiM2ItOTUyZS00MzI1LThmYjctZTVmMTk3YWM2YzgwXkEyXkFqcGc@._V1_QL75_UX500_CR0,0,500,281_.jpg": {
+  "w": 500,
+  "h": 281,
   "target": 720,
   "v": 3
  },
@@ -4631,12 +4637,6 @@
   "target": 1280,
   "v": 3
  },
- "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/b/b7/Truffade_Andrew_Node%27s_Thrax_2131.png": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://p.potaufeu.asahi.com/0f22-p/picture/31702005/e275b9ad25b0c51d5297c2984e2ce282.jpg": {
   "w": 660,
   "h": 411,
@@ -6106,6 +6106,12 @@
    0.397
   ]
  },
+ "https://www.allkpop.com/og-image/upload/2026/12/content/300112/web_data/_1798611150_il-hdr.jpg": {
+  "w": 1200,
+  "h": 750,
+  "target": 720,
+  "v": 3
+ },
  "https://www.appbank.net/wp-content/uploads/2026/12/20261229_201417_777_01.webp": {
   "w": 1920,
   "h": 1008,
@@ -6136,6 +6142,12 @@
   "target": 720,
   "v": 3,
   "blur": 0.357
+ },
+ "https://www.bing.com/th?id=ONUT.3nPfs-MSzc38iiLAqOz4Yw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
   "w": 525,
@@ -6296,6 +6308,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.8gsoVbA0mJZwrMsKYPAvLw&pid=News&w=1024": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.AM6xgAbe4BOFo-HYanKhHw&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -6435,12 +6453,6 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
-  "w": 700,
-  "h": 394,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
   "h": 466,
@@ -6454,12 +6466,6 @@
   "v": 3
  },
  "https://www.bing.com/th?id=ONUT.LghmALBgsjXzbswUxrcvVQ&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.OziStUowpXi1dfwlJ7ceqw&pid=News&w=768": {
   "w": 700,
   "h": 393,
   "target": 720,
@@ -6561,6 +6567,12 @@
    0.779,
    1.0
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.SnGjZQlGg4YFcDmkdMVTbg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.TN_gbyvG5mKyTtnbwUy6kg&pid=News&w=400": {
   "w": 400,
@@ -6884,12 +6896,6 @@
    0.914,
    0.963
   ]
- },
- "https://www.bing.com/th?id=ONUT.qd034zcyWwsUZBFY7eZRMA&pid=News&w=500": {
-  "w": 500,
-  "h": 281,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.qpKWqg3feEBbgCg405Wmpw&pid=News&w=768": {
   "w": 700,
@@ -7357,6 +7363,12 @@
   "v": 3,
   "blur": 0.378
  },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
+  "w": 1278,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
   "h": 720,
@@ -7623,6 +7635,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.thefirsttimes.jp/admin/wp-content/uploads/2027/01/20270101_ma_take01-1200x630.jpg": {
+  "w": 1200,
+  "h": 630,
+  "target": 720,
+  "v": 3
+ },
  "https://www.thefirsttimes.jp/admin/wp-content/uploads/9000/01/2027-ys-2125-01-1200x630.jpg": {
   "w": 1200,
   "h": 630,
@@ -7676,12 +7694,6 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
-  "v": 3
- },
- "https://www.vice.com/wp-content/uploads/sites/2/2027/01/Best-Motorcycle-in-GTA-6-Top-5-Bikes-and-Where-to-Find-Them.png": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
   "v": 3
  },
  "https://www.web-komachi.com/webko/wp-content/uploads/2026/12/2e71ea398bcfb0809dfddf4ce3627e0e-825x550.jpg": {
