@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "52cceceb3adc",
+ "edit_sig": "7def16f1dd4e",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -186,22 +186,6 @@
    "cover": null,
    "facts": [],
    "name": "哈利波特剧集",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 5,
-     "source": "GeekTyrant",
-     "title": "HBO’s HARRY POTTER Obliterates Viewership Records With 46.8 Million Global Viewers in Three Days",
-     "url": "https://geektyrant.com/news/hbos-harry-potter-obliterates-viewership-records-with-468-million-global-viewers-in-three-days"
-    },
-    {
-     "date": "2026-12-31",
-     "n": 6,
-     "source": "Collider",
-     "title": "‘Harry Potter’ Producer Praises HBO Show’s Anti-Bullying Stance Amid J.K. Rowling Backlash",
-     "url": "https://collider.com/hbo-harry-potter-anti-bullying-producer-comments-jk-rowling/"
-    }
-   ],
    "section": "影视",
    "stories": [
     {
@@ -232,6 +216,26 @@
      "image": "https://img.vocus.cc/gEtZmH_CfxSz_ME9eiL24URSU0xPJiLUD3JA-IfD4Oo/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/a6275e19-3867-48f0-9742-637d32796ffe.jpg",
      "image_via": "og:image",
      "url": "https://vocus.cc/article/6b33c9f2fd8978000117f221",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "HBO’s HARRY POTTER Obliterates Viewership Records With 46.8 Million Global Viewers in Three Days",
+     "highlight": "46.8 Million Global Viewers",
+     "image": "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b32cff117e9d101ee325aab/1798747225144/HBO%E2%80%99s+HARRY+POTTER+Obliterates+Viewership+Records+With+46.8+Million+Global+Viewers+in+Three+Days.jpg?format=1500w",
+     "image_via": "og:image",
+     "url": "https://geektyrant.com/news/hbos-harry-potter-obliterates-viewership-records-with-468-million-global-viewers-in-three-days",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "‘Harry Potter’ Producer Praises HBO Show’s Anti-Bullying Stance Amid J.K. Rowling Backlash",
+     "highlight": "",
+     "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/nick-frost-shows-off-his-rubeus-hagrid-look-hbo-harry-potter.jpg?w=1600&h=900&fit=crop",
+     "image_via": "og:image",
+     "url": "https://collider.com/hbo-harry-potter-anti-bullying-producer-comments-jk-rowling/",
      "weight": "normal"
     }
    ],
