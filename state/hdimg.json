@@ -87,10 +87,10 @@
   "target": 1280,
   "v": 3
  },
- "http://n.sinaimg.cn/sinakd20270101ac/533/w480h853/20270101/0c2b-1b249840ed1c065e90ca11bf624ddff3.jpg": {
-  "w": 480,
-  "h": 853,
-  "target": 1280,
+ "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b2ebdc5d4029010d23cf338/1798819164577/AVENGERS-+DOOMSDAY+Never+Considered+Andrew+Garfield%E2%80%99s+Spider-Man%2C+and+Joe+Russo+Explains+Why.jpg?format=1500w": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
   "v": 3
  },
  "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b32cff117e9d101ee325aab/1798747225144/HBO%E2%80%99s+HARRY+POTTER+Obliterates+Viewership+Records+With+46.8+Million+Global+Viewers+in+Three+Days.jpg?format=1500w": {
@@ -2804,6 +2804,12 @@
  "https://massivelyop.com/wp-content/uploads/2026/07/aion2-not1-01.jpg": {
   "w": 880,
   "h": 290,
+  "target": 1280,
+  "v": 3
+ },
+ "https://media.dotesports.com/wp-content/uploads/2026/12/PGL-Dota-2-2027.webp": {
+  "w": 1200,
+  "h": 675,
   "target": 1280,
   "v": 3
  },
@@ -5823,6 +5829,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.0I5AQvE3EC_ol-jmibdQqg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.0V2Dy53ZSOJAa59kUtgubQ&pid=News&w=698": {
   "w": 698,
   "h": 356,
@@ -6017,12 +6029,6 @@
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
   "h": 281,
-  "target": 720,
-  "v": 3
- },
- "https://www.bing.com/th?id=ONUT.GLQf55BdjUsIy_DacDwLhg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6585,12 +6591,6 @@
   "c": "#707883",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.ybPZWs4ttTYHGIzrbJI1Bg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.zNk7j5RO4vZuYlBIdb6lcA&pid=News&w=1200": {
   "w": 700,
