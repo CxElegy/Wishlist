@@ -87,62 +87,6 @@
   "v": 3,
   "blur": 0.414
  },
- "http://n.sinaimg.cn/sinakd20261230ac/320/w480h640/20261230/2f2a-5a456a7ce60c1870a2683f32ae1694aa.jpg": {
-  "w": 480,
-  "h": 640,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.459,
-  "local": "pics/4abc3d7015969cf6.webp",
-  "out": [
-   960,
-   1280
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    3,
-    7,
-    11,
-    13,
-    13,
-    14,
-    14,
-    11,
-    8,
-    5,
-    1
-   ],
-   [
-    0,
-    19,
-    13,
-    3,
-    2,
-    3,
-    3,
-    4,
-    2,
-    8,
-    24,
-    20
-   ]
-  ],
-  "c": "#393d5c",
-  "k": [
-   0.147,
-   0.092,
-   0.913,
-   0.868
-  ],
-  "p": [
-   0.453,
-   0.332,
-   0.802,
-   0.699
-  ]
- },
  "http://n.sinaimg.cn/sinakd20261230ac/533/w480h853/20261230/153f-ab3f8f09e1cc5e7958988a2dba9a5f33.jpg": {
   "w": 480,
   "h": 853,
@@ -644,6 +588,12 @@
   "w": 1280,
   "h": 720,
   "target": 720,
+  "v": 3
+ },
+ "https://assets.astroaudio.com.my/brands_syok/media/uploads/image/2026-12/%E6%BC%94%E5%94%B1%E4%BC%9A%E5%A4%A7%E7%89%8C_0.png?VersionId=vbjwrTTHW6ssi1lQ4ChKJJ8eYNWu.rju": {
+  "w": 1280,
+  "h": 720,
+  "target": 1280,
   "v": 3
  },
  "https://assets.games.gg/dota_2_tournament_schedule_2027_og_b3daaf0a2a_8fc8061299.webp": {
@@ -1407,12 +1357,6 @@
   "target": 720,
   "v": 3
  },
- "https://d1rldr9jdodfaa.cloudfront.net/images/01MB6B5X5VFA1FM1R1Z78M8RRJ/20261231_152329_2309944900.webp": {
-  "w": 5000,
-  "h": 3333,
-  "target": 720,
-  "v": 3
- },
  "https://d39t9tn4y25mgl.cloudfront.net/wp-content/uploads/2026/12/kyd_1535774_500x_image.jpg": {
   "w": 500,
   "h": 280,
@@ -1814,6 +1758,12 @@
    0.626
   ]
  },
+ "https://gray-kolo-prod.gtv-cdn.com/resizer/v2/SGZWW326ENFGDJTLIAAW4XGHYU.jpg?auth=f56f66552da2997f778422c1ed5a33a3407a626ced7169b4476b0bfa22e1361e&width=1200&height=600&smart=true": {
+  "w": 1200,
+  "h": 600,
+  "target": 1280,
+  "v": 3
+ },
  "https://happygamer.com/wp-content/uploads/2026/12/pgl-wallachia-2027-dates-set-for-dota-2-with-3-4-million-on-the-line.jpg": {
   "w": 1200,
   "h": 675,
@@ -1945,13 +1895,6 @@
   "h": 600,
   "target": 1280,
   "v": 3
- },
- "https://i01.ftnn.com.tw/a/26/363/26363161616859689a417c.png": {
-  "w": 660,
-  "h": 371,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.374
  },
  "https://i2.ytimg.com/vi/YuxkJ7UuH-o/hqdefault.jpg": {
   "w": 480,
@@ -2428,6 +2371,12 @@
   "target": 720,
   "v": 3
  },
+ "https://img-s.msn.cn/tenant/amp/entityid/AA2kE9Te.img": {
+  "w": 1000,
+  "h": 667,
+  "target": 720,
+  "v": 3
+ },
  "https://img-s.msn.cn/tenant/amp/entityid/AA2kfDdP.img": {
   "w": 584,
   "h": 793,
@@ -2474,12 +2423,6 @@
  "https://img.etoday.co.kr/pto_db/2026/12/20261229162049_2440671_1130_1600.jpg": {
   "w": 1130,
   "h": 1600,
-  "target": 1280,
-  "v": 3
- },
- "https://img.gamewith.jp/article/thumbnail/rectangle_l/32615.png?date=1625218892": {
-  "w": 1200,
-  "h": 630,
   "target": 1280,
   "v": 3
  },
@@ -4986,12 +4929,6 @@
   "target": 1280,
   "v": 3
  },
- "https://nippon.ismcdn.jp/mwimgs/c/4/1200wm/img_c4e57f17a98a86c1408c05c8ee7e2fab332665.jpg": {
-  "w": 1200,
-  "h": 674,
-  "target": 1280,
-  "v": 3
- },
  "https://nypost.com/wp-content/uploads/sites/2/2026/12/153053726.jpg?quality=75&strip=all&w=1024": {
   "w": 1024,
   "h": 682,
@@ -5016,51 +4953,12 @@
   "target": 1280,
   "v": 3
  },
- "https://outsfl.com/images/2026/V4i53/magicaladventure.jpg": {
-  "w": 768,
-  "h": 505,
+ "https://p.potaufeu.asahi.com/0f22-p/picture/31702005/e275b9ad25b0c51d5297c2984e2ce282.jpg": {
+  "w": 660,
+  "h": 411,
   "target": 1280,
   "v": 3,
-  "blur": 0.629,
-  "local": "pics/89f25f0909b748ef.webp",
-  "out": [
-   1280,
-   842
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    1,
-    5,
-    7,
-    8,
-    2,
-    20,
-    13,
-    15,
-    9,
-    16,
-    3,
-    2
-   ],
-   [
-    8,
-    8,
-    8,
-    8,
-    8,
-    8,
-    8,
-    9,
-    11,
-    9,
-    7,
-    8
-   ]
-  ],
-  "c": "#213a30",
-  "k": null,
-  "p": null
+  "blur": 0.397
  },
  "https://p1-634a4370.imageflux.jp/w=768,f=jpg,q=78/https%3A%2F%2Fdomingo.ne.jp%2Fwp%2Fwp-content%2Fuploads%2F2022%2F11%2Fe16e379a920a916b33916ec5917d6f85.jpg": {
   "w": 768,
@@ -5752,6 +5650,57 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/7/3/6/2/7362ef43c722ee4164fc391e3033e587_1.jpg": {
+  "w": 640,
+  "h": 492,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.458,
+  "local": "pics/e78200af85987db7.webp",
+  "out": [
+   1280,
+   984
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    3,
+    8,
+    13,
+    13,
+    9,
+    11,
+    9,
+    9,
+    11,
+    9,
+    3,
+    2
+   ],
+   [
+    9,
+    10,
+    9,
+    10,
+    9,
+    10,
+    8,
+    9,
+    9,
+    10,
+    4,
+    5
+   ]
+  ],
+  "c": "#7f6a66",
+  "k": [
+   0.482,
+   0.4,
+   0.535,
+   0.458
+  ],
+  "p": null
+ },
  "https://static.sanyonews.jp/image/article/size1/9/8/5/9/9859c83ea84f2f9071242175eaf2c7a7_1.jpg": {
   "w": 640,
   "h": 640,
@@ -6216,6 +6165,12 @@
   "target": 720,
   "v": 3
  },
+ "https://townsquare.media/site/505/files/2026/06/attachment-drakesick2.jpg?w=1200&q=75&format=natural": {
+  "w": 1200,
+  "h": 900,
+  "target": 1280,
+  "v": 3
+ },
  "https://upload3.inven.co.kr/upload/2026/12/27/bbs/i1634421849884833.jpg?MW=800": {
   "w": 800,
   "h": 1067,
@@ -6581,6 +6536,62 @@
   "target": 1280,
   "v": 3,
   "blur": 0.402
+ },
+ "https://www.bing.com/th?id=ONUT.ClMVWRK6V9mfsiSxcSzB7w&pid=News&w=330": {
+  "w": 330,
+  "h": 330,
+  "target": 720,
+  "v": 3,
+  "blur": 0.538,
+  "local": "pics/8425d2367e7d66e2.webp",
+  "out": [
+   720,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    2,
+    1,
+    3,
+    17,
+    19,
+    24,
+    20,
+    5,
+    4,
+    1,
+    0
+   ],
+   [
+    2,
+    8,
+    19,
+    19,
+    16,
+    3,
+    6,
+    5,
+    4,
+    6,
+    5,
+    6
+   ]
+  ],
+  "c": "#a0a1b3",
+  "k": [
+   0.465,
+   0.307,
+   0.532,
+   0.376
+  ],
+  "p": [
+   0.247,
+   0.072,
+   0.749,
+   0.698
+  ]
  },
  "https://www.bing.com/th?id=ONUT.DELbsPe-dQWo55gE7f3KWQ&pid=News&w=500": {
   "w": 500,
@@ -7491,6 +7502,13 @@
   "target": 1280,
   "v": 3
  },
+ "https://www.datanews.co.kr/data/photos/cdn/20261253/art_1798442384.png": {
+  "w": 580,
+  "h": 387,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.363
+ },
  "https://www.dexerto.com/cdn-image/wp-content/uploads/2022/10/07/ChainsawMan.jpg": {
   "w": 1600,
   "h": 900,
@@ -7745,6 +7763,12 @@
   "w": 3840,
   "h": 2160,
   "target": 720,
+  "v": 3
+ },
+ "https://www.premierguitar.com/media-library/image.png?id=68885543&width=980": {
+  "w": 980,
+  "h": 551,
+  "target": 1280,
   "v": 3
  },
  "https://www.razonysaber.com/fotos/chainsaw-man-assassins-arc-tv-verano-2027-202612-c8749739.jpg": {
@@ -8020,6 +8044,57 @@
   "fail": "下载失败或不是图片",
   "dead": true,
   "day": "2027-01-01"
+ },
+ "https://wx4.sinaimg.cn/orj480/67f865afgy1ikir9yx76kj20u0141469.jpg": {
+  "w": 1080,
+  "h": 1441,
+  "target": 1280,
+  "v": 3,
+  "local": "pics/5a394ffbe9f00be7.webp",
+  "out": [
+   959,
+   1280
+  ],
+  "why": "防盗链",
+  "ref": true,
+  "m": [
+   [
+    4,
+    8,
+    9,
+    12,
+    12,
+    11,
+    11,
+    10,
+    10,
+    8,
+    5,
+    1
+   ],
+   [
+    8,
+    15,
+    31,
+    18,
+    3,
+    3,
+    3,
+    5,
+    6,
+    2,
+    3,
+    5
+   ]
+  ],
+  "c": "#6c7b93",
+  "k": [
+   0.061,
+   0.105,
+   0.94,
+   0.747
+  ],
+  "p": null
  },
  "https://x0.ifengimg.com/res/2026/F3D8A09E1A2763C1869D8E16BFCE16278AE47AA8_size158_w1080_h810.jpg": {
   "w": 1080,
