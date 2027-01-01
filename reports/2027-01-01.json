@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "9c36ee49cff9",
+ "edit_sig": "e66a43ca144f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -233,8 +233,8 @@
      "date": "2026-12-31",
      "headline": "HBO’s HARRY POTTER Obliterates Viewership Records With 46.8 Million Global Viewers in Three Days",
      "highlight": "46.8 Million Global Viewers",
-     "image": "https://www.bing.com/th?id=ONUT.N7_Zf2CnMmKanxuR1Mi09w&pid=News&w=1200",
-     "image_via": "条目自带（Bing 缩略图）",
+     "image": "http://static1.squarespace.com/static/51b3dc8ee4b051b96ceb10de/51ce6099e4b0d911b4489b79/6b32cff117e9d101ee325aab/1798747225144/HBO%E2%80%99s+HARRY+POTTER+Obliterates+Viewership+Records+With+46.8+Million+Global+Viewers+in+Three+Days.jpg?format=1500w",
+     "image_via": "og:image",
      "url": "https://geektyrant.com/news/hbos-harry-potter-obliterates-viewership-records-with-468-million-global-viewers-in-three-days",
      "weight": "normal"
     },
@@ -343,36 +343,6 @@
    "cover": "https://news.samsung.com/global/wp-content/themes/newsroom/images/default_image.png",
    "facts": [],
    "name": "三星手机",
-   "pending": [
-    {
-     "date": "2027-01-01",
-     "n": 29,
-     "source": "SammyGuru",
-     "title": "Samsung Extends Nota AI Deal to Boost Galaxy S27 AI Capabilities",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoYzFRR1NLSEVuWlV4YVJibUZBOGVpbndUS0xidDd4VldDcnRRUHVxS0RwUy1vOVNmaUZpY3E0Yk55Z1BGc1EtOUNrelhHOHBITUtFNHF6X19oeTZzcDhSNXNRMVg?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 30,
-     "source": "PhoneWorld",
-     "title": "Samsung Galaxy S27 Prices Could Jump 10%, Base Model May Start at $1,000",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YOXBoYXRvTEFpTmg3ZXRoRHBYT3lqcE1Vb2hURGQzZlJkX1hOSkY1M0N2NGlCUVgtaGUtQmpmdnZtdi03eC1zaHUxWEZTMHVNUHFzdzVkQTE5MXE3VGpBYmRtSkVMYzc0U0xF?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 31,
-     "source": "搜狐网",
-     "title": "三星S27 Pro通过印度BIS认证 预计2027年初正式发布",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XSzB3X1pISGtrdElvdjhrd2JrUjlLNkJwdkpBeTgwWEJlV3JqcHhMQldqWl9jYjlUd09EM1BzUVg1VTFXNXpUQWpPaXI0RmNUY1h3?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 32,
-     "source": "Sam Lover",
-     "title": "Galaxy S27 Pro price leak: $1,300 or $1,399? What US buyers should budget",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Qjl4NXJaSkhHOF8wS0h0UUZ5bzZTRm1Ld3RyVW9YTFNSSnZFWUx5b0F1QTZwRVFmaDMxeWJwRmYtMVVwUHY2bFJZOFZrYmoxdDNkN3R0MVk5a0E0RHN0WkpDMA?oc=5"
-    }
-   ],
    "section": "好物",
    "stories": [
     {
@@ -417,6 +387,16 @@
      "image": "https://sumahodigest.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-164133.jpg",
      "image_via": "og:image",
      "url": "https://sumahodigest.com/?p=79827",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2027-01-01",
+     "headline": "Samsung Extends Nota AI Deal to Boost Galaxy S27 AI Capabilities",
+     "highlight": "",
+     "image": "https://sammyguru.com/wp-content/uploads/2026/12/galaxy-s27-pro-pink-front-back-green-background-concept-render.jpg",
+     "image_via": "og:image",
+     "url": "https://sammyguru.com/samsung-galaxy-s27-nota-ai-deal/",
      "weight": "normal"
     }
    ],
