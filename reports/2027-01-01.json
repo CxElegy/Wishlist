@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "eab462462f35",
+ "edit_sig": "06b25fbba70a",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -1059,24 +1059,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-29",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "「どやねこ展」でドヤ顔のかわいらしいネコたちが大集合！【写真特集】（画像ページ1 / 2）",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUzZ6Sl9qZ01VMnBLSkRhOGpjNnZDSERTT1B0Y2w0TWk3Tko3aHl0X3ZJZGdCVmRQNmhOWnBWakxuRXlMQ2NJN2kwams4eUY1Rnh3WVhhR0IyU0NVR0xBVHBtYzVlUdIBa0FVX3lxTFAxNEtNZE5mcW1FcFRkbGVLNFdLRVB2aGxxc3hZa1VDZm1LSmpSeVBrekhWaUotTjZTbUJMMVhNN0MzRmtfSjJGUVFERE9rQ0haQjlKQmRXV2xNbkNfeTRxYnFEMlNoUHgwTllj?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 2,
-     "source": "PR TIMES",
-     "title": "【獣医師発ねこヘルスケアブランド uniam】2027年は未年ですが、ユニアムでは今年もねこ年です。",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xYWNKNGpxUW1kRTBPUXExX2NCZjlSSnp2NUplUG9GcHhGYkRNVXpLeEJYS3Ftb2U5WDFocER6RHE5TG1GaXlsMzNRa3h2N2p4MWJ1d25ORG8yaGVjX0p1S0NQeTZrTmxqQjdj?oc=5"
+     "headline": "「どやねこ展」でドヤ顔のかわいらしいネコたちが大集合！【写真特集】",
+     "highlight": "どやねこ展",
+     "image": "https://news.walkerplus.com/article/137001/766905_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/trend/matome/article/137001/",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",

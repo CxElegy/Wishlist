@@ -262,7 +262,8 @@
   "チェーンソーマン": 2,
   "周杰伦": 3,
   "gelato pique": 2,
-  "FROM": 1
+  "FROM": 1,
+  "猫用品": 1
  },
  "哈利波特剧集": [
   {
@@ -494,6 +495,18 @@
    "refs": [
     1
    ]
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "「どやねこ展」でドヤ顔のかわいらしいネコたちが大集合！【写真特集】",
+   "highlight": "どやねこ展",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://news.walkerplus.com/article/137001/766905_615.jpg"
   }
  ]
 }
