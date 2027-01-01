@@ -58,15 +58,17 @@
   "GTA 6": 36,
   "漫威电影": 38,
   "三星手机": 16,
-  "周杰伦": 6,
+  "周杰伦": 10,
   "MMORPG 新作": 4,
   "dota2": 10,
-  "哈利波特剧集": 5,
+  "哈利波特剧集": 9,
   "绝区零": 4,
-  "The Mandalorian": 3,
+  "The Mandalorian": 6,
   "滑雪": 3,
   "あつ森": 2,
-  "ILLIT": 4
+  "ILLIT": 4,
+  "A2O LITE": 1,
+  "Vaundy": 1
  },
  "漫威电影": [
   {
@@ -202,6 +204,15 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "張清芳耶誕節曬全家福周杰倫夫婦甜蜜同框",
+   "highlight": "周杰倫夫婦甜蜜同框",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
   }
  ],
  "MMORPG 新作": [
@@ -275,6 +286,24 @@
    "refs": [
     4
    ]
+  },
+  {
+   "headline": "HBO's Harry Potter Negative Review Removed After Critic Was Slammed for Not Watching the Show",
+   "highlight": "Negative Review Removed",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "HBO’s Harry Potter puts kindness and anti-bullying back at the core amid JK Rowling backlash",
+   "highlight": "kindness and anti-bullying",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    8
+   ]
   }
  ],
  "绝区零": [
@@ -316,6 +345,24 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  },
+  {
+   "headline": "ESPN sets The Mandalorian trailer debut on Monday Night Football",
+   "highlight": "trailer debut",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "The Mandalorian: A new rumor suggests there's hope for a Season 4",
+   "highlight": "Season 4",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6
    ]
   }
  ],
@@ -383,6 +430,28 @@
    "weight": "normal",
    "refs": [
     3
+   ]
+  }
+ ],
+ "A2O LITE": [
+  {
+   "headline": "「瞬間移動説」まで…イ・スマンの新ガールズグループA2O LITE、年末授賞式舞台総なめ",
+   "highlight": "年末授賞式舞台総なめ",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
+   ]
+  }
+ ],
+ "Vaundy": [
+  {
+   "headline": "Vaundy、「THE FIRST TAKE」で「しわあわせ」一発撮りパフォーマンス映像公開",
+   "highlight": "「しわあわせ」",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    1
    ]
   }
  ]
