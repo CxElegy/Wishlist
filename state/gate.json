@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-01T05:34:41+00:00",
+ "checked": "2027-01-01T06:32:31+00:00",
  "fired": {
   "at": "2027-01-01T05:34:41+00:00",
   "results": {
@@ -191,74 +191,65 @@
    },
    "items": [
     "A2O LITE",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "Vaundy",
-    "dota2",
     "lib:Ado",
     "lib:King Gnu",
     "lib:Mrs. GREEN APPLE",
+    "lib:【推しの子】",
     "lib:サッカー日本代表",
     "lib:スプラトゥーン3",
-    "lib:モンスターハンターワイルズ",
     "lib:大相撲",
     "lib:大谷翔平",
     "あつ森",
     "チェーンソーマン",
-    "三星手机",
-    "周杰伦",
     "哈利波特剧集",
     "星巴克马克杯",
     "滑雪",
-    "漫威电影",
     "猫用品",
     "绝区零"
    ],
-   "last_batch": "2027-01-01T04:26:22+00:00",
+   "last_batch": "2027-01-01T05:59:21+00:00",
    "last_error": {
     "at": "2026-12-31T23:19:43+00:00",
     "text": "出刊に失敗：unhashable type: 'dict'"
    },
    "need": true,
-   "prog": 251,
+   "prog": 293,
    "prog_day": "2027-01-01",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "dota2",
-    "三星手机",
-    "周杰伦",
-    "漫威电影"
+    "MMORPG 新作",
+    "星巴克马克杯",
+    "猫用品",
+    "绝区零"
    ],
-   "sig": "649841ac7063",
+   "sig": "4119cb81bd2d",
    "token_cap": 1000000,
-   "tokens_today": 411508,
-   "why": "整理待ちの記事 151 件（24 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 467867,
+   "why": "整理待ちの記事 110 件（18 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "チェーンソーマン",
-    "dota2",
-    "哈利波特剧集",
-    "漫威电影",
-    "GTA 6",
-    "あつ森",
-    "Vaundy",
-    "A2O LITE"
-   ],
-   "need": true,
-   "sig": "b6ba67018c26",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
+    "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
     "FROM",
+    "GTA 6",
     "The Mandalorian",
+    "Vaundy",
+    "dota2",
+    "あつ森",
     "ぐでたま",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "漫威电影",
     "绝区零"
    ],
-   "why": "足りない 8 版面（Actions で Python が埋める）・失敗 6 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -719,12 +710,12 @@
    "runs": 12
   },
   "2027-01-01": {
-   "batches": 29,
-   "cr": 7211546,
-   "cw": 377370,
-   "in": 206,
-   "out": 33932,
-   "runs": 8
+   "batches": 35,
+   "cr": 8200615,
+   "cw": 430133,
+   "in": 235,
+   "out": 37499,
+   "runs": 9
   }
  }
 }
