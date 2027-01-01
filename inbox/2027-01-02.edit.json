@@ -49,7 +49,8 @@
   "漫威电影": 26,
   "三星手机": 6,
   "周杰伦": 6,
-  "MMORPG 新作": 4
+  "MMORPG 新作": 4,
+  "dota2": 6
  },
  "漫威电影": [
   {
@@ -199,6 +200,27 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "dota2": [
+  {
+   "headline": "PGL Announces Three Online Dota 2 Tournaments for 2027 With a Total Prize Pool of $3.4 Million",
+   "highlight": "$3.4 Million",
+   "blurb": "PGL announced three online Dota 2 tournaments for 2027 with a total prize pool of $3.4 million.",
+   "weight": "lead",
+   "refs": [
+    2
+   ],
+   "image": "https://players.com.ua/wp-content/uploads/2026/12/photo_2026-12-31_12-35-59-e1798715975486.jpg"
+  },
+  {
+   "headline": "Vulkan in Dota 2: Should You Use It in 2027?",
+   "highlight": "Vulkan",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
    ]
   }
  ]
