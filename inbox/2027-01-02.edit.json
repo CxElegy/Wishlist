@@ -41,6 +41,58 @@
   }
  ],
  "_covered": {
-  "GTA 6": 19
- }
+  "GTA 6": 19,
+  "漫威电影": 16
+ },
+ "漫威电影": [
+  {
+   "headline": "Avengers: Doomsday Fell 68% in Its Second Weekend. That’s a Warning for Disney’s Studio Profits",
+   "highlight": "Fell 68%",
+   "blurb": "Avengers: Doomsday dropped 68% in its second weekend, which is seen as a warning sign for Disney's studio profits.",
+   "weight": "lead",
+   "refs": [
+    15,
+    2,
+    5
+   ],
+   "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-god-emperor-doom.jpg?w=1600&h=900&fit=crop"
+  },
+  {
+   "headline": "《復仇者聯盟 5：末日崛起》高畫質 4K 片源外流、盜版下載滿天飛！疑似是中國電影院出包",
+   "highlight": "4K 片源外流",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    6,
+    7
+   ]
+  },
+  {
+   "headline": "All 39 Marvel Movies Ranked By Rotten Tomatoes Score: ‘Avengers: Doomsday’ Is Among the Worst",
+   "highlight": "Among the Worst",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    13
+   ]
+  },
+  {
+   "headline": "Has Armor Wars Really Been Scrapped? Charting The Troubled MCU Movie's Chaotic Production",
+   "highlight": "Armor Wars",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "X-Men Reboot Writer Details The Movie's Politics And Avengers: Doomsday Scribe Michael Waldron's Rewrite",
+   "highlight": "X-Men Reboot",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10
+   ]
+  }
+ ]
 }
