@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "e763265e3958",
+ "edit_sig": "7e9b7e8957a2",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -682,15 +682,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 6,
-     "source": "K-POP、韓国エンタメニュース、取材レポートならコレポ！",
-     "title": "ユ・ジェソクやキム・ヨンギョンもスタンディングオベーション…「A2O LITE」、芸能界のスターたちも魅了",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXN3FEOUEweW5RazU4N3J6ZXRaY2FOUlRJeFk3T3lzRjJMZHR0aDBWWlE3dmZGNzk2ak56dGdfZFkweWpyZHVKTDZJcw?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -722,6 +713,16 @@
      "image": "https://img2.sbs.co.kr/ops_clip_img/2027/01/01/3512d408-aa5c-43a7-bc1e-2a7e39264a52655w1280.jpg",
      "image_via": "JSON-LD",
      "url": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485466375",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "ユ・ジェソクやキム・ヨンギョンもスタンディングオベーション…「A2O LITE」、芸能界のスターたちも魅了",
+     "highlight": "スタンディングオベーション",
+     "image": "https://korepo.com/wp-content/uploads/2026/12/466854_640.jpg",
+     "image_via": "og:image",
+     "url": "https://korepo.com/archives/1747680",
      "weight": "normal"
     }
    ],
