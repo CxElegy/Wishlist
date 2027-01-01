@@ -2377,6 +2377,57 @@
   "target": 720,
   "v": 3
  },
+ "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-191336.png": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.441,
+  "local": "pics/255ecc6244ee06b5.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    9,
+    9,
+    9,
+    11,
+    8,
+    7,
+    8,
+    7,
+    8,
+    9,
+    10,
+    6
+   ],
+   [
+    3,
+    5,
+    7,
+    9,
+    9,
+    7,
+    9,
+    9,
+    13,
+    12,
+    9,
+    7
+   ]
+  ],
+  "c": "#74746e",
+  "k": null,
+  "p": [
+   0.003,
+   0.12,
+   0.802,
+   0.893
+  ]
+ },
  "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-193532.jpg": {
   "w": 640,
   "h": 359,

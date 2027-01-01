@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "444afe13cdee",
+ "edit_sig": "d07af49824a1",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -510,24 +510,22 @@
    "cover": "https://animalcrossing.nintendo.com/new-horizons/assets/img/share-fb.jpg",
    "facts": [],
    "name": "あつ森",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
-     "date": "2027-01-01",
-     "n": 1,
-     "source": "Howl.Link",
-     "title": "【あつ森】初見プレイ！！今年もよろしく！！！まったりやります！！",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE94NU12U3NYTWVEcFBpNXdmdUdVSjdsQndpQWE0TnE5V3ZUb044aVg5Z1dveEJ3YUdRQTRj?oc=5"
-    },
-    {
+     "blurb": "『あつまれ どうぶつの森』が2,728円に。ゲオ店舗の価格情報。",
      "date": "2026-12-31",
-     "n": 2,
-     "source": "ｄメニューニュース",
-     "title": "『ポケモンレジェンズ Z-A』2,499円、『あつまれ どうぶつの森』2,728円、『マーベルズ ウルヴァリン』『P3R』は2,178円に！ ゲオ店舗＆ストアのブラックフライデーセールは11月21日から",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSko0YzhEdTBUeEdkcmVhWEI5VTNxSlF0MHZjQXRjdUNpT0dhUlB4VE1UTTVjV0RDVWNOZ0NIeE1FOVdrY3RxZWxIZklldXItUF81ekpzU0RKbV96Y19uV1VOMWZCbFdZV0JVWUhxYnZ1cURUMy1jcWwwWmtaeTFQRnpsU3dfbG5LZWZv0gGHAUFVX3lxTFBEaXUzQWRRejVycklhYjhBM3lhY1FWN0Nya3FUNk9CSGU1dHpaYk9jQnRZaUFEVVhpS3kwSWV6VXNEdG8xSF90bG9qYkt1SU1zRHFJZmt2TUx1UEY1ZndLa1FFYmJveFVBYzFHUkFJRkRpaXBBb2VqQ1pwZ3AzbXFucnZjTjdkUQ?oc=5"
+     "headline": "『ポケモンレジェンズ Z-A』2,499円、『あつまれ どうぶつの森』2,728円、『マーベルズ ウルヴァリン』『P3R』は2,178円に！ ゲオ店舗…",
+     "highlight": "『あつまれ どうぶつの森』2,728円",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-191336.png",
+     "image_via": "AI 挑选",
+     "price": {
+      "now": "2,728円"
+     },
+     "url": "https://topics.smt.docomo.ne.jp/article/insidegames/trend/insidegames-191336?page=5",
+     "weight": "lead"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "あつまれ どうぶつの森",
    "theme": {
     "accent": "#9B5A22",
