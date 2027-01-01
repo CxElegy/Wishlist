@@ -1288,12 +1288,6 @@
   "target": 720,
   "v": 3
  },
- "https://contents.oricon.co.jp/upimg/news/2503000/2502498/20261225_163537_p_o_99567519.jpg": {
-  "w": 900,
-  "h": 500,
-  "target": 1280,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/kevin-feige-mcu-marvel-canon-map.webp": {
   "w": 1500,
   "h": 844,
@@ -1472,12 +1466,6 @@
   "w": 1424,
   "h": 800,
   "target": 720,
-  "v": 3
- },
- "https://echoes-prod-storage-504085826346.s3.amazonaws.com/user_data/videos/40582/sections/15ffdb2f89c041cab0965ebae5ca7b27.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 1280,
   "v": 3
  },
  "https://eeo.today/media/wp-content/uploads/2026/12/ZZ9_0292.jpg": {
@@ -1861,12 +1849,6 @@
   "target": 1280,
   "v": 3
  },
- "https://i.guim.co.uk/img/media/182384096282f9a81802039ea81e2be1ac4b81b4/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvZmlsdGVyLXVzLnBuZw&enable=upscale&s=b6a2d4a6eb7cf95360dc691d857eaa0d": {
-  "w": 1200,
-  "h": 630,
-  "target": 1280,
-  "v": 3
- },
  "https://i.iheart.com/v3/re/assets.getty/6b2ff3cdc39d9bdc37890320?ops=gravity(%22north%22),fit(1200,675),quality(65)": {
   "w": 1200,
   "h": 675,
@@ -2218,6 +2200,12 @@
   "w": 1280,
   "h": 720,
   "target": 1280,
+  "v": 3
+ },
+ "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kILVu.img": {
+  "w": 1068,
+  "h": 712,
+  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kILr4.img": {
@@ -3233,12 +3221,6 @@
   "target": 1280,
   "v": 3
  },
- "https://news.dellows.jp/wp-content/uploads/2026/12/1512567_1.jpg": {
-  "w": 1000,
-  "h": 1000,
-  "target": 1280,
-  "v": 3
- },
  "https://news.dellows.jp/wp-content/uploads/2026/12/1875634_1.jpg": {
   "w": 960,
   "h": 1200,
@@ -3681,56 +3663,11 @@
   "target": 720,
   "v": 3
  },
- "https://news.walkerplus.com/article/33564/160123_615.jpg": {
+ "https://news.walkerplus.com/article/188772/1129553_615.jpg": {
   "w": 615,
-  "h": 278,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.57,
-  "local": "pics/23f686cec91d52c3.webp",
-  "out": [
-   1280,
-   579
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    0,
-    0,
-    10,
-    14,
-    14,
-    3,
-    15,
-    19,
-    19,
-    6,
-    0,
-    0
-   ],
-   [
-    9,
-    11,
-    9,
-    8,
-    6,
-    7,
-    13,
-    15,
-    6,
-    5,
-    7,
-    5
-   ]
-  ],
-  "c": "#d8d0cd",
-  "k": null,
-  "p": [
-   0.21,
-   0.0,
-   0.8,
-   0.966
-  ]
+  "h": 871,
+  "target": 720,
+  "v": 3
  },
  "https://news.walkerplus.com/article/40701/210689_615.jpg": {
   "w": 615,
@@ -4906,12 +4843,6 @@
   "target": 720,
   "v": 3
  },
- "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=999&simg=2026121613410507823139bf6e4b2175123208181.jpg": {
-  "w": 1280,
-  "h": 853,
-  "target": 1280,
-  "v": 3
- },
  "https://nypost.com/wp-content/uploads/sites/2/2026/12/153053726.jpg?quality=75&strip=all&w=1024": {
   "w": 1024,
   "h": 682,
@@ -5200,12 +5131,6 @@
   "target": 1280,
   "v": 3
  },
- "https://prcdn.freetls.fastly.net/release_image/5358/732/5358-732-c6a8f5384d19979787eaec52cc7cd869-1754x2481.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
-  "w": 891,
-  "h": 1260,
-  "target": 720,
-  "v": 3
- },
  "https://prcdn.freetls.fastly.net/release_image/73021/275/73021-275-9ccbad0592ed1bad0fa4465970c340d1-1600x928.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260": {
   "w": 1600,
   "h": 928,
@@ -5333,6 +5258,12 @@
  "https://rockstarintel.com/wp-content/uploads/2026/12/Boobie_Ike_02.jpg": {
   "w": 1280,
   "h": 720,
+  "target": 720,
+  "v": 3
+ },
+ "https://s.eximg.jp/exnews/feed/Nijimen/18/Nijimen_0000000000693577/Nijimen_0000000000693577_1.jpg": {
+  "w": 1600,
+  "h": 1600,
   "target": 720,
   "v": 3
  },
@@ -5574,6 +5505,62 @@
   "h": 267,
   "target": 720,
   "v": 3
+ },
+ "https://static.sanyonews.jp/image/article/size1/2/7/2/d/272d9ad6903e75ef2c5c6a80c8175c22_1.jpg": {
+  "w": 640,
+  "h": 360,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.448,
+  "local": "pics/563f126d316eba21.webp",
+  "out": [
+   1280,
+   720
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    7,
+    6,
+    6,
+    9,
+    9,
+    7,
+    5,
+    10,
+    11,
+    12,
+    10,
+    8
+   ],
+   [
+    7,
+    10,
+    9,
+    9,
+    8,
+    6,
+    7,
+    8,
+    9,
+    9,
+    7,
+    10
+   ]
+  ],
+  "c": "#6a7391",
+  "k": [
+   0.732,
+   0.884,
+   0.946,
+   0.962
+  ],
+  "p": [
+   0.453,
+   0.405,
+   0.569,
+   0.688
+  ]
  },
  "https://static.sanyonews.jp/image/article/size1/3/8/7/5/38754397047bc4d9eb63535b31de53ab_1.jpg": {
   "w": 452,
@@ -6165,12 +6152,6 @@
   "w": 800,
   "h": 533,
   "target": 720,
-  "v": 3
- },
- "https://townsquare.media/site/505/files/2026/06/attachment-drakesick2.jpg?w=1200&q=75&format=natural": {
-  "w": 1200,
-  "h": 900,
-  "target": 1280,
   "v": 3
  },
  "https://upload3.inven.co.kr/upload/2026/12/27/bbs/i1634421849884833.jpg?MW=800": {
@@ -7296,6 +7277,52 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.uMt5wOVqPP3HHbanTRZWKA&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.49,
+  "local": "pics/955149bee75de32b.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    0,
+    2,
+    32,
+    27,
+    20,
+    10,
+    1,
+    1,
+    2,
+    2,
+    2
+   ],
+   [
+    1,
+    4,
+    10,
+    14,
+    13,
+    14,
+    12,
+    12,
+    11,
+    2,
+    4,
+    3
+   ]
+  ],
+  "c": "#707883",
+  "k": null,
+  "p": null
+ },
  "https://www.bing.com/th?id=ONUT.ybPZWs4ttTYHGIzrbJI1Bg&pid=News&w=768": {
   "w": 700,
   "h": 393,
@@ -7577,12 +7604,6 @@
   "w": 530,
   "h": 278,
   "target": 720,
-  "v": 3
- },
- "https://www.crank-in.net/img/db/265124222194237_1200.jpg": {
-  "w": 1200,
-  "h": 901,
-  "target": 1280,
   "v": 3
  },
  "https://www.crank-in.net/img/db/267108025175442_1200.jpg": {

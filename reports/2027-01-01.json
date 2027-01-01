@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "1f456cdd9541",
+ "edit_sig": "d395ae71e2bd",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -628,27 +628,8 @@
    "cover": "https://vaundy.jp/og_image.png",
    "facts": [],
    "name": "Vaundy",
-   "pending": [
-    {
-     "date": "2027-01-01",
-     "n": 8,
-     "source": "リアルサウンド",
-     "title": "渡辺美里、ちゃんみな、Vaundy、King Gnu、YOASOBI…記憶に残ったステージ",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00TjBRMzJwWlM2aVFmVmlUekp5c3hSQnpFRl9zRFBVbzdLenFYTU5Rck9nbGUwd1ZSQUN5cjdDMTE3blRPa25oMXItbTNKa3ZIODdndTJRWVJEQXR10gFiQVVfeXFMTld3REpWZ3V4YVktZXdnemcxeDVtSzVENGYzanFxaWpsbEdhR0MtcFFWSlBiZkJLTGJIYjRzQ0tneklPUDdzMTZYQVlzdWRvbHVOVzZObVlKUktfY2Fvd0dFVFE?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
-    {
-     "blurb": "",
-     "date": "2027-01-01",
-     "headline": "Vaundy（バウンディ）が支持される理由とは？人気曲10選からライブや歌詞の魅力まで令和の音楽シーンを牽引するアイコンを解説",
-     "highlight": "",
-     "image": "https://www.thefirsttimes.jp/admin/wp-content/uploads/9000/01/2027-ys-2125-01-1200x630.jpg",
-     "image_via": "og:image",
-     "url": "https://www.thefirsttimes.jp/column/0000950466/",
-     "weight": "hero"
-    },
     {
      "blurb": "2027年元日22時、累計再生2億回超の「しわあわせ」を一発撮りで披露。紅白でも歌った曲。",
      "date": "2026-12-31",
@@ -672,6 +653,16 @@
      "image": "https://news.walkerplus.com/article/1332026/16357072_615.jpg",
      "image_via": "og:image",
      "url": "https://www.walkerplus.com/article/1332026/image16357055.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2027-01-01",
+     "headline": "Vaundy（バウンディ）が支持される理由とは？人気曲10選からライブや歌詞の魅力まで解説",
+     "highlight": "",
+     "image": "https://www.thefirsttimes.jp/admin/wp-content/uploads/9000/01/2027-ys-2125-01-1200x630.jpg",
+     "image_via": "og:image",
+     "url": "https://www.thefirsttimes.jp/column/0000950466/",
      "weight": "normal"
     }
    ],
@@ -951,22 +942,6 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 4,
-     "source": "Daily Express on MSN",
-     "title": "Cat owners urged to look for six telling health signs in their pet's body",
-     "url": "https://www.msn.com/en-gb/lifestyle/other/cat-owners-urged-to-look-for-six-telling-health-signs-in-their-pet-s-body/ar-AA2kIJwM"
-    },
-    {
-     "date": "2026-12-30",
-     "n": 5,
-     "source": "ウォーカープラス",
-     "title": "＜画像2 / 3＞江戸時代の猫ブームを紹介！宮城県の仙台市博物館で「いつだって猫展」開催中",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UQ1AwbnVTaEYxZGRSU25GbTl5T2lKNk01a3BCSEJkQXZXNmxWV1RuSEl4cnhqai1PcWtlNklZVHAxWG1GV3FxMkRZemE2MFItRm5aQXdZSTl4NEYtZkZkRktjRFZvRk9PRi1r?oc=5"
-    }
-   ],
    "section": "生活",
    "stories": [
     {
@@ -978,6 +953,26 @@
      "image_via": "AI 挑选",
      "url": "https://www.walkerplus.com/trend/matome/article/137001/",
      "weight": "lead"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-30",
+     "headline": "江戸時代の猫ブームを紹介！宮城県の仙台市博物館で「いつだって猫展」開催中",
+     "highlight": "いつだって猫展",
+     "image": "https://news.walkerplus.com/article/188772/1129553_615.jpg",
+     "image_via": "og:image",
+     "url": "https://www.walkerplus.com/article/188772/image1129551.html",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2026-12-31",
+     "headline": "Cat owners urged to look for six telling health signs in their pet's body",
+     "highlight": "",
+     "image": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kILVu.img",
+     "image_via": "MSN 接口",
+     "url": "https://www.msn.com/en-gb/lifestyle/other/cat-owners-urged-to-look-for-six-telling-health-signs-in-their-pet-s-body/ar-AA2kIJwM",
+     "weight": "normal"
     }
    ],
    "subtitle": "猫グッズ · 家里两只猫",
@@ -1032,47 +1027,22 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "滑雪",
-   "pending": [
-    {
-     "date": "2027-01-01",
-     "n": 2,
-     "source": "POWDER Magazine",
-     "title": "The Stars Have Spoken: 2026/27 Ski Season Horoscopes Are Here",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2h1VHZHRi1lbXRTbEdKYVhKcFVseUtYOE5NRUtDc1BiMjZ0a2dUdWo3Wm0tNjZkaW82bDNWWHBrc2dTbmVPQkhmcG9UcE9pZ2UxelFwSXRtczRoLWZCUkk0aWZ4NkdBS2hEVzRhT2gzX01FbUJoM2l0dzQ0ZDNWOVRzU2QtcFE?oc=5"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
-   "theme": {
-    "accent": "#D9412B",
-    "alt_accent": "#8EC5E8",
-    "alt_bg": "#14233A",
-    "alt_fg": "#F4F8FB",
-    "bg": "#F4F8FB",
-    "fg": "#14233A",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
    "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
    "facts": [],
    "name": "日本顶级网球赛事",
-   "pending": [
+   "section": "运动",
+   "stories": [
     {
+     "blurb": "ディアナ・シュナイデルが東レPPOで初優勝。「また来年戻ってきたい」とコメント。",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lNzUzS19lcEVzNlBmV2Jna1VSSTZmdXFGY1lDZ3pTMVhlaTJHd082eEZib0Zkb0lvMUZ4MkNPMGRENjItUWVxaGl2NWJUU0pGUktLUmZOcnFBUnBnZ19Sc0RRMnpCOWc?oc=5"
+     "headline": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
+     "highlight": "初優勝",
+     "image": "https://static.sanyonews.jp/image/article/size1/2/7/2/d/272d9ad6903e75ef2c5c6a80c8175c22_1.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.sanyonews.jp/photo/detail?article_id=2014298",
+     "weight": "lead"
     }
    ],
-   "section": "运动",
-   "stories": [],
    "subtitle": "ATP・WTA ツアー 日本開催",
    "theme": {
     "accent": "#D7F03C",
@@ -1132,6 +1102,31 @@
     "bg": "#F7F0E9",
     "fg": "#1E1A18",
     "font": "serif",
+    "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-31",
+    "headline": "待望の雪、福井和泉スキー場オープン 予定から10日遅れ、ゲレンデにぎわう 福井県大野市",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2784751"
+   },
+   "name": "滑雪",
+   "quiet": true,
+   "section": "运动",
+   "status": "",
+   "stories": [],
+   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
+   "theme": {
+    "accent": "#D9412B",
+    "alt_accent": "#8EC5E8",
+    "alt_bg": "#14233A",
+    "alt_fg": "#F4F8FB",
+    "bg": "#F4F8FB",
+    "fg": "#14233A",
+    "font": "sans",
     "split": true
    }
   },
