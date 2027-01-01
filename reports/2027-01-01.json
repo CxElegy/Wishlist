@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "7454dacf69aa",
+ "edit_sig": "e763265e3958",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -363,24 +363,29 @@
    "cover": "http://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
    "facts": [],
    "name": "gelato pique",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "ジェラート ピケとPEANUTSのコラボ10周年を記念した新作コレクション。スヌーピーたちがもこもこルームウェアを着用したデザイン。",
      "date": "2026-12-30",
-     "n": 1,
-     "source": "ウォーカープラス",
-     "title": "画像11 / 56＞ジェラート ピケとPEANUTSコラボ10周年を記念した新作コレクション！スヌーピーたちがもこもこルームウェアを着用したデザインがかわいすぎる",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fdW80UmdFUHNuU2lzTDVQQnUwSkp6dENFN3NCdk1kOEgwRXJTRmFVdjRHcmp0aldDWVpKYUVyRDhaUEpZQ1FSMi1iUXpYeWRzVEQxRTVnalBZb2ZBZlB6U1hNdTVieW9rRzYtbUNR?oc=5"
+     "headline": "ジェラート ピケとPEANUTSコラボ10周年を記念した新作コレクション！スヌーピーたちがもこもこルームウェアを着用したデザインがかわいすぎる",
+     "highlight": "PEANUTSコラボ10周年",
+     "image": "https://news.walkerplus.com/article/1454374/19054615_615.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.walkerplus.com/article/1454374/image19054666.html",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2026-12-30",
-     "n": 2,
-     "source": "ｄメニューニュース",
-     "title": "gelato pique×ジョエル・ロブションのホリデー新作!カシミヤブレンドのルームウェアや寝具が登場",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdWUWMzSnRDSmtpb2VkekxVQ3JJdU5QVUZDaHh5T0tyV20tT1FWRlp0dmZRZjg3UTI0ZjJPSnNTbzVDMzZDLWRwdjA2b28zcXNoV0xGXzZKY0JSazA3YjV5S3Y2RUd3MU1JOUdfQUJWWGFwZmhycDNlS1kza3hyaNIBfEFVX3lxTFA2RjJXekxobi14N1VLbEZ3bEpxb2pIdzZDV2gyWGtfZy0yMzRyVURZVXJ0VGg2WHJlNF92WWN0MlNGT3NMNGF5a3RXN3lCclZPZHdaWEp6ZEVhZFBJVHFhVG5PQURXcmxrS0ZIQkdTMEI2UlpkTzNUSDVnYlk?oc=5"
+     "headline": "gelato pique×ジョエル・ロブションのホリデー新作!カシミヤブレンドのルームウェアや寝具が登場",
+     "highlight": "",
+     "image": "https://img.topics.smt.news.goo.ne.jp/picture/cocotte/m_cocotte-649914.jpg",
+     "image_via": "og:image",
+     "url": "https://topics.smt.docomo.ne.jp/article/cocotte/trend/cocotte-649914?page=2",
+     "weight": "normal"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "ジェラート ピケ · ルームウェア",
    "theme": {
     "accent": "#EE8FA7",
