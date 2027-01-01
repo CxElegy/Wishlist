@@ -261,7 +261,8 @@
   "MMORPG 新作": 2,
   "チェーンソーマン": 2,
   "周杰伦": 3,
-  "gelato pique": 2
+  "gelato pique": 2,
+  "FROM": 1
  },
  "哈利波特剧集": [
   {
@@ -481,6 +482,17 @@
    "weight": "normal",
    "refs": [
     2
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "From Season 4 Ending Explained: Who Dies, What’s Left",
+   "highlight": "Ending Explained",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
    ]
   }
  ]

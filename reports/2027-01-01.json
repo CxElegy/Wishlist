@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "7e9b7e8957a2",
+ "edit_sig": "eab462462f35",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -742,17 +742,19 @@
    "cover": null,
    "facts": [],
    "name": "FROM",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "",
      "date": "2026-12-31",
-     "n": 1,
-     "source": "Digital Boom",
-     "title": "From Season 4 Ending Explained: Who Dies, What’s Left",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BVFJOOXZSXzE4cmZtUV9wV283Y0p4eUhfMVA1M1NBYTNZVUFPeFBFUFRCRUhWdUhUbW1nbVkxaHRXcUdBT3Q1SnVvV3gxc0VKZXEydGFwTmdqdEd4c3FraHZHX2ZEMEpsUUpHRjc1NGJfdw?oc=5"
+     "headline": "From Season 4 Ending Explained: Who Dies, What’s Left",
+     "highlight": "Ending Explained",
+     "image": "https://adigitalboom.com/wp-content/uploads/2026/12/harold-perrineau-at-comic-con-2014.jpg",
+     "image_via": "og:image",
+     "url": "https://adigitalboom.com/culture/from-season-4-ending-explained/",
+     "weight": "lead"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "美剧 · MGM+ 恐怖悬疑",
    "theme": {
     "accent": "#E3B04B",
