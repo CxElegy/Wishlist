@@ -7,7 +7,8 @@
    "weight": "lead",
    "refs": [
     14,
-    6
+    6,
+    34
    ],
    "image": "https://www.pcgames.de/screenshots/original/2026/12/GTA-6-pcgh_artwork61.jpg"
   },
@@ -42,20 +43,30 @@
     "date": "2027-01-07",
     "label": "Take-Two CEO 登場"
    }
+  },
+  {
+   "headline": "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
+   "highlight": "CES 2027",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    32
+   ]
   }
  ],
  "_covered": {
-  "GTA 6": 26,
-  "漫威电影": 26,
-  "三星手机": 6,
+  "GTA 6": 36,
+  "漫威电影": 38,
+  "三星手机": 16,
   "周杰伦": 6,
   "MMORPG 新作": 4,
-  "dota2": 6,
+  "dota2": 10,
   "哈利波特剧集": 5,
   "绝区零": 4,
   "The Mandalorian": 3,
   "滑雪": 3,
-  "あつ森": 2
+  "あつ森": 2,
+  "ILLIT": 4
  },
  "漫威电影": [
   {
@@ -99,12 +110,14 @@
    ]
   },
   {
-   "headline": "X-Men Reboot Writer Details The Movie's Politics And Avengers: Doomsday Scribe Michael Waldron's Rewrite",
-   "highlight": "X-Men Reboot",
+   "headline": "Marvel's $4.4B Box Office Comeback Officially Ends a 7-Year Streak for the MCU",
+   "highlight": "$4.4B",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    10
+    27,
+    32,
+    35
    ]
   }
  ],
@@ -116,7 +129,9 @@
    "weight": "lead",
    "refs": [
     6,
-    3
+    3,
+    7,
+    11
    ],
    "image": "https://www.bing.com/th?id=ONUT._UxMLI-lPDGx8WbfhaQUrA&pid=News&w=630"
   },
@@ -126,7 +141,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    10
    ]
   },
   {
@@ -144,16 +160,17 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    2
+    2,
+    14
    ]
   },
   {
-   "headline": "Samsung has reasons to neglect the Galaxy S27, as 99.6% of the profits came from semiconductors",
-   "highlight": "99.6%",
+   "headline": "Samsung Galaxy S27 Ultra leak: Flat edges, redesigned cameras, bigger battery tipped",
+   "highlight": "Galaxy S27 Ultra leak",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    13
    ]
   }
  ],
@@ -215,7 +232,8 @@
    "blurb": "PGL announced three online Dota 2 tournaments for 2027 with a total prize pool of $3.4 million.",
    "weight": "lead",
    "refs": [
-    2
+    2,
+    7
    ],
    "image": "https://players.com.ua/wp-content/uploads/2026/12/photo_2026-12-31_12-35-59-e1798715975486.jpg"
   },
@@ -335,6 +353,36 @@
     "now": "2,728円"
    },
    "image": "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-191336.png"
+  }
+ ],
+ "ILLIT": [
+  {
+   "headline": "【日本レコード大賞】ILLIT 3年連続出演―｢優秀作品賞｣受賞曲｢It’s Me｣を披露",
+   "highlight": "優秀作品賞",
+   "blurb": "日本レコード大賞で「It’s Me」が優秀作品賞を受賞し、授賞式で披露した。",
+   "weight": "lead",
+   "refs": [
+    1,
+    4
+   ]
+  },
+  {
+   "headline": "HANA・JISOO＆MOMOKA、ILLIT公演にサプライズ登場 会場どよめき＆歓声",
+   "highlight": "サプライズ登場",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  },
+  {
+   "headline": "ILLIT team up with CUTIE STREET for Pokemon song on Japan's 'Kohaku Uta Gassen'",
+   "highlight": "CUTIE STREET",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    3
+   ]
   }
  ]
 }

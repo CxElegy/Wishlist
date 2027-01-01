@@ -1239,12 +1239,6 @@
   "target": 1280,
   "v": 3
  },
- "https://comicbookmovie.com/images/articles/banners/x-men-reboot-writer-details-the-movies-politics-and-avengers-doomsday-scribe-michael-waldrons-rewrite-ab231798.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 720,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/kevin-feige-mcu-marvel-canon-map.webp": {
   "w": 1500,
   "h": 844,
@@ -1767,10 +1761,10 @@
   "target": 1280,
   "v": 3
  },
- "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/cb7d772ed99edc71a73ad8d721f99b08.webp?fit=1200%2C801&ssl=1": {
-  "w": 1200,
-  "h": 801,
-  "target": 720,
+ "https://i0.wp.com/kanstarpress.com/wp-content/uploads/2026/12/bce2f5aaea8114eb06025bf306fd8944.webp?fit=959%2C1200&ssl=1": {
+  "w": 959,
+  "h": 1200,
+  "target": 1280,
   "v": 3
  },
  "https://i0.wp.com/news.qoo-app.com/wp-content/uploads/2026/12/PXL_20261224_060300110.jpg?resize=900%2C506&ssl=1": {
@@ -1963,6 +1957,12 @@
   "target": 720,
   "v": 3
  },
+ "https://images.etnownews.com/thumb/msid-156748223,thumbsize-81940,width-1280,height-720,resizemode-75/156748223.jpg": {
+  "w": 1280,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://images.euronews.com/articles/stories/10/04/82/45/1200x675_cmsv2_dcdd975f-a222-5933-86e8-bd9ab7a2dba6-10048245.jpg": {
   "w": 1200,
   "h": 675,
@@ -2094,12 +2094,6 @@
   "w": 1200,
   "h": 756,
   "target": 1280,
-  "v": 3
- },
- "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kJvMJ.img": {
-  "w": 1200,
-  "h": 675,
-  "target": 720,
   "v": 3
  },
  "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kk9Dm.img": {
@@ -5190,6 +5184,12 @@
   "target": 720,
   "v": 3
  },
+ "https://static.sanyonews.jp/image/article/size1/1/e/0/d/1e0d2095580507b3e9abebc10c592444_1.jpg": {
+  "w": 640,
+  "h": 426,
+  "target": 720,
+  "v": 3
+ },
  "https://static.sanyonews.jp/image/article/size1/2/7/2/d/272d9ad6903e75ef2c5c6a80c8175c22_1.jpg": {
   "w": 640,
   "h": 360,
@@ -5838,57 +5838,6 @@
   "target": 720,
   "v": 3
  },
- "https://tokamachi.yukiguni.town/wp/wp-content/uploads/2026/12/18_original.-800x533-1.jpg": {
-  "w": 800,
-  "h": 533,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.616,
-  "local": "pics/a2a0d2482cca3e8d.webp",
-  "out": [
-   1280,
-   853
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    8,
-    7,
-    9,
-    12,
-    17,
-    12,
-    9,
-    6,
-    10,
-    5,
-    3,
-    3
-   ],
-   [
-    8,
-    7,
-    8,
-    10,
-    9,
-    10,
-    12,
-    15,
-    12,
-    6,
-    3,
-    0
-   ]
-  ],
-  "c": "#878c90",
-  "k": null,
-  "p": [
-   0.345,
-   0.525,
-   0.736,
-   0.732
-  ]
- },
  "https://tokyochips.tokyo/contents/wp-content/uploads/2026/12/fujimikogen_cofuji_fv_7.jpg": {
   "w": 800,
   "h": 533,
@@ -6403,6 +6352,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
   "h": 466,
@@ -6412,6 +6367,12 @@
  "https://www.bing.com/th?id=ONUT.LLR6bYUIF803ej84zszhFw&pid=News&w=650": {
   "w": 451,
   "h": 700,
+  "target": 720,
+  "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.OziStUowpXi1dfwlJ7ceqw&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -7307,12 +7268,6 @@
   "v": 3,
   "blur": 0.378
  },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
-  "w": 1278,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
   "h": 720,
@@ -7501,9 +7456,9 @@
   "target": 720,
   "v": 3
  },
- "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Samsung-Galaxy-S27-bis-Galaxy-S27-Ultra-Preisleak-laut-Industriebericht.jpg": {
-  "w": 2558,
-  "h": 1439,
+ "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TakeTwoGTA6Banner.jpg": {
+  "w": 2000,
+  "h": 1500,
   "target": 720,
   "v": 3
  },
@@ -7708,6 +7663,57 @@
   "h": 675,
   "target": 1280,
   "v": 3
+ },
+ "https://www.yukiguni-journey.jp/wp-content/uploads/2026/01/d9a68610e5d6bfb97f0c8e56898db6b9-800x533.jpg": {
+  "w": 800,
+  "h": 533,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.433,
+  "local": "pics/4ec9a62279bca483.webp",
+  "out": [
+   1280,
+   853
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    6,
+    7,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    9,
+    7
+   ],
+   [
+    0,
+    0,
+    0,
+    4,
+    15,
+    15,
+    10,
+    12,
+    11,
+    12,
+    11,
+    9
+   ]
+  ],
+  "c": "#858ba7",
+  "k": null,
+  "p": [
+   0.304,
+   0.375,
+   0.576,
+   0.555
+  ]
  },
  "https://wx2.sinaimg.cn/orj480/008zFhuJly1ikfor52sksj30k00zk3zi.jpg": {
   "w": 720,
