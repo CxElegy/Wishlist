@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "8335aad39d98",
+ "edit_sig": "b9f3c85b7b48",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -473,31 +473,29 @@
    "cover": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1ad30d58-1079-41ee-bd75-8020a34e0ccb/compose?aspectRatio=1.78&format=webp&width=1200",
    "facts": [],
    "name": "The Mandalorian",
-   "pending": [
+   "section": "影视",
+   "stories": [
     {
+     "blurb": "Promotional T-shirts for The Mandalorian show helmets of Din Djarin, Bo-Katan Kryze, the Armorer, Paz Vizsla, and a new figure that hints at Casca Reeves.",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "Red Five on MSN",
-     "title": "The Mandalorian T-shirts hint at Casca Reeves",
-     "url": "https://www.msn.com/en-us/entertainment/tv/the-mandalorian-t-shirts-hint-at-casca-reeves/vi-AA2kJAMG"
+     "headline": "The Mandalorian T-shirts hint at Casca Reeves",
+     "highlight": "Casca Reeves",
+     "image": "https://www.bing.com/th?id=ONUT.P-eUQm9tuKK_Q9EkKZfZVA&pid=News&w=404",
+     "image_via": "AI 挑选",
+     "url": "https://www.msn.com/en-us/entertainment/tv/the-mandalorian-t-shirts-hint-at-casca-reeves/vi-AA2kJAMG",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 2,
-     "source": "NewsBreak: Local News & Alerts",
-     "title": "Mystery Figure Duos Featuring Mickey & Minnie, Mandalorian & Grogu and More Arrive at Disneyland Resort",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZXVfNmtXMjAySXpvU2JaVjZYdjhRYlQwTzVDT0NoMFIzS3FiOElZYi1uSU9xc1h3THRlSlczeGJsM0p6ck1Ca1U0RXlVZGhEYktJNzlzdHVja1lUazhrbno4Z3dVVjdQWXdLa2RhSVhnZjl3NzJYTVlrY0RxSC10cDJQS3A0S0hsQU9kMWxKTmpHMVVjX0VsSHk0c1dsX0JhejJCcnMzOFdmZDNJRHZyYTllT0xvSXRDeGZRT0pnODFhZjN5YTVEdDNsUUdNdC1Uei1vb1ZHeE1fV3BCOXhld1RoU3RLcUdnd1JjeVYzUVQyQUduVkE?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 3,
-     "source": "Red Five on MSN",
-     "title": "Mandalore the Conqueror and the First Mandalorian Crusaders",
-     "url": "https://www.msn.com/en-us/news/other/mandalore-the-conqueror-and-the-first-mandalorian-crusaders/vi-AA2kz25J"
+     "headline": "Mystery Figure Duos Featuring Mickey & Minnie, Mandalorian & Grogu and More Arrive at Disneyland Resort",
+     "highlight": "Mandalorian & Grogu",
+     "image": "https://img.particlenews.com/img/id/2zBgVC_1HkqtNFB00",
+     "image_via": "og:image",
+     "url": "https://www.newsbreak.com/wdw-news-today-411289059/5048365256498-mystery-figure-duos-featuring-mickey-minnie-mandalorian-grogu-and-more-arrive-at-disneyland-resort",
+     "weight": "normal"
     }
    ],
-   "section": "影视",
-   "stories": [],
    "subtitle": "ザ・マンダロリアン",
    "theme": {
     "accent": "#C9A66B",
