@@ -64,7 +64,8 @@
     24,
     26,
     21,
-    27
+    27,
+    49
    ],
    "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doom-mode-poster-7aba70f68a47d4f6fe6f1aa37cdb7f48.jpeg?w=1600&h=900&fit=crop"
   },
@@ -205,7 +206,8 @@
    "refs": [
     3,
     4,
-    5
+    5,
+    6
    ],
    "image": "https://news.vocofm.com/wp-content/uploads/2026/10/HU6L8GgaIAA57Vg-1024x768.jpeg"
   },
@@ -216,24 +218,40 @@
    "weight": "normal",
    "refs": [
     2,
-    1
+    1,
+    7
+   ]
+  },
+  {
+   "headline": "ILLIT、日本の年末番組席巻…「トップティア」の存在感刻む",
+   "highlight": "「トップティア」",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    12,
+    8,
+    9,
+    10,
+    11,
+    13
    ]
   }
  ],
  "_covered": {
-  "GTA 6": 32,
-  "漫威电影": 43,
+  "GTA 6": 41,
+  "漫威电影": 52,
   "三星手机": 15,
   "A2O LITE": 5,
-  "ILLIT": 5,
+  "ILLIT": 13,
   "哈利波特剧集": 4,
   "绝区零": 7,
-  "dota2": 8,
+  "dota2": 11,
   "The Mandalorian": 2,
   "Vaundy": 6,
   "あつ森": 3,
   "MMORPG 新作": 2,
-  "チェーンソーマン": 2
+  "チェーンソーマン": 2,
+  "周杰伦": 3
  },
  "哈利波特剧集": [
   {
@@ -314,7 +332,8 @@
    "blurb": "ESIC bans Dota 2 players dream and ICQ over match-fixing.",
    "weight": "lead",
    "refs": [
-    1
+    1,
+    10
    ],
    "image": "https://cms-cdn-rg-prod-bemymedia-com.s3.us-east-2.amazonaws.com/cover_esic_36e6d21452.jpg"
   },
@@ -324,7 +343,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    5
+    5,
+    9
    ]
   }
  ],
@@ -401,6 +421,18 @@
    "refs": [
     2
    ]
+  }
+ ],
+ "周杰伦": [
+  {
+   "headline": "影／周董突襲送上〈搖滾聖徒〉驚喜新年禮 超燃快嘴RAP藏「鐵粉級彩蛋」",
+   "highlight": "〈搖滾聖徒〉",
+   "blurb": "周董突襲送上〈搖滾聖徒〉作為新年禮，快嘴RAP中藏有鐵粉級彩蛋。",
+   "weight": "lead",
+   "refs": [
+    3
+   ],
+   "image": "https://i01.ftnn.com.tw/a/26/363/26363161616859689a417c.png"
   }
  ]
 }
