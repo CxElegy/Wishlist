@@ -1964,6 +1964,57 @@
   "target": 720,
   "v": 3
  },
+ "https://image.news.livedoor.com/newsimage/4/9/490ef_230_f49d7c4f_c183230d.jpg": {
+  "w": 400,
+  "h": 381,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.501,
+  "local": "pics/320d82212678de25.webp",
+  "out": [
+   1200,
+   1143
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    18,
+    7,
+    4,
+    8,
+    13,
+    14,
+    12,
+    6,
+    7,
+    11,
+    0
+   ],
+   [
+    3,
+    8,
+    12,
+    10,
+    9,
+    12,
+    15,
+    7,
+    6,
+    13,
+    5,
+    0
+   ]
+  ],
+  "c": "#a1866d",
+  "k": [
+   0.325,
+   0.455,
+   0.71,
+   0.588
+  ],
+  "p": null
+ },
  "https://image.news.livedoor.com/newsimage/stf/1/b/1b52a_1830_16f9a09f_5b985500.jpg": {
   "w": 1200,
   "h": 900,
@@ -3917,13 +3968,6 @@
   "h": 854,
   "target": 1280,
   "v": 3
- },
- "https://news.walkerplus.com/article/65685/367190_615.jpg": {
-  "w": 615,
-  "h": 586,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.34
  },
  "https://news.walkerplus.com/article/66167/369796_615.jpg": {
   "w": 615,

@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "edit_sig": "c60119b10b56",
+ "edit_sig": "a1fcd4e714e6",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -1366,67 +1366,6 @@
    }
   },
   {
-   "cover": null,
-   "facts": [],
-   "name": "滑雪",
-   "pending": [
-    {
-     "date": "2026-12-31",
-     "n": 1,
-     "source": "BACKSIDE SNOWBOARDING MAGAZINE",
-     "title": "HAVE A POWDERFUL NEW YEAR! 2027 – スノーボード専門ウェブメディア",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5kVGg3bW5RYy1wNS1sWGs0N2VLLUE1WXhIdGxyVGI0LWg1aDljR0JjNVZGSUJqRmlDQXF3SWowaFVEN1Jp?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 2,
-     "source": "POWDER Magazine",
-     "title": "The Stars Have Spoken: 2026/27 Ski Season Horoscopes Are Here",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU2h1VHZHRi1lbXRTbEdKYVhKcFVseUtYOE5NRUtDc1BiMjZ0a2dUdWo3Wm0tNjZkaW82bDNWWHBrc2dTbmVPQkhmcG9UcE9pZ2UxelFwSXRtczRoLWZCUkk0aWZ4NkdBS2hEVzRhT2gzX01FbUJoM2l0dzQ0ZDNWOVRzU2QtcFE?oc=5"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
-   "theme": {
-    "accent": "#D9412B",
-    "alt_accent": "#8EC5E8",
-    "alt_bg": "#14233A",
-    "alt_fg": "#F4F8FB",
-    "bg": "#F4F8FB",
-    "fg": "#14233A",
-    "font": "sans",
-    "split": true
-   }
-  },
-  {
-   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
-   "facts": [],
-   "name": "日本顶级网球赛事",
-   "pending": [
-    {
-     "date": "2027-01-01",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "ディアナ・シュナイデルが『東レPPO』初優勝「また来年戻ってきたい」",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lNzUzS19lcEVzNlBmV2Jna1VSSTZmdXFGY1lDZ3pTMVhlaTJHd082eEZib0Zkb0lvMUZ4MkNPMGRENjItUWVxaGl2NWJUU0pGUktLUmZOcnFBUnBnZ19Sc0RRMnpCOWc?oc=5"
-    }
-   ],
-   "section": "运动",
-   "stories": [],
-   "subtitle": "ATP・WTA ツアー 日本開催",
-   "theme": {
-    "accent": "#D7F03C",
-    "alt_accent": "#2E7D32",
-    "alt_bg": "#F5F7F2",
-    "alt_fg": "#1F4E79",
-    "bg": "#1F4E79",
-    "fg": "#F5F7F2",
-    "font": "sans",
-    "split": false
-   }
-  },
-  {
    "cover": "https://fizz-download.playnccdn.com/download/v2/buckets/conti-upload/files/19ddc16eef5-5817c881-4d91-4c54-9b91-a4f984cd5717",
    "facts": [],
    "last": {
@@ -1474,6 +1413,56 @@
     "fg": "#1E1A18",
     "font": "serif",
     "split": true
+   }
+  },
+  {
+   "cover": null,
+   "facts": [],
+   "last": {
+    "date": "2026-12-31",
+    "headline": "待望の雪、福井和泉スキー場オープン 予定から10日遅れ、ゲレンデにぎわう 福井県大野市",
+    "url": "https://www.fukuishimbun.co.jp/articles/-/2784751"
+   },
+   "name": "滑雪",
+   "quiet": true,
+   "section": "运动",
+   "status": "",
+   "stories": [],
+   "subtitle": "日本雪场 · 雪板装备 · 2026-27",
+   "theme": {
+    "accent": "#D9412B",
+    "alt_accent": "#8EC5E8",
+    "alt_bg": "#14233A",
+    "alt_fg": "#F4F8FB",
+    "bg": "#F4F8FB",
+    "fg": "#14233A",
+    "font": "sans",
+    "split": true
+   }
+  },
+  {
+   "cover": "https://www.japanopentennis.com/wta/application/themes/rakuten-open/img/ogp/rakuten_ogp-2.png",
+   "facts": [],
+   "last": {
+    "date": "2026-12-31",
+    "headline": "木下ジャパンオープンテニスに越前リョーマ＆リョーガが！ 錦織圭選手と撮影も",
+    "url": "https://www.crank-in.net/stage/gallery/2_5d/192132"
+   },
+   "name": "日本顶级网球赛事",
+   "quiet": true,
+   "section": "运动",
+   "status": "大阪 WTA250 10/17–25（周末：10/17–18 资格赛、10/24 半决赛、10/25 决赛）· 东京东丽 PPO 10/24–11/1",
+   "stories": [],
+   "subtitle": "ATP・WTA ツアー 日本開催",
+   "theme": {
+    "accent": "#D7F03C",
+    "alt_accent": "#2E7D32",
+    "alt_bg": "#F5F7F2",
+    "alt_fg": "#1F4E79",
+    "bg": "#1F4E79",
+    "fg": "#F5F7F2",
+    "font": "sans",
+    "split": false
    }
   },
   {
