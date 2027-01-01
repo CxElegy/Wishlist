@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "36e5dc178e5a",
+ "edit_sig": "035ef5f8856f",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -132,38 +132,29 @@
    "cover": null,
    "facts": [],
    "name": "MMORPG 新作",
-   "pending": [
+   "section": "游戏",
+   "stories": [
     {
+     "blurb": "FFXI が 25 周年を迎える 2027 年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中。",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "4Gamer.net",
-     "title": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
-     "url": "https://www.4gamer.net/games/005/G000546/20270101006/"
+     "headline": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
+     "highlight": "2027年の運営方針",
+     "image": "https://www.4gamer.net/games/005/G000546/20270101006/SS/002.jpg",
+     "image_via": "AI 挑选",
+     "url": "https://www.4gamer.net/games/005/G000546/20270101006/",
+     "weight": "lead"
     },
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 2,
-     "source": "Sportskeeda",
-     "title": "Biggest 2027 MMO updates to look forward to",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sTEFzUHR4ZmtFaW1rMnpsMWp4VmFUUmMyZWlVbE00MW1DaW13WVJDOC1mc3pnRWlsMlF5bkY3UmFXUXJWR21KcHEycTlWT1B0dmhwdHNISFh6LVgtaEkxNE5uVTBHMWgySlZDWl9YWl9JdGJxWDQ3bQ?oc=5"
-    },
-    {
-     "date": "2027-01-01",
-     "n": 3,
-     "source": "게임메카",
-     "title": "New game revealed where players buy long-abandoned MMORPG accounts for profit",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tRmx4cFRvYVpkX1NFLUZxU1lUekdIeUpmbk1nT0JlR0pPZ290QkV0TTMydWNLT0RBb1JWWVdSVGlVeUdxWXgydzJqR2U0LXFsNXlOeWJITjMtQQ?oc=5"
-    },
-    {
-     "date": "2026-12-29",
-     "n": 4,
-     "source": "게임메카",
-     "title": "[MMORPG 추천] 제우스 오만의 신 서사시 확장 및 크리스마스 이벤트 소식",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSSE5yV09RUVBHZG90Ykp1clZrWTRYbUxtdEpQX0lpbEJJM2c0eEphTEhwOEEyUFZrUXRpM0N1ZVBnbURNbEZDV1FsVkR5NFcyS2ZVSGIzRjZTSUlfaUY3cFdldTJOa0F2Y18yOXpfNXhqb3kxWXE2R2IteUpRUTg?oc=5"
+     "headline": "Biggest 2027 MMO updates to look forward to",
+     "highlight": "2027 MMO",
+     "image": "https://staticg.sportskeeda.com/editor/2027/01/0b97a-17988098733083-1920.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sportskeeda.com/mmo/biggest-2027-mmo-updates-look-forward",
+     "weight": "normal"
     }
    ],
-   "section": "游戏",
-   "stories": [],
    "subtitle": "近期上线 · 测试 · 新公布的网游",
    "theme": {
     "accent": "#E3B341",

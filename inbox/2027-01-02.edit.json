@@ -44,7 +44,8 @@
   "GTA 6": 19,
   "漫威电影": 16,
   "三星手机": 6,
-  "周杰伦": 6
+  "周杰伦": 6,
+  "MMORPG 新作": 4
  },
  "漫威电影": [
   {
@@ -173,6 +174,27 @@
    "weight": "normal",
    "refs": [
     4
+   ]
+  }
+ ],
+ "MMORPG 新作": [
+  {
+   "headline": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
+   "highlight": "2027年の運営方針",
+   "blurb": "FFXI が 25 周年を迎える 2027 年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "https://www.4gamer.net/games/005/G000546/20270101006/SS/002.jpg"
+  },
+  {
+   "headline": "Biggest 2027 MMO updates to look forward to",
+   "highlight": "2027 MMO",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
    ]
   }
  ]
