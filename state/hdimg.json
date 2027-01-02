@@ -1314,12 +1314,6 @@
   ],
   "p": null
  },
- "https://d.player.one/en/full/230497/zenless-zone-zero-snap-tracking-hot-topics.jpg": {
-  "w": 1920,
-  "h": 1080,
-  "target": 720,
-  "v": 3
- },
  "https://d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/a7fee3b4-b41a-4baf-b959-f240fb246871.jpg": {
   "w": 1024,
   "h": 682,
@@ -1540,12 +1534,6 @@
  "https://foro3d.com/2026/diciembre/imagenes/el-galaxy-s27-pro-compartiria-panel-oled-m16-y-marcos-finos-con-el-s27.webp": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
-  "v": 3
- },
- "https://fpimgs.s3.ap-southeast-1.amazonaws.com/uul/2026/12/30/6b348dd1f043b4.77441125.jpg": {
-  "w": 637,
-  "h": 637,
   "target": 720,
   "v": 3
  },
@@ -5920,12 +5908,6 @@
   "target": 720,
   "v": 3
  },
- "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-god-emperor-doom.jpg?q=70&fit=crop&w=1200&h=628&dpr=1": {
-  "w": 1200,
-  "h": 628,
-  "target": 720,
-  "v": 3
- },
  "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-god-emperor-doom.jpg?w=1600&h=900&fit=crop": {
   "w": 1600,
   "h": 900,
@@ -6645,6 +6627,12 @@
   "k": null,
   "p": null
  },
+ "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
   "h": 466,
@@ -6656,6 +6644,62 @@
   "h": 700,
   "target": 720,
   "v": 3
+ },
+ "https://www.bing.com/th?id=ONUT.N_sJl65MLbQGFiFDSY_eBw&pid=News&w=1200": {
+  "w": 700,
+  "h": 393,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.469,
+  "local": "pics/9145e960f2779018.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    6,
+    12,
+    12,
+    13,
+    8,
+    5,
+    10,
+    11,
+    9,
+    5,
+    6
+   ],
+   [
+    3,
+    10,
+    13,
+    14,
+    13,
+    12,
+    11,
+    9,
+    3,
+    3,
+    5,
+    5
+   ]
+  ],
+  "c": "#947a7c",
+  "k": [
+   0.854,
+   0.899,
+   0.922,
+   1.0
+  ],
+  "p": [
+   0.013,
+   0.0,
+   0.874,
+   1.0
+  ]
  },
  "https://www.bing.com/th?id=ONUT.P-eUQm9tuKK_Q9EkKZfZVA&pid=News&w=404": {
   "w": 404,
@@ -6754,6 +6798,12 @@
    1.0
   ]
  },
+ "https://www.bing.com/th?id=ONUT.SnGjZQlGg4YFcDmkdMVTbg&pid=News&w=768": {
+  "w": 700,
+  "h": 393,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.TN_gbyvG5mKyTtnbwUy6kg&pid=News&w=400": {
   "w": 400,
   "h": 225,
@@ -6813,8 +6863,48 @@
  "https://www.bing.com/th?id=ONUT.VHDVTHpvAknoY-IQM0NqOw&pid=News&w=960": {
   "w": 700,
   "h": 393,
-  "target": 720,
-  "v": 3
+  "target": 1280,
+  "v": 3,
+  "blur": 0.536,
+  "local": "pics/dad5e492af8c5adf.webp",
+  "out": [
+   1280,
+   719
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    4,
+    12,
+    9,
+    7,
+    10,
+    11,
+    12,
+    7,
+    8,
+    10,
+    6,
+    3
+   ],
+   [
+    8,
+    9,
+    9,
+    6,
+    7,
+    5,
+    10,
+    17,
+    18,
+    9,
+    3,
+    0
+   ]
+  ],
+  "c": "#817184",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.VNg__VUDjpzmHHK5sSMMcQ&pid=News&w=768": {
   "w": 700,
@@ -7026,6 +7116,12 @@
    0.734,
    0.886
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.lSXMyDwasG9biiIc4exSaQ&pid=News&w=669": {
+  "w": 669,
+  "h": 690,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.omuJPaKWowZqgdbZe6MmdQ&pid=News&w=1024": {
   "w": 700,
@@ -7606,12 +7702,6 @@
   "target": 1280,
   "v": 3,
   "blur": 0.378
- },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
-  "w": 1278,
-  "h": 720,
-  "target": 720,
-  "v": 3
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
