@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "446328de1148",
+ "edit_sig": "0d71cb409f80",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -922,15 +922,6 @@
    "cover": null,
    "facts": [],
    "name": "A2O LITE",
-   "pending": [
-    {
-     "date": "2027-01-01",
-     "n": 2,
-     "source": "TV리포트",
-     "title": "A2O LITE, 가요대제전서 보아 데뷔곡 커버…A2O SOUL은 더블 타이틀",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oUkdBZXp2V3hOUlhoRVViaFhQYTFaM2ZldFJScy1Gd3hXMEhFUk5qYnp4R3MtN3FTMVFRZFZybFRyZUJDUEViSEFGTU51QlhSZDZycmRR?oc=5"
-    }
-   ],
    "section": "演出",
    "stories": [
     {
@@ -941,6 +932,16 @@
      "image": "https://www.chosun.com/resizer/v2/HAZGENDDHE2WENRWMFTGMN3EMI.png?auth=1baf0ed43082e690ceb583005a1566c6159494f1bf1a654a01869b46120bd04c&width=650&height=341&smart=true",
      "image_via": "og:image",
      "url": "https://www.chosun.com/jp-entame/entame-topics/2027/01/01/MJIQIIZRIBBFTDWT6ODJYEE6UA/",
+     "weight": "normal"
+    },
+    {
+     "blurb": "",
+     "date": "2027-01-01",
+     "headline": "A2O LITE, 가요대제전서 보아 데뷔곡 커버…A2O SOUL은 더블 타이틀",
+     "highlight": "",
+     "image": "https://img.tvreportcdn.de/cms-content/uploads/2027/01/01/de940899-c0c0-49c8-93cb-aa64deb24a4e.jpg",
+     "image_via": "og:image",
+     "url": "https://www.tvreport.co.kr/articles/2309480",
      "weight": "normal"
     }
    ],
