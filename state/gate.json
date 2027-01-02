@@ -1,6 +1,6 @@
 {
  "changed": true,
- "checked": "2027-01-02T09:34:16+00:00",
+ "checked": "2027-01-02T10:29:52+00:00",
  "fired": {
   "at": "2027-01-02T09:34:16+00:00",
   "results": {
@@ -195,66 +195,60 @@
    "items": [
     "Astrae Oratio",
     "FROM",
-    "GTA 6",
-    "ILLIT",
     "MMORPG 新作",
     "The Mandalorian",
-    "dota2",
-    "lib:King Gnu",
-    "lib:Mrs. GREEN APPLE",
-    "lib:【推しの子】",
-    "lib:サッカー日本代表",
-    "lib:大相撲",
-    "lib:大谷翔平",
-    "lib:星野源",
-    "lib:転生したら剣でした 第2期",
+    "lib:BTS",
+    "lib:FINAL FANTASY VII REBIRTH",
+    "lib:ONE PIECE",
+    "lib:キャンプ",
+    "lib:コーヒー",
+    "lib:ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ",
+    "lib:ラーメン",
+    "lib:世界最強の魔女、始めました",
     "チェーンソーマン",
     "三星手机",
-    "周杰伦",
     "哈利波特剧集",
-    "漫威电影",
     "绝区零"
    ],
-   "last_batch": "2027-01-02T08:33:44+00:00",
+   "last_batch": "2027-01-02T09:40:32+00:00",
    "last_error": {},
    "need": true,
-   "prog": 315,
+   "prog": 346,
    "prog_day": "2027-01-02",
    "ripe": [
-    "GTA 6",
-    "ILLIT",
-    "dota2",
-    "周杰伦",
-    "漫威电影"
+    "Astrae Oratio",
+    "FROM",
+    "チェーンソーマン",
+    "哈利波特剧集",
+    "绝区零"
    ],
-   "sig": "1e9a960d6f6f",
+   "sig": "3317ef3356f5",
    "token_cap": 1000000,
-   "tokens_today": 503630,
-   "why": "整理待ちの記事 131 件（21 版面・AI 編集まで版面に載らない）"
+   "tokens_today": 552888,
+   "why": "整理待ちの記事 102 件（16 版面・AI 編集まで版面に載らない）"
   },
   "emblem": {
    "claude": false,
-   "items": [
-    "dota2",
-    "漫威电影",
-    "FROM",
-    "GTA 6",
-    "The Mandalorian",
-    "绝区零"
-   ],
-   "need": true,
-   "sig": "56f4db551237",
+   "items": [],
+   "need": false,
+   "sig": "b1312ab4623e",
    "waiting": [
     "A2O LITE",
     "Astrae Oratio",
     "BLEACH Mirrors High",
+    "FROM",
+    "GTA 6",
+    "The Mandalorian",
     "Vaundy",
+    "dota2",
     "あつ森",
     "ぐでたま",
     "チェーンソーマン",
-    "哈利波特剧集"
+    "哈利波特剧集",
+    "漫威电影",
+    "绝区零"
    ],
-   "why": "足りない 6 版面（Actions で Python が埋める）・失敗 8 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
+   "why": "失敗 14 版面は材料待ち（新しい記事・手がかり・規則の版が変わったらすぐ）"
   },
   "photos": {
    "claude": true,
@@ -723,12 +717,12 @@
    "runs": 14
   },
   "2027-01-02": {
-   "batches": 28,
-   "cr": 10078323,
-   "cw": 463013,
-   "in": 285,
-   "out": 40332,
-   "runs": 9
+   "batches": 29,
+   "cr": 10624071,
+   "cw": 509920,
+   "in": 302,
+   "out": 42666,
+   "runs": 10
   }
  }
 }
