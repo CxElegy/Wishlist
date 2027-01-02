@@ -747,12 +747,6 @@
   "target": 720,
   "v": 3
  },
- "https://backside.jp/wp-content/uploads/2027/01/BACKSIDE_2027_Aligned.jpg": {
-  "w": 1280,
-  "h": 660,
-  "target": 720,
-  "v": 3
- },
  "https://bgn2018media.s3.amazonaws.com/wp-content/uploads/2026/12/25154423/image-1d068f56.png": {
   "w": 750,
   "h": 500,
@@ -825,6 +819,12 @@
  "https://businessupturn.com/uploads/media/1798612154670-s31v1t-1005froms04-aa85443-e1791991230699.webp": {
   "w": 1200,
   "h": 675,
+  "target": 1280,
+  "v": 3
+ },
+ "https://cancam.jp/wp-content/uploads/2026/12/26/DCE5AC02-E398-49CC-9FD2-4006044E1E42.jpeg": {
+  "w": 1280,
+  "h": 900,
   "target": 1280,
   "v": 3
  },
@@ -1846,12 +1846,6 @@
   "target": 1280,
   "v": 3
  },
- "https://image.enuchi.jp/upload/20261225/images/thumb_kedama_furusato.jpg": {
-  "w": 1280,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://image.news.livedoor.com/newsimage/stf/2/3/235b3_1682_dce80d77_204701f0.jpg": {
   "w": 1200,
   "h": 900,
@@ -2325,6 +2319,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://img.particlenews.com/img/id/3IworF_1IcYMbQ100": {
+  "w": 960,
+  "h": 504,
+  "target": 720,
+  "v": 3
+ },
  "https://img.particlenews.com/img/id/3LgVsI_1IQoaUhy00": {
   "w": 960,
   "h": 540,
@@ -2651,6 +2651,12 @@
   "w": 1200,
   "h": 593,
   "target": 1280,
+  "v": 3
+ },
+ "https://img.tvreportcdn.de/cms-content/uploads/2027/01/01/de940899-c0c0-49c8-93cb-aa64deb24a4e.jpg": {
+  "w": 1000,
+  "h": 841,
+  "target": 720,
   "v": 3
  },
  "https://img.vocus.cc/6J1h9eNqTwHRDyx4EFMHQLCqz7mTXAtHWrG6bsf64PE/w:1200/el:1/f:png/plain/https://images.vocus.cc/94d21b7c-1ea3-4a88-a3c4-763c6b707776.png": {
@@ -3046,6 +3052,12 @@
   "w": 1312,
   "h": 875,
   "target": 1280,
+  "v": 3
+ },
+ "https://mtnweekly.com/wp-content/uploads/2027/01/ThirtyTwo-T32M-5-2.jpg": {
+  "w": 1200,
+  "h": 780,
+  "target": 720,
   "v": 3
  },
  "https://n.sinaimg.cn/front20261225ac/291/w765h326/20261225/c4b2-60a2814f2bb51cff323f53bd4f7ecebb.jpg": {
@@ -4778,6 +4790,13 @@
   "v": 3,
   "blur": 0.305
  },
+ "https://portal.auone.jp/media/thumbnails/2026/12/27/https___news_jp_i_1509907074537947685_w600.webp": {
+  "w": 600,
+  "h": 331,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.362
+ },
  "https://portal.auone.jp/media/thumbnails/2026/12/29/59167_w1200.webp": {
   "w": 1200,
   "h": 900,
@@ -5027,12 +5046,6 @@
  "https://s.yimg.com/lo/mysterio/api/d44e4b275c7a95d2813a32e364ff53c076c375f8ba09bd85af193e858f8cf2c0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_guide_826%2Fa1007adbf749e0e14c7b678d44fc9821.jpg": {
   "w": 1200,
   "h": 675,
-  "target": 1280,
-  "v": 3
- },
- "https://s3.ap-south-1.amazonaws.com/static.dynamitenews.com/wp-content/uploads/2026/12/Phone.jpg": {
-  "w": 1280,
-  "h": 720,
   "target": 1280,
   "v": 3
  },
@@ -6014,6 +6027,12 @@
   "target": 720,
   "v": 3
  },
+ "https://virus.hr/storage/15334/conversions/daniel-vavra-sam-izraduje-rpg-uz-pomoc-ai-ja-hero-hero.webp": {
+  "w": 1600,
+  "h": 840,
+  "target": 720,
+  "v": 3
+ },
  "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/01/1798804073585_img_d2a9eb18.jpeg": {
   "w": 1200,
   "h": 630,
@@ -6123,6 +6142,12 @@
    0.547,
    0.397
   ]
+ },
+ "https://www.a90skid.com/wp-content/uploads/2027/01/production-post-1798850739.jpg": {
+  "w": 1920,
+  "h": 1080,
+  "target": 720,
+  "v": 3
  },
  "https://www.allkpop.com/og-image/upload/2026/12/content/300112/web_data/_1798611150_il-hdr.jpg": {
   "w": 1200,
@@ -6333,6 +6358,12 @@
   "target": 720,
   "v": 3
  },
+ "https://www.bing.com/th?id=ONUT.8QC4LWOHZUo83SBbV-RGag&pid=News&w=640": {
+  "w": 640,
+  "h": 477,
+  "target": 720,
+  "v": 3
+ },
  "https://www.bing.com/th?id=ONUT.8gsoVbA0mJZwrMsKYPAvLw&pid=News&w=1024": {
   "w": 700,
   "h": 393,
@@ -6420,12 +6451,6 @@
   "target": 720,
   "v": 3
  },
- "https://www.bing.com/th?id=ONUT.G31861bpv0vRQgv5WFtsqg&pid=News&w=768": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.GVzhiv-NBKI3gjq3YkyldQ&pid=News&w=960": {
   "w": 700,
   "h": 393,
@@ -6477,12 +6502,6 @@
   "c": "#3a3d28",
   "k": null,
   "p": null
- },
- "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
-  "w": 700,
-  "h": 394,
-  "target": 720,
-  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
@@ -6927,6 +6946,52 @@
    0.914,
    0.963
   ]
+ },
+ "https://www.bing.com/th?id=ONUT.p0tJzdUxaYf2u0xqCXVY9Q&pid=News&w=1080": {
+  "w": 700,
+  "h": 442,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.434,
+  "local": "pics/ee0e8243869e5fd3.webp",
+  "out": [
+   1280,
+   808
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    0,
+    8,
+    16,
+    19,
+    16,
+    14,
+    10,
+    5,
+    2,
+    4,
+    4,
+    2
+   ],
+   [
+    4,
+    9,
+    13,
+    15,
+    16,
+    13,
+    9,
+    10,
+    3,
+    3,
+    3,
+    3
+   ]
+  ],
+  "c": "#d8d2dd",
+  "k": null,
+  "p": null
  },
  "https://www.bing.com/th?id=ONUT.qd034zcyWwsUZBFY7eZRMA&pid=News&w=500": {
   "w": 500,
@@ -7393,6 +7458,12 @@
   "target": 1280,
   "v": 3,
   "blur": 0.378
+ },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
+  "w": 1278,
+  "h": 720,
+  "target": 720,
+  "v": 3
  },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
