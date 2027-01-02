@@ -73,7 +73,9 @@
   "gelato pique": 1,
   "ぐでたま": 1,
   "チェーンソーマン": 4,
-  "FROM": 1
+  "FROM": 1,
+  "星巴克马克杯": 1,
+  "猫用品": 1
  },
  "漫威电影": [
   {
@@ -621,6 +623,30 @@
    "refs": [
     1
    ]
+  }
+ ],
+ "星巴克马克杯": [
+  {
+   "headline": "スターバックス「ロースタリー 東京」ホリデーコレクション グリッター輝くボトルやブーツ型マグが勢ぞろい",
+   "highlight": "ブーツ型マグ",
+   "blurb": "ロースタリー 東京のホリデーコレクションに、グリッターが輝くボトルやブーツ型のマグが登場。",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "スターバックス「ロースタリー 東京」ホリデーコレクション グリッター輝くボトルやブーツ型マグが勢ぞろい"
+  }
+ ],
+ "猫用品": [
+  {
+   "headline": "Veterinarian Na Yeong-sik outlines three criteria for being a good cat owner",
+   "highlight": "three criteria",
+   "blurb": "",
+   "weight": "lead",
+   "refs": [
+    1
+   ],
+   "image": "Veterinarian Na Yeong-sik outlines three criteria for being a good cat owner"
   }
  ]
 }

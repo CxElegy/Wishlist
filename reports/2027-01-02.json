@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "edit_sig": "817f3cd5c6dd",
+ "edit_sig": "93637b0d4b2b",
  "items": [
   {
    "cover": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz",
@@ -967,17 +967,19 @@
    "cover": "https://d3vgbguy0yofad.cloudfront.net/images/og/logo.png",
    "facts": [],
    "name": "星巴克马克杯",
-   "pending": [
+   "section": "好物",
+   "stories": [
     {
+     "blurb": "ロースタリー 東京のホリデーコレクションに、グリッターが輝くボトルやブーツ型のマグが登場。",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "山陽新聞",
-     "title": "スターバックス「ロースタリー 東京」ホリデーコレクション グリッター輝くボトルやブーツ型マグが勢ぞろい",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmNE5pbGlvT1BNSmJPTVpOdlJ0Z0Rxa3B1RWNkYWY4bTFhcGw2WkRxajItemV2c2JHODJyMUpSZTdIX3MyNVFndXFzN1pyU2ZfSXk4WGdlbDhsYkxh?oc=5"
+     "headline": "スターバックス「ロースタリー 東京」ホリデーコレクション グリッター輝くボトルやブーツ型マグが勢ぞろい",
+     "highlight": "ブーツ型マグ",
+     "image": "https://static.sanyonews.jp/image/article/size1/1/7/2/b/172bb3ef846fa95e47ba417cadfcae4e_1.jpg",
+     "image_via": "og:image",
+     "url": "https://www.sanyonews.jp/article/2011976?kw=2024",
+     "weight": "lead"
     }
    ],
-   "section": "好物",
-   "stories": [],
    "subtitle": "スターバックス マグ · 日本优先 · 海外好设计",
    "theme": {
     "accent": "#00704A",
@@ -994,17 +996,19 @@
    "cover": null,
    "facts": [],
    "name": "猫用品",
-   "pending": [
+   "section": "生活",
+   "stories": [
     {
+     "blurb": "",
      "date": "2027-01-01",
-     "n": 1,
-     "source": "www.famtimes.co.kr",
-     "title": "Veterinarian Na Yeong-sik outlines three criteria for being a good cat owner",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5URG5WSFpjVUpUTHo5RkY2ZlN3eFA5cWFZcGNfbTZCMzdBTjRYOHNFNDg0Zmxhb1ppLXJ0X0tLNUJvdFpFdUJLRlFHMWotcV8xNklaWHFOTEhQNHJwTFhBQnRLY0dVUTBpa2RwQ3BaZHpBUQ?oc=5"
+     "headline": "Veterinarian Na Yeong-sik outlines three criteria for being a good cat owner",
+     "highlight": "three criteria",
+     "image": "https://img.famtimes.co.kr/famtimes/2027/01/d9818f7b-49a1-464d-96a3-376187c028a4-76b2095a-og16x9.webp",
+     "image_via": "og:image",
+     "url": "https://www.famtimes.co.kr/en/news/articleView.html?idxno=708164",
+     "weight": "lead"
     }
    ],
-   "section": "生活",
-   "stories": [],
    "subtitle": "猫グッズ · 家里两只猫",
    "theme": {
     "accent": "#E8875B",
