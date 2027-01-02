@@ -65,8 +65,8 @@
   "周杰伦": 23,
   "MMORPG 新作": 7,
   "dota2": 22,
-  "哈利波特剧集": 15,
-  "绝区零": 10,
+  "哈利波特剧集": 16,
+  "绝区零": 12,
   "The Mandalorian": 6,
   "滑雪": 7,
   "あつ森": 3,
@@ -75,10 +75,11 @@
   "Vaundy": 2,
   "gelato pique": 1,
   "ぐでたま": 1,
-  "チェーンソーマン": 4,
-  "FROM": 1,
+  "チェーンソーマン": 5,
+  "FROM": 3,
   "星巴克马克杯": 1,
-  "猫用品": 1
+  "猫用品": 1,
+  "Astrae Oratio": 1
  },
  "漫威电影": [
   {
@@ -386,10 +387,24 @@
  ],
  "绝区零": [
   {
+   "headline": "『ゼンゼロ』新S級キャラ「セシリア」「ユージー」のプレイ映像が解禁、世界観紹介PV「旧都再建計画」では新キャラ7人のビジュアルが一挙公開",
+   "highlight": "Ver.3.5「われらの時代に」は2027年1月13日に配信",
+   "blurb": "新S級キャラのプレイ映像とPV「旧都再建計画」が公開。Ver.3.5「われらの時代に」は2027年1月13日配信。",
+   "weight": "hero",
+   "refs": [
+    12,
+    11
+   ],
+   "event": {
+    "date": "2027-01-13",
+    "label": "Ver.3.5配信"
+   }
+  },
+  {
    "headline": "66억 폴리크롬 분배부터 로빈 무료 획득까지 '젠존제', 2027년 첫 업데이트 예고",
    "highlight": "2027년 첫 업데이트",
    "blurb": "'젠존제'(절구영) 2027년 첫 업데이트 예고. 66억 폴리크롬 분배와 로빈 무료 획득 등이 포함된다.",
-   "weight": "lead",
+   "weight": "normal",
    "refs": [
     3,
     5
@@ -667,6 +682,15 @@
    "refs": [
     1
    ]
+  },
+  {
+   "headline": "From Season 5 Officially Confirms 2027 Release With Massive New Update",
+   "highlight": "2027 Release",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
   }
  ],
  "星巴克马克杯": [
@@ -691,6 +715,17 @@
     1
    ],
    "image": "https://img.famtimes.co.kr/famtimes/2027/01/d9818f7b-49a1-464d-96a3-376187c028a4-76b2095a-og16x9.webp"
+  }
+ ],
+ "Astrae Oratio": [
+  {
+   "headline": "[엔씨 TGS] 아스트라에 오라티오 “아니메, 오타쿠 감성 제대로 저격”",
+   "highlight": "",
+   "blurb": "엔씨소프트가 TGS에서 선보인 아스트라에 오라티오에 대한 현장 반응 기사.",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
   }
  ]
 }
