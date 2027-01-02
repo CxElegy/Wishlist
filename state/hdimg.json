@@ -1239,12 +1239,6 @@
   "target": 1280,
   "v": 3
  },
- "https://comicbookmovie.com/images/articles/banners/has-armor-wars-really-been-scrapped-charting-the-troubled-mcu-movies-chaotic-production-ab231796.jpg": {
-  "w": 1600,
-  "h": 900,
-  "target": 1280,
-  "v": 3
- },
  "https://cosmicbook.news/wp-content/uploads/2026/12/kevin-feige-mcu-marvel-canon-map.webp": {
   "w": 1500,
   "h": 844,
@@ -1531,6 +1525,12 @@
   "target": 720,
   "v": 3
  },
+ "https://fpimgs.s3.ap-southeast-1.amazonaws.com/uul/2026/12/30/6b348dd1f043b4.77441125.jpg": {
+  "w": 637,
+  "h": 637,
+  "target": 720,
+  "v": 3
+ },
  "https://gamerheadlines.com/wp-content/uploads/2026/12/gta-6-bulletproof-cars-police-shootout-cover.jpg": {
   "w": 1920,
   "h": 1080,
@@ -1701,6 +1701,12 @@
   "target": 1280,
   "v": 3
  },
+ "https://hawk.live/storage/images/posts/botafogo-esports-dota-2-25665.jpg": {
+  "w": 1200,
+  "h": 628,
+  "target": 720,
+  "v": 3
+ },
  "https://hawk.live/storage/images/posts/dota2-frug-1200x628-25640.jpg": {
   "w": 1200,
   "h": 628,
@@ -1863,57 +1869,6 @@
   "h": 720,
   "target": 1280,
   "v": 3
- },
- "https://image.news.livedoor.com/newsimage/d/8/d832e_230_cbbfe831_78aa7b4b.jpg": {
-  "w": 400,
-  "h": 299,
-  "target": 1280,
-  "v": 3,
-  "blur": 0.659,
-  "local": "pics/e69d74b3c1924334.webp",
-  "out": [
-   1200,
-   897
-  ],
-  "why": "看不清",
-  "m": [
-   [
-    2,
-    7,
-    7,
-    7,
-    13,
-    14,
-    11,
-    11,
-    10,
-    11,
-    6,
-    1
-   ],
-   [
-    0,
-    5,
-    6,
-    9,
-    10,
-    12,
-    13,
-    10,
-    12,
-    9,
-    7,
-    6
-   ]
-  ],
-  "c": "#c7ab82",
-  "k": [
-   0.767,
-   0.455,
-   0.837,
-   0.574
-  ],
-  "p": null
  },
  "https://image.news.livedoor.com/newsimage/stf/2/3/235b3_1682_dce80d77_204701f0.jpg": {
   "w": 1200,
@@ -3835,6 +3790,57 @@
   "target": 1280,
   "v": 3,
   "blur": 0.34
+ },
+ "https://news.walkerplus.com/article/66167/369796_615.jpg": {
+  "w": 615,
+  "h": 461,
+  "target": 1280,
+  "v": 3,
+  "blur": 0.582,
+  "local": "pics/f5fa9f1a3909de2a.webp",
+  "out": [
+   1280,
+   959
+  ],
+  "why": "看不清",
+  "m": [
+   [
+    2,
+    7,
+    7,
+    7,
+    13,
+    14,
+    11,
+    11,
+    10,
+    11,
+    6,
+    1
+   ],
+   [
+    0,
+    5,
+    6,
+    9,
+    10,
+    12,
+    13,
+    10,
+    12,
+    9,
+    7,
+    6
+   ]
+  ],
+  "c": "#c8ac83",
+  "k": [
+   0.74,
+   0.444,
+   0.84,
+   0.579
+  ],
+  "p": null
  },
  "https://news.walkerplus.com/article/69154/387994_615.jpg": {
   "w": 615,
@@ -6293,12 +6299,6 @@
   "v": 3,
   "blur": 0.357
  },
- "https://www.bing.com/th?id=ONUT.3nPfs-MSzc38iiLAqOz4Yw&pid=News&w=1200": {
-  "w": 700,
-  "h": 393,
-  "target": 720,
-  "v": 3
- },
  "https://www.bing.com/th?id=ONUT.40InG8wrSPtDUixilRMOvg&pid=News&w=630": {
   "w": 525,
   "h": 700,
@@ -6603,9 +6603,9 @@
   "k": null,
   "p": null
  },
- "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
+ "https://www.bing.com/th?id=ONUT.JvGZJxQB_4bkjfJJ70EoDQ&pid=News&w=768": {
   "w": 700,
-  "h": 394,
+  "h": 393,
   "target": 720,
   "v": 3
  },
@@ -6882,6 +6882,12 @@
    0.39
   ],
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.aHqB_ukEfmrRFbv8RaiL0g&pid=News&w=1200": {
+  "w": 700,
+  "h": 466,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.bzYtyvms4ZRbP9uF2haEVQ&pid=News&w=768": {
   "w": 700,
@@ -7571,6 +7577,12 @@
   "v": 3,
   "blur": 0.378
  },
+ "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
+  "w": 1278,
+  "h": 720,
+  "target": 720,
+  "v": 3
+ },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
   "h": 720,
@@ -8071,13 +8083,6 @@
  },
  "https://wx4.sinaimg.cn/orj480/005EHRy1ly1ik9k9sjbwbj60u01404nm02.jpg": {
   "target": 1280,
-  "v": 3,
-  "fail": "下载失败或不是图片",
-  "dead": true,
-  "day": "2027-01-02"
- },
- "https://wx4.sinaimg.cn/orj480/455f11b5ly1ikiuv49tloj20zk0k00vq.jpg": {
-  "target": 720,
   "v": 3,
   "fail": "下载失败或不是图片",
   "dead": true,
