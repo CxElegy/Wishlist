@@ -8,7 +8,8 @@
    "refs": [
     14,
     6,
-    34
+    34,
+    52
    ],
    "image": "https://www.pcgames.de/screenshots/original/2026/12/GTA-6-pcgh_artwork61.jpg"
   },
@@ -55,23 +56,24 @@
   }
  ],
  "_covered": {
-  "GTA 6": 47,
-  "漫威电影": 52,
+  "GTA 6": 54,
+  "漫威电影": 61,
   "三星手机": 23,
-  "周杰伦": 13,
+  "周杰伦": 16,
   "MMORPG 新作": 7,
   "dota2": 13,
   "哈利波特剧集": 13,
-  "绝区零": 7,
+  "绝区零": 10,
   "The Mandalorian": 6,
-  "滑雪": 3,
+  "滑雪": 7,
   "あつ森": 2,
-  "ILLIT": 4,
+  "ILLIT": 6,
   "A2O LITE": 1,
-  "Vaundy": 1,
+  "Vaundy": 2,
   "gelato pique": 1,
   "ぐでたま": 1,
-  "チェーンソーマン": 1
+  "チェーンソーマン": 4,
+  "FROM": 1
  },
  "漫威电影": [
   {
@@ -83,7 +85,9 @@
     15,
     2,
     5,
-    47
+    47,
+    53,
+    61
    ],
    "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-god-emperor-doom.jpg?w=1600&h=900&fit=crop"
   },
@@ -109,12 +113,12 @@
    ]
   },
   {
-   "headline": "Has Armor Wars Really Been Scrapped? Charting The Troubled MCU Movie's Chaotic Production",
-   "highlight": "Armor Wars",
+   "headline": "Ryan Gosling joins Marvel as Ghost Rider in new film",
+   "highlight": "Ghost Rider",
    "blurb": "",
    "weight": "normal",
    "refs": [
-    4
+    58
    ]
   },
   {
@@ -373,6 +377,25 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "【C109】《崩壞：星穹鐵道》＆《絕區零》聯合攤位攝影報導！現場人潮擠爆會場，周邊商品排隊入場一度暫停",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    10,
+    8
+   ]
+  },
+  {
+   "headline": "Zenless Zone Zero Snap Event Guide: How Flash of Insight Works and What You Can Earn",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    9
+   ]
   }
  ],
  "The Mandalorian": [
@@ -433,6 +456,38 @@
    "refs": [
     2
    ]
+  },
+  {
+   "headline": "クラニスカ・ゴラ／スロベニア(01/03) 男子 スラローム【アルペンスキー FIS ワールドカップ 2026/27】",
+   "highlight": "01/03",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    5
+   ],
+   "event": {
+    "date": "2027-01-03",
+    "label": "試合",
+    "place": "クラニスカ・ゴラ"
+   }
+  },
+  {
+   "headline": "スキー地の宿泊予約2026-27｜12/19泊は10市町村中7つが85%以上、1/9連休は15日前で6つが90%以上",
+   "highlight": "1/9連休は15日前で6つが90%以上",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    7
+   ]
+  },
+  {
+   "headline": "北海道民限定のお得なサービスが充実！初級者から上級者まで楽しめる「星野リゾート トマム スキー場」が12月1日より営業開始",
+   "highlight": "12月1日より営業開始",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
   }
  ],
  "あつ森": [
@@ -458,6 +513,7 @@
    "weight": "lead",
    "refs": [
     1,
+    6,
     4
    ],
    "image": "https://images.complex.com/complex/image/fetch/f_auto,q_auto,c_limit,w_1600/https%3A%2F%2Fd2iij5si2ohp81.cloudfront.net%2Fagent%7Cillit-stats%2Ffandom_post_media%2F1798733403-fd220db6.jpg"
@@ -499,7 +555,8 @@
    "blurb": "",
    "weight": "normal",
    "refs": [
-    1
+    1,
+    2
    ]
   }
  ],
@@ -530,6 +587,35 @@
    "headline": "チェンソーマン作者の藤本タツキ『ダンダダン』イラスト描く 「エグくなってる」「自然過ぎて天才」と大反響",
    "highlight": "大反響",
    "blurb": "藤本タツキ氏が『ダンダダン』のイラストを描き、SNSで大きな反響を呼んでいる。",
+   "weight": "lead",
+   "refs": [
+    1
+   ]
+  },
+  {
+   "headline": "《鏈鋸人 蕾潔篇》快閃店西門倒數 日本繪師望月けい聯名周邊搶手",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    4
+   ]
+  },
+  {
+   "headline": "Chainsaw Man Episode 2 review: Denji’s first day on the job",
+   "highlight": "",
+   "blurb": "",
+   "weight": "normal",
+   "refs": [
+    2
+   ]
+  }
+ ],
+ "FROM": [
+  {
+   "headline": "'From' Officially Adds Over 188 Million Views After Landing on New Streaming Home",
+   "highlight": "188 Million Views",
+   "blurb": "'From' has passed 188 million views after moving to its new streaming home.",
    "weight": "lead",
    "refs": [
     1
