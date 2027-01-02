@@ -574,12 +574,6 @@
   "k": null,
   "p": null
  },
- "http://y.gtimg.cn/music/photo_new/T015R640x360M101001ADLPO2NlXRB.jpg": {
-  "w": 640,
-  "h": 360,
-  "target": 720,
-  "v": 3
- },
  "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/Belkin-Mandalorian-Magnetic-Power-Bank-289156.webp?resize=1200,628": {
   "w": 1200,
   "h": 628,
@@ -6252,7 +6246,7 @@
  "https://www.a90skid.com/wp-content/uploads/2027/01/production-post-1798850739.jpg": {
   "w": 1920,
   "h": 1080,
-  "target": 720,
+  "target": 1280,
   "v": 3
  },
  "https://www.allkpop.com/og-image/upload/2026/12/content/300112/web_data/_1798611150_il-hdr.jpg": {
@@ -6608,6 +6602,12 @@
   "c": "#3a3d28",
   "k": null,
   "p": null
+ },
+ "https://www.bing.com/th?id=ONUT.JW3jeNBIy7uHGi4GKH107A&pid=News&w=1200": {
+  "w": 700,
+  "h": 394,
+  "target": 720,
+  "v": 3
  },
  "https://www.bing.com/th?id=ONUT.KMTLiwner54Ufp9Vtlnirg&pid=News&w=1080": {
   "w": 700,
@@ -7571,12 +7571,6 @@
   "v": 3,
   "blur": 0.378
  },
- "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-battery-specs.jpg": {
-  "w": 1278,
-  "h": 720,
-  "target": 720,
-  "v": 3
- },
  "https://www.geeky-gadgets.com/wp-content/uploads/2026/12/samsung-galaxy-s27-ultra-chip-1.jpg": {
   "w": 1280,
   "h": 720,
@@ -8077,6 +8071,13 @@
  },
  "https://wx4.sinaimg.cn/orj480/005EHRy1ly1ik9k9sjbwbj60u01404nm02.jpg": {
   "target": 1280,
+  "v": 3,
+  "fail": "下载失败或不是图片",
+  "dead": true,
+  "day": "2027-01-02"
+ },
+ "https://wx4.sinaimg.cn/orj480/455f11b5ly1ikiuv49tloj20zk0k00vq.jpg": {
+  "target": 720,
   "v": 3,
   "fail": "下载失败或不是图片",
   "dead": true,
